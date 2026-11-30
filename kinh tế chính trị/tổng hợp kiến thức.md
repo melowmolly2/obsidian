@@ -1,5 +1,17 @@
 # KINH TẾ CHÍNH TRỊ MÁC - LÊNIN
 
+> [!tip] Hệ thống bài học theo từng chương
+> Toàn bộ kiến thức đã được tách và biên tập chuẩn hóa thành các file chuyên đề:
+> - Xem mục lục tổng hợp: [[00 - Mục lục Kinh tế chính trị Mác - Lênin]]
+> - [[Chương 1 - Đối tượng, phương pháp nghiên cứu và chức năng của Kinh tế chính trị Mác - Lênin|Chương 1]]: Đối tượng, phương pháp nghiên cứu và chức năng
+> - [[Chương 2 - Hàng hóa, thị trường và vai trò của các chủ thể tham gia thị trường|Chương 2]]: Hàng hóa, thị trường và các chủ thể
+> - [[Chương 3 - Giá trị thặng dư trong nền kinh tế thị trường|Chương 3]]: Giá trị thặng dư trong nền kinh tế thị trường
+> - [[Chương 4 - Cạnh tranh và độc quyền trong nền kinh tế thị trường|Chương 4]]: Cạnh tranh và độc quyền trong kinh tế thị trường
+> - [[Chương 5 - Kinh tế thị trường định hướng XHCN và các quan hệ lợi ích kinh tế ở Việt Nam|Chương 5]]: KTTT định hướng XHCN & các quan hệ lợi ích
+> - [[Chương 6 - Công nghiệp hóa, hiện đại hóa và hội nhập kinh tế quốc tế của Việt Nam|Chương 6]]: CNH, HĐH và Hội nhập kinh tế quốc tế
+
+---
+
 
 KINH TẾ CHÍNH TRỊ
 MÁC- LÊNIN
