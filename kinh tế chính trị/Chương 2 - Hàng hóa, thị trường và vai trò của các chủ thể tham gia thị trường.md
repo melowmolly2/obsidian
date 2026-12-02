@@ -58,11 +58,11 @@ tags:
 
 #### 2. Các nhân tố ảnh hưởng đến lượng giá trị
 
-| Nhân tố | Bản chất & Quy luật tác động | Ảnh hưởng tới tổng sản phẩm và giá trị 1 đơn vị |
-|---|---|---|
-| **Năng suất lao động (NSLĐ)** | Năng lực sản xuất của lao động (số sản phẩm làm ra trong 1 đơn vị thời gian hoặc thời gian sản xuất 1 đơn vị sản phẩm). | **Tỷ lệ nghịch** với lượng giá trị 1 đơn vị hàng hóa.<br>- NSLĐ tăng $\implies$ Tổng sản phẩm tăng, giá trị 1 sản phẩm giảm, tổng giá trị không đổi. |
-| **Cường độ lao động (CĐLĐ)** | Mức độ khẩn trương, nặng nhọc, căng thẳng của lao động trong một khoảng thời gian. | **Không làm thay đổi** lượng giá trị 1 đơn vị hàng hóa.<br>- CĐLĐ tăng $\implies$ Tổng sản phẩm tăng, tổng giá trị tăng tương ứng, giá trị 1 sản phẩm không đổi. |
-| **Tính chất phức tạp của lao động** | - Lao động giản đơn: không cần đào tạo nghề.<br>- Lao động phức tạp: đòi hỏi huấn luyện, đào tạo chuyên môn. | Cùng thời gian, **lao động phức tạp tạo ra lượng giá trị lớn hơn** lao động giản đơn (lao động phức tạp là lao động giản đơn được nhân lên/bội số). |
+| Nhân tố                             | Bản chất & Quy luật tác động                                                                                            | Ảnh hưởng tới tổng sản phẩm và giá trị 1 đơn vị                                                                                                                  |
+| ----------------------------------- | ----------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Năng suất lao động (NSLĐ)**       | Năng lực sản xuất của lao động (số sản phẩm làm ra trong 1 đơn vị thời gian hoặc thời gian sản xuất 1 đơn vị sản phẩm). | **Tỷ lệ nghịch** với lượng giá trị 1 đơn vị hàng hóa.<br>- NSLĐ tăng $\implies$ Tổng sản phẩm tăng, giá trị 1 sản phẩm giảm, tổng giá trị không đổi.             |
+| **Cường độ lao động (CĐLĐ)**        | Mức độ khẩn trương, nặng nhọc, căng thẳng của lao động trong một khoảng thời gian.                                      | **Không làm thay đổi** lượng giá trị 1 đơn vị hàng hóa.<br>- CĐLĐ tăng $\implies$ Tổng sản phẩm tăng, tổng giá trị tăng tương ứng, giá trị 1 sản phẩm không đổi. |
+| **Tính chất phức tạp của lao động** | - Lao động giản đơn: không cần đào tạo nghề.<br>- Lao động phức tạp: đòi hỏi huấn luyện, đào tạo chuyên môn.            | Cùng thời gian, **lao động phức tạp tạo ra lượng giá trị lớn hơn** lao động giản đơn (lao động phức tạp là lao động giản đơn được nhân lên/bội số).              |
 
 ---
 
