@@ -3,6 +3,59 @@
 
 ---
 
+## 🎯 MẸO LÀM BÀI THI (Đọc trước khi vào phòng)
+
+### 1. Cấu trúc bài làm chuẩn (áp dụng cho mọi câu)
+| Phần | Nội dung | Điểm |
+|------|----------|------|
+| **Mở bài** | Định nghĩa khái niệm chính / Khẳng định luận điểm cốt lõi | 1-1.5 đ |
+| **Nội dung chính** | Phân tích theo thứ tự logic (Kinh tế → Chính trị → Văn hóa - XH) | 5-6 đ |
+| **Đặc điểm / Thực tiễn VN** | Áp dụng lý luận vào thực tiễn Việt Nam (có số liệu, chính sách cụ thể) | 2-2.5 đ |
+| **Kết bài** | Khẳng định lại ý chính / Tầm quan trọng / Yêu cầu thực hiện | 0.5-1 đ |
+
+### 2. Từ khóa "điểm chạm" (PHẢI có trong bài)
+- **Câu 1:** "Địa vị kinh tế - chính trị tiên tiến" (KHÔNG viết "vì nghèo khổ"), "Đảng Cộng sản - nhân tố chủ quan quan trọng nhất", "Quy luật: CNML + Phong trào công nhân"
+- **Câu 2:** "Ra đời trước tư sản dân tộc", "Quy luật đặc thù: CNML + CN + Yêu nước", "Trí thức hóa", "Giữ vững bản chất GCCN của Đảng"
+- **Câu 3:** "Không thể chuyển biến tức thời", "Hai hình thức quá độ", "Sự đan xen cũ - mới", **"Bỏ qua việc xác lập vị trí thống trị của QL SX TBCN"**, "Tiếp thu thành tựu nhân loại"
+- **Câu 4:** So sánh **6 đặc trưng ML** ↔ **8 đặc trưng VN** (điểm mới: QL SX tiến bộ phù hợp, Con người trung tâm, NPQXHCN, Đối ngoại đa phương hóa)
+- **Câu 5:** **3 phương diện bản chất** (Chính trị - Kinh tế - VH), **6 đặc điểm NPQXHCN VN** (nhấn mạnh: quyền lực thống nhất + phân công rành mạch/kiểm soát, lãnh đạo của Đảng qua Cương lĩnh/cán bộ/gương mẫu)
+- **Câu 6:** Tính tất yếu: **Kinh tế là nhân tố quyết định thắng lợi**; Nội dung VN: 3 lĩnh vực (Kinh tế cơ bản, Chính trị, VH-XH)
+- **Câu 7:** **3 nguyên tắc Lênin** (Bình đẳng, Tự quyết, Liên hiệp), **6 đặc điểm DT VN**, 5 lĩnh vực chính sách
+- **Câu 8:** **4 nguyên tắc** (Tự do TN, Khắc phục gắn cải tạo, Phân biệt chính trị/tư tưởng, Lịch sử - cụ thể), **5 đặc điểm TN VN**, "Cốt lõi = vận động quần chúng"
+- **Câu 9:** **4 cơ sở** (KT-XH, CT-XH, VH, Hôn nhân tiến bộ), **3 nội dung hôn nhân**, **3 nhóm biến đổi** (Quy mô, Chức năng, Quan hệ)
+
+### 3. Cạm bẫy thường gặp (TRỪ ĐIỂM NẾU MẤC)
+- ❌ Giải thích SMLS GCCN là "vì nghèo khổ nhất" → **0 điểm phần đó**
+- ❌ Nhầm lẫn "Công hữu" với "Quan hệ sản xuất tiến bộ phù hợp" (Câu 4)
+- ❌ Viết "Nhà nước pháp quyền" mà không nhắc "Dưới sự lãnh đạo của Đảng" (Câu 5)
+- ❌ Không phân biệt mặt chính trị & mặt tư tưởng tôn giáo (Câu 8)
+- ❌ Liệt kê chính sách mà không gắn vào "đặc điểm thực tiễn VN"
+- ❌ Thiếu số liệu, văn bản pháp lý cụ thể (Hiến pháp 2013, Luật H&G, Đại hội XI, XII, XIII...)
+
+### 4. Kỹ thuật ghi nhớ nhanh (Mnemonic)
+| Câu | Từ khóa nhớ |
+|-----|-------------|
+| 1 | **Địa vị tiên tiến → SMLS** | **Đảng (CNML+CN) → Nhân tố chủ quan** |
+| 2 | **Trước Tư sản → Yêu nước → Đặc thù** | **Trí thức hóa → 4.0** |
+| 3 | **Không tức thời → Đan xen** | **Bỏ qua TBCN (4 nội dung)** |
+| 4 | **6 ML → 8 VN (Mới: QL SX tiến bộ, Con người, NPQXHCN, Đa phương hóa)** |
+| 5 | **3 bản chất (CT-KT-VH)** | **6 đặc điểm NPQXHCN** |
+| 6 | **CT-XH + KT (quan trọng nhất)** | **3 lĩnh vực VN** |
+| 7 | **3 nguyên tắc Lênin** | **6 đặc điểm DT** | **5 chính sách** |
+| 8 | **4 nguyên tắc** | **5 đặc điểm TN** | **Cốt lõi: Vận động quần chúng** |
+| 9 | **4 cơ sở** | **3 hôn nhân** | **3 biến đổi (Quy mô, Chức năng, Quan hệ)** |
+
+### 5. Phân bổ thời gian gợi ý (90-120 phút)
+- **15-20 phút:** Đọc đề, chọn câu, lập dàn ý nhanh trên giấy thước
+- **55-75 phút:** Viết bài (khoảng 6-8 phút/câu, câu nào chắc viết trước)
+- **10-15 phút:** Kiểm tra: từ khóa chạm, số liệu, văn bản, chính tả, trình bày
+
+> **MANTRA:** *"Đúng trọng điểm - Đủ từ khóa - Có thực tiễn VN - Sạch trình bày"*
+
+---
+
+## CÂU 1: Sứ mệnh lịch sử (SMLS) giai cấp công nhân (GCCN)
+
 ## CÂU 1: Sứ mệnh lịch sử (SMLS) giai cấp công nhân (GCCN)
 
 ### 1. Nội dung SMLS (3 trụ cột)
