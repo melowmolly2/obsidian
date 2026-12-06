@@ -61,12 +61,12 @@ KINH TẾ      ├── 4. Phân chia TGTG giữa các tập đoàn ĐQ
 ```
 
 ### 4.1 Tổ chức Độc quyền (Tiến trình từ thấp đến cao)
-| Hình thức | Đặc điểm | Mức độ liên kết |
-|-----------|----------|-----------------|
-| **Cartel (Các-ten)** | Thỏa thuận giá, SX lượng, thị trường tiêu thụ | Độc lập SX & TM |
-| **Syndicate (Xanh-đi-ca)** | Thống nhất mua NL & bán SP qua VP chung | Mất ĐL TM, giữ ĐL SX |
-| **Trust (Tờ-rớt)** | Thống nhất SX, tiêu thụ, TC dưới BQL chung | Mất ĐL cả SX & TM |
-| **Consortium (Công-xoóc-xi-om)** | Liên kết quy mô lớn các Trust, DN đa ngành, NH, DV | Cao nhất |
+| Hình thức                        | Đặc điểm                                           | Mức độ liên kết      |
+| -------------------------------- | -------------------------------------------------- | -------------------- |
+| **Cartel (Các-ten)**             | Thỏa thuận giá, SX lượng, thị trường tiêu thụ      | Độc lập SX & TM      |
+| **Syndicate (Xanh-đi-ca)**       | Thống nhất mua NL & bán SP qua VP chung            | Mất ĐL TM, giữ ĐL SX |
+| **Trust (Tờ-rớt)**               | Thống nhất SX, tiêu thụ, TC dưới BQL chung         | Mất ĐL cả SX & TM    |
+| **Consortium (Công-xoóc-xi-om)** | Liên kết quy mô lớn các Trust, DN đa ngành, NH, DV | Cao nhất             |
 
 ### 4.2 Tư bản tài chính & Tài phiệt
 - **Tư bản tài chính** = Sự thâm nhập, liên kết, hợp nhất **Tư bản NH ĐQ** + **Tư bản CN ĐQ**.
