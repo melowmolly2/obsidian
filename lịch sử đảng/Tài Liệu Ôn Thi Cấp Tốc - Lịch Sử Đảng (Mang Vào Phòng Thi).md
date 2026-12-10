@@ -407,22 +407,22 @@
 
 # PHẦN 10: TÓM TẮT CÁC ĐẠI HỘI ĐẢNG (TRA CỨU NHANH)
 
-| Đại hội | Thời gian/Địa điểm | Quyết định trọng đại | Tổng Bí thư/Chủ tịch |
-|---------|-------------------|---------------------|---------------------|
-| **Thành lập** | 1-7/2/1930, Cửu Long (Hương Cảng) | Hợp nhất 3 tổ chức CS → **ĐCSVN**, Cương lĩnh 2/1930 | Nguyễn Ái Quốc (chủ trì) |
-| **I** | 3/1935, Ma Cao | Phục hồi tổ chức, 3 nhiệm vụ trước mắt | **Lê Hồng Phong** |
-| **II** | 2/1951, Chiêm Hóa (Tuyên Quang) | Đảng hoạt động công khai tên **Đ Lao động VN**, Chính cương, 2 nhiệm vụ chiến lược | **Trường Chinh** (T.Bí thư), **Hồ Chí Minh** (Chủ tịch) |
-| **III** | 9/1960, Hà Nội | **Đồng thời 2 chiến lược cách mạng** (Bắc CNXH + Nam DNDCND) | Lê Duẩn |
-| **IV** | 12/1976, Hà Nội | Đổi tên **ĐCSVN**, đường lối 3 CM đồng thời, CNH XHCN | Lê Duẩn |
-| **V** | 3/1982, Hà Nội | 2 nhiệm vụ: Xây dựng CNXH + Bảo vệ TQ; Nông nghiệp mặt trận hàng đầu | Lê Duẩn |
-| **VI** | 12/1986, Hà Nội | **Khởi xướng ĐỔI MỚI TOÀN DIỆN**, "Nhìn thẳng sự thật" | **Nguyễn Văn Linh** |
-| **VII** | 6/1991, Hà Nội | **Cương lĩnh 1991** (6 đặc trưng), Kiêng định Mác-Lênin, HCM, con đường XHCN | **Đỗ Mười** |
-| **VIII** | 6/1996, Hà Nội | Đẩy mạnh CNH, HĐH; mục tiêu 2020 cơ bản thành nước CN | Đỗ Mười → Lê Khả Phiêu |
-| **IX** | 4/2001, Hà Nội | **KT thị trường định hướng XHCN** là mô hình tổng quát; Đ動 lực: Đại đoàn kết trên cơ sở liên minh công-nông-trí thức | **Nông Đức Mạnh** |
-| **X** | 4/2006, Hà Nội | Đảng viên được làm KT tư nhân; 11/2006 gia nhập **WTO** | Nông Đức Mạnh (tái đắc cử) |
-| **XI** | 1/2011, Hà Nội | **Cương lĩnh 2011** (8 đặc trưng, 8 phương hướng, 8 MQH lớn) | **Nguyễn Phú Trọng** |
-| **XII** | 1/2016, Hà Nội | Đẩy mạnh toàn diện đồng bộ Đổi mới; NQ TW 4: Xây dựng chỉnh đốn Đảng, PCTN "không vùng cấm, không ngoại lệ" | Nguyễn Phú Trọng (tái đắc cử) |
-| **XIII** | 1/2021, Hà Nội | Mục tiêu 2025/2030/2045; **"Dân biết, dân bàn, dân làm, dân kiểm tra, dân giám sát, dân thụ hưởng"** | Nguyễn Phú Trọng (tái đắc cử) |
+| Đại hội       | Thời gian/Địa điểm                | Quyết định trọng đại                                                                                                 | Tổng Bí thư/Chủ tịch                                    |
+| ------------- | --------------------------------- | -------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
+| **Thành lập** | 1-7/2/1930, Cửu Long (Hương Cảng) | Hợp nhất 3 tổ chức CS → **ĐCSVN**, Cương lĩnh 2/1930                                                                 | Nguyễn Ái Quốc (chủ trì)                                |
+| **I**         | 3/1935, Ma Cao                    | Phục hồi tổ chức, 3 nhiệm vụ trước mắt                                                                               | **Lê Hồng Phong**                                       |
+| **II**        | 2/1951, Chiêm Hóa (Tuyên Quang)   | Đảng hoạt động công khai tên **Đ Lao động VN**, Chính cương, 2 nhiệm vụ chiến lược                                   | **Trường Chinh** (T.Bí thư), **Hồ Chí Minh** (Chủ tịch) |
+| **III**       | 9/1960, Hà Nội                    | **Đồng thời 2 chiến lược cách mạng** (Bắc CNXH + Nam DNDCND)                                                         | Lê Duẩn                                                 |
+| **IV**        | 12/1976, Hà Nội                   | Đổi tên **ĐCSVN**, đường lối 3 CM đồng thời, CNH XHCN                                                                | Lê Duẩn                                                 |
+| **V**         | 3/1982, Hà Nội                    | 2 nhiệm vụ: Xây dựng CNXH + Bảo vệ TQ; Nông nghiệp mặt trận hàng đầu                                                 | Lê Duẩn                                                 |
+| **VI**        | 12/1986, Hà Nội                   | **Khởi xướng ĐỔI MỚI TOÀN DIỆN**, "Nhìn thẳng sự thật"                                                               | **Nguyễn Văn Linh**                                     |
+| **VII**       | 6/1991, Hà Nội                    | **Cương lĩnh 1991** (6 đặc trưng), Kiêng định Mác-Lênin, HCM, con đường XHCN                                         | **Đỗ Mười**                                             |
+| **VIII**      | 6/1996, Hà Nội                    | Đẩy mạnh CNH, HĐH; mục tiêu 2020 cơ bản thành nước CN                                                                | Đỗ Mười → Lê Khả Phiêu                                  |
+| **IX**        | 4/2001, Hà Nội                    | **KT thị trường định hướng XHCN** là mô hình tổng quát; Đ動 lực: Đại đoàn kết trên cơ sở liên minh công-nông-trí thức | **Nông Đức Mạnh**                                       |
+| **X**         | 4/2006, Hà Nội                    | Đảng viên được làm KT tư nhân; 11/2006 gia nhập **WTO**                                                              | Nông Đức Mạnh (tái đắc cử)                              |
+| **XI**        | 1/2011, Hà Nội                    | **Cương lĩnh 2011** (8 đặc trưng, 8 phương hướng, 8 MQH lớn)                                                         | **Nguyễn Phú Trọng**                                    |
+| **XII**       | 1/2016, Hà Nội                    | Đẩy mạnh toàn diện đồng bộ Đổi mới; NQ TW 4: Xây dựng chỉnh đốn Đảng, PCTN "không vùng cấm, không ngoại lệ"          | Nguyễn Phú Trọng (tái đắc cử)                           |
+| **XIII**      | 1/2021, Hà Nội                    | Mục tiêu 2025/2030/2045; **"Dân biết, dân bàn, dân làm, dân kiểm tra, dân giám sát, dân thụ hưởng"**                 | Nguyễn Phú Trọng (tái đắc cử)                           |
 
 ---
 
