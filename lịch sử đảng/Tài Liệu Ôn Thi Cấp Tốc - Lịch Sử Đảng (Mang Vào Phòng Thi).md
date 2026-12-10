@@ -426,6 +426,188 @@
 
 ---
 
-**=== HẾT TÀI LIỆU ÔN THI ===**
-*In ra giấy A4 2 mặt hoặc lưu máy tính/điện thoại mang vào phòng thi.*
-*Chúc bạn thi đậu cao điểm!*
+---
+
+# PHẦN 11: BẢNG SO SÁNH CHI TIẾT 4 CHIẾN LƯỢC CHIẾN TRANH CỦA MỸ (CHƯƠNG 2 - CỰC KỲ QUAN TRỌNG)
+
+| Giai đoạn & Chiến lược | Bản chất & Âm mưu của Mỹ | Chủ trương, Quyết sách của Đảng | Thắng lợi quân sự - chính trị tiêu biểu | Kết quả / Đánh giá |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. 1954 - 1960:**<br>**Chiến tranh đơn phương** | - Dùng chính quyền Ngô Đình Diệm.<br>- Khủng bố tàn khốc ("Đặt cộng sản ra ngoài vòng pháp luật", Luật 10/59 lê máy chém khắp miền Nam). | - **Nghị quyết TW 15 (01/1959):** Xác định con đường cơ bản là **khởi nghĩa giành chính quyền** về tay nhân dân bằng bạo lực cách mạng. | - **Phong trào Đồng khởi (1959 - 1960)** bắt đầu từ Mỏ Cày (Bến Tre).<br>- Thành lập *Mặt trận Dân tộc Giải phóng miền Nam Việt Nam (20/12/1960)*. | Giáng đòn bất ngờ, làm lung lay chế độ thực dân mới; chuyển cách mạng miền Nam **từ thế giữ gìn lực lượng sang thế tiến công**. |
+| **2. 1961 - 1965:**<br>**Chiến tranh đặc biệt** | - Công thức: **Quân đội ngụy Sài Gòn + Cố vấn, vũ khí Mỹ**.<br>- Xương sống: Gom dân lập **"Ấp chiến lược"** để tách nhân dân khỏi cách mạng. | - Đẩy mạnh đấu tranh bằng cả quân sự và chính trị.<br>- Đánh địch bằng **3 mũi giáp công** (quân sự, chính trị, binh vận) trên cả **3 vùng chiến lược** (rừng núi, nông thôn đồng bằng, đô thị). | - Chiến thắng **Ấp Bắc (01/1963)**: Mở ra cao trào "Thi đua Ấp Bắc, giết giặc lập công".<br>- Các chiến dịch: Bình Giã, Ba Gia, Đồng Xoài (1964-1965). | Đập tan kế hoạch bình định Staley-Taylor và Johnson-McNamara; làm đảo chính lật đổ Ngô Đình Diệm (1963); **phá sản hoàn toàn Chiến tranh đặc biệt**. |
+| **3. 1965 - 1968:**<br>**Chiến tranh cục bộ** | - Đưa trực tiếp **quân viễn chinh Mỹ và quân đồng minh** vào tham chiến ở miền Nam.<br>- Mở cuộc chiến tranh phá hoại bằng không quân, hải quân ra miền Bắc. | - **Hội nghị TW 11 và 12 (1965):** Khẳng định quyết tâm "Đánh thắng giặc Mỹ xâm lược".<br>- Khẩu hiệu: "Không có gì quý hơn độc lập, tự do" (Hồ Chí Minh, 1966). | - Chiến thắng **Vạn Tường (08/1965)**: Khẳng định ta hoàn toàn có thể đánh bại quân Mỹ.<br>- Đập tan 2 cuộc phản công mùa khô (1965-1966 và 1966-1967).<br>- **Tổng tiến công và nổi dậy Tết Mậu Thân 1968**. | Giáng đòn sấm sét vào ý chí xâm lược của Mỹ; buộc Mỹ tuyên bố **phi Mỹ hóa chiến tranh**, ngừng ném bom miền Bắc, chấp nhận ngồi vào bàn đàm phán tại Paris. |
+| **4. 1969 - 1973:**<br>**Việt Nam hóa chiến tranh** | - Dùng người Việt đánh người Việt, dùng người Đông Dương đánh người Đông Dương.<br>- Rút dần quân Mỹ nhưng tăng cường trang bị vũ khí hiện đại cho ngụy quân. | - Mở rộng liên minh đoàn kết chiến đấu 3 nước Việt Nam - Lào - Campuchia.<br>- Kết hợp chặt chẽ 3 mặt trận: Quân sự, Chính trị và Ngoại giao. | - Đập tan cuộc hành quân Lam Sơn 719 (Đường 9 - Nam Lào 1971).<br>- Cuộc tiến công chiến lược năm 1972.<br>- **Trận "Điện Biên Phủ trên không" 12 ngày đêm (12/1972)** tại Hà Nội - Hải Phòng. | Đập tan dã tâm quân sự cuối cùng của Mỹ; buộc Mỹ phải ký **Hiệp định Paris (27/01/1973)**, rút hết quân viễn chinh Mỹ về nước ("Đánh cho Mỹ cút"). |
+
+---
+
+# PHẦN 12: 8 ĐẶC TRƯNG & 8 PHƯƠNG HƯỚNG CƯƠNG LĨNH 2011 (CHI TIẾT FULL)
+
+## 8 ĐẶC TRƯNG XÃ HỘI XHCN (CƯƠNG LĨNH 2011)
+Xã hội chủ nghĩa mà nhân dân ta xây dựng là một xã hội:
+1. **Dân giàu, nước mạnh, dân chủ, công bằng, văn minh** *(Đặc trưng mục tiêu bao trùm - MỚI)*
+2. **Do nhân dân làm chủ**
+3. **Có nền kinh tế phát triển cao** dựa trên lực lượng sản xuất hiện đại và **quan hệ sản xuất tiến bộ phù hợp** *(Không tuyệt đối hóa chế độ công hữu - MỚI)*
+4. **Có nền văn hóa tiên tiến, đậm đà bản sắc dân tộc**
+5. **Con người có cuộc sống ấm no, tự do, hạnh phúc, có điều kiện phát triển toàn diện** *(MỚI: tôn trọng quyền con người)*
+6. **Các dân tộc trong cộng đồng Việt Nam bình đẳng, đoàn kết, tôn trọng và giúp nhau cùng phát triển**
+7. **Có Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân do Đảng Cộng sản lãnh đạo** *(MỚI: khái niệm "Nhà nước pháp quyền XHCN")*
+8. **Có quan hệ hữu nghị và hợp tác với các nước trên thế giới**
+
+## 8 PHƯƠNG HƯỚNG CƠ BẢN XÂY DỰNG CNXH (CƯƠNG LĨNH 2011)
+1. Tiến hành cách mạng và xây dựng chủ nghĩa xã hội trên cả nước dưới sự lãnh đạo của Đảng Cộng sản Việt Nam.
+2. Phát huy quyền làm chủ của nhân dân trong mọi lĩnh vực; xây dựng và hoàn thiện pháp luật XHCN, xây dựng Nhà nước pháp quyền XHCN của nhân dân, do nhân dân, vì nhân dân.
+3. Phát triển kinh tế thị trường định hướng xã hội chủ nghĩa; đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước chủ động, chủ đích trên cơ sở khoa học - công nghệ.
+4. Thực hiện xã hội chủ nghĩa bằng cách giải phóng lực lượng sản xuất; phát triển năng lực nội lực và kết hợp chặt chẽ sức mạnh dân tộc với sức mạnh thời đại.
+5. Đẩy mạnh phát triển văn hóa tiên tiến, đậm đà bản sắc dân tộc; phát triển con người toàn diện.
+6. Xây dựng đời sống văn minh, tiến bộ, công bằng, dân chủ; bảo đảm quyền con người, quyền công dân gắn với nghĩa vụ công dân.
+7. Thống nhất dân tộc, phòng chống "diễn biến hòa bình", bảo vệ chủ quyền, an ninh quốc gia, xây dựng quốc phòng vững mạnh.
+8. Thực hiện đường lối đối ngoại độc lập, tự chủ, hòa bình, hữu nghị, hợp tác và phát triển; đa phương hóa, đa dạng hóa quan hệ quốc tế; hội nhập kinh tế quốc tế sâu rộng, hiệu quả.
+
+---
+
+# PHẦN 13: 5 BÀI HỌC KHÁNG CHIẾN CHỐNG MỸ (RIÊNG BIỆT - NẾU HỎI)
+
+1. **Giương cao ngọn cờ Độc lập dân tộc và Chủ nghĩa xã hội:** Kết hợp chặt chẽ sức mạnh tiền tuyến lớn miền Nam với tiềm lực hậu phương lớn miền Bắc.
+2. **Độc lập, tự chủ, sáng tạo:** Không giáo điều, không rập khuôn; kết hợp khởi nghĩa từng phần với chiến tranh cách mạng; kết hợp đấu tranh quân sự, chính trị, ngoại giao.
+3. **Nghệ thuật tiến hành chiến tranh nhân dân sáng tạo:** Sử dụng bạo lực cách mạng tổng hợp (lực lượng chính trị + lực lượng vũ trang); đánh địch bằng **Ba mũi giáp công** trên **Ba vùng chiến lược**.
+4. **Nghệ thuật tạo thời cơ, chớp thời cơ:** Biết đánh thắng từng bước để tiến lên thắng lợi hoàn toàn (**"Đánh cho Mỹ cút" rồi "Đánh cho ngụy nhào"**).
+5. **Coi trọng xây dựng Đảng và khối đoàn kết toàn dân:** Giữ vững tập trung dân chủ, xây dựng tổ chức Đảng kiên cường ở cả vùng giải phóng và vùng địch tạm chiếm; củng cố Mặt trận Dân tộc thống nhất.
+
+---
+
+# PHẦN 14: CHI TIẾT 3 BƯỚC ĐỘT PHÁ ĐỔI MỚI (1979-1986) - MỞ RỘNG
+
+| Bước đột phá | Hội nghị / Văn kiện | Nội dung cốt lõi | Kết quả thực tiễn |
+| :--- | :--- | :--- | :--- |
+| **1. "Làm cho sản xuất bung ra"** | **TW 6 khóa IV (8/1979, Đà Lạt)** | - Khắc phục cấm chợ ngăn sông.<br>- Khuyến khích sản xuất ngoài kế hoạch, kinh tế phụ.<br>- Mở đường tư duy mới. | Mở đường cho **Chỉ thị 100-CT/TW (Khoán 100 nông nghiệp, 1/1981)** và **QĐ 25-CP, 26-CP (cơ chế 3 phần công nghiệp, 1/1981)**. |
+| **2. Xóa bỏ quan liêu bao cấp, hạch toán kinh tế, cải cách Giá - Lương - Tiền** | **TW 8 khóa V (6/1985)** | - Dứt khoát bỏ cơ chế tập trung quan liêu bao cấp.<br>- Chuyển sang **hạch toán kinh tế kinh doanh XHCN**.<br>- Chủ trương điều chỉnh **Giá - Lương - Tiền** đồng bộ. | Tạo bước ngoặt tư duy: sản xuất hàng hóa, tôn trọng quy luật giá trị, nhưng chưa dứt điểm bao cấp. |
+| **3. Kết luận 3 quan điểm kinh tế lớn** | **Hội nghị BCT khóa V (8/1986, Trường Chinh)** | 1. **Cơ cấu KT:** Thừa nhận **kinh tế nhiều thành phần** là tất yếu khách quan.<br>2. **Cơ chế QL:** Chuyển hẳn sang **cơ chế hạch toán thị trường**, kết hợp kế hoạch với thị trường.<br>3. **Cơ cấu đầu tư:** Đình hoãn CN nặng kém hiệu quả; tập trung vốn vào **3 Chương trình lớn** (Lương thực, Hàng tiêu dùng, Hàng xuất khẩu). | Đặt nền móng lý luận cho **Đại hội VI (12/1986)** khởi xướng Đổi mới toàn diện. |
+
+### CHI TIẾT CÁC CHÍNH SÁCH THÍ ĐIỂM (QUAN TRỌNG NẾU HỎI TRẮC NGHIỆM)
+- **Chỉ thị 100-CT/TW (13/01/1981) - "Khoán 100":** Mở rộng hình thức *"Khoán sản phẩm cuối cùng đến nhóm và người lao động"* trong hợp tác xã nông nghiệp. Giải phóng sức lao động người nông dân, tiền thân của **Khoán 10** (giao đất, khoán sản phẩm cho hộ gia đình sau này).
+- **Quyết định 25-CP & 26-CP (01/1981):** Ban hành **cơ chế kế hoạch 3 phần** trong xí nghiệp quốc doanh: (1) Chỉ tiêu pháp lệnh bắt buộc, (2) Chỉ tiêu hợp đồng, (3) Sản xuất tiêu thụ tự do ngoài kế hoạch. Cho phép doanh nghiệp tự chủ quyền SX, tiêu thụ, tài chính.
+
+---
+
+# PHẦN 15: "BA MŨI GIẮP CÔNG" VÀ "BA VÙNG CHIẾN LƯỢC" (CHI TIẾT - CHƯƠNG 2)
+
+## 3 MŨI GIẮP CÔNG
+1. **Mũi QUÂN SỰ:** Đòn tác chiến của LLVT 3 thứ quân (bộ đội chủ lực, bộ đội địa phương, dân quân du kích); tiêu hao, tiêu diệt sinh lực địch, phá hủy căn cứ, phương tiện chiến tranh hiện đại.
+2. **Mũi CHÍNH TRỊ:** Cuộc đấu tranh trực diện của quần chúng nhân dân (tiêu biểu **"Đội quân tóc dài"** phụ nữ miền Nam); biểu tình, bãi công, chống dồn dân lập ấp, vạch trần tội ác đế quốc và tay sai.
+3. **MŨI BINH VẬN (ĐỊCH VẬN):** Tuyên truyền, giác ngộ, vận động binh lính ngụy quân và gia đình họ quay súng trở về với nhân dân; làm tan rã tinh thần chiến đấu của đối phương từ bên trong.
+
+## 3 VÙNG CHIẾN LƯỢC
+- **Vùng RỪNG NÚI:** Địa bàn hiểm trở, thuận lợi xây dựng căn cứ địa, hậu cứ tiếp tế; nơi bộ đội chủ lực mở các chiến dịch quy mô lớn tiêu diệt quân địch.
+- **Vùng NÔNG THÔN ĐỒNG BẰNG:** Tập trung đông dân cư, nguồn nhân tài vật lực; kết hợp chiến tranh du kích với nổi dậy phá kìm kẹp, phá "ấp chiến lược", giành quyền làm chủ thôn xã.
+- **Vùng ĐÔ THỊ:** Đầu não trung tâm chính trị, quân sự, hậu cần của địch; diễn ra các cuộc đấu tranh chính trị sôi sục của học sinh, sinh viên, trí thức, công nhân và các đòn tập kích thọc sâu của biệt động thành.
+
+---
+
+# PHẦN 16: 4 NGUY CƠ LỚN (CHI TIẾT - HỘI NGHỊ GIỮA NHIỆM KỲ KHÓA VII, 1/1994)
+
+| Nguy cơ | Nội dung | Mối quan hệ tác động |
+| :--- | :--- | :--- |
+| **1. Tụt hậu xa hơn về kinh tế** | So với các nước trong khu vực/thế giới, nếu không duy trì tốc độ phát triển cao, bền vững, nâng cao năng suất & sức cạnh tranh → khoảng cách giãn xa. | Là **nguyên nhân kinh tế** cho các nguy cơ khác. |
+| **2. Chệch hướng xã hội chủ nghĩa** | Không giữ vững bản chất cách mạng giai cấp công nhân, buông lỏng vai trò chủ đạo KT nhà nước, nguyên tắc lãnh đạo của Đảng → rơi vào quỹ đạo tư bản. | Là **nguy cơ chính trị - lý luận**, đe dọa mục tiêu cuối cùng. |
+| **3. Tham nhũng, lãng phí, tệ quan liêu** | Xói mòn lòng tin nhân dân, tha hóa cán bộ, tê liệt bộ máy ("giặc nội xâm"). | Là **nguy cơ từ bên trong**, thực thi quyền lãnh đạo của Đảng. |
+| **4. "Diễn biến hòa bình"** | Thế lực thù địch dùng thủ đoạn tinh vi (chính trị, tư tưởng, KT, VH, không gian mạng) nhằm xóa bỏ vai trò lãnh đạo ĐCSVN, phi chính trị hóa LLVT. | Là **nguy cơ từ bên ngoài**, kết hợp với 3 nguy cơ trên để đe dọa chế độ. |
+
+> **Lưu ý:** 4 nguy cơ **đan xen, tác động qua lại chặt chẽ**, vẫn tồn tại gay gắt đến nay. Đối phó: Xây dựng chỉnh đốn Đảng, PCTN "không vùng cấm, không ngoại lệ", đấu tranh phản bác luận điệu sai trái.
+
+---
+
+# PHẦN 17: CÁC CÂU TRẮC NGHIỆM "HAY GẶP" THEO TỪNG CHƯƠNG (CHỌN LỌC)
+
+## CHƯƠNG NHẬP MÔN
+1. Đối tượng nghiên cứu: **Sự ra đời, phát triển và hoạt động lãnh đạo của Đảng** (B)
+2. Quy luật ra đời ĐCSVN: **Mác-Lênin + Phong trào công nhân + Phong trào yêu nước** (C)
+3. 3 Chức năng: **Nhận thức, Giáo dục, Dự báo & Phê phán** (B)
+4. Nguyên tắc phương pháp luận tối cao: **Thống nhất Tính Đảng & Tính Khoa học** (C)
+5. Phân biệt sự kiện Lịch sử Đảng: Gắn trực tiếp với **vai trò lãnh đạo, chỉ đạo, chủ trương của Đảng** (Hội nghị TW 8, Chỉ thị 12/3/1945)
+
+## CHƯƠNG 1 (1930-1945)
+1. Mâu thuẫn chủ yếu xã hội thuộc địa: **Toàn thể dân tộc VN ↔ Thực dân Pháp & tay sai** (B)
+2. Điểm dừng chân tư tưởng NAQ: **Đọc Sơ thảo Lênin 7/1920 + bỏ phiếu Quốc tế III 12/1920** (B)
+3. Tổ chức tiền thân trực tiếp: **Hội VNCMTN (6/1925, Quảng Châu)** (B)
+4. 3 tổ chức CS 1929 thứ tự: **ĐĐCSĐ (6/1929 Bắc Kỳ) → ANCSĐ (11/1929 Nam Kỳ) → ĐĐCSLĐ (1/1930 Trung Kỳ)** (A)
+5. Hội nghị thành lập Đảng: **Cửu Long (Hương Cảng), 1-7/2/1930, NAQ chủ trì** (B)
+6. Phương hướng Cương lĩnh 2/1930: **Làm tư sản dân quyền CM và thổ địa CM để đi tới XHCN** (B)
+7. Lực lượng nòng cốt Cương lĩnh 2/1930: **Công nhân & Nông dân** (C)
+8. T.Bí thư đầu tiên ĐCSĐD: **Trần Phú** (B)
+9. Khác biệt lớn nhất Luận cương 10/1930 vs Cương lĩnh 2/1930: **Chưa đặt GPDT lên đầu, hẹp lực lượng liên minh** (B)
+10. Đỉnh cao cao trào 1930-31: **Chính quyền Xô Viết Nghệ Tĩnh (9/1930)** (C)
+11. Chuyển hướng sách lược 1936-39: **Gác "đánh đổ đế quốc", "ruộng đất cho dân cày", đòi tự do, dân chủ, cơm áo, hòa bình** (B)
+12. Hội nghị hoàn chỉnh chuyển hướng (GPDT lên đầu): **TW 8 (5/1941, Pác Bó, NAQ)** (C)
+13. Mặt trận Việt Minh thành lập: **19/5/1941** (B)
+14. Đội VNTTGPQN thành lập: **22/12/1944, 34 chiến sĩ, VNGiáp chỉ huy** (B)
+15. Chỉ thị sau Nhật đảo chính Pháp (9/3/1945): **Chỉ thị "Nhật - Pháp bắn nhau..." (12/3/1945)** (C)
+16. Thời cơ "ngàn năm có một": **Từ 15/8/1945 (Nhật đầu hàng) đến trước quân Đồng minh vào (đầu 9/1945)** (B)
+17. 4 tỉnh giành chính quyền sớm nhất (18/8/1945): **Bắc Giang, Hải Dương, Hà Tĩnh, Quảng Nam** (B)
+
+## CHƯƠNG 2 (1945-1975)
+1. Khó khăn lớn nhất sau 8/1945: **Giặc ngoại xâm & nội phản bao vây** (D)
+2. Chỉ thị cương lĩnh hành động đầu tiên BCH TW: **Chỉ thị "Kháng chiến kiến quốc" (25/11/1945)** (B)
+3. Sách lược trước 6/3/1946: **Hòa Tưởng nhượng bộ để rảnh tay đánh Pháp** (B)
+4. Mục đích Hiệp định Sơ bộ 6/3/1946: **Đuổi 20 vạn quân Tưởng, tranh thủ hòa hoãn** (C)
+5. 4 Phương châm KCNQG: **Toàn dân, Toàn diện, Trường kỳ, Tự lực cánh sinh** (B)
+6. Chiến thắng đập tan "đánh nhanh thắng nhanh" Pháp: **Việt Bắc thu-đông 1947** (A)
+7. Chiến dịch giành quyền chủ động chiến lược: **Biên giới thu-đông 1950** (B)
+8. Đại hội II (2/1951) đổi tên Đảng: **Đảng Lao động Việt Nam** (B)
+9. Thay đổi phương châm Điện Biên Phủ: **Từ "Đánh nhanh thắng nhanh" sang "Đánh chắc tiến chắc"** (C)
+10. Nghị quyết mở đường Đồng khởi: **TW 15 (1/1959)** (A)
+11. Vai trò 2 chiến lược ĐH III: **Bắc - quyết định nhất; Nam - quyết định trực tiếp** (B)
+12. Công thức Chiến tranh đặc biệt: **Quân ngụy + Cố vấn/vũ khí Mỹ + Ấp chiến lược** (B)
+13. Thắng lợi phá tan Chiến tranh đặc biệt: **Ấp Bắc (1/1963)** (C)
+14. Khác biệt Chiến tranh cục bộ vs đặc biệt: **Đưa quân viễn chinh Mỹ trực tiếp tham chiến** (B)
+15. Thắng lợi phá tan Chiến tranh cục bộ: **Tổng tiến công Mậu Thân 1968** (B)
+16. "Điện Biên Phủ trên không": **12/1972 Hà Nội - Hải Phòng, bắn rơi B-52, buộc ký Paris** (B)
+17. Trận đột phá mở màn Xuân 1975: **Buôn Ma Thuột (10/3/1975)** (C)
+18. Tên chiến dịch giải phóng Sài Gòn: **Chiến dịch Hồ Chí Minh** (B)
+
+## CHƯƠNG 3 (1975-NAY)
+1. QH khóa VI (6-7/1976) quyết định: **Đổi tên nước CHXHCN VN, thủ đô Hà Nội, TP.HCM** (B)
+2. Đại hội IV (12/1976) đổi tên Đảng: **Đảng Cộng sản Việt Nam** (C)
+3. Nguyên nhân khủng hoảng 1979-86: **Chủ quan duy ý chí, nóng vội, giữ bao cấp quá lâu** (B)
+4. Bước đột phá 1 đổi mới: **TW 6 khóa IV 8/1979 "Làm cho sản xuất bung ra"** (B)
+5. Chỉ thị 100-CT/TW (1/1981) chủ trương: **Khoán sản phẩm đến nhóm/người lao động nông nghiệp** (B)
+6. Bước đột phá 2 (xóa bỏ bao cấp): **TW 8 khóa V (6/1985)** (B)
+7. Đại hội VI phương châm: **"Nhìn thẳng sự thật, đánh giá đúng, nói rõ sự thật"** (B)
+8. 3 Chương trình lớn ĐH VI: **Lương thực - Thực phẩm, Hàng tiêu dùng, Hàng xuất khẩu** (B)
+9. 4 Nguy cơ lớn chỉ ra lần đầu: **Hội nghị giữa nhiệm kỳ khóa VII (1/1994)** (B)
+10. Đất nước thoát khủng hoảng: **Đại hội VIII (6/1996)** (B)
+11. Mô hình KT tổng quát ĐH IX: **Kinh tế thị trường định hướng XHCN** (C)
+12. Đặc trưng 1 mới Cương lĩnh 2011: **Dân giàu, nước mạnh, dân chủ, công bằng, văn minh** (B)
+13. Mục tiêu 2045 ĐH XIII: **Nước phát triển, thu nhập cao, theo định hướng XHCN** (C)
+14. Phương châm dân chủ ĐH XIII: **"Dân biết, dân bàn, dân làm, dân kiểm tra, dân giám sát, dân thụ hưởng"** (C)
+
+---
+
+# PHẦN 18: PHÂN BIỆT SỰ KIỆN LỊCH SỬ ĐẢNG / DÂN TỘC / QUÂN SỰ (CHƯƠNG NHẬP MÔN - HAY HỎI TỰ LUẬN)
+
+| Loại sự kiện | Đặc điểm nhận diện | Ví dụ điển hình |
+| :--- | :--- | :--- |
+| **Sự kiện LỊCH SỬ ĐẢNG** | Hoạt động thực tiễn gắn **trực tiếp với vai trò lãnh đạo, chỉ đạo, chủ trương, đường lối, nghị quyết của Đảng** hoặc tổ chức Đảng. | - Hội nghị BCH TW 5/1941 (Pác Bó)<br>- Chỉ thị "Nhật - Pháp bắn nhau..." (12/3/1945)<br>- Quyết định chuyển phương châm "Đánh chắc tiến chắc"<br>- Nghị quyết TW 4 khóa XII (PCTN) |
+| **Sự kiện LỊCH SỬ DÂN TỘC** | Các phong trào, biến cố chính trị, văn hóa, xã hội **rộng lớn của toàn thể nhân dân** hoặc các triều đại lịch sử. | - Cách mạng Tháng Tám 1945 (cả sự kiện dân tộc LÀ đỉnh cao thắng lợi dưới sự lãnh đạo của Đảng)<br>- Phong trào Đồng khởi<br>- Đại đoàn kết toàn dân tộc |
+| **Sự kiện LỊCH SỬ QUÂN SỰ** | Diễn biến tác chiến **chiến thuật, chiến dịch, chiến lược** của lực lượng vũ trang trên chiến trường. | - Diễn biến các đợt tiến công đồi A1 tại Điện Biên Phủ<br>- Trận Ấp Bắc (tác chiến)<br>- 12 ngày đêm "Điện Biên Phủ trên không" (tác chiến PVO) |
+
+> **Mẹo thi:** Khi hỏi "Sự kiện Lịch sử Đảng", tập trung vào **Quyết định, Chỉ thị, Nghị quyết, Hội nghị của Đảng**. Khi hỏi "Sự kiện Lịch sử Dân tộc", tập trung vào **Phong trào quần chúng, biến cố vĩ đại của dân tộc**. Sự kiện Quân sự chỉ nói về **tác chiến, bỏ phiếu quân sự**.
+
+---
+
+# PHẦN 19: TÓM TẮT NHANH "CHỐT ĐIỂM" CHO CÁC CÂU SO SÁNH HAY HỎI
+
+| Cặp so sánh | Điểm CHỐT (viết tắt vào giấy nhớ) |
+| :--- | :--- |
+| **Cương lĩnh 2/1930 vs Luận cương 10/1930** | CL 2/30: **Dân tộc lên đầu, liên minh rộng** (tiểu tư sản, trí thức, trung-tiểu địa chủ, tư sản dân tộc). LÇ 10/30: **Ruộng đất ngang hàng, chỉ công-nông**, coi các tầng lớp khác là phản động/do dự. |
+| **KCNQG Pháp vs KCNQG Mỹ** | Pháp: **Toàn quốc, 4 phương châm, chưa chia cắt**. Mỹ: **Chia 2 miền, 2 chiến lược (Bắc hậu phương, Nam tiền tuyến), 3 mũi giáp công + 3 vùng, Ba mũi "Mỹ cút → ngụy nhào"**. |
+| **Cương lĩnh 1991 vs 2011** | 1991: 6 đc, **công hữu chủ yếu**, NN pháp luật XHCN. 2011: 8 đc (thêm **Dân giàu nước mạnh... + QHSX phù hợp + ấm no tự do hạnh phúc + Nhà nước PHÁP QUYỀN XHCN**), 8 phương hướng, 8 MQH lớn. |
+| **ĐH VI vs ĐH VII** | VI (12/86): **Khởi xướng Đổi mới**, "Nhìn thẳng sự thật", NVLinh T.Bí thư. VII (6/91): **Cương lĩnh 1991**, kiên định Mác-Lênin/HCM/XHCN, Đỗ Mười T.Bí thư (trong bối cảnh XHCN Đông Âu sụp đổ). |
+| **ĐH IX vs ĐH XI** | IX (4/2001): **KT thị trường định hướng XHCN** (mô hình tổng quát), NĐMạnh T.Bí thư. XI (1/2011): **Cương lĩnh 2011** (8 đc, 8 ph, 8 MQH), NPTTrong T.Bí thư. |
+| **3 Bước đột phá 1979-86** | 1. TW 6/IV 8/79: **"Sản xuất bung ra"** (gác cấm chợ).<br>2. TW 8/V 6/85: **Xóa bao cấp, hạch toán KT, Giá-Lương-Tiền**.<br>3. BCT/V 8/86: **3 quan điểm: KT nhiều thành phần, cơ chế thị trường, 3 CT lớn**. |
+| **4 Nguy cơ (1/1994)** | 1. **Tụt hậu KT** (nguyên nhân). 2. **Chệch hướng XHCN** (mục tiêu). 3. **Tham nhũng/quan liêu** (từ trong). 4. **Diễn biến hòa bình** (từ ngoài). → **Đan xen, tác động qua lại**. |
+
+---
+
+**=== HẾT TÀI LIỆU ÔN THI HOÀN CHỈNH ===**
+*File này đã bao quát: Lý thuyết cốt lõi 4 chương + 5 bài học + 3 thắng lợi + 5 truyền thống + 15 câu tự luận full dán ý + 50+ câu trắc nghiệm hay gặp + 10 bảng so sánh/tra cứu nhanh + Phân biệt sự kiện + 3 bước đột phá chi tiết + 4 chiến lược Mỹ + 8 đc/8 ph/8 MQH + 4 nguy cơ + 3 mũi giáp công/3 vùng chiến lược.*
+*In A4 2 mặt hoặc lưu offline. Ôn kỹ 3 bảng so sánh + 5 bài học + niên biểu + 15 dán ý tự luận = ĐẬU CHẮC.*
+*Chúc bạn THI ĐẬU CAO ĐIỂM!*
