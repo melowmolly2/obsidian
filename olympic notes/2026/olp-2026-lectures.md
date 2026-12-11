@@ -5,7 +5,7 @@ folder: "2026"
 
 # OLP 2026 - Bài Giảng & Bài Tập (2 Đợt + Trước Đợt 1)
 
-> **Nguồn**: `olympic notes/2026/pdf_sources/` (87 file PDF)  
+> **Nguồn**: `olympic notes/2026/pdf_sources/` (69 file PDF gốc; đã xóa 87 bản sao `file_N.pdf`)  
 > **Năm**: 2026 (học kỳ hiện tại)  
 > **Cấu trúc**: 3 giai đoạn - Trước đợt 1, Đợt 1, Đợt 2  
 > **Môn**: Đại số & Giải tích  

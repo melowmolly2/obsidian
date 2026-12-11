@@ -7,7 +7,7 @@ folder: "tong hop bai giang"
 
 > **Thư mục**: `olympic notes/tong hop bai giang/`  
 > **Nguồn PDF**: `pdf_sources/` (19 file)  
-> **Notes Markdown**: 22 file (đã chuyển đổi)  
+> **Notes Markdown**: 19 file bài giảng + 1 `README.md` (đã chuyển đổi đầy đủ)  
 > **Mục tiêu**: Ôn thi Olympic Toán Sinh Viên / ĐHSP / HSG Quốc gia
 
 ---
@@ -51,13 +51,13 @@ tong hop bai giang/
 │
 ├── 🔢 ĐẠI SỐ & MA TRẬN (Linear Algebra)
 │   ├── bai giang dai so - DHSP HCM.md            # 9 bài giảng Đại số tuyến tính DHSP
-│   ├── bai giang dai so KTQD.md                  # KTQD OLP 2011-2012 (chi tiết)
+│   ├── bai giang dai so - KTQD.md                # KTQD OLP 2011-2012 (chi tiết)
 │   ├── bai giang ve ma tran.md                   # Ma trận Olympic (lũy thừa, hạng, gt riêng)
 │   ├── BT tong hop ma tran.md                    # 270+ bài tập ma trận tổng hợp
 │   ├── BT khong gian vector.md                   # Không gian vector, Jordan, spectral (70+ bài)
 │   ├── luy thua ma tran.md                       # 7 phương pháp Aⁿ + 12 bài OLP
 │   ├── Ung Dung Caley - Hamilton.md              # Cayley-Hamilton cấp 2 (tính Aⁿ, A⁻¹)
-│   ├── rank cua tran.md                          # Hạng ma trận (Sylvester, Frobenius)
+│   ├── rank cua ma tran.md                       # Hạng ma trận (Sylvester, Frobenius)
 │   ├── tai lieu dai so.md                        # Nilpotent, eigenvalues, bài OLP SV
 │   └── dai 2006-2011.md                          # Đề thi Đại số OLP 2006-2011
 ```
@@ -187,12 +187,12 @@ Day 5: Review weak spots, viết cheatsheet 1 trang A4 tổng hợp
 
 ## 🔄 Next Actions (Cập Nhật Liên Tục)
 
-- [ ] Thêm file `bai giang dai so - DHSP HCM.md` content (chưa parse được PDF)
-- [ ] Parse thêm `A collection of limits.pdf` nếu chưa có
+- [x] Thêm file `bai giang dai so - DHSP HCM.md` content (đã có nội dung đầy đủ)
+- [x] Parse thêm `A collection of limits.pdf` (đã có `A collection of limits.md`)
 - [ ] Tạo file `cheatsheet-master.md` gộp tất cả công thức 1 trang A4
 - [ ] Link các file bài tập OLP cụ thể (nếu có file riêng)
 - [ ] Thêm tag `#olp/differential-inequalities` cho các file liên quan
 
 ---
 
-*Last updated: 2026-11-20 | Vault: olympic notes/tong hop bai giang/ | Total: 19 PDF sources → 22 Markdown notes*
+*Last updated: 2026-12-11 | Vault: olympic notes/tong hop bai giang/ | Total: 19 PDF sources → 19 Markdown notes (+ README)*

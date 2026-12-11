@@ -23,7 +23,7 @@ related:
 # 📊 TỔNG HỢP DẠNG BÀI OLP - PHÂN LOẠI THEO PATTERN
 
 > **Mục đích**: Nhận dạng ngay kiểu bài → chọn công cụ/định lý phù hợp → giải nhanh, đúng.
-> **Nguồn**: Khóa 2026 (87 PDF), Bài giảng cũ, Kỷ yếu 2009-2023, Sách tham khảo (Đoàn Chí, Nowak, UIUC, Berkeley...)
+> **Nguồn**: Khóa 2026 (69 PDF gốc), Bài giảng cũ, Kỷ yếu 2009-2023, Sách tham khảo (Đoàn Chí, Nowak, UIUC, Berkeley...)
 
 ---
 
