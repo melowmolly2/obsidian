@@ -36,86 +36,115 @@ related:
 
 ---
 
-## 2. GỢI Ý GIẢI CHI TIẾT TỪNG BÀI
+## 2. ĐỀ BÀI ĐẦY ĐỦ & GỢI Ý GIẢI CHI TIẾT
 
-### Bài 1: Toán tử $g = f^{870}$ với $f(P) = P''$ trên $\mathbb{R}[X]_{2023}$ (OLP 2023 ĐS A.1)
+### Bài 1 (OLP 2023 ĐS A.1)
+**Đề bài**: Ký hiệu $\mathbb{R}[X]_{2023}$ là $\mathbb{R}$-không gian vectơ các đa thức một biến với bậc nhỏ hơn hoặc bằng $2023$. Cho $f$ là ánh xạ đặt tương ứng mỗi đa thức với đạo hàm cấp hai của nó:
+$$ f : \mathbb{R}[X]_{2023} \to \mathbb{R}[X]_{2023}, \qquad p(X) \mapsto p''(X). $$
+Đặt $g = \underbrace{f \circ f \circ \dots \circ f}_{870\text{ lần}}$ là ánh xạ hợp của $870$ lần ánh xạ $f$.
+- **(a)** Chứng minh rằng $g$ là một ánh xạ tuyến tính từ $\mathbb{R}[X]_{2023}$ vào chính nó.
+- **(b)** Tìm số chiều và một cơ sở của không gian ảnh $\operatorname{Im}(g)$ và của không gian hạt nhân $\ker(g)$.
+
 **Hướng dẫn**:
-1. Ta có $\dim \mathbb{R}[X]_{2023} = 2024$, và $g(P) = f^{870}(P) = P^{(1740)}(x)$ (đạo hàm cấp $1740$).
-2. Với mọi đa thức $P(x) = \sum_{k=0}^{2023} a_k x^k$:
-   $$ g(P) = \sum_{k=1740}^{2023} a_k \frac{k!}{(k - 1740)!} x^{k - 1740}. $$
-3. **Tìm $\ker(g)$**: $g(P) = 0 \iff a_k = 0$ với mọi $k \ge 1740 \iff \deg P \le 1739$ (hoặc $P = 0$).
-   - Do đó $\ker(g) = \mathbb{R}[X]_{1739}$, có cơ sở $\{1, x, x^2, \dots, x^{1739}\}$ và $\dim \ker(g) = 1740$.
-4. **Tìm $\operatorname{Im}(g)$**: Khi $k$ chạy từ $1740$ đến $2023$, bậc $k - 1740$ chạy từ $0$ đến $283$, hệ số $\frac{k!}{(k-1740)!} \ne 0$.
-   - Do đó $\operatorname{Im}(g) = \mathbb{R}[X]_{283}$, có cơ sở $\{1, x, x^2, \dots, x^{283}\}$ và $\dim \operatorname{Im}(g) = 284$.
-5. **Kiểm tra chéo Rank–Nullity**: $1740 + 284 = 2024 = \dim \mathbb{R}[X]_{2023}$ (khớp!).
+1. **(a)**: Vì đạo hàm cấp hai $f$ là ánh xạ tuyến tính và hợp thành của các ánh xạ tuyến tính là ánh xạ tuyến tính, nên $g$ là ánh xạ tuyến tính.
+2. **(b)**: Ta có $\dim \mathbb{R}[X]_{2023} = 2024$, và $g(P) = f^{870}(P) = P^{(1740)}(X)$.
+   - **Tìm $\ker(g)$**: $g(P) = 0 \iff \deg P \le 1739$ (hoặc $P = 0$). Do đó $\ker(g) = \mathbb{R}[X]_{1739}$, có cơ sở $\{1, X, X^2, \dots, X^{1739}\}$ và $\dim \ker(g) = 1740$.
+   - **Tìm $\operatorname{Im}(g)$**: Khi $k$ chạy từ $1740$ đến $2023$, bậc của $g(X^k)$ chạy từ $0$ đến $283$, nên $\operatorname{Im}(g) = \mathbb{R}[X]_{283}$, có cơ sở $\{1, X, X^2, \dots, X^{283}\}$ và $\dim \operatorname{Im}(g) = 284$.
 
 ---
 
-### Bài 2: Mô hình Leontief — $(I - A)x = d$ có nghiệm duy nhất (OLP 2023 ĐS A.2 = B.3)
-**Đề bài phần tổng quát**: Cho $A = (a_{ij})_{n \times n}$ có $a_{ij} \ge 0$ và tổng mỗi cột $< 1$ ($\sum_{i=1}^n a_{ij} < 1 \ \forall j$). Chứng minh với mọi vectơ cột $d \in \mathbb{R}^n$, phương trình $x = Ax + d$ có nghiệm duy nhất.
+### Bài 2 (OLP 2023 ĐS A.2 = B.3 / DS 2026)
+**Đề bài**:
+- **(a)** Một thành phố có hai nhà máy: nhà máy điện (E) và nhà máy nước (W). Để sản xuất lượng điện tương đương $1$ đồng, nhà máy (E) cần $0{,}3$ đồng điện và $0{,}1$ đồng nước; để sản xuất lượng nước tương đương $1$ đồng, nhà máy (W) cần $0{,}2$ đồng điện và $0{,}4$ đồng nước. Chính quyền yêu cầu cung cấp cho người dân $12$ tỷ đồng điện và $8$ tỷ đồng nước. Tính tổng sản lượng mỗi nhà máy cần sản xuất.
+- **(b)** Cho $A = (a_{ij})_{n \times n}$ là ma trận thỏa mãn $a_{ij} \ge 0$ và tổng các phần tử trên mỗi cột của $A$ đều nhỏ hơn $1$ ($\sum_{i=1}^n a_{ij} < 1 \ \forall j$). Với $d \in \mathbb{R}^n$ là vectơ cột tùy ý, chứng minh rằng hệ phương trình $x = Ax + d$ có nghiệm duy nhất.
 
 **Hướng dẫn**:
-1. Viết lại hệ: $(I - A)x = d$. Hệ có nghiệm duy nhất với mọi $d$ $\iff \det(I - A) \ne 0 \iff (I - A)^T y = 0$ chỉ có nghiệm tầm thường $y = 0$.
-2. Giả sử tồn tại $y = (y_1, \dots, y_n)^T \ne 0$ sao cho $(I - A)^T y = 0$, tức với mọi $j = 1, \dots, n$:
-   $$ (1 - a_{jj}) y_j = \sum_{i \ne j} a_{ij} y_i. $$
-3. Chọn chỉ số $k$ sao cho $|y_k| = \max_{1 \le i \le n} |y_i| > 0$. Tại $j = k$, lấy trị tuyệt đối hai vế:
-   $$ (1 - a_{kk}) |y_k| \le \sum_{i \ne k} a_{ik} |y_i| \le |y_k| \sum_{i \ne k} a_{ik}. $$
-4. Chia hai vế cho $|y_k| > 0$:
-   $$ 1 - a_{kk} \le \sum_{i \ne k} a_{ik} \iff \sum_{i=1}^n a_{ik} \ge 1, $$
-   mâu thuẫn trực tiếp với giả thiết tổng cột thứ $k$ nhỏ hơn $1$!
-5. Vậy $\det(I - A) \ne 0 \implies$ hệ $x = Ax + d$ có **nghiệm duy nhất** $x = (I - A)^{-1} d$.
+1. **(a)**: Giải hệ $(I_2 - A)x = d$ với $A = \begin{pmatrix}0{,}3 & 0{,}2 \\ 0{,}1 & 0{,}4\end{pmatrix}$ và $d = \begin{pmatrix}12 \\ 8\end{pmatrix} \iff \begin{cases}0{,}7 x_1 - 0{,}2 x_2 = 12 \\ -0{,}1 x_1 + 0{,}6 x_2 = 8\end{cases} \implies x_1 = 22$ tỷ đồng, $x_2 = 17$ tỷ đồng.
+2. **(b)**: Hệ $(I_n - A)x = d$ có nghiệm duy nhất với mọi $d \iff \det(I_n - A) \ne 0 \iff (I_n - A)^T y = 0$ chỉ có nghiệm tầm thường $y = 0$.
+   - Giả sử tồn tại $y = (y_1, \dots, y_n)^T \ne 0$ sao cho $(I_n - A)^T y = 0$. Chọn chỉ số $k$ sao cho $|y_k| = \max_{1 \le i \le n} |y_i| > 0$. Tại hàng $k$:
+     $$ (1 - a_{kk}) |y_k| = \left|\sum_{i \ne k} a_{ik} y_i\right| \le |y_k| \sum_{i \ne k} a_{ik} \implies 1 - a_{kk} \le \sum_{i \ne k} a_{ik} \iff \sum_{i=1}^n a_{ik} \ge 1, $$
+     mâu thuẫn trực tiếp với giả thiết tổng cột thứ $k$ nhỏ hơn $1$.
 
 ---
 
-### Bài 3: Ánh xạ tuyến tính tham số $f: \mathbb{R}^4 \to \mathbb{R}^3$ (OLP 2023 ĐS B.2)
-**Đề bài**: $f(x_1, x_2, x_3, x_4) = (x_1 + \lambda x_2 - x_3 + 2x_4,\ 2x_1 - x_2 + \lambda x_3 + 5x_4,\ x_1 + 10x_2 - 6x_3 + x_4)$. Tìm cơ sở và số chiều $\ker(f)$ với $\lambda = 3$.
+### Bài 3 (OLP 2023 ĐS B.2)
+**Đề bài**: Giả sử $f : \mathbb{R}^4 \to \mathbb{R}^3$ là ánh xạ tuyến tính cho bởi:
+$$ f(x_1, x_2, x_3, x_4) = (x_1 + \lambda x_2 - x_3 + 2x_4,\ 2x_1 - x_2 + \lambda x_3 + 5x_4,\ x_1 + 10x_2 - 6x_3 + x_4), $$
+trong đó $\lambda \in \mathbb{R}$ là tham số.
+- **(a)** Với $\lambda = 3$, hãy tìm một cơ sở và số chiều của không gian hạt nhân $\ker(f)$ và của không gian ảnh $\operatorname{Im}(f)$.
+- **(b)** Tìm số chiều của không gian ảnh $\operatorname{Im}(f)$ như một hàm số của $\lambda$.
 
 **Hướng dẫn**:
-1. Với $\lambda = 3$, ma trận của $f$ trong cơ sở chính tắc là:
-   $$ A = \begin{pmatrix} 1 & 3 & -1 & 2 \\ 2 & -1 & 3 & 5 \\ 1 & 10 & -6 & 1 \end{pmatrix}. $$
-2. Khử Gauss trên hàng ($h_2 \leftarrow h_2 - 2h_1$, $h_3 \leftarrow h_3 - h_1$):
-   $$ \to \begin{pmatrix} 1 & 3 & -1 & 2 \\ 0 & -7 & 5 & 1 \\ 0 & 7 & -5 & -1 \end{pmatrix} \xrightarrow{h_3 \leftarrow h_3 + h_2} \begin{pmatrix} 1 & 3 & -1 & 2 \\ 0 & -7 & 5 & 1 \\ 0 & 0 & 0 & 0 \end{pmatrix}. $$
-3. Ta có $\operatorname{rank}(A) = 2 \implies \dim \operatorname{Im}(f) = 2$ và $\dim \ker(f) = 4 - 2 = 2$.
-4. **Giải $\ker(f)$**: Đặt $x_3 = 7s, x_4 = 7t$ (chọn bội của $7$ cho đẹp mẫu):
-   - Từ hàng 2: $-7x_2 + 35s + 7t = 0 \implies x_2 = 5s + t$.
-   - Từ hàng 1: $x_1 = -3(5s + t) + 7s - 14t = -8s - 17t$.
-   - Cơ sở của $\ker(f)$ là $\{(-8, 5, 7, 0),\ (-17, 1, 0, 7)\}$.
-   - **Kiểm tra nhanh** với $v_1 = (-8, 5, 7, 0)$: $y_1 = -8 + 15 - 7 = 0$, $y_2 = -16 - 5 + 21 = 0$, $y_3 = -8 + 50 - 42 = 0$ (chính xác!).
+1. **(a)** Với $\lambda = 3$, ma trận của $f$ trong cơ sở chính tắc là:
+   $$ A(3) = \begin{pmatrix} 1 & 3 & -1 & 2 \\ 2 & -1 & 3 & 5 \\ 1 & 10 & -6 & 1 \end{pmatrix} \xrightarrow{\text{Gauss hàng}} \begin{pmatrix} 1 & 3 & -1 & 2 \\ 0 & -7 & 5 & 1 \\ 0 & 0 & 0 & 0 \end{pmatrix}. $$
+   - $\dim \operatorname{Im}(f) = \operatorname{rank} A(3) = 2$, cơ sở của $\operatorname{Im}(f)$ là hai cột trụ đầu tiên của $A(3)$: $\{(1, 2, 1),\ (3, -1, 10)\}$.
+   - $\dim \ker(f) = 4 - 2 = 2$, cơ sở của $\ker(f)$ là $\{(-8, 5, 7, 0),\ (-17, 1, 0, 7)\}$.
+2. **(b)** Biện luận theo $\lambda$: đưa $A(\lambda)$ về bậc thang cho pivot hàng 3 cột 3 là $\frac{(\lambda + 5)(\lambda - 3)}{21}$ và cột 4 là $\frac{\lambda - 3}{7}$, nên $\dim \operatorname{Im}(f) = 2$ nếu $\lambda = 3$, và $\dim \operatorname{Im}(f) = 3$ nếu $\lambda \ne 3$.
 
 ---
 
-### Bài 4: $n_1 + \dots + n_r < \frac{r(r - 1)}{2} \implies P_1, \dots, P_r$ PTTT (DS 2026 Trên lớp 3p1)
+### Bài 4 (DS 2026 Trên lớp 3p1 — Bài 2)
+**Đề bài**: Xét không gian vectơ $V$ gồm tất cả các đa thức một biến $x$. Cho $P_1(x), \dots, P_r(x)$ lần lượt là các đa thức bậc $n_1, \dots, n_r$. Chứng minh rằng nếu:
+$$ n_1 + n_2 + \dots + n_r < \frac{r(r - 1)}{2} $$
+thì các đa thức $P_1(x), \dots, P_r(x)$ phụ thuộc tuyến tính trong $V$.
+
 **Hướng dẫn**:
 1. Không mất tổng quát, sắp xếp lại các đa thức sao cho $0 \le n_1 \le n_2 \le \dots \le n_r$.
-2. Nếu với mọi $k \in \{1, 2, \dots, r\}$ đều có $n_k \ge k - 1$, thì cộng theo $k$:
-   $$ n_1 + n_2 + \dots + n_r \ge 0 + 1 + 2 + \dots + (r - 1) = \frac{r(r - 1)}{2}, $$
-   mâu thuẫn với giả thiết!
-3. Do đó, phải tồn tại một chỉ số $k \in \{1, \dots, r\}$ sao cho $n_k \le k - 2$.
-4. Khi đó cả $k$ đa thức $P_1, P_2, \dots, P_k$ đều có bậc $\le n_k \le k - 2$, tức đều nằm trong không gian con $\mathbb{R}[x]_{k - 2}$ có số chiều:
-   $$ \dim \mathbb{R}[x]_{k - 2} = k - 1 < k! $$
-5. Vì có $k$ vectơ nằm trong không gian chiều $k - 1$, tập $\{P_1, \dots, P_k\}$ phụ thuộc tuyến tính $\implies$ tập lớn hơn $\{P_1, \dots, P_r\}$ cũng phụ thuộc tuyến tính!
+2. Nếu với mọi $k \in \{1, 2, \dots, r\}$ đều có $n_k \ge k - 1$, thì $n_1 + \dots + n_r \ge 0 + 1 + \dots + (r - 1) = \frac{r(r - 1)}{2}$, mâu thuẫn.
+3. Do đó tồn tại $k \in \{1, \dots, r\}$ sao cho $n_k \le k - 2$. Khi đó cả $k$ đa thức $P_1, \dots, P_k$ đều thuộc không gian con $\mathbb{R}[x]_{k - 2}$ có số chiều $k - 1 < k$, nên $\{P_1, \dots, P_k\}$ phụ thuộc tuyến tính $\implies \{P_1, \dots, P_r\}$ phụ thuộc tuyến tính.
 
 ---
 
-### Bài 5: Bỏ 1 đa thức trong hệ ĐLTT $\{B_0, \dots, B_6\}$ sao cho các đạo hàm ĐLTT (OLP 2019 ĐS A.3)
-**Hướng dẫn (Kỹ thuật tổng quát cho mọi ánh xạ có $\dim \ker = 1$)**:
-1. Xét ánh xạ tuyến tính đạo hàm $D: V \to V$, $D(P) = P'$. Hạt nhân $\ker(D) = \operatorname{span}\{1\}$ có $\dim \ker(D) = 1$.
-2. Đặt $W = \operatorname{span}\{B_0, B_1, \dots, B_6\}$. Vì hệ $\{B_0, \dots, B_6\}$ độc lập tuyến tính nên $\dim W = 7$.
-3. Xét hạn chế $D|_W : W \to V$. Ta có $\ker(D|_W) = W \cap \ker(D)$, nên $\dim \ker(D|_W) \le 1$.
-4. Theo định lý Rank–Nullity:
-   $$ \dim D(W) = \dim W - \dim \ker(D|_W) \ge 7 - 1 = 6. $$
-5. Mà $D(W) = \operatorname{span}\{B_0', B_1', \dots, B_6'\}$ được sinh bởi $7$ vectơ nhưng có số chiều $\ge 6$:
-   - Trong mọi tập sinh $7$ vectơ của không gian chiều $\ge 6$, luôn trích ra được một hệ con gồm $6$ vectơ độc lập tuyến tính (tức bỏ đi đúng $1$ vectơ $B_i'$)!
+### Bài 5 (OLP 2019 ĐS A.3)
+**Đề bài**: Trong không gian vectơ $V$ gồm các đa thức hệ số thực có bậc nhỏ hơn $7$, cho các đa thức $B_i = x^i (1 - x)^{6 - i}$ ($i = 0, 1, \dots, 6$). Chứng minh rằng:
+- **(a)** Các đa thức $B_0, B_1, \dots, B_6$ độc lập tuyến tính trong $V$.
+- **(b)** Có thể bỏ đi một đa thức $B_i$ nào đó sao cho các đạo hàm $B_0', \dots, B_{i-1}', B_{i+1}', \dots, B_6'$ độc lập tuyến tính.
 
----
-
-### Bài 8: $\dim \ker(f^2) \le 2 \dim \ker(f)$ (`BT khong gian vector.pdf`)
 **Hướng dẫn**:
-1. Áp dụng công thức hợp cho $f \circ f$:
-   $$ \dim \ker(f^2) = \dim \ker(f) + \dim\big(\operatorname{Im}(f) \cap \ker(f)\big). $$
-2. Vì $\operatorname{Im}(f) \cap \ker(f) \subseteq \ker(f)$, suy ra $\dim\big(\operatorname{Im}(f) \cap \ker(f)\big) \le \dim \ker(f)$.
-3. Thay vào thu ngay $\dim \ker(f^2) \le \dim \ker(f) + \dim \ker(f) = 2 \dim \ker(f)$.
-*(Mở rộng: bằng quy nạp, $\dim \ker(f^k) \le k \dim \ker(f)$ với mọi $k \ge 1$!)*
+1. **(a)**: Giả sử $\sum_{i=0}^6 c_i x^i(1 - x)^{6-i} = 0$. Với $x \ne 1$, chia hai vế cho $(1 - x)^6$ và đặt $t = \frac{x}{1 - x}$ thu được $\sum_{i=0}^6 c_i t^i = 0$ với mọi $t \ne -1 \implies c_0 = \dots = c_6 = 0$.
+2. **(b)**: Xét toán tử đạo hàm $D: V \to V$ có $\dim \ker(D) = 1$. Vì $\dim V = 7$, theo định lý Rank–Nullity:
+   $$ \dim \operatorname{Im}(D) = \dim V - \dim \ker(D) = 7 - 1 = 6. $$
+   Vì $\operatorname{Im}(D) = \operatorname{span}\{B_0', B_1', \dots, B_6'\}$ có số chiều $6$, trong $7$ vectơ sinh này luôn chọn ra được một cơ sở gồm $6$ vectơ độc lập tuyến tính (tức bỏ đi đúng $1$ đa thức $B_i'$).
+
+---
+
+### Bài 6 (OLP 2019 ĐS A.1)
+**Đề bài**: Cho các số thực $a, b$ thỏa mãn $a + b > 2$ và ma trận:
+$$ A = \begin{pmatrix} 1 & a & 1 & b \\ a & 1 & b & 1 \\ 1 & b & 1 & a \\ b & 1 & a & 1 \end{pmatrix}. $$
+Biện luận theo $a, b$ hạng của ma trận $A$.
+
+**Hướng dẫn**:
+1. Đổi chỗ hàng 2 và hàng 3, cột 2 và cột 3 để đưa $A$ về dạng ma trận khối đối xứng $\begin{pmatrix} B & C \\ C & B \end{pmatrix}$ với $B = \begin{pmatrix}1 & 1 \\ 1 & 1\end{pmatrix}$ và $C = \begin{pmatrix}a & b \\ b & a\end{pmatrix}$.
+2. Cộng hàng khối 2 vào hàng khối 1, rồi trừ cột khối 1 khỏi cột khối 2 thu được ma trận khối chéo $\operatorname{diag}(B + C,\ B - C)$, nên:
+   $$ \operatorname{rank}(A) = \operatorname{rank}\begin{pmatrix}1 + a & 1 + b \\ 1 + b & 1 + a\end{pmatrix} + \operatorname{rank}\begin{pmatrix}1 - a & 1 - b \\ 1 - b & 1 - a\end{pmatrix}. $$
+3. Vì $a + b > 2$ nên $(1 + a)^2 - (1 + b)^2 = (a - b)(a + b + 2) = 0 \iff a = b$, và $(1 - a)^2 - (1 - b)^2 = (b - a)(2 - a - b) = 0 \iff a = b$:
+   - Nếu $a \ne b$: cả hai khối đều khả nghịch $\implies \operatorname{rank}(A) = 2 + 2 = 4$.
+   - Nếu $a = b > 1$: mỗi khối đều có hai hàng tỉ lệ và khác $0 \implies \operatorname{rank}(A) = 1 + 1 = 2$.
+
+---
+
+### Bài 7 (OLP 2023 ĐS B.1)
+**Đề bài**:
+- **(a)** Cho $x$ là một số thực. Tính định thức của ma trận sau theo $x$:
+  $$ A = \begin{pmatrix} x & 2022 & 2023 \\ 2022 & 2023 & x \\ 2023 & x & 2022 \end{pmatrix}. $$
+- **(b)** Tìm các số thực $x$ sao cho hạng của ma trận $A$ nhỏ hơn $3$. Tính hạng của ma trận $A$ với $x$ vừa tìm được.
+
+**Hướng dẫn**:
+1. **(a)**: Đặt $a = 2022$, cộng hàng 2 và hàng 3 vào hàng 1:
+   $$ \det A = -(x + 2a + 1)\big(x^2 - (2a + 1)x + a^2 + a + 1\big) = -(x + 4045)(x^2 - 4045x + 4090507). $$
+2. **(b)**: Tam thức bậc hai có $\Delta = (2a + 1)^2 - 4(a^2 + a + 1) = -3 < 0$, nên $\det A = 0 \iff x = -4045$. Khi đó $\operatorname{rank}(A) = 2$.
+
+---
+
+### Bài 8 (`BT khong gian vector.pdf`)
+**Đề bài**: Cho ánh xạ tuyến tính $f : V \to W$ giữa các không gian vectơ hữu hạn chiều và không gian con $Z \subseteq W$. Chứng minh rằng:
+- **(a)** $\dim\big(f^{-1}(Z)\big) = \dim \ker(f) + \dim\big(\operatorname{Im}(f) \cap Z\big)$.
+- **(b)** Nếu $W = V$, thì $\dim \ker(f^2) \le 2 \dim \ker(f)$.
+
+**Hướng dẫn**:
+1. **(a)**: Xét ánh xạ tuyến tính hạn chế $\varphi : f^{-1}(Z) \to \operatorname{Im}(f) \cap Z$, $\varphi(v) = f(v)$. Dễ thấy $\varphi$ là toàn ánh và $\ker(\varphi) = \ker(f) \subseteq f^{-1}(Z)$. Áp dụng định lý Rank–Nullity cho $\varphi$ thu ngay đẳng thức.
+2. **(b)**: Thay $Z = \ker(f)$ vào ý (a) (lưu ý $f^{-1}(\ker(f)) = \ker(f^2)$):
+   $$ \dim \ker(f^2) = \dim \ker(f) + \dim\big(\operatorname{Im}(f) \cap \ker(f)\big) \le \dim \ker(f) + \dim \ker(f) = 2 \dim \ker(f). $$
 
 ---
 

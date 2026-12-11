@@ -38,9 +38,13 @@ related:
 
 ---
 
-## 2. GỢI Ý GIẢI CHI TIẾT TỪNG BÀI
+## 2. ĐỀ BÀI ĐẦY ĐỦ & GỢI Ý GIẢI CHI TIẾT
 
-### Bài 1: $f(x) = \arctan x \implies (1+x^2)f^{(n)}(x) + 2(n-1)x f^{(n-1)}(x) + (n-1)(n-2)f^{(n-2)}(x) = 0$ (GT 2026 Tuần 3)
+### Bài 1 (GT 2026 Tuần 3 — Bài 2)
+**Đề bài**: Chứng minh rằng hàm số $f(x) = \arctan x$ thỏa mãn phương trình:
+$$ (1 + x^2) f^{(n)}(x) + 2(n - 1)x f^{(n-1)}(x) + (n - 1)(n - 2) f^{(n-2)}(x) = 0 $$
+với mọi $x \in \mathbb{R}$ và mọi số tự nhiên $n \ge 2$.
+
 **Hướng dẫn**:
 1. Với mọi $x \in \mathbb{R}$, ta có $f'(x) = \frac{1}{1 + x^2}$, suy ra đẳng thức bậc 1:
    $$ (1 + x^2) f'(x) = 1. $$
@@ -54,7 +58,11 @@ related:
 
 ---
 
-### Bài 2: $(g \circ f)'(0) = 0$ với $f(x) = x^{2025}\sin(1/x)$ (GT 2026 Tuần 3)
+### Bài 2 (GT 2026 Tuần 3 — Bài 1)
+**Đề bài**: Cho hàm số
+$$ f(x) = \begin{cases} x^{2025} \sin(1/x) & \text{nếu } x \ne 0, \\ 0 & \text{nếu } x = 0 \end{cases} $$
+và hàm $g(x)$ khả vi tại $x = 0$. Chứng minh rằng $g(f(x))$ có đạo hàm bằng $0$ tại $x = 0$.
+
 **Hướng dẫn**:
 1. Chú ý $g$ chỉ được cho khả vi **tại điểm $x = 0$**, nên không dùng quy tắc đạo hàm hàm hợp tại điểm $x \ne 0$, mà tính trực tiếp theo định nghĩa đạo hàm tại $0$:
    $$ (g \circ f)'(0) = \lim_{x \to 0} \frac{g(f(x)) - g(f(0))}{x} = \lim_{x \to 0} \frac{g(f(x)) - g(0)}{x}. $$
@@ -66,7 +74,9 @@ related:
 
 ---
 
-### Bài 3: Tính $P_n(1) = 1$ và $P_n(-1) = (-1)^n$ cho đa thức Legendre (GT 2026 Tuần 5)
+### Bài 3 (GT 2026 Tuần 5 — Bài 3)
+**Đề bài**: Xét đa thức Legendre $P_n(x) = \frac{1}{2^n n!} \frac{d^n}{dx^n}\left[(x^2 - 1)^n\right]$ ($n \in \mathbb{N}^*$). Chứng minh rằng $P_n(1) = 1$ và $P_n(-1) = (-1)^n$.
+
 **Hướng dẫn**:
 1. Viết $(x^2 - 1)^n = (x - 1)^n (x + 1)^n$. Áp dụng công thức Leibniz cho đạo hàm cấp $n$:
    $$ \big[(x^2 - 1)^n\big]^{(n)} = \sum_{k=0}^n \binom{n}{k} \big[(x - 1)^n\big]^{(k)} \big[(x + 1)^n\big]^{(n-k)}. $$
@@ -78,7 +88,13 @@ related:
 
 ---
 
-### Bài 4: $f \in C^\infty(\mathbb{R})$, $|f^{(n)}(x)| \le M$, $f(1/n) = 0 \implies f \equiv 0$ (GT 2026 Tuần 6)
+### Bài 4 (GT 2026 Tuần 6 — Bài 1)
+**Đề bài**: Cho hàm số $f(x)$ khả vi vô hạn trên $\mathbb{R}$ và thỏa mãn đồng thời các điều kiện sau:
+- **(a)** Tồn tại hằng số $M > 0$ sao cho $|f^{(n)}(x)| \le M$ với mọi $x \in \mathbb{R}$ và mọi $n \in \mathbb{N}$.
+- **(b)** $f\left(\frac{1}{n}\right) = 0$ với mọi $n \in \mathbb{N}^*$.
+
+Chứng minh rằng $f(x) = 0$ với mọi $x \in \mathbb{R}$.
+
 **Hướng dẫn**:
 1. Vì $f$ liên tục và $f(1/n) = 0 \implies f(0) = \lim_{n \to \infty} f(1/n) = 0$.
 2. Bằng quy nạp theo $k = 1, 2, \dots$, chứng minh $f^{(k)}(0) = 0$:
@@ -90,18 +106,25 @@ related:
 
 ---
 
-### Bài 5: Dãy nghiệm $f^{(n)}(x_n) = 0$ (OLP 2016 GT Bảng A — Bài 3.4)
+### Bài 5 (OLP 2016 GT Bảng A — Bài 3.4)
+**Đề bài**: Cho $f : \mathbb{R} \to \mathbb{R}$ là một hàm số khả vi vô hạn lần và thỏa mãn đồng thời hai điều kiện:
+$$ f(0) f'(0) \ge 0, \qquad \lim_{x \to +\infty} f(x) = 0. $$
+- **(1)** Chứng minh rằng tồn tại một dãy số $(x_n)_{n=1}^\infty$ tăng ngặt và không âm sao cho $f^{(n)}(x_n) = 0$ với mọi số nguyên dương $n$ (trong đó $f^{(n)}$ ký hiệu đạo hàm cấp $n$ của $f$).
+- **(2)** Tồn tại hay không một hàm số $f$ thỏa mãn mọi yêu cầu của đề bài và không đồng nhất bằng $0$?
+
 **Hướng dẫn**:
 1. **(Ý 1)**: Đặt $g(x) = (f(x))^2$. Ta có $g(0) \ge 0$, $g'(0) = 2 f(0) f'(0) \ge 0$, và $\lim_{x \to +\infty} g(x) = 0$.
    - Nếu $f \equiv 0$ trên $[0, +\infty)$ thì chọn $x_n = n$ xong ngay.
-   - Nếu $f \not\equiv 0$ trên $[0, +\infty)$: vì $g(x) \ge 0$ và $\lim_{x \to +\infty} g(x) = 0$, $g$ phải đạt giá trị lớn nhất dương tại một điểm $c > 0$ (nếu $c = 0$ và $g'(0) > 0$ thì $g(x) > g(0)$ với $x > 0$ nhỏ, vô lý; nếu $g'(0) = 0$ thì chọn $x_1 = 0$ trực tiếp!).
+   - Nếu $f \not\equiv 0$ trên $[0, +\infty)$: vì $g(x) \ge 0$ và $\lim_{x \to +\infty} g(x) = 0$, $g$ phải đạt giá trị lớn nhất dương tại một điểm $c > 0$ (nếu $c = 0$ và $g'(0) > 0$ thì $g(x) > g(0)$ với $x > 0$ nhỏ, vô lý; nếu $g'(0) = 0$ thì chọn $x_1 = 0$ trực tiếp).
    - Khi $c > 0$ là cực đại địa phương của $g$, $2 f(c) f'(c) = g'(c) = 0$ với $f(c) \ne 0 \implies f'(c) = 0$. Chọn $x_1 = c > 0$.
-   - Tiếp tục quy nạp trên $[x_k, +\infty)$: vì $f^{(k)}(x_k) = 0$ và $\lim_{x \to +\infty} f^{(k)}(x) = 0$ (theo bất đẳng thức Landau hoặc Rolle mở rộng: nếu $f^{(k)}$ không tiến về $0$ thì $f^{(k-1)}$ không bị chặn trên, lặp lại dẫn tới mâu thuẫn với $\lim_{x \to +\infty} f(x) = 0$!), theo **Định lý Rolle mở rộng** trên $(x_k, +\infty)$, tồn tại $x_{k+1} > x_k$ sao cho $f^{(k+1)}(x_{k+1}) = 0$!
+   - Tiếp tục quy nạp trên $[x_k, +\infty)$: vì $f^{(k)}(x_k) = 0$ và $\lim_{x \to +\infty} f^{(k)}(x) = 0$ (nếu $f^{(k)}$ không tiến về $0$ thì $f^{(k-1)}$ không bị chặn trên, lặp lại dẫn tới mâu thuẫn với $\lim_{x \to +\infty} f(x) = 0$), theo **Định lý Rolle mở rộng** trên $(x_k, +\infty)$, tồn tại $x_{k+1} > x_k$ sao cho $f^{(k+1)}(x_{k+1}) = 0$.
 2. **(Ý 2)**: Tồn tại! Chọn ngay $f(x) = e^{-x^2}$: ta có $f(0) = 1$, $f'(0) = 0 \implies f(0)f'(0) = 0 \ge 0$, và $\lim_{x \to +\infty} e^{-x^2} = 0$.
 
 ---
 
-### Bài 6: Hệ số $a_{27}$ của $P(x) = (1 + x + \dots + x^9)^6$ bằng Leibniz (OLP 2018 Đề xuất 3.2)
+### Bài 6 (OLP 2018 GT — Đề xuất 3.2)
+**Đề bài**: Khai triển đa thức $P(x) = (1 + x + x^2 + \dots + x^9)^6 = \sum_{k=0}^{54} a_k x^k$. Tìm hệ số $a_{27}$ bằng cách áp dụng công thức Leibniz cho đạo hàm cấp cao $P^{(27)}(0)$.
+
 **Hướng dẫn**:
 1. Ta có $27!\, a_{27} = P^{(27)}(0)$ và viết $P(x) = u(x) v(x)$ với:
    $$ u(x) = (1 - x^{10})^6 = 1 - 6x^{10} + 15x^{20} - 20x^{30} + \dots, \qquad v(x) = (1 - x)^{-6}. $$
@@ -116,26 +139,55 @@ related:
 
 ---
 
-### Bài 7: Đạo hàm cấp $n$ của $I(x) = \int_0^x e^{-at}[t + \cos(bt)]\,dt$ (OLP 2017 Đề xuất 5.22)
+### Bài 7 (OLP 2017 GT — Đề xuất 5.22)
+**Đề bài**: Cho tích phân $I(x) = \int_0^x e^{-at}[t + \cos(bt)]\,dt$ với $x > 0$ và $a > 0$.
+- **(a)** Tìm giới hạn $\lim_{x \to +\infty} I(x)$.
+- **(b)** Hãy tính đạo hàm cấp $n$ ($n$ nguyên dương) của $I(x)$.
+
 **Hướng dẫn**:
-1. Theo định lý cơ bản của giải tích: $I'(x) = x e^{-ax} + e^{-ax}\cos(bx)$.
-2. Với $n \ge 1$, lấy đạo hàm cấp $n - 1$ hai vế bằng công thức Leibniz:
-   - Phần 1: $\big(x e^{-ax}\big)^{(n-1)} = x (-a)^{n-1} e^{-ax} + (n - 1)(-a)^{n-2} e^{-ax}$.
-   - Phần 2: đặt $r = \sqrt{a^2 + b^2}$ và $\varphi \in (0, \pi)$ sao cho $\cos\varphi = \frac{-a}{r}$, $\sin\varphi = \frac{b}{r}$, khi đó:
-     $$ \big(e^{-ax}\cos(bx)\big)^{(n-1)} = \operatorname{Re}\Big[\big(e^{(-a + ib)x}\big)^{(n-1)}\Big] = r^{n-1} e^{-ax} \cos\big(bx + (n - 1)\varphi\big). $$
-3. Cộng hai phần thu ngay công thức đóng của $I^{(n)}(x)$.
+1. **(a)**: Tích phân từng phần cho $\int_0^x t e^{-at}\,dt$ và $\int_0^x e^{-at}\cos(bt)\,dt$, rồi cho $x \to +\infty$ (với $a > 0$) thu được:
+   $$ \lim_{x \to +\infty} I(x) = \frac{1}{a^2} + \frac{a}{a^2 + b^2}. $$
+2. **(b)**: Theo định lý cơ bản của giải tích: $I'(x) = x e^{-ax} + e^{-ax}\cos(bx)$.
+   - Với $n \ge 1$, lấy đạo hàm cấp $n - 1$ hai vế bằng công thức Leibniz:
+     - Phần 1: $\big(x e^{-ax}\big)^{(n-1)} = x (-a)^{n-1} e^{-ax} + (n - 1)(-a)^{n-2} e^{-ax}$.
+     - Phần 2: đặt $r = \sqrt{a^2 + b^2}$ và $\varphi \in (0, \pi)$ sao cho $\cos\varphi = \frac{-a}{r}$, $\sin\varphi = \frac{b}{r}$, khi đó:
+       $$ \big(e^{-ax}\cos(bx)\big)^{(n-1)} = \operatorname{Re}\Big[\big(e^{(-a + ib)x}\big)^{(n-1)}\Big] = r^{n-1} e^{-ax} \cos\big(bx + (n - 1)\varphi\big). $$
+   - Cộng hai phần thu ngay công thức đóng của $I^{(n)}(x)$.
 
 ---
 
-### Bài 9: Đạo hàm cấp $n$ tại $0$ của $y = \arcsin x$ và $y = e^{a\arcsin x}$
+### Bài 8 (OLP 2018 GT Bảng B — Bài 2)
+**Đề bài**: Cho hàm số
+$$ f(x) = \begin{cases} x^2 \sin\frac{1}{x} & \text{nếu } x \ne 0, \\ 0 & \text{nếu } x = 0. \end{cases} $$
+- **(1)** Tính $f'(x)$ nếu $x \ne 0$.
+- **(2)** Tính $f'(0)$.
+- **(3)** Hàm $f$ có đạo hàm cấp hai tại điểm $x = 0$ hay không?
+
 **Hướng dẫn**:
-1. Với $y = e^{a\arcsin x}$: đạo hàm cấp 1 cho $\sqrt{1 - x^2}\, y' = a y \implies (1 - x^2)(y')^2 = a^2 y^2$.
+1. **(1)**: Với $x \ne 0$, áp dụng quy tắc đạo hàm tích và hàm hợp:
+   $$ f'(x) = 2x \sin\frac{1}{x} - \cos\frac{1}{x}. $$
+2. **(2)**: Dùng định nghĩa đạo hàm tại $x = 0$:
+   $$ f'(0) = \lim_{x \to 0} \frac{f(x) - f(0)}{x} = \lim_{x \to 0} x \sin\frac{1}{x} = 0 \quad \left(\text{do } \left|x\sin\frac{1}{x}\right| \le |x| \to 0\right). $$
+3. **(3)**: Xét giới hạn thương sai phân của $f'$ tại $0$:
+   $$ \frac{f'(x) - f'(0)}{x} = 2\sin\frac{1}{x} - \frac{1}{x}\cos\frac{1}{x}. $$
+   Khi $x_k = \frac{1}{2k\pi} \to 0$, biểu thức trên bằng $-2k\pi \to -\infty$. Do đó giới hạn hữu hạn không tồn tại — **không tồn tại** $f''(0)$.
+
+---
+
+### Bài 9 (Lý thuyết đạo hàm — Đạo hàm cấp $n$ tại $0$ của $\arcsin x$ và $e^{a\arcsin x}$)
+**Đề bài**: Tính đạo hàm cấp $n$ tại $x = 0$ của các hàm số:
+- **(a)** $y = \arcsin x$ ($|x| < 1$).
+- **(b)** $y = e^{a\arcsin x}$ ($|x| < 1$, $a \in \mathbb{R}$).
+
+**Hướng dẫn**:
+1. **(b)** Với $y = e^{a\arcsin x}$: đạo hàm cấp 1 cho $\sqrt{1 - x^2}\, y' = a y \implies (1 - x^2)(y')^2 = a^2 y^2$.
 2. Lấy đạo hàm cấp 1 tiếp và rút gọn $2y'$: $(1 - x^2) y'' - x y' - a^2 y = 0$.
-3. Lấy đạo hàm cấp $n$ hai vế theo Leibniz:
+3. Lấy đạo hàm cấp $n$ hai vế theo công thức Leibniz:
    $$ (1 - x^2) y^{(n+2)} - (2n + 1)x\, y^{(n+1)} - (n^2 + a^2) y^{(n)} = 0. $$
 4. Thay $x = 0$: $y^{(n+2)}(0) = (n^2 + a^2) y^{(n)}(0)$ với $y(0) = 1$, $y'(0) = a$.
    - Với $n = 2k$: $y^{(2k)}(0) = a^2(2^2 + a^2)(4^2 + a^2)\cdots((2k - 2)^2 + a^2)$.
    - Với $n = 2k + 1$: $y^{(2k+1)}(0) = a(1^2 + a^2)(3^2 + a^2)\cdots((2k - 1)^2 + a^2)$.
+5. **(a)** Cho $y = \arcsin x$, làm tương tự từ $(1 - x^2)y'' - x y' = 0 \implies y^{(n+2)}(0) = n^2 y^{(n)}(0)$ với $y(0) = 0, y'(0) = 1$, thu được $y^{(2k)}(0) = 0$ và $y^{(2k+1)}(0) = \big[(2k - 1)!!\big]^2$.
 
 ---
 
