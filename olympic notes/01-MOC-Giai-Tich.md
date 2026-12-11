@@ -152,18 +152,22 @@ related:
 
 ---
 
-## 🔗 PATTERNS GIẢI TÍCH (31 Patterns — Đồng bộ với [[INDEX-Patterns]])
+## 🔗 PATTERNS GIẢI TÍCH (35 Patterns — Đồng bộ với [[INDEX-Patterns]])
 
-### 🟢 Nhóm 1: Trọng tâm OLP Toán SV Việt Nam (18 Patterns)
+### 🟢 Nhóm 1: Trọng tâm OLP Toán SV Việt Nam (22 Patterns)
 
 | Ưu tiên | Pattern | File Lý thuyết | File Bài tập |
 |---|---|---|---|
+| 🔥 1 | **MVT & Kỹ thuật hàm phụ** | [[Pattern-GT-MVT-Auxiliary]] | [[Pattern-Ex-GT-MVT-Auxiliary]] |
+| 🔥 1 | **Dãy truy hồi & Dãy đặc biệt** | [[Pattern-GT-Recurrence-Sequences]] | [[Pattern-Ex-GT-Recurrence-Sequences]] |
+| 🔥 1 | **Giới hạn tích phân, Đối xứng & Moment** | [[Pattern-GT-Integral-Limits-Moment]] | [[Pattern-Ex-GT-Integral-Limits-Moment]] |
 | 🔥 1 | **Cesàro-Stolz** | [[Pattern-GT-Cesaro-Stolz]] | [[Pattern-Ex-GT-Cesaro-Stolz]] |
 | 🔥 1 | **Phương trình hàm** | [[Pattern-GT-Functional-Equation]] | [[Pattern-Ex-GT-Functional-Equation]] |
 | 🔥 1 | **Bất đẳng thức vi phân** | [[Pattern-GT-Differential-Inequality]] | [[Pattern-Ex-GT-Differential-Inequality]] |
 | 🔥 1 | **Điểm bất động** | [[Pattern-GT-Fixed-Point]] | [[Pattern-Ex-GT-Fixed-Point]] |
 | 🔥 1 | **Dư Taylor** | [[Pattern-GT-Taylor-Remainder]] | [[Pattern-Ex-GT-Taylor-Remainder]] |
 | 🔥 1 | **Bất đẳng thức tích phân** | [[Pattern-GT-Integral-Inequalities]] | [[Pattern-Ex-GT-Integral-Inequalities]] |
+| 📈 2 | **Đạo hàm cấp cao & Leibniz** | [[Pattern-GT-Higher-Derivatives-Leibniz]] | [[Pattern-Ex-GT-Higher-Derivatives-Leibniz]] |
 | 📈 2 | **Tổng Riemann & Giới hạn** | [[Pattern-GT-Riemann-Sum-Limit]] | [[Pattern-Ex-GT-Riemann-Sum-Limit]] |
 | 📈 2 | **Tích phân tham số** | [[Pattern-GT-Parametric-Integral]] | [[Pattern-Ex-GT-Parametric-Integral]] |
 | 📈 2 | **Tích phân suy rộng** | [[Pattern-GT-Improper-Integral]] | [[Pattern-Ex-GT-Improper-Integral]] |

@@ -8,28 +8,32 @@ aliases:
   - Pattern Index
 ---
 
-# 📚 DANH SÁCH PATTERN OLP (47 Patterns)
+# 📚 DANH SÁCH PATTERN OLP (55 Patterns)
 
-> **Cách dùng**: Ưu tiên học và luyện nhuần nhuyễn toàn bộ **Nhóm 1 (27 Patterns trọng tâm OLP SV Việt Nam)** trước. **Nhóm 2 (20 Patterns nâng cao / cao học)** chỉ đọc mở rộng sau khi đã vững Nhóm 1 hoặc khi luyện đề quốc tế (IMC, Putnam, Vojtěch Jarník).
+> **Cách dùng**: Ưu tiên học và luyện nhuần nhuyễn toàn bộ **Nhóm 1 (35 Patterns trọng tâm OLP SV Việt Nam)** trước. **Nhóm 2 (20 Patterns nâng cao / cao học)** chỉ đọc mở rộng sau khi đã vững Nhóm 1 hoặc khi luyện đề quốc tế (IMC, Putnam, Vojtěch Jarník).
 >
 > Mỗi pattern gồm file lý thuyết (`Pattern-*`) và file bài tập (`Pattern-Ex-*`): lý thuyết tóm tắt, cheatsheet 1 trang, gợi ý giải, phân tích sai lầm và theo dõi tiến độ.
 
 ---
 
-# 🟢 NHÓM 1: TRỌNG TÂM THI OLP TOÁN SINH VIÊN VIỆT NAM (27 Patterns)
+# 🟢 NHÓM 1: TRỌNG TÂM THI OLP TOÁN SINH VIÊN VIỆT NAM (35 Patterns)
 
 > Bám sát đề cương, bài giảng khóa 2026 và kỷ yếu OLP Toàn quốc 2009–2023. **Ưu tiên hoàn thành 100% nhóm này trước khi thi.**
 
-## 📈 Giải Tích — Cốt Lõi OLP (18 Patterns)
+## 📈 Giải Tích — Cốt Lõi OLP (22 Patterns)
 
 | Ưu tiên | Pattern | File Lý thuyết | File Bài tập | Mức độ | Tần suất OLP | Trạng thái |
 |---|---|---|---|---|---|---|
+| 🔥 1 | **MVT & Kỹ thuật hàm phụ** (Rolle, Lagrange, Cauchy, Darboux, đếm nghiệm, Landau) | [[Pattern-GT-MVT-Auxiliary]] | [[Pattern-Ex-GT-MVT-Auxiliary]] | ⭐⭐ | 🔥 Rất nhiều | ✅ Done |
+| 🔥 1 | **Dãy truy hồi & Dãy đặc biệt** (Đơn điệu, chẵn-lẻ, Newton-Raphson, AGM, dãy tổng, Toeplitz) | [[Pattern-GT-Recurrence-Sequences]] | [[Pattern-Ex-GT-Recurrence-Sequences]] | ⭐⭐ | 🔥 Rất nhiều | ✅ Done |
+| 🔥 1 | **Giới hạn tích phân, Đối xứng & Moment** (Tách đoạn, chuẩn $L^p$, King's property, ràng buộc moment) | [[Pattern-GT-Integral-Limits-Moment]] | [[Pattern-Ex-GT-Integral-Limits-Moment]] | ⭐⭐⭐ | 🔥 Rất nhiều | ✅ Done |
 | 🔥 1 | **Cesàro-Stolz** (Giới hạn dãy, trung bình Cesàro, tiệm cận dãy đệ quy) | [[Pattern-GT-Cesaro-Stolz]] | [[Pattern-Ex-GT-Cesaro-Stolz]] | ⭐⭐ | 🔥 Rất nhiều | ✅ Done |
 | 🔥 1 | **Phương trình hàm** (Cauchy, Jensen, Pexider, tính liên tục) | [[Pattern-GT-Functional-Equation]] | [[Pattern-Ex-GT-Functional-Equation]] | ⭐⭐ | 🔥 Rất nhiều | ✅ Done |
 | 🔥 1 | **Bất đẳng thức vi phân** (Gronwall, Landau, so sánh đạo hàm) | [[Pattern-GT-Differential-Inequality]] | [[Pattern-Ex-GT-Differential-Inequality]] | ⭐⭐⭐ | 🔥 Rất nhiều | ✅ Done |
 | 🔥 1 | **Điểm bất động** (IVT, ánh xạ co Banach; mở rộng Schauder/Brouwer) | [[Pattern-GT-Fixed-Point]] | [[Pattern-Ex-GT-Fixed-Point]] | ⭐⭐⭐ | 🔥 Rất nhiều | ✅ Done |
 | 🔥 1 | **Dư Taylor** (Lagrange, Cauchy, Peano, ứng dụng giới hạn & BĐT) | [[Pattern-GT-Taylor-Remainder]] | [[Pattern-Ex-GT-Taylor-Remainder]] | ⭐⭐ | 🔥 Rất nhiều | ✅ Done |
 | 🔥 1 | **Bất đẳng thức tích phân** (Cauchy-Schwarz, Hölder, Minkowski, Chebyshev) | [[Pattern-GT-Integral-Inequalities]] | [[Pattern-Ex-GT-Integral-Inequalities]] | ⭐⭐ | 🔥 Rất nhiều | ✅ Done |
+| 📈 2 | **Đạo hàm cấp cao & Leibniz** (Truy hồi PTVP, phân thức hữu tỉ, Rodrigues, Maclaurin) | [[Pattern-GT-Higher-Derivatives-Leibniz]] | [[Pattern-Ex-GT-Higher-Derivatives-Leibniz]] | ⭐⭐ | 📈 Nhiều | ✅ Done |
 | 📈 2 | **Tổng Riemann & Giới hạn** (Tính giới hạn dãy bằng tích phân) | [[Pattern-GT-Riemann-Sum-Limit]] | [[Pattern-Ex-GT-Riemann-Sum-Limit]] | ⭐⭐ | 📈 Nhiều | ✅ Done |
 | 📈 2 | **Tích phân tham số** (Đạo hàm dưới dấu tích phân, Leibniz) | [[Pattern-GT-Parametric-Integral]] | [[Pattern-Ex-GT-Parametric-Integral]] | ⭐⭐ | 📈 Nhiều | ✅ Done |
 | 📈 2 | **Tích phân suy rộng** (Hội tụ, so sánh, Dirichlet/Abel, Frullani) | [[Pattern-GT-Improper-Integral]] | [[Pattern-Ex-GT-Improper-Integral]] | ⭐⭐ | 📈 Nhiều | ✅ Done |
@@ -43,14 +47,18 @@ aliases:
 | 📊 3 | **Đổi thứ tự tích phân** (Fubini cho tích phân Riemann, tính tích phân khó) | [[Pattern-GT-Double-Integral-Change-Order]] | [[Pattern-Ex-GT-Double-Integral-Change-Order]] | ⭐⭐ | 📊 Trung bình | ✅ Done |
 | 📊 3 | **Giới hạn đa biến** (Đường tiếp cận, cực trị, tính liên tục) | [[Pattern-GT-Multivariable-Limit]] | [[Pattern-Ex-GT-Multivariable-Limit]] | ⭐⭐ | 📊 Trung bình | ✅ Done |
 
-## 🔢 Đại Số — Cốt Lõi OLP (9 Patterns)
+## 🔢 Đại Số — Cốt Lõi OLP (13 Patterns)
 
 | Ưu tiên | Pattern | File Lý thuyết | File Bài tập | Mức độ | Tần suất OLP | Trạng thái |
 |---|---|---|---|---|---|---|
+| 🔥 1 | **Ma trận đặc biệt, Vết & PT Ma trận** (Lũy linh, lũy đẳng, đối hợp, giao hoán tử, $X^2=A$, $\det(I+A^2)\ge 0$) | [[Pattern-DS-Special-Matrices-Equations]] | [[Pattern-Ex-DS-Special-Matrices-Equations]] | ⭐⭐ | 🔥 Rất nhiều | ✅ Done |
+| 🔥 1 | **Hệ PTLT, KG Vectơ & Ánh xạ tuyến tính** (Kronecker-Capelli, Leontief, trội đường chéo, Grassmann, $\ker/\operatorname{Im}$) | [[Pattern-DS-Linear-Maps-Systems]] | [[Pattern-Ex-DS-Linear-Maps-Systems]] | ⭐⭐ | 🔥 Rất nhiều | ✅ Done |
+| 🔥 1 | **Nghiệm đa thức, Bất khả quy & PT Đa thức** (Vieta, Newton, Rolle thực, $\mathbb{Z}[x]$, tổng bình phương, quỹ đạo nghiệm) | [[Pattern-DS-Polynomial-Roots-Equations]] | [[Pattern-Ex-DS-Polynomial-Roots-Equations]] | ⭐⭐⭐ | 🔥 Rất nhiều | ✅ Done |
 | 🔥 1 | **Định thức & Identity** (Cauchy-Binet, Vandermonde, ma trận khối, Matrix-Tree) | [[Pattern-DS-Determinant-Identities]] | [[Pattern-Ex-DS-Determinant-Identities]] | ⭐⭐ | 🔥 Rất nhiều | ✅ Done |
 | 🔥 1 | **Rank Inequalities** (Sylvester, Frobenius, rank-nullity, bất đẳng thức hạng) | [[Pattern-DS-Rank-Inequalities]] | [[Pattern-Ex-DS-Rank-Inequalities]] | ⭐⭐ | 🔥 Rất nhiều | ✅ Done |
 | 🔥 1 | **Lũy thừa ma trận** (Cayley-Hamilton, đa thức tối tiểu, chéo hóa, Jordan) | [[Pattern-DS-Matrix-Power]] | [[Pattern-Ex-DS-Matrix-Power]] | ⭐⭐ | 🔥 Rất nhiều | ✅ Done |
 | 🔥 1 | **Dạng Jordan** (Không gian riêng suy rộng, ma trận lũy linh, Cayley-Hamilton) | [[Pattern-DS-Jordan-Form]] | [[Pattern-Ex-DS-Jordan-Form]] | ⭐⭐⭐ | 🔥 Rất nhiều | ✅ Done |
+| 📈 2 | **Tổ hợp & Hàm sinh** (Chia kẹo Euler, PIE, Dirichlet, OGF/EGF, Roots of Unity, phân hoạch) | [[Pattern-DS-Combinatorics-GF]] | [[Pattern-Ex-DS-Combinatorics-GF]] | ⭐⭐ | 📈 Nhiều | ✅ Done |
 | 📈 2 | **Bất đẳng thức & Nghiệm đa thức** (Vieta, định lý Rolle, AM-GM, Schur) | [[Pattern-DS-Polynomial-Inequalities]] | [[Pattern-Ex-DS-Polynomial-Inequalities]] | ⭐⭐ | 📈 Nhiều | ✅ Done |
 | 📈 2 | **Số phức** (Căn bậc $n$ của đơn vị, đa thức phức, ứng dụng ma trận/tổ hợp) | [[Pattern-DS-Complex-Numbers]] | [[Pattern-Ex-DS-Complex-Numbers]] | ⭐⭐ | 📈 Nhiều | ✅ Done |
 | 📈 2 | **Định lý phổ** (Ma trận đối xứng/Hermite, SVD, thương Rayleigh) | [[Pattern-DS-Spectral-Theorem]] | [[Pattern-Ex-DS-Spectral-Theorem]] | ⭐⭐⭐ | 📈 Nhiều | ✅ Done |
@@ -109,15 +117,14 @@ aliases:
 4. **Review sai lầm** sau 1 ngày, 3 ngày, 1 tuần
 5. **Cập nhật Progress Tracking** khi đạt: "Giải được trong 20–25 phút không tra tài liệu"
 
-### Lịch ôn tập gợi ý theo tuần (Ưu tiên Nhóm 1 — Cốt lõi OLP SV):
-| Thứ | Pattern Giải Tích (Nhóm 1) | Pattern Đại Số (Nhóm 1) |
-|---|---|---|
-| 2 | Cesàro-Stolz + Tổng Riemann | Định thức & Identity |
-| 3 | Phương trình hàm + Điểm bất động | Rank Inequalities |
-| 4 | Dư Taylor + BĐT vi phân | Lũy thừa ma trận + Cayley-Hamilton |
-| 5 | BĐT tích phân + Tích phân suy rộng/tham số | Dạng Jordan + Định lý phổ |
-| 6 | Hội tụ chuỗi số + Hội tụ đều + Metric | Đa thức + Số phức + Dạng toàn phương |
-| 7 | **Review sai lầm + làm 1 đề Kỷ yếu 180 phút** | **Review sai lầm + làm 1 đề Kỷ yếu 180 phút** |
+### Lộ trình ôn tập Round 1 theo 5 tuần (Phủ trọn 35 Patterns Nhóm 1 — 7 patterns/tuần):
+| Tuần | Trọng tâm | Giải Tích (22 Patterns) | Đại Số (13 Patterns) |
+|---|---|---|---|
+| **Tuần 1** | 🔥 Nền tảng dãy, hàm & tuyến tính | Cesàro-Stolz · Dãy truy hồi · Điểm bất động · Phương trình hàm | Hệ PTLT & Ánh xạ TT · Định thức & Identity · Rank Inequalities |
+| **Tuần 2** | 🔥 Vi phân, Taylor & Ma trận cấu trúc | MVT & Hàm phụ · Dư Taylor · BĐT vi phân | Ma trận đặc biệt & Vết · Lũy thừa ma trận · Dạng Jordan · Nghiệm & PT Đa thức |
+| **Tuần 3** | 🔥📈 Tích phân cốt lõi, Đa thức & Tổ hợp | BĐT tích phân · Giới hạn tích phân & Moment · Tổng Riemann · Đạo hàm cấp cao Leibniz | BĐT đa thức · Số phức · Tổ hợp & Hàm sinh |
+| **Tuần 4** | 📈 Tích phân suy rộng, Chuỗi & Phổ | Tích phân tham số · Tích phân suy rộng · Hội tụ chuỗi số · Hội tụ đều · Chuỗi lũy thừa | Định lý phổ · Dạng toàn phương |
+| **Tuần 5** | 📊 Chuyên đề bổ trợ & Tổng duyệt | Convex & Jensen · Metric & Compac · ODE tuyến tính · Đổi biến TP · Đổi thứ tự TP · Giới hạn đa biến | Lý thuyết số bổ trợ + **Mock test Kỷ yếu 180 phút** |
 
 ---
 
@@ -134,9 +141,9 @@ aliases:
 
 ## 📊 TRẠNG THÁI TỔNG QUAN
 
-- [x] Tạo xong 47 pattern (Nhóm 1: 27 cốt lõi OLP SV | Nhóm 2: 20 nâng cao/cao học)
+- [x] Tạo xong 55 pattern (Nhóm 1: 35 cốt lõi OLP SV | Nhóm 2: 20 nâng cao/cao học)
 - [x] Phân tách rõ theo độ ưu tiên thi OLP Toán Sinh Viên Việt Nam
-- [ ] Ôn tập round 1 — hoàn thành toàn bộ **Nhóm 1** (27 pattern cốt lõi)
+- [ ] Ôn tập round 1 — hoàn thành toàn bộ **Nhóm 1** (35 pattern cốt lõi)
 - [ ] Ôn tập round 2 — drill bài khó + Kỷ yếu 2009–2023
 - [ ] Ôn tập round 3 — mock test áp lực thời gian 180 phút
 - [ ] *(Tùy chọn)* Đọc chọn lọc **Nhóm 2** (Thặng dư Cauchy, Chuỗi Fourier, Dạng chuẩn hữu tỷ)

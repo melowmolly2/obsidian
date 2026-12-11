@@ -33,7 +33,7 @@ related:
 | 6 | OLP 2022 GT A.1 / B.1 | $u_n = \sum_{k=1}^n \frac{1}{k!}$: điều kiện $u_n > \frac{3}{2}$, hội tụ & tính vô tỉ | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=24]] | 24 | ⭐⭐ | | | Chặn đuôi chuỗi + phản chứng |
 | 7 | OLP 2023 GT A.1 / B.1 | Khảo sát dãy $(u_n)$ và tìm $n$ sao cho $u_n > \frac{5}{4}$ | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=11]] | 11 | ⭐⭐⭐ | | | Đơn điệu + đánh giá sai phân |
 | 8 | OLP 2019 GT A.1 | Chứng minh dãy truy hồi hội tụ và tìm giới hạn | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Xem đề & hướng dẫn trong Kỷ yếu |
-| 9 | Tuyển chọn OLP | Dãy phân tuyến tính nghịch biến $x_1=1, x_{n+1}=\frac{2}{1+x_n}$ | ![[olympic notes/tong hop bai giang/pdf_sources/A collection of limits.pdf#page=1]] | 1 | ⭐⭐ | | | Dãy con chẵn-lẻ vs đổi biến $y_n$ |
+| 9 | Tuyển chọn OLP | Dãy phân tuyến tính nghịch biến $x_1=2, x_{n+1}=\frac{2}{1+x_n}$ | ![[olympic notes/tong hop bai giang/pdf_sources/A collection of limits.pdf#page=1]] | 1 | ⭐⭐ | | | Dãy con chẵn-lẻ vs đổi biến $y_n$ |
 
 ---
 
@@ -90,13 +90,13 @@ related:
 
 ---
 
-### Bài 9: Dãy nghịch biến $x_1 = 1$, $x_{n+1} = \frac{2}{1 + x_n}$
+### Bài 9: Dãy nghịch biến $x_1 = 2$, $x_{n+1} = \frac{2}{1 + x_n}$
 **Hai cách giải kinh điển**:
 - **Cách 1 (Dãy con chẵn-lẻ)**:
-  - Dễ thấy $x_n > 0$ và $f(x) = \frac{2}{1 + x}$ nghịch biến trên $(0, +\infty)$, nên $g(x) = f(f(x)) = \frac{2(1+x)}{3+x}$ đồng biến.
-  - Tính $x_1 = 1, x_2 = 1$? (Ồ: nếu $x_1 = 1$ thì dãy hằng $x_n \equiv 1$! Đổi thử $x_1 = 2$: $x_2 = \frac{2}{3}, x_3 = \frac{6}{5}, x_4 = \frac{10}{11}$.)
-  - Với $x_1 = 2$: $x_3 < x_1 \implies (x_{2k-1})$ giảm về $L_1 \ge 0$; $x_4 > x_2 \implies (x_{2k})$ tăng về $L_2 > 0$.
-  - Giải $g(L) = L \iff \frac{2(1+L)}{3+L} = L \iff L^2 + L - 2 = 0 \implies L = 1$ (vì $L \ge 0$). Do đó $L_1 = L_2 = 1 \implies \lim x_n = 1$.
+  - Dễ thấy $x_n > 0$ và $f(x) = \frac{2}{1 + x}$ nghịch biến trên $(0, +\infty)$, nên $g(x) = f(f(x)) = \frac{2(1+x)}{3+x}$ đồng biến trên $(0, +\infty)$.
+  - Tính vài số hạng đầu: $x_1 = 2, x_2 = \frac{2}{3}, x_3 = \frac{6}{5}, x_4 = \frac{10}{11}$.
+  - Vì $x_3 < x_1$, dãy con lẻ $(x_{2k-1})$ giảm bị chặn dưới bởi $0$ nên hội tụ về $L_1 \ge 0$; vì $x_4 > x_2$, dãy con chẵn $(x_{2k})$ tăng bị chặn trên bởi $2$ nên hội tụ về $L_2 > 0$.
+  - Cả $L_1, L_2$ đều là nghiệm không âm của $g(L) = L \iff \frac{2(1+L)}{3+L} = L \iff L^2 + L - 2 = 0 \implies L = 1$. Do đó $L_1 = L_2 = 1 \implies \lim x_n = 1$.
 - **Cách 2 (Phân tuyến tính — cực nhanh)**:
   - Hai nghiệm của $x = \frac{2}{1+x}$ là $r_1 = 1, r_2 = -2$.
   - Đặt $y_n = \frac{x_n - 1}{x_n + 2} \implies y_{n+1} = \frac{\frac{2}{1+x_n} - 1}{\frac{2}{1+x_n} + 2} = \frac{1 - x_n}{2 x_n + 4} = -\frac{1}{2} y_n$.

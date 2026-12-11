@@ -94,37 +94,31 @@ related:
 ---
 
 ### Bài 5: $P(x) Q(x + 1) - P(x + 1) Q(x) = 1$ (DS 2026 Tuần 4)
-**Hướng dẫn (Thuật toán Euclid trên $\mathbb{R}[x]$)**:
-1. Đặt $d(P, Q) = \deg P + \deg Q$. Ta biến đổi cặp $(P, Q)$ mà **giữ nguyên đẳng thức** $P(x)Q(x+1) - P(x+1)Q(x) = 1$:
-   - Nếu $\deg P \ge \deg Q \ge 1$: chia đa thức $P(x) = A(x) Q(x) + R(x)$ với $\deg R < \deg Q$. Không giữ nguyên nếu $A(x)$ không phải hằng số! Nhưng thay vào đó, chú ý:
-   - Nếu $P(x) \equiv c$ hằng số ($c \ne 0$): $c\big(Q(x+1) - Q(x)\big) = 1 \implies Q(x) = \frac{1}{c} x + d$ (bậc 1).
-   - Tổng quát, chứng minh **phải có $\deg P + \deg Q = 1$** hoặc mọi nghiệm đều sinh từ phép biến đổi $SL_2(\mathbb{R})$ trên cặp $(1, x)$? **Kiểm tra cẩn thận!**
-   - Thử phép biến đổi tuyến tính hệ số hằng: với bất kỳ $\begin{pmatrix}a & b\\ c & d\end{pmatrix} \in SL_2(\mathbb{R})$ ($ad - bc = 1$), nếu đặt:
-     $$ \begin{pmatrix}P(x)\\ Q(x)\end{pmatrix} = \begin{pmatrix}a & b\\ c & d\end{pmatrix}\begin{pmatrix}1\\ x\end{pmatrix} = \begin{pmatrix}a + bx\\ c + dx\end{pmatrix}, $$
-     thì $P(x)Q(x+1) - P(x+1)Q(x) = (ad - bc)(1\cdot(x+1) - 1\cdot x) = 1$!
-   - **Chứng minh mọi cặp $(P, Q)$ đều có $\deg P, \deg Q \le 1$**:
-     - Xét hệ số bậc cao nhất: nếu $\deg P = m \ge 1, \deg Q = n \ge 1$, viết $P(x) = p x^m + \dots$, $Q(x) = q x^n + \dots$.
-     - Khi đó $P(x)Q(x+1) - P(x+1)Q(x) = p q (n - m) x^{m + n - 1} + \dots = 1$!
-     - Do vế phải có bậc $0$:
-       - Nếu $m \ne n \implies m + n - 1 = 0 \implies \{m, n\} = \{0, 1\}$.
-       - Nếu $m = n \ge 1$: thay $P_1(x) = P(x) - \frac{p}{q} Q(x)$ (có $\deg P_1 < \deg P$), dễ kiểm tra $P_1(x) Q(x+1) - P_1(x+1) Q(x) = 1$ vẫn giữ nguyên! Lặp lại bước khử bậc cao nhất này cho đến khi bậc hai đa thức khác nhau $\implies$ bắt buộc cặp giảm bậc có bậc $(0, 1)$ hoặc $(1, 0)$!
-     - Đảo ngược lại quá trình cộng bội hằng số: cả $P(x)$ và $Q(x)$ đều là tổ hợp tuyến tính hằng của cặp bậc $(0, 1)$, tức **$\deg P \le 1$ và $\deg Q \le 1$**!
-2. **Đáp số**: $P(x) = ax + b$, $Q(x) = cx + d$ với $a, b, c, d \in \mathbb{R}$ thỏa $bc - ad = 1$ *(kiểm tra: $(ax+b)(cx+c+d)-(ax+a+b)(cx+d) = bc - ad = 1$)*.
+**Hướng dẫn (Khử bậc cao nhất giữ bất biến định thức)**:
+1. Xét bậc của hai đa thức $P(x) = p x^m + \dots$ ($m = \deg P$) và $Q(x) = q x^n + \dots$ ($n = \deg Q$).
+2. Kiểm tra hạng tử bậc cao nhất của $P(x)Q(x+1) - P(x+1)Q(x)$:
+   - Ta có $Q(x + 1) = q x^n + (nq + q_{n-1}) x^{n-1} + \dots$ và $P(x + 1) = p x^m + (mp + p_{m-1}) x^{m-1} + \dots$.
+   - Hạng tử bậc $m + n$ triệt tiêu ($pq - pq = 0$), còn hệ số của $x^{m + n - 1}$ đúng bằng $pq(n - m)$.
+3. **Trường hợp 1 ($m \ne n$)**: Vì $pq(n - m) \ne 0$ mà vế phải là hằng số bậc $0$, bắt buộc $m + n - 1 = 0 \implies \{m, n\} = \{0, 1\}$.
+4. **Trường hợp 2 ($m = n \ge 1$)**: Đặt $P_1(x) = P(x) - \frac{p}{q} Q(x)$. Khi đó $\deg P_1 < m$, và phép biến đổi tuyến tính này **bảo toàn nguyên vẹn** phương trình:
+   $ P_1(x) Q(x + 1) - P_1(x + 1) Q(x) = P(x) Q(x + 1) - P(x + 1) Q(x) = 1. $
+   Lặp lại quá trình trừ bội hằng số (khử bậc cao nhất của đa thức bậc lớn hơn nếu hai đa thức bằng bậc) trong hữu hạn bước phải rơi vào Trường hợp 1, tức cặp giảm bậc có bậc $\{0, 1\}$ (đều có bậc $\le 1$).
+5. Đảo ngược quá trình cộng tổ hợp tuyến tính với hệ số hằng: cả $P(x)$ và $Q(x)$ đều phải có bậc $\le 1$.
+6. **Đáp số**: $P(x) = ax + b$, $Q(x) = cx + d$ với $a, b, c, d \in \mathbb{R}$ thỏa $bc - ad = 1$ *(kiểm tra: $(ax+b)(cx+c+d)-(ax+a+b)(cx+d) = bc - ad = 1$)*.
 
 ---
 
 ### Bài 6: $P(x^2 + x + 1) = P(x) Q(x)$ (DS 2026 Tuần 4)
 **Hướng dẫn**:
-1. Với mọi số tự nhiên **chẵn** $n = 2k$: chọn $P(x) = (x^2 + x + 1)^k$? Kiểm tra: $P(x^2 + x + 1) = [(x^2+x+1)^2 + (x^2+x+1) + 1]^k$. Vì nghiệm của $x^2 + x + 1 = 0$ là $\omega = e^{\pm 2\pi i/3}$ thỏa $\omega^2 + \omega + 1 = 0 \implies P(\omega^2 + \omega + 1) = P(0) \ne 0$ (không chia hết!).
-   - Thử tìm nghiệm $r$ sao cho $r^2 + r + 1$ cũng là nghiệm (nhân tử $P(x) \mid P(x^2+x+1)$):
-   - Dễ thấy với $r = i$? $i^2 + i + 1 = i$! Đúng luôn: $f(z) = z^2 + z + 1$ có **hai điểm bất động** $f(z) = z \iff z^2 + 1 = 0 \iff z = \pm i$!
-   - Do đó đa thức thực bậc 2: $P_0(x) = x^2 + 1$ thỏa:
-     $$ P_0(x^2 + x + 1) = (x^2 + x + 1)^2 + 1 = (x^2 + 1)(x^2 + 2x + 2) = P_0(x)(x^2 + 2x + 2)! $$
-   - Nâng lũy thừa lên $k$: $P(x) = (x^2 + 1)^k$ có bậc $n = 2k$ thỏa với mọi $n$ **chẵn**!
+1. **Với mọi số tự nhiên chẵn $n = 2k$ ($k \in \mathbb{N}$)**:
+   - Xét các điểm bất động phức của $f(z) = z^2 + z + 1$: $f(z) = z \iff z^2 + 1 = 0 \iff z = \pm i$.
+   - Với đa thức thực bậc 2 là $P_0(x) = x^2 + 1$, ta có đồng nhất thức:
+     $ P_0(x^2 + x + 1) = (x^2 + x + 1)^2 + 1 = (x^2 + 1)(x^2 + 2x + 2) = P_0(x)(x^2 + 2x + 2). $
+   - Chọn $P(x) = (x^2 + 1)^k$ (bậc $n = 2k$) và $Q(x) = (x^2 + 2x + 2)^k$ thì thỏa mãn với mọi $n$ chẵn!
 2. **Chứng minh $n$ không thể lẻ**:
-   - Giả sử $n$ lẻ. Vì $P \in \mathbb{R}[x]$ bậc lẻ nên $P$ có ít nhất một **nghiệm thực** $r \in \mathbb{R}$.
-   - Từ $P(x) \mid P(x^2 + x + 1)$, dãy $r_0 = r$, $r_{m+1} = r_m^2 + r_m + 1$ gồm toàn nghiệm thực của $P$.
-   - Nhưng với mọi số thực $t \in \mathbb{R}$: $t^2 + t + 1 - t = t^2 + 1 \ge 1 > 0 \implies r_0 < r_1 < r_2 < \dots$, tạo ra **vô số nghiệm thực phân biệt** của $P$ (mâu thuẫn vì $\deg P = n < \infty$)!
+   - Giả sử $n$ lẻ. Vì $P \in \mathbb{R}[x]$ bậc lẻ nên $P$ có ít nhất một **nghiệm thực** $r_0 \in \mathbb{R}$.
+   - Từ $P(x) \mid P(x^2 + x + 1)$, mọi số hạng của dãy $r_{m+1} = r_m^2 + r_m + 1$ đều là nghiệm thực của $P$? *(Chú ý chiều chia hết: nếu $r$ là nghiệm của $P(x)$, thì $P(r) = 0 \implies P(r^2 + r + 1) = P(r)Q(r) = 0$, nên $r^2 + r + 1$ chắc chắn là nghiệm của $P$!)*
+   - Mặt khác, với mọi $t \in \mathbb{R}$: $t^2 + t + 1 - t = t^2 + 1 \ge 1 > 0 \implies r_0 < r_1 < r_2 < \dots$, sinh ra **vô số nghiệm thực phân biệt** của $P$ (mâu thuẫn vì $\deg P = n < \infty$)!
 3. **Đáp số**: Tất cả các số tự nhiên **chẵn** $n = 2k$ ($k \in \mathbb{N}$).
 
 ---

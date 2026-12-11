@@ -153,16 +153,20 @@ related:
 
 ---
 
-## 🔗 PATTERNS ĐẠI SỐ (15 Patterns — Đồng bộ với [[INDEX-Patterns]])
+## 🔗 PATTERNS ĐẠI SỐ (19 Patterns — Đồng bộ với [[INDEX-Patterns]])
 
-### 🟢 Nhóm 1: Trọng tâm OLP Toán SV Việt Nam (9 Patterns)
+### 🟢 Nhóm 1: Trọng tâm OLP Toán SV Việt Nam (13 Patterns)
 
 | Ưu tiên | Pattern | File Lý thuyết | File Bài tập |
 |---|---|---|---|
+| 🔥 1 | **Ma trận đặc biệt, Vết & PT Ma trận** | [[Pattern-DS-Special-Matrices-Equations]] | [[Pattern-Ex-DS-Special-Matrices-Equations]] |
+| 🔥 1 | **Hệ PTLT, KG Vectơ & Ánh xạ tuyến tính** | [[Pattern-DS-Linear-Maps-Systems]] | [[Pattern-Ex-DS-Linear-Maps-Systems]] |
+| 🔥 1 | **Nghiệm đa thức, Bất khả quy & PT Đa thức** | [[Pattern-DS-Polynomial-Roots-Equations]] | [[Pattern-Ex-DS-Polynomial-Roots-Equations]] |
 | 🔥 1 | **Định thức & Identity** | [[Pattern-DS-Determinant-Identities]] | [[Pattern-Ex-DS-Determinant-Identities]] |
 | 🔥 1 | **Rank Inequalities** | [[Pattern-DS-Rank-Inequalities]] | [[Pattern-Ex-DS-Rank-Inequalities]] |
 | 🔥 1 | **Lũy thừa ma trận** | [[Pattern-DS-Matrix-Power]] | [[Pattern-Ex-DS-Matrix-Power]] |
 | 🔥 1 | **Dạng Jordan** | [[Pattern-DS-Jordan-Form]] | [[Pattern-Ex-DS-Jordan-Form]] |
+| 📈 2 | **Tổ hợp & Hàm sinh** | [[Pattern-DS-Combinatorics-GF]] | [[Pattern-Ex-DS-Combinatorics-GF]] |
 | 📈 2 | **Bất đẳng thức & Nghiệm đa thức** | [[Pattern-DS-Polynomial-Inequalities]] | [[Pattern-Ex-DS-Polynomial-Inequalities]] |
 | 📈 2 | **Số phức** | [[Pattern-DS-Complex-Numbers]] | [[Pattern-Ex-DS-Complex-Numbers]] |
 | 📈 2 | **Định lý phổ** | [[Pattern-DS-Spectral-Theorem]] | [[Pattern-Ex-DS-Spectral-Theorem]] |

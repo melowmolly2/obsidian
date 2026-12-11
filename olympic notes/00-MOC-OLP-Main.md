@@ -30,7 +30,7 @@ related:
 | `sach & de thi/` | Sách bài tập + đề thi 1993-2011 | [[sach-de-thi]] | **Luyện tập sâu thực chiến** |
 | `ky yeu + de chinh thuc/` | Kỷ yếu + đề chính thức 2009-2023 | [[ky-yeu-olp]] | **Chuẩn đề thi thực tế** |
 | `2026/` | Khóa học năm 2026 (3 đợt) | [[olp-2026-lectures]] | **Lộ trình học hướng dẫn** |
-| `Patterns/` | 47 bộ Pattern (Lý thuyết + Bài tập) | [[INDEX-Patterns]] | **Hệ thống dạng bài & kỹ thuật** |
+| `Patterns/` | 55 bộ Pattern (35 cốt lõi OLP SV + 20 nâng cao) | [[INDEX-Patterns]] | **Hệ thống dạng bài & kỹ thuật** |
 
 ---
 
@@ -94,4 +94,4 @@ Giải tích: Văn Phú Quốc, Đoàn Chí, Titu, Berkeley
 - ✅ `ky yeu + de chinh thuc/` - 12 PDFs → [[ky-yeu-olp]] index
 - ✅ `sach & de thi/` - 14 PDFs → [[sach-de-thi]] index
 - ✅ `2026/` - 69 PDFs gốc → [[olp-2026-lectures]] index
-- ✅ `Patterns/` - 47 bộ Pattern (31 GT + 15 DS + 1 XSTK) → [[INDEX-Patterns]]
+- ✅ `Patterns/` - 55 bộ Pattern (35 GT + 19 DS + 1 XSTK) → [[INDEX-Patterns]]
