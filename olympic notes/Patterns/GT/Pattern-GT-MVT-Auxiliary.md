@@ -1,5 +1,5 @@
 ---
-title: "[Pattern] Định Lý Giá Trị Trung Bình (MVT), Hàm Phụ & Bất Đẳng Thức Landau"
+title: "[Pattern] Định lý Giá trị Trung bình & Kỹ thuật Hàm phụ (MVT, Rolle, Darboux, Landau)"
 date: 2026-12-11
 tags:
   - OLP/ly-thuyet
@@ -7,147 +7,119 @@ tags:
   - OLP/gt
   - OLP/giai-tich/dao-ham
 aliases:
-  - "[Pattern] MVT và Hàm phụ"
-  - "[Pattern] Rolle Lagrange Cauchy Darboux"
+  - "[Pattern] MVT & Hàm phụ"
+  - "[Pattern] Định lý giá trị trung bình"
 related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-MVT-Auxiliary]]"
   - "[[Pattern-GT-Taylor-Remainder]]"
   - "[[Pattern-GT-Differential-Inequality]]"
-  - "[[Pattern-GT-Fixed-Point]]"
+  - "[[bai giang ve ham so]]"
 ---
 
-# 📐 ĐỊNH LÝ GIÁ TRỊ TRUNG BÌNH (MVT), HÀM PHỤ & BĐT LANDAU - LÝ THUYẾT CHI TIẾT
+# 📐 ĐỊNH LÝ GIÁ TRỊ TRUNG BÌNH & KỸ THUẬT HÀM PHỤ - LÝ THUYẾT CHI TIẾT
 
-> **Mục đích**: Nắm vững bộ công cụ cốt lõi của Giải tích 1 biến trong OLP Toán Sinh viên: định lý Rolle, Lagrange, Cauchy, Darboux, kỹ thuật dựng hàm phụ $g(x)$ từ phương trình vi phân, định lý đếm số nghiệm và bất đẳng thức Landau liên hệ $M_0, M_1, M_2$. Đây là **dạng toán xuất hiện gần như mọi năm** (GT 2026 Tuần 2–3, `bai giang ve ham so`, Kỷ yếu 2015, 2019, 2022).
+> **Mục đích**: Nắm vững bộ công cụ kinh điển nhất của Giải tích OLP: Fermat, Rolle, Lagrange, Cauchy, Darboux; kỹ thuật dựng hàm phụ $g(x)$ từ biểu thức mục tiêu (nhân tử tích phân); phương pháp đếm nghiệm phương trình bằng đạo hàm lặp; và bất đẳng thức Landau liên hệ $\|f\|_\infty, \|f'\|_\infty, \|f''\|_\infty$. Xuất hiện gần như mọi năm trong đề OLP Toán Sinh Viên.
 
 ---
 
-## 1. NHẬN DẠNG (TỪ KHÓA NHẬN BIẾT & DẤU HIỆU ĐẶC TRƯNG)
+## 1. NHẬN DẠNG (KEYWORDS & DẤU HIỆU ĐẶC TRƯNG)
 
-- **Từ khóa**: Tồn tại $c \in (a, b)$ sao cho $f'(c) = \dots$, $f'(c) + p(c)f(c) = 0$, $f''(c) = 0$, số nghiệm tối đa của phương trình ($P(x) = 2^x$, $\sum a_i e^{\lambda_i x} = 0$), hàm khả vi không có gián đoạn loại 1 của đạo hàm (Darboux), $f \to 0$ và $f''$ bị chặn $\Rightarrow f' \to 0$, bất đẳng thức Landau ($M_1^2 \le 2 M_0 M_2$).
+- **Từ khóa**: Tồn tại $c \in (a,b)$ sao cho $f'(c) = \dots$, biểu thức tuyến tính chứa $f(c)$ và $f'(c)$ (như $f'(c) + \alpha f(c) = 0$, $x f'(x) + k f(x) = 0$), đếm số nghiệm thực tối đa của phương trình siêu việt ($P(x) = a^x$), hàm khả vi nhiều lần với $f(x_1) = f(x_2) = \dots = f(x_k)$, $f''$ bị chặn và $f(x) \to 0$, bất đẳng thức Landau ($M_1^2 \le 2 M_0 M_2$).
 - **Dạng toán OLP thường gặp**:
-  - Chứng minh tồn tại $c \in (a, b)$ thỏa mãn đẳng thức chứa $f(c), f'(c), f''(c)$ (ví dụ $f'(c) = k f(c)$, $f'(c) g(c) + f(c) g'(c) = 0$, $f'(c) = \frac{f(b)-f(a)}{g(b)-g(a)}g'(c)$).
-  - Chứng minh tồn tại $c$ sao cho $f^{(n)}(c) = 0$ khi biết giá trị của $f$ tại nhiều điểm hoặc điều kiện biên dạng tổ hợp Taylor.
-  - Chặn số nghiệm của phương trình kết hợp đa thức và hàm mũ/lượng giác bằng quy nạp theo Rolle.
-  - Suy ra tính hội tụ hoặc chặn của $f'(x)$ từ giả thiết trên $f(x)$ và $f''(x)$ (kiểu Landau–Kolmogorov).
-  - Chứng minh bất đẳng thức hàm khả vi bằng cách chọn điểm cực trị nội hoặc áp dụng Lagrange trên từng đoạn con.
+  - Chứng minh tồn tại $c \in (a,b)$ thỏa đẳng thức kết hợp $f(c), f'(c), f''(c)$ và $c$.
+  - Chứng minh tồn tại $x_1, x_2 \in (a,b)$ thỏa liên hệ giữa $f'(x_1)$ và $f'(x_2)$ (Lagrange + Cauchy).
+  - Chứng minh phương trình $P(x) = e^x$ hoặc tổng hàm mũ có không quá $n$ nghiệm thực.
+  - Đánh giá chặn trên của $|f'(x)|$ hoặc chứng minh $f'(x) \to 0$ khi $f(x) \to 0$ và $f''$ bị chặn.
+  - Bài toán tồn tại $c$ chứa đồng thời tích phân $\int_a^c f(t)\,dt$ và $f(c)$.
 
 ---
 
-## 2. CÁC ĐỊNH LÝ VÀ HỆ THỐNG CÔNG THỨC CỐT LÕI
+## 2. CÁC ĐỊNH LÝ CỐT LÕI (BỘ CÔNG CỤ MVT)
 
-### 2.1. Bộ Tứ Định Lý Kinh Điển (Fermat – Rolle – Lagrange – Cauchy)
+### 2.1. Năm định lý nền tảng
 
-> [!theorem] **1. Định lý Fermat**
-> Nếu $f$ đạt cực trị địa phương tại điểm trong $c \in (a, b)$ và $f$ khả vi tại $c$, thì $f'(c) = 0$.
+| Định lý | Điều kiện | Kết luận | Vai trò chính |
+|---|---|---|---|
+| **Fermat** | $f$ đạt cực trị địa phương tại $c \in (a,b)$, khả vi tại $c$ | $f'(c) = 0$ | Phản chứng qua điểm đạt cực đại/tiểu |
+| **Rolle** | $f \in C[a,b]$, khả vi trên $(a,b)$, $f(a)=f(b)$ | $\exists c \in (a,b): f'(c)=0$ | Cốt lõi cho mọi bài toán dựng hàm phụ |
+| **Lagrange** | $f \in C[a,b]$, khả vi trên $(a,b)$ | $\exists c \in (a,b): f'(c) = \frac{f(b)-f(a)}{b-a}$ | Ước lượng sai phân $f(b)-f(a)$, tính đơn điệu |
+| **Cauchy** | $f, g \in C[a,b]$, khả vi trên $(a,b)$ | $\exists c \in (a,b): (f(b)-f(a))g'(c) = (g(b)-g(a))f'(c)$ | Liên hệ tỉ số đạo hàm, bài toán hai điểm $x_1, x_2$ |
+| **Darboux** | $f$ khả vi trên $[a,b]$ (không cần $f'$ liên tục) | $f'$ nhận mọi giá trị giữa $f'(a)$ và $f'(b)$ | Dùng thay IVT cho đạo hàm $f'$ |
 
-> [!theorem] **2. Định lý Rolle**
-> Cho $f$ liên tục trên $[a, b]$, khả vi trên $(a, b)$ và $f(a) = f(b)$. Khi đó tồn tại $c \in (a, b)$ sao cho $f'(c) = 0$.
->
-> **Hệ quả đếm nghiệm**: Nếu $f \in C^n(I)$ có ít nhất $m$ nghiệm phân biệt (tính cả bội) trên khoảng $I$, thì $f^{(k)}$ có ít nhất $m - k$ nghiệm trên $I$ (với $k < m$). Đặc biệt, nếu $f^{(n)}$ có tối đa $r$ nghiệm thì $f$ có tối đa $r + n$ nghiệm.
+### 2.2. Định lý Rolle mở rộng & Định lý Rolle lặp
 
-> [!theorem] **3. Định lý Lagrange (MVT)**
-> Cho $f$ liên tục trên $[a, b]$, khả vi trên $(a, b)$. Tồn tại $c \in (a, b)$ sao cho:
-> $$ f'(c) = \frac{f(b) - f(a)}{b - a} $$
+> [!theorem] **Rolle mở rộng (trên khoảng vô hạn hoặc hở)**
+> Nếu $f$ khả vi trên $(a, b)$ (với $-\infty \le a < b \le +\infty$) và $\lim_{x \to a^+} f(x) = \lim_{x \to b^-} f(x) = L \in \mathbb{R} \cup \{-\infty, +\infty\}$ (cùng hữu hạn, hoặc cùng $+\infty$, hoặc cùng $-\infty$), thì tồn tại $c \in (a,b)$ sao cho $f'(c) = 0$.
 
-> [!theorem] **4. Định lý Cauchy (MVT mở rộng)**
-> Cho $f, g$ liên tục trên $[a, b]$, khả vi trên $(a, b)$ và $g'(x) \neq 0$ với mọi $x \in (a, b)$. Khi đó tồn tại $c \in (a, b)$ sao cho:
-> $$ \frac{f'(c)}{g'(c)} = \frac{f(b) - f(a)}{g(b) - g(a)} $$
+> [!theorem] **Hệ quả đếm nghiệm (Rolle lặp)**
+> Nếu $f \in C^n(I)$ có ít nhất $n+1$ nghiệm thực phân biệt (hoặc tính cả bội) trên khoảng $I$, thì $f^{(n)}$ có ít nhất $1$ nghiệm thực trên $I$.
+> - **Phản đảo (hay dùng nhất)**: Nếu $f^{(n)}(x) \neq 0$ với mọi $x \in I$, thì phương trình $f(x) = 0$ có **nhiều nhất $n$ nghiệm** trên $I$.
 
-### 2.2. Định Lý Darboux (Tính Chất Giá Trị Trung Gian Của Đạo Hàm)
-
-> [!theorem] **Định lý Darboux**
-> Nếu $f$ khả vi trên $[a, b]$ (kể cả khi $f'$ **không liên tục**) và $\gamma$ nằm giữa $f'(a)$ và $f'(b)$, thì tồn tại $c \in (a, b)$ sao cho $f'(c) = \gamma$.
->
-> **Hệ quả quan trọng**:
-> 1. Đạo hàm $f'$ không thể có điểm gián đoạn loại 1 (bước nhảy).
-> 2. Nếu $f'(x) \neq 0$ trên $(a, b)$, thì $f'$ giữ nguyên một dấu trên toàn khoảng $(a, b)$ $\Rightarrow f$ đơn điệu ngặt.
-
-### 2.3. Định Lý Rolle Suy Rộng Cho Đầu Mút Vô Cực & Vô Hạn
-
-> [!lemma] **Rolle tại $\pm \infty$**
-> Nếu $f$ khả vi trên $(a, +\infty)$, liên tục phải tại $a$, và $\lim_{x \to +\infty} f(x) = f(a)$, thì tồn tại $c \in (a, +\infty)$ sao cho $f'(c) = 0$.
-> *(Chứng minh: đặt $g(t) = f(a + \tan t)$ trên $[0, \pi/2)$ hoặc $x = a + \frac{t}{1-t}$ trên $[0, 1)$, mở rộng liên tục tại mút phải rồi dùng Rolle.)*
-
-### 2.4. Bất Đẳng Thức Landau – Kolmogorov (Bậc 2)
-
-Đặt $M_k = \sup_{x \in I} |f^{(k)}(x)|$.
+### 2.3. Bất đẳng thức Landau-Kolmogorov bậc 2
 
 > [!theorem] **Bất đẳng thức Landau**
-> Giả sử $f \in C^2(I)$ có $M_0 < \infty$ và $M_2 < \infty$:
-> - **Trên toàn đường thẳng $I = \mathbb{R}$**:
+> Đặt $M_k = \sup_{x \in I} |f^{(k)}(x)|$ với $f \in C^2(I)$ và $M_0, M_2 < \infty$:
+> - Trên toàn trục $I = \mathbb{R}$:
 >   $$ M_1 \le \sqrt{2 M_0 M_2} \iff M_1^2 \le 2 M_0 M_2 $$
-> - **Trên nửa đường thẳng $I = [0, +\infty)$**:
+> - Trên nửa trục $I = [0, +\infty)$:
 >   $$ M_1 \le 2\sqrt{M_0 M_2} \iff M_1^2 \le 4 M_0 M_2 $$
-> - **Trên đoạn hữu hạn $I = [a, b]$ có độ dài $L = b - a$**:
->   $$ M_1 \le \frac{2}{L} M_0 + \frac{L}{2} M_2 $$
-
-**Ý tưởng chứng minh chuẩn (phải thuộc lòng)**:
-Với $x \in \mathbb{R}$ và $h > 0$, khai triển Taylor bậc 2 tại $x$:
-$$ f(x + h) = f(x) + h f'(x) + \frac{h^2}{2} f''(\xi_1), \quad f(x - h) = f(x) - h f'(x) + \frac{h^2}{2} f''(\xi_2) $$
-Trừ hai đẳng thức:
-$$ |f'(x)| = \left|\frac{f(x+h) - f(x-h)}{2h} - \frac{h}{4}(f''(\xi_1) - f''(\xi_2))\right| \le \frac{M_0}{h} + \frac{h}{2} M_2 $$
-Chọn tối ưu $h = \sqrt{\frac{2 M_0}{M_2}}$ (khi $M_2 > 0$) thu ngay $|f'(x)| \le \sqrt{2 M_0 M_2}$.
-Trên $[0, +\infty)$ dùng $f(x + h) - f(x) = h f'(x) + \frac{h^2}{2} f''(\xi) \Rightarrow |f'(x)| \le \frac{2 M_0}{h} + \frac{h}{2} M_2$, cực tiểu theo $h = 2\sqrt{M_0 / M_2}$ cho $2\sqrt{M_0 M_2}$.
+> - **Hệ quả giới hạn (OLP 2022)**: Nếu $f \in C^2[0, +\infty)$, $\lim_{x\to+\infty} f(x) = 0$ và $f''$ bị chặn trên $[0, +\infty)$, thì $\lim_{x\to+\infty} f'(x) = 0$.
 
 ---
 
-## 3. BẢNG DỰNG HÀM PHỤ $g(x)$ (CHEATSHEET)
+## 3. BẢNG TRA CỨU DỰNG HÀM PHỤ (CHEATSHEET NHÂN TỬ TÍCH PHÂN)
 
-Cách tìm hàm phụ $g(x)$ để áp dụng Rolle cho đẳng thức cần chứng minh $F(c, f(c), f'(c)) = 0$: **coi $c$ là biến $x$, giải phương trình vi phân $F(x, y, y') = 0$ để tìm tích phân tổng quát $g(x, y) = C$**.
+Để chứng minh tồn tại $c$ thỏa phương trình $E(c, f(c), f'(c)) = 0$, ta giải phương trình vi phân tương ứng $E(x, y, y') = 0$ để tìm tích phân tổng quát $g(x, y) = C$, rồi chọn **hàm phụ $h(x) = g(x, f(x))$** sao cho $h'(c) = 0 \iff E(c, f(c), f'(c)) = 0$.
 
-| Đẳng thức cần chứng minh tại $c$ | Phương trình vi phân tương ứng | Hàm phụ $g(x)$ cần xét |
+| Biểu thức cần chứng minh $= 0$ tại $c$ | Phương trình vi phân tương ứng | Hàm phụ $h(x)$ cần dựng |
 |---|---|---|
-| $f'(c) + \alpha f(c) = 0$ | $y' + \alpha y = 0$ | $g(x) = e^{\alpha x} f(x)$ |
-| $f'(c) + p(c) f(c) = 0$ | $y' + p(x) y = 0$ | $g(x) = e^{P(x)} f(x)$ với $P' = p$ |
-| $c f'(c) + k f(c) = 0$ | $x y' + k y = 0$ | $g(x) = x^k f(x)$ |
-| $f'(c) h(c) + f(c) h'(c) = 0$ | $(fh)' = 0$ | $g(x) = f(x) h(x)$ |
-| $f'(c) h(c) - f(c) h'(c) = 0$ | $(f/h)' = 0$ | $g(x) = \dfrac{f(x)}{h(x)}$ |
-| $f'(c) = \dfrac{f(c)}{c}$ | $\dfrac{y'}{y} = \dfrac{1}{x}$ | $g(x) = \dfrac{f(x)}{x}$ |
-| $f'(c) \cos c - f(c) \sin c = 0$ | $(f \cos x)' = 0$ | $g(x) = f(x) \cos x$ |
-| $f'(c) + f^2(c) = 0$ | $\dfrac{y'}{y^2} = -1$ | $g(x) = x - \dfrac{1}{f(x)}$ |
-| $\dfrac{f'(c)}{1 + f^2(c)} = k$ | $(\arctan y - kx)' = 0$ | $g(x) = \arctan f(x) - k x$ |
-| $f'(c) = f(c)^2 + 1$ | $(\arctan y - x)' = 0$ | $g(x) = \arctan f(x) - x$ |
-| $\sum_{k=0}^n \frac{f^{(k)}(b)(b-a)^k}{k!} = \sum_{k=0}^n \frac{f^{(k)}(a)(b-a)^k}{k!}$ | Đa thức Taylor hai đầu | Dựng $g(t) = \sum_{k=0}^n \frac{f^{(k)}(t)(b-t)^k}{k!} - \dots$ |
+| $f'(c) + \alpha f(c) = 0$ | $y' + \alpha y = 0$ | $h(x) = e^{\alpha x} f(x)$ |
+| $f'(c) + p(c) f(c) = 0$ | $y' + p(x) y = 0$ | $h(x) = e^{\int p(x)\,dx} f(x)$ |
+| $c f'(c) + k f(c) = 0$ | $x y' + k y = 0$ | $h(x) = x^k f(x)$ |
+| $c f'(c) - k f(c) = 0$ | $x y' - k y = 0$ | $h(x) = \dfrac{f(x)}{x^k}$ |
+| $f'(c) g(c) + f(c) g'(c) = 0$ | $(fg)' = 0$ | $h(x) = f(x) g(x)$ |
+| $f'(c) g(c) - f(c) g'(c) = 0$ | $(f/g)' = 0$ | $h(x) = \dfrac{f(x)}{g(x)}$ |
+| $f'(c) \tan c + f(c) = 0$ | $y' \sin x + y \cos x = 0$ | $h(x) = f(x) \sin x$ |
+| $f'(c) - \alpha \sqrt{1 - f(c)^2} = 0$ | $\dfrac{y'}{\sqrt{1-y^2}} = \alpha$ | $h(x) = \arcsin(f(x)) - \alpha x$ |
+| $f(c) = \alpha \int_a^c f(t)\,dt$ | $F' - \alpha F = 0$ ($F = \int_a^x f$) | $h(x) = e^{-\alpha x} \int_a^x f(t)\,dt$ |
+| $c f(c) = k \int_a^c f(t)\,dt$ | $x F' - k F = 0$ | $h(x) = x^{-k} \int_a^x f(t)\,dt$ |
+| $f''(c) + \lambda f(c) = 0$ | Xem $f(a)=f(b)=0$, xét dấu cực trị | Hoặc nhân với $f'(x)$: $(f')^2 + \lambda f^2$ |
+
+### Quy trình giải chuẩn 4 bước
+
+| Bước | Hành động | Kiểm tra |
+|---|---|---|
+| **1** | Đưa đẳng thức cần chứng minh về dạng $E(c, f(c), f'(c)) = 0$ | Nếu có 2 điểm $c_1, c_2$, nghĩ đến tách đoạn hoặc Cauchy |
+| **2** | Giải nhanh PTVP tách biến/tuyến tính bậc 1 để tìm hàm phụ $h(x)$ | Thử đạo hàm ngược lại xem $h'(c) = 0$ có kéo theo điều phải chứng minh không |
+| **3** | Kiểm tra điều kiện Rolle/Lagrange cho $h(x)$ trên $[a,b]$ | Kiểm tra $h$ không chia cho $0$, xác định tại hai đầu mút |
+| **4** | Nếu $h(a) \neq h(b)$, kiểm tra $h'(a), h'(b)$ cùng dấu hoặc xét cực trị nội | Dùng Darboux hoặc Fermat tại điểm đạt $\max/\min$ trên $[a,b]$ |
 
 ---
 
-## 4. CÁC TRƯỜNG HỢP ĐẶC BIỆT & CẠM BẪY THƯỜNG GẶP
+## 4. CÁC CẠM BẪY THƯỜNG GẶP
 
-| Trường hợp | Nhận diện | Cách xử lý |
-|---|---|---|
-| Không cho $f(a)=f(b)$ mà cho điều kiện tích phân $\int_a^b f = 0$ | Cần tìm $c$ với $f'(c)=\dots$ hoặc $f(c)=0$ | Đặt nguyên hàm $F(x) = \int_a^x f(t)\,dt \Rightarrow F(a) = F(b) = 0$, dùng Rolle cho $F$ |
-| Cần điểm $c$ thỏa bất đẳng thức ($f'(c) \le \dots$) | Không nhất thiết tìm nghiệm của $g' = 0$ | Dùng Lagrange trên 2 đoạn $[a, m], [m, b]$ rồi lấy trung bình/so sánh, hoặc chứng minh phản chứng |
-| Hàm $f$ chỉ khả vi mà không có $f'$ liên tục | Bài có vẻ cần IVT cho $f'$ | **Dùng Darboux**, tuyệt đối không giả sử $f'$ liên tục |
-| Đề cho $f(x) \to 0$ khi $x \to +\infty$ và $f''$ bị chặn | Hỏi $\lim_{x \to +\infty} f'(x) = 0$ | Áp dụng Landau trên $[X, +\infty)$: $\sup_{x \ge X} |f'(x)| \le 2\sqrt{M_0(X) M_2} \to 0$ |
-
-> [!warning] **Sai lầm thường gặp**
-> - ❌ **Áp dụng Cauchy quên kiểm tra $g'(x) \neq 0$** (và $g(b) \neq g(a)$). Nếu $g'$ có thể bằng $0$, dùng hàm phụ $H(x) = [f(b)-f(a)] g(x) - [g(b)-g(a)] f(x)$ rồi dùng Rolle để thu $[f(b)-f(a)]g'(c) = [g(b)-g(a)]f'(c)$.
-> - ❌ **Áp dụng L'Hôpital ngược chiều**: $\lim f'/g'$ không tồn tại không suy ra $\lim f/g$ không tồn tại.
-> - ❌ **Nghĩ $f(x) \to 0$ và $f'$ bị chặn kéo theo $f'(x) \to 0$**: SAI! Phản ví dụ kinh điển là $f(x) = \frac{\sin(x^2)}{x}$ ($f \to 0$, $f'$ bị chặn nhưng không tiến về $0$; phải cần $f''$ bị chặn mới suy ra $f' \to 0$).
-> - ❌ **Quên xét dấu chia khi đặt $g(x) = f(x)/h(x)$**: Cần kiểm tra $h(x) \neq 0$ trên $[a, b]$ trước khi chia.
+> [!warning] **Sai lầm cần tránh khi trình bày OLP**
+> - ❌ **Chia cho $g(x)$ hoặc $x^k$ khi điểm $0$ nằm trong $[a,b]$**: Luôn kiểm tra $g(x) \neq 0$ trên $[a,b]$; nếu $a = 0$ và muốn xét $f(x)/x$, phải tách riêng trường hợp tại $0$ hoặc xét dạng tích $x^k F(x)$.
+> - ❌ **Nhầm hằng số bất đẳng thức Landau**: Trên $\mathbb{R}$ là $\sqrt{2 M_0 M_2}$, nhưng trên $[0, +\infty)$ hay đoạn ngắn $[a,b]$ thì phải cẩn thận — trên đoạn $[a,b]$ hẹp, bước $h$ tối ưu $\sqrt{2M_0/M_2}$ có thể vượt quá độ dài đoạn, khi đó $M_1 \le \frac{2M_0}{b-a} + \frac{b-a}{2}M_2$.
+> - ❌ **Quên xét trường hợp biên ở bài toán $\arcsin(f(x))$**: Đạo hàm $\arcsin(f(x))$ chỉ tồn tại khi $|f(x)| < 1$; phải xử lý riêng trường hợp tồn tại $x_0 \in (a,b)$ mà $|f(x_0)| = 1$ (khi đó $x_0$ là cực trị nội nên $f'(x_0)=0$).
+> - ❌ **Dùng IVT cho $f'$ mà quên $f'$ không nhất thiết liên tục**: Phải trích dẫn **Định lý Darboux**, không viết "vì $f'$ liên tục".
 
 ---
 
 ## 5. VÍ DỤ MINH HỌA NHANH
 
-**Ví dụ 1**: Cho $f \in C^2[0, 2]$ thỏa $f(0) = 2024$, $f(1) = 2025$, $f(2) = 2026$. Chứng minh tồn tại $c \in (0, 2)$ sao cho $f''(c) = 0$.
-> **Giải**:
-> Áp dụng định lý Lagrange trên $[0, 1]$ và $[1, 2]$:
-> - Tồn tại $c_1 \in (0, 1)$ sao cho $f'(c_1) = \frac{f(1)-f(0)}{1-0} = 1$.
-> - Tồn tại $c_2 \in (1, 2)$ sao cho $f'(c_2) = \frac{f(2)-f(1)}{2-1} = 1$.
-> Vì $f'(c_1) = f'(c_2) = 1$, áp dụng định lý Rolle cho $f'$ trên $[c_1, c_2]$ $\Rightarrow \exists c \in (c_1, c_2) \subset (0, 2)$ sao cho $f''(c) = 0$.
+**Ví dụ 1 (Đếm nghiệm bằng Rolle lặp):** Chứng minh với mọi đa thức $P(x)$ bậc $n$, phương trình $P(x) = 2^x$ có nhiều nhất $n+1$ nghiệm thực.
+> **Giải**: Xét $g(x) = 2^x - P(x) \in C^\infty(\mathbb{R})$. Giả sử $g$ có ít nhất $n+2$ nghiệm thực phân biệt. Áp dụng định lý Rolle $n+1$ lần liên tiếp, tồn tại $c \in \mathbb{R}$ sao cho $g^{(n+1)}(c) = 0$. Nhưng $P^{(n+1)}(x) \equiv 0$, nên $g^{(n+1)}(x) = (\ln 2)^{n+1} 2^x > 0$ với mọi $x \in \mathbb{R}$, mâu thuẫn.
 
-**Ví dụ 2**: Cho $f \in C^1[0, 1]$ thỏa $f(0) = 0$ và $f(1) = 1$. Chứng minh tồn tại $c \in (0, 1)$ sao cho $f'(c) + 2c f(c) = 2c e^{c^2 - 1}$... hay đơn giản hơn: $f'(c) + f(c) = e^c \cdot \frac{e - 0}{...}$ — Xét $g(x) = e^x f(x) - e x$:
-$g(0) = 0$, $g(1) = e \cdot 1 - e = 0$. Theo Rolle, tồn tại $c \in (0, 1)$ sao cho $g'(c) = 0 \iff e^c(f'(c) + f(c)) = e \iff f'(c) + f(c) = e^{1-c}$.
+**Ví dụ 2 (Hàm phụ từ tích phân — `bai giang ve ham so.pdf`):** Cho $f \in C[a,b]$, $a \ge 0$, $\int_a^b f(t)\,dt = 0$. Chứng minh với mọi $\alpha \in \mathbb{R}$, tồn tại $c \in (a,b)$ sao cho $\int_a^c f(t)\,dt = \alpha f(c)$ (khi $\alpha \neq 0$).
+> **Giải**: Đặt $F(x) = \int_a^x f(t)\,dt$, suy ra $F(a) = F(b) = 0$ và $F'(x) = f(x)$. Xét $h(x) = e^{-x/\alpha} F(x)$. Ta có $h(a) = h(b) = 0$. Theo Rolle, $\exists c \in (a,b)$ sao cho $h'(c) = e^{-c/\alpha}\left(f(c) - \frac{1}{\alpha} F(c)\right) = 0 \implies \int_a^c f(t)\,dt = \alpha f(c)$.
 
 ---
 
 ## 6. LIÊN KẾT
 
 - **File bài tập**: [[Pattern-Ex-GT-MVT-Auxiliary]]
-- **MOC liên quan**: [[01-MOC-Giai-Tich]]
-- **Bài giảng liên quan**: [[bai giang ve ham so]], [[Tai Lieu Giai Tich]], [[olp-2026-lectures]]
-- **Nguồn PDF**: ![[olympic notes/2026/pdf_sources/Giải tích tuần 2 (Đạo hàm).pdf]], ![[olympic notes/2026/pdf_sources/Giải tích tuần 3 (Đạo hàm (tiếp theo)).pdf]]
-- **Kỷ yếu**: [[ky-yeu-olp]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich]]
+- **Tài liệu nguồn**: [[bai giang ve ham so]], [[Tai Lieu Giai Tich]], [[olp-2026-lectures]]
+- **Kỷ yếu liên quan**: [[ky-yeu-olp]] (2015, 2019, 2022)

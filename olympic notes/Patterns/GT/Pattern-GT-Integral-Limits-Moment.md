@@ -1,5 +1,5 @@
 ---
-title: "[Pattern] Giới Hạn Dưới Dấu Tích Phân, Đối Xứng & Ràng Buộc Moment"
+title: "[Pattern] Giới Hạn Tích Phân, Đối Xứng & Ràng Buộc Moment"
 date: 2026-12-11
 tags:
   - OLP/ly-thuyet
@@ -7,123 +7,104 @@ tags:
   - OLP/gt
   - OLP/giai-tich/tich-phan
 aliases:
-  - "[Pattern] Giới hạn tích phân và Moment"
+  - "[Pattern] Giới hạn tích phân & Moment"
 related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-Integral-Limits-Moment]]"
   - "[[Pattern-GT-Integral-Inequalities]]"
-  - "[[Pattern-GT-Parametric-Integral]]"
   - "[[Pattern-GT-Riemann-Sum-Limit]]"
+  - "[[Tai Lieu Giai Tich]]"
 ---
 
-# 📐 GIỚI HẠN DƯỚI DẤU TÍCH PHÂN, ĐỐI XỨNG & RÀNG BUỘC MOMENT - LÝ THUYẾT CHI TIẾT
+# 📐 GIỚI HẠN TÍCH PHÂN, ĐỐI XỨNG & RÀNG BUỘC MOMENT - LÝ THUYẾT CHI TIẾT
 
-> **Mục đích**: Nắm trọn bộ kỹ thuật tích phân 1 biến "đặc sản" của OLP Toán Sinh viên Việt Nam mà không cần đến lý thuyết độ đo Lebesgue: tính giới hạn tích phân dạng $\int_0^1 n x^n f(x)\,dx$, chuẩn $L^p$ tiến về $\max |f|$, định lý giá trị trung bình cho tích phân (MVT tích phân), khai thác tính đối xứng và kỹ thuật tách đoạn / hàm thử với ràng buộc moment ($\int_0^1 f = 0, \int_0^1 x^k f = 1$). Xuất hiện dày đặc ở GT 2026 Tuần 4–6 và Kỷ yếu 2016, 2017, 2023.
+> **Mục đích**: Làm chủ 3 lớp bài tích phân xác định hay ra nhất trong đề OLP Toán Sinh Viên (chiếm tỉ trọng cực cao ở Kỷ yếu 2016, 2017, 2019, 2023 và GT 2026 Tuần 4–6): (1) Giới hạn của tích phân chứa tham số rời rạc $n$ ($\lim n \int_0^1 x^n f(x)\,dx$, $\lim \|f\|_p$, bổ đề Riemann-Lebesgue); (2) Đổi biến đối xứng và Định lý giá trị trung bình tích phân; (3) Đánh giá $\max |f|$ khi biết các điều kiện moment $\int_a^b x^k f(x)\,dx$.
 
 ---
 
-## 1. NHẬN DẠNG (TỪ KHÓA NHẬN BIẾT & DẤU HIỆU ĐẶC TRƯNG)
+## 1. NHẬN DẠNG (KEYWORDS & DẤU HIỆU ĐẶC TRƯNG)
 
-- **Từ khóa**: $\lim_{n \to \infty} \int_0^1 n x^n f(x)\,dx$, $\lim_{n \to \infty} n \left(n \int_0^1 x^n f(x)\,dx - f(1)\right)$, $\lim_{p \to \infty} \left(\int_a^b |f(x)|^p\,dx\right)^{1/p} = \max |f|$, $\lim_{n \to \infty} \int_a^b f(x) \sin(nx)\,dx = 0$ (Riemann–Lebesgue), $\int_a^b f(x) g(x)\,dx = f(c) \int_a^b g(x)\,dx$, tích phân đối xứng ($x \mapsto a + b - x$), điều kiện moment ($\int_0^1 f = 0, \int_0^1 x^2 f = 1 \Rightarrow \exists x: |f(x)| > C$), hàm trực giao với đa thức ($\int_a^b x^k f(x)\,dx = 0$).
+- **Từ khóa**: $\lim_{n\to\infty} n \int_0^1 x^n f(x)\,dx$, $\lim_{n\to\infty} \int_a^b f(x) \sin(nx)\,dx$, $\lim_{p\to\infty} \left(\int_a^b |f(x)|^p\,dx\right)^{1/p}$, $\int_0^\pi x f(\sin x)\,dx$, $\int_a^b f(x)\,dx = 0$ và $\int_a^b x^k f(x)\,dx = c \Rightarrow \exists x_0: |f(x_0)| > M$, tồn tại $c \in (a,b)$ sao cho $\int_a^b f(x) g(x)\,dx = f(c) \int_a^b g(x)\,dx$.
 - **Dạng toán OLP thường gặp**:
-  - Tính giới hạn tích phân có nhân tập trung tại biên $x = 1$ (hoặc tại một điểm cực đại $x_0$): $\int_0^1 n x^n f(x)\,dx$, $\int_0^1 (f(x))^n\,dx$.
-  - Chứng minh bổ đề Riemann–Lebesgue sơ cấp bằng tích phân từng phần (hoặc xấp xỉ hàm bậc thang).
-  - Cho các ràng buộc moment (ví dụ $\int_0^1 f = 0$, $\int_0^1 x^2 f = 1$), chứng minh tồn tại điểm $x_0$ hoặc khoảng $(a, b)$ mà $|f(x)| > C$ (hoặc chặn dưới $\int_0^1 f^2$).
-  - Chứng minh hàm liên tục $f$ có ít nhất $m$ lần đổi dấu trên $(a, b)$ từ giả thiết trực giao $\int_a^b x^k f(x)\,dx = 0$ ($k = 0, 1, \dots, m-1$).
-  - Tính tích phân khó bằng phép thế đối xứng $x = a + b - t$ (như $\int_0^\pi x f(\sin x)\,dx$).
+  - Tính giới hạn tích phân có nhân tập trung tại biên $x = 1$ (như $x^n$) hoặc nhân dao động nhanh ($\sin nx$, $|\sin nx|$).
+  - Chứng minh $\lim_{p\to\infty} \|f\|_p = \max_{[a,b]} |f|$ bằng kỹ thuật kẹp trên lân cận điểm đạt cực đại.
+  - Dùng phép đổi biến $x \mapsto a + b - x$ để triệt tiêu hệ số tuyến tính hoặc đưa mẫu về đối xứng.
+  - Từ ràng buộc moment $\int_0^1 f = 0, \int_0^1 x^k f = 1$, chọn hằng số $c$ tối ưu sao cho $\int_0^1 |x^k - c|\,dx$ nhỏ nhất (trung vị) để chặn dưới $\max |f|$.
 
 ---
 
-## 2. CÁC ĐỊNH LÝ VÀ KỸ THUẬT CỐT LÕI
+## 2. CÁC ĐỊNH LÝ & CÔNG THỨC CỐT LÕI
 
-### 2.1. Định Lý Giá Trị Trung Bình Cho Tích Phân (MVT Tích Phân)
+### 2.1. Giới hạn tích phân với nhân $x^n$ và nhân tuần hoàn
 
-> [!theorem] **Định lý Giá trị trung bình thứ nhất (MVT1)**
-> Cho $f$ liên tục trên $[a, b]$ và $g$ khả tích, **không đổi dấu** trên $[a, b]$. Khi đó tồn tại $c \in [a, b]$ sao cho:
-> $$ \int_a^b f(x) g(x)\,dx = f(c) \int_a^b g(x)\,dx $$
+> [!theorem] **Giới hạn tích phân tập trung biên $x^n$**
+> 1. Nếu $f \in C[0, 1]$ thì:
+>    $$ \lim_{n \to \infty} n \int_0^1 x^n f(x)\,dx = f(1) $$
+> 2. Nếu $f \in C^1[0, 1]$ thì:
+>    $$ \lim_{n \to \infty} n^2 \left( \int_0^1 x^n f(x)\,dx - \frac{f(1)}{n+1} \right) = -f'(1) $$
+> 3. **Kỹ thuật chứng minh chuẩn (tách đoạn tại $1 - \delta$)**:
+>    Viết $(n+1)\int_0^1 x^n f(x)\,dx - f(1) = (n+1)\int_0^1 x^n [f(x) - f(1)]\,dx$, rồi tách $\int_0^1 = \int_0^{1-\delta} + \int_{1-\delta}^1$:
+>    - Trên $[1-\delta, 1]$: dùng tính liên tục $|f(x) - f(1)| < \varepsilon$.
+>    - Trên $[0, 1-\delta]$: $|f(x)-f(1)| \le 2M$ và $(n+1)\int_0^{1-\delta} x^n\,dx = (1-\delta)^{n+1} \to 0$.
 
-> [!theorem] **Định lý Giá trị trung bình thứ hai (Bonnet)**
-> Cho $f$ đơn điệu và không âm trên $[a, b]$, $g$ liên tục trên $[a, b]$:
-> - Nếu $f$ giảm (và $f \ge 0$), tồn tại $\xi \in [a, b]$ sao cho $\int_a^b f(x) g(x)\,dx = f(a) \int_a^\xi g(x)\,dx$.
-> - Nếu $f$ tăng (và $f \ge 0$), tồn tại $\xi \in [a, b]$ sao cho $\int_a^b f(x) g(x)\,dx = f(b) \int_\xi^b g(x)\,dx$.
-
-### 2.2. Bộ Công Thức Giới Hạn Tích Phân Kinh Điển
-
-> [!theorem] **1. Nhân lũy thừa tập trung tại $x = 1$**
-> Cho $f$ liên tục trên $[0, 1]$:
-> $$ \lim_{n \to \infty} n \int_0^1 x^n f(x)\,dx = f(1) $$
-> Nếu $f$ khả vi tại $1$ (hoặc $f \in C^1[0, 1]$), lấy khai triển bậc tiếp theo:
-> $$ \lim_{n \to \infty} n \left( n \int_0^1 x^n f(x)\,dx - f(1) \right) = -f(1) - f'(1) $$
-> *(Chú ý hệ số chính xác! Vì $\int_0^1 n x^n\,dx = \frac{n}{n+1} = 1 - \frac{1}{n+1}$, nên $n\left(n\int_0^1 x^n f - f(1)\right) = -\frac{n}{n+1} f(1) + n^2 \int_0^1 x^n (f(x) - f(1))\,dx \to -f(1) - f'(1)$. Còn nếu dùng $(n+1)\int_0^1 x^n f(x)\,dx$ thì hiệu với $f(1)$ nhân $n$ tiến tới $-f'(1)$!)*
-
-> [!theorem] **2. Giới hạn chuẩn $L^p$ về chuẩn cực đại $L^\infty$**
-> Cho $f$ liên tục trên $[a, b]$:
+> [!theorem] **Giới hạn chuẩn $L^p$ về chuẩn cực đại**
+> Nếu $f \in C[a, b]$ ($a < b$), thì:
 > $$ \lim_{p \to +\infty} \left( \int_a^b |f(x)|^p\,dx \right)^{1/p} = \max_{x \in [a, b]} |f(x)| $$
 
-> [!theorem] **3. Bổ đề Riemann–Lebesgue (bản sơ cấp)**
-> Cho $f \in C[a, b]$ (hoặc khả tích Riemann trên $[a, b]$):
-> $$ \lim_{\lambda \to +\infty} \int_a^b f(x) \sin(\lambda x)\,dx = \lim_{\lambda \to +\infty} \int_a^b f(x) \cos(\lambda x)\,dx = 0 $$
-> *(Với $f \in C^1[a, b]$, chỉ cần tích phân từng phần 1 dòng; với $f$ chỉ liên tục, dùng độ biến thiên đều xấp xỉ bởi hàm bậc thang hoặc chia đôi chu kỳ $\pi/\lambda$.)*
+> [!theorem] **Bổ đề Riemann-Lebesgue & Trung bình hàm tuần hoàn (Fejér)**
+> 1. **Riemann-Lebesgue**: Nếu $f$ khả tích Riemann trên $[a, b]$ thì:
+>    $$ \lim_{\lambda \to +\infty} \int_a^b f(x)\sin(\lambda x)\,dx = \lim_{\lambda \to +\infty} \int_a^b f(x)\cos(\lambda x)\,dx = 0 $$
+> 2. **Định lý Fejér (rất hay gặp ở OLP)**: Nếu $f \in C[a, b]$ và $g: \mathbb{R} \to \mathbb{R}$ tuần hoàn chu kỳ $T > 0$, khả tích trên $[0, T]$, thì:
+>    $$ \lim_{n \to \infty} \int_a^b f(x) g(nx)\,dx = \left(\frac{1}{T} \int_0^T g(t)\,dt\right) \int_a^b f(x)\,dx $$
+>    - *Ví dụ vàng*: Với $g(t) = |\sin t|$ ($T = \pi$), $\frac{1}{\pi}\int_0^\pi |\sin t|\,dt = \frac{2}{\pi} \implies \lim_{n\to\infty} \int_a^b f(x)|\sin(nx)|\,dx = \frac{2}{\pi} \int_a^b f(x)\,dx$.
 
-### 2.3. Kỹ Thuật Tách Đoạn & Đa Thức Thử Với Ràng Buộc Moment
+### 2.2. Định lý Giá trị Trung bình Tích phân & Công thức Đối xứng
 
-Đây là kỹ thuật "chìa khóa vàng" giải các bài OLP 2017, 2023:
+> [!theorem] **Định lý GTTB Tích phân (thứ nhất & tổng quát)**
+> Nếu $f, g \in C[a, b]$ và $g(x)$ **không đổi dấu** trên $[a, b]$, thì tồn tại $c \in (a, b)$ sao cho:
+> $$ \int_a^b f(x) g(x)\,dx = f(c) \int_a^b g(x)\,dx $$
 
-> [!tip] **Chiến lược cho ràng buộc moment $\int_a^b x^k f(x)\,dx = m_k$**
-> 1. **Tìm cực trị chuẩn $L^\infty$** (chứng minh $\exists x: |f(x)| > C$):
->    Tìm một hàm $h(x)$ là tổ hợp tuyến tính của các hàm moment (ví dụ $h(x) = x^2 - c$ khi biết $\int_0^1 f = 0, \int_0^1 x^2 f = 1$) sao cho:
->    $$ \int_0^1 (x^2 - c) f(x)\,dx = 1 \implies 1 \le \left(\max_{[0,1]} |f|\right) \int_0^1 |x^2 - c|\,dx $$
->    **Chọn tối ưu $c$** để $\int_0^1 |x^2 - c|\,dx$ đạt giá trị nhỏ nhất (xảy ra khi điểm đổi dấu $\sqrt{c}$ chia đôi đoạn $[0, 1]$, tức $\sqrt{c} = \frac{1}{2} \implies c = \frac{1}{4}$!).
->    Khi đó $\int_0^1 \left|x^2 - \frac{1}{4}\right|\,dx = \frac{1}{4} \implies \max |f| \ge 4$ (thậm chí $> 4$ vì $f$ liên tục không thể bằng $\pm 4 \cdot \operatorname{sgn}(x^2 - 1/4)$!).
-> 2. **Tìm cực trị chuẩn $L^2$** (chặn dưới $\int_a^b f(x)^2\,dx$):
->    Dùng Cauchy–Schwarz với tổ hợp tuyến tính $P(x) = \sum c_k x^k$ (hoặc chiếu trực giao lên hệ đa thức Legendre).
-> 3. **Chứng minh $f$ có ít nhất $m$ nghiệm đổi dấu trên $(a, b)$**:
->    Giả sử phản chứng $f$ chỉ đổi dấu tại $r < m$ điểm $t_1, \dots, t_r \in (a, b)$. Dựng đa thức $P(x) = \prod_{j=1}^r (x - t_j)$ bậc $r \le m - 1$. Khi đó $P(x) f(x)$ không đổi dấu trên $[a, b]$ mà $\int_a^b P(x) f(x)\,dx = 0 \implies f \equiv 0$, mâu thuẫn.
+- **Phép đổi biến đối xứng (King's Rule)**:
+  $$ \int_a^b f(x)\,dx = \int_a^b f(a + b - x)\,dx = \frac{1}{2} \int_a^b \big[f(x) + f(a + b - x)\big]\,dx $$
+- **Hệ quả kinh điển**:
+  $$ \int_0^\pi x f(\sin x)\,dx = \frac{\pi}{2} \int_0^\pi f(\sin x)\,dx $$
 
-### 2.4. Phép Thế Đối Xứng (King's Property)
+### 2.3. Kỹ thuật Ràng buộc Moment (Tối ưu hằng số $L^1$ bằng trung vị)
 
-$$ \int_a^b f(x)\,dx = \int_a^b f(a + b - x)\,dx = \frac{1}{2} \int_a^b \big[f(x) + f(a + b - x)\big]\,dx $$
-Hệ quả hay gặp nhất:
-$$ \int_0^\pi x f(\sin x)\,dx = \frac{\pi}{2} \int_0^\pi f(\sin x)\,dx $$
+> [!tip] **Mẹo giải nhanh bài toán $\int_a^b f = 0, \int_a^b g(x) f(x)\,dx = C \Rightarrow \max |f| > M$**
+> - Với **mọi hằng số $c \in \mathbb{R}$**, vì $\int_a^b f(x)\,dx = 0$ nên:
+>   $$ |C| = \left| \int_a^b (g(x) - c) f(x)\,dx \right| \le \left(\max_{[a,b]} |f|\right) \cdot \int_a^b |g(x) - c|\,dx $$
+> - Để chặn dưới $\dfrac{|C|}{\int_a^b |g(x)-c|\,dx}$ lớn nhất, ta chọn $c$ cực tiểu hóa $\Phi(c) = \int_a^b |g(x) - c|\,dx$.
+> - Khi $g$ đơn điệu tăng trên $[a,b]$, nghiệm tối ưu luôn là **trung vị**: $c^* = g\!\left(\frac{a+b}{2}\right)$!
+> - **Bất đẳng thức chặt ($>$ thay vì $\ge$)**: Nếu $f$ liên tục và $g(x) - c^*$ đổi dấu tại $\frac{a+b}{2}$, dấu bằng đòi hỏi $f(x) = \pm M \operatorname{sgn}(g(x) - c^*)$ (nhảy gián đoạn tại trung điểm) $\implies$ vô lý $\implies$ suy ra $\max |f| > M$ (tồn tại cả một khoảng $(u,v)$ mà $|f| > M$).
 
 ---
 
-## 3. THUẬT TOÁN XỬ LÝ (CHEATSHEET)
+## 3. QUY TRÌNH GIẢI CHUẨN (CHEATSHEET)
 
-| Bước | Dấu hiệu đề bài | Kỹ thuật áp dụng ngay |
-|---|---|---|
-| 1 | $\lim \int_0^1 n x^n f(x)\,dx$ | Tách đoạn $[0, 1-\delta]$ (tiến về $0$ theo hàm mũ) và $[1-\delta, 1]$ (dùng tính liên tục tại $1$), hoặc đổi biến $t = x^n$ |
-| 2 | $\lim \left(\int_a^b |f|^p\right)^{1/p}$ | Chặn trên bằng $(b-a)^{1/p} M$; chặn dưới bằng chọn đoạn $[x_0-\delta, x_0+\delta]$ nơi $|f| \ge M - \varepsilon$ |
-| 3 | $\int_0^1 f = 0, \int_0^1 x^k f = 1 \Rightarrow |f| > C$ | Đặt $I(c) = \int_0^1 |x^k - c|\,dx$, tìm $c = (1/2)^k$ làm cực tiểu $I(c)$, dùng $1 \le M \cdot I(c)$ và xét dấu bằng |
-| 4 | $\int_a^b x^k f(x)\,dx = 0$ ($k < m$) | Phản chứng + dựng đa thức đổi dấu $P(x) = \prod (x - t_j)$ |
+| Dạng bài | Phản xạ đầu tiên |
+|---|---|
+| $\lim n \int_0^1 x^n f(x)\,dx$ | Tách $\int_0^{1-\delta} + \int_{1-\delta}^1$; nếu có $f \in C^1$, tích phân từng phần |
+| $\lim \left(\int_a^b |f|^p\right)^{1/p}$ | Chặn trên bằng $M(b-a)^{1/p}$; chặn dưới trên $[x_0-\delta, x_0+\delta]$ nơi $|f| \ge M - \varepsilon$ |
+| $\lim \int_a^b f(x) g(nx)\,dx$ | Dùng Fejér (chia $[a,b]$ thành các đoạn chu kỳ $\frac{T}{n}$, xấp xỉ $f$ bằng hàm bậc thang) |
+| $\int_0^1 f = 0, \int_0^1 x^k f = 1$ | Trừ $c \int_0^1 f = 0$, chọn $c = (1/2)^k$, tính $\int_0^1 |x^k - c|\,dx$, lập luận liên tục cho dấu $>$ |
+| Tích phân có $x$ nhân hàm đối xứng | Đặt $t = a + b - x$ rồi cộng hai tích phân |
 
 ---
 
 ## 4. CẠM BẪY THƯỜNG GẶP
 
-> [!warning] **Sai lầm thường gặp**
-> - ❌ **Nhầm giữa $n \int_0^1 x^n f(x)\,dx$ và $(n+1) \int_0^1 x^n f(x)\,dx$** khi tìm số hạng bậc hai $O(1/n)$: $(n+1)\int_0^1 x^n = 1$ đúng tuyệt đối, còn $n \int_0^1 x^n = 1 - \frac{1}{n+1}$ sinh thêm số hạng $-f(1)$!
-> - ❌ **Quên chỉ ra bất đẳng thức ngặt ($> 4$ thay vì $\ge 4$)** trong bài moment: phải lập luận rằng dấu bằng đòi hỏi $f(x) = \pm 4 \operatorname{sgn}(x^2 - 1/4)$ tại mọi điểm, mâu thuẫn với giả thiết $f$ **liên tục** tại $x = \frac{1}{2}$.
-> - ❌ **Áp dụng MVT1 khi $g(x)$ đổi dấu trên $[a, b]$**: Ví dụ $g(x) = \sin x$ trên $[-\pi, \pi]$ không dùng được MVT1!
+> [!warning] **Sai lầm cần tránh**
+> - ❌ **Dùng Định lý GTTB tích phân khi $g(x)$ đổi dấu trên $[a,b]$**: Nếu $g$ đổi dấu, kết luận $\int fg = f(c)\int g$ là **SAI**.
+> - ❌ **Chỉ chứng minh $\max |f| \ge 4$ khi đề đòi chứng minh tồn tại khoảng $(a,b)$ mà $|f(x)| > 4$**: Bắt buộc phải bác bỏ trường hợp dấu bằng bằng tính liên tục của $f$ tại điểm đổi dấu của $g(x) - c^*$.
+> - ❌ **Khi chứng minh $\lim \|f\|_p = M$, quên xét trường hợp $M = 0$**: Tách riêng $M = 0 \implies f \equiv 0$, sau đó mới giả sử $M > 0$ và chọn $0 < \varepsilon < M$.
+> - ❌ **Quên xét $x_0 = a$ hoặc $x_0 = b$** khi lấy lân cận điểm đạt cực đại $M = |f(x_0)|$: Nếu $x_0 = a$ thì lân cận là $[a, a+\delta]$ (độ dài $\delta$, không phải $2\delta$).
 
 ---
 
-## 5. VÍ DỤ MINH HỌA NHANH
-
-**Ví dụ**: Cho $f \in C[0, 1]$. Chứng minh $\lim_{n \to \infty} (n + 1) \int_0^1 x^n f(x)\,dx = f(1)$.
-> **Giải**:
-> Vì $(n+1)\int_0^1 x^n\,dx = 1$, ta có:
-> $$ \left| (n+1)\int_0^1 x^n f(x)\,dx - f(1) \right| = \left| (n+1)\int_0^1 x^n (f(x) - f(1))\,dx \right| $$
-> Cho trước $\varepsilon > 0$. Do $f$ liên tục tại $1$, tồn tại $\delta \in (0, 1)$ sao cho $|f(x) - f(1)| < \frac{\varepsilon}{2}$ với mọi $x \in [1-\delta, 1]$. Đặt $M = \max_{[0,1]} |f(x) - f(1)|$. Tách tích phân tại $1 - \delta$:
-> $$ \le (n+1)\int_0^{1-\delta} x^n M\,dx + (n+1)\int_{1-\delta}^1 x^n \frac{\varepsilon}{2}\,dx \le M (1 - \delta)^{n+1} + \frac{\varepsilon}{2} $$
-> Khi $n$ đủ lớn, $M (1 - \delta)^{n+1} < \frac{\varepsilon}{2}$, suy ra toàn biểu thức $< \varepsilon$. ĐPCM.
-
----
-
-## 6. LIÊN KẾT
+## 5. LIÊN KẾT
 
 - **File bài tập**: [[Pattern-Ex-GT-Integral-Limits-Moment]]
-- **MOC liên quan**: [[01-MOC-Giai-Tich]]
-- **Bài giảng liên quan**: [[Tai Lieu Giai Tich]], [[BDT tich phan 1]], [[BDT tich phan 2]]
-- **Nguồn PDF**: ![[olympic notes/2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf]], ![[olympic notes/2026/pdf_sources/Giải tích tuần 6.pdf]]
-- **Kỷ yếu**: [[ky-yeu-olp]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich]]
+- **Pattern liên quan**: [[Pattern-GT-Integral-Inequalities]], [[Pattern-GT-Riemann-Sum-Limit]], [[Pattern-GT-Parametric-Integral]]
+- **Tài liệu nguồn**: [[Tai Lieu Giai Tich]], [[ky-yeu-olp]] (2017, 2023)

@@ -1,5 +1,5 @@
 ---
-title: "[Pattern] Dãy Truy Hồi, Dãy Con Chẵn-Lẻ, Newton-Raphson & Dãy AGM"
+title: "[Pattern] Dãy Truy Hồi & Dãy Đặc Biệt (Đơn điệu, Chẵn-Lẻ, Newton, AGM, Tổng Truy Hồi)"
 date: 2026-12-11
 tags:
   - OLP/ly-thuyet
@@ -7,124 +7,107 @@ tags:
   - OLP/gt
   - OLP/giai-tich/day-so
 aliases:
-  - "[Pattern] Dãy truy hồi và Dãy đặc biệt"
+  - "[Pattern] Dãy truy hồi & Dãy đặc biệt"
 related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-Recurrence-Sequences]]"
   - "[[Pattern-GT-Cesaro-Stolz]]"
   - "[[Pattern-GT-Fixed-Point]]"
+  - "[[A collection of limits]]"
 ---
 
-# 📐 DÃY TRUY HỒI, DÃY CON CHẴN-LẺ, NEWTON-RAPHSON & DÃY AGM - LÝ THUYẾT CHI TIẾT
+# 📐 DÃY TRUY HỒI & DÃY ĐẶC BIỆT - LÝ THUYẾT CHI TIẾT
 
-> **Mục đích**: Hệ thống hóa đầy đủ kỹ thuật khảo sát hội tụ và tìm giới hạn cho các dãy số truy hồi $x_{n+1} = f(x_n)$, dãy ghép cặp (AGM), dãy Newton-Raphson, dãy xác định bởi phương trình ẩn hoặc tổng tích lũy, và định lý Toeplitz. Đây là **một trong những chủ đề xuất hiện nhiều nhất ở đề thi OLP Sinh viên** (GT 2026 Tuần 5–6, `một số loại dãy quan trọng (1).pdf`, Kỷ yếu 2017, 2019, 2023).
+> **Mục đích**: Hệ thống hóa toàn bộ kỹ thuật xử lý dãy số xác định bằng công thức truy hồi $x_{n+1} = f(x_n)$ (cả khi $f$ đồng biến lẫn nghịch biến), dãy hai thành phần AGM, dãy Newton-Raphson, dãy nghiệm phương trình phụ thuộc $n$, và dãy định nghĩa qua tổng $\sum_{k=1}^n x_k = g(n, x_n)$. Đây là nhóm bài kinh điển xuất hiện dày đặc trong đề OLP Toán Sinh Viên.
 
 ---
 
-## 1. NHẬN DẠNG (TỪ KHÓA NHẬN BIẾT & DẤU HIỆU ĐẶC TRƯNG)
+## 1. NHẬN DẠNG (KEYWORDS & DẤU HIỆU ĐẶC TRƯNG)
 
-- **Từ khóa**: Dãy truy hồi ($x_{n+1} = f(x_n)$), hàm lặp đồng biến ($f' \ge 0$), hàm lặp nghịch biến ($f' \le 0$), dãy con chẵn–lẻ ($x_{2n}, x_{2n+1}$), dãy Newton ($x_{n+1} = x_n - \frac{g(x_n)}{g'(x_n)}$), dãy trung bình số học – hình học (AGM), dãy xác định bởi nghiệm phương trình $P_n(x) = 0$, dãy cho bởi hệ thức tổng $\sum_{k=1}^n x_k = \phi(n, x_n)$, biến đổi lượng giác/hyperbolic ($x_n = \cos \theta_n$, $\tan \theta_n$, $\cosh \theta_n$), định lý Toeplitz.
+- **Từ khóa**: $x_{n+1} = f(x_n)$, tìm $\lim x_n$, chứng minh dãy hội tụ, dãy lặp Newton $x_{n+1} = x_n - \frac{g(x_n)}{g'(x_n)}$, dãy AGM ($a_{n+1} = \sqrt{a_n b_n}, b_{n+1} = \frac{a_n+b_n}{2}$), dãy xác định bởi nghiệm nhỏ nhất/lớn nhất của phương trình $P_n(x) = 0$, dãy cho bởi tổng $x_1 + \dots + x_n = \Phi(n, x_n)$, tốc độ hội tụ $x_n - L$.
 - **Dạng toán OLP thường gặp**:
-  - Chứng minh dãy $x_{n+1} = f(x_n)$ hội tụ và tìm giới hạn (cả trường hợp $f$ đồng biến lẫn $f$ nghịch biến).
-  - Chứng minh dãy ghép $(a_n, b_n)$ (như AGM, trung bình điều hòa – hình học) cùng hội tụ về một giới hạn chung.
-  - Tìm công thức tổng quát của dãy phi tuyến bằng phép đổi biến lượng giác hoặc hyperbolic (ví dụ $x_{n+1} = \frac{x_n^3 + 12 x_n}{3 x_n^2 + 4}$ hoặc $x_{n+1} = 2x_n^2 - 1$).
-  - Khảo sát tính đơn điệu và tìm giới hạn của dãy nghiệm $x_n$ của phương trình tham số $n$ (như $x^{2n} + c_1 x^{2n-2} + \dots + c_n = 0$ hoặc $x^n + x = 1$).
-  - Tính giới hạn dãy cho bởi hệ thức tổng $\sum_{k=1}^n f(k) = n^2 f(n)$ bằng cách khử tổng lấy sai phân.
+  - Xét tính đơn điệu và bị chặn của $x_{n+1} = f(x_n)$ khi $f$ đồng biến (một dãy đơn điệu) hoặc $f$ nghịch biến (hai dãy con $x_{2n}, x_{2n+1}$ đơn điệu ngược chiều).
+  - Rút ra dạng đóng nhờ đổi biến lượng giác/hyperbolic hoặc phép biến đổi tuyến tính phân thức $y_n = \frac{x_n - \alpha}{x_n - \beta}$.
+  - Khảo sát dãy nghiệm phương trình theo $n$ bằng cách thay $x_n$ vào $P_{n+1}$ để so sánh dấu.
+  - Khử tổng bằng cách lấy hiệu giữa chỉ số $n+1$ và $n$ để đưa về dãy truy hồi.
 
 ---
 
-## 2. CÁC ĐỊNH LÝ VÀ PHƯƠNG PHÁP CỐT LÕI
+## 2. CÁC ĐỊNH LÝ & PHƯƠNG PHÁP CỐT LÕI
 
-### 2.1. Quy Tắc Đơn Điệu Cho Dãy $x_{n+1} = f(x_n)$
+### 2.1. Phân loại dãy $x_{n+1} = f(x_n)$ theo tính đơn điệu của $f$
 
-Giả sử $f: I \to I$ liên tục trên khoảng đóng $I$ và $x_1 \in I$:
+> [!theorem] **Tiêu chuẩn đơn điệu cho dãy lặp $x_{n+1} = f(x_n)$**
+> Giả sử $f: I \to I$ liên tục trên đoạn đóng $I$:
+> 1. **Nếu $f$ đồng biến trên $I$**: Dãy $(x_n)$ **luôn đơn điệu**!
+>    - $x_2 \ge x_1 \implies (x_n)$ tăng.
+>    - $x_2 \le x_1 \implies (x_n)$ giảm.
+>    - Nếu $(x_n)$ bị chặn thì hội tụ về một điểm bất động $L = f(L)$.
+> 2. **Nếu $f$ nghịch biến trên $I$**: Khi đó $h(x) = f(f(x))$ **đồng biến** trên $I$!
+>    - Hai dãy con $(x_{2n})$ và $(x_{2n+1})$ đơn điệu **ngược chiều nhau** (một tăng, một giảm).
+>    - Nếu bị chặn, chúng hội tụ về $a = \lim x_{2n}$ và $b = \lim x_{2n+1}$ thỏa hệ $f(a) = b, f(b) = a$ (tức nghiệm của $f(f(x)) = x$).
+>    - **Để chứng minh $(x_n)$ hội tụ**, chỉ cần chứng minh phương trình $f(f(x)) = x$ có **duy nhất nghiệm** $a = b = L$ trên $I$ (không có chu kỳ 2 thực sự).
 
-> [!theorem] **Trường hợp 1: $f$ đồng biến trên $I$**
-> - Nếu $x_2 \ge x_1$ thì $(x_n)$ là dãy **tăng** ($x_{n+1} \ge x_n$).
-> - Nếu $x_2 \le x_1$ thì $(x_n)$ là dãy **giảm** ($x_{n+1} \le x_n$).
-> - Nếu bị chặn tương ứng, dãy hội tụ về $L \in I$ thỏa $f(L) = L$ (nghiệm gần $x_1$ nhất theo chiều biến thiên).
+### 2.2. Đổi biến cho dãy phân thức tuyến tính & dãy Newton
 
-> [!theorem] **Trường hợp 2: $f$ nghịch biến trên $I$**
-> Khi đó $g(x) = f(f(x))$ là hàm **đồng biến** trên $I$, nên hai dãy con $(x_{2n})$ và $(x_{2n+1})$ đơn điệu ngược chiều nhau:
-> - Nếu $x_1 \le x_3$ thì $(x_{2n-1})$ tăng và $(x_{2n})$ giảm.
-> - Nếu $x_1 \ge x_3$ thì $(x_{2n-1})$ giảm và $(x_{2n})$ tăng.
-> - Gọi $\lim x_{2n-1} = \alpha$, $\lim x_{2n} = \beta$. Ta có hệ $f(\alpha) = \beta$ và $f(\beta) = \alpha$ (tức $f(f(\alpha)) = \alpha$).
-> - **Mấu chốt**: Chứng minh hệ $f(f(x)) = x$ chỉ có nghiệm duy nhất $x = L$ (với $f(L) = L$) $\Rightarrow \alpha = \beta = L \Rightarrow \lim x_n = L$.
+> [!theorem] **Kỹ thuật điểm bất động kép / phân thức hữu tỉ**
+> - **Dãy phân thức tuyến tính** $x_{n+1} = \dfrac{a x_n + b}{c x_n + d}$ ($ad - bc \neq 0$):
+>   - Giải phương trình điểm bất động $c L^2 + (d-a) L - b = 0$.
+>   - Nếu có 2 nghiệm phân biệt $\alpha, \beta$: đặt $y_n = \dfrac{x_n - \alpha}{x_n - \beta} \implies y_{n+1} = q \, y_n$ (cấp số nhân!).
+>   - Nếu có nghiệm kép $\alpha$: đặt $y_n = \dfrac{1}{x_n - \alpha} \implies y_{n+1} = y_n + r$ (cấp số cộng!).
+> - **Dãy Newton-Raphson** $x_{n+1} = x_n - \dfrac{g(x_n)}{g'(x_n)}$ tìm nghiệm $r$ của $g(x) = 0$:
+>   - Nếu $g$ lồi ($g'' > 0$) và tăng ($g' > 0$) với $x_1 > r$, thì $(x_n)$ giảm ngặt về $r$ với tốc độ bậc hai: $x_{n+1} - r \approx \dfrac{g''(r)}{2g'(r)}(x_n - r)^2$.
+>   - Với $g(x) = x^2 - A$ ($A > 0$): $x_{n+1} = \frac{1}{2}\left(x_n + \frac{A}{x_n}\right)$ có đồng nhất thức vàng:
+>     $$ \frac{x_{n+1} - \sqrt{A}}{x_{n+1} + \sqrt{A}} = \left(\frac{x_n - \sqrt{A}}{x_n + \sqrt{A}}\right)^2 $$
 
-### 2.2. Dãy Newton-Raphson & Đổi Biến Giải Tường Minh
+### 2.3. Các dãy đặc biệt kinh điển (AGM, Lượng giác, Nghiệm phương trình)
 
-> [!theorem] **Phương pháp Newton cho phương trình $g(x) = 0$**
-> Cho $g \in C^2[a, b]$ có nghiệm duy nhất $r \in [a, b]$ với $g'(x) > 0, g''(x) \ge 0$ trên $[r, b]$. Với $x_1 \in (r, b]$, dãy:
-> $$ x_{n+1} = x_n - \frac{g(x_n)}{g'(x_n)} $$
-> giảm ngặt về $r$ với tốc độ **bậc hai**:
-> $$ x_{n+1} - r = \frac{g''(\xi_n)}{2 g'(x_n)} (x_n - r)^2 $$
+1. **Dãy Trung bình Cộng - Nhân (AGM)**: $a_1, b_1 > 0$, $a_{n+1} = \sqrt{a_n b_n}$, $b_{n+1} = \dfrac{a_n + b_n}{2}$.
+   - Từ $n \ge 2$: $a_n \le a_{n+1} \le b_{n+1} \le b_n$ (AM-GM).
+   - Sai số giảm nhanh gấp đôi mỗi bước: $0 \le b_{n+1} - a_{n+1} = \dfrac{(b_n - a_n)^2}{2(\sqrt{b_n} + \sqrt{a_n})^2} \le \dfrac{b_n - a_n}{2}$.
+   - Suy ra $\lim a_n = \lim b_n = M(a_1, b_1)$ (hội tụ bậc hai).
+2. **Dãy liên hệ với hàm lượng giác / hyperbolic**:
+   - $x_{n+1} = 2x_n^2 - 1 \implies$ đặt $x_1 = \cos\theta$ (nếu $|x_1| \le 1$) hoặc $\cosh\theta$ (nếu $x_1 > 1$).
+   - $x_{n+1} = \dfrac{x_n^3 + 3a^2 x_n}{3x_n^2 + a^2} \implies$ đặt $y_n = \dfrac{x_n - a}{x_n + a}$ thu được $y_{n+1} = y_n^3$!
+3. **Dãy nghiệm của họ phương trình $P_n(x) = 0$**:
+   - Để so sánh $x_{n+1}$ với $x_n$: tính trực tiếp $P_{n+1}(x_n)$ nhờ đẳng thức $P_n(x_n) = 0$, sau đó suy ra dấu của $x_{n+1} - x_n$ dựa vào tính đơn điệu của $P_{n+1}$.
 
-**Bảng phép thế đóng dạng kinh điển cho dãy phi tuyến**:
+---
 
-| Hệ thức truy hồi | Phép thế | Hệ thức sau đổi biến |
+## 3. QUY TRÌNH GIẢI CHUẨN (CHEATSHEET)
+
+| Bước | Hành động | Công cụ / Kiểm tra |
 |---|---|---|
-| $x_{n+1} = 2x_n^2 - 1$ | $x_n = \cos \theta_n$ (nếu $\|x_1\| \le 1$) hoặc $\cosh \theta_n$ | $\theta_{n+1} = 2\theta_n$ |
-| $x_{n+1} = \dfrac{x_n^2 + a^2}{2 x_n}$ | Đặt $y_n = \dfrac{x_n - a}{x_n + a}$ | $y_{n+1} = y_n^2 \implies y_n = y_1^{2^{n-1}}$ |
-| $x_{n+1} = \dfrac{x_n^3 + 3a^2 x_n}{3 x_n^2 + a^2}$ | Đặt $y_n = \dfrac{x_n - a}{x_n + a}$ | $y_{n+1} = y_n^3 \implies y_n = y_1^{3^{n-1}}$ |
-| $x_{n+1} = \dfrac{2 x_n}{1 - x_n^2}$ | $x_n = \tan \theta_n$ | $\theta_{n+1} = 2\theta_n$ |
-| $x_{n+1} = \dfrac{a x_n + b}{c x_n + d}$ (phân tuyến tính) | Tìm điểm bất động $\alpha, \beta$, xét $\dfrac{x_n - \alpha}{x_n - \beta}$ | Cấp số nhân (nếu $\alpha \neq \beta$) hoặc cấp số cộng của $\dfrac{1}{x_n - \alpha}$ |
-
-### 2.3. Dãy Ghép Cặp AGM & Tổng Quát
-
-> [!theorem] **Dãy Trung Bình Số Học – Hình Học (Gauss AGM)**
-> Cho $0 < a_0 \le b_0$ và:
-> $$ a_{n+1} = \sqrt{a_n b_n}, \qquad b_{n+1} = \frac{a_n + b_n}{2} $$
-> Khi đó:
-> 1. $a_0 \le a_1 \le \dots \le a_n \le b_n \le \dots \le b_1 \le b_0$.
-> 2. $0 \le b_{n+1} - a_{n+1} \le \dfrac{b_n - a_n}{2}$ (thực tế hội tụ bậc hai: $b_{n+1} - a_{n+1} = \dfrac{(b_n - a_n)^2}{2(\sqrt{b_n}+\sqrt{a_n})^2}$).
-> 3. Tồn tại giới hạn chung $\lim a_n = \lim b_n = M(a_0, b_0)$ (gọi là $\operatorname{AGM}(a_0, b_0)$).
-
-### 2.4. Định Lý Toeplitz (Tổng Trọng Số Tam Giác)
-
-> [!theorem] **Định lý Toeplitz**
-> Cho mảng trọng số thực $p_{n,k} \ge 0$ ($1 \le k \le n$) thỏa mãn:
-> 1. $\sum_{k=1}^n p_{n,k} = 1$ với mọi $n$.
-> 2. Với mỗi $k$ cố định, $\lim_{n \to \infty} p_{n,k} = 0$.
->
-> Khi đó nếu $\lim_{n \to \infty} x_n = L$, thì $\lim_{n \to \infty} \sum_{k=1}^n p_{n,k} x_k = L$.
+| **1** | Tìm các điểm bất động $L = f(L)$ để đoán giới hạn | Thử 3–4 số hạng đầu xem dãy đơn điệu hay dao động |
+| **2** | Xét dấu $f'(x)$ trên miền chứa dãy | $f' \ge 0 \to$ đơn điệu; $f' \le 0 \to$ tách chẵn-lẻ; $|f'| \le q < 1 \to$ ánh xạ co |
+| **3** | Tìm miền bất biến $I$ ($f(I) \subseteq I$) để chứng minh bị chặn | Thường là $[L, x_1]$ hoặc $[x_1, L]$ hoặc $[a, b]$ |
+| **4** | Chuyển qua giới hạn | Nếu dùng chẵn-lẻ, **bắt buộc** giải $f(f(x)) = x$ để loại nghiệm chu kỳ 2 |
+| **5** | Nếu đề hỏi tốc độ hội tụ / $\lim n^\alpha (x_n - L)$ | Chuyển sang [[Pattern-GT-Cesaro-Stolz]] với $y_n = (x_n - L)^{-p}$ |
 
 ---
 
-## 3. QUY TRÌNH KHẢO SÁT DÃY TRUY HỒI (CHEATSHEET)
+## 4. CÁC CẠM BẪY THƯỜNG GẶP
 
-| Bước | Hành động | Công cụ kiểm tra |
-|---|---|---|
-| 1 | **Tìm điểm bất động** $L = f(L)$ và miền bất biến $I$ ($f(I) \subseteq I$) | Giải $f(x) = x$, kiểm tra $x_n \in I$ bằng quy nạp |
-| 2 | **Xét chiều biến thiên của $f$** trên $I$ | Tính $f'(x)$: cùng dấu $+$ (đồng biến), $-$ (nghịch biến), hay $|f'(x)| \le q < 1$ (co) |
-| 3 | **Chọn chiến lược chứng minh hội tụ** | $f' \ge 0 \to$ đơn điệu + chặn; $f' \le 0 \to$ dãy con chẵn-lẻ; $|f'| \le q < 1 \to$ ánh xạ co; dạng phân thức đẹp $\to$ đổi biến $\frac{x_n-a}{x_n+a}$ |
-| 4 | **Tìm tốc độ tiệm cận** (nếu đề hỏi $\lim n^\alpha (x_n - L)$) | Đặt $y_n = x_n - L \to 0$, tìm $p$ sao cho $y_{n+1}^{-p} - y_n^{-p} \to c \neq 0$, rồi dùng [[Pattern-GT-Cesaro-Stolz]] |
-
----
-
-## 4. CẠM BẪY THƯỜNG GẶP
-
-> [!warning] **Sai lầm thường gặp**
-> - ❌ **Nhầm dấu $x_2 - x_1$ thành tính đơn điệu khi $f$ nghịch biến**: Nếu $f' < 0$ mà $x_2 > x_1$, dãy **không tăng** mà dao động xen kẽ quanh $L$!
-> - ❌ **Khi $f' < 0$, chỉ giải $f(L) = L$ rồi kết luận $\lim x_{2n} = \lim x_{2n+1} = L$**: SAI! Phải giải $f(f(x)) = x$ để loại trừ chu kỳ 2 ($f(\alpha) = \beta \neq \alpha$, $f(\beta) = \alpha$). Ví dụ: $f(x) = \frac{1}{x}$ hay $f(x) = 1 - x$ có vô số chu kỳ 2.
-> - ❌ **Quên kiểm tra giới hạn có thuộc miền xác định của $f$ không** (ví dụ $x_n > 0$ hội tụ về $L = 0$ nhưng $f(x) = \frac{1}{x}$ không liên tục tại $0$).
-> - ❌ **Dãy cho bởi tổng $\sum_{k=1}^n x_k = \phi(n, x_n)$ quên xét chỉ số biên $n = 1$** khi lấy hiệu $S_n - S_{n-1} = x_n$.
+> [!warning] **Sai lầm cần tránh**
+> - ❌ **Chưa chứng minh tồn tại giới hạn đã lấy $\lim$ hai vế**: Bước chuyển qua giới hạn $L = f(L)$ chỉ hợp lệ sau khi đã chứng minh $(x_n)$ hội tụ!
+> - ❌ **Gặp $f$ nghịch biến nhưng chỉ giải $f(L) = L$**: Khi $f$ nghịch biến, dãy có thể dao động giữa 2 giá trị $a \neq b$ với $f(a)=b, f(b)=a$. Phải chứng minh $f(f(x))=x$ không có nghiệm ngoài $x=L$.
+> - ❌ **Quên kiểm tra dãy không vượt ra khỏi tập xác định**: Đặc biệt với mẫu số hoặc căn bậc hai ($x_{n+1} = \sqrt{a - x_n}$).
+> - ❌ **Nhầm hướng bất đẳng thức khi giải dãy định nghĩa qua tổng**: Phải kiểm tra công thức hiệu $S_{n+1} - S_n = x_{n+1}$ đúng từ $n = 1$ hay từ $n = 2$.
 
 ---
 
 ## 5. VÍ DỤ MINH HỌA NHANH
 
-**Ví dụ 1**: Cho $x_1 = 2025$ và $x_{n+1} = \dfrac{x_n^3 + 12 x_n}{3 x_n^2 + 4}$. Tìm $\lim_{n \to \infty} x_n$.
-> **Giải**:
-> Đây chính là dạng chuẩn với $a = 2$ (vì $3 a^2 = 12, a^2 = 4$). Đặt $y_n = \frac{x_n - 2}{x_n + 2}$:
-> $$ y_{n+1} = \frac{(x_n^3 + 12 x_n) - 2(3x_n^2 + 4)}{(x_n^3 + 12 x_n) + 2(3x_n^2 + 4)} = \frac{(x_n - 2)^3}{(x_n + 2)^3} = y_n^3 $$
-> Suy ra $y_n = y_1^{3^{n-1}}$. Vì $x_1 = 2025 > 0 \Rightarrow |y_1| = \frac{2023}{2027} < 1 \Rightarrow y_n \to 0 \Rightarrow x_n = 2\frac{1+y_n}{1-y_n} \to 2$.
+**Ví dụ (GT 2026 Tuần 5 - Bài 7):** Cho $x_1 = 2025$ và $x_{n+1} = \dfrac{x_n^3 + 12x_n}{3x_n^2 + 4}$. Tìm công thức tổng quát và $\lim x_n$.
+> **Giải**: Giải $L = \frac{L^3 + 12L}{3L^2 + 4} \iff 2L(L^2 - 4) = 0 \implies L \in \{0, \pm 2\}$. Thử lập tỉ số:
+> $$ \frac{x_{n+1} - 2}{x_{n+1} + 2} = \frac{x_n^3 - 6x_n^2 + 12x_n - 8}{x_n^3 + 6x_n^2 + 12x_n + 8} = \left(\frac{x_n - 2}{x_n + 2}\right)^3 $$
+> Quy nạp: $\dfrac{x_n - 2}{x_n + 2} = \left(\dfrac{2023}{2027}\right)^{3^{n-1}} \to 0 \implies \lim_{n \to \infty} x_n = 2$.
 
 ---
 
 ## 6. LIÊN KẾT
 
 - **File bài tập**: [[Pattern-Ex-GT-Recurrence-Sequences]]
-- **MOC liên quan**: [[01-MOC-Giai-Tich]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich]]
 - **Pattern bổ trợ**: [[Pattern-GT-Cesaro-Stolz]], [[Pattern-GT-Fixed-Point]]
-- **Nguồn PDF**: ![[olympic notes/2026/pdf_sources/một số loại dãy quan trọng (1).pdf]], ![[olympic notes/tong hop bai giang/pdf_sources/A collection of limits.pdf]]
-- **Kỷ yếu**: [[ky-yeu-olp]]
+- **Tài liệu nguồn**: ![[olympic notes/2026/pdf_sources/một số loại dãy quan trọng (1).pdf]], [[A collection of limits]]
