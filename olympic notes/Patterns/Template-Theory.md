@@ -80,6 +80,6 @@ related:
 ## 6. LIÊN KẾT
 
 - **File bài tập**: [[Pattern-Ex-[Tên dạng]]]
-- **MOC liên quan**: [[../01-MOC-Giai-Tich]] hoặc [[../02-MOC-Dai-So]]
+- **MOC liên quan**: [[01-MOC-Giai-Tich]] hoặc [[02-MOC-Dai-So]]
 - **Nguồn gốc**: ![[file.pdf#page=N]] (bài giảng / sách)
-- **Kỷ yếu**: [[ky ky yeu + de chinh thuc/ky-yeu-olp#Năm]]
+- **Kỷ yếu**: [[ky-yeu-olp#Năm]]
