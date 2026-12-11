@@ -28,8 +28,8 @@ a) $\frac{3+4i}{1-2i} + \frac{2-i}{3+i}$
 b) $(1+i)^{10} + (1-i)^{10}$
 c) $\frac{(2+3i)^2}{(1-i)^3}$
 
-> **Gợi ý**: a) Nhân tử/mẫu cho liên hợp. b) Dùng dạng lượng giác: $1+i = \sqrt{2}e^{i\pi/4}$. c) Chuyển sang dạng mũ.
-
+> [!hint]- Hướng dẫn
+>
 ---
 
 ### Bài 1.2 (⭐) Môđun, đối số, dạng lượng giác
@@ -60,8 +60,8 @@ b) $P = |z - 2| + |z + 2|$ với $z \in \mathbb{C}$.
 c) $P = |z - 1| + |z - i| + |z + 1| + |z + i|$.
 d) $P = |z - 3| + |z - 4i|$ với $|z| = 1$.
 
-> **Gợi ý**: a) Khoảng cách từ điểm trên đường tròn đến điểm cố định. b) Tổng khoảng cách đến 2 điểm cố định. c) Tổng khoảng cách đến 4 đỉnh hình vuông. d) Dùng bất đẳng thức tam giác hoặc hình học.
-
+> [!hint]- Hướng dẫn
+>
 ---
 
 ### Bài 2.2 (⭐⭐) Bất đẳng thức tam giác & Ptolemy
@@ -77,8 +77,8 @@ $$ |z_1 - z_3| \cdot |z_2 - z_4| = |z_1 - z_2| \cdot |z_3 - z_4| + |z_1 - z_4| \
 
 ### Bài 2.3 (⭐⭐⭐) Cực trị phức tạp
 Cho $z \in \mathbb{C}$ thỏa $|z - 2| + |z + 2| = 6$. Tìm GTNN và GTNLN của $P = |z - 3i|$.
-> **Gợi ý**: Locus là elip ti tiêu $\pm 2$, tổng khoảng cách = 6. Tìm khoảng cách từ điểm $(0,3)$ đến elip.
-
+> [!hint]- Hướng dẫn
+>
 ---
 
 ## PHẦN 3: HÌNH HỌC MẶT PHẲNG PHỨC
@@ -144,8 +144,8 @@ a) Tính $\prod_{k=1}^{n-1} (1 - \varepsilon^k)$.
 b) Tính $\sum_{k=1}^{n-1} \frac{1}{1 - \varepsilon^k}$.
 c) Với $n$ lẻ, tính $\prod_{k=1}^{n-1} \sin\frac{k\pi}{n}$.
 
-> **Gợi ý**: a) Dùng $x^n - 1 = (x-1)\prod_{k=1}^{n-1}(x-\varepsilon^k)$, lấy $x \to 1$. b) Đạo hàm logarit. c) Liên hệ với a) qua $1-\varepsilon^k = 2i\sin\frac{k\pi}{n} e^{ik\pi/n}$.
-
+> [!hint]- Hướng dẫn
+>
 ---
 
 ## PHẦN 5: PHƯƠNG TRÌNH & HỆ PHƯƠNG TRÌNH SỐ PHỨC
@@ -168,8 +168,8 @@ z_1 + z_2 = 2 + 2i \\
 z_1 \bar{z}_2 + \bar{z}_1 z_2 = 4
 \end{cases}
 $$
-> **Gợi ý**: Đặt $z_1 = x_1+iy_1, z_2 = x_2+iy_2$ hoặc dùng $z_1\bar{z}_2 + \bar{z}_1z_2 = 2\Re(z_1\bar{z}_2) = 2(x_1x_2+y_1y_2)$.
-
+> [!hint]- Hướng dẫn
+>
 ---
 
 ### Bài 5.3 (⭐⭐⭐) Phương trình chứa $|z|, \arg(z)$
@@ -185,28 +185,28 @@ Tìm tất cả $z \in \mathbb{C}$ thỏa mãn.
 Cho $z_1, z_2, z_3 \in \mathbb{C}$ thỏa $|z_1| = |z_2| = |z_3| = 1$ và $z_1 + z_2 + z_3 = 0$.
 CMR: $z_1, z_2, z_3$ là 3 đỉnh tam giác đều nội tiếp đường tròn đơn vị.
 
-> **Gợi ý**: Từ $z_1+z_2+z_3=0$ và $|z_k|=1$ suy ra $\bar{z}_k = 1/z_k$. Xét $(z_1+z_2+z_3)(\bar{z}_1+\bar{z}_2+\bar{z}_3) = 0$.
-
+> [!hint]- Hướng dẫn
+>
 ---
 
 ### Bài 6.2 (⭐⭐⭐) Cực trị trên đường tròn / elip
 Cho $z \in \mathbb{C}$ thỏa $|z - 1| + |z + 1| = 4$. Tìm GTNN của $P = |z - i\sqrt{3}| + |z + i\sqrt{3}|$.
-> **Gợi ý**: Hai elip cùng tiêu điểm. Dùng hình học hoặc bất đẳng thức Minkowski.
-
+> [!hint]- Hướng dẫn
+>
 ---
 
 ### Bài 6.3 (⭐⭐⭐) Đa thức & số phức - Tuyển sinh ĐH
 Tìm tất cả các đa thức $P(x)$ hệ số thực thỏa:
 $$ P(x)P(x+1) = P(x^2 + x + 1) \quad \forall x \in \mathbb{R} $$
-> **Gợi ý**: Xét bậc, nghiệm. Nếu $z$ là nghiệm thì $z^2+z+1$ cũng là nghiệm. Dãy nghiệm phải hữu hạn $\to$ nghiệm là điểm bất động của $f(z)=z^2+z+1$.
-
+> [!hint]- Hướng dẫn
+>
 ---
 
 ### Bài 6.4 (⭐⭐⭐) Gốc đơn vị & Tổng chuỗi
 Với $\varepsilon = e^{2\pi i/n}$ ($n \ge 2$), tính:
 $$ S = \sum_{k=0}^{n-1} \frac{1}{1 + \varepsilon^k} $$
-> **Gợi ý**: Xét $\frac{1}{1+\varepsilon^k} + \frac{1}{1+\varepsilon^{n-k}} = 1$ (với $k \neq 0, n/2$). Tách trường hợp $n$ chẵn/lẻ.
-
+> [!hint]- Hướng dẫn
+>
 ---
 
 ## PHẦN 7: ĐÁP ÁN & GỢI Ý RÚT GỌN

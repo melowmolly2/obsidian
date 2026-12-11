@@ -41,41 +41,41 @@ related:
 - Tìm trường phân rã và nhóm Galois của $x^4 - 2$ trên $\mathbb{Q}$
 - Tìm trường phân rã của $x^5 - 1$ trên $\mathbb{Q}$
 
-**Phân tích $x^3 - 2$**:
-- Bất khả quy (Eisenstein $p=2$)
-- Nghiệm: $\alpha = \sqrt[3]{2}$, $\zeta = e^{2\pi i/3}$, các nghiệm: $\alpha, \zeta\alpha, \zeta^2\alpha$
-- Trường phân rã: $E = \mathbb{Q}(\alpha, \zeta)$
-- $[\mathbb{Q}(\alpha):\mathbb{Q}] = 3$, $[\mathbb{Q}(\zeta):\mathbb{Q}] = 2$, $\gcd(3,2)=1$
-- $[E:\mathbb{Q}] = 6$
-- $|\text{Gal}| = 6$, nhóm con của $S_3$ bậc 6 $\Rightarrow \text{Gal} \cong S_3$
-
-**Phân tích $x^4 - 2$**:
-- Bất khả quy (Eisenstein $p=2$)
-- Nghiệm: $\sqrt[4]{2}, i\sqrt[4]{2}, -\sqrt[4]{2}, -i\sqrt[4]{2}$
-- $E = \mathbb{Q}(\sqrt[4]{2}, i)$
-- $[\mathbb{Q}(\sqrt[4]{2}):\mathbb{Q}] = 4$, $[\mathbb{Q}(i):\mathbb{Q}] = 2$, $[E:\mathbb{Q}] = 8$
-- $|\text{Gal}| = 8$, nhóm con của $S_4$ bậc 8 $\Rightarrow \text{Gal} \cong D_8$
-
-**Phân tích $x^5 - 1$**:
-- Phân tích: $(x-1)(x^4+x^3+x^2+x+1)$, $\Phi_5(x) = x^4+x^3+x^2+x+1$ bất khả quy
-- Nghiệm: $\zeta_5, \zeta_5^2, \zeta_5^3, \zeta_5^4$ với $\zeta_5 = e^{2\pi i/5}$
-- $E = \mathbb{Q}(\zeta_5)$
-- $[E:\mathbb{Q}] = 4$
-- $\text{Gal} \cong (\mathbb{Z}/5\mathbb{Z})^\times \cong \mathbb{Z}/4\mathbb{Z}$ (Abel)
+> [!hint]- Hướng dẫn
+> - Bất khả quy (Eisenstein $p=2$)
+> - Nghiệm: $\alpha = \sqrt[3]{2}$, $\zeta = e^{2\pi i/3}$, các nghiệm: $\alpha, \zeta\alpha, \zeta^2\alpha$
+> - Trường phân rã: $E = \mathbb{Q}(\alpha, \zeta)$
+> - $[\mathbb{Q}(\alpha):\mathbb{Q}] = 3$, $[\mathbb{Q}(\zeta):\mathbb{Q}] = 2$, $\gcd(3,2)=1$
+> - $[E:\mathbb{Q}] = 6$
+> - $|\text{Gal}| = 6$, nhóm con của $S_3$ bậc 6 $\Rightarrow \text{Gal} \cong S_3$
+>
+> [!hint]- Hướng dẫn
+> - Bất khả quy (Eisenstein $p=2$)
+> - Nghiệm: $\sqrt[4]{2}, i\sqrt[4]{2}, -\sqrt[4]{2}, -i\sqrt[4]{2}$
+> - $E = \mathbb{Q}(\sqrt[4]{2}, i)$
+> - $[\mathbb{Q}(\sqrt[4]{2}):\mathbb{Q}] = 4$, $[\mathbb{Q}(i):\mathbb{Q}] = 2$, $[E:\mathbb{Q}] = 8$
+> - $|\text{Gal}| = 8$, nhóm con của $S_4$ bậc 8 $\Rightarrow \text{Gal} \cong D_8$
+>
+> [!hint]- Hướng dẫn
+> - Phân tích: $(x-1)(x^4+x^3+x^2+x+1)$, $\Phi_5(x) = x^4+x^3+x^2+x+1$ bất khả quy
+> - Nghiệm: $\zeta_5, \zeta_5^2, \zeta_5^3, \zeta_5^4$ với $\zeta_5 = e^{2\pi i/5}$
+> - $E = \mathbb{Q}(\zeta_5)$
+> - $[E:\mathbb{Q}] = 4$
+> - $\text{Gal} \cong (\mathbb{Z}/5\mathbb{Z})^\times \cong \mathbb{Z}/4\mathbb{Z}$ (Abel)
 
 ### Bài 2: Correspondence cơ bản (DS 2026 Tuần 5)
 **Đề bài mẫu**: Cho $E = \mathbb{Q}(\sqrt[3]{2}, \zeta_3)$ trường phân rã của $x^3-2$. Tìm tất cả các trường trung gian $K$ với $\mathbb{Q} \subseteq K \subseteq E$ và con nhóm tương ứng.
 
-**Phân tích**:
-- $\text{Gal}(E/\mathbb{Q}) \cong S_3 = \{e, (12), (13), (23), (123), (132)\}$
-- Các con nhóm của $S_3$:
-  1. $\{e\}$ $\leftrightarrow$ $E$
-  2. $S_3$ $\leftrightarrow$ $\mathbb{Q}$
-  3. $A_3 = \{e, (123), (132)\}$ $\leftrightarrow$ $K$ bậc 2 trên $\mathbb{Q}$
-  4. $\{e, (12)\}$ $\leftrightarrow$ $K$ bậc 3 trên $\mathbb{Q}$
-  5. $\{e, (13)\}$ $\leftrightarrow$ $K$ bậc 3 trên $\mathbb{Q}$
-  6. $\{e, (23)\}$ $\leftrightarrow$ $K$ bậc 3 trên $\mathbb{Q}$
-
+> [!hint]- Hướng dẫn
+> - $\text{Gal}(E/\mathbb{Q}) \cong S_3 = \{e, (12), (13), (23), (123), (132)\}$
+> - Các con nhóm của $S_3$:
+>   1. $\{e\}$ $\leftrightarrow$ $E$
+>   2. $S_3$ $\leftrightarrow$ $\mathbb{Q}$
+>   3. $A_3 = \{e, (123), (132)\}$ $\leftrightarrow$ $K$ bậc 2 trên $\mathbb{Q}$
+>   4. $\{e, (12)\}$ $\leftrightarrow$ $K$ bậc 3 trên $\mathbb{Q}$
+>   5. $\{e, (13)\}$ $\leftrightarrow$ $K$ bậc 3 trên $\mathbb{Q}$
+>   6. $\{e, (23)\}$ $\leftrightarrow$ $K$ bậc 3 trên $\mathbb{Q}$
+>
 **Tìm trường trung gian cụ thể**:
 - $A_3$ (bậc 3) $\Rightarrow$ $[E:K] = 3 \Rightarrow [K:\mathbb{Q}] = 2$
   - Trường bậc 2: $\mathbb{Q}(\zeta_3)$ hoặc $\mathbb{Q}(\sqrt{-3})$ (vì $\zeta_3 = \frac{-1+\sqrt{-3}}{2}$)
@@ -87,50 +87,50 @@ related:
 ### Bài 3: Nhóm Galois bậc 4 (Kỷ yếu 2023 Bảng A C3)
 **Đề bài mẫu**: Tìm nhóm Galois của $f(x) = x^4 - 4x^2 + 2$ trên $\mathbb{Q}$.
 
-**Phân tích**:
-- Đặt $y = x^2$: $y^2 - 4y + 2 = 0 \Rightarrow y = 2 \pm \sqrt{2}$
-- Nghiệm: $\pm\sqrt{2+\sqrt{2}}, \pm\sqrt{2-\sqrt{2}}$
-- Lưu ý: $\sqrt{2-\sqrt{2}} = \frac{\sqrt{2}}{\sqrt{2+\sqrt{2}}}$ (vì $(2+\sqrt{2})(2-\sqrt{2}) = 2$)
-- Trường phân rã: $E = \mathbb{Q}(\sqrt{2+\sqrt{2}})$ (chứa $\sqrt{2}$ và $\sqrt{2-\sqrt{2}}$)
-- $[E:\mathbb{Q}] = 4$ (vì $\sqrt{2+\sqrt{2}}$ có đa thức tối thiểu bậc 4)
-- $|\text{Gal}| = 4$, nhóm con của $S_4$ bậc 4: có thể là $\mathbb{Z}/4\mathbb{Z}$ hoặc $\mathbb{Z}/2\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z}$ (Klein 4)
-- Xét $\Delta$ hoặc reduction mod $p$:
-  - Mod 3: $x^4 - 4x^2 + 2 \equiv x^4 + 2x^2 + 2 \equiv (x^2+1)^2 + 1$... 
-  - Tự đồng cấu: $\sigma: \sqrt{2+\sqrt{2}} \mapsto \sqrt{2-\sqrt{2}}$, $\sigma^2: \sqrt{2+\sqrt{2}} \mapsto -\sqrt{2+\sqrt{2}}$, $\sigma^4 = id$
-  - $\Rightarrow$ Nhóm cyclic bậc 4: $\text{Gal} \cong \mathbb{Z}/4\mathbb{Z}$
+> [!hint]- Hướng dẫn
+> - Đặt $y = x^2$: $y^2 - 4y + 2 = 0 \Rightarrow y = 2 \pm \sqrt{2}$
+> - Nghiệm: $\pm\sqrt{2+\sqrt{2}}, \pm\sqrt{2-\sqrt{2}}$
+> - Lưu ý: $\sqrt{2-\sqrt{2}} = \frac{\sqrt{2}}{\sqrt{2+\sqrt{2}}}$ (vì $(2+\sqrt{2})(2-\sqrt{2}) = 2$)
+> - Trường phân rã: $E = \mathbb{Q}(\sqrt{2+\sqrt{2}})$ (chứa $\sqrt{2}$ và $\sqrt{2-\sqrt{2}}$)
+> - $[E:\mathbb{Q}] = 4$ (vì $\sqrt{2+\sqrt{2}}$ có đa thức tối thiểu bậc 4)
+> - $|\text{Gal}| = 4$, nhóm con của $S_4$ bậc 4: có thể là $\mathbb{Z}/4\mathbb{Z}$ hoặc $\mathbb{Z}/2\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z}$ (Klein 4)
+> - Xét $\Delta$ hoặc reduction mod $p$:
+>   - Mod 3: $x^4 - 4x^2 + 2 \equiv x^4 + 2x^2 + 2 \equiv (x^2+1)^2 + 1$... 
+>   - Tự đồng cấu: $\sigma: \sqrt{2+\sqrt{2}} \mapsto \sqrt{2-\sqrt{2}}$, $\sigma^2: \sqrt{2+\sqrt{2}} \mapsto -\sqrt{2+\sqrt{2}}$, $\sigma^4 = id$
+>   - $\Rightarrow$ Nhóm cyclic bậc 4: $\text{Gal} \cong \mathbb{Z}/4\mathbb{Z}$
 
 ### Bài 4: Trường cyclo (Kỷ yếu 2022 Bảng B C2)
 **Đề bài mẫu**: Xét $f(x) = x^8 - 1$ trên $\mathbb{Q}$. Tìm nhóm Galois và các trường trung gian.
 
-**Phân tích**:
-- $x^8 - 1 = (x^4-1)(x^4+1) = (x-1)(x+1)(x^2+1)(x^4+1)$
-- Các nghiệm nguyên thủy bậc 8: $\zeta_8 = e^{2\pi i/8} = \frac{\sqrt{2}}{2} + i\frac{\sqrt{2}}{2}$
-- Trường phân rã: $E = \mathbb{Q}(\zeta_8) = \mathbb{Q}(i, \sqrt{2})$
-- $[E:\mathbb{Q}] = 4$
-- $\text{Gal} \cong (\mathbb{Z}/8\mathbb{Z})^\times = \{1, 3, 5, 7\} \cong \mathbb{Z}/2\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z}$ (Klein 4)
-- Các tự đồng cấu: $\sigma_k: \zeta_8 \mapsto \zeta_8^k$ với $k=1,3,5,7$
-- Các trường trung gian (tương ứng con nhóm của Klein 4):
-  1. $\{1\}$ $\leftrightarrow$ $E$
-  2. $\{1, 3\}$ $\leftrightarrow$ $\mathbb{Q}(i)$ (vì $\sigma_3(\zeta_8) = \zeta_8^3 = i\zeta_8$)
-  3. $\{1, 5\}$ $\leftrightarrow$ $\mathbb{Q}(\sqrt{2})$ (vì $\sigma_5(\zeta_8) = \zeta_8^5 = -\zeta_8$)
-  4. $\{1, 7\}$ $\leftrightarrow$ $\mathbb{Q}(i\sqrt{2})$ (vì $\sigma_7(\zeta_8) = \zeta_8^7 = -\zeta_8^{-1}$)
-  5. $\{1, 3, 5, 7\}$ $\leftrightarrow$ $\mathbb{Q}$
+> [!hint]- Hướng dẫn
+> - $x^8 - 1 = (x^4-1)(x^4+1) = (x-1)(x+1)(x^2+1)(x^4+1)$
+> - Các nghiệm nguyên thủy bậc 8: $\zeta_8 = e^{2\pi i/8} = \frac{\sqrt{2}}{2} + i\frac{\sqrt{2}}{2}$
+> - Trường phân rã: $E = \mathbb{Q}(\zeta_8) = \mathbb{Q}(i, \sqrt{2})$
+> - $[E:\mathbb{Q}] = 4$
+> - $\text{Gal} \cong (\mathbb{Z}/8\mathbb{Z})^\times = \{1, 3, 5, 7\} \cong \mathbb{Z}/2\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z}$ (Klein 4)
+> - Các tự đồng cấu: $\sigma_k: \zeta_8 \mapsto \zeta_8^k$ với $k=1,3,5,7$
+> - Các trường trung gian (tương ứng con nhóm của Klein 4):
+>   1. $\{1\}$ $\leftrightarrow$ $E$
+>   2. $\{1, 3\}$ $\leftrightarrow$ $\mathbb{Q}(i)$ (vì $\sigma_3(\zeta_8) = \zeta_8^3 = i\zeta_8$)
+>   3. $\{1, 5\}$ $\leftrightarrow$ $\mathbb{Q}(\sqrt{2})$ (vì $\sigma_5(\zeta_8) = \zeta_8^5 = -\zeta_8$)
+>   4. $\{1, 7\}$ $\leftrightarrow$ $\mathbb{Q}(i\sqrt{2})$ (vì $\sigma_7(\zeta_8) = \zeta_8^7 = -\zeta_8^{-1}$)
+>   5. $\{1, 3, 5, 7\}$ $\leftrightarrow$ $\mathbb{Q}$
 
 ### Bài 5: Giải được bằng căn thức (Kỷ yếu 2021 Bảng A C3)
 **Đề bài mẫu**: Xét $f(x) = x^5 - 4x + 2$ trên $\mathbb{Q}$. Chứng minh $f$ KHÔNG giải được bằng căn thức.
 
-**Phân tích**:
-- Bất khả quy (Eisenstein $p=2$)
-- Modulo 3: $f(x) \equiv x^5 - x - 1 \pmod 3$ (bất khả quy trong $\mathbb{F}_3[x]$)
-  - $\Rightarrow$ Nhóm Galois chứa 5-cycle
-- Đạo hàm: $f'(x) = 5x^4 - 4$
-- Điểm cực trị: $x = \pm \sqrt[4]{4/5}$
-- $f(\sqrt[4]{4/5}) < 0$, $f(-\sqrt[4]{4/5}) > 0$, $\lim_{x\to-\infty} f = -\infty$, $\lim_{x\to+\infty} f = +\infty$
-- $\Rightarrow$ $f$ có **3 nghiệm thực** và 2 nghiệm phức phối hợp
-- Phức phối hợp $\Rightarrow$ nhóm Galois chứa **transposition** (đổi 2 nghiệm phức)
-- Nhóm con của $S_5$ chứa 5-cycle VÀ transposition $\Rightarrow$ là $S_5$ (vì $S_5 = \langle (12345), (12) \rangle$)
-- $S_5$ **KHÔNG giải được** ($A_5$ đơn giản, không Abel)
-- $\Rightarrow$ $f(x)$ **KHÔNG giải được bằng căn thức**
+> [!hint]- Hướng dẫn
+> - Bất khả quy (Eisenstein $p=2$)
+> - Modulo 3: $f(x) \equiv x^5 - x - 1 \pmod 3$ (bất khả quy trong $\mathbb{F}_3[x]$)
+>   - $\Rightarrow$ Nhóm Galois chứa 5-cycle
+> - Đạo hàm: $f'(x) = 5x^4 - 4$
+> - Điểm cực trị: $x = \pm \sqrt[4]{4/5}$
+> - $f(\sqrt[4]{4/5}) < 0$, $f(-\sqrt[4]{4/5}) > 0$, $\lim_{x\to-\infty} f = -\infty$, $\lim_{x\to+\infty} f = +\infty$
+> - $\Rightarrow$ $f$ có **3 nghiệm thực** và 2 nghiệm phức phối hợp
+> - Phức phối hợp $\Rightarrow$ nhóm Galois chứa **transposition** (đổi 2 nghiệm phức)
+> - Nhóm con của $S_5$ chứa 5-cycle VÀ transposition $\Rightarrow$ là $S_5$ (vì $S_5 = \langle (12345), (12) \rangle$)
+> - $S_5$ **KHÔNG giải được** ($A_5$ đơn giản, không Abel)
+> - $\Rightarrow$ $f(x)$ **KHÔNG giải được bằng căn thức**
 
 ### Bài 6: Các bài tính nhóm Galois cơ bản (Tài liệu Đại số)
 **Các dạng thường gặp**:

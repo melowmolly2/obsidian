@@ -39,66 +39,66 @@ related:
 ### Bài 1: MCT cơ bản (GT 2026 Tuần 4)
 **Đề bài mẫu**: Tính $\lim_{n\to\infty} \int_0^1 \frac{n x^{n-1}}{1+x} dx$.
 
-**Phân tích**:
-- $f_n(x) = \frac{n x^{n-1}}{1+x}$ trên $[0,1]$
-- Không trực tiếp dùng MCT vì $f_n$ không tăng trên toàn $[0,1]$
-- **Thay đổi biến**: $u = x^n$, $du = n x^{n-1} dx$
-- Khi $x: 0 \to 1$, $u: 0 \to 1$
-- $\int_0^1 \frac{n x^{n-1}}{1+x} dx = \int_0^1 \frac{1}{1+u^{1/n}} du$
-- Gọi $g_n(u) = \frac{1}{1+u^{1/n}}$ trên $[0,1]$
-- $g_n(u) \ge 0$, và $g_n(u)$ **tăng dần** theo $n$ (vì $u^{1/n}$ giảm khi $n$ tăng)
-- Giới hạn: $g_n(u) \to \frac{1}{2}$ với $u \in (0,1]$, $g_n(0) = 1$
-- Áp dụng MCT: $\lim \int_0^1 g_n = \int_0^1 \lim g_n = \int_0^1 \frac{1}{2} du = \frac{1}{2}$
-
+> [!hint]- Hướng dẫn
+> - $f_n(x) = \frac{n x^{n-1}}{1+x}$ trên $[0,1]$
+> - Không trực tiếp dùng MCT vì $f_n$ không tăng trên toàn $[0,1]$
+> - **Thay đổi biến**: $u = x^n$, $du = n x^{n-1} dx$
+> - Khi $x: 0 \to 1$, $u: 0 \to 1$
+> - $\int_0^1 \frac{n x^{n-1}}{1+x} dx = \int_0^1 \frac{1}{1+u^{1/n}} du$
+> - Gọi $g_n(u) = \frac{1}{1+u^{1/n}}$ trên $[0,1]$
+> - $g_n(u) \ge 0$, và $g_n(u)$ **tăng dần** theo $n$ (vì $u^{1/n}$ giảm khi $n$ tăng)
+> - Giới hạn: $g_n(u) \to \frac{1}{2}$ với $u \in (0,1]$, $g_n(0) = 1$
+> - Áp dụng MCT: $\lim \int_0^1 g_n = \int_0^1 \lim g_n = \int_0^1 \frac{1}{2} du = \frac{1}{2}$
+>
 **Kết quả**: $\frac{1}{2}$
 
 ### Bài 2: DCT cơ bản (GT 2026 Tuần 5)
 **Đề bài mẫu**: Tính $\lim_{n\to\infty} \int_0^n \left(1 - \frac{x}{n}\right)^n e^{x/2} dx$.
 
-**Phân tích**:
-- $f_n(x) = \left(1 - \frac{x}{n}\right)^n e^{x/2} \mathbf{1}_{[0,n]}(x)$
-- Giới hạn điểm: $\left(1 - \frac{x}{n}\right)^n \to e^{-x}$ $\Rightarrow$ $f_n(x) \to e^{-x} e^{x/2} = e^{-x/2}$
-- Tìm hàm chặn $g \in L^1$: Sử dụng bất đẳng thức $\ln(1-t) \le -t$ cho $t \in [0,1)$
-  - $n \ln(1 - x/n) \le -x$ $\Rightarrow$ $(1 - x/n)^n \le e^{-x}$
-  - $|f_n(x)| \le e^{-x} e^{x/2} = e^{-x/2} =: g(x)$
-- Kiểm tra $g \in L^1[0,\infty)$: $\int_0^\infty e^{-x/2} dx = 2 < \infty$ ✓
-- Áp dụng DCT: $\lim \int f_n = \int \lim f_n = \int_0^\infty e^{-x/2} dx = 2$
-
+> [!hint]- Hướng dẫn
+> - $f_n(x) = \left(1 - \frac{x}{n}\right)^n e^{x/2} \mathbf{1}_{[0,n]}(x)$
+> - Giới hạn điểm: $\left(1 - \frac{x}{n}\right)^n \to e^{-x}$ $\Rightarrow$ $f_n(x) \to e^{-x} e^{x/2} = e^{-x/2}$
+> - Tìm hàm chặn $g \in L^1$: Sử dụng bất đẳng thức $\ln(1-t) \le -t$ cho $t \in [0,1)$
+>   - $n \ln(1 - x/n) \le -x$ $\Rightarrow$ $(1 - x/n)^n \le e^{-x}$
+>   - $|f_n(x)| \le e^{-x} e^{x/2} = e^{-x/2} =: g(x)$
+> - Kiểm tra $g \in L^1[0,\infty)$: $\int_0^\infty e^{-x/2} dx = 2 < \infty$ ✓
+> - Áp dụng DCT: $\lim \int f_n = \int \lim f_n = \int_0^\infty e^{-x/2} dx = 2$
+>
 **Kết quả**: $2$
 
 ### Bài 3: Fatou Lemma (GT 2026 Tuần 5)
 **Đề bài mẫu**: Cho $f_n \ge 0$ trên $[0,1]$ với $\int_0^1 f_n \le 1$ $\forall n$. Chứng minh $\int_0^1 \liminf f_n \le 1$.
 
-**Phân tích**:
-- Áp dụng trực tiếp Fatou Lemma: Với $f_n \ge 0$,
-  $$ \int_0^1 \liminf_{n\to\infty} f_n(x) dx \le \liminf_{n\to\infty} \int_0^1 f_n(x) dx $$
-- Vì $\int_0^1 f_n \le 1$ $\forall n$ $\Rightarrow$ $\liminf \int f_n \le 1$
-- $\Rightarrow \int \liminf f_n \le 1$
-
+> [!hint]- Hướng dẫn
+> - Áp dụng trực tiếp Fatou Lemma: Với $f_n \ge 0$,
+>   $$ \int_0^1 \liminf_{n\to\infty} f_n(x) dx \le \liminf_{n\to\infty} \int_0^1 f_n(x) dx $$
+> - Vì $\int_0^1 f_n \le 1$ $\forall n$ $\Rightarrow$ $\liminf \int f_n \le 1$
+> - $\Rightarrow \int \liminf f_n \le 1$
+>
 **Lưu ý quan trọng**: Fatou chỉ cho **bất đẳng thức**, không cho đẳng thức. Không thể kết luận $\int \liminf f_n = \lim \int f_n$.
 
 ### Bài 4: DCT + Fubini (Kỷ yếu 2023 Bảng A C2)
 **Đề bài mẫu**: Tính $\lim_{n\to\infty} \int_0^1 \int_0^1 \frac{x^n y^n}{1-xy} dx dy$.
 
-**Phân tích**:
-- $f_n(x,y) = \frac{x^n y^n}{1-xy}$ trên $[0,1]^2$
-- Giới hạn điểm: $x^n y^n \to 0$ với $(x,y) \in [0,1)^2$, và $=1$ tại $(1,1)$
-- $f_n \to 0$ gần khắp nơi trên $[0,1]^2$ (tập $\{(1,1)\}$ đo 0)
-- Tìm hàm chặn: $\frac{x^n y^n}{1-xy} \le \frac{1}{1-xy}$ trên $[0,1)^2$
-- Kiểm tra $g(x,y) = \frac{1}{1-xy} \in L^1([0,1]^2)$?
-  - $\int_0^1 \int_0^1 \frac{1}{1-xy} dx dy = \sum_{k=0}^\infty \int_0^1 \int_0^1 (xy)^k dx dy = \sum_{k=0}^\infty \frac{1}{(k+1)^2} = \frac{\pi^2}{6} < \infty$
-- Áp dụng DCT: $\lim \int f_n = \int 0 = 0$
-
+> [!hint]- Hướng dẫn
+> - $f_n(x,y) = \frac{x^n y^n}{1-xy}$ trên $[0,1]^2$
+> - Giới hạn điểm: $x^n y^n \to 0$ với $(x,y) \in [0,1)^2$, và $=1$ tại $(1,1)$
+> - $f_n \to 0$ gần khắp nơi trên $[0,1]^2$ (tập $\{(1,1)\}$ đo 0)
+> - Tìm hàm chặn: $\frac{x^n y^n}{1-xy} \le \frac{1}{1-xy}$ trên $[0,1)^2$
+> - Kiểm tra $g(x,y) = \frac{1}{1-xy} \in L^1([0,1]^2)$?
+>   - $\int_0^1 \int_0^1 \frac{1}{1-xy} dx dy = \sum_{k=0}^\infty \int_0^1 \int_0^1 (xy)^k dx dy = \sum_{k=0}^\infty \frac{1}{(k+1)^2} = \frac{\pi^2}{6} < \infty$
+> - Áp dụng DCT: $\lim \int f_n = \int 0 = 0$
+>
 **Kết quả**: $0$
 
 ### Bài 5: L^p spaces, Hölder, Minkowski (Kỷ yếu 2022 Bảng B C3)
 **Đề bài mẫu**: Cho $f \in L^p[0,1]$, $g \in L^q[0,1]$ với $\frac{1}{p}+\frac{1}{q}=1$. Chứng minh $fg \in L^1[0,1]$ và $\|fg\|_1 \le \|f\|_p \|g\|_q$.
 
-**Phân tích**:
-- Đây chính là **Bất đẳng thức Hölder** trên không gian đo Lebesgue $[0,1]$
-- Chứng minh chuẩn (dùng Young's inequality): Với $a,b \ge 0$, $\frac{a^p}{p} + \frac{b^q}{q} \ge ab$
-- Đặt $a = \frac{|f(x)|}{\|f\|_p}$, $b = \frac{|g(x)|}{\|g\|_q}$ $\Rightarrow$ tích phân cho $\|fg\|_1 \le \|f\|_p \|g\|_q$
-
+> [!hint]- Hướng dẫn
+> - Đây chính là **Bất đẳng thức Hölder** trên không gian đo Lebesgue $[0,1]$
+> - Chứng minh chuẩn (dùng Young's inequality): Với $a,b \ge 0$, $\frac{a^p}{p} + \frac{b^q}{q} \ge ab$
+> - Đặt $a = \frac{|f(x)|}{\|f\|_p}$, $b = \frac{|g(x)|}{\|g\|_q}$ $\Rightarrow$ tích phân cho $\|fg\|_1 \le \|f\|_p \|g\|_q$
+>
 **Bài mở rộng**: Chứng minh Minkowski: $\|f+g\|_p \le \|f\|_p + \|g\|_p$
 - $|f+g|^p \le (|f|+|g|)^p \le 2^{p-1}(|f|^p + |g|^p)$ (convexity)
 - Hoặc dùng Hölder: $\int |f+g|^p = \int |f+g|^{p-1}|f+g| \le \dots$
@@ -106,12 +106,12 @@ related:
 ### Bài 6: Fubini-Tonelli (Kỷ yếu 2019 Bảng A C2)
 **Đề bài mẫu**: Tính $I = \int_0^\infty \int_0^\infty e^{-(x^2+y^2)} dx dy$.
 
-**Phân tích**:
-- $f(x,y) = e^{-(x^2+y^2)} \ge 0$ $\to$ dùng **Tonelli** (không cần check $L^1$)
-- $I = \int_0^\infty \left( \int_0^\infty e^{-x^2} e^{-y^2} dx \right) dy = \left( \int_0^\infty e^{-x^2} dx \right)^2$
-- $\int_0^\infty e^{-x^2} dx = \frac{\sqrt{\pi}}{2}$ (Gaussian integral)
-- $I = \frac{\pi}{4}$
-
+> [!hint]- Hướng dẫn
+> - $f(x,y) = e^{-(x^2+y^2)} \ge 0$ $\to$ dùng **Tonelli** (không cần check $L^1$)
+> - $I = \int_0^\infty \left( \int_0^\infty e^{-x^2} e^{-y^2} dx \right) dy = \left( \int_0^\infty e^{-x^2} dx \right)^2$
+> - $\int_0^\infty e^{-x^2} dx = \frac{\sqrt{\pi}}{2}$ (Gaussian integral)
+> - $I = \frac{\pi}{4}$
+>
 **Bài mở rộng**: Tính $\int_0^\infty \frac{\sin x}{x} dx$ bằng Fubini
 - $\frac{\sin x}{x} = \int_0^1 \cos(tx) dt$
 - $\int_0^\infty \frac{\sin x}{x} dx = \int_0^\infty \int_0^1 \cos(tx) dt dx$

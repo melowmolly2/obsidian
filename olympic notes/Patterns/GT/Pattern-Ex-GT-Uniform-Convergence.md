@@ -38,53 +38,53 @@ related:
 ## 2. GỢI Ý GIẢI CHI TIẾT CHO TỪNG BÀI
 
 ### Bài 1: $\sum \frac{\sin nx}{n^2}$ (GT 2026 Đợt 2)
-**Phân tích**: Chuỗi lượng giác cơ bản, dùng M-test.
-- $|\frac{\sin nx}{n^2}| \le \frac{1}{n^2}$
-- $\sum \frac{1}{n^2}$ hội tụ (chuỗi $p$-chuỗi, $p=2>1$)
-- Theo Weierstrass M-test $\Rightarrow$ hội tụ đều trên $\mathbb{R}$
-- **Kết quả**: Hội tụ đều $\Rightarrow$ có thể đổi limit vào tích phân/đạo hàm.
+> [!hint]- Hướng dẫn
+> - $|\frac{\sin nx}{n^2}| \le \frac{1}{n^2}$
+> - $\sum \frac{1}{n^2}$ hội tụ (chuỗi $p$-chuỗi, $p=2>1$)
+> - Theo Weierstrass M-test $\Rightarrow$ hội tụ đều trên $\mathbb{R}$
+> - **Kết quả**: Hội tụ đều $\Rightarrow$ có thể đổi limit vào tích phân/đạo hàm.
 
 ### Bài 2: $\sum \frac{x^n}{n^2}$ trên $[0,1]$ (GT 2026 Đợt 2)
-**Phân tích**: Chuỗi lũy thừa trên đoạn khép.
-- $|x| \le 1 \Rightarrow |\frac{x^n}{n^2}| \le \frac{1}{n^2}$
-- $\sum \frac{1}{n^2}$ hội tụ
-- Theo M-test $\Rightarrow$ hội tụ đều trên $[0,1]$
-- **Lưu ý**: Tại $x=1$ trở thành $\sum 1/n^2$ hội tụ.
+> [!hint]- Hướng dẫn
+> - $|x| \le 1 \Rightarrow |\frac{x^n}{n^2}| \le \frac{1}{n^2}$
+> - $\sum \frac{1}{n^2}$ hội tụ
+> - Theo M-test $\Rightarrow$ hội tụ đều trên $[0,1]$
+> - **Lưu ý**: Tại $x=1$ trở thành $\sum 1/n^2$ hội tụ.
 
 ### Bài 3: $\int_0^1 \frac{nx}{1+n^2x^2}dx$ (GT 2026 Tuần 6)
-**Phân tích**: Bài đổi limit - tích phân, KHÔNG hội tụ đều trên $[0,1]$.
-- $f_n(x) = \frac{nx}{1+n^2x^2}$, $f_n \to 0$ điểm
-- $\sup_{[0,1]} |f_n| = f_n(1/n) = 1/2 \not\to 0$ $\Rightarrow$ KHÔNG hội tụ đều
-- **Cách giải**: Tách miền $[0,\delta] \cup [\delta,1]$
-  - Trên $[\delta,1]$: $f_n \rightrightarrows 0$ đều $\Rightarrow \int_\delta^1 \to 0$
-  - Trên $[0,\delta]$: $|f_n(x)| \le nx \le n\delta$, $\int_0^\delta n\delta dx = n\delta^2/2 \to 0$ nếu $\delta = 1/\sqrt{n}$
-- **Kết quả**: $\lim \int_0^1 = 0$
+> [!hint]- Hướng dẫn
+> - $f_n(x) = \frac{nx}{1+n^2x^2}$, $f_n \to 0$ điểm
+> - $\sup_{[0,1]} |f_n| = f_n(1/n) = 1/2 \not\to 0$ $\Rightarrow$ KHÔNG hội tụ đều
+> - **Cách giải**: Tách miền $[0,\delta] \cup [\delta,1]$
+>   - Trên $[\delta,1]$: $f_n \rightrightarrows 0$ đều $\Rightarrow \int_\delta^1 \to 0$
+>   - Trên $[0,\delta]$: $|f_n(x)| \le nx \le n\delta$, $\int_0^\delta n\delta dx = n\delta^2/2 \to 0$ nếu $\delta = 1/\sqrt{n}$
+> - **Kết quả**: $\lim \int_0^1 = 0$
 
 ### Bài 4: Kỷ yếu 2022 - GT Bảng A C3
-**Phân tích**: Bài chuẩn đổi limit - tích phân với $f_n$ liên tục.
-- Yêu cầu: Chứng minh $\lim \int_0^1 f_n = \int_0^1 f$ với điều kiện $f_n$ liên tục, hội tụ đều
-- **Định lý dùng**: $f_n$ liên tục trên $[a,b]$, $f_n \rightrightarrows f \Rightarrow \lim \int f_n = \int f$
-- **Cách làm**: Chứng minh hội tụ đều (thường dùng M-test hoặc định nghĩa $\sup|f_n-f|\to 0$)
+> [!hint]- Hướng dẫn
+> - Yêu cầu: Chứng minh $\lim \int_0^1 f_n = \int_0^1 f$ với điều kiện $f_n$ liên tục, hội tụ đều
+> - **Định lý dùng**: $f_n$ liên tục trên $[a,b]$, $f_n \rightrightarrows f \Rightarrow \lim \int f_n = \int f$
+> - **Cách làm**: Chứng minh hội tụ đều (thường dùng M-test hoặc định nghĩa $\sup|f_n-f|\to 0$)
 
 ### Bài 5: Kỷ yếu 2019 - GT Bảng B C2
-**Phân tích**: Đổi limit - đạo hàm cho chuỗi hàm.
-- Yêu cầu: $\frac{d}{dx} \sum f_n(x) = \sum f_n'(x)$
-- **Điều kiện đủ**: $\sum f_n$ hội tụ điểm, $\sum f_n'$ hội tụ đều
-- **Cách làm**: 
-  1. Tìm $f_n'(x)$
-  2. Chứng minh $\sum f_n'$ hội tụ đều (M-test)
-  3. Áp dụng định lý đổi limit - đạo hàm
+> [!hint]- Hướng dẫn
+> - Yêu cầu: $\frac{d}{dx} \sum f_n(x) = \sum f_n'(x)$
+> - **Điều kiện đủ**: $\sum f_n$ hội tụ điểm, $\sum f_n'$ hội tụ đều
+> - **Cách làm**: 
+>   1. Tìm $f_n'(x)$
+>   2. Chứng minh $\sum f_n'$ hội tụ đều (M-test)
+>   3. Áp dụng định lý đổi limit - đạo hàm
 
 ### Bài 6: Kỷ yếu 2018 - GT Bảng A C3
-**Phân tích**: $f_n(x) = \frac{x^n}{1+x^n}$ - Phân biệt hội tụ điểm vs đều.
-- Trên $[0,1)$: $x^n \to 0 \Rightarrow f_n \to 0$
-- Tại $x=1$: $f_n(1) = 1/2$
-- **Hội tụ điểm**: $f(x) = 0$ trên $[0,1)$, $f(1)=1/2$
-- **Hội tụ đều**: 
-  - Trên $[0,1)$: $\sup |f_n| \to 0$? Không, $\sup_{[0,1)} f_n(x) \ge f_n(1-1/n) \to 1/2$
-  - Trên $[0,a]$ với $0<a<1$: $f_n \rightrightarrows 0$ đều (do $x^n \le a^n \to 0$)
-- **Kết luận**: KHÔNG hội tụ đều trên $[0,1]$, nhưng hội tụ đều trên $[0,a]$ ($a<1$)
-
+> [!hint]- Hướng dẫn
+> - Trên $[0,1)$: $x^n \to 0 \Rightarrow f_n \to 0$
+> - Tại $x=1$: $f_n(1) = 1/2$
+> - **Hội tụ điểm**: $f(x) = 0$ trên $[0,1)$, $f(1)=1/2$
+> - **Hội tụ đều**: 
+>   - Trên $[0,1)$: $\sup |f_n| \to 0$? Không, $\sup_{[0,1)} f_n(x) \ge f_n(1-1/n) \to 1/2$
+>   - Trên $[0,a]$ với $0<a<1$: $f_n \rightrightarrows 0$ đều (do $x^n \le a^n \to 0$)
+> - **Kết luận**: KHÔNG hội tụ đều trên $[0,1]$, nhưng hội tụ đều trên $[0,a]$ ($a<1$)
+>
 ---
 
 ## 3. BẢNG PHÂN LOẠI KIỂU BÀI (ĐỂ NHẬN DIỆN NHANH)
