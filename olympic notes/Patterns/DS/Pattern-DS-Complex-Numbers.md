@@ -40,15 +40,15 @@ related:
 ## 2. CÁC CÔNG THỨC CỐT LÕI (CHEATSHEET ĐẦY ĐỦ)
 
 ### 2.1. Đại số cơ bản
-| Phép toán | Công thức | Ghi chú |
-|-----------|-----------|---------|
-| Cộng | $(a+bi) + (c+di) = (a+c) + (b+d)i$ | |
-| Trừ | $(a+bi) - (c+di) = (a-c) + (b-d)i$ | |
-| Nhân | $(a+bi)(c+di) = (ac-bd) + (ad+bc)i$ | |
-| Chia | $\frac{a+bi}{c+di} = \frac{(a+bi)(c-di)}{c^2+d^2}$ | Nhân tử & mẫu cho liên hợp mẫu |
-| Môđun | $|a+bi| = \sqrt{a^2+b^2}$ | Khoảng cách đến gốc |
-| Liên hợp | $\overline{a+bi} = a-bi$ | $\overline{z_1+z_2}=\bar{z}_1+\bar{z}_2$, $\overline{z_1z_2}=\bar{z}_1\bar{z}_2$ |
-| Tích liên hợp | $z\bar{z} = |z|^2$ | Quan trọng để xóa mẫu |
+| Phép toán     | Công thức                                          | Ghi chú                                                                          |                   |                       |
+| ------------- | -------------------------------------------------- | -------------------------------------------------------------------------------- | ----------------- | --------------------- |
+| Cộng          | $(a+bi) + (c+di) = (a+c) + (b+d)i$                 |                                                                                  |                   |                       |
+| Trừ           | $(a+bi) - (c+di) = (a-c) + (b-d)i$                 |                                                                                  |                   |                       |
+| Nhân          | $(a+bi)(c+di) = (ac-bd) + (ad+bc)i$                |                                                                                  |                   |                       |
+| Chia          | $\frac{a+bi}{c+di} = \frac{(a+bi)(c-di)}{c^2+d^2}$ | Nhân tử & mẫu cho liên hợp mẫu                                                   |                   |                       |
+| Môđun         | $                                                  | a+bi                                                                             | = \sqrt{a^2+b^2}$ | Khoảng cách đến gốc   |
+| Liên hợp      | $\overline{a+bi} = a-bi$                           | $\overline{z_1+z_2}=\bar{z}_1+\bar{z}_2$, $\overline{z_1z_2}=\bar{z}_1\bar{z}_2$ |                   |                       |
+| Tích liên hợp | $z\bar{z} =                                        | z                                                                                | ^2$               | Quan trọng để xóa mẫu |
 
 ### 2.2. Biểu diễn lượng giác & Mũ
 Cho $z = x + iy \neq 0$:

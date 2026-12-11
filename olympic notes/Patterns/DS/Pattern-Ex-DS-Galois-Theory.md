@@ -36,10 +36,10 @@ related:
 ## 2. GỢI Ý GIẢI CHI TIẾT CHO TỪNG BÀI
 
 ### Bài 1: Trường phân rã cơ bản (DS 2026 Tuần 4)
-**Các bài mẫu**:
-- Tìm trường phân rã và nhóm Galois của $x^3 - 2$ trên $\mathbb{Q}$
-- Tìm trường phân rã và nhóm Galois của $x^4 - 2$ trên $\mathbb{Q}$
-- Tìm trường phân rã của $x^5 - 1$ trên $\mathbb{Q}$
+**Đề bài**:
+1. Tìm trường phân rã $E$ và nhóm Galois $\text{Gal}(E/\mathbb{Q})$ của đa thức $f(x) = x^3 - 2$ trên $\mathbb{Q}$.
+2. Tìm trường phân rã $E$ và nhóm Galois $\text{Gal}(E/\mathbb{Q})$ của đa thức $f(x) = x^4 - 2$ trên $\mathbb{Q}$.
+3. Tìm trường phân rã $E$ của đa thức $f(x) = x^5 - 1$ trên $\mathbb{Q}$ và xác định nhóm Galois.
 
 > [!hint]- Hướng dẫn
 > - Bất khả quy (Eisenstein $p=2$)
@@ -64,7 +64,7 @@ related:
 > - $\text{Gal} \cong (\mathbb{Z}/5\mathbb{Z})^\times \cong \mathbb{Z}/4\mathbb{Z}$ (Abel)
 
 ### Bài 2: Correspondence cơ bản (DS 2026 Tuần 5)
-**Đề bài mẫu**: Cho $E = \mathbb{Q}(\sqrt[3]{2}, \zeta_3)$ trường phân rã của $x^3-2$. Tìm tất cả các trường trung gian $K$ với $\mathbb{Q} \subseteq K \subseteq E$ và con nhóm tương ứng.
+**Đề bài**: Cho $E = \mathbb{Q}(\sqrt[3]{2}, \zeta_3)$ là trường phân rã của đa thức $x^3 - 2$ trên $\mathbb{Q}$ (với $\zeta_3 = e^{2\pi i/3}$ là nghiệm nguyên thủy bậc 3 của 1). Xác định tất cả các trường trung gian $K$ thỏa mãn $\mathbb{Q} \subseteq K \subseteq E$ và con nhóm $\text{Gal}(E/K)$ tương ứng của từng trường.
 
 > [!hint]- Hướng dẫn
 > - $\text{Gal}(E/\mathbb{Q}) \cong S_3 = \{e, (12), (13), (23), (123), (132)\}$

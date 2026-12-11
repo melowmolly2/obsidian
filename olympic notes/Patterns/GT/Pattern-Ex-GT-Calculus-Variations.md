@@ -38,7 +38,7 @@ related:
 ## 2. GỢI Ý GIẢI CHI TIẾT CHO TỪNG BÀI
 
 ### Bài 1: Euler-Lagrange cơ bản (GT 2026 Tuần 4)
-**Đề bài mẫu**: Tìm cực trị của $J[y] = \int_0^1 (y'^2 + y^2) dx$, $y(0)=0, y(1)=1$.
+**Đề bài**: Cho hàm toán $J[y] = \int_0^1 (y'(x)^2 + y(x)^2) \, dx$ xác định trên tập các hàm $y \in C^2[0,1]$ thỏa mãn điều kiện biên $y(0) = 0$, $y(1) = 1$. Tìm hàm $y(x)$ cho cực trị của $J$.
 
 > [!hint]- Hướng dẫn
 > - $L = y'^2 + y^2$, có chứa $y$ và $y'$, không chứa $x$ tường minh
@@ -51,7 +51,7 @@ related:
 **Kết quả**: $y(x) = \frac{\sinh x}{\sinh 1}$
 
 ### Bài 2: Beltrami Identity (GT 2026 Tuần 4)
-**Đề bài mẫu**: $J[y] = \int_0^1 \sqrt{1+y'^2} dx$ (độ dài đường cong), $y(0)=0, y(1)=1$.
+**Đề bài**: Tìm đường cong $y = y(x)$ nối hai điểm $A(0,0)$ và $B(1,1)$ có độ dài ngắn nhất. Hàm toán độ dài là $J[y] = \int_0^1 \sqrt{1 + y'(x)^2} \, dx$ với $y(0) = 0$, $y(1) = 1$. Xác định $y(x)$ cho cực tiểu của $J$.
 
 > [!hint]- Hướng dẫn
 > - $L = \sqrt{1+y'^2}$ **không phụ thuộc $x$ và $y$** $\to$ dùng Beltrami
@@ -64,7 +64,7 @@ related:
 **Kết quả**: Đường thẳng (ngắn nhất)
 
 ### Bài 3: Isoperimetric - Kỷ yếu 2023 Bảng A C3
-**Đề bài mẫu**: Tìm đường cong $y(x)$ trên $[0,1]$ với $y(0)=y(1)=0$ tối đa hóa diện tích $A = \int_0^1 y dx$ với chu vi cố định $L = \int_0^1 \sqrt{1+y'^2} dx$.
+**Đề bài**: Cho miền kín giới hạn bởi trục $Ox$ và đường cong $y = y(x)$ ($y(x) \ge 0$) trên $[0,1]$ với $y(0) = y(1) = 0$. Chu vi của miền là $L = \int_0^1 \sqrt{1 + y'(x)^2} \, dx$ (đã cho cố định). Tìm đường cong $y(x)$ làm **tối đa** diện tích $A = \int_0^1 y(x) \, dx$ của miền đó.
 
 > [!hint]- Hướng dẫn
 > - Augmented Lagrangian: $L + \lambda M = y + \lambda \sqrt{1+y'^2}$
@@ -76,7 +76,7 @@ related:
 > - Ràng buộc chu vi $\to$ xác định bán kính
 
 ### Bài 4: Điều kiện biên tự do - Kỷ yếu 2022 Bảng B C2
-**Đề bài mẫu**: Tìm cực trị của $J[y] = \int_0^1 (y'^2 - y^2) dx$ với $y(0)=0$, $y(1)$ **tự do**.
+**Đề bài**: Xét hàm toán $J[y] = \int_0^1 (y'(x)^2 - y(x)^2) \, dx$ trên tập các hàm $y \in C^2[0,1]$ thỏa mãn $y(0) = 0$ (điều kiện biên cố định tại $x=0$) và **không có điều kiện ràng buộc** tại $x=1$ (điều kiện biên tự do / natural boundary condition). Tìm hàm $y(x)$ cho cực trị của $J$ và xác định đó là cực tiểu hay cực đại.
 
 > [!hint]- Hướng dẫn
 > - $L = y'^2 - y^2$
@@ -89,7 +89,7 @@ related:
 > - Kết quả: $y \equiv 0$
 
 ### Bài 5: Brachistochrone / Geodesic - Kỷ yếu 2019 Bảng A C3
-**Đề bài**: Tìm đường cong trượt nhanh nhất từ $(0,0)$ đến $(a,b)$ ($b<0$) dưới trọng lực.
+**Đề bài**: Một hạt rơi tự do từ điểm $A(0,0)$ đến điểm $B(a,b)$ với $b < 0$ dưới tác dụng của trọng lực $g$ (không ma sát). Tìm đường cong $y = y(x)$ mà hạt trượt trên đó trong **thời gian ngắn nhất**. Hàm toán thời gian là $T[y] = \int_0^a \frac{\sqrt{1 + y'(x)^2}}{\sqrt{2g|y(x)|}} \, dx$ với $y(0) = 0$, $y(a) = b$.
 
 > [!hint]- Hướng dẫn
 > - $T = \int \frac{\sqrt{1+y'^2}}{\sqrt{2g|y|}} dx$
@@ -104,7 +104,7 @@ related:
 3. $J[y] = \int x^2 y'^2 dx$ $\to$ E-L: $(x^2 y')' = 0 \Rightarrow y' = C/x^2$
 
 ### Bài 7: Second variation, Legendre-Jacobi (Nâng cao)
-**Đề bài**: Xét cực tiểu của $J[y] = \int_0^1 (y'^2 - y^2) dx$, $y(0)=y(1)=0$.
+**Đề bài**: Xét hàm toán $J[y] = \int_0^1 (y'(x)^2 - y(x)^2) \, dx$ với điều kiện biên $y(0) = 0$, $y(1) = 0$. Kiểm tra xem hàm $y(x) \equiv 0$ có cho **cực tiểu cục bộ** của $J$ hay không bằng cách sử dụng điều kiện cần Legendre và điều kiện đủ Jacobi (điểm liên hợp).
 
 > [!hint]- Hướng dẫn
 > - $L = y'^2 - y^2$, $P = L_{y'y'} = 2 > 0$ $\to$ thỏa Legendre cho cực tiểu
