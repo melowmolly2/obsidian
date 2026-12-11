@@ -85,7 +85,7 @@ related:
   - KHÔNG Galois trên $\mathbb{Q}$ (không chứa đủ nghiệm) $\Rightarrow$ con nhóm KHÔNG chuẩn tắc
 
 ### Bài 3: Nhóm Galois bậc 4 (Kỷ yếu 2023 Bảng A C3)
-**Đề bài mẫu**: Tìm nhóm Galois của $f(x) = x^4 - 4x^2 + 2$ trên $\mathbb{Q}$.
+**Đề bài**: Tìm nhóm Galois $\text{Gal}(E/\mathbb{Q})$ của đa thức $f(x) = x^4 - 4x^2 + 2$ trên $\mathbb{Q}$, trong đó $E$ là trường phân rã của $f$ trên $\mathbb{Q}$.
 
 > [!hint]- Hướng dẫn
 > - Đặt $y = x^2$: $y^2 - 4y + 2 = 0 \Rightarrow y = 2 \pm \sqrt{2}$
@@ -100,7 +100,7 @@ related:
 >   - $\Rightarrow$ Nhóm cyclic bậc 4: $\text{Gal} \cong \mathbb{Z}/4\mathbb{Z}$
 
 ### Bài 4: Trường cyclo (Kỷ yếu 2022 Bảng B C2)
-**Đề bài mẫu**: Xét $f(x) = x^8 - 1$ trên $\mathbb{Q}$. Tìm nhóm Galois và các trường trung gian.
+**Đề bài**: Cho đa thức $f(x) = x^8 - 1$ trên $\mathbb{Q}$. Tìm trường phân rã $E$ của $f$, xác định nhóm Galois $\text{Gal}(E/\mathbb{Q})$, và liệt kê tất cả các trường trung gian $K$ ($\mathbb{Q} \subseteq K \subseteq E$) kèm theo con nhóm tương ứng.
 
 > [!hint]- Hướng dẫn
 > - $x^8 - 1 = (x^4-1)(x^4+1) = (x-1)(x+1)(x^2+1)(x^4+1)$
@@ -117,7 +117,7 @@ related:
 >   5. $\{1, 3, 5, 7\}$ $\leftrightarrow$ $\mathbb{Q}$
 
 ### Bài 5: Giải được bằng căn thức (Kỷ yếu 2021 Bảng A C3)
-**Đề bài mẫu**: Xét $f(x) = x^5 - 4x + 2$ trên $\mathbb{Q}$. Chứng minh $f$ KHÔNG giải được bằng căn thức.
+**Đề bài**: Cho đa thức $f(x) = x^5 - 4x + 2$ trên $\mathbb{Q}$. Chứng minh rằng $f$ **không giải được bằng căn thức** (tức là nghiệm của $f$ không thể biểu diễn bằng các phép toán đại số cơ bản và lấy căn thức).
 
 > [!hint]- Hướng dẫn
 > - Bất khả quy (Eisenstein $p=2$)

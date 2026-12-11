@@ -37,7 +37,7 @@ related:
 ## 2. GỢI Ý GIẢI CHI TIẾT CHO TỪNG BÀI
 
 ### Bài 1: MCT cơ bản (GT 2026 Tuần 4)
-**Đề bài mẫu**: Tính $\lim_{n\to\infty} \int_0^1 \frac{n x^{n-1}}{1+x} dx$.
+**Đề bài**: Tính giới hạn $\lim_{n\to\infty} \int_0^1 \frac{n x^{n-1}}{1+x} \, dx$.
 
 > [!hint]- Hướng dẫn
 > - $f_n(x) = \frac{n x^{n-1}}{1+x}$ trên $[0,1]$
@@ -53,7 +53,7 @@ related:
 **Kết quả**: $\frac{1}{2}$
 
 ### Bài 2: DCT cơ bản (GT 2026 Tuần 5)
-**Đề bài mẫu**: Tính $\lim_{n\to\infty} \int_0^n \left(1 - \frac{x}{n}\right)^n e^{x/2} dx$.
+**Đề bài**: Tính giới hạn $\lim_{n\to\infty} \int_0^n \left(1 - \frac{x}{n}\right)^n e^{x/2} \, dx$.
 
 > [!hint]- Hướng dẫn
 > - $f_n(x) = \left(1 - \frac{x}{n}\right)^n e^{x/2} \mathbf{1}_{[0,n]}(x)$
@@ -67,7 +67,7 @@ related:
 **Kết quả**: $2$
 
 ### Bài 3: Fatou Lemma (GT 2026 Tuần 5)
-**Đề bài mẫu**: Cho $f_n \ge 0$ trên $[0,1]$ với $\int_0^1 f_n \le 1$ $\forall n$. Chứng minh $\int_0^1 \liminf f_n \le 1$.
+**Đề bài**: Cho dãy hàm $f_n \ge 0$ trên $[0,1]$ thỏa mãn $\int_0^1 f_n(x) \, dx \le 1$ với mọi $n \in \mathbb{N}$. Chứng minh rằng $\int_0^1 \liminf_{n\to\infty} f_n(x) \, dx \le 1$.
 
 > [!hint]- Hướng dẫn
 > - Áp dụng trực tiếp Fatou Lemma: Với $f_n \ge 0$,
@@ -78,7 +78,7 @@ related:
 **Lưu ý quan trọng**: Fatou chỉ cho **bất đẳng thức**, không cho đẳng thức. Không thể kết luận $\int \liminf f_n = \lim \int f_n$.
 
 ### Bài 4: DCT + Fubini (Kỷ yếu 2023 Bảng A C2)
-**Đề bài mẫu**: Tính $\lim_{n\to\infty} \int_0^1 \int_0^1 \frac{x^n y^n}{1-xy} dx dy$.
+**Đề bài**: Tính giới hạn $\lim_{n\to\infty} \int_0^1 \int_0^1 \frac{x^n y^n}{1 - xy} \, dx \, dy$.
 
 > [!hint]- Hướng dẫn
 > - $f_n(x,y) = \frac{x^n y^n}{1-xy}$ trên $[0,1]^2$
@@ -92,7 +92,7 @@ related:
 **Kết quả**: $0$
 
 ### Bài 5: L^p spaces, Hölder, Minkowski (Kỷ yếu 2022 Bảng B C3)
-**Đề bài mẫu**: Cho $f \in L^p[0,1]$, $g \in L^q[0,1]$ với $\frac{1}{p}+\frac{1}{q}=1$. Chứng minh $fg \in L^1[0,1]$ và $\|fg\|_1 \le \|f\|_p \|g\|_q$.
+**Đề bài**: Cho $f \in L^p[0,1]$, $g \in L^q[0,1]$ với $1 \le p, q \le \infty$ thỏa mãn $\frac{1}{p} + \frac{1}{q} = 1$. Chứng minh rằng tích $fg$ thuộc $L^1[0,1]$ và thiết lập bất đẳng thức Hölder: $\|fg\|_1 \le \|f\|_p \|g\|_q$.
 
 > [!hint]- Hướng dẫn
 > - Đây chính là **Bất đẳng thức Hölder** trên không gian đo Lebesgue $[0,1]$
@@ -104,7 +104,7 @@ related:
 - Hoặc dùng Hölder: $\int |f+g|^p = \int |f+g|^{p-1}|f+g| \le \dots$
 
 ### Bài 6: Fubini-Tonelli (Kỷ yếu 2019 Bảng A C2)
-**Đề bài mẫu**: Tính $I = \int_0^\infty \int_0^\infty e^{-(x^2+y^2)} dx dy$.
+**Đề bài**: Tính giá trị của tích phân hai chiều $I = \int_0^\infty \int_0^\infty e^{-(x^2 + y^2)} \, dx \, dy$.
 
 > [!hint]- Hướng dẫn
 > - $f(x,y) = e^{-(x^2+y^2)} \ge 0$ $\to$ dùng **Tonelli** (không cần check $L^1$)
