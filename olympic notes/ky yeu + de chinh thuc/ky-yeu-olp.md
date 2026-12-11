@@ -249,7 +249,7 @@ Dùng cheatsheet trên để phân loại bài đã làm:
 
 ## 📂 File Structure
 ```
-olympic notes/ky yeu chinh thuc/
+olympic notes/ky yeu + de chinh thuc/
 ├── ky-yeu-olp.md                    ← THIS FILE (index)
 ├── pdf_sources/                     ← 12 file PDF gốc
 │   ├── OTSV2009_Ky_yeu.PDF

@@ -214,35 +214,35 @@ Tuần 1-2: Giải tích cơ bản (Liên tục, Đạo hàm, Tích phân)
   - Drill: MVT, L'Hospital, Taylor, FTC, Riemann sums
   - Ref: [[bai giang ve ham so]], [[Tai Lieu Giai Tich]]
 
-Tuân 3-4: Đại số cơ bản (Ma trận, Hệ PT, Vector space)
-  - Làm: Đại bài giảng tuần 1-3 + BTVN tuần 1-3
+Tuần 3-4: Đại số cơ bản (Ma trận, Hệ PT, Vector space)
+  - Làm: Đại số bài giảng tuần 1-3 + BTVN tuần 1-3
   - Drill: Determinant, Gaussian elimination, Basis/dimension, Linear maps
-  - Ref: [[bai giang dai so KTQD]], [[luy thua ma tran]]
+  - Ref: [[bai giang dai so - KTQD]], [[luy thua ma tran]]
 ```
 
 ### Phase 2: Nâng Cao (3 tuần) - Dùng Đợt 1 Tuần 4-7 + Đợt 2
 ```
-Tuân 5-6: Đại số nâng cao (Eigen, Diagonalization, Jordan, Cayley-Hamilton)
-  - Làm: Đại tuần 4-6 + BTVN tuần 4-6 + Trên lớp tuần 3p2, 4, 5, 6
+Tuần 5-6: Đại số nâng cao (Eigen, Diagonalization, Jordan, Cayley-Hamilton)
+  - Làm: Đại số tuần 4-6 + BTVN tuần 4-6 + Trên lớp tuần 3 p2, 4, 5, 6
   - Drill: Eigenvalues, Jordan form, Minimal polynomial, Matrix functions
   - Ref: [[BT khong gian vector]], [[Ung Dung Caley - Hamilton]], [[rank cua ma tran]]
 
-Tuân 7: Giải tích nâng cao (Chuỗi, Dãy hàm, Metric, Cesàro-Stolz)
-  - Làm: thuyết chuoi/day ham/chuoi ham.pdf, thuyet khong gian metric.pdf, định Cesaro-Stolz.pdf
-  - Drill: Uniform convergence, $L^p$ spaces, Metric completion, Stolz-Cesàro
+Tuần 7: Giải tích nâng cao (Chuỗi, Dãy hàm, Metric, Cesàro-Stolz)
+  - Làm: lý thuyết chuỗi, dày hàm, chuổi hàm.pdf, lý thuyết không gian mêtric (2).pdf, định lý Cesaro-Stolz (1).pdf
+  - Drill: Uniform convergence, L^p spaces, Metric completion, Stolz-Cesàro
   - Ref: [[Ly Thuyet Chuoi]], [[Giai Tich Van Phu Quoc Tap 2]]
 
-Tuân 8: Đa thức & Tổ hợp (Đợt 2)
-  - Làm: Đại tuần 3, 4, 6 (Đa thức, Tổ hợp) + BaiGiang_2026-DS-1-12, 13-20
+Tuần 8: Đa thức & Tổ hợp (Đợt 2)
+  - Làm: Đại số tuần 3, 4, 6 (Đa thức, Tổ hợp) + BaiGiang_2026-DS-1-12 (1), 13-20 (1)
   - Drill: Vieta, Newton sums, Chebyshev, Interpolation, Combinatorial identities
 ```
 
 ### Phase 3: Luyện Đề Thực Tế (2-3 tuần) - Dùng Kỷ Yếu
 ```
-Tuân 9-11: Làm đề OLP 2009-2023 (12 năm)
-  - Dùng: [[ky ky yeu + de chinh thuc/ky-yeu-olp]]
+Tuần 9-11: Làm đề OLP 2009-2023 (12 năm)
+  - Dùng: [[ky-yeu-olp]]
   - Phân loại theo pattern (xem cheatsheet trong ky-yeu-olp.md)
-  - Drill weak spots với bài tập từ [[sach & de thi/sach-de-thi]]
+  - Drill weak spots với bài tập từ [[sach-de-thi]]
 ```
 
 ---
@@ -251,13 +251,13 @@ Tuân 9-11: Làm đề OLP 2009-2023 (12 năm)
 ```
 olympic notes/2026/
 ├── olp-2026-lectures.md              ← THIS FILE (index)
-├── pdf_sources/                       ← 87 file PDF gốc
+├── pdf_sources/                       ← 69 file PDF gốc (đã xóa 87 bản sao file_N.pdf)
 │   ├── [Pre-batch] Giải tích tuần 1-6, BTVN, Trên lớp
-│   ├── [Batch 1] Đại bài giảng tuần 1-7, BTVN, Trên lớp
-│   ├── [Batch 1] Giải tích BTVN tuần 1-7, Trên lớp, Đáp thi thử
-│   ├── [Batch 2] Đại tuần 1-6, Bài giảng 1-41, Bài tập
+│   ├── [Batch 1] Đại số bài giảng tuần 1-7, BTVN, Trên lớp
+│   ├── [Batch 1] Giải tích BTVN tuần 1-7, Trên lớp, Đáp án thi thử
+│   ├── [Batch 2] Đại số tuần 1-6, Bài giảng 1-41, Bài tập
 │   ├── [Batch 2] Giải tích Lý thuyết (Vi phân, Tích phân, Chuỗi, Metric, Cesàro)
-│   ├── [Batch 2] Giải tích BTVN, Trên lớp, Bài tập nhà Tết
+│   ├── [Batch 2] Giải tích BTVN, Trên lớp, Bài tập về nhà Tết
 │   └── school_ranking_groupA.pdf, school_ranking_groupB.pdf (ignore)
 └── (có thể tạo file chi tiết cho từng tuần nếu cần)
 ```
@@ -270,10 +270,9 @@ olympic notes/2026/
 - [ ] Tạo file chi tiết cho **Đại số Đợt 1** (Tuần 1-7) - core algebra
 - [ ] Tạo file chi tiết cho **Giải tích Đợt 2** (Chuỗi, Metric, Cesàro-Stolz) - advanced analysis
 - [ ] Tạo file chi tiết cho **Đại số Đợt 2** (Đa thức, Tổ hợp) - polynomial/combinatorics
-- [ ] Link chéo tất cả bài tập có lời giải từ `file_7.pdf` đến `file_24.pdf` (đã parse)
 - [ ] Parse thêm `BaiGiang_2026-DS-*.pdf` và `BaiGiang_2026-GT-*.pdf` (slides chi tiết)
 - [ ] Parse `BaiTap_2026-DS.pdf` và `BaiTap_2026-GT (1).pdf` (tổng hợp bài tập)
 
 ---
 
-*Created: 2026-11-20 | 87 PDF sources in pdf_sources/ | 18 files parsed | Index for OLP 2026 lectures & exercises*
+*Updated: 2026-12-11 | 69 PDF sources in pdf_sources/ | 18 files parsed | Index for OLP 2026 lectures & exercises*

@@ -7,8 +7,8 @@ tags:
   - OLP/{giai-tich|dai-so}
   - OLP/{tag-chuyen-de}
 related:
-  - "[[../01-MOC-Giai-Tich]]"
-  - "[[../03-MOC-De-Thi-Ky-Yeu]]"
+  - "[[01-MOC-Giai-Tich]]"
+  - "[[03-MOC-De-Thi-Ky-Yeu]]"
 ---
 
 # ❌ Sai lầm: {Mô tả ngắn}
@@ -76,7 +76,7 @@ related:
 
 ## 🔗 LIÊN KẾT CHÉO
 
-- **Chuyên đề**: [[../01-MOC-Giai-Tich#Chuyên đề]] hoặc [[../02-MOC-Dai-So#Chuyên đề]]
+- **Chuyên đề**: [[01-MOC-Giai-Tich#Chuyên đề]] hoặc [[02-MOC-Dai-So#Chuyên đề]]
 - **Bài tập gốc**: ![[file.pdf#page=N]]
 - **Note lý thuyết liên quan**: [[Tên note]]
 - **Lần trước gặp lỗi tương tự**: [[Note sai lầm cũ]]

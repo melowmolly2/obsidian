@@ -7,8 +7,8 @@ tags:
   - OLP/{giai-tich|dai-so}
   - OLP/{tag-chuyen-de}
 related:
-  - "[[../01-MOC-Giai-Tich]]"
-  - "[[../04-MOC-Khoa-2026]]"
+  - "[[01-MOC-Giai-Tich]]"
+  - "[[04-MOC-Khoa-2026]]"
 ---
 
 # 🎯 {Tên chuyên đề}

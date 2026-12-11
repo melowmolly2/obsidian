@@ -7,7 +7,7 @@ tags:
   - OLP/{giai-tich|dai-so}
   - OLP/{tag-chuyen-de}
 related:
-  - "[[../01-MOC-Giai-Tich]]"
+  - "[[01-MOC-Giai-Tich]]"
 ---
 
 # 📐 Cheatsheet: {Chuyên đề}

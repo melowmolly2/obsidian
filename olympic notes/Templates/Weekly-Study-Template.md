@@ -8,8 +8,8 @@ tags:
   - OLP/{giai-tich|dai-so}
   - OLP/ly-thuyet
 related:
-  - "[[../04-MOC-Khoa-2026]]"
-  - "[[../01-MOC-Giai-Tich]]"
+  - "[[04-MOC-Khoa-2026]]"
+  - "[[01-MOC-Giai-Tich]]"
 ---
 
 # Tuần {Tuần}: {Chủ đề}

@@ -115,7 +115,7 @@ related:
 | **Đạo hàm** | $\lim_{h\to 0} \frac{f(x+h)-f(x)}{h}$ - bản chất là limit | [[Theory-Dao-Ham]] |
 | **Tích phân** | Tích phân Riemann = limit tổng Riemann | [[Theory-Tich-Phan]] |
 | **Chuỗi số** | $\sum a_n$ hội tụ $\iff$ dãy tổng phần $S_n$ hội tụ | [[Theory-Chuoi-So]] |
-| **Không gian metric** | Giới hạn tổng quát hóa trong metric space | [[Theory-Khong-Gian-Metrix]] |
+| **Không gian metric** | Giới hạn tổng quát hóa trong metric space | [[Theory-Khong-Gian-Metric]] |
 
 ---
 

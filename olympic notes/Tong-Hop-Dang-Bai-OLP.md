@@ -275,7 +275,7 @@ Tổ hợp: Binomial identities, Generating functions
 Phase 1: Đề chính thức 2023, 2022, 2019, 2018 (180 phút/đề)
 Phase 2: Phân loại sai lầm theo pattern bảng trên → Drill weak spots
 Phase 3: Đề chính thức còn lại + Đề xuất hard từ các trường top
-  → Tài liệu: [[ky ky yeu + de chinh thuc/ky-yeu-olp]] + [[sach & de thi/sach-de-thi]]
+  → Tài liệu: [[ky-yeu-olp]] + [[sach-de-thi]]
 ```
 
 ---

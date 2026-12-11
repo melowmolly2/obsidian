@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern] Tên dạng"
 related:
-  - "[[../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-[Tên dạng]]]"
 ---
 

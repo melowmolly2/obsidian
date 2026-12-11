@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern-Ex] Tên dạng"
 related:
-  - "[[../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-[Tên dạng]]]"
 ---
 
@@ -24,8 +24,8 @@ related:
 | STT | Nguồn | Bài | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|-----|----------|-------|--------|------------|----------|-------------|
 | 1 | GT 2026 Tuần 2 | Bài 1 | ![[Giải tích tuần 2.pdf#page=3]] | 3 | ⭐⭐ | ✅/❌/🔄 | 2026-11-20 | Quên điều kiện L'Hospital |
-| 2 | Kỷ yếu 2022 | ĐS Bảng A C2 | ![[../ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=15]] | 15 | ⭐⭐⭐ | | | |
-| 3 | Đoàn Chí GT2 | Bài 45 | ![[../sach & de thi/pdf_sources/Bai Tap Giai Tich Tap 2-Doan Chi.pdf#page=12]] | 12 | ⭐⭐ | | | |
+| 2 | Kỷ yếu 2022 | ĐS Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=15]] | 15 | ⭐⭐⭐ | | | |
+| 3 | Đoàn Chí GT2 | Bài 45 | ![[olympic notes/sach & de thi/pdf_sources/Bai Tap Giai Tich Tap 2-Doan Chi.pdf#page=12]] | 12 | ⭐⭐ | | | |
 | 4 | Tự tạo / Biến tấu | ... | | | ⭐ | | | |
 
 > **Mức độ**: ⭐ Cơ bản | ⭐⭐ Trung bình | ⭐⭐⭐ Khó (OLP) | ⭐⭐⭐⭐ Rất khó (Vòng 2,3)
@@ -99,5 +99,5 @@ related:
 ## 6. LIÊN KẾT
 
 - **File lý thuyết**: [[Pattern-[Tên dạng]]]
-- **MOC liên quan**: [[../01-MOC-Giai-Tich]] hoặc [[../02-MOC-Dai-So]]
-- **Kỷ yếu pattern**: [[ky ky yeu + de chinh thuc/ky-yeu-olp#Pattern cheatsheet]]
+- **MOC liên quan**: [[01-MOC-Giai-Tich]] hoặc [[02-MOC-Dai-So]]
+- **Kỷ yếu pattern**: [[ky-yeu-olp#Pattern cheatsheet]]
