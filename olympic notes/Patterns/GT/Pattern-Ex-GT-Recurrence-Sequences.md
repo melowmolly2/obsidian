@@ -7,161 +7,115 @@ tags:
   - OLP/gt
   - OLP/giai-tich/day-so
 aliases:
-  - "[Pattern-Ex] Dãy truy hồi & Dãy đặc biệt"
+  - "[Pattern-Ex] Dãy truy hồi và dãy đặc biệt"
 related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-GT-Recurrence-Sequences]]"
-  - "[[Pattern-Ex-GT-Cesaro-Stolz]]"
+  - "[[Pattern-GT-Cesaro-Stolz]]"
 ---
 
 # 🎯 DÃY TRUY HỒI & DÃY ĐẶC BIỆT - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
 
-> **Cách dùng**: Phân loại nhanh dãy trước khi làm (đồng biến / nghịch biến / đổi biến tỉ số / khử tổng / nghiệm phương trình) → Kiểm tra chặt chẽ điều kiện hội tụ.
-> **Mục tiêu**: Giải trọn vẹn bài dãy truy hồi OLP trong 15–20 phút.
+> **Cách dùng**: Nhận dạng nhanh kiểu dãy (tuyến tính / đồng biến / nghịch biến / biến đổi phân thức / tổng tích lũy / nghiệm ẩn) trước khi tính toán.
+> **Mục tiêu**: Xử lý trọn vẹn 1 bài dãy số OLP (chứng minh hội tụ + tìm giới hạn + tốc độ hội tụ) trong 15–20 phút.
 
 ---
 
 ## 1. DANH SÁCH BÀI TẬP (TỪ KHÓA 2026 & KỶ YẾU OLP)
 
-| STT | Nguồn | Nội dung toán học | Link PDF | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
-|---|---|---|---|---|---|---|---|
-| 1 | GT 2026 Tuần 5 (B7) | $x_1 = 2025, x_{n+1} = \dfrac{x_n^3 + 12x_n}{3x_n^2 + 4}$ | ![[olympic notes/2026/pdf_sources/Giải tích tuần 5.pdf]] | ⭐⭐ | | | Đổi biến $\frac{x_n - 2}{x_n + 2}$ lập phương |
-| 2 | GT 2026 Tuần 6 (B3) | $f(1)=2$, $\sum_{k=1}^n f(k) = n^2 f(n)$, tìm $\lim n^2 f(n)$ | ![[olympic notes/2026/pdf_sources/Giải tích tuần 6.pdf]] | ⭐⭐⭐ | | | Khử tổng $\to$ tích rút gọn (telescoping) |
-| 3 | GT 2026 Tuần 6 (B7) | $c_1 = 0$, $c_{n+1}$ là nghiệm nhỏ nhất của $x^{2n} + c_1 x^{2n-2} + \dots + c_n = 0$ | ![[olympic notes/2026/pdf_sources/Giải tích tuần 6.pdf]] | ⭐⭐⭐⭐ | | | So sánh $P_{n+1}(c_n)$ để chứng minh giảm |
-| 4 | GT 2026 Đợt 2 | Dãy AGM: $a_{n+1} = \sqrt{a_n b_n}$, $b_{n+1} = \frac{a_n + b_n}{2}$ | ![[olympic notes/2026/pdf_sources/một số loại dãy quan trọng (1).pdf]] | ⭐⭐ | | | Chứng minh hai dãy kẹp và tốc độ hội tụ |
-| 5 | OLP 2006 (B1) | $x_1 = 2$, $x_1 + x_2 + \dots + x_n = n x_n^2$ ($x_n > 0$) | ![[olympic notes/tong hop bai giang/pdf_sources/giai tich 2006-2012.pdf]] | ⭐⭐⭐ | | | Khử tổng đưa về phương trình bậc 2 |
-| 6 | OLP 2006 (B2) | $f$ khả vi, $f(x) \le p$, $|f'(x)| \le q < 1 \Rightarrow x_{n+1}=f(x_n)$ hội tụ | ![[olympic notes/tong hop bai giang/pdf_sources/giai tich 2006-2012.pdf]] | ⭐⭐ | | | Lagrange + tiêu chuẩn Cauchy |
-| 7 | `A collection of limits.pdf` | $x_1 = 2$, $x_{n+1} = 2 + \dfrac{1}{x_n}$ (dãy nghịch biến / liên phân số) | ![[olympic notes/tong hop bai giang/pdf_sources/A collection of limits.pdf]] | ⭐⭐ | | | Tách dãy con chẵn - lẻ hoặc ánh xạ co |
+| STT | Nguồn | Nội dung bài toán | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
+|---|---|---|---|---|---|---|---|---|
+| 1 | GT 2026 Đợt 2 | Dãy truy hồi tuyến tính cấp 1 & cấp 2 hệ số hằng | ![[olympic notes/2026/pdf_sources/một số loại dãy quan trọng (1).pdf#page=1]] | 1 | ⭐⭐ | | | Nghiệm đặc trưng thực/kép/phức |
+| 2 | GT 2026 Tuần 5 (Bài 7) | $x_1=2025, x_{n+1}=\frac{x_n^3+12x_n}{3x_n^2+4}$ + $y_n = \sum \frac{x_k}{2^{n-k+1}}$ | ![[olympic notes/2026/pdf_sources/Giải tích tuần 5.pdf#page=1]] | 1 | ⭐⭐⭐ | | | Tỉ số $\frac{x_n-2}{x_n+2}$ + Toeplitz |
+| 3 | GT 2026 Tuần 6 (Bài 3) | $f(1)=2, \sum_{k=1}^n f(k)=n^2 f(n) \implies \lim n^2 f(n)$ | ![[olympic notes/2026/pdf_sources/Giải tích tuần 6.pdf#page=1]] | 1 | ⭐⭐ | | | Đưa về $S_n$ rồi telescoping |
+| 4 | GT 2026 Tuần 5 (Bài 5) | Dãy $(a_n)$ thỏa $\cos a_n = \frac{a_n}{n}$, tìm giới hạn | ![[olympic notes/2026/pdf_sources/Giải tích tuần 5.pdf#page=1]] | 1 | ⭐⭐ | | | IVT tồn tại nghiệm + kẹp |
+| 5 | GT 2026 Tuần 6 (Bài 7) | $c_1<0$, $c_{n+1}$ là nghiệm thực nhỏ nhất của $P_n(x)=x^{2n}+\sum c_k x^{2n-2k}$ | ![[olympic notes/2026/pdf_sources/Giải tích tuần 6.pdf#page=1]] | 1 | ⭐⭐⭐⭐ | | | Thế $c_n$ vào $P_n(x)$ xét dấu |
+| 6 | OLP 2022 GT A.1 / B.1 | $u_n = \sum_{k=1}^n \frac{1}{k!}$: điều kiện $u_n > \frac{3}{2}$, hội tụ & tính vô tỉ | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=24]] | 24 | ⭐⭐ | | | Chặn đuôi chuỗi + phản chứng |
+| 7 | OLP 2023 GT A.1 / B.1 | Khảo sát dãy $(u_n)$ và tìm $n$ sao cho $u_n > \frac{5}{4}$ | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=11]] | 11 | ⭐⭐⭐ | | | Đơn điệu + đánh giá sai phân |
+| 8 | OLP 2019 GT A.1 | Chứng minh dãy truy hồi hội tụ và tìm giới hạn | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Xem đề & hướng dẫn trong Kỷ yếu |
+| 9 | Tuyển chọn OLP | Dãy phân tuyến tính nghịch biến $x_1=1, x_{n+1}=\frac{2}{1+x_n}$ | ![[olympic notes/tong hop bai giang/pdf_sources/A collection of limits.pdf#page=1]] | 1 | ⭐⭐ | | | Dãy con chẵn-lẻ vs đổi biến $y_n$ |
 
 ---
 
 ## 2. GỢI Ý GIẢI CHI TIẾT TỪNG BÀI
 
-### Bài 1: Dãy hữu tỉ bậc 3 (GT 2026 Tuần 5 - Bài 7)
-**Đề bài**: Cho $x_1 = 2025$ và $x_{n+1} = \dfrac{x_n^3 + 12 x_n}{3 x_n^2 + 4}$ với $n \ge 1$. Tìm công thức tổng quát của $x_n$ và $\lim_{n\to\infty} x_n$.
+### Bài 3: $f(1) = 2$, $f(1) + f(2) + \dots + f(n) = n^2 f(n)$ (GT 2026 Tuần 6)
+**Đề bài**: Tính $\lim_{n \to \infty} n^2 f(n)$.
 
-**Phân tích & Lời giải**:
-1. Giải phương trình điểm bất động $x = \frac{x^3 + 12x}{3x^2 + 4} \iff 2x^3 - 8x = 0 \implies x \in \{0, 2, -2\}$.
-2. Nhận thấy $x_{n+1} - 2 = \dfrac{(x_n - 2)^3}{3x_n^2 + 4}$ và $x_{n+1} + 2 = \dfrac{(x_n + 2)^3}{3x_n^2 + 4}$.
-3. Đặt $y_n = \dfrac{x_n - 2}{x_n + 2}$, ta có $y_{n+1} = y_n^3 \implies y_n = y_1^{3^{n-1}} = \left(\dfrac{2023}{2027}\right)^{3^{n-1}}$.
-4. Từ đó $x_n = 2 \cdot \dfrac{1 + y_n}{1 - y_n}$. Do $|y_1| < 1$ nên $y_n \to 0$ và $\lim_{n\to\infty} x_n = 2$.
-
----
-
-### Bài 2: Dãy cho bởi phương trình tổng (GT 2026 Tuần 6 - Bài 3)
-**Đề bài**: Cho dãy số $f(n)$ ($n \ge 1$) thỏa mãn $f(1) = 2$ và $\sum_{k=1}^n f(k) = n^2 f(n)$ với mọi $n \ge 1$. Tính $f(n)$ và $\lim_{n\to\infty} n^2 f(n)$.
-
-**Phân tích & Lời giải**:
-1. Đặt $S_n = \sum_{k=1}^n f(k) = n^2 f(n)$. Với mọi $n \ge 2$:
-   $$ f(n) = S_n - S_{n-1} = n^2 f(n) - (n-1)^2 f(n-1) $$
-2. Rút gọn:
-   $$ (n^2 - 1) f(n) = (n-1)^2 f(n-1) \implies f(n) = \frac{n-1}{n+1} f(n-1) \quad (\forall n \ge 2) $$
+**Phân tích & Hướng dẫn**:
+1. Đặt $S_n = \sum_{k=1}^n f(k) = n^2 f(n)$. Khi đó $S_1 = f(1) = 2$ và với $n \ge 2$:
+   $$ f(n) = S_n - S_{n-1}. $$
+2. Thay vào giả thiết:
+   $$ S_n = n^2 (S_n - S_{n-1}) \iff (n^2 - 1) S_n = n^2 S_{n-1} \iff S_n = \frac{n^2}{(n-1)(n+1)} S_{n-1}. $$
 3. Nhân dồn từ $k = 2$ đến $n$ (telescoping):
-   $$ f(n) = \frac{1}{3} \cdot \frac{2}{4} \cdot \frac{3}{5} \cdots \frac{n-1}{n+1} \cdot f(1) = \frac{2}{n(n+1)} \cdot 2 = \frac{4}{n(n+1)} $$
-4. Suy ra:
-   $$ \lim_{n \to \infty} n^2 f(n) = \lim_{n \to \infty} \frac{4n^2}{n(n+1)} = 4 $$
+   $$ S_n = S_1 \prod_{k=2}^n \frac{k^2}{(k-1)(k+1)} = 2 \cdot \frac{2 \cdot 3 \cdots n}{1 \cdot 2 \cdots (n-1)} \cdot \frac{2 \cdot 3 \cdots n}{3 \cdot 4 \cdots (n+1)} = 2 \cdot \frac{n}{1} \cdot \frac{2}{n+1} = \frac{4n}{n+1}. $$
+4. Lấy giới hạn: $\lim_{n \to \infty} n^2 f(n) = \lim_{n \to \infty} S_n = 4$.
 
 ---
 
-### Bài 3: Dãy nghiệm phương trình đa thức (GT 2026 Tuần 6 - Bài 7)
-**Đề bài**: Cho dãy $(c_n)$ xác định bởi $c_1 = 0$ (hoặc giá trị khởi đầu thực), với mỗi $n \ge 1$, xét đa thức $P_n(x) = x^{2n} + c_1 x^{2n-2} + \dots + c_n$. Với giả thiết tồn tại nghiệm thực, $c_{n+1}$ là nghiệm nhỏ nhất (hoặc đặc trưng) của $P_n(x) = 0$. Chứng minh dãy $(c_n)$ đơn điệu giảm và tìm giới hạn (tùy phiên bản dấu hệ số trong đề gốc).
+### Bài 4: Dãy nghiệm $\cos a_n = \frac{a_n}{n}$ (GT 2026 Tuần 5)
+**Đề bài**: Chứng minh tồn tại dãy số thực $(a_n)$ thỏa $\cos a_n = \frac{a_n}{n}$ ($\forall n \in \mathbb{N}^*$) và tìm giới hạn (với $a_n \in [0, \frac{\pi}{2}]$).
 
-**Phân tích & Lời giải (kỹ thuật chuẩn cho dãy nghiệm)**:
-1. Khi có họ phương trình truy hồi $P_{n+1}(x) = x^2 P_n(x) + c_{n+1}$ (vì $P_{n+1}(x) = x^{2n+2} + c_1 x^{2n} + \dots + c_n x^2 + c_{n+1} = x^2 P_n(x) + c_{n+1}$):
-   - Thay $x = c_{n+1}$ (là nghiệm của $P_n(x) = 0$) vào $P_{n+1}$:
-     $$ P_{n+1}(c_{n+1}) = c_{n+1}^2 \cdot 0 + c_{n+1} = c_{n+1} $$
-   - Kiểm tra dấu $c_2, c_3$: nếu $c_{n+1} < 0$, ta có $P_{n+1}(c_{n+1}) < 0$ trong khi $\lim_{x \to -\infty} P_{n+1}(x) = +\infty$.
-   - Theo định lý giá trị trung gian (IVT), $P_{n+1}$ có ít nhất một nghiệm nhỏ hơn $c_{n+1}$, suy ra nghiệm nhỏ nhất $c_{n+2} < c_{n+1}$!
-2. Để chứng minh bị chặn dưới (chẳng hạn $c_n > -M$), đánh giá $P_n(x) > 0$ với mọi $x \le -M$ nhờ tổng cấp số nhân.
-3. *Mấu chốt cần nhớ*: Mọi bài dãy nghiệm $P_n(x_n) = 0$ đều bắt đầu bằng việc viết **liên hệ đại số giữa $P_{n+1}(x)$ và $P_n(x)$**, rồi thay $x = x_n$ để xác định dấu của $P_{n+1}(x_n)$.
-
----
-
-### Bài 4: Dãy AGM (GT 2026 Đợt 2)
-**Đề bài**: Cho $0 < a_1 < b_1$, đặt $a_{n+1} = \sqrt{a_n b_n}$ và $b_{n+1} = \dfrac{a_n + b_n}{2}$ ($n \ge 1$). Chứng minh $(a_n)$ và $(b_n)$ cùng hội tụ về một giới hạn hữu hạn.
-
-**Phân tích & Lời giải**:
-1. Theo AM-GM: $a_n \le b_n \implies a_{n+1} = \sqrt{a_n b_n} \le \frac{a_n + b_n}{2} = b_{n+1}$.
-2. Do đó bằng quy nạp, $a_n \le b_n$ với mọi $n \ge 1$.
-3. Suy ra:
-   - $a_{n+1} = \sqrt{a_n b_n} \ge \sqrt{a_n^2} = a_n$ và $a_n \le b_1 \implies (a_n)$ tăng và bị chặn trên nên có giới hạn $A$.
-   - $b_{n+1} = \frac{a_n + b_n}{2} \le b_n$ và $b_n \ge a_1 \implies (b_n)$ giảm và bị chặn dưới nên có giới hạn $B$.
-4. Chuyển qua giới hạn trong $b_{n+1} = \frac{a_n + b_n}{2}$: $B = \frac{A + B}{2} \implies A = B$.
+**Phân tích & Hướng dẫn**:
+1. Xét $g_n(x) = \cos x - \frac{x}{n}$ trên $\left[0, \frac{\pi}{2}\right]$.
+2. $g_n$ liên tục, $g_n'(x) = -\sin x - \frac{1}{n} < 0$ (giảm ngặt), $g_n(0) = 1 > 0$, $g_n(\frac{\pi}{2}) = -\frac{\pi}{2n} < 0$.
+3. Do đó với mỗi $n \ge 1$ tồn tại duy nhất $a_n \in \left(0, \frac{\pi}{2}\right)$ sao cho $\cos a_n = \frac{a_n}{n}$.
+4. Từ $0 < \cos a_n = \frac{a_n}{n} < \frac{\pi}{2n} \to 0$, suy ra $\lim_{n \to \infty} \cos a_n = 0$.
+5. Vì $a_n \in \left(0, \frac{\pi}{2}\right)$ và hàm $\arccos$ liên tục trên $[0, 1]$, ta kết luận $\lim_{n \to \infty} a_n = \frac{\pi}{2}$.
+*(Lưu ý: Nếu đề chỉ yêu cầu tồn tại một dãy $(a_n)$ bất kỳ trên $\mathbb{R}$, cách chọn $a_n \in (0, \frac{\pi}{2})$ cho lời giải ngắn và chặt nhất; còn nếu mở rộng tìm $a_n$ sao cho $a_n$ lớn nhất thì $\frac{a_n}{n} \to 1$ tùy nhánh.)*
 
 ---
 
-### Bài 5: Dãy tổng bình phương (OLP 2006 - Bài 1)
-**Đề bài**: Cho dãy số dương $(x_n)$ thỏa $x_1 = 2$ và $x_1 + x_2 + \dots + x_n = n x_n^2$ với mọi $n \ge 1$ (hoặc hệ số chuẩn hóa từ đề 2006). Xác định tính đơn điệu và tìm công thức / ước lượng $x_n$.
-
-**Phân tích & Lời giải**:
-1. Khử tổng bằng cách trừ hai đẳng thức tại $n+1$ và $n$:
-   $$ x_{n+1} = (n+1) x_{n+1}^2 - n x_n^2 \iff (n+1) x_{n+1}^2 - x_{n+1} - n x_n^2 = 0 $$
-2. Giải phương trình bậc hai theo $x_{n+1} > 0$:
-   $$ x_{n+1} = \frac{1 + \sqrt{1 + 4n(n+1) x_n^2}}{2(n+1)} $$
-3. So sánh với $x_n$: thay $x_{n+1}$ bằng $x_n$ vào vế trái của $(n+1)t^2 - t - n x_n^2$:
-   $$ (n+1)x_n^2 - x_n - n x_n^2 = x_n(x_n - 1) $$
-   Vì $x_1 = 2 > 1$, bằng quy nạp $x_n > 1 \implies x_{n+1} < x_n$ (dãy giảm ngặt và bị chặn dưới bởi $1$).
-4. Lưu ý: Nếu kiểm tra kỹ giới hạn $L \ge 1$, từ $(n+1)x_{n+1}^2 - n x_n^2 = x_{n+1}$ kết hợp Stolz-Cesàro: $\lim \frac{n x_n^2}{n} = \lim x_{n+1} \implies L^2 = L \implies L = 1$ (vì $x_n > 1$).
-
----
-
-### Bài 6: Dãy lặp với hàm co (OLP 2006 - Bài 2)
-**Đề bài**: Cho $f: \mathbb{R} \to \mathbb{R}$ khả vi sao cho $|f'(x)| \le q < 1$ với mọi $x \in \mathbb{R}$. Chứng minh dãy $x_{n+1} = f(x_n)$ hội tụ với mọi giá trị đầu $x_1 \in \mathbb{R}$.
-
-**Phân tích & Lời giải**:
-1. Theo định lý Lagrange, với mọi $n \ge 1$:
-   $$ |x_{n+2} - x_{n+1}| = |f(x_{n+1}) - f(x_n)| \le q |x_{n+1} - x_n| $$
-2. Quy nạp: $|x_{n+1} - x_n| \le q^{n-1} |x_2 - x_1|$.
-3. Với mọi $m > n$:
-   $$ |x_m - x_n| \le \sum_{k=n}^{m-1} |x_{k+1} - x_k| \le \frac{q^{n-1}}{1 - q} |x_2 - x_1| \to 0 $$
-4. Do đó $(x_n)$ là dãy Cauchy trong $\mathbb{R}$ nên hội tụ về điểm bất động duy nhất $L = f(L)$.
+### Bài 5: Dãy nghiệm nhỏ nhất $c_{n+1}$ của $P_n(x) = x^{2n} + c_1 x^{2n-2} + \dots + c_{n-1} x^2 + c_n$ (GT 2026 Tuần 6)
+**Phân tích & Hướng dẫn**:
+1. Với $n = 1$: $P_1(x) = x^2 + c_1$. Vì $c_1 < 0$, $P_1$ có hai nghiệm $\pm \sqrt{-c_1}$, nên nghiệm nhỏ nhất $c_2 = -\sqrt{-c_1} < 0$.
+2. Quy nạp chứng minh $c_n < 0$ với mọi $n \ge 1$ và $c_{n+1} < c_n$ với mọi $n \ge 2$:
+   - Giả sử $c_1, \dots, c_n$ xác định và $c_k < 0$. Khi đó $P_n(0) = c_n < 0$ và $\lim_{x \to -\infty} P_n(x) = +\infty$.
+   - Theo IVT, $P_n$ luôn có ít nhất một nghiệm âm (và vì là đa thức nên tập nghiệm hữu hạn, suy ra nghiệm thực nhỏ nhất $c_{n+1} < 0$ luôn xác định!).
+3. So sánh $c_{n+1}$ với $c_n$ ($n \ge 2$):
+   - Viết hệ thức nối giữa $P_n$ và $P_{n-1}$:
+     $$ P_n(x) = x^2 P_{n-1}(x) + c_n. $$
+   - Thay $x = c_n$ (vốn là nghiệm của $P_{n-1}$, tức $P_{n-1}(c_n) = 0$):
+     $$ P_n(c_n) = c_n^2 \cdot 0 + c_n = c_n < 0. $$
+   - Mặt khác $\lim_{x \to -\infty} P_n(x) = +\infty$, nên theo IVT tồn tại nghiệm $r < c_n$ của $P_n$.
+   - Vì $c_{n+1}$ là nghiệm **nhỏ nhất** của $P_n$, suy ra $c_{n+1} \le r < c_n$. Vậy $(c_n)_{n \ge 2}$ là dãy **giảm ngặt**!
 
 ---
 
-### Bài 7: Dãy nghịch biến $x_{n+1} = 2 + \frac{1}{x_n}$ (`A collection of limits.pdf`)
-**Đề bài**: Cho $x_1 = 2$ và $x_{n+1} = 2 + \dfrac{1}{x_n}$. Chứng minh $(x_n)$ hội tụ và tìm giới hạn.
-
-**Phân tích & Lời giải**:
-1. Hàm $f(x) = 2 + \frac{1}{x}$ nghịch biến trên $(0, +\infty)$, và với $x \ge 2$ thì $f(x) \in [2, 2.5] \subset [2, +\infty)$.
-2. **Cách 1 (Chẵn - lẻ)**: $h(x) = f(f(x)) = 2 + \frac{x}{2x+1}$ đồng biến trên $[2, 2.5]$.
-   - $x_1 = 2 < x_3 = 2.4 \implies (x_{2n-1})$ tăng về $a$; $x_2 = 2.5 > x_4 = 2 + \frac{5}{12} \implies (x_{2n})$ giảm về $b$.
-   - Giải $h(L) = L \iff L = 2 + \frac{L}{2L+1} \iff L^2 - 2L - 1 = 0$, nghiệm dương duy nhất $L = 1 + \sqrt{2}$. Do đó $a = b = 1 + \sqrt{2}$.
-3. **Cách 2 (Ánh xạ co — nhanh hơn)**: Trên $[2, +\infty)$, $|f'(x)| = \frac{1}{x^2} \le \frac{1}{4} < 1$, suy ra hội tụ ngay theo Bài 6 về $1 + \sqrt{2}$.
+### Bài 6: $u_n = \sum_{k=1}^n \frac{1}{k!}$ (OLP 2022 GT A.1)
+**Phân tích & Hướng dẫn**:
+1. Tính trực tiếp: $u_1 = 1$, $u_2 = \frac{3}{2}$, $u_3 = \frac{5}{3} > \frac{3}{2}$. Vì $u_n$ tăng ngặt, $u_n > \frac{3}{2} \iff n \ge 3$.
+2. Chặn trên: với $k \ge 2$, $k! \ge 2^{k-1}$, nên $u_n \le 1 + \sum_{k=2}^n \frac{1}{2^{k-1}} < 3$. Dãy tăng bị chặn trên nên hội tụ về $L = e - 1$.
+3. Chứng minh $L$ vô tỉ (nếu câu c yêu cầu): giả sử $L = \frac{p}{q}$ ($q \ge 1$), nhân $q!$ vào $0 < L - u_q = \sum_{k=q+1}^\infty \frac{1}{k!} < \frac{1}{q! \cdot q}$ thu được một số nguyên nằm strictly giữa $0$ và $1$ (mâu thuẫn!).
 
 ---
 
-## 3. PHÂN TÍCH SAI LẦM (MISTAKE PATTERNS)
-
-| Bài | Lỗi sai thường gặp | Nguyên nhân gốc | Cách khắc phục | Đã ôn? |
-|---|---|---|---|---|
-| 2 | Viết $f(n) = S_n - S_{n-1}$ đúng cho cả $n=1$ | Quên $S_0$ không xác định khi $n=1$ | Ghi rõ $n \ge 2$ và kiểm tra riêng $n=1$ | ☐ |
-| 5 | Kết luận $L = 0$ dù $x_n > 1$ | Bỏ qua bước chứng minh chặn dưới $x_n > 1$ | Luôn kẹp rõ cận dưới trước khi loại nghiệm $L$ | ☐ |
-| 7 | Cho rằng $f(x)$ nghịch biến nên $x_n$ giảm | Nhầm tính đơn điệu của hàm $f$ với của dãy $(x_n)$ | $f$ nghịch biến $\implies$ xét $x_{2n}, x_{2n+1}$ hoặc $|f'| \le q < 1$ | ☐ |
-
----
-
-## 4. CHEATSHEET ÔN NHANH
-
-> [!tip] **5 phản xạ cho bài Dãy truy hồi OLP**
-> 1. $f$ đồng biến $\implies$ so sánh $x_2$ với $x_1$ để kết luận đơn điệu.
-> 2. $f$ nghịch biến $\implies$ thử $|f'(x)| \le q < 1$ trước; nếu không co, tách chẵn-lẻ $f(f(x))=x$.
-> 3. Có tổng $\sum_{k=1}^n x_k = \Phi(n, x_n) \implies$ lấy hiệu $S_n - S_{n-1} = x_n$ ($n \ge 2$).
-> 4. Dãy nghiệm $P_n(x_n) = 0 \implies$ biểu diễn $P_{n+1}$ qua $P_n$ rồi thay $x = x_n$.
-> 5. Phân thức đối xứng bậc 1–3 $\implies$ giải $f(L)=L$ rồi lập tỉ số $\frac{x_{n+1} - L_1}{x_{n+1} - L_2}$.
+### Bài 9: Dãy nghịch biến $x_1 = 1$, $x_{n+1} = \frac{2}{1 + x_n}$
+**Hai cách giải kinh điển**:
+- **Cách 1 (Dãy con chẵn-lẻ)**:
+  - Dễ thấy $x_n > 0$ và $f(x) = \frac{2}{1 + x}$ nghịch biến trên $(0, +\infty)$, nên $g(x) = f(f(x)) = \frac{2(1+x)}{3+x}$ đồng biến.
+  - Tính $x_1 = 1, x_2 = 1$? (Ồ: nếu $x_1 = 1$ thì dãy hằng $x_n \equiv 1$! Đổi thử $x_1 = 2$: $x_2 = \frac{2}{3}, x_3 = \frac{6}{5}, x_4 = \frac{10}{11}$.)
+  - Với $x_1 = 2$: $x_3 < x_1 \implies (x_{2k-1})$ giảm về $L_1 \ge 0$; $x_4 > x_2 \implies (x_{2k})$ tăng về $L_2 > 0$.
+  - Giải $g(L) = L \iff \frac{2(1+L)}{3+L} = L \iff L^2 + L - 2 = 0 \implies L = 1$ (vì $L \ge 0$). Do đó $L_1 = L_2 = 1 \implies \lim x_n = 1$.
+- **Cách 2 (Phân tuyến tính — cực nhanh)**:
+  - Hai nghiệm của $x = \frac{2}{1+x}$ là $r_1 = 1, r_2 = -2$.
+  - Đặt $y_n = \frac{x_n - 1}{x_n + 2} \implies y_{n+1} = \frac{\frac{2}{1+x_n} - 1}{\frac{2}{1+x_n} + 2} = \frac{1 - x_n}{2 x_n + 4} = -\frac{1}{2} y_n$.
+  - Suy ra $y_n = \left(-\frac{1}{2}\right)^{n-1} y_1 \to 0 \implies x_n \to 1$.
 
 ---
 
-## 5. PROGRESS TRACKING
+## 3. BẢNG PHÂN TÍCH SAI LẦM
 
-- [ ] Làm xong tất cả bài ⭐⭐ (Bài 1, 4, 6, 7)
-- [ ] Làm xong tất cả bài ⭐⭐⭐–⭐⭐⭐⭐ (Bài 2, 3, 5)
-- [ ] Review sai lầm lần 1
-- [ ] Review sai lầm lần 2
+| STT | Lỗi sai thường gặp | Nguyên nhân gốc rễ | Cách khắc phục |
+|---|---|---|---|
+| 1 | Chỉ kiểm tra $x_2 < x_1$ rồi kết luận dãy giảm dù $f$ nghịch biến | Không xét dấu $f'(x)$ | Luôn tính $f'(x)$ trước: $f' \ge 0$ mới dùng $x_2 - x_1$; $f' \le 0$ phải tách chẵn-lẻ |
+| 2 | Giải $f(f(L)) = L$ nhưng bỏ sót chu kỳ bậc 2 ($L_1 \ne L_2$) | Tưởng $f(f(x))=x$ luôn tương đương $f(x)=x$ | Bắt buộc giải đầy đủ $f(f(x)) - x = 0$ và chia cho đa thức/nhân tử $f(x) - x$ |
+| 3 | Ở bài dãy nghiệm $P_n(x_n)=0$, cố tìm nghiệm tường minh | Quên dùng định lý IVT so sánh $P_{n+1}(x_n)$ | Thay ngay $x_n$ vào $P_{n+1}$ nhờ quan hệ đệ quy giữa $P_n$ và $P_{n-1}$ |
 
 ---
 
-## 6. LIÊN KẾT
+## 4. TIẾN ĐỘ LUYỆN TẬP (PROGRESS TRACKING)
 
-- **File lý thuyết**: [[Pattern-GT-Recurrence-Sequences]]
-- **MOC Giải tích**: [[01-MOC-Giai-Tich]]
-- **Pattern liên quan**: [[Pattern-GT-Cesaro-Stolz]], [[Pattern-GT-Fixed-Point]]
+- [ ] Làm trơn tru bài truy hồi bậc 3 (Bài 2) và bài tổng tích lũy (Bài 3)
+- [ ] Làm độc lập bài dãy nghiệm đa thức (Bài 5)
+- [ ] Đối chiếu lời giải chính thức OLP 2022 & OLP 2023 trong Kỷ yếu

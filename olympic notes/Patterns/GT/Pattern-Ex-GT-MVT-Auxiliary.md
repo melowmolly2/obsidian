@@ -1,5 +1,5 @@
 ---
-title: "[Pattern-Ex] Định lý Giá trị Trung bình & Hàm phụ - Bài tập & Gợi ý giải"
+title: "[Pattern-Ex] Định Lý Giá Trị Trung Bình & Hàm Phụ - Bài tập & Gợi ý giải"
 date: 2026-12-11
 tags:
   - OLP/bai-tap
@@ -7,175 +7,126 @@ tags:
   - OLP/gt
   - OLP/giai-tich/dao-ham
 aliases:
-  - "[Pattern-Ex] MVT & Hàm phụ"
+  - "[Pattern-Ex] Định lý giá trị trung bình và hàm phụ"
 related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-GT-MVT-Auxiliary]]"
-  - "[[Pattern-Ex-GT-Taylor-Remainder]]"
+  - "[[Pattern-GT-Taylor-Remainder]]"
 ---
 
 # 🎯 ĐỊNH LÝ GIÁ TRỊ TRUNG BÌNH & HÀM PHỤ - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
 
-> **Cách dùng**: Tự dựng hàm phụ trong 10 phút đầu trước khi mở gợi ý → Ghi lỗi (quên xét biên, quên điều kiện chia $0$) vào bảng phân tích sai lầm.
-> **Mục tiêu**: Nhận ra ngay hàm phụ $h(x)$ và trình bày chặt chẽ trong 15–20 phút.
+> **Cách dùng**: Tự thử dựng hàm phụ trong 5–10 phút trước khi xem gợi ý → Đối chiếu lời giải → Ghi lại các mẫu hàm phụ hay quên vào bảng sai lầm.
+> **Mục tiêu**: Nhìn biểu thức cần chứng minh tại $c$ và đọc ra hàm phụ $g(x)$ trong dưới 2 phút.
 
 ---
 
 ## 1. DANH SÁCH BÀI TẬP (TỪ KHÓA 2026 & KỶ YẾU OLP)
 
-| STT | Nguồn | Nội dung toán học | Link PDF | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
-|---|---|---|---|---|---|---|---|
-| 1 | GT 2026 Tuần 2 (B3) | $f:[-\frac{\pi}{2}, \frac{\pi}{2}] \to [-1,1]$, $f' \ge 0 \Rightarrow \exists x_0: f(x_0)^2 + f'(x_0)^2 \le 1$ | ![[olympic notes/2026/pdf_sources/Giải tích tuần 2 (Đạo hàm).pdf]] | ⭐⭐⭐ | | | Xét riêng trường hợp $|f(x_0)|=1$ |
-| 2 | GT 2026 Tuần 2 (B4) | $f \in C^2[0,2], f(0)=2024, f(1)=2025, f(2)=2026 \Rightarrow \exists c: f''(c)=0$ | ![[olympic notes/2026/pdf_sources/Giải tích tuần 2 (Đạo hàm).pdf]] | ⭐⭐ | | | Lagrange 2 đoạn + Rolle |
-| 3 | GT 2026 Tuần 3 (B3) | $\sum_{k=0}^n \frac{f^{(k)}(b)(b-a)^k}{k!} = \sum_{k=0}^n \frac{f^{(k)}(a)(b-a)^k}{k!} \Rightarrow \exists c: f^{(n+1)}(c)=0$ | ![[olympic notes/2026/pdf_sources/Giải tích tuần 3 (Đạo hàm (tiếp theo)).pdf]] | ⭐⭐⭐ | | | Dựng hàm đa thức theo $x$ rồi dùng Rolle |
-| 4 | GT 2026 Tuần 6 (B5) | Đa thức $P$ bậc 2025: $P(x) = 2^x$ có tối đa 2026 nghiệm thực | ![[olympic notes/2026/pdf_sources/Giải tích tuần 6.pdf]] | ⭐⭐ | | | Rolle lặp 2026 lần + chỉ ra ví dụ đạt 2026 |
-| 5 | Kỷ yếu 2022 | $f \in C^2[0,\infty), f(x)\to 0, f''$ bị chặn $\Rightarrow f'(x)\to 0$ + phản ví dụ | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf]] | ⭐⭐⭐ | | | Bất đẳng thức Landau & chọn $h=\sqrt{2\varepsilon/M}$ |
-| 6 | Kỷ yếu 2015 | $f'(x) \le f(x), f(0)=1 \Rightarrow f(x+1)-f(x) \le e^x$ | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2015_Ky_yeu.pdf]] | ⭐⭐ | | | Hàm phụ $g(x) = e^{-x}f(x)$ giảm |
-| 7 | `bai giang ve ham so.pdf` | Bất đẳng thức Landau $M_1^2 \le 2 M_0 M_2$ trên $\mathbb{R}$ | ![[olympic notes/tong hop bai giang/pdf_sources/bai giang ve ham so.pdf]] | ⭐⭐⭐ | | | Taylor bậc 2 tại $x \pm h$ và tối ưu $h$ |
-| 8 | `bai giang ve ham so.pdf` | $f \in C[a,b]$, $f>0$ hoặc $\int_a^b f = 0 \Rightarrow \exists c: \int_a^c f(t)\,dt = \frac{f(c)}{c}$ | ![[olympic notes/tong hop bai giang/pdf_sources/bai giang ve ham so.pdf]] | ⭐⭐⭐ | | | $h(x) = e^{-x^2/2} \int_a^x f(t)\,dt$ |
+| STT | Nguồn | Nội dung bài toán | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
+|---|---|---|---|---|---|---|---|---|
+| 1 | GT 2026 Tuần 2 (Bài 4) | $f(0)=2024, f(1)=2025, f(2)=2026 \implies \exists c: f''(c)=0$ | ![[olympic notes/2026/pdf_sources/Giải tích tuần 2 (Đạo hàm).pdf#page=1]] | 1 | ⭐⭐ | | | Lagrange 2 lần / hàm phụ tuyến tính |
+| 2 | GT 2026 Tuần 2 (Bài 3) | $f:[-\frac{\pi}{2}, \frac{\pi}{2}] \to [-1, 1], f' \ge 0 \implies \exists x_0: f^2+(f')^2 \le 1$ | ![[olympic notes/2026/pdf_sources/Giải tích tuần 2 (Đạo hàm).pdf#page=1]] | 1 | ⭐⭐⭐ | | | Dựng $g(x) = \arcsin f(x)$ |
+| 3 | GT 2026 Tuần 3 (Bài 4) | $f \in C[0, a], f(a)=0 \implies \exists c \in (0,a): f'(c)=f(c)(2025-\frac{1}{c})$ | ![[olympic notes/2026/pdf_sources/Giải tích tuần 3 (Đạo hàm (tiếp theo)).pdf#page=1]] | 1 | ⭐⭐ | | | Hàm phụ $g(x) = x e^{-2025x} f(x)$ |
+| 4 | GT 2026 Tuần 3 (Bài 3) | $\ln\frac{\sum_{k=0}^n f^{(k)}(b)}{\sum_{k=0}^n f^{(k)}(a)} = b-a \implies \exists c: f^{(n+1)}(c)=f(c)$ | ![[olympic notes/2026/pdf_sources/Giải tích tuần 3 (Đạo hàm (tiếp theo)).pdf#page=1]] | 1 | ⭐⭐⭐ | | | Telescoping $e^{-x}\sum f^{(k)}$ |
+| 5 | GT 2026 Tuần 4 (Bài 2) | $\int_a^b f(x)\,dx = 0 \implies \exists c \in (a,b): \int_a^c f(x)\,dx = f(c)$ | ![[olympic notes/2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf#page=1]] | 1 | ⭐⭐ | | | $g(x) = e^{-x} \int_a^x f(t)\,dt$ |
+| 6 | GT 2026 Tuần 6 (Bài 5) | Số nghiệm tối đa của $P(x) = 2^x$ với $\deg P = 2025$ | ![[olympic notes/2026/pdf_sources/Giải tích tuần 6.pdf#page=1]] | 1 | ⭐⭐⭐ | | | Rolle lặp 2026 lần + xây dựng ví dụ |
+| 7 | OLP 2023 GT A.5 | Tồn tại hay không $d \in (0, 1)$ sao cho $|f'(d)| \le (f(d))^2$ | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐⭐⭐ | | | Phản chứng qua $\left(\frac{1}{f}\right)'$ |
+| 8 | OLP 2022 / Bài giảng hàm số | $f \in C^2[0,\infty), \lim_{x\to\infty} f(x)=0$, $f''$ bị chặn $\implies \lim f'(x)=0$ | ![[olympic notes/tong hop bai giang/pdf_sources/bai giang ve ham so.pdf#page=1]] | 1 | ⭐⭐⭐ | | | Bất đẳng thức Landau nửa trục |
+| 9 | OLP 2023 GT B.5 | Chứng tỏ $f'(x)=0$ có nghiệm trên $(1, +\infty)$ | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=17]] | 17 | ⭐⭐⭐ | | | Rolle mở rộng / xét dấu đạo hàm |
 
 ---
 
 ## 2. GỢI Ý GIẢI CHI TIẾT TỪNG BÀI
 
-### Bài 1: $f(x_0)^2 + f'(x_0)^2 \le 1$ (GT 2026 Tuần 2 - Bài 3)
-**Đề bài**: Cho hàm số $f: \left[-\frac{\pi}{2}, \frac{\pi}{2}\right] \to [-1, 1]$ khả vi trên $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$ (hoặc liên tục trên đoạn và khả vi trên khoảng mở) với $f'(x) \ge 0$. Chứng minh tồn tại $x_0 \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ sao cho:
-$$ f(x_0)^2 + f'(x_0)^2 \le 1 $$
-
-**Phân tích & Lời giải**:
-1. **Xử lý trường hợp biên $|f(x)| = 1$ ở điểm trong**:
-   - Nếu tồn tại $x_0 \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ sao cho $f(x_0) = 1$ hoặc $f(x_0) = -1$, vì $-1 \le f(x) \le 1$ với mọi $x$, $x_0$ là điểm cực trị địa phương của $f$.
-   - Theo định lý Fermat, $f'(x_0) = 0 \implies f(x_0)^2 + f'(x_0)^2 = 1 + 0 = 1 \le 1$ (đúng).
-2. **Trường hợp $|f(x)| < 1$ với mọi $x \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$**:
-   - Nhận dạng bất đẳng thức cần chứng minh: $f'(x_0) \le \sqrt{1 - f(x_0)^2} \iff \dfrac{f'(x_0)}{\sqrt{1 - f(x_0)^2}} \le 1$.
-   - Đây chính là đạo hàm của $g(x) = \arcsin(f(x))$!
-   - Hàm $g(x) = \arcsin(f(x))$ liên tục trên $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$ và khả vi trên $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$.
-   - Theo định lý Lagrange, tồn tại $x_0 \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ sao cho:
-     $$ g'(x_0) = \frac{\arcsin(f(\pi/2)) - \arcsin(f(-\pi/2))}{\pi/2 - (-\pi/2)} \le \frac{\pi/2 - (-\pi/2)}{\pi} = 1 $$
-   - Do $f'(x_0) \ge 0$, ta có $0 \le \dfrac{f'(x_0)}{\sqrt{1 - f(x_0)^2}} \le 1 \implies f(x_0)^2 + f'(x_0)^2 \le 1$.
+### Bài 1: $f(0)=2024, f(1)=2025, f(2)=2026 \implies \exists c \in (0,2): f''(c)=0$ (GT 2026 Tuần 2)
+**Hướng dẫn**:
+1. Xét hàm phụ $g(x) = f(x) - (x + 2024)$ trên $[0, 2]$.
+2. Dễ thấy $g(0) = g(1) = g(2) = 0$.
+3. Áp dụng Định lý Rolle cho $g$ trên $[0, 1]$ và $[1, 2]$, tồn tại $c_1 \in (0, 1)$ và $c_2 \in (1, 2)$ sao cho $g'(c_1) = g'(c_2) = 0$.
+4. Áp dụng Định lý Rolle cho $g'$ trên $[c_1, c_2]$, tồn tại $c \in (c_1, c_2) \subset (0, 2)$ sao cho $g''(c) = 0$.
+5. Vì $g''(x) = f''(x)$, ta kết luận $f''(c) = 0$.
 
 ---
 
-### Bài 2: Ba điểm thẳng hàng suy ra $f''(c) = 0$ (GT 2026 Tuần 2 - Bài 4)
-**Đề bài**: Cho $f \in C^2[0, 2]$ thỏa mãn $f(0) = 2024$, $f(1) = 2025$, $f(2) = 2026$. Chứng minh tồn tại $c \in (0, 2)$ sao cho $f''(c) = 0$.
-
-**Phân tích & Lời giải**:
-1. Áp dụng định lý Lagrange cho $f$ trên $[0, 1]$: $\exists c_1 \in (0, 1)$ sao cho $f'(c_1) = \frac{f(1) - f(0)}{1 - 0} = 1$.
-2. Áp dụng định lý Lagrange cho $f$ trên $[1, 2]$: $\exists c_2 \in (1, 2)$ sao cho $f'(c_2) = \frac{f(2) - f(1)}{2 - 1} = 1$.
-3. Vì $f'(c_1) = f'(c_2) = 1$ và $f'$ khả vi trên $[c_1, c_2]$, theo định lý Rolle cho $f'$, tồn tại $c \in (c_1, c_2) \subset (0, 2)$ sao cho $f''(c) = 0$.
-4. *Cách 2 (hàm phụ)*: Xét $g(x) = f(x) - x - 2024$. Ta có $g(0) = g(1) = g(2) = 0$. Dùng Rolle 2 lần liên tiếp cho $g$ suy ra $\exists c \in (0, 2): g''(c) = f''(c) = 0$.
-
----
-
-### Bài 3: Rolle bậc cao với tổng Taylor hai đầu (GT 2026 Tuần 3 - Bài 3)
-**Đề bài**: Cho $f \in C^{n+1}[a, b]$ thỏa mãn:
-$$ \sum_{k=0}^n \frac{f^{(k)}(b)}{k!} (b-a)^k = \sum_{k=0}^n \frac{f^{(k)}(a)}{k!} (b-a)^k $$
-Chứng minh tồn tại $c \in (a, b)$ sao cho $f^{(n+1)}(c) = 0$ (hoặc biến thể tổng đối xứng hai đầu).
-
-**Phân tích & Lời giải**:
-1. Với dạng tổng có hệ số $(b-x)^k$, xét hàm phụ:
-   $$ F(x) = \sum_{k=0}^n \frac{f^{(k)}(x)}{k!} (b - x)^k $$
-   Tính đạo hàm bằng quy tắc tích, các số hạng triệt tiêu kiểu telescoping:
-   $$ F'(x) = \sum_{k=0}^n \frac{f^{(k+1)}(x)}{k!}(b-x)^k - \sum_{k=1}^n \frac{f^{(k)}(x)}{(k-1)!}(b-x)^{k-1} = \frac{f^{(n+1)}(x)}{n!}(b-x)^n $$
-2. Khi giả thiết cho $F(a) = F(b)$ (ví dụ $f(b) = \sum_{k=0}^n \frac{f^{(k)}(a)}{k!}(b-a)^k$), áp dụng định lý Rolle cho $F$ trên $[a,b]$ thu được $c \in (a,b)$ sao cho $F'(c) = 0 \implies f^{(n+1)}(c) = 0$.
-3. Nếu giả thiết đặt hệ số cố định $(b-a)^k$ ở cả hai vế: đặt $G(x) = \sum_{k=0}^n \frac{f^{(k)}(x)}{k!}(b-a)^k$, thì $G(a) = G(b)$ chỉ cho $G'(c) = 0$; để triệt tiêu toàn bộ từ $k=0$ đến $n$ theo Rolle trực tiếp, kiểm tra lại đúng dấu/bậc lũy thừa $(b-x)^k$ trong đề gốc PDF trước khi chọn $F(x)$.
+### Bài 2: $f:[-\frac{\pi}{2}, \frac{\pi}{2}] \to [-1, 1], f' \ge 0 \implies \exists x_0: f^2(x_0) + (f'(x_0))^2 \le 1$ (GT 2026 Tuần 2)
+**Hướng dẫn**:
+1. Xét trường hợp biên trước: nếu tồn tại $x_0 \in (-\frac{\pi}{2}, \frac{\pi}{2})$ sao cho $|f(x_0)| = 1$, thì vì $-1 \le f(x) \le 1$, $x_0$ là điểm cực trị địa phương nên $f'(x_0) = 0 \implies f^2(x_0) + (f'(x_0))^2 = 1 \le 1$ (xong).
+2. Giả sử $|f(x)| < 1$ với mọi $x \in (-\frac{\pi}{2}, \frac{\pi}{2})$. Khi đó với mọi $\varepsilon \in (0, \frac{\pi}{2})$, hàm $g(x) = \arcsin(f(x))$ liên tục trên $[-\frac{\pi}{2}+\varepsilon, \frac{\pi}{2}-\varepsilon]$ và khả vi trên khoảng mở tương ứng.
+3. Tuy nhiên, để tránh vấn đề hai mút (nếu $|f(\pm \frac{\pi}{2})|=1$ vẫn có $\arcsin$ liên tục trên $[-\frac{\pi}{2}, \frac{\pi}{2}]$!), ta chỉ cần:
+   - $g(x) = \arcsin(f(x))$ liên tục trên $[-\frac{\pi}{2}, \frac{\pi}{2}]$ và khả vi trên $(-\frac{\pi}{2}, \frac{\pi}{2})$ với $g'(x) = \frac{f'(x)}{\sqrt{1 - f^2(x)}}$.
+4. Áp dụng **Định lý Lagrange** cho $g$ trên $[-\frac{\pi}{2}, \frac{\pi}{2}]$: tồn tại $x_0 \in (-\frac{\pi}{2}, \frac{\pi}{2})$ sao cho:
+   $$ \frac{f'(x_0)}{\sqrt{1 - f^2(x_0)}} = \frac{\arcsin f(\pi/2) - \arcsin f(-\pi/2)}{\pi} \le \frac{\frac{\pi}{2} - (-\frac{\pi}{2})}{\pi} = 1. $$
+5. Vì $f'(x_0) \ge 0$, bình phương hai vế thu ngay $(f'(x_0))^2 \le 1 - f^2(x_0) \iff f^2(x_0) + (f'(x_0))^2 \le 1$.
 
 ---
 
-### Bài 4: Số nghiệm của $P(x) = 2^x$ (GT 2026 Tuần 6 - Bài 5)
-**Đề bài**: Cho đa thức $P(x)$ bậc $2025$. Chứng minh phương trình $P(x) = 2^x$ có nhiều nhất $2026$ nghiệm thực. Có tồn tại đa thức $P$ bậc $2025$ đạt đúng $2026$ nghiệm không?
+### Bài 3: $f(a)=0 \implies \exists c \in (0, a): f'(c) = f(c)\left(2025 - \frac{1}{c}\right)$ (GT 2026 Tuần 3)
+**Hướng dẫn**:
+1. Viết lại phương trình cần tìm: $f'(c) + \left(\frac{1}{c} - 2025\right) f(c) = 0$.
+2. Nhân tử tích phân là $\exp\left(\int \left(\frac{1}{x} - 2025\right)dx\right) = x e^{-2025x}$.
+3. Dựng hàm phụ $g(x) = x e^{-2025x} f(x)$ trên $[0, a]$.
+4. Kiểm tra điều kiện Rolle: $g \in C[0, a]$, khả vi trên $(0, a)$, $g(0) = 0 \cdot f(0) = 0$, và $g(a) = a e^{-2025a} f(a) = 0$.
+5. Theo Rolle, tồn tại $c \in (0, a)$ sao cho:
+   $$ g'(c) = e^{-2025c}\left[ (1 - 2025c) f(c) + c f'(c) \right] = 0 \implies f'(c) = f(c)\left(2025 - \frac{1}{c}\right). $$
 
-**Phân tích & Lời giải**:
-1. **Chặn trên (tối đa 2026 nghiệm)**:
-   - Xét $h(x) = 2^x - P(x)$. Nếu $h$ có ít nhất $2027$ nghiệm thực phân biệt, áp dụng Rolle $2026$ lần suy ra $\exists c \in \mathbb{R}: h^{(2026)}(c) = 0$.
-   - Nhưng $h^{(2026)}(x) = (\ln 2)^{2026} 2^x - 0 > 0$ với mọi $x \in \mathbb{R}$, mâu thuẫn.
+---
+
+### Bài 5: $\int_a^b f(x)\,dx = 0 \implies \exists c \in (a, b): \int_a^c f(x)\,dx = f(c)$ (GT 2026 Tuần 4)
+**Hướng dẫn**:
+1. Đặt $F(x) = \int_a^x f(t)\,dt$. Vì $f \in C[a, b]$ nên $F \in C^1[a, b]$ với $F'(x) = f(x)$, đồng thời $F(a) = 0$ và $F(b) = \int_a^b f(x)\,dx = 0$.
+2. Đẳng thức cần chứng minh trở thành $F'(c) - F(c) = 0$.
+3. Xét hàm phụ $g(x) = e^{-x} F(x)$. Ta có $g(a) = g(b) = 0$.
+4. Theo Rolle, tồn tại $c \in (a, b)$ sao cho $g'(c) = e^{-c}(F'(c) - F(c)) = 0 \implies f(c) = \int_a^c f(x)\,dx$.
+
+---
+
+### Bài 6: Số nghiệm tối đa của $P(x) = 2^x$ với $\deg P = 2025$ (GT 2026 Tuần 6)
+**Hướng dẫn**:
+1. **Chặn trên**: Xét $h(x) = P(x) - 2^x$. Ta có $h^{(2026)}(x) = -(\ln 2)^{2026} 2^x < 0$ với mọi $x \in \mathbb{R}$ (vô nghiệm).
+   - Theo nguyên lý Rolle lặp 2026 lần, $h(x) = 0$ có **tối đa 2026 nghiệm thực phân biệt**.
 2. **Xây dựng ví dụ đạt đúng 2026 nghiệm**:
-   - Chọn $2026$ điểm phân biệt bất kỳ $x_1 < x_2 < \dots < x_{2026}$ trên $\mathbb{R}$.
-   - Theo định lý nội suy Lagrange, tồn tại duy nhất đa thức $P(x)$ bậc $\le 2025$ sao cho $P(x_k) = 2^{x_k}$ với mọi $k = 1, \dots, 2026$.
-   - Hệ số bậc $2025$ của $P$ là sai phân chia $2^x[x_1, \dots, x_{2026}] = \frac{(\ln 2)^{2025} 2^\xi}{2025!} > 0$ (theo định lý giá trị trung bình cho sai phân chia), nên $\deg P = 2025$ và $P(x) = 2^x$ có đúng $2026$ nghiệm.
+   - Chọn 2026 điểm phân biệt bất kỳ $x_1 < x_2 < \dots < x_{2026}$ (ví dụ $x_k = k$ với $k = 1, 2, \dots, 2026$).
+   - Dựng đa thức nội suy Lagrange $P(x)$ bậc $\le 2025$ đi qua $(x_k, 2^{x_k})$ với mọi $k = 1, \dots, 2026$.
+   - Kiểm tra đúng bậc 2025: Nếu $\deg P \le 2024$, thì $h^{(2025)}(x) = -(\ln 2)^{2025} 2^x < 0$ vô nghiệm $\implies h$ chỉ có tối đa 2025 nghiệm, mâu thuẫn vì $h$ đã có 2026 nghiệm! Do đó chắc chắn $\deg P = 2025$.
 
 ---
 
-### Bài 5: Định lý giới hạn đạo hàm & Phản ví dụ (Kỷ yếu 2022)
-**Đề bài**: Cho $f \in C^2[0, +\infty)$ thỏa mãn $\lim_{x \to +\infty} f(x) = 0$ và tồn tại $M > 0$ sao cho $|f''(x)| \le M$ với mọi $x \ge 0$.
-1. Chứng minh $\lim_{x \to +\infty} f'(x) = 0$.
-2. Nếu bỏ giả thiết $f''$ bị chặn (chỉ giả sử $f'$ bị chặn), kết luận còn đúng không?
-
-**Phân tích & Lời giải**:
-1. **Chứng minh bằng khai triển Taylor bậc 2**:
-   - Với mọi $x \ge 0$ và $h > 0$, theo Taylor có phần dư Lagrange:
-     $$ f(x+h) = f(x) + h f'(x) + \frac{h^2}{2} f''(\xi), \quad \xi \in (x, x+h) $$
-   - Rút $f'(x)$:
-     $$ |f'(x)| \le \frac{|f(x+h)| + |f(x)|}{h} + \frac{M}{2} h $$
-   - Cố định $\varepsilon > 0$. Chọn $h = \dfrac{\varepsilon}{M} > 0$ sao cho $\dfrac{M}{2} h = \dfrac{\varepsilon}{2}$.
-   - Vì $f(x) \to 0$ khi $x \to +\infty$, tồn tại $X > 0$ sao cho với mọi $x > X$: $|f(x)| < \dfrac{\varepsilon h}{4}$ và $|f(x+h)| < \dfrac{\varepsilon h}{4}$.
-   - Khi đó với mọi $x > X$:
-     $$ |f'(x)| < \frac{2 \cdot (\varepsilon h / 4)}{h} + \frac{\varepsilon}{2} = \varepsilon \implies \lim_{x \to +\infty} f'(x) = 0 $$
-2. **Phản ví dụ khi chỉ có $f'$ bị chặn**:
-   - Xét $f(x) = \dfrac{\sin(x^2)}{x + 1}$? Chú ý $f'(x) \approx 2\cos(x^2)$ bị chặn nhưng dao động không hội tụ về $0$!
-   - Kiểm tra cụ thể: $f(x) = \dfrac{\sin(x^2)}{x+1} \to 0$, và $f'(x) = \dfrac{2x\cos(x^2)}{x+1} - \dfrac{\sin(x^2)}{(x+1)^2}$. Ta có $|f'(x)| \le 3$ (bị chặn), nhưng dọc theo $x_k = \sqrt{2k\pi}$ thì $f'(x_k) \to 2 \neq 0$.
+### Bài 7: Ý tưởng bài OLP 2023 GT A.5 — $|f'(d)| \le (f(d))^2$
+**Hướng dẫn tổng quát kỹ thuật phản chứng**:
+- Khi giả sử ngược lại $|f'(x)| > (f(x))^2$ trên một khoảng (và $f$ không đổi dấu, giả sử $f > 0$ và $f' > f^2$):
+  - Chia hai vế cho $f^2(x)$: $\left(-\frac{1}{f(x)}\right)' = \frac{f'(x)}{f^2(x)} > 1$.
+  - Lấy tích phân hoặc áp dụng Lagrange trên $[u, v]$ thu được $\frac{1}{f(u)} - \frac{1}{f(v)} > v - u$, dẫn tới mâu thuẫn với giả thiết biên tại $0$ và $1$.
+- Xem chi tiết đầy đủ các bước và đáp án chính thức tại ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=16]].
 
 ---
 
-### Bài 6: Bất đẳng thức vi phân bằng nhân tử $e^{-x}$ (Kỷ yếu 2015)
-**Đề bài**: Cho hàm khả vi $f: \mathbb{R} \to \mathbb{R}$ thỏa mãn $f(0) = 1$ và $f'(x) \le f(x)$ với mọi $x \in \mathbb{R}$. Chứng minh $f(x+1) - f(x) \le e^x$ (hoặc biến thể $f(x) \le e^x$ với $x \ge 0$).
-
-**Phân tích & Lời giải**:
-1. Xét hàm phụ $g(x) = e^{-x} f(x)$.
-2. Đạo hàm: $g'(x) = e^{-x}(f'(x) - f(x)) \le 0$ với mọi $x \in \mathbb{R}$, nên $g$ nghịch biến trên $\mathbb{R}$.
-3. Với mọi $x \ge 0$: $g(x) \le g(0) = 1 \implies f(x) \le e^x$.
-4. Với mọi $x \in \mathbb{R}$: $g(x+1) \le g(x) \implies e^{-(x+1)}f(x+1) \le e^{-x}f(x) \implies f(x+1) \le e f(x)$. Khi $f \ge 0$ và $x \ge 0$, kết hợp định lý Lagrange hoặc ước lượng $f(x) \le e^x$ để thu bất đẳng thức theo đúng giả thiết bài thi.
-
----
-
-### Bài 7: Chứng minh Bất đẳng thức Landau trên $\mathbb{R}$ (`bai giang ve ham so.pdf`)
-**Đề bài**: Cho $f \in C^2(\mathbb{R})$ có $M_0 = \sup_{\mathbb{R}} |f| < \infty$ và $M_2 = \sup_{\mathbb{R}} |f''| < \infty$. Chứng minh $M_1 = \sup_{\mathbb{R}} |f'| \le \sqrt{2 M_0 M_2}$.
-
-**Phân tích & Lời giải**:
-1. Với mọi $x \in \mathbb{R}$ và $h > 0$, khai triển Taylor bậc 2 tại $x+h$ và $x-h$:
-   $$ f(x+h) = f(x) + h f'(x) + \frac{h^2}{2} f''(\xi_1), \qquad f(x-h) = f(x) - h f'(x) + \frac{h^2}{2} f''(\xi_2) $$
-2. Trừ hai đẳng thức vế theo vế:
-   $$ 2h f'(x) = f(x+h) - f(x-h) - \frac{h^2}{2}\big(f''(\xi_1) - f''(\xi_2)\big) $$
-3. Lấy trị tuyệt đối và chia $2h$:
-   $$ |f'(x)| \le \frac{2M_0}{2h} + \frac{h^2 \cdot 2M_2}{4h} = \frac{M_0}{h} + \frac{M_2}{2} h $$
-4. Nếu $M_2 = 0$, cho $h \to +\infty \implies f'(x) = 0$. Nếu $M_2 > 0$, áp dụng AM-GM (chọn $h = \sqrt{2M_0 / M_2}$):
-   $$ |f'(x)| \le 2\sqrt{\frac{M_0}{h} \cdot \frac{M_2 h}{2}} = \sqrt{2 M_0 M_2} \implies M_1 \le \sqrt{2 M_0 M_2} $$
+### Bài 8: $f \in C^2[0, +\infty)$, $\lim_{x \to +\infty} f(x) = 0$ và $|f''(x)| \le M \implies \lim_{x \to +\infty} f'(x) = 0$
+**Hướng dẫn**:
+1. Với mọi $x \ge 0$ và $h > 0$, theo công thức Taylor bậc 2 có dư Lagrange:
+   $$ f(x + h) = f(x) + h f'(x) + \frac{h^2}{2} f''(\xi) \implies |f'(x)| \le \frac{|f(x + h) - f(x)|}{h} + \frac{h M}{2}. $$
+2. Cho trước $\varepsilon > 0$ tùy ý. Chọn cố định $h > 0$ đủ nhỏ sao cho $\frac{h M}{2} < \frac{\varepsilon}{2}$ (chẳng hạn $h = \frac{\varepsilon}{2(M + 1)}$).
+3. Vì $\lim_{x \to +\infty} f(x) = 0$, tồn tại $X_0 > 0$ sao cho với mọi $x > X_0$ thì $|f(x)| < \frac{h \varepsilon}{4}$ và $|f(x + h)| < \frac{h \varepsilon}{4}$.
+4. Khi đó với mọi $x > X_0$:
+   $$ |f'(x)| \le \frac{\frac{h\varepsilon}{4} + \frac{h\varepsilon}{4}}{h} + \frac{\varepsilon}{2} = \varepsilon. $$
+5. Vậy $\lim_{x \to +\infty} f'(x) = 0$. *(Phản ví dụ khi không có giả thiết $f''$ bị chặn: $f(x) = \frac{\sin(x^3)}{x} \to 0$ nhưng $f'(x) \approx 3x \cos(x^3)$ không tiến về $0$.)*
 
 ---
 
-## 3. PHÂN TÍCH SAI LẦM (MISTAKE PATTERNS)
+## 3. BẢNG PHÂN TÍCH SAI LẦM
 
-| Bài | Lỗi sai thường gặp | Nguyên nhân gốc | Cách khắc phục | Đã ôn? |
-|---|---|---|---|---|
-| 1 | Lấy đạo hàm $\arcsin(f(x))$ trực tiếp mà không loại $|f(x)| = 1$ | Quên miền khả vi của $\arcsin$ là $(-1,1)$ | Luôn tách TH $\exists x_0 \in (a,b): |f(x_0)|=1$ dùng Fermat | ☐ |
-| 4 | Chỉ chứng minh $\le 2026$ nghiệm mà không chứng minh $\deg P = 2025$ khi dựng ví dụ | Đa thức nội suy Lagrange có thể suy biến bậc $< 2025$ | Kiểm tra hệ số đầu bằng sai phân chia $> 0$ | ☐ |
-| 5 | Viết $h = \sqrt{2\varepsilon/M}$ rồi quên ràng buộc $X$ phụ thuộc $h$ | Thứ tự lượng từ $\forall \varepsilon \exists h \exists X$ bị lộn | Cố định $\varepsilon \to$ chọn $h(\varepsilon) \to$ chọn $X(\varepsilon, h)$ | ☐ |
-
----
-
-## 4. CHEATSHEET ÔN NHANH
-
-> [!tip] **5 công cụ phản xạ ngay khi gặp bài Đạo hàm OLP**
-> 1. Có $f'(c) + p(c) f(c) = 0 \implies$ nhân $e^{\int p(x)\,dx}$.
-> 2. Có $f(c)^2 + f'(c)^2 \le 1 \implies$ nghĩ ngay $g(x) = \arcsin(f(x))$ hoặc $\arctan$.
-> 3. Đếm nghiệm $P(x) = a^x \implies$ Rolle lặp $\deg P + 1$ lần.
-> 4. Cho $f(x) \to 0$ và $f''$ bị chặn $\implies$ Taylor $f(x+h)$ rồi rút $f'(x)$ theo $h$.
-> 5. Cho $\int_a^b f = 0$ và phương trình giữa $f(c)$ với $\int_a^c f \implies$ đặt $F(x) = \int_a^x f$ rồi giải PTVP cho $F$.
+| STT | Lỗi sai thường gặp | Nguyên nhân gốc rễ | Cách khắc phục |
+|---|---|---|---|
+| 1 | Chia cho $f(x)$ để dựng $\ln|f(x)|$ khi $f$ có thể bằng 0 | Giải PTVP cơ học mà không xét nghiệm của $f$ | Luôn viết lại dưới dạng nhân $e^{P(x)} f(x)$ thay vì lấy $\ln|f(x)|$ |
+| 2 | Quên xét trường hợp $|f(x_0)| = 1$ ở Bài 2 | Dùng đạo hàm $\arcsin(f(x))$ trực tiếp ở nơi $1 - f^2 = 0$ | Tách riêng trường hợp $\exists x_0 \in (-\frac{\pi}{2}, \frac{\pi}{2}): |f(x_0)| = 1$ dùng Fermat |
+| 3 | Chỉ chứng minh chặn trên 2026 nghiệm mà quên kiểm tra $\deg P = 2025$ | Dùng nội suy Lagrange chỉ đảm bảo $\deg P \le 2025$ | Dùng ngược lại định lý Rolle để chứng minh $\deg P$ không thể $\le 2024$ |
+| 4 | Dùng $f(x - h)$ khi $x \in [0, +\infty)$ | Nhầm với chứng minh Landau trên $\mathbb{R}$ | Luôn dùng bước tiến $f(x + h) - f(x)$ khi miền là $[a, +\infty)$ |
 
 ---
 
-## 5. PROGRESS TRACKING
+## 4. TIẾN ĐỘ LUYỆN TẬP (PROGRESS TRACKING)
 
-- [ ] Làm xong tất cả bài ⭐⭐ (Bài 2, 4, 6)
-- [ ] Làm xong tất cả bài ⭐⭐⭐ (Bài 1, 3, 5, 7, 8)
-- [ ] Review sai lầm lần 1 (sau 1 ngày)
-- [ ] Review sai lầm lần 2 (sau 1 tuần)
-- [ ] Tự dựng được hàm phụ trong dưới 5 phút không tra tài liệu
-
----
-
-## 6. LIÊN KẾT
-
-- **File lý thuyết**: [[Pattern-GT-MVT-Auxiliary]]
-- **MOC Giải tích**: [[01-MOC-Giai-Tich]]
-- **Kỷ yếu**: [[ky-yeu-olp]]
+- [ ] Nắm vững 11 mẫu hàm phụ cơ bản trong [[Pattern-GT-MVT-Auxiliary]]
+- [ ] Giải độc lập Bài 1, 2, 3, 4, 5 (mỗi bài dưới 15 phút)
+- [ ] Giải độc lập Bài 6, 7, 8, 9 (không xem gợi ý)
+- [ ] Làm thêm phần MVT trong [[bai giang ve ham so]] và [[Tai Lieu Giai Tich]]
