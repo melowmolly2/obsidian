@@ -44,151 +44,151 @@ related:
 **Đề bài**: Cho hai ma trận $A \in M_{m \times n}(F)$ và $B \in M_{n \times p}(F)$. Chứng minh:
 $$ \operatorname{rank}(AB) \ge \operatorname{rank}(A) + \operatorname{rank}(B) - n $$
 
-**Phân tích & Hướng dẫn**:
-1. Xét toán tử tuyến tính biểu diễn bởi ma trận $B$: $B: F^p \to F^n$, và toán tử $A: F^n \to F^m$. Tích $AB: F^p \to F^m$.
-2. Xét không gian con $\ker(AB) \subseteq F^p$:
-   $$ \ker(AB) = \{x \in F^p : ABx = 0\} = \{x \in F^p : Bx \in \ker A\} $$
-3. Thu hẹp ánh xạ $B$ lên $\ker(AB)$:
-   $$ \phi = B|_{\ker(AB)}: \ker(AB) \to \operatorname{Im}(B) \cap \ker(A), \qquad \phi(x) = Bx $$
-4. Tính chất của ánh xạ tuyến tính $\phi$:
-   - Hạt nhân: $\ker(\phi) = \{x \in \ker(AB) : Bx = 0\} = \ker(B)$.
-   - Ảnh: Với mọi $y \in \operatorname{Im}(B) \cap \ker(A)$, tồn tại $x \in F^p$ sao cho $y = Bx$.
-     Vì $y \in \ker(A)$, $Ay = A(Bx) = ABx = 0 \implies x \in \ker(AB)$.
-     Do đó $\phi(x) = y$, tức $\phi$ là một toàn ánh.
-     $$ \operatorname{Im}(\phi) = \operatorname{Im}(B) \cap \ker(A) $$
-5. Theo Định lý Rank-Nullity cho ánh xạ $\phi$:
-   $$ \dim \ker(AB) = \dim \ker(\phi) + \dim \operatorname{Im}(\phi) = \dim \ker(B) + \dim(\operatorname{Im}(B) \cap \ker(A)) $$
-6. Vì $\operatorname{Im}(B) \cap \ker(A) \subseteq \ker(A)$, số chiều của nó bị chặn bởi $\dim \ker(A)$:
-   $$ \dim(\operatorname{Im}(B) \cap \ker(A)) \le \dim \ker(A) $$
-   Suy ra:
-   $$ \dim \ker(AB) \le \dim \ker(B) + \dim \ker(A) $$
-7. Thay các công thức số chiều theo Rank-Nullity:
-   - $\dim \ker(AB) = p - \operatorname{rank}(AB)$
-   - $\dim \ker(B) = p - \operatorname{rank}(B)$
-   - $\dim \ker(A) = n - \operatorname{rank}(A)$
-   Ta thu được:
-   $$ p - \operatorname{rank}(AB) \le (p - \operatorname{rank}(B)) + (n - \operatorname{rank}(A)) $$
-   Rút gọn $p$ ở hai vế:
-   $$ -\operatorname{rank}(AB) \le -\operatorname{rank}(B) + n - \operatorname{rank}(A) \iff \operatorname{rank}(AB) \ge \operatorname{rank}(A) + \operatorname{rank}(B) - n $$
+> [!hint]- Hướng dẫn
+> 1. Xét toán tử tuyến tính biểu diễn bởi ma trận $B$: $B: F^p \to F^n$, và toán tử $A: F^n \to F^m$. Tích $AB: F^p \to F^m$.
+> 2. Xét không gian con $\ker(AB) \subseteq F^p$:
+>    $$ \ker(AB) = \{x \in F^p : ABx = 0\} = \{x \in F^p : Bx \in \ker A\} $$
+> 3. Thu hẹp ánh xạ $B$ lên $\ker(AB)$:
+>    $$ \phi = B|_{\ker(AB)}: \ker(AB) \to \operatorname{Im}(B) \cap \ker(A), \qquad \phi(x) = Bx $$
+> 4. Tính chất của ánh xạ tuyến tính $\phi$:
+>    - Hạt nhân: $\ker(\phi) = \{x \in \ker(AB) : Bx = 0\} = \ker(B)$.
+>    - Ảnh: Với mọi $y \in \operatorname{Im}(B) \cap \ker(A)$, tồn tại $x \in F^p$ sao cho $y = Bx$.
+>      Vì $y \in \ker(A)$, $Ay = A(Bx) = ABx = 0 \implies x \in \ker(AB)$.
+>      Do đó $\phi(x) = y$, tức $\phi$ là một toàn ánh.
+>      $$ \operatorname{Im}(\phi) = \operatorname{Im}(B) \cap \ker(A) $$
+> 5. Theo Định lý Rank-Nullity cho ánh xạ $\phi$:
+>    $$ \dim \ker(AB) = \dim \ker(\phi) + \dim \operatorname{Im}(\phi) = \dim \ker(B) + \dim(\operatorname{Im}(B) \cap \ker(A)) $$
+> 6. Vì $\operatorname{Im}(B) \cap \ker(A) \subseteq \ker(A)$, số chiều của nó bị chặn bởi $\dim \ker(A)$:
+>    $$ \dim(\operatorname{Im}(B) \cap \ker(A)) \le \dim \ker(A) $$
+>    Suy ra:
+>    $$ \dim \ker(AB) \le \dim \ker(B) + \dim \ker(A) $$
+> 7. Thay các công thức số chiều theo Rank-Nullity:
+>    - $\dim \ker(AB) = p - \operatorname{rank}(AB)$
+>    - $\dim \ker(B) = p - \operatorname{rank}(B)$
+>    - $\dim \ker(A) = n - \operatorname{rank}(A)$
+>    Ta thu được:
+>    $$ p - \operatorname{rank}(AB) \le (p - \operatorname{rank}(B)) + (n - \operatorname{rank}(A)) $$
+>    Rút gọn $p$ ở hai vế:
+>    $$ -\operatorname{rank}(AB) \le -\operatorname{rank}(B) + n - \operatorname{rank}(A) \iff \operatorname{rank}(AB) \ge \operatorname{rank}(A) + \operatorname{rank}(B) - n $$
 
 ### Bài 2: Bất đẳng thức Frobenius cho 3 ma trận (`rank cua ma tran.pdf`)
 **Đề bài**: Cho ba ma trận $A \in M_{m \times n}, B \in M_{n \times p}, C \in M_{p \times q}$. Chứng minh:
 $$ \operatorname{rank}(ABC) + \operatorname{rank}(B) \ge \operatorname{rank}(AB) + \operatorname{rank}(BC) $$
 
-**Phân tích & Hướng dẫn**:
-1. Xét ma trận khối $M = \begin{pmatrix} ABC & 0 \\ 0 & B \end{pmatrix}$.
-   Rõ ràng $\operatorname{rank}(M) = \operatorname{rank}(ABC) + \operatorname{rank}(B)$.
-2. Dùng các phép biến đổi hàng và cột khả nghịch trên ma trận khối:
-   - Nhân dòng 2 với $A$ rồi cộng vào dòng 1:
-     $$ \begin{pmatrix} I & A \\ 0 & I \end{pmatrix} \begin{pmatrix} ABC & 0 \\ 0 & B \end{pmatrix} = \begin{pmatrix} ABC & AB \\ 0 & B \end{pmatrix} $$
-   - Nhân cột 2 với $-C$ rồi cộng vào cột 1:
-     $$ \begin{pmatrix} ABC & AB \\ 0 & B \end{pmatrix} \begin{pmatrix} I & 0 \\ -C & I \end{pmatrix} = \begin{pmatrix} 0 & AB \\ -BC & B \end{pmatrix} $$
-3. Hạng bảo toàn: $\operatorname{rank}(M) = \operatorname{rank}\begin{pmatrix} 0 & AB \\ -BC & B \end{pmatrix}$.
-4. Mặt khác, xét ma trận khối $\begin{pmatrix} 0 & AB \\ -BC & B \end{pmatrix}$:
-   Cộng cột 1 nhân một ma trận thích hợp hoặc dùng bất đẳng thức hạng của ma trận khối:
-   $$ \operatorname{rank}\begin{pmatrix} 0 & AB \\ -BC & B \end{pmatrix} \ge \operatorname{rank}(AB) + \operatorname{rank}(BC) $$
-   (bởi vì các dòng của $AB$ độc lập với các cột của $BC$).
-5. Kết hợp lại:
-   $$ \operatorname{rank}(ABC) + \operatorname{rank}(B) \ge \operatorname{rank}(AB) + \operatorname{rank}(BC) $$
+> [!hint]- Hướng dẫn
+> 1. Xét ma trận khối $M = \begin{pmatrix} ABC & 0 \\ 0 & B \end{pmatrix}$.
+>    Rõ ràng $\operatorname{rank}(M) = \operatorname{rank}(ABC) + \operatorname{rank}(B)$.
+> 2. Dùng các phép biến đổi hàng và cột khả nghịch trên ma trận khối:
+>    - Nhân dòng 2 với $A$ rồi cộng vào dòng 1:
+>      $$ \begin{pmatrix} I & A \\ 0 & I \end{pmatrix} \begin{pmatrix} ABC & 0 \\ 0 & B \end{pmatrix} = \begin{pmatrix} ABC & AB \\ 0 & B \end{pmatrix} $$
+>    - Nhân cột 2 với $-C$ rồi cộng vào cột 1:
+>      $$ \begin{pmatrix} ABC & AB \\ 0 & B \end{pmatrix} \begin{pmatrix} I & 0 \\ -C & I \end{pmatrix} = \begin{pmatrix} 0 & AB \\ -BC & B \end{pmatrix} $$
+> 3. Hạng bảo toàn: $\operatorname{rank}(M) = \operatorname{rank}\begin{pmatrix} 0 & AB \\ -BC & B \end{pmatrix}$.
+> 4. Mặt khác, xét ma trận khối $\begin{pmatrix} 0 & AB \\ -BC & B \end{pmatrix}$:
+>    Cộng cột 1 nhân một ma trận thích hợp hoặc dùng bất đẳng thức hạng của ma trận khối:
+>    $$ \operatorname{rank}\begin{pmatrix} 0 & AB \\ -BC & B \end{pmatrix} \ge \operatorname{rank}(AB) + \operatorname{rank}(BC) $$
+>    (bởi vì các dòng của $AB$ độc lập với các cột của $BC$).
+> 5. Kết hợp lại:
+>    $$ \operatorname{rank}(ABC) + \operatorname{rank}(B) \ge \operatorname{rank}(AB) + \operatorname{rank}(BC) $$
 
 ### Bài 3: Đánh giá hạng lũy thừa $\operatorname{rank}(A^2)$ (DS 2026 Tuần 4)
 **Đề bài**: Cho ma trận $A \in M_n(\mathbb{R})$ có hạng $\operatorname{rank}(A) = r$.
 1. Chứng minh $\operatorname{rank}(A^2) \ge 2r - n$.
 2. Chứng minh rằng nếu $\operatorname{rank}(A^2) = \operatorname{rank}(A)$ thì $\operatorname{rank}(A^k) = \operatorname{rank}(A)$ với mọi số nguyên dương $k \ge 1$.
 
-**Phân tích & Hướng dẫn**:
-1. Áp dụng Bất đẳng thức Sylvester cho tích $A \cdot A$:
-   $$ \operatorname{rank}(A^2) = \operatorname{rank}(A \cdot A) \ge \operatorname{rank}(A) + \operatorname{rank}(A) - n = r + r - n = 2r - n $$
-2. Chứng minh bằng quy nạp khi $\operatorname{rank}(A^2) = \operatorname{rank}(A)$:
-   - Ta đã có $\ker(A) \subseteq \ker(A^2)$.
-   - Theo Rank-Nullity: $\dim \ker(A^2) = n - \operatorname{rank}(A^2) = n - \operatorname{rank}(A) = \dim \ker(A)$.
-   - Do đó $\ker(A^2) = \ker(A)$.
-   - Giả sử $\ker(A^k) = \ker(A)$ với $k \ge 2$. Xét $x \in \ker(A^{k+1})$:
-     $$ A^{k+1} x = 0 \iff A^k (Ax) = 0 \implies Ax \in \ker(A^k) = \ker(A) $$
-     $$ \implies A(Ax) = A^2 x = 0 \implies x \in \ker(A^2) = \ker(A) $$
-     Suy ra $\ker(A^{k+1}) \subseteq \ker(A)$.
-   - Chiều ngược lại $\ker(A) \subseteq \ker(A^{k+1})$ là hiển nhiên.
-   - Vậy $\ker(A^{k+1}) = \ker(A)$ với mọi $k$.
-   - Lấy số chiều và áp dụng Rank-Nullity: $\operatorname{rank}(A^k) = \operatorname{rank}(A)$ với mọi $k \ge 1$.
+> [!hint]- Hướng dẫn
+> 1. Áp dụng Bất đẳng thức Sylvester cho tích $A \cdot A$:
+>    $$ \operatorname{rank}(A^2) = \operatorname{rank}(A \cdot A) \ge \operatorname{rank}(A) + \operatorname{rank}(A) - n = r + r - n = 2r - n $$
+> 2. Chứng minh bằng quy nạp khi $\operatorname{rank}(A^2) = \operatorname{rank}(A)$:
+>    - Ta đã có $\ker(A) \subseteq \ker(A^2)$.
+>    - Theo Rank-Nullity: $\dim \ker(A^2) = n - \operatorname{rank}(A^2) = n - \operatorname{rank}(A) = \dim \ker(A)$.
+>    - Do đó $\ker(A^2) = \ker(A)$.
+>    - Giả sử $\ker(A^k) = \ker(A)$ với $k \ge 2$. Xét $x \in \ker(A^{k+1})$:
+>      $$ A^{k+1} x = 0 \iff A^k (Ax) = 0 \implies Ax \in \ker(A^k) = \ker(A) $$
+>      $$ \implies A(Ax) = A^2 x = 0 \implies x \in \ker(A^2) = \ker(A) $$
+>      Suy ra $\ker(A^{k+1}) \subseteq \ker(A)$.
+>    - Chiều ngược lại $\ker(A) \subseteq \ker(A^{k+1})$ là hiển nhiên.
+>    - Vậy $\ker(A^{k+1}) = \ker(A)$ với mọi $k$.
+>    - Lấy số chiều và áp dụng Rank-Nullity: $\operatorname{rank}(A^k) = \operatorname{rank}(A)$ với mọi $k \ge 1$.
 
 ### Bài 5: Cực trị số chiều giao của hai Hạch (Kỷ yếu 2022 ĐS Bảng B C2)
 **Đề bài**: Cho hai ma trận $A, B \in M_n(\mathbb{R})$ có hạng lần lượt là $\operatorname{rank}(A) = r$ và $\operatorname{rank}(B) = s$. Tìm giá trị lớn nhất và giá trị nhỏ nhất của số chiều không gian con $\ker(A) \cap \ker(B)$.
 
-**Phân tích & Hướng dẫn**:
-1. Theo định lý Rank-Nullity:
-   $$ \dim \ker(A) = n - r, \qquad \dim \ker(B) = n - s $$
-2. Tìm giá trị lớn nhất ($\max$):
-   - Không gian giao $\ker(A) \cap \ker(B)$ là không gian con của cả $\ker(A)$ và $\ker(B)$.
-   - Do đó:
-     $$ \dim(\ker A \cap \ker B) \le \min(\dim \ker A, \dim \ker B) = \min(n - r, n - s) $$
-   - Dấu bằng đạt được khi một hạt nhân chứa hoàn toàn hạt nhân kia (ví dụ chọn $B$ là ma trận con của $A$).
-3. Tìm giá trị nhỏ nhất ($\min$):
-   - Áp dụng công thức số chiều Grassmann:
-     $$ \dim(\ker A + \ker B) = \dim \ker A + \dim \ker B - \dim(\ker A \cap \ker B) $$
-   - Vì $\ker A + \ker B$ là không gian con của $\mathbb{R}^n$, ta có $\dim(\ker A + \ker B) \le n$.
-   - Suy ra:
-     $$ \dim(\ker A \cap \ker B) \ge \dim \ker A + \dim \ker B - n = (n - r) + (n - s) - n = n - r - s $$
-   - Mặt khác số chiều không gian con luôn không âm: $\dim(\ker A \cap \ker B) \ge 0$.
-   - Do đó:
-     $$ \dim(\ker A \cap \ker B) \ge \max(0, n - r - s) $$
-4. **Kết luận**:
-   - $\max \dim(\ker A \cap \ker B) = \min(n - r, n - s) = n - \max(r, s)$.
-   - $\min \dim(\ker A \cap \ker B) = \max(0, n - r - s)$.
+> [!hint]- Hướng dẫn
+> 1. Theo định lý Rank-Nullity:
+>    $$ \dim \ker(A) = n - r, \qquad \dim \ker(B) = n - s $$
+> 2. Tìm giá trị lớn nhất ($\max$):
+>    - Không gian giao $\ker(A) \cap \ker(B)$ là không gian con của cả $\ker(A)$ và $\ker(B)$.
+>    - Do đó:
+>      $$ \dim(\ker A \cap \ker B) \le \min(\dim \ker A, \dim \ker B) = \min(n - r, n - s) $$
+>    - Dấu bằng đạt được khi một hạt nhân chứa hoàn toàn hạt nhân kia (ví dụ chọn $B$ là ma trận con của $A$).
+> 3. Tìm giá trị nhỏ nhất ($\min$):
+>    - Áp dụng công thức số chiều Grassmann:
+>      $$ \dim(\ker A + \ker B) = \dim \ker A + \dim \ker B - \dim(\ker A \cap \ker B) $$
+>    - Vì $\ker A + \ker B$ là không gian con của $\mathbb{R}^n$, ta có $\dim(\ker A + \ker B) \le n$.
+>    - Suy ra:
+>      $$ \dim(\ker A \cap \ker B) \ge \dim \ker A + \dim \ker B - n = (n - r) + (n - s) - n = n - r - s $$
+>    - Mặt khác số chiều không gian con luôn không âm: $\dim(\ker A \cap \ker B) \ge 0$.
+>    - Do đó:
+>      $$ \dim(\ker A \cap \ker B) \ge \max(0, n - r - s) $$
+> 4. **Kết luận**:
+>    - $\max \dim(\ker A \cap \ker B) = \min(n - r, n - s) = n - \max(r, s)$.
+>    - $\min \dim(\ker A \cap \ker B) = \max(0, n - r - s)$.
 
 ### Bài 6: Đánh giá $\operatorname{rank}(A) + \operatorname{rank}(I_n - A) \ge n$ (Kỷ yếu 2019 ĐS Bảng A C1)
 **Đề bài**: Cho ma trận $A \in M_n(\mathbb{R})$.
 1. Chứng minh $\operatorname{rank}(A) + \operatorname{rank}(I_n - A) \ge n$.
 2. Tìm điều kiện cần và đủ để dấu bằng xảy ra.
 
-**Phân tích & Hướng dẫn**:
-1. Xét tổng của hai ma trận:
-   $$ A + (I_n - A) = I_n $$
-   Áp dụng bất đẳng thức Subadditivity cho hạng của tổng:
-   $$ \operatorname{rank}(A) + \operatorname{rank}(I_n - A) \ge \operatorname{rank}(A + (I_n - A)) = \operatorname{rank}(I_n) = n $$
-2. Tìm điều kiện để dấu bằng xảy ra:
-   - Đẳng thức $\operatorname{rank}(A) + \operatorname{rank}(I_n - A) = n$ tương đương với:
-     $$ (n - \dim \ker A) + (n - \dim \ker(I_n - A)) = n \iff \dim \ker A + \dim \ker(I_n - A) = n $$
-   - Mặt khác, xét giao của hai hạch:
-     Nếu $x \in \ker(A) \cap \ker(I_n - A)$ thì $Ax = 0$ và $(I_n - A)x = x - Ax = 0 \implies x = 0$.
-     Do đó $\ker(A) \cap \ker(I_n - A) = \{0\}$.
-   - Tổng của hai hạch là tổng trực tiếp:
-     $$ \dim(\ker A \oplus \ker(I_n - A)) = \dim \ker A + \dim \ker(I_n - A) = n $$
-     Suy ra $\mathbb{R}^n = \ker(A) \oplus \ker(I_n - A)$.
-   - Với mọi $x \in \mathbb{R}^n$, viết $x = u + v$ với $u \in \ker(A)$ và $v \in \ker(I_n - A)$ (tức $Au = 0$ và $Av = v$).
-   - Khi đó:
-     $$ Ax = A(u + v) = Au + Av = 0 + v = v $$
-     $$ A^2 x = A(Ax) = Av = v = Ax $$
-   - Vì đẳng thức đúng với mọi $x \in \mathbb{R}^n$, ta có $A^2 = A$.
-3. **Kết luận**:
-   Dấu bằng xảy ra khi và chỉ khi $A^2 = A$ (ma trận $A$ là ma trận lũy đẳng).
+> [!hint]- Hướng dẫn
+> 1. Xét tổng của hai ma trận:
+>    $$ A + (I_n - A) = I_n $$
+>    Áp dụng bất đẳng thức Subadditivity cho hạng của tổng:
+>    $$ \operatorname{rank}(A) + \operatorname{rank}(I_n - A) \ge \operatorname{rank}(A + (I_n - A)) = \operatorname{rank}(I_n) = n $$
+> 2. Tìm điều kiện để dấu bằng xảy ra:
+>    - Đẳng thức $\operatorname{rank}(A) + \operatorname{rank}(I_n - A) = n$ tương đương với:
+>      $$ (n - \dim \ker A) + (n - \dim \ker(I_n - A)) = n \iff \dim \ker A + \dim \ker(I_n - A) = n $$
+>    - Mặt khác, xét giao của hai hạch:
+>      Nếu $x \in \ker(A) \cap \ker(I_n - A)$ thì $Ax = 0$ và $(I_n - A)x = x - Ax = 0 \implies x = 0$.
+>      Do đó $\ker(A) \cap \ker(I_n - A) = \{0\}$.
+>    - Tổng của hai hạch là tổng trực tiếp:
+>      $$ \dim(\ker A \oplus \ker(I_n - A)) = \dim \ker A + \dim \ker(I_n - A) = n $$
+>      Suy ra $\mathbb{R}^n = \ker(A) \oplus \ker(I_n - A)$.
+>    - Với mọi $x \in \mathbb{R}^n$, viết $x = u + v$ với $u \in \ker(A)$ và $v \in \ker(I_n - A)$ (tức $Au = 0$ và $Av = v$).
+>    - Khi đó:
+>      $$ Ax = A(u + v) = Au + Av = 0 + v = v $$
+>      $$ A^2 x = A(Ax) = Av = v = Ax $$
+>    - Vì đẳng thức đúng với mọi $x \in \mathbb{R}^n$, ta có $A^2 = A$.
+> 3. **Kết luận**:
+>    Dấu bằng xảy ra khi và chỉ khi $A^2 = A$ (ma trận $A$ là ma trận lũy đẳng).
 
 ### Bài 9: Hạng của Tổng khi Tích Triệt tiêu (Tuyển tập OLP)
 **Đề bài**: Cho hai ma trận $A, B \in M_n(\mathbb{R})$ thỏa mãn $AB = BA = 0$. Chứng minh:
 $$ \operatorname{rank}(A + B) = \operatorname{rank}(A) + \operatorname{rank}(B) $$
 
-**Phân tích & Hướng dẫn**:
-1. Chiều bất đẳng thức trên:
-   Theo bất đẳng thức Subadditivity: $\operatorname{rank}(A + B) \le \operatorname{rank}(A) + \operatorname{rank}(B)$.
-2. Chiều bất đẳng thức dưới:
-   - Xét ma trận khối:
-     $$ M = \begin{pmatrix} A+B & 0 \\ 0 & 0 \end{pmatrix} $$
-   - Biến đổi ma trận khối:
-     $$ \begin{pmatrix} I & I \\ 0 & I \end{pmatrix} \begin{pmatrix} A & 0 \\ 0 & B \end{pmatrix} \begin{pmatrix} I & 0 \\ I & I \end{pmatrix} = \begin{pmatrix} A+B & B \\ B & B \end{pmatrix} $$
-   - Cách tiếp cận không gian con (ngắn gọn và chuẩn xác nhất):
-     - Chứng minh $\operatorname{Im}(A) \cap \operatorname{Im}(B) = \{0\}$:
-       Giả sử $y \in \operatorname{Im}(A) \cap \operatorname{Im}(B)$, tức $y = Au = Bv$.
-       Nhân $A$ vào hai vế của $y = Bv$:
-       $Ay = A(Bv) = (AB)v = 0 \implies y \in \ker(A)$.
-       Do $y = Au \in \operatorname{Im}(A)$ và $y \in \ker(A)$... chưa suy ra ngay $y=0$ nếu $A^2 \neq 0$.
-     - Tiếp cận qua ma trận chuyển đổi:
-       Xét ma trận $C = \begin{pmatrix} A+B \\ B \end{pmatrix} \in M_{2n \times n}$.
-       Vì $AB = 0$, ta có $(A+B)A = A^2 + BA = A^2$, và $(A+B)B = AB + B^2 = B^2$.
-       Dùng ma trận khối:
-       $$ \begin{pmatrix} I_n & -I_n \\ 0 & I_n \end{pmatrix} \begin{pmatrix} A+B & A \\ 0 & B \end{pmatrix} \begin{pmatrix} I_n & 0 \\ -I_n & I_n \end{pmatrix} = \begin{pmatrix} A & 0 \\ 0 & B \end{pmatrix} $$
-       Từ đó suy ra $\operatorname{rank}(A) + \operatorname{rank}(B) \le \operatorname{rank}(A+B)$.
-3. **Kết luận**:
-   $\operatorname{rank}(A + B) = \operatorname{rank}(A) + \operatorname{rank}(B)$.
-
+> [!hint]- Hướng dẫn
+> 1. Chiều bất đẳng thức trên:
+>    Theo bất đẳng thức Subadditivity: $\operatorname{rank}(A + B) \le \operatorname{rank}(A) + \operatorname{rank}(B)$.
+> 2. Chiều bất đẳng thức dưới:
+>    - Xét ma trận khối:
+>      $$ M = \begin{pmatrix} A+B & 0 \\ 0 & 0 \end{pmatrix} $$
+>    - Biến đổi ma trận khối:
+>      $$ \begin{pmatrix} I & I \\ 0 & I \end{pmatrix} \begin{pmatrix} A & 0 \\ 0 & B \end{pmatrix} \begin{pmatrix} I & 0 \\ I & I \end{pmatrix} = \begin{pmatrix} A+B & B \\ B & B \end{pmatrix} $$
+>    - Cách tiếp cận không gian con (ngắn gọn và chuẩn xác nhất):
+>      - Chứng minh $\operatorname{Im}(A) \cap \operatorname{Im}(B) = \{0\}$:
+>        Giả sử $y \in \operatorname{Im}(A) \cap \operatorname{Im}(B)$, tức $y = Au = Bv$.
+>        Nhân $A$ vào hai vế của $y = Bv$:
+>        $Ay = A(Bv) = (AB)v = 0 \implies y \in \ker(A)$.
+>        Do $y = Au \in \operatorname{Im}(A)$ và $y \in \ker(A)$... chưa suy ra ngay $y=0$ nếu $A^2 \neq 0$.
+>      - Tiếp cận qua ma trận chuyển đổi:
+>        Xét ma trận $C = \begin{pmatrix} A+B \\ B \end{pmatrix} \in M_{2n \times n}$.
+>        Vì $AB = 0$, ta có $(A+B)A = A^2 + BA = A^2$, và $(A+B)B = AB + B^2 = B^2$.
+>        Dùng ma trận khối:
+>        $$ \begin{pmatrix} I_n & -I_n \\ 0 & I_n \end{pmatrix} \begin{pmatrix} A+B & A \\ 0 & B \end{pmatrix} \begin{pmatrix} I_n & 0 \\ -I_n & I_n \end{pmatrix} = \begin{pmatrix} A & 0 \\ 0 & B \end{pmatrix} $$
+>        Từ đó suy ra $\operatorname{rank}(A) + \operatorname{rank}(B) \le \operatorname{rank}(A+B)$.
+> 3. **Kết luận**:
+>    $\operatorname{rank}(A + B) = \operatorname{rank}(A) + \operatorname{rank}(B)$.
+>
 ---
 
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI

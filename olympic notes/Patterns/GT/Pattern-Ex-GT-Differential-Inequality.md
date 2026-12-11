@@ -44,176 +44,176 @@ related:
 ### Bài 1: Gronwall Vi Phân Với Nhân Tử Tích Phân Biến Thiên (GT 2026 Tuần 1)
 **Đề bài**: Cho hàm $y(x)$ khả vi trên $[0, +\infty)$ thỏa mãn $y' \le 2xy + x$ và $y(0) = 1$. Tìm ước lượng chặn trên của $y(x)$.
 
-**Phân tích & Hướng dẫn**:
-1. Chuyển vế: $y' - 2xy \le x$.
-2. Nhân hai vế với nhân tử tích phân $e^{-\int_0^x 2s ds} = e^{-x^2} > 0$:
-   $$ \frac{d}{dx}\left[ y(x) e^{-x^2} \right] \le x e^{-x^2} $$
-3. Lấy tích phân từ $0$ đến $x$:
-   $$ y(x) e^{-x^2} - y(0) \le \int_0^x s e^{-s^2} ds = \left[ -\frac{1}{2} e^{-s^2} \right]_0^x = \frac{1}{2}(1 - e^{-x^2}) $$
-4. Thay $y(0) = 1$:
-   $$ y(x) e^{-x^2} \le 1 + \frac{1}{2} - \frac{1}{2} e^{-x^2} = \frac{3}{2} - \frac{1}{2} e^{-x^2} $$
-5. Nhân hai vế với $e^{x^2}$:
-   $$ y(x) \le \frac{3}{2} e^{x^2} - \frac{1}{2} $$
-6. **Kết luận**: $y(x) \le \frac{3}{2} e^{x^2} - \frac{1}{2}$ với mọi $x \ge 0$.
-
+> [!hint]- Hướng dẫn
+> 1. Chuyển vế: $y' - 2xy \le x$.
+> 2. Nhân hai vế với nhân tử tích phân $e^{-\int_0^x 2s ds} = e^{-x^2} > 0$:
+>    $$ \frac{d}{dx}\left[ y(x) e^{-x^2} \right] \le x e^{-x^2} $$
+> 3. Lấy tích phân từ $0$ đến $x$:
+>    $$ y(x) e^{-x^2} - y(0) \le \int_0^x s e^{-s^2} ds = \left[ -\frac{1}{2} e^{-s^2} \right]_0^x = \frac{1}{2}(1 - e^{-x^2}) $$
+> 4. Thay $y(0) = 1$:
+>    $$ y(x) e^{-x^2} \le 1 + \frac{1}{2} - \frac{1}{2} e^{-x^2} = \frac{3}{2} - \frac{1}{2} e^{-x^2} $$
+> 5. Nhân hai vế với $e^{x^2}$:
+>    $$ y(x) \le \frac{3}{2} e^{x^2} - \frac{1}{2} $$
+> 6. **Kết luận**: $y(x) \le \frac{3}{2} e^{x^2} - \frac{1}{2}$ với mọi $x \ge 0$.
+>
 ---
 
 ### Bài 2: Gronwall Dạng Tích Phân Cơ Bản (GT 2026 Tuần 1)
 **Đề bài**: Cho hàm liên tục $u(t) \ge 0$ trên $[0, +\infty)$ thỏa mãn $u(t) \le 2 + \int_0^t 3 u(s) ds$. Ước lượng $u(t)$.
 
-**Phân tích & Hướng dẫn**:
-1. Đặt vế phải là hàm trơn: $v(t) = 2 + \int_0^t 3 u(s) ds$.
-   Rõ ràng $v(0) = 2$ và $u(t) \le v(t)$ với mọi $t \ge 0$.
-2. Theo định lý cơ bản của giải tích vi tích phân:
-   $$ v'(t) = 3 u(t) $$
-3. Do $u(t) \le v(t)$ và hệ số $3 > 0$, ta có bất đẳng thức vi phân:
-   $$ v'(t) \le 3 v(t) \iff v'(t) - 3 v(t) \le 0 $$
-4. Nhân hai vế với $e^{-3t} > 0$:
-   $$ \frac{d}{dt}\left[ v(t) e^{-3t} \right] \le 0 $$
-5. Tích phân từ $0$ đến $t$:
-   $$ v(t) e^{-3t} - v(0) \le 0 \implies v(t) \le v(0) e^{3t} = 2 e^{3t} $$
-6. Kết hợp $u(t) \le v(t)$:
-   $$ u(t) \le 2 e^{3t} $$
-7. **Kết luận**: $u(t) \le 2 e^{3t}$ với mọi $t \ge 0$.
-
+> [!hint]- Hướng dẫn
+> 1. Đặt vế phải là hàm trơn: $v(t) = 2 + \int_0^t 3 u(s) ds$.
+>    Rõ ràng $v(0) = 2$ và $u(t) \le v(t)$ với mọi $t \ge 0$.
+> 2. Theo định lý cơ bản của giải tích vi tích phân:
+>    $$ v'(t) = 3 u(t) $$
+> 3. Do $u(t) \le v(t)$ và hệ số $3 > 0$, ta có bất đẳng thức vi phân:
+>    $$ v'(t) \le 3 v(t) \iff v'(t) - 3 v(t) \le 0 $$
+> 4. Nhân hai vế với $e^{-3t} > 0$:
+>    $$ \frac{d}{dt}\left[ v(t) e^{-3t} \right] \le 0 $$
+> 5. Tích phân từ $0$ đến $t$:
+>    $$ v(t) e^{-3t} - v(0) \le 0 \implies v(t) \le v(0) e^{3t} = 2 e^{3t} $$
+> 6. Kết hợp $u(t) \le v(t)$:
+>    $$ u(t) \le 2 e^{3t} $$
+> 7. **Kết luận**: $u(t) \le 2 e^{3t}$ với mọi $t \ge 0$.
+>
 ---
 
 ### Bài 3: So Sánh Dao Động Sturm (Kỷ yếu 2023 GT Bảng A C2)
 **Đề bài**: Cho phương trình vi phân $y'' + x^2 y = 0$ trên $[1, +\infty)$. Chứng minh rằng mọi khoảng đóng có độ dài $\pi$ trên $[1, +\infty)$ đều chứa ít nhất một điểm không của mọi nghiệm không tầm thường $y(x)$.
 
-**Phân tích & Hướng dẫn**:
-1. Xét phương trình vi phân đã cho với $Q(x) = x^2$.
-2. Xét phương trình so sánh:
-   $$ z'' + q(x) z = 0, \qquad \text{với } q(x) \equiv 1 $$
-   Hệ nghiệm cơ bản là $z(x) = \sin(x - c)$. Khoảng cách giữa hai điểm không liên tiếp của $z(x)$ đúng bằng $\pi$.
-3. Trên miền $x \in [1, +\infty)$, ta có:
-   $$ Q(x) = x^2 \ge 1 = q(x) $$
-   và bất đẳng thức xảy ra nghiêm ngặt với mọi $x > 1$.
-4. Áp dụng **Định lý So Sánh Sturm**:
-   Giữa hai điểm không bất kỳ của $z(x)$ (có khoảng cách bằng $\pi$), bắt buộc phải có ít nhất một điểm không của $y(x)$.
-5. **Kết luận**: Trên mọi khoảng có độ dài $\pi$ trong miền $[1, +\infty)$, hàm $y(x)$ luôn có ít nhất một điểm không.
-
+> [!hint]- Hướng dẫn
+> 1. Xét phương trình vi phân đã cho với $Q(x) = x^2$.
+> 2. Xét phương trình so sánh:
+>    $$ z'' + q(x) z = 0, \qquad \text{với } q(x) \equiv 1 $$
+>    Hệ nghiệm cơ bản là $z(x) = \sin(x - c)$. Khoảng cách giữa hai điểm không liên tiếp của $z(x)$ đúng bằng $\pi$.
+> 3. Trên miền $x \in [1, +\infty)$, ta có:
+>    $$ Q(x) = x^2 \ge 1 = q(x) $$
+>    và bất đẳng thức xảy ra nghiêm ngặt với mọi $x > 1$.
+> 4. Áp dụng **Định lý So Sánh Sturm**:
+>    Giữa hai điểm không bất kỳ của $z(x)$ (có khoảng cách bằng $\pi$), bắt buộc phải có ít nhất một điểm không của $y(x)$.
+> 5. **Kết luận**: Trên mọi khoảng có độ dài $\pi$ trong miền $[1, +\infty)$, hàm $y(x)$ luôn có ít nhất một điểm không.
+>
 ---
 
 ### Bài 4: Gronwall Phi Tuyến & Thời Gian Nổ Nghiệm (Kỷ yếu 2022 GT Bảng B C2)
 **Đề bài**: Cho hàm $u(t) > 0$ thỏa mãn $u'(t) \le u(t)^2$ và $u(0) = 1$. Tìm miền xác định lớn nhất có thể của nghiệm và ước lượng chặn trên.
 
-**Phân tích & Hướng dẫn**:
-1. Chia hai vế cho $u(t)^2 > 0$:
-   $$ \frac{u'(t)}{u(t)^2} \le 1 \iff -\frac{d}{dt}\left(\frac{1}{u(t)}\right) \le 1 \iff \frac{d}{dt}\left(\frac{1}{u(t)}\right) \ge -1 $$
-2. Lấy tích phân hai vế từ $0$ đến $t$:
-   $$ \frac{1}{u(t)} - \frac{1}{u(0)} \ge -t \implies \frac{1}{u(t)} \ge 1 - t $$
-3. Khi $t < 1$, vế phải dương, ta có thể lấy nghịch đảo và đổi chiều bất đẳng thức:
-   $$ u(t) \le \frac{1}{1 - t} \quad (\forall t \in [0, 1)) $$
-4. Khi $t \to 1^-$, chặn trên tiến ra $+\infty$. Thời điểm nổ nghiệm không thể xảy ra trước $T = 1$.
-5. **Kết luận**: Nghiệm bị chặn bởi $u(t) \le \frac{1}{1 - t}$ trên $[0, 1)$.
-
+> [!hint]- Hướng dẫn
+> 1. Chia hai vế cho $u(t)^2 > 0$:
+>    $$ \frac{u'(t)}{u(t)^2} \le 1 \iff -\frac{d}{dt}\left(\frac{1}{u(t)}\right) \le 1 \iff \frac{d}{dt}\left(\frac{1}{u(t)}\right) \ge -1 $$
+> 2. Lấy tích phân hai vế từ $0$ đến $t$:
+>    $$ \frac{1}{u(t)} - \frac{1}{u(0)} \ge -t \implies \frac{1}{u(t)} \ge 1 - t $$
+> 3. Khi $t < 1$, vế phải dương, ta có thể lấy nghịch đảo và đổi chiều bất đẳng thức:
+>    $$ u(t) \le \frac{1}{1 - t} \quad (\forall t \in [0, 1)) $$
+> 4. Khi $t \to 1^-$, chặn trên tiến ra $+\infty$. Thời điểm nổ nghiệm không thể xảy ra trước $T = 1$.
+> 5. **Kết luận**: Nghiệm bị chặn bởi $u(t) \le \frac{1}{1 - t}$ trên $[0, 1)$.
+>
 ---
 
 ### Bài 5: Bổ Đề Bihari-LaSalle Cho $u' \le t u^p$ (Kỷ yếu 2020 GT Bảng A C3)
 **Đề bài**: Cho $p > 1$ và $u(t) > 0$ thỏa mãn $u'(t) \le t u(t)^p$ trên $[0, T)$ với $u(0) = 1$. Tìm cận trên tường minh của $u(t)$.
 
-**Phân tích & Hướng dẫn**:
-1. Phân ly biến số:
-   $$ \frac{u'(t)}{u(t)^p} \le t $$
-2. Lấy tích phân từ $0$ đến $t$:
-   $$ \int_0^t \frac{u'(s)}{u(s)^p} ds \le \int_0^t s ds = \frac{t^2}{2} $$
-3. Tính tích phân vế trái với $p > 1$:
-   $$ \left[ \frac{u(s)^{1-p}}{1 - p} \right]_0^t = \frac{u(t)^{1-p} - 1}{1 - p} \le \frac{t^2}{2} $$
-4. Nhân hai vế với số âm $(1 - p) < 0$ (đổi chiều bất đẳng thức):
-   $$ u(t)^{1-p} - 1 \ge -\frac{p - 1}{2} t^2 \implies u(t)^{1-p} \ge 1 - \frac{p - 1}{2} t^2 $$
-5. Lấy lũy thừa bậc nghịch đảo $\frac{1}{1-p} < 0$:
-   $$ u(t) \le \left( 1 - \frac{p - 1}{2} t^2 \right)^{-\frac{1}{p - 1}} = \frac{1}{\left(1 - \frac{p - 1}{2} t^2\right)^{\frac{1}{p - 1}}} $$
-   với điều kiện $t < \sqrt{\frac{2}{p - 1}}$.
-6. **Kết luận**: Cận trên là $u(t) \le \left( 1 - \frac{p - 1}{2} t^2 \right)^{-\frac{1}{p - 1}}$.
-
+> [!hint]- Hướng dẫn
+> 1. Phân ly biến số:
+>    $$ \frac{u'(t)}{u(t)^p} \le t $$
+> 2. Lấy tích phân từ $0$ đến $t$:
+>    $$ \int_0^t \frac{u'(s)}{u(s)^p} ds \le \int_0^t s ds = \frac{t^2}{2} $$
+> 3. Tính tích phân vế trái với $p > 1$:
+>    $$ \left[ \frac{u(s)^{1-p}}{1 - p} \right]_0^t = \frac{u(t)^{1-p} - 1}{1 - p} \le \frac{t^2}{2} $$
+> 4. Nhân hai vế với số âm $(1 - p) < 0$ (đổi chiều bất đẳng thức):
+>    $$ u(t)^{1-p} - 1 \ge -\frac{p - 1}{2} t^2 \implies u(t)^{1-p} \ge 1 - \frac{p - 1}{2} t^2 $$
+> 5. Lấy lũy thừa bậc nghịch đảo $\frac{1}{1-p} < 0$:
+>    $$ u(t) \le \left( 1 - \frac{p - 1}{2} t^2 \right)^{-\frac{1}{p - 1}} = \frac{1}{\left(1 - \frac{p - 1}{2} t^2\right)^{\frac{1}{p - 1}}} $$
+>    với điều kiện $t < \sqrt{\frac{2}{p - 1}}$.
+> 6. **Kết luận**: Cận trên là $u(t) \le \left( 1 - \frac{p - 1}{2} t^2 \right)^{-\frac{1}{p - 1}}$.
+>
 ---
 
 ### Bài 6: Chứng Minh Tính Duy Nhất Nghiệm Bằng Gronwall (`Tai Lieu Giai Tich.pdf`)
 **Đề bài**: Cho bài toán Cauchy: $y' = f(x, y), y(x_0) = y_0$. Giả sử $f$ thỏa mãn điều kiện Lipschitz theo biến $y$: $|f(x, y_1) - f(x, y_2)| \le L |y_1 - y_2|$. Chứng minh bài toán có nhiều nhất một nghiệm trên $[x_0, x_0 + T]$.
 
-**Phân tích & Hướng dẫn**:
-1. Giả sử tồn tại hai nghiệm $y_1(x)$ và $y_2(x)$ cùng thỏa mãn bài toán Cauchy:
-   $$ y_1(x) = y_0 + \int_{x_0}^x f(t, y_1(t)) dt $$
-   $$ y_2(x) = y_0 + \int_{x_0}^x f(t, y_2(t)) dt $$
-2. Trừ hai đẳng thức và lấy trị tuyệt đối:
-   $$ |y_1(x) - y_2(x)| = \left| \int_{x_0}^x [f(t, y_1(t)) - f(t, y_2(t))] dt \right| \le \int_{x_0}^x |f(t, y_1(t)) - f(t, y_2(t))| dt $$
-3. Sử dụng tính chất Lipschitz:
-   $$ |y_1(x) - y_2(x)| \le L \int_{x_0}^x |y_1(t) - y_2(t)| dt $$
-4. Đặt $u(x) = |y_1(x) - y_2(x)| \ge 0$. Ta có:
-   $$ u(x) \le 0 + \int_{x_0}^x L u(t) dt $$
-5. Áp dụng Bổ đề Gronwall dạng tích phân với hằng số $C = 0$:
-   $$ u(x) \le 0 \cdot e^{L(x - x_0)} = 0 \quad (\forall x \in [x_0, x_0 + T]) $$
-6. Vì $u(x) \ge 0$ nên $u(x) \equiv 0$, suy ra $y_1(x) \equiv y_2(x)$.
-7. **Kết luận**: Nghiệm của bài toán Cauchy là duy nhất.
-
+> [!hint]- Hướng dẫn
+> 1. Giả sử tồn tại hai nghiệm $y_1(x)$ và $y_2(x)$ cùng thỏa mãn bài toán Cauchy:
+>    $$ y_1(x) = y_0 + \int_{x_0}^x f(t, y_1(t)) dt $$
+>    $$ y_2(x) = y_0 + \int_{x_0}^x f(t, y_2(t)) dt $$
+> 2. Trừ hai đẳng thức và lấy trị tuyệt đối:
+>    $$ |y_1(x) - y_2(x)| = \left| \int_{x_0}^x [f(t, y_1(t)) - f(t, y_2(t))] dt \right| \le \int_{x_0}^x |f(t, y_1(t)) - f(t, y_2(t))| dt $$
+> 3. Sử dụng tính chất Lipschitz:
+>    $$ |y_1(x) - y_2(x)| \le L \int_{x_0}^x |y_1(t) - y_2(t)| dt $$
+> 4. Đặt $u(x) = |y_1(x) - y_2(x)| \ge 0$. Ta có:
+>    $$ u(x) \le 0 + \int_{x_0}^x L u(t) dt $$
+> 5. Áp dụng Bổ đề Gronwall dạng tích phân với hằng số $C = 0$:
+>    $$ u(x) \le 0 \cdot e^{L(x - x_0)} = 0 \quad (\forall x \in [x_0, x_0 + T]) $$
+> 6. Vì $u(x) \ge 0$ nên $u(x) \equiv 0$, suy ra $y_1(x) \equiv y_2(x)$.
+> 7. **Kết luận**: Nghiệm của bài toán Cauchy là duy nhất.
+>
 ---
 
 ### Bài 7: Nổ Nghiệm Siêu Tuyến Tính (Tuyển tập OLP)
 **Đề bài**: Cho hàm số $y(t) > 0$ thỏa mãn $y'(t) \ge y(t)^3$ với $y(0) = 2$. Chứng minh nghiệm nổ tại thời điểm $T^* \le 1/8$.
 
-**Phân tích & Hướng dẫn**:
-1. Chia hai vế cho $y^3$:
-   $$ \frac{y'}{y^3} \ge 1 \implies \int_0^t \frac{y'(s)}{y(s)^3} ds \ge t $$
-2. Tính nguyên hàm:
-   $$ \left[ -\frac{1}{2 y(s)^2} \right]_0^t \ge t \implies -\frac{1}{2 y(t)^2} + \frac{1}{2 y(0)^2} \ge t $$
-3. Thay $y(0) = 2 \implies y(0)^2 = 4$:
-   $$ \frac{1}{8} - \frac{1}{2 y(t)^2} \ge t \implies \frac{1}{2 y(t)^2} \le \frac{1}{8} - t $$
-4. Vế trái luôn dương $\frac{1}{2 y(t)^2} > 0$, do đó nghiệm chỉ có thể tồn tại khi $\frac{1}{8} - t > 0 \iff t < \frac{1}{8}$.
-5. Khi $t \to (1/8)^-$, ta có $y(t) \to +\infty$.
-6. **Kết luận**: Nghiệm nổ vô cùng tại thời điểm hữu hạn $T^* \le 1/8$.
-
+> [!hint]- Hướng dẫn
+> 1. Chia hai vế cho $y^3$:
+>    $$ \frac{y'}{y^3} \ge 1 \implies \int_0^t \frac{y'(s)}{y(s)^3} ds \ge t $$
+> 2. Tính nguyên hàm:
+>    $$ \left[ -\frac{1}{2 y(s)^2} \right]_0^t \ge t \implies -\frac{1}{2 y(t)^2} + \frac{1}{2 y(0)^2} \ge t $$
+> 3. Thay $y(0) = 2 \implies y(0)^2 = 4$:
+>    $$ \frac{1}{8} - \frac{1}{2 y(t)^2} \ge t \implies \frac{1}{2 y(t)^2} \le \frac{1}{8} - t $$
+> 4. Vế trái luôn dương $\frac{1}{2 y(t)^2} > 0$, do đó nghiệm chỉ có thể tồn tại khi $\frac{1}{8} - t > 0 \iff t < \frac{1}{8}$.
+> 5. Khi $t \to (1/8)^-$, ta có $y(t) \to +\infty$.
+> 6. **Kết luận**: Nghiệm nổ vô cùng tại thời điểm hữu hạn $T^* \le 1/8$.
+>
 ---
 
 ### Bài 8: Bất Đẳng Thức Tích Phân Phi Tuyến (Tuyển tập OLP)
 **Đề bài**: Cho hàm liên tục $u(t) \ge 0$ thỏa mãn $u(t) \le 1 + \int_0^t u(s)^2 ds$ với $t \ge 0$. Tìm chặn trên cho $u(t)$.
 
-**Phân tích & Hướng dẫn**:
-1. Đặt $v(t) = 1 + \int_0^t u(s)^2 ds$. Khi đó $v(0) = 1$ và $u(t) \le v(t)$.
-2. Lấy đạo hàm:
-   $$ v'(t) = u(t)^2 \le v(t)^2 $$
-3. Áp dụng lời giải Bài 4 cho $v'(t) \le v(t)^2$ với $v(0) = 1$:
-   $$ v(t) \le \frac{1}{1 - t} \quad (\forall t \in [0, 1)) $$
-4. Suy ra:
-   $$ u(t) \le v(t) \le \frac{1}{1 - t} \quad (\forall t \in [0, 1)) $$
-5. **Kết luận**: $u(t) \le \frac{1}{1 - t}$ với mọi $t \in [0, 1)$.
-
+> [!hint]- Hướng dẫn
+> 1. Đặt $v(t) = 1 + \int_0^t u(s)^2 ds$. Khi đó $v(0) = 1$ và $u(t) \le v(t)$.
+> 2. Lấy đạo hàm:
+>    $$ v'(t) = u(t)^2 \le v(t)^2 $$
+> 3. Áp dụng lời giải Bài 4 cho $v'(t) \le v(t)^2$ với $v(0) = 1$:
+>    $$ v(t) \le \frac{1}{1 - t} \quad (\forall t \in [0, 1)) $$
+> 4. Suy ra:
+>    $$ u(t) \le v(t) \le \frac{1}{1 - t} \quad (\forall t \in [0, 1)) $$
+> 5. **Kết luận**: $u(t) \le \frac{1}{1 - t}$ với mọi $t \in [0, 1)$.
+>
 ---
 
 ### Bài 9: So Sánh Nghiệm Airy Với Hàm Điều Hòa (Tuyển tập OLP)
 **Đề bài**: Xét phương trình Airy $y'' + x y = 0$ trên $[a, +\infty)$ với $a > 0$. Chứng minh khoảng cách giữa hai điểm không liên tiếp bất kỳ của $y(x)$ trên $[a, +\infty)$ bị chặn trên bởi $\frac{\pi}{\sqrt{a}}$.
 
-**Phân tích & Hướng dẫn**:
-1. Với $x \in [a, +\infty)$, ta có $Q(x) = x \ge a$.
-2. Chọn phương trình dao động điều hòa so sánh:
-   $$ z'' + a z = 0 $$
-   Hệ nghiệm có dạng $z(x) = \sin(\sqrt{a}(x - c))$.
-3. Khoảng cách giữa hai điểm không liên tiếp của $z(x)$ là:
-   $$ \Delta x = \frac{\pi}{\sqrt{a}} $$
-4. Vì $Q(x) = x \ge a = q(x)$ trên $[a, +\infty)$, theo Định lý So Sánh Sturm, nghiệm của phương trình Airy dao động nhanh hơn $z(x)$.
-5. Do đó khoảng cách giữa hai điểm không liên tiếp của $y(x)$ thỏa mãn:
-   $$ d \le \frac{\pi}{\sqrt{a}} $$
-6. Khi $x \to +\infty$, tần số tăng dần và khoảng cách giữa các điểm không liên tiếp tiến về 0.
-
+> [!hint]- Hướng dẫn
+> 1. Với $x \in [a, +\infty)$, ta có $Q(x) = x \ge a$.
+> 2. Chọn phương trình dao động điều hòa so sánh:
+>    $$ z'' + a z = 0 $$
+>    Hệ nghiệm có dạng $z(x) = \sin(\sqrt{a}(x - c))$.
+> 3. Khoảng cách giữa hai điểm không liên tiếp của $z(x)$ là:
+>    $$ \Delta x = \frac{\pi}{\sqrt{a}} $$
+> 4. Vì $Q(x) = x \ge a = q(x)$ trên $[a, +\infty)$, theo Định lý So Sánh Sturm, nghiệm của phương trình Airy dao động nhanh hơn $z(x)$.
+> 5. Do đó khoảng cách giữa hai điểm không liên tiếp của $y(x)$ thỏa mãn:
+>    $$ d \le \frac{\pi}{\sqrt{a}} $$
+> 6. Khi $x \to +\infty$, tần số tăng dần và khoảng cách giữa các điểm không liên tiếp tiến về 0.
+>
 ---
 
 ### Bài 10: Ổn Định Tiệm Cận Mũ Bằng Lyapunov (Chuyên sâu)
 **Đề bài**: Cho hệ vi phân $x'(t) = -x(t) + y(t), y'(t) = -x(t) - 2y(t)$. Chứng minh rằng mọi nghiệm đều tiến về $(0, 0)$ theo cấp số nhân khi $t \to +\infty$.
 
-**Phân tích & Hướng dẫn**:
-1. Chọn hàm Lyapunov toàn phương:
-   $$ V(x, y) = x^2 + y^2 = \|\mathbf{x}\|^2 \ge 0 $$
-2. Tính đạo hàm của $V$ dọc theo nghiệm của hệ:
-   $$ V'(t) = 2x x' + 2y y' = 2x(-x + y) + 2y(-x - 2y) $$
-   $$ = -2x^2 + 2xy - 2xy - 4y^2 = -2x^2 - 4y^2 $$
-3. Đánh giá đạo hàm:
-   $$ V'(t) = -2(x^2 + 2y^2) \le -2(x^2 + y^2) = -2 V(t) $$
-4. Áp dụng Bổ đề Gronwall vi phân cho $V'(t) \le -2 V(t)$:
-   $$ V(t) \le V(0) e^{-2t} \quad (\forall t \ge 0) $$
-5. Suy ra chuẩn của nghiệm:
-   $$ \|\mathbf{x}(t)\| = \sqrt{V(t)} \le \sqrt{V(0)} e^{-t} = \|\mathbf{x}(0)\| e^{-t} $$
-6. **Kết luận**: Mọi nghiệm của hệ đều ổn định tiệm cận mũ với tốc độ phân rã ít nhất là $e^{-t}$.
-
+> [!hint]- Hướng dẫn
+> 1. Chọn hàm Lyapunov toàn phương:
+>    $$ V(x, y) = x^2 + y^2 = \|\mathbf{x}\|^2 \ge 0 $$
+> 2. Tính đạo hàm của $V$ dọc theo nghiệm của hệ:
+>    $$ V'(t) = 2x x' + 2y y' = 2x(-x + y) + 2y(-x - 2y) $$
+>    $$ = -2x^2 + 2xy - 2xy - 4y^2 = -2x^2 - 4y^2 $$
+> 3. Đánh giá đạo hàm:
+>    $$ V'(t) = -2(x^2 + 2y^2) \le -2(x^2 + y^2) = -2 V(t) $$
+> 4. Áp dụng Bổ đề Gronwall vi phân cho $V'(t) \le -2 V(t)$:
+>    $$ V(t) \le V(0) e^{-2t} \quad (\forall t \ge 0) $$
+> 5. Suy ra chuẩn của nghiệm:
+>    $$ \|\mathbf{x}(t)\| = \sqrt{V(t)} \le \sqrt{V(0)} e^{-t} = \|\mathbf{x}(0)\| e^{-t} $$
+> 6. **Kết luận**: Mọi nghiệm của hệ đều ổn định tiệm cận mũ với tốc độ phân rã ít nhất là $e^{-t}$.
+>
 ---
 
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI

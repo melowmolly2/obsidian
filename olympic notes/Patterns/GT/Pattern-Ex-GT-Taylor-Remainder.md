@@ -45,41 +45,41 @@ related:
 **Đề bài**: Cho hàm số $f$ khả vi tại $0$ với $f(0) = 0$ và $f'(0) = 1$. Tính:
 $$ L = \lim_{x \to 0} \frac{f(x)}{\sum_{k=2}^{2025} f(x/k)} $$
 
-**Phân tích & Hướng dẫn**:
-1. Áp dụng khai triển Taylor Peano bậc 1 tại $0$:
-   $$ f(x) = f(0) + f'(0)x + o(x) = x + o(x) \quad (\text{khi } x \to 0) $$
-2. Với mỗi $k \in \{2, 3, \dots, 2025\}$, khi $x \to 0$ thì $x/k \to 0$, do đó:
-   $$ f\left(\frac{x}{k}\right) = \frac{x}{k} + o\left(\frac{x}{k}\right) = \frac{x}{k} + o(x) $$
-3. Mẫu số là tổng của 2024 số hạng:
-   $$ \sum_{k=2}^{2025} f\left(\frac{x}{k}\right) = \sum_{k=2}^{2025} \left( \frac{x}{k} + o(x) \right) = x \sum_{k=2}^{2025} \frac{1}{k} + 2024 \cdot o(x) = x (H_{2025} - 1) + o(x) $$
-   trong đó $H_n = \sum_{k=1}^n \frac{1}{k}$ là số điều hòa thứ $n$.
-4. Lập tỉ số và lấy giới hạn:
-   $$ L = \lim_{x \to 0} \frac{x + o(x)}{x(H_{2025} - 1) + o(x)} = \lim_{x \to 0} \frac{1 + o(1)}{(H_{2025} - 1) + o(1)} = \frac{1}{H_{2025} - 1} $$
-5. **Kết luận**: $L = \frac{1}{H_{2025} - 1}$.
-
+> [!hint]- Hướng dẫn
+> 1. Áp dụng khai triển Taylor Peano bậc 1 tại $0$:
+>    $$ f(x) = f(0) + f'(0)x + o(x) = x + o(x) \quad (\text{khi } x \to 0) $$
+> 2. Với mỗi $k \in \{2, 3, \dots, 2025\}$, khi $x \to 0$ thì $x/k \to 0$, do đó:
+>    $$ f\left(\frac{x}{k}\right) = \frac{x}{k} + o\left(\frac{x}{k}\right) = \frac{x}{k} + o(x) $$
+> 3. Mẫu số là tổng của 2024 số hạng:
+>    $$ \sum_{k=2}^{2025} f\left(\frac{x}{k}\right) = \sum_{k=2}^{2025} \left( \frac{x}{k} + o(x) \right) = x \sum_{k=2}^{2025} \frac{1}{k} + 2024 \cdot o(x) = x (H_{2025} - 1) + o(x) $$
+>    trong đó $H_n = \sum_{k=1}^n \frac{1}{k}$ là số điều hòa thứ $n$.
+> 4. Lập tỉ số và lấy giới hạn:
+>    $$ L = \lim_{x \to 0} \frac{x + o(x)}{x(H_{2025} - 1) + o(x)} = \lim_{x \to 0} \frac{1 + o(1)}{(H_{2025} - 1) + o(1)} = \frac{1}{H_{2025} - 1} $$
+> 5. **Kết luận**: $L = \frac{1}{H_{2025} - 1}$.
+>
 ---
 
 ### Bài 2: Đạo Hàm Cấp Cao Leibniz Cho $\arctan x$ (GT 2026 Tuần 3)
 **Đề bài**: Cho $f(x) = \arctan x$. Chứng minh rằng với mọi $n \ge 2$:
 $$ (1 + x^2) f^{(n)}(x) + 2(n - 1) x f^{(n-1)}(x) + (n - 1)(n - 2) f^{(n-2)}(x) = 0 $$
 
-**Phân tích & Hướng dẫn**:
-1. Tính đạo hàm cấp 1:
-   $$ f'(x) = \frac{1}{1 + x^2} \iff (1 + x^2) f'(x) = 1 $$
-2. Đặt $u(x) = f'(x)$ và $v(x) = 1 + x^2$. Lấy đạo hàm cấp $n - 1$ hai vế theo công thức Leibniz:
-   $$ ((1 + x^2) f'(x))^{(n-1)} = (1)^{(n-1)} = 0 \quad (\text{do } n \ge 2) $$
-3. Khai triển công thức Leibniz với $v = 1 + x^2, v' = 2x, v'' = 2, v^{(k)} = 0$ ($k \ge 3$):
-   $$ \binom{n-1}{0} (1 + x^2) u^{(n-1)} + \binom{n-1}{1} (2x) u^{(n-2)} + \binom{n-1}{2} (2) u^{(n-3)} = 0 $$
-4. Thay $u^{(k)} = f^{(k+1)}$:
-   - $u^{(n-1)} = f^{(n)}$
-   - $u^{(n-2)} = f^{(n-1)}$
-   - $u^{(n-3)} = f^{(n-2)}$
-   - Các hệ số nhị thức: $\binom{n-1}{1} = n - 1$, $\binom{n-1}{2} = \frac{(n-1)(n-2)}{2}$.
-5. Thu gọn hệ số:
-   $$ (1 + x^2) f^{(n)}(x) + (n - 1)(2x) f^{(n-1)}(x) + \frac{(n-1)(n-2)}{2} (2) f^{(n-2)}(x) = 0 $$
-   $$ \iff (1 + x^2) f^{(n)}(x) + 2(n - 1) x f^{(n-1)}(x) + (n - 1)(n - 2) f^{(n-2)}(x) = 0 $$
-6. **Kết luận**: Đẳng thức được chứng minh hoàn tất.
-
+> [!hint]- Hướng dẫn
+> 1. Tính đạo hàm cấp 1:
+>    $$ f'(x) = \frac{1}{1 + x^2} \iff (1 + x^2) f'(x) = 1 $$
+> 2. Đặt $u(x) = f'(x)$ và $v(x) = 1 + x^2$. Lấy đạo hàm cấp $n - 1$ hai vế theo công thức Leibniz:
+>    $$ ((1 + x^2) f'(x))^{(n-1)} = (1)^{(n-1)} = 0 \quad (\text{do } n \ge 2) $$
+> 3. Khai triển công thức Leibniz với $v = 1 + x^2, v' = 2x, v'' = 2, v^{(k)} = 0$ ($k \ge 3$):
+>    $$ \binom{n-1}{0} (1 + x^2) u^{(n-1)} + \binom{n-1}{1} (2x) u^{(n-2)} + \binom{n-1}{2} (2) u^{(n-3)} = 0 $$
+> 4. Thay $u^{(k)} = f^{(k+1)}$:
+>    - $u^{(n-1)} = f^{(n)}$
+>    - $u^{(n-2)} = f^{(n-1)}$
+>    - $u^{(n-3)} = f^{(n-2)}$
+>    - Các hệ số nhị thức: $\binom{n-1}{1} = n - 1$, $\binom{n-1}{2} = \frac{(n-1)(n-2)}{2}$.
+> 5. Thu gọn hệ số:
+>    $$ (1 + x^2) f^{(n)}(x) + (n - 1)(2x) f^{(n-1)}(x) + \frac{(n-1)(n-2)}{2} (2) f^{(n-2)}(x) = 0 $$
+>    $$ \iff (1 + x^2) f^{(n)}(x) + 2(n - 1) x f^{(n-1)}(x) + (n - 1)(n - 2) f^{(n-2)}(x) = 0 $$
+> 6. **Kết luận**: Đẳng thức được chứng minh hoàn tất.
+>
 ---
 
 ### Bài 3: Định Lý Rolle Mở Rộng Bậc Cao (GT 2026 Tuần 3)
@@ -87,148 +87,148 @@ $$ (1 + x^2) f^{(n)}(x) + 2(n - 1) x f^{(n-1)}(x) + (n - 1)(n - 2) f^{(n-2)}(x) 
 $$ \sum_{k=0}^n \frac{f^{(k)}(b)}{k!} (b - a)^k = \sum_{k=0}^n \frac{f^{(k)}(a)}{k!} (b - a)^k $$
 Chứng minh rằng tồn tại $c \in (a, b)$ sao cho $f^{(n+1)}(c) = 0$.
 
-**Phân tích & Hướng dẫn**:
-1. Xét hàm phụ $\phi(t)$ trên đoạn $[a, b]$:
-   $$ \phi(t) = \sum_{k=0}^n \frac{f^{(k)}(t)}{k!} (b - t)^k + M (b - t)^{n+1} $$
-   trong đó hằng số $M$ được chọn sao cho $\phi(a) = \phi(b)$.
-2. Nhận thấy tại $t = b$: Tất cả các số hạng có thừa số $(b - t)^k$ ($k \ge 1$) đều triệt tiêu, chỉ còn lại $f(b)$:
-   $$ \phi(b) = f(b) $$
-3. Tính đạo hàm $\phi'(t)$ theo biến $t$:
-   - Đạo hàm của từng số hạng trong tổng:
-     $$ \left[ \frac{f^{(k)}(t)}{k!} (b - t)^k \right]' = \frac{f^{(k+1)}(t)}{k!} (b - t)^k - \frac{f^{(k)}(t)}{(k-1)!} (b - t)^{k-1} $$
-   - Đây là một tổng lồng nhau (telescoping sum), các số hạng triệt tiêu nhau từng đôi một, chỉ còn lại số hạng cuối cùng:
-     $$ \phi'(t) = \frac{f^{(n+1)}(t)}{n!} (b - t)^n - (n + 1) M (b - t)^n = (b - t)^n \left[ \frac{f^{(n+1)}(t)}{n!} - (n + 1) M \right] $$
-4. Áp dụng Định lý Rolle cho hàm $\phi(t)$ trên $[a, b]$:
-   Vì $\phi(a) = \phi(b)$ và $\phi$ liên tục trên $[a, b]$, khả vi trên $(a, b)$, tồn tại $c \in (a, b)$ sao cho $\phi'(c) = 0$.
-5. Vì $c < b$, ta có $(b - c)^n \neq 0$, suy ra:
-   $$ \frac{f^{(n+1)}(c)}{n!} - (n + 1) M = 0 \iff f^{(n+1)}(c) = (n + 1)! M $$
-6. Giả thiết của bài toán chính là điều kiện để $M = 0$. Do đó $f^{(n+1)}(c) = 0$.
-7. **Kết luận**: Tồn tại $c \in (a, b)$ sao cho $f^{(n+1)}(c) = 0$.
-
+> [!hint]- Hướng dẫn
+> 1. Xét hàm phụ $\phi(t)$ trên đoạn $[a, b]$:
+>    $$ \phi(t) = \sum_{k=0}^n \frac{f^{(k)}(t)}{k!} (b - t)^k + M (b - t)^{n+1} $$
+>    trong đó hằng số $M$ được chọn sao cho $\phi(a) = \phi(b)$.
+> 2. Nhận thấy tại $t = b$: Tất cả các số hạng có thừa số $(b - t)^k$ ($k \ge 1$) đều triệt tiêu, chỉ còn lại $f(b)$:
+>    $$ \phi(b) = f(b) $$
+> 3. Tính đạo hàm $\phi'(t)$ theo biến $t$:
+>    - Đạo hàm của từng số hạng trong tổng:
+>      $$ \left[ \frac{f^{(k)}(t)}{k!} (b - t)^k \right]' = \frac{f^{(k+1)}(t)}{k!} (b - t)^k - \frac{f^{(k)}(t)}{(k-1)!} (b - t)^{k-1} $$
+>    - Đây là một tổng lồng nhau (telescoping sum), các số hạng triệt tiêu nhau từng đôi một, chỉ còn lại số hạng cuối cùng:
+>      $$ \phi'(t) = \frac{f^{(n+1)}(t)}{n!} (b - t)^n - (n + 1) M (b - t)^n = (b - t)^n \left[ \frac{f^{(n+1)}(t)}{n!} - (n + 1) M \right] $$
+> 4. Áp dụng Định lý Rolle cho hàm $\phi(t)$ trên $[a, b]$:
+>    Vì $\phi(a) = \phi(b)$ và $\phi$ liên tục trên $[a, b]$, khả vi trên $(a, b)$, tồn tại $c \in (a, b)$ sao cho $\phi'(c) = 0$.
+> 5. Vì $c < b$, ta có $(b - c)^n \neq 0$, suy ra:
+>    $$ \frac{f^{(n+1)}(c)}{n!} - (n + 1) M = 0 \iff f^{(n+1)}(c) = (n + 1)! M $$
+> 6. Giả thiết của bài toán chính là điều kiện để $M = 0$. Do đó $f^{(n+1)}(c) = 0$.
+> 7. **Kết luận**: Tồn tại $c \in (a, b)$ sao cho $f^{(n+1)}(c) = 0$.
+>
 ---
 
 ### Bài 4: Ước Lượng Tích Phân Bằng Khai Triển Taylor (GT 2026 Tuần 4)
 **Đề bài**: Cho $f \in C^2([0, 1])$. Chứng minh rằng tồn tại $\xi \in (0, 1)$ sao cho:
 $$ \int_0^1 f(x) dx = f(0) + \frac{1}{2} f'(0) + \frac{1}{6} f''(\xi) $$
 
-**Phân tích & Hướng dẫn**:
-1. Áp dụng công thức Taylor bậc 1 với phần dư tích phân tại $0$:
-   $$ f(x) = f(0) + f'(0) x + \int_0^x f''(t)(x - t) dt $$
-2. Lấy tích phân hai vế từ $0$ đến $1$:
-   $$ \int_0^1 f(x) dx = f(0) \int_0^1 dx + f'(0) \int_0^1 x dx + \int_0^1 \left( \int_0^x f''(t)(x - t) dt \right) dx $$
-   $$ = f(0) + \frac{1}{2} f'(0) + \int_0^1 \left( \int_0^x f''(t)(x - t) dt \right) dx $$
-3. Đổi thứ tự tích phân trong số hạng phần dư:
-   $$ \int_0^1 \left( \int_t^1 f''(t)(x - t) dx \right) dt = \int_0^1 f''(t) \left[ \frac{(1 - t)^2}{2} \right] dt $$
-4. Áp dụng Định lý giá trị trung bình tích phân vì $\frac{(1 - t)^2}{2} \ge 0$ trên $[0, 1]$:
-   $$ \int_0^1 f''(t) \frac{(1 - t)^2}{2} dt = f''(\xi) \int_0^1 \frac{(1 - t)^2}{2} dt $$
-5. Tính tích phân trọng số:
-   $$ \int_0^1 \frac{(1 - t)^2}{2} dt = \left[ -\frac{(1 - t)^3}{6} \right]_0^1 = 0 - \left( -\frac{1}{6} \right) = \frac{1}{6} $$
-6. **Kết luận**: $\int_0^1 f(x) dx = f(0) + \frac{1}{2}f'(0) + \frac{1}{6}f''(\xi)$.
-
+> [!hint]- Hướng dẫn
+> 1. Áp dụng công thức Taylor bậc 1 với phần dư tích phân tại $0$:
+>    $$ f(x) = f(0) + f'(0) x + \int_0^x f''(t)(x - t) dt $$
+> 2. Lấy tích phân hai vế từ $0$ đến $1$:
+>    $$ \int_0^1 f(x) dx = f(0) \int_0^1 dx + f'(0) \int_0^1 x dx + \int_0^1 \left( \int_0^x f''(t)(x - t) dt \right) dx $$
+>    $$ = f(0) + \frac{1}{2} f'(0) + \int_0^1 \left( \int_0^x f''(t)(x - t) dt \right) dx $$
+> 3. Đổi thứ tự tích phân trong số hạng phần dư:
+>    $$ \int_0^1 \left( \int_t^1 f''(t)(x - t) dx \right) dt = \int_0^1 f''(t) \left[ \frac{(1 - t)^2}{2} \right] dt $$
+> 4. Áp dụng Định lý giá trị trung bình tích phân vì $\frac{(1 - t)^2}{2} \ge 0$ trên $[0, 1]$:
+>    $$ \int_0^1 f''(t) \frac{(1 - t)^2}{2} dt = f''(\xi) \int_0^1 \frac{(1 - t)^2}{2} dt $$
+> 5. Tính tích phân trọng số:
+>    $$ \int_0^1 \frac{(1 - t)^2}{2} dt = \left[ -\frac{(1 - t)^3}{6} \right]_0^1 = 0 - \left( -\frac{1}{6} \right) = \frac{1}{6} $$
+> 6. **Kết luận**: $\int_0^1 f(x) dx = f(0) + \frac{1}{2}f'(0) + \frac{1}{6}f''(\xi)$.
+>
 ---
 
 ### Bài 5: Tối Ưu Góc Nhìn Màn Hình Chiếu (GT 2026 Tuần 3)
 **Đề bài**: Một màn hình có chiều cao $1.4\text{m}$ được treo trên tường sao cho mép dưới của nó cao hơn tầm mắt người xem $1.8\text{m}$. Người xem phải đứng cách tường một khoảng cách $x$ bằng bao nhiêu để góc nhìn màn hình là lớn nhất?
 
-**Phân tích & Hướng dẫn**:
-1. Đặt chiều cao mép dưới là $a = 1.8\text{m}$, mép trên là $b = 1.8 + 1.4 = 3.2\text{m}$.
-2. Góc nhìn màn hình $\theta(x)$ từ khoảng cách $x > 0$ là:
-   $$ \theta(x) = \arctan\left(\frac{b}{x}\right) - \arctan\left(\frac{a}{x}\right) $$
-3. Tính đạo hàm theo $x$:
-   $$ \theta'(x) = \frac{-b/x^2}{1 + (b/x)^2} - \frac{-a/x^2}{1 + (a/x)^2} = -\frac{b}{x^2 + b^2} + \frac{a}{x^2 + a^2} $$
-   $$ \theta'(x) = \frac{a(x^2 + b^2) - b(x^2 + a^2)}{(x^2 + a^2)(x^2 + b^2)} = \frac{(a - b)x^2 + ab(b - a)}{(x^2 + a^2)(x^2 + b^2)} = \frac{(b - a)(ab - x^2)}{(x^2 + a^2)(x^2 + b^2)} $$
-4. Giải phương trình đạo hàm bằng 0:
-   $$ \theta'(x) = 0 \iff ab - x^2 = 0 \iff x = \sqrt{ab} $$
-5. Thay số cụ thể:
-   $$ x = \sqrt{1.8 \cdot 3.2} = \sqrt{\frac{9}{5} \cdot \frac{16}{5}} = \frac{3 \cdot 4}{5} = \frac{12}{5} = 2.4\text{m} $$
-6. Vì $\theta'(x) > 0$ khi $x < 2.4$ và $\theta'(x) < 0$ khi $x > 2.4$, hàm số đạt cực đại toàn cục tại $x = 2.4\text{m}$.
-7. **Kết luận**: Người xem cần đứng cách tường $2.4\text{m}$.
-
+> [!hint]- Hướng dẫn
+> 1. Đặt chiều cao mép dưới là $a = 1.8\text{m}$, mép trên là $b = 1.8 + 1.4 = 3.2\text{m}$.
+> 2. Góc nhìn màn hình $\theta(x)$ từ khoảng cách $x > 0$ là:
+>    $$ \theta(x) = \arctan\left(\frac{b}{x}\right) - \arctan\left(\frac{a}{x}\right) $$
+> 3. Tính đạo hàm theo $x$:
+>    $$ \theta'(x) = \frac{-b/x^2}{1 + (b/x)^2} - \frac{-a/x^2}{1 + (a/x)^2} = -\frac{b}{x^2 + b^2} + \frac{a}{x^2 + a^2} $$
+>    $$ \theta'(x) = \frac{a(x^2 + b^2) - b(x^2 + a^2)}{(x^2 + a^2)(x^2 + b^2)} = \frac{(a - b)x^2 + ab(b - a)}{(x^2 + a^2)(x^2 + b^2)} = \frac{(b - a)(ab - x^2)}{(x^2 + a^2)(x^2 + b^2)} $$
+> 4. Giải phương trình đạo hàm bằng 0:
+>    $$ \theta'(x) = 0 \iff ab - x^2 = 0 \iff x = \sqrt{ab} $$
+> 5. Thay số cụ thể:
+>    $$ x = \sqrt{1.8 \cdot 3.2} = \sqrt{\frac{9}{5} \cdot \frac{16}{5}} = \frac{3 \cdot 4}{5} = \frac{12}{5} = 2.4\text{m} $$
+> 6. Vì $\theta'(x) > 0$ khi $x < 2.4$ và $\theta'(x) < 0$ khi $x > 2.4$, hàm số đạt cực đại toàn cục tại $x = 2.4\text{m}$.
+> 7. **Kết luận**: Người xem cần đứng cách tường $2.4\text{m}$.
+>
 ---
 
 ### Bài 6: Đánh Giá Chặn Dưới Đạo Hàm Cấp Hai (Kỷ yếu 2023 GT Bảng A C3)
 **Đề bài**: Cho $f \in C^2([0, 1])$ có $f(0) = f(1) = 0$ và $\min_{[0, 1]} f(x) = -1$. Chứng minh tồn tại $\xi \in (0, 1)$ sao cho $f''(\xi) \ge 8$.
 
-**Phân tích & Hướng dẫn**:
-1. Đã được giải mẫu chi tiết ở Mục 4 (Ví dụ 3) của file lý thuyết [[Pattern-GT-Taylor-Remainder]].
-2. Trọng tâm: Chọn điểm cực tiểu $x_0 \in (0, 1)$, khai triển Taylor Lagrange bậc 1 tại $x_0$ đến hai đầu mút $0$ và $1$, suy ra $f''(\xi_1) = \frac{2}{x_0^2}$ và $f''(\xi_2) = \frac{2}{(1 - x_0)^2}$.
-3. Dùng $\min(x_0, 1 - x_0) \le 1/2 \implies \max(f''(\xi_1), f''(\xi_2)) \ge \frac{2}{(1/2)^2} = 8$.
-4. **Kết luận**: Luôn tồn tại $\xi$ thỏa mãn $f''(\xi) \ge 8$.
-
+> [!hint]- Hướng dẫn
+> 1. Đã được giải mẫu chi tiết ở Mục 4 (Ví dụ 3) của file lý thuyết [[Pattern-GT-Taylor-Remainder]].
+> 2. Trọng tâm: Chọn điểm cực tiểu $x_0 \in (0, 1)$, khai triển Taylor Lagrange bậc 1 tại $x_0$ đến hai đầu mút $0$ và $1$, suy ra $f''(\xi_1) = \frac{2}{x_0^2}$ và $f''(\xi_2) = \frac{2}{(1 - x_0)^2}$.
+> 3. Dùng $\min(x_0, 1 - x_0) \le 1/2 \implies \max(f''(\xi_1), f''(\xi_2)) \ge \frac{2}{(1/2)^2} = 8$.
+> 4. **Kết luận**: Luôn tồn tại $\xi$ thỏa mãn $f''(\xi) \ge 8$.
+>
 ---
 
 ### Bài 7: Khai Triển Maclaurin Giới Hạn Hiệu Sin (Kỷ yếu 2022 GT Bảng B C2)
 **Đề bài**: Tính giới hạn $L = \lim_{x \to 0} \frac{x - \sin x}{x^3}$.
 
-**Phân tích & Hướng dẫn**:
-1. Khai triển Maclaurin của $\sin x$ với phần dư Peano bậc 4:
-   $$ \sin x = x - \frac{x^3}{3!} + o(x^4) = x - \frac{x^3}{6} + o(x^4) $$
-2. Thay vào biểu thức giới hạn:
-   $$ x - \sin x = x - \left(x - \frac{x^3}{6} + o(x^4)\right) = \frac{x^3}{6} + o(x^4) $$
-3. Chia cho $x^3$:
-   $$ L = \lim_{x \to 0} \frac{\frac{x^3}{6} + o(x^4)}{x^3} = \lim_{x \to 0} \left( \frac{1}{6} + o(x) \right) = \frac{1}{6} $$
-4. **Kết luận**: $L = \frac{1}{6}$.
-
+> [!hint]- Hướng dẫn
+> 1. Khai triển Maclaurin của $\sin x$ với phần dư Peano bậc 4:
+>    $$ \sin x = x - \frac{x^3}{3!} + o(x^4) = x - \frac{x^3}{6} + o(x^4) $$
+> 2. Thay vào biểu thức giới hạn:
+>    $$ x - \sin x = x - \left(x - \frac{x^3}{6} + o(x^4)\right) = \frac{x^3}{6} + o(x^4) $$
+> 3. Chia cho $x^3$:
+>    $$ L = \lim_{x \to 0} \frac{\frac{x^3}{6} + o(x^4)}{x^3} = \lim_{x \to 0} \left( \frac{1}{6} + o(x) \right) = \frac{1}{6} $$
+> 4. **Kết luận**: $L = \frac{1}{6}$.
+>
 ---
 
 ### Bài 8: Bất Đẳng Thức Tiếp Tuyến Cho Hàm Lồi (`ly thuyet phan dao ham.pdf`)
 **Đề bài**: Cho hàm số $f \in C^2(\mathbb{R})$ thỏa mãn $f''(x) \ge 0$ với mọi $x \in \mathbb{R}$. Chứng minh rằng với mọi $x \in \mathbb{R}$:
 $$ f(x) \ge f(0) + f'(0) x $$
 
-**Phân tích & Hướng dẫn**:
-1. Lấy $x \in \mathbb{R}$ bất kỳ. Khai triển Taylor tại điểm $x_0 = 0$ với phần dư Lagrange bậc 1:
-   $$ f(x) = f(0) + f'(0) x + \frac{f''(\xi)}{2} x^2 $$
-   trong đó $\xi$ là điểm nằm giữa $0$ và $x$.
-2. Theo giả thiết $f''(t) \ge 0$ với mọi $t$, ta có $f''(\xi) \ge 0$.
-3. Vì $x^2 \ge 0$ với mọi $x \in \mathbb{R}$, số hạng phần dư thỏa mãn:
-   $$ \frac{f''(\xi)}{2} x^2 \ge 0 $$
-4. Do đó:
-   $$ f(x) = f(0) + f'(0) x + \frac{f''(\xi)}{2} x^2 \ge f(0) + f'(0) x $$
-5. **Kết luận**: Bất đẳng thức được chứng minh hoàn tất.
-
+> [!hint]- Hướng dẫn
+> 1. Lấy $x \in \mathbb{R}$ bất kỳ. Khai triển Taylor tại điểm $x_0 = 0$ với phần dư Lagrange bậc 1:
+>    $$ f(x) = f(0) + f'(0) x + \frac{f''(\xi)}{2} x^2 $$
+>    trong đó $\xi$ là điểm nằm giữa $0$ và $x$.
+> 2. Theo giả thiết $f''(t) \ge 0$ với mọi $t$, ta có $f''(\xi) \ge 0$.
+> 3. Vì $x^2 \ge 0$ với mọi $x \in \mathbb{R}$, số hạng phần dư thỏa mãn:
+>    $$ \frac{f''(\xi)}{2} x^2 \ge 0 $$
+> 4. Do đó:
+>    $$ f(x) = f(0) + f'(0) x + \frac{f''(\xi)}{2} x^2 \ge f(0) + f'(0) x $$
+> 5. **Kết luận**: Bất đẳng thức được chứng minh hoàn tất.
+>
 ---
 
 ### Bài 9: Khai Triển Maclaurin Của Hàm Hợp $\ln(\cos x)$ (`bai giang ve ham so.pdf`)
 **Đề bài**: Tìm khai triển Maclaurin của hàm số $f(x) = \ln(\cos x)$ đến bậc $x^4$.
 
-**Phân tích & Hướng dẫn**:
-1. Khai triển Maclaurin của $\cos x$:
-   $$ \cos x = 1 - \frac{x^2}{2} + \frac{x^4}{24} + o(x^4) $$
-2. Viết dưới dạng $1 - u$ với $u = \frac{x^2}{2} - \frac{x^4}{24} + o(x^4) \to 0$ khi $x \to 0$.
-3. Khai triển của $\ln(1 - u) = -u - \frac{u^2}{2} + o(u^2)$:
-   - Tính $u^2$:
-     $$ u^2 = \left( \frac{x^2}{2} - \frac{x^4}{24} \right)^2 = \frac{x^4}{4} + o(x^4) $$
-4. Thay vào:
-   $$ \ln(\cos x) = -\left( \frac{x^2}{2} - \frac{x^4}{24} \right) - \frac{1}{2} \left( \frac{x^4}{4} \right) + o(x^4) $$
-   $$ = -\frac{x^2}{2} + \frac{x^4}{24} - \frac{x^4}{8} + o(x^4) = -\frac{x^2}{2} - \frac{2x^4}{24} + o(x^4) = -\frac{x^2}{2} - \frac{x^4}{12} + o(x^4) $$
-5. **Kết luận**: $\ln(\cos x) = -\frac{x^2}{2} - \frac{x^4}{12} + o(x^4)$.
-
+> [!hint]- Hướng dẫn
+> 1. Khai triển Maclaurin của $\cos x$:
+>    $$ \cos x = 1 - \frac{x^2}{2} + \frac{x^4}{24} + o(x^4) $$
+> 2. Viết dưới dạng $1 - u$ với $u = \frac{x^2}{2} - \frac{x^4}{24} + o(x^4) \to 0$ khi $x \to 0$.
+> 3. Khai triển của $\ln(1 - u) = -u - \frac{u^2}{2} + o(u^2)$:
+>    - Tính $u^2$:
+>      $$ u^2 = \left( \frac{x^2}{2} - \frac{x^4}{24} \right)^2 = \frac{x^4}{4} + o(x^4) $$
+> 4. Thay vào:
+>    $$ \ln(\cos x) = -\left( \frac{x^2}{2} - \frac{x^4}{24} \right) - \frac{1}{2} \left( \frac{x^4}{4} \right) + o(x^4) $$
+>    $$ = -\frac{x^2}{2} + \frac{x^4}{24} - \frac{x^4}{8} + o(x^4) = -\frac{x^2}{2} - \frac{2x^4}{24} + o(x^4) = -\frac{x^2}{2} - \frac{x^4}{12} + o(x^4) $$
+> 5. **Kết luận**: $\ln(\cos x) = -\frac{x^2}{2} - \frac{x^4}{12} + o(x^4)$.
+>
 ---
 
 ### Bài 10: Bất Đẳng Thức Landau-Kolmogorov (Đoàn Chí GT2)
 **Đề bài**: Cho hàm số $f \in C^2(\mathbb{R})$. Ký hiệu $M_k = \sup_{x \in \mathbb{R}} |f^{(k)}(x)| < +\infty$ ($k = 0, 1, 2$). Chứng minh bất đẳng thức Landau:
 $$ M_1^2 \le 4 M_0 M_2 $$
 
-**Phân tích & Hướng dẫn**:
-1. Với mỗi $x \in \mathbb{R}$ và số thực $h > 0$ tùy ý, áp dụng công thức Taylor bậc 1 với phần dư Lagrange tại $x$:
-   $$ f(x + h) = f(x) + f'(x) h + \frac{f''(\xi_1)}{2} h^2 $$
-   $$ f(x - h) = f(x) - f'(x) h + \frac{f''(\xi_2)}{2} h^2 $$
-2. Trừ hai đẳng thức vế theo vế:
-   $$ f(x + h) - f(x - h) = 2h f'(x) + \frac{f''(\xi_1) - f''(\xi_2)}{2} h^2 $$
-3. Rút $f'(x)$:
-   $$ 2h f'(x) = f(x + h) - f(x - h) - \frac{f''(\xi_1) - f''(\xi_2)}{2} h^2 $$
-4. Lấy giá trị tuyệt đối và ước lượng qua các cận trên $M_0, M_2$:
-   $$ 2h |f'(x)| \le |f(x + h)| + |f(x - h)| + \frac{|f''(\xi_1)| + |f''(\xi_2)|}{2} h^2 \le 2 M_0 + M_2 h^2 $$
-   $$ |f'(x)| \le \frac{M_0}{h} + \frac{M_2}{2} h $$
-5. Lấy supremum theo $x \in \mathbb{R}$:
-   $$ M_1 \le \frac{M_0}{h} + \frac{M_2}{2} h \quad (\forall h > 0) $$
-6. Tìm giá trị nhỏ nhất của vế phải theo $h > 0$ bằng bất đẳng thức AM-GM:
-   $$ \frac{M_0}{h} + \frac{M_2 h}{2} \ge 2 \sqrt{\frac{M_0}{h} \cdot \frac{M_2 h}{2}} = 2 \sqrt{\frac{M_0 M_2}{2}} = \sqrt{2 M_0 M_2} $$
-   (hoặc chọn $h = \sqrt{2 M_0 / M_2}$).
-7. Bình phương hai vế:
-   $$ M_1^2 \le 2 M_0 M_2 \le 4 M_0 M_2 $$
-8. **Kết luận**: $M_1^2 \le 2 M_0 M_2 \le 4 M_0 M_2$.
-
+> [!hint]- Hướng dẫn
+> 1. Với mỗi $x \in \mathbb{R}$ và số thực $h > 0$ tùy ý, áp dụng công thức Taylor bậc 1 với phần dư Lagrange tại $x$:
+>    $$ f(x + h) = f(x) + f'(x) h + \frac{f''(\xi_1)}{2} h^2 $$
+>    $$ f(x - h) = f(x) - f'(x) h + \frac{f''(\xi_2)}{2} h^2 $$
+> 2. Trừ hai đẳng thức vế theo vế:
+>    $$ f(x + h) - f(x - h) = 2h f'(x) + \frac{f''(\xi_1) - f''(\xi_2)}{2} h^2 $$
+> 3. Rút $f'(x)$:
+>    $$ 2h f'(x) = f(x + h) - f(x - h) - \frac{f''(\xi_1) - f''(\xi_2)}{2} h^2 $$
+> 4. Lấy giá trị tuyệt đối và ước lượng qua các cận trên $M_0, M_2$:
+>    $$ 2h |f'(x)| \le |f(x + h)| + |f(x - h)| + \frac{|f''(\xi_1)| + |f''(\xi_2)|}{2} h^2 \le 2 M_0 + M_2 h^2 $$
+>    $$ |f'(x)| \le \frac{M_0}{h} + \frac{M_2}{2} h $$
+> 5. Lấy supremum theo $x \in \mathbb{R}$:
+>    $$ M_1 \le \frac{M_0}{h} + \frac{M_2}{2} h \quad (\forall h > 0) $$
+> 6. Tìm giá trị nhỏ nhất của vế phải theo $h > 0$ bằng bất đẳng thức AM-GM:
+>    $$ \frac{M_0}{h} + \frac{M_2 h}{2} \ge 2 \sqrt{\frac{M_0}{h} \cdot \frac{M_2 h}{2}} = 2 \sqrt{\frac{M_0 M_2}{2}} = \sqrt{2 M_0 M_2} $$
+>    (hoặc chọn $h = \sqrt{2 M_0 / M_2}$).
+> 7. Bình phương hai vế:
+>    $$ M_1^2 \le 2 M_0 M_2 \le 4 M_0 M_2 $$
+> 8. **Kết luận**: $M_1^2 \le 2 M_0 M_2 \le 4 M_0 M_2$.
+>
 ---
 
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI

@@ -39,80 +39,80 @@ related:
 ## 2. GỢI Ý GIẢI CHI TIẾT TỪNG BÀI
 
 ### Bài 1: $\int_{-\infty}^\infty \frac{dx}{1+x^4}$ (GT 2026 Tuần 6)
-**Phân tích & Hướng dẫn**:
-- Hàm phức: $f(z) = \frac{1}{z^4+1}$.
-- Nghiệm của mẫu: $z^4 = -1 = e^{i(\pi + 2k\pi)} \implies z_k = e^{i(\pi/4 + k\pi/2)}$ với $k = 0, 1, 2, 3$.
-- Nằm trong nửa mặt phẳng trên ($\text{Im}(z) > 0$):
-  - $z_0 = e^{i\pi/4} = \frac{1+i}{\sqrt{2}}$
-  - $z_1 = e^{i3\pi/4} = \frac{-1+i}{\sqrt{2}}$
-- Công thức thặng dư nhanh cho cực điểm đơn: $\text{Res}(f, z_k) = \frac{1}{(z^4+1)'}\big|_{z_k} = \frac{1}{4z_k^3} = \frac{z_k}{4z_k^4} = -\frac{z_k}{4}$ (do $z_k^4 = -1$).
-- Tính thặng dư:
-  - $\text{Res}(f, z_0) = -\frac{1+i}{4\sqrt{2}}$
-  - $\text{Res}(f, z_1) = -\frac{-1+i}{4\sqrt{2}}$
-- Tổng thặng dư: $\sum \text{Res} = -\frac{2i}{4\sqrt{2}} = -\frac{i}{2\sqrt{2}}$.
-- Áp dụng định lý thặng dư:
-  $$ I = 2\pi i \left( -\frac{i}{2\sqrt{2}} \right) = \frac{2\pi}{2\sqrt{2}} = \frac{\pi}{\sqrt{2}} $$
+> [!hint]- Hướng dẫn
+> - Hàm phức: $f(z) = \frac{1}{z^4+1}$.
+> - Nghiệm của mẫu: $z^4 = -1 = e^{i(\pi + 2k\pi)} \implies z_k = e^{i(\pi/4 + k\pi/2)}$ với $k = 0, 1, 2, 3$.
+> - Nằm trong nửa mặt phẳng trên ($\text{Im}(z) > 0$):
+>   - $z_0 = e^{i\pi/4} = \frac{1+i}{\sqrt{2}}$
+>   - $z_1 = e^{i3\pi/4} = \frac{-1+i}{\sqrt{2}}$
+> - Công thức thặng dư nhanh cho cực điểm đơn: $\text{Res}(f, z_k) = \frac{1}{(z^4+1)'}\big|_{z_k} = \frac{1}{4z_k^3} = \frac{z_k}{4z_k^4} = -\frac{z_k}{4}$ (do $z_k^4 = -1$).
+> - Tính thặng dư:
+>   - $\text{Res}(f, z_0) = -\frac{1+i}{4\sqrt{2}}$
+>   - $\text{Res}(f, z_1) = -\frac{-1+i}{4\sqrt{2}}$
+> - Tổng thặng dư: $\sum \text{Res} = -\frac{2i}{4\sqrt{2}} = -\frac{i}{2\sqrt{2}}$.
+> - Áp dụng định lý thặng dư:
+>   $$ I = 2\pi i \left( -\frac{i}{2\sqrt{2}} \right) = \frac{2\pi}{2\sqrt{2}} = \frac{\pi}{\sqrt{2}} $$
 
 ### Bài 2: $\int_0^{2\pi} \frac{d\theta}{a+b\cos\theta}$ ($a > |b| > 0$) (GT 2026 Tuần 6)
-**Phân tích & Hướng dẫn**:
-- Đặt $z = e^{i\theta} \implies \cos\theta = \frac{z+z^{-1}}{2}$, $d\theta = \frac{dz}{iz}$. Đường lấy tích phân là $|z| = 1$.
-- Biến đổi tích phân:
-  $$ I = \oint_{|z|=1} \frac{1}{a + b\frac{z^2+1}{2z}} \frac{dz}{iz} = \frac{2}{i} \oint_{|z|=1} \frac{dz}{bz^2 + 2az + b} $$
-- Nghiệm phương trình mẫu số $bz^2 + 2az + b = 0$:
-  $$ z_{1,2} = \frac{-a \pm \sqrt{a^2 - b^2}}{b} $$
-- Vì tích $z_1 z_2 = 1$ và $a > |b| > 0$, nghiệm $z_1 = \frac{-a + \sqrt{a^2 - b^2}}{b}$ thỏa mãn $|z_1| < 1$, còn $|z_2| > 1$.
-- Tính thặng dư tại cực điểm đơn $z_1$:
-  $$ \text{Res}\left( \frac{1}{bz^2+2az+b}, z_1 \right) = \left. \frac{1}{2bz + 2a} \right|_{z_1} = \frac{1}{2(bz_1 + a)} = \frac{1}{2\sqrt{a^2 - b^2}} $$
-- Kết quả tích phân:
-  $$ I = \frac{2}{i} \cdot 2\pi i \cdot \frac{1}{2\sqrt{a^2 - b^2}} = \frac{2\pi}{\sqrt{a^2 - b^2}} $$
+> [!hint]- Hướng dẫn
+> - Đặt $z = e^{i\theta} \implies \cos\theta = \frac{z+z^{-1}}{2}$, $d\theta = \frac{dz}{iz}$. Đường lấy tích phân là $|z| = 1$.
+> - Biến đổi tích phân:
+>   $$ I = \oint_{|z|=1} \frac{1}{a + b\frac{z^2+1}{2z}} \frac{dz}{iz} = \frac{2}{i} \oint_{|z|=1} \frac{dz}{bz^2 + 2az + b} $$
+> - Nghiệm phương trình mẫu số $bz^2 + 2az + b = 0$:
+>   $$ z_{1,2} = \frac{-a \pm \sqrt{a^2 - b^2}}{b} $$
+> - Vì tích $z_1 z_2 = 1$ và $a > |b| > 0$, nghiệm $z_1 = \frac{-a + \sqrt{a^2 - b^2}}{b}$ thỏa mãn $|z_1| < 1$, còn $|z_2| > 1$.
+> - Tính thặng dư tại cực điểm đơn $z_1$:
+>   $$ \text{Res}\left( \frac{1}{bz^2+2az+b}, z_1 \right) = \left. \frac{1}{2bz + 2a} \right|_{z_1} = \frac{1}{2(bz_1 + a)} = \frac{1}{2\sqrt{a^2 - b^2}} $$
+> - Kết quả tích phân:
+>   $$ I = \frac{2}{i} \cdot 2\pi i \cdot \frac{1}{2\sqrt{a^2 - b^2}} = \frac{2\pi}{\sqrt{a^2 - b^2}} $$
 
 ### Bài 3: $\int_{-\infty}^\infty \frac{\cos(ax)}{x^4+1} dx$ ($a > 0$) (Kỷ yếu 2023 Bảng B C3)
-**Phân tích & Hướng dẫn**:
-- Xét hàm $F(z) = \frac{e^{iaz}}{z^4+1}$.
-- Các cực điểm trong nửa mặt phẳng trên vẫn là $z_0 = e^{i\pi/4} = \frac{1+i}{\sqrt{2}}$ và $z_1 = e^{i3\pi/4} = \frac{-1+i}{\sqrt{2}}$.
-- Thặng dư tại $z_k$:
-  $$ \text{Res}(F, z_k) = \frac{e^{iaz_k}}{4z_k^3} = -\frac{z_k e^{iaz_k}}{4} $$
-- Với $z_0 = \frac{1}{\sqrt{2}} + i\frac{1}{\sqrt{2}}$:
-  $$ e^{iaz_0} = e^{ia/\sqrt{2}} e^{-a/\sqrt{2}} $$
-  $$ \text{Res}(F, z_0) = -\frac{e^{-a/\sqrt{2}}}{4\sqrt{2}} (1+i) e^{ia/\sqrt{2}} $$
-- Tương tự với $z_1 = -\frac{1}{\sqrt{2}} + i\frac{1}{\sqrt{2}}$:
-  $$ \text{Res}(F, z_1) = -\frac{e^{-a/\sqrt{2}}}{4\sqrt{2}} (-1+i) e^{-ia/\sqrt{2}} $$
-- Cộng hai thặng dư và nhân $2\pi i$:
-  $$ I = \frac{\pi}{\sqrt{2}} e^{-a/\sqrt{2}} \left( \cos\frac{a}{\sqrt{2}} + \sin\frac{a}{\sqrt{2}} \right) $$
+> [!hint]- Hướng dẫn
+> - Xét hàm $F(z) = \frac{e^{iaz}}{z^4+1}$.
+> - Các cực điểm trong nửa mặt phẳng trên vẫn là $z_0 = e^{i\pi/4} = \frac{1+i}{\sqrt{2}}$ và $z_1 = e^{i3\pi/4} = \frac{-1+i}{\sqrt{2}}$.
+> - Thặng dư tại $z_k$:
+>   $$ \text{Res}(F, z_k) = \frac{e^{iaz_k}}{4z_k^3} = -\frac{z_k e^{iaz_k}}{4} $$
+> - Với $z_0 = \frac{1}{\sqrt{2}} + i\frac{1}{\sqrt{2}}$:
+>   $$ e^{iaz_0} = e^{ia/\sqrt{2}} e^{-a/\sqrt{2}} $$
+>   $$ \text{Res}(F, z_0) = -\frac{e^{-a/\sqrt{2}}}{4\sqrt{2}} (1+i) e^{ia/\sqrt{2}} $$
+> - Tương tự với $z_1 = -\frac{1}{\sqrt{2}} + i\frac{1}{\sqrt{2}}$:
+>   $$ \text{Res}(F, z_1) = -\frac{e^{-a/\sqrt{2}}}{4\sqrt{2}} (-1+i) e^{-ia/\sqrt{2}} $$
+> - Cộng hai thặng dư và nhân $2\pi i$:
+>   $$ I = \frac{\pi}{\sqrt{2}} e^{-a/\sqrt{2}} \left( \cos\frac{a}{\sqrt{2}} + \sin\frac{a}{\sqrt{2}} \right) $$
 
 ### Bài 4: $\int_0^\infty \frac{x^{p-1}}{1+x^q} dx$ ($0 < p < q$) (Kỷ yếu 2022 Bảng A C3)
-**Phân tích & Hướng dẫn**:
-- Tích phân này có thể giải bằng hình quạt (Sector contour) với góc mở $\theta = \frac{2\pi}{q}$.
-- Contour $\Gamma$ gồm:
-  1. Đoạn thực: $[0, R]$
-  2. Cung tròn $C_R$: $z = R e^{i\theta}, \theta \in [0, 2\pi/q]$
-  3. Đoạn quay về: tia $z = r e^{i 2\pi/q}$ khi $r$ đi từ $R$ về $0$
-- Trên tia quay về: $z^q = (r e^{i 2\pi/q})^q = r^q e^{i 2\pi} = r^q$.
-- $dz = e^{i 2\pi/q} dr$, $z^{p-1} = r^{p-1} e^{i 2\pi(p-1)/q}$.
-- Tích phân dọc theo mép về:
-  $$ \int_{\text{tia về}} \frac{z^{p-1}}{1+z^q} dz = - e^{i 2\pi p/q} \int_0^R \frac{r^{p-1}}{1+r^q} dr $$
-- Tổng tích phân trên hai mép: $(1 - e^{i 2\pi p/q}) I$.
-- Cực điểm duy nhất bên trong hình quạt: $z_0 = e^{i\pi/q}$.
-- Thặng dư tại $z_0$:
-  $$ \text{Res} = \frac{z_0^{p-1}}{q z_0^{q-1}} = -\frac{z_0^p}{q} = -\frac{e^{i\pi p/q}}{q} $$
-- Áp dụng định lý thặng dư:
-  $$ (1 - e^{i 2\pi p/q}) I = 2\pi i \left( -\frac{e^{i\pi p/q}}{q} \right) \implies I = \frac{\pi}{q \sin(\frac{\pi p}{q})} $$
+> [!hint]- Hướng dẫn
+> - Tích phân này có thể giải bằng hình quạt (Sector contour) với góc mở $\theta = \frac{2\pi}{q}$.
+> - Contour $\Gamma$ gồm:
+>   1. Đoạn thực: $[0, R]$
+>   2. Cung tròn $C_R$: $z = R e^{i\theta}, \theta \in [0, 2\pi/q]$
+>   3. Đoạn quay về: tia $z = r e^{i 2\pi/q}$ khi $r$ đi từ $R$ về $0$
+> - Trên tia quay về: $z^q = (r e^{i 2\pi/q})^q = r^q e^{i 2\pi} = r^q$.
+> - $dz = e^{i 2\pi/q} dr$, $z^{p-1} = r^{p-1} e^{i 2\pi(p-1)/q}$.
+> - Tích phân dọc theo mép về:
+>   $$ \int_{\text{tia về}} \frac{z^{p-1}}{1+z^q} dz = - e^{i 2\pi p/q} \int_0^R \frac{r^{p-1}}{1+r^q} dr $$
+> - Tổng tích phân trên hai mép: $(1 - e^{i 2\pi p/q}) I$.
+> - Cực điểm duy nhất bên trong hình quạt: $z_0 = e^{i\pi/q}$.
+> - Thặng dư tại $z_0$:
+>   $$ \text{Res} = \frac{z_0^{p-1}}{q z_0^{q-1}} = -\frac{z_0^p}{q} = -\frac{e^{i\pi p/q}}{q} $$
+> - Áp dụng định lý thặng dư:
+>   $$ (1 - e^{i 2\pi p/q}) I = 2\pi i \left( -\frac{e^{i\pi p/q}}{q} \right) \implies I = \frac{\pi}{q \sin(\frac{\pi p}{q})} $$
 
 ### Bài 5: $\int_{-\infty}^\infty \frac{\sin x}{x(x^2+1)} dx$ (Kỷ yếu 2019 Bảng B C2)
-**Phân tích & Hướng dẫn**:
-- Hàm $f(z) = \frac{e^{iz}}{z(z^2+1)}$ có cực điểm tại $z = 0$ (trên trục thực) và $z = i$ (trong nửa mặt phẳng trên).
-- Chọn contour nửa mặt phẳng trên khoét cực điểm 0 bằng cung tròn nhỏ $C_\epsilon$ chạy cùng chiều kim đồng hồ (góc $\pi \to 0$).
-- Cực điểm trong contour: $z = i$.
-  $$ \text{Res}(f, i) = \left. \frac{e^{iz}}{z(2z)} \right|_{z=i} = \frac{e^{-1}}{2i^2} = -\frac{1}{2e} $$
-- Tích phân trên cung nhỏ $C_\epsilon$:
-  $$ \lim_{\epsilon \to 0} \int_{C_\epsilon} f(z) dz = -i\pi \text{Res}(f, 0) = -i\pi \left. \frac{e^{iz}}{z^2+1} \right|_{z=0} = -i\pi \cdot 1 = -i\pi $$
-- Phương trình contour:
-  $$ \text{v.p.} \int_{-\infty}^\infty \frac{e^{ix}}{x(x^2+1)} dx - i\pi = 2\pi i \left(-\frac{1}{2e}\right) = -\frac{\pi i}{e} $$
-- Suy ra:
-  $$ \text{v.p.} \int_{-\infty}^\infty \frac{e^{ix}}{x(x^2+1)} dx = i\pi \left(1 - \frac{1}{e}\right) $$
-- Lấy phần ảo hai vế:
-  $$ \int_{-\infty}^\infty \frac{\sin x}{x(x^2+1)} dx = \pi \left(1 - \frac{1}{e}\right) $$
-
+> [!hint]- Hướng dẫn
+> - Hàm $f(z) = \frac{e^{iz}}{z(z^2+1)}$ có cực điểm tại $z = 0$ (trên trục thực) và $z = i$ (trong nửa mặt phẳng trên).
+> - Chọn contour nửa mặt phẳng trên khoét cực điểm 0 bằng cung tròn nhỏ $C_\epsilon$ chạy cùng chiều kim đồng hồ (góc $\pi \to 0$).
+> - Cực điểm trong contour: $z = i$.
+>   $$ \text{Res}(f, i) = \left. \frac{e^{iz}}{z(2z)} \right|_{z=i} = \frac{e^{-1}}{2i^2} = -\frac{1}{2e} $$
+> - Tích phân trên cung nhỏ $C_\epsilon$:
+>   $$ \lim_{\epsilon \to 0} \int_{C_\epsilon} f(z) dz = -i\pi \text{Res}(f, 0) = -i\pi \left. \frac{e^{iz}}{z^2+1} \right|_{z=0} = -i\pi \cdot 1 = -i\pi $$
+> - Phương trình contour:
+>   $$ \text{v.p.} \int_{-\infty}^\infty \frac{e^{ix}}{x(x^2+1)} dx - i\pi = 2\pi i \left(-\frac{1}{2e}\right) = -\frac{\pi i}{e} $$
+> - Suy ra:
+>   $$ \text{v.p.} \int_{-\infty}^\infty \frac{e^{ix}}{x(x^2+1)} dx = i\pi \left(1 - \frac{1}{e}\right) $$
+> - Lấy phần ảo hai vế:
+>   $$ \int_{-\infty}^\infty \frac{\sin x}{x(x^2+1)} dx = \pi \left(1 - \frac{1}{e}\right) $$
+>
 ---
 
 ## 3. BẢNG PHÂN LOẠI DẠNG TOÁN VÀ CHIẾN LƯỢC TỐI ƯU

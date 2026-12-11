@@ -44,145 +44,145 @@ related:
 ### Bài 1: Tổng Chứa Căn Thức (GT 2026 Tuần 4)
 **Đề bài**: Tính giới hạn $L = \lim_{n \to \infty} \frac{1}{n} \sum_{k=1}^n \sqrt{1 + \frac{k}{n}}$.
 
-**Phân tích & Hướng dẫn**:
-1. Nhận dạng tổng Riemann:
-   $$ f(x) = \sqrt{1 + x}, \qquad x_k = \frac{k}{n}, \qquad \Delta x = \frac{1}{n} $$
-2. Hàm số $f(x)$ liên tục trên $[0, 1]$, do đó khả tích Riemann.
-3. Chuyển sang tích phân xác định:
-   $$ L = \int_0^1 \sqrt{1 + x} \, dx = \int_0^1 (1 + x)^{1/2} dx $$
-4. Tính tích phân:
-   $$ L = \left[ \frac{2}{3} (1 + x)^{3/2} \right]_0^1 = \frac{2}{3} \left( 2^{3/2} - 1^{3/2} \right) = \frac{2}{3} (2\sqrt{2} - 1) $$
-5. **Kết luận**: $L = \frac{2}{3}(2\sqrt{2} - 1)$.
-
+> [!hint]- Hướng dẫn
+> 1. Nhận dạng tổng Riemann:
+>    $$ f(x) = \sqrt{1 + x}, \qquad x_k = \frac{k}{n}, \qquad \Delta x = \frac{1}{n} $$
+> 2. Hàm số $f(x)$ liên tục trên $[0, 1]$, do đó khả tích Riemann.
+> 3. Chuyển sang tích phân xác định:
+>    $$ L = \int_0^1 \sqrt{1 + x} \, dx = \int_0^1 (1 + x)^{1/2} dx $$
+> 4. Tính tích phân:
+>    $$ L = \left[ \frac{2}{3} (1 + x)^{3/2} \right]_0^1 = \frac{2}{3} \left( 2^{3/2} - 1^{3/2} \right) = \frac{2}{3} (2\sqrt{2} - 1) $$
+> 5. **Kết luận**: $L = \frac{2}{3}(2\sqrt{2} - 1)$.
+>
 ---
 
 ### Bài 2: Tổng Chứa Hàm Logarit (GT 2026 Tuần 4)
 **Đề bài**: Tính giới hạn $L = \lim_{n \to \infty} \frac{1}{n} \sum_{k=1}^n \ln\left(1 + \frac{k}{n}\right)$.
 
-**Phân tích & Hướng dẫn**:
-1. Nhận dạng: $f(x) = \ln(1 + x)$ trên đoạn $[0, 1]$.
-2. Chuyển sang tích phân:
-   $$ L = \int_0^1 \ln(1 + x) \, dx $$
-3. Tích phân từng phần với $u = \ln(1 + x) \implies du = \frac{dx}{1 + x}$; $dv = dx \implies v = 1 + x$:
-   $$ L = [(1 + x)\ln(1 + x)]_0^1 - \int_0^1 (1 + x) \frac{dx}{1 + x} = 2\ln 2 - 0 - \int_0^1 1 \, dx = 2\ln 2 - 1 $$
-4. **Kết luận**: $L = 2\ln 2 - 1 = \ln\left(\frac{4}{e}\right)$.
-
+> [!hint]- Hướng dẫn
+> 1. Nhận dạng: $f(x) = \ln(1 + x)$ trên đoạn $[0, 1]$.
+> 2. Chuyển sang tích phân:
+>    $$ L = \int_0^1 \ln(1 + x) \, dx $$
+> 3. Tích phân từng phần với $u = \ln(1 + x) \implies du = \frac{dx}{1 + x}$; $dv = dx \implies v = 1 + x$:
+>    $$ L = [(1 + x)\ln(1 + x)]_0^1 - \int_0^1 (1 + x) \frac{dx}{1 + x} = 2\ln 2 - 0 - \int_0^1 1 \, dx = 2\ln 2 - 1 $$
+> 4. **Kết luận**: $L = 2\ln 2 - 1 = \ln\left(\frac{4}{e}\right)$.
+>
 ---
 
 ### Bài 3: Tổng Hàm Mũ Tuyến Tính (Kỷ yếu 2023 GT Bảng A C1)
 **Đề bài**: Tính giới hạn $L = \lim_{n \to \infty} \frac{1}{n} \sum_{k=1}^n \frac{k}{n} e^{k/n}$.
 
-**Phân tích & Hướng dẫn**:
-1. Nhận dạng: $f(x) = x e^x$ trên $[0, 1]$.
-2. Chuyển sang tích phân:
-   $$ L = \int_0^1 x e^x \, dx $$
-3. Tích phân từng phần với $u = x \implies du = dx$; $dv = e^x dx \implies v = e^x$:
-   $$ L = [x e^x]_0^1 - \int_0^1 e^x \, dx = (e - 0) - [e^x]_0^1 = e - (e - 1) = 1 $$
-4. **Kết luận**: $L = 1$.
-
+> [!hint]- Hướng dẫn
+> 1. Nhận dạng: $f(x) = x e^x$ trên $[0, 1]$.
+> 2. Chuyển sang tích phân:
+>    $$ L = \int_0^1 x e^x \, dx $$
+> 3. Tích phân từng phần với $u = x \implies du = dx$; $dv = e^x dx \implies v = e^x$:
+>    $$ L = [x e^x]_0^1 - \int_0^1 e^x \, dx = (e - 0) - [e^x]_0^1 = e - (e - 1) = 1 $$
+> 4. **Kết luận**: $L = 1$.
+>
 ---
 
 ### Bài 4: Tổng $x \ln(1 + x)$ (Kỷ yếu 2022 GT Bảng B C1)
 **Đề bài**: Tính giới hạn $L = \lim_{n \to \infty} \frac{1}{n} \sum_{k=1}^n \frac{k}{n} \ln\left(1 + \frac{k}{n}\right)$.
 
-**Phân tích & Hướng dẫn**:
-1. Nhận dạng: $f(x) = x \ln(1 + x)$ trên $[0, 1]$.
-2. Chuyển sang tích phân:
-   $$ L = \int_0^1 x \ln(1 + x) \, dx $$
-3. Tích phân từng phần: $u = \ln(1 + x) \implies du = \frac{dx}{1 + x}$; $dv = x dx \implies v = \frac{x^2 - 1}{2} = \frac{(x - 1)(x + 1)}{2}$:
-   $$ L = \left[ \frac{x^2 - 1}{2} \ln(1 + x) \right]_0^1 - \int_0^1 \frac{x^2 - 1}{2(1 + x)} dx = 0 - \frac{1}{2} \int_0^1 (x - 1) dx $$
-   $$ L = -\frac{1}{2} \left[ \frac{x^2}{2} - x \right]_0^1 = -\frac{1}{2} \left( \frac{1}{2} - 1 \right) = \frac{1}{4} $$
-4. **Kết luận**: $L = \frac{1}{4}$.
-
+> [!hint]- Hướng dẫn
+> 1. Nhận dạng: $f(x) = x \ln(1 + x)$ trên $[0, 1]$.
+> 2. Chuyển sang tích phân:
+>    $$ L = \int_0^1 x \ln(1 + x) \, dx $$
+> 3. Tích phân từng phần: $u = \ln(1 + x) \implies du = \frac{dx}{1 + x}$; $dv = x dx \implies v = \frac{x^2 - 1}{2} = \frac{(x - 1)(x + 1)}{2}$:
+>    $$ L = \left[ \frac{x^2 - 1}{2} \ln(1 + x) \right]_0^1 - \int_0^1 \frac{x^2 - 1}{2(1 + x)} dx = 0 - \frac{1}{2} \int_0^1 (x - 1) dx $$
+>    $$ L = -\frac{1}{2} \left[ \frac{x^2}{2} - x \right]_0^1 = -\frac{1}{2} \left( \frac{1}{2} - 1 \right) = \frac{1}{4} $$
+> 4. **Kết luận**: $L = \frac{1}{4}$.
+>
 ---
 
 ### Bài 5: Tổng Hàm Lượng Giác (Kỷ yếu 2019 GT Bảng A C2)
 **Đề bài**: Tính giới hạn $L = \lim_{n \to \infty} \frac{1}{n} \sum_{k=1}^n \sin\left(\frac{k\pi}{2n}\right)$.
 
-**Phân tích & Hướng dẫn**:
-1. Nhận dạng: $f(x) = \sin\left(\frac{\pi x}{2}\right)$ trên đoạn $[0, 1]$.
-2. Chuyển sang tích phân xác định:
-   $$ L = \int_0^1 \sin\left(\frac{\pi x}{2}\right) dx $$
-3. Tính tích phân:
-   $$ L = \left[ -\frac{2}{\pi} \cos\left(\frac{\pi x}{2}\right) \right]_0^1 = -\frac{2}{\pi} \left( \cos\frac{\pi}{2} - \cos 0 \right) = -\frac{2}{\pi} (0 - 1) = \frac{2}{\pi} $$
-4. **Kết luận**: $L = \frac{2}{\pi}$.
-
+> [!hint]- Hướng dẫn
+> 1. Nhận dạng: $f(x) = \sin\left(\frac{\pi x}{2}\right)$ trên đoạn $[0, 1]$.
+> 2. Chuyển sang tích phân xác định:
+>    $$ L = \int_0^1 \sin\left(\frac{\pi x}{2}\right) dx $$
+> 3. Tính tích phân:
+>    $$ L = \left[ -\frac{2}{\pi} \cos\left(\frac{\pi x}{2}\right) \right]_0^1 = -\frac{2}{\pi} \left( \cos\frac{\pi}{2} - \cos 0 \right) = -\frac{2}{\pi} (0 - 1) = \frac{2}{\pi} $$
+> 4. **Kết luận**: $L = \frac{2}{\pi}$.
+>
 ---
 
 ### Bài 6: Rút Nhân Tử $n$ Ở Mẫu (Kỷ yếu 2017 GT Bảng B C3)
 **Đề bài**: Tính giới hạn $L = \lim_{n \to \infty} \sum_{k=1}^n \frac{1}{\sqrt{n^2 + k^2}}$.
 
-**Phân tích & Hướng dẫn**:
-1. Rút $n$ ra khỏi căn bậc hai ở mẫu:
-   $$ \sqrt{n^2 + k^2} = n \sqrt{1 + (k/n)^2} \implies \sum_{k=1}^n \frac{1}{\sqrt{n^2 + k^2}} = \frac{1}{n} \sum_{k=1}^n \frac{1}{\sqrt{1 + (k/n)^2}} $$
-2. Nhận dạng tổng Riemann của hàm $f(x) = \frac{1}{\sqrt{1 + x^2}}$ trên $[0, 1]$.
-3. Chuyển sang tích phân:
-   $$ L = \int_0^1 \frac{dx}{\sqrt{1 + x^2}} = [\ln(x + \sqrt{1 + x^2})]_0^1 = \ln(1 + \sqrt{2}) $$
-4. **Kết luận**: $L = \ln(1 + \sqrt{2})$.
-
+> [!hint]- Hướng dẫn
+> 1. Rút $n$ ra khỏi căn bậc hai ở mẫu:
+>    $$ \sqrt{n^2 + k^2} = n \sqrt{1 + (k/n)^2} \implies \sum_{k=1}^n \frac{1}{\sqrt{n^2 + k^2}} = \frac{1}{n} \sum_{k=1}^n \frac{1}{\sqrt{1 + (k/n)^2}} $$
+> 2. Nhận dạng tổng Riemann của hàm $f(x) = \frac{1}{\sqrt{1 + x^2}}$ trên $[0, 1]$.
+> 3. Chuyển sang tích phân:
+>    $$ L = \int_0^1 \frac{dx}{\sqrt{1 + x^2}} = [\ln(x + \sqrt{1 + x^2})]_0^1 = \ln(1 + \sqrt{2}) $$
+> 4. **Kết luận**: $L = \ln(1 + \sqrt{2})$.
+>
 ---
 
 ### Bài 7: Căn Bậc $n$ Của Tích Giai Thừa Mở Rộng (`ly thuyet tich phan (1).pdf`)
 **Đề bài**: Tính giới hạn $P = \lim_{n \to \infty} \frac{1}{n} \sqrt[n]{(n + 1)(n + 2) \dots (n + n)}$.
 
-**Phân tích & Hướng dẫn**:
-1. Viết lại tích:
-   $$ P_n = \sqrt[n]{\prod_{k=1}^n \frac{n + k}{n}} = \sqrt[n]{\prod_{k=1}^n \left(1 + \frac{k}{n}\right)} $$
-2. Lấy logarit tự nhiên:
-   $$ \ln P_n = \frac{1}{n} \sum_{k=1}^n \ln\left(1 + \frac{k}{n}\right) $$
-3. Giới hạn tổng Riemann theo Bài 2:
-   $$ \lim_{n \to \infty} \ln P_n = \int_0^1 \ln(1 + x) dx = 2\ln 2 - 1 = \ln\left(\frac{4}{e}\right) $$
-4. Lấy hàm mũ ngược lại:
-   $$ P = \exp\left(\ln\left(\frac{4}{e}\right)\right) = \frac{4}{e} $$
-5. **Kết luận**: $P = \frac{4}{e}$.
-
+> [!hint]- Hướng dẫn
+> 1. Viết lại tích:
+>    $$ P_n = \sqrt[n]{\prod_{k=1}^n \frac{n + k}{n}} = \sqrt[n]{\prod_{k=1}^n \left(1 + \frac{k}{n}\right)} $$
+> 2. Lấy logarit tự nhiên:
+>    $$ \ln P_n = \frac{1}{n} \sum_{k=1}^n \ln\left(1 + \frac{k}{n}\right) $$
+> 3. Giới hạn tổng Riemann theo Bài 2:
+>    $$ \lim_{n \to \infty} \ln P_n = \int_0^1 \ln(1 + x) dx = 2\ln 2 - 1 = \ln\left(\frac{4}{e}\right) $$
+> 4. Lấy hàm mũ ngược lại:
+>    $$ P = \exp\left(\ln\left(\frac{4}{e}\right)\right) = \frac{4}{e} $$
+> 5. **Kết luận**: $P = \frac{4}{e}$.
+>
 ---
 
 ### Bài 8: Tổng Mở Rộng $2n$ Số Hạng (`Tai Lieu Giai Tich.pdf`)
 **Đề bài**: Tính giới hạn $L = \lim_{n \to \infty} \sum_{k=1}^{2n} \frac{1}{n + k}$.
 
-**Phân tích & Hướng dẫn**:
-1. Đưa về dạng tổng Riemann:
-   $$ \sum_{k=1}^{2n} \frac{1}{n + k} = \frac{1}{n} \sum_{k=1}^{2n} \frac{1}{1 + k/n} $$
-2. Lưu ý chỉ số $k$ chạy từ $1$ đến $2n$: Tỉ số $\frac{k}{n}$ chạy từ $\frac{1}{n} \to 0$ đến $\frac{2n}{n} = 2$.
-3. Cận tích phân là từ $0$ đến $2$:
-   $$ L = \int_0^2 \frac{dx}{1 + x} = [\ln(1 + x)]_0^2 = \ln 3 - \ln 1 = \ln 3 $$
-4. *(Cách giải tương đương)*: Đặt $j = n + k$, tổng chạy từ $n+1$ đến $3n$: $\int_1^3 \frac{dx}{x} = \ln 3$.
-5. **Kết luận**: $L = \ln 3$.
-
+> [!hint]- Hướng dẫn
+> 1. Đưa về dạng tổng Riemann:
+>    $$ \sum_{k=1}^{2n} \frac{1}{n + k} = \frac{1}{n} \sum_{k=1}^{2n} \frac{1}{1 + k/n} $$
+> 2. Lưu ý chỉ số $k$ chạy từ $1$ đến $2n$: Tỉ số $\frac{k}{n}$ chạy từ $\frac{1}{n} \to 0$ đến $\frac{2n}{n} = 2$.
+> 3. Cận tích phân là từ $0$ đến $2$:
+>    $$ L = \int_0^2 \frac{dx}{1 + x} = [\ln(1 + x)]_0^2 = \ln 3 - \ln 1 = \ln 3 $$
+> 4. *(Cách giải tương đương)*: Đặt $j = n + k$, tổng chạy từ $n+1$ đến $3n$: $\int_1^3 \frac{dx}{x} = \ln 3$.
+> 5. **Kết luận**: $L = \ln 3$.
+>
 ---
 
 ### Bài 9: Sai Số Tổng Riemann & Euler-Maclaurin (Đề thi OLP Tuyển chọn)
 **Đề bài**: Tính giới hạn $L = \lim_{n \to \infty} n \left( \sum_{k=1}^n \frac{1}{n + k} - \ln 2 \right)$.
 
-**Phân tích & Hướng dẫn**:
-1. Ta có $\sum_{k=1}^n \frac{1}{n + k} = \frac{1}{n} \sum_{k=1}^n \frac{1}{1 + k/n}$ và $\int_0^1 \frac{dx}{1 + x} = \ln 2$.
-2. Áp dụng công thức sai số Euler-Maclaurin cấp 1 cho hàm $f(x) = \frac{1}{1 + x}$ trên $[0, 1]$:
-   $$ \frac{1}{n} \sum_{k=1}^n f\left(\frac{k}{n}\right) - \int_0^1 f(x) dx = \frac{f(1) - f(0)}{2n} + o\left(\frac{1}{n}\right) $$
-3. Tính giá trị: $f(1) = \frac{1}{2}, f(0) = 1$.
-   $$ \frac{f(1) - f(0)}{2} = \frac{1/2 - 1}{2} = -\frac{1}{4} $$
-4. Nhân hai vế với $n$ và cho $n \to \infty$:
-   $$ L = \lim_{n \to \infty} n \left[ \frac{1}{n}\sum_{k=1}^n f\left(\frac{k}{n}\right) - \int_0^1 f(x) dx \right] = -\frac{1}{4} $$
-5. **Kết luận**: $L = -\frac{1}{4}$.
-
+> [!hint]- Hướng dẫn
+> 1. Ta có $\sum_{k=1}^n \frac{1}{n + k} = \frac{1}{n} \sum_{k=1}^n \frac{1}{1 + k/n}$ và $\int_0^1 \frac{dx}{1 + x} = \ln 2$.
+> 2. Áp dụng công thức sai số Euler-Maclaurin cấp 1 cho hàm $f(x) = \frac{1}{1 + x}$ trên $[0, 1]$:
+>    $$ \frac{1}{n} \sum_{k=1}^n f\left(\frac{k}{n}\right) - \int_0^1 f(x) dx = \frac{f(1) - f(0)}{2n} + o\left(\frac{1}{n}\right) $$
+> 3. Tính giá trị: $f(1) = \frac{1}{2}, f(0) = 1$.
+>    $$ \frac{f(1) - f(0)}{2} = \frac{1/2 - 1}{2} = -\frac{1}{4} $$
+> 4. Nhân hai vế với $n$ và cho $n \to \infty$:
+>    $$ L = \lim_{n \to \infty} n \left[ \frac{1}{n}\sum_{k=1}^n f\left(\frac{k}{n}\right) - \int_0^1 f(x) dx \right] = -\frac{1}{4} $$
+> 5. **Kết luận**: $L = -\frac{1}{4}$.
+>
 ---
 
 ### Bài 10: Tổng Riemann Hai Biến Đưa Về Tích Phân Kép (Đề thi OLP Nâng cao)
 **Đề bài**: Tính giới hạn $L = \lim_{n \to \infty} \frac{1}{n^2} \sum_{i=1}^n \sum_{j=1}^n \frac{1}{1 + \frac{i}{n} + \frac{j}{n}}$.
 
-**Phân tích & Hướng dẫn**:
-1. Nhận dạng tổng Riemann hai biến trên hình vuông đơn vị $D = [0, 1] \times [0, 1]$ với $\Delta x = \Delta y = \frac{1}{n}$ và điểm mẫu $\left(\frac{i}{n}, \frac{j}{n}\right)$.
-2. Chuyển sang tích phân kép:
-   $$ L = \int_0^1 \int_0^1 \frac{dx dy}{1 + x + y} $$
-3. Tích phân theo biến $x$ trước:
-   $$ \int_0^1 \frac{dx}{1 + x + y} = [\ln(1 + x + y)]_{x=0}^{x=1} = \ln(2 + y) - \ln(1 + y) $$
-4. Tích phân theo biến $y$:
-   $$ L = \int_0^1 [\ln(2 + y) - \ln(1 + y)] dy $$
-   $$ = [(2 + y)\ln(2 + y) - (2 + y)]_0^1 - [(1 + y)\ln(1 + y) - (1 + y)]_0^1 $$
-   $$ = [3\ln 3 - 3 - (2\ln 2 - 2)] - [2\ln 2 - 2 - (0 - 1)] $$
-   $$ = 3\ln 3 - 2\ln 2 - 1 - 2\ln 2 + 1 = 3\ln 3 - 4\ln 2 = \ln\left(\frac{27}{16}\right) $$
-5. **Kết luận**: $L = \ln\left(\frac{27}{16}\right)$.
-
+> [!hint]- Hướng dẫn
+> 1. Nhận dạng tổng Riemann hai biến trên hình vuông đơn vị $D = [0, 1] \times [0, 1]$ với $\Delta x = \Delta y = \frac{1}{n}$ và điểm mẫu $\left(\frac{i}{n}, \frac{j}{n}\right)$.
+> 2. Chuyển sang tích phân kép:
+>    $$ L = \int_0^1 \int_0^1 \frac{dx dy}{1 + x + y} $$
+> 3. Tích phân theo biến $x$ trước:
+>    $$ \int_0^1 \frac{dx}{1 + x + y} = [\ln(1 + x + y)]_{x=0}^{x=1} = \ln(2 + y) - \ln(1 + y) $$
+> 4. Tích phân theo biến $y$:
+>    $$ L = \int_0^1 [\ln(2 + y) - \ln(1 + y)] dy $$
+>    $$ = [(2 + y)\ln(2 + y) - (2 + y)]_0^1 - [(1 + y)\ln(1 + y) - (1 + y)]_0^1 $$
+>    $$ = [3\ln 3 - 3 - (2\ln 2 - 2)] - [2\ln 2 - 2 - (0 - 1)] $$
+>    $$ = 3\ln 3 - 2\ln 2 - 1 - 2\ln 2 + 1 = 3\ln 3 - 4\ln 2 = \ln\left(\frac{27}{16}\right) $$
+> 5. **Kết luận**: $L = \ln\left(\frac{27}{16}\right)$.
+>
 ---
 
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI

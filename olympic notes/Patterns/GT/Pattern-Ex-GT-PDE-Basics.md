@@ -42,78 +42,78 @@ related:
 **Đề bài**: Giải phương trình truyền nhiệt:
 $$ \begin{cases} u_t = u_{xx} & (0 < x < \pi, t > 0) \\ u(0, t) = u(\pi, t) = 0 & (t > 0) \\ u(x, 0) = \sin x + 2\sin(3x) & (0 < x < \pi) \end{cases} $$
 
-**Phân tích & Hướng dẫn**:
-1. Bài toán Sturm-Liouville cho $X''(x) + \lambda X(x) = 0$ với $X(0) = X(\pi) = 0$ cho các giá trị riêng $\lambda_n = n^2$ và hàm riêng $X_n(x) = \sin(nx)$ ($n \in \mathbb{N}^*$).
-2. Phương trình theo thời gian: $T_n'(t) + n^2 T_n(t) = 0 \implies T_n(t) = e^{-n^2 t}$.
-3. Nghiệm tổng quát có dạng chuỗi:
-   $$ u(x, t) = \sum_{n=1}^\infty B_n e^{-n^2 t} \sin(nx) $$
-4. Điều kiện ban đầu tại $t = 0$:
-   $$ u(x, 0) = \sum_{n=1}^\infty B_n \sin(nx) = \sin x + 2\sin(3x) $$
-5. Đồng nhất hệ số: $B_1 = 1$, $B_3 = 2$, và $B_n = 0$ với mọi $n \neq 1, 3$.
-6. **Kết luận**: $u(x, t) = e^{-t} \sin x + 2 e^{-9t} \sin(3x)$.
+> [!hint]- Hướng dẫn
+> 1. Bài toán Sturm-Liouville cho $X''(x) + \lambda X(x) = 0$ với $X(0) = X(\pi) = 0$ cho các giá trị riêng $\lambda_n = n^2$ và hàm riêng $X_n(x) = \sin(nx)$ ($n \in \mathbb{N}^*$).
+> 2. Phương trình theo thời gian: $T_n'(t) + n^2 T_n(t) = 0 \implies T_n(t) = e^{-n^2 t}$.
+> 3. Nghiệm tổng quát có dạng chuỗi:
+>    $$ u(x, t) = \sum_{n=1}^\infty B_n e^{-n^2 t} \sin(nx) $$
+> 4. Điều kiện ban đầu tại $t = 0$:
+>    $$ u(x, 0) = \sum_{n=1}^\infty B_n \sin(nx) = \sin x + 2\sin(3x) $$
+> 5. Đồng nhất hệ số: $B_1 = 1$, $B_3 = 2$, và $B_n = 0$ với mọi $n \neq 1, 3$.
+> 6. **Kết luận**: $u(x, t) = e^{-t} \sin x + 2 e^{-9t} \sin(3x)$.
 
 ### Bài 2: Truyền nhiệt biên Neumann cách nhiệt (GT 2026 Tuần 2)
 **Đề bài**: Giải phương trình truyền nhiệt với hai đầu cách nhiệt:
 $$ \begin{cases} u_t = u_{xx} & (0 < x < \pi, t > 0) \\ u_x(0, t) = u_x(\pi, t) = 0 & (t > 0) \\ u(x, 0) = \cos(2x) & (0 < x < \pi) \end{cases} $$
 
-**Phân tích & Hướng dẫn**:
-1. Điều kiện biên Neumann $X'(0) = X'(\pi) = 0$ cho các giá trị riêng $\lambda_n = n^2$ với $n = 0, 1, 2, \dots$
-   - Với $n = 0$: $\lambda_0 = 0$, $X_0(x) = 1$, $T_0(t) = \text{hằng số} = \frac{A_0}{2}$.
-   - Với $n \ge 1$: $X_n(x) = \cos(nx)$, $T_n(t) = e^{-n^2 t}$.
-2. Nghiệm tổng quát dạng chuỗi côsin:
-   $$ u(x, t) = \frac{A_0}{2} + \sum_{n=1}^\infty A_n e^{-n^2 t} \cos(nx) $$
-3. Điều kiện ban đầu tại $t = 0$:
-   $$ u(x, 0) = \frac{A_0}{2} + \sum_{n=1}^\infty A_n \cos(nx) = \cos(2x) $$
-4. Đồng nhất hệ số: $A_2 = 1$, $A_0 = 0$ và tất cả các hệ số khác bằng 0.
-5. **Kết luận**: $u(x, t) = e^{-4t} \cos(2x)$.
-   *(Nhận xét: Tổng nhiệt lượng $\int_0^\pi u(x, t) dx = \int_0^\pi e^{-4t} \cos(2x) dx = 0$ được bảo toàn).*
+> [!hint]- Hướng dẫn
+> 1. Điều kiện biên Neumann $X'(0) = X'(\pi) = 0$ cho các giá trị riêng $\lambda_n = n^2$ với $n = 0, 1, 2, \dots$
+>    - Với $n = 0$: $\lambda_0 = 0$, $X_0(x) = 1$, $T_0(t) = \text{hằng số} = \frac{A_0}{2}$.
+>    - Với $n \ge 1$: $X_n(x) = \cos(nx)$, $T_n(t) = e^{-n^2 t}$.
+> 2. Nghiệm tổng quát dạng chuỗi côsin:
+>    $$ u(x, t) = \frac{A_0}{2} + \sum_{n=1}^\infty A_n e^{-n^2 t} \cos(nx) $$
+> 3. Điều kiện ban đầu tại $t = 0$:
+>    $$ u(x, 0) = \frac{A_0}{2} + \sum_{n=1}^\infty A_n \cos(nx) = \cos(2x) $$
+> 4. Đồng nhất hệ số: $A_2 = 1$, $A_0 = 0$ và tất cả các hệ số khác bằng 0.
+> 5. **Kết luận**: $u(x, t) = e^{-4t} \cos(2x)$.
+>    *(Nhận xét: Tổng nhiệt lượng $\int_0^\pi u(x, t) dx = \int_0^\pi e^{-4t} \cos(2x) dx = 0$ được bảo toàn).*
 
 ### Bài 3: Sóng Dirichlet dao động dây (GT 2026 Tuần 3)
 **Đề bài**: Giải phương trình sóng:
 $$ \begin{cases} u_{tt} = 9 u_{xx} & (0 < x < \pi, t > 0) \\ u(0, t) = u(\pi, t) = 0 & (t > 0) \\ u(x, 0) = 0, \quad u_t(x, 0) = \sin(2x) & (0 < x < \pi) \end{cases} $$
 
-**Phân tích & Hướng dẫn**:
-1. Vận tốc truyền sóng $c = 3$. Chiều dài dây $L = \pi$.
-2. Hệ hàm riêng cho không gian: $X_n(x) = \sin(nx)$.
-3. Phương trình thời gian: $T_n''(t) + (3n)^2 T_n(t) = 0 \implies T_n(t) = A_n \cos(3nt) + B_n \sin(3nt)$.
-4. Do $u(x, 0) = 0 \implies A_n = 0$ với mọi $n$.
-   $$ u(x, t) = \sum_{n=1}^\infty B_n \sin(3nt) \sin(nx) $$
-5. Đạo hàm theo thời gian:
-   $$ u_t(x, 0) = \sum_{n=1}^\infty 3n B_n \sin(nx) = \sin(2x) $$
-6. Đồng nhất hệ số tại $n = 2$:
-   $$ 3(2) B_2 = 1 \implies 6 B_2 = 1 \implies B_2 = \frac{1}{6} $$
-   Các hệ số $B_n = 0$ với mọi $n \neq 2$.
-7. **Kết luận**: $u(x, t) = \frac{1}{6} \sin(6t) \sin(2x)$.
+> [!hint]- Hướng dẫn
+> 1. Vận tốc truyền sóng $c = 3$. Chiều dài dây $L = \pi$.
+> 2. Hệ hàm riêng cho không gian: $X_n(x) = \sin(nx)$.
+> 3. Phương trình thời gian: $T_n''(t) + (3n)^2 T_n(t) = 0 \implies T_n(t) = A_n \cos(3nt) + B_n \sin(3nt)$.
+> 4. Do $u(x, 0) = 0 \implies A_n = 0$ với mọi $n$.
+>    $$ u(x, t) = \sum_{n=1}^\infty B_n \sin(3nt) \sin(nx) $$
+> 5. Đạo hàm theo thời gian:
+>    $$ u_t(x, 0) = \sum_{n=1}^\infty 3n B_n \sin(nx) = \sin(2x) $$
+> 6. Đồng nhất hệ số tại $n = 2$:
+>    $$ 3(2) B_2 = 1 \implies 6 B_2 = 1 \implies B_2 = \frac{1}{6} $$
+>    Các hệ số $B_n = 0$ với mọi $n \neq 2$.
+> 7. **Kết luận**: $u(x, t) = \frac{1}{6} \sin(6t) \sin(2x)$.
 
 ### Bài 4: Công thức d'Alembert trên $\mathbb{R}$ (GT 2026 Tuần 3)
 **Đề bài**: Giải phương trình sóng $u_{tt} = u_{xx}$ trên $\mathbb{R} \times (0, \infty)$ với điều kiện:
 $$ u(x, 0) = \begin{cases} 1 - |x| & \text{với } |x| \le 1 \\ 0 & \text{với } |x| > 1 \end{cases}, \qquad u_t(x, 0) = 0 $$
 
-**Phân tích & Hướng dẫn**:
-1. Áp dụng công thức d'Alembert với $c = 1$ và $g(x) \equiv 0$:
-   $$ u(x, t) = \frac{f(x + t) + f(x - t)}{2} $$
-2. Sóng ban đầu hình tam giác bị tách làm hai sóng độc lập có biên độ bằng một nửa:
-   - Sóng chạy sang trái: $\frac{1}{2} f(x + t)$
-   - Sóng chạy sang phải: $\frac{1}{2} f(x - t)$
-3. Với thời gian $t > 1$, hai đỉnh sóng tách rời nhau hoàn toàn và di chuyển với vận tốc 1.
+> [!hint]- Hướng dẫn
+> 1. Áp dụng công thức d'Alembert với $c = 1$ và $g(x) \equiv 0$:
+>    $$ u(x, t) = \frac{f(x + t) + f(x - t)}{2} $$
+> 2. Sóng ban đầu hình tam giác bị tách làm hai sóng độc lập có biên độ bằng một nửa:
+>    - Sóng chạy sang trái: $\frac{1}{2} f(x + t)$
+>    - Sóng chạy sang phải: $\frac{1}{2} f(x - t)$
+> 3. Với thời gian $t > 1$, hai đỉnh sóng tách rời nhau hoàn toàn và di chuyển với vận tốc 1.
 
 ### Bài 5: Phương trình Laplace trên hình đĩa tròn (Kỷ yếu 2023)
 **Đề bài**: Giải bài toán biên Dirichlet trên hình tròn tâm gốc tọa độ bán kính $R = 2$:
 $$ \begin{cases} \Delta u = 0 & (r < 2, 0 \le \theta < 2\pi) \\ u(2, \theta) = 3\cos\theta + 4\sin(2\theta) & (0 \le \theta < 2\pi) \end{cases} $$
 
-**Phân tích & Hướng dẫn**:
-1. Nghiệm Laplace tổng quát bị chặn trong hình tròn bán kính $R$:
-   $$ u(r, \theta) = \frac{a_0}{2} + \sum_{n=1}^\infty \left(\frac{r}{R}\right)^n (a_n \cos(n\theta) + b_n \sin(n\theta)) $$
-2. Với $R = 2$, tại biên $r = 2$:
-   $$ u(2, \theta) = \frac{a_0}{2} + \sum_{n=1}^\infty (a_n \cos(n\theta) + b_n \sin(n\theta)) = 3\cos\theta + 4\sin(2\theta) $$
-3. Đồng nhất hệ số:
-   - $a_1 = 3$, $b_2 = 4$.
-   - Các hệ số khác bằng 0.
-4. Nghiệm tường minh:
-   $$ u(r, \theta) = 3 \left(\frac{r}{2}\right) \cos\theta + 4 \left(\frac{r}{2}\right)^2 \sin(2\theta) = \frac{3}{2} r\cos\theta + r^2 \sin(2\theta) $$
-5. Viết lại sang tọa độ Descartes ($x = r\cos\theta, y = r\sin\theta, r^2\sin(2\theta) = 2xy$):
-   $$ u(x, y) = \frac{3}{2} x + 2xy $$
-
+> [!hint]- Hướng dẫn
+> 1. Nghiệm Laplace tổng quát bị chặn trong hình tròn bán kính $R$:
+>    $$ u(r, \theta) = \frac{a_0}{2} + \sum_{n=1}^\infty \left(\frac{r}{R}\right)^n (a_n \cos(n\theta) + b_n \sin(n\theta)) $$
+> 2. Với $R = 2$, tại biên $r = 2$:
+>    $$ u(2, \theta) = \frac{a_0}{2} + \sum_{n=1}^\infty (a_n \cos(n\theta) + b_n \sin(n\theta)) = 3\cos\theta + 4\sin(2\theta) $$
+> 3. Đồng nhất hệ số:
+>    - $a_1 = 3$, $b_2 = 4$.
+>    - Các hệ số khác bằng 0.
+> 4. Nghiệm tường minh:
+>    $$ u(r, \theta) = 3 \left(\frac{r}{2}\right) \cos\theta + 4 \left(\frac{r}{2}\right)^2 \sin(2\theta) = \frac{3}{2} r\cos\theta + r^2 \sin(2\theta) $$
+> 5. Viết lại sang tọa độ Descartes ($x = r\cos\theta, y = r\sin\theta, r^2\sin(2\theta) = 2xy$):
+>    $$ u(x, y) = \frac{3}{2} x + 2xy $$
+>
 ---
 
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI

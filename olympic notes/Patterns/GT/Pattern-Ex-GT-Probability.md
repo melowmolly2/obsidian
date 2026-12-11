@@ -45,92 +45,92 @@ related:
 **Đề bài**: Cho $\{X_n\}_{n=1}^\infty$ là dãy các biến ngẫu nhiên độc lập cùng phân phối có $E[X_1] = 0$ và $\operatorname{Var}(X_1) = 1$. Đặt $S_n = \sum_{i=1}^n X_i$. Tính giới hạn:
 $$ L = \lim_{n \to \infty} P(S_n \le \sqrt{n}) $$
 
-**Phân tích & Hướng dẫn**:
-1. Chuẩn hóa biến ngẫu nhiên tổng:
-   Vì $E[S_n] = 0$ và $\operatorname{Var}(S_n) = n \cdot 1 = n$, độ lệch chuẩn là $\sigma_{S_n} = \sqrt{n}$.
-   Biến ngẫu nhiên chuẩn hóa là:
-   $$ Z_n = \frac{S_n - 0}{\sqrt{n}} = \frac{S_n}{\sqrt{n}} $$
-2. Biến đổi biến cố:
-   $$ P(S_n \le \sqrt{n}) = P\left( \frac{S_n}{\sqrt{n}} \le 1 \right) = P(Z_n \le 1) $$
-3. Áp dụng **Định lý Giới Hạn Trung Tâm (CLT)**:
-   $$ Z_n \xrightarrow{d} Z \sim \mathcal{N}(0, 1) $$
-4. Giới hạn xác suất là giá trị hàm phân phối tích lũy chuẩn tại 1:
-   $$ L = \lim_{n \to \infty} P(Z_n \le 1) = \Phi(1) = \frac{1}{\sqrt{2\pi}} \int_{-\infty}^1 e^{-t^2/2} dt \approx 0.8413 $$
-
+> [!hint]- Hướng dẫn
+> 1. Chuẩn hóa biến ngẫu nhiên tổng:
+>    Vì $E[S_n] = 0$ và $\operatorname{Var}(S_n) = n \cdot 1 = n$, độ lệch chuẩn là $\sigma_{S_n} = \sqrt{n}$.
+>    Biến ngẫu nhiên chuẩn hóa là:
+>    $$ Z_n = \frac{S_n - 0}{\sqrt{n}} = \frac{S_n}{\sqrt{n}} $$
+> 2. Biến đổi biến cố:
+>    $$ P(S_n \le \sqrt{n}) = P\left( \frac{S_n}{\sqrt{n}} \le 1 \right) = P(Z_n \le 1) $$
+> 3. Áp dụng **Định lý Giới Hạn Trung Tâm (CLT)**:
+>    $$ Z_n \xrightarrow{d} Z \sim \mathcal{N}(0, 1) $$
+> 4. Giới hạn xác suất là giá trị hàm phân phối tích lũy chuẩn tại 1:
+>    $$ L = \lim_{n \to \infty} P(Z_n \le 1) = \Phi(1) = \frac{1}{\sqrt{2\pi}} \int_{-\infty}^1 e^{-t^2/2} dt \approx 0.8413 $$
+>
 ---
 
 ### Bài 2: Martingale và Định Lý Dừng Doob (Kỷ yếu 2022 GT Bảng B C3)
 **Đề bài**: Cho $\{M_n\}_{n=0}^\infty$ là một Martingale đối với lọc $(\mathcal{F}_n)$ và $\tau$ là một thời điểm dừng bị chặn hầu chắc chắn bởi số nguyên dương $N$ ($P(\tau \le N) = 1$). Chứng minh rằng $E[M_\tau] = E[M_0]$.
 
-**Phân tích & Hướng dẫn**:
-1. Biểu diễn $M_\tau$ dưới dạng tổng phân tích theo các biến cố dừng:
-   $$ M_\tau = \sum_{k=0}^N M_k \mathbf{1}_{\{\tau = k\}} $$
-2. Hoặc biểu diễn qua dãy sai phân $\Delta M_k = M_k - M_{k-1}$:
-   $$ M_\tau = M_0 + \sum_{k=1}^N (M_k - M_{k-1}) \mathbf{1}_{\{\tau \ge k\}} $$
-3. Chú ý rằng biến cố $\{\tau \ge k\} = (\{\tau \le k - 1\})^c$ hoàn toàn đo được đối với $\sigma$-đại số $\mathcal{F}_{k-1}$.
-4. Lấy kỳ vọng hai vế và dùng tính chất tháp:
-   $$ E[(M_k - M_{k-1}) \mathbf{1}_{\{\tau \ge k\}}] = E\left[ E\left[ (M_k - M_{k-1})\mathbf{1}_{\{\tau \ge k\}} \;\middle|\; \mathcal{F}_{k-1} \right] \right] $$
-   $$ = E\left[ \mathbf{1}_{\{\tau \ge k\}} E[M_k - M_{k-1} \mid \mathcal{F}_{k-1}] \right] $$
-5. Theo định nghĩa của Martingale: $E[M_k - M_{k-1} \mid \mathcal{F}_{k-1}] = 0$.
-   Do đó kỳ vọng của mỗi số hạng sai phân đều bằng 0:
-   $$ E[(M_k - M_{k-1})\mathbf{1}_{\{\tau \ge k\}}] = 0 \quad (\forall k = 1, \dots, N) $$
-6. **Kết luận**:
-   $$ E[M_\tau] = E[M_0] + \sum_{k=1}^N 0 = E[M_0] $$
-
+> [!hint]- Hướng dẫn
+> 1. Biểu diễn $M_\tau$ dưới dạng tổng phân tích theo các biến cố dừng:
+>    $$ M_\tau = \sum_{k=0}^N M_k \mathbf{1}_{\{\tau = k\}} $$
+> 2. Hoặc biểu diễn qua dãy sai phân $\Delta M_k = M_k - M_{k-1}$:
+>    $$ M_\tau = M_0 + \sum_{k=1}^N (M_k - M_{k-1}) \mathbf{1}_{\{\tau \ge k\}} $$
+> 3. Chú ý rằng biến cố $\{\tau \ge k\} = (\{\tau \le k - 1\})^c$ hoàn toàn đo được đối với $\sigma$-đại số $\mathcal{F}_{k-1}$.
+> 4. Lấy kỳ vọng hai vế và dùng tính chất tháp:
+>    $$ E[(M_k - M_{k-1}) \mathbf{1}_{\{\tau \ge k\}}] = E\left[ E\left[ (M_k - M_{k-1})\mathbf{1}_{\{\tau \ge k\}} \;\middle|\; \mathcal{F}_{k-1} \right] \right] $$
+>    $$ = E\left[ \mathbf{1}_{\{\tau \ge k\}} E[M_k - M_{k-1} \mid \mathcal{F}_{k-1}] \right] $$
+> 5. Theo định nghĩa của Martingale: $E[M_k - M_{k-1} \mid \mathcal{F}_{k-1}] = 0$.
+>    Do đó kỳ vọng của mỗi số hạng sai phân đều bằng 0:
+>    $$ E[(M_k - M_{k-1})\mathbf{1}_{\{\tau \ge k\}}] = 0 \quad (\forall k = 1, \dots, N) $$
+> 6. **Kết luận**:
+>    $$ E[M_\tau] = E[M_0] + \sum_{k=1}^N 0 = E[M_0] $$
+>
 ---
 
 ### Bài 3: Kỳ Vọng Có Điều Kiện $E[X \mid X + Y]$ (Kỷ yếu 2019 GT Bảng A C3)
 **Đề bài**: Cho $X$ và $Y$ là hai biến ngẫu nhiên độc lập cùng phân phối có kỳ vọng hữu hạn $E[X] = E[Y]$. Tính kỳ vọng có điều kiện $E[X \mid X + Y]$.
 
-**Phân tích & Hướng dẫn**:
-1. Do tính chất đối xứng của hai biến ngẫu nhiên độc lập cùng phân phối $X$ và $Y$:
-   Biến ngẫu nhiên $E[X \mid X + Y]$ và $E[Y \mid X + Y]$ có cùng phân phối và đồng nhất hầu chắc chắn:
-   $$ E[X \mid X + Y] = E[Y \mid X + Y] \quad a.s. $$
-2. Mặt khác, do tính tuyến tính của kỳ vọng có điều kiện:
-   $$ E[X \mid X + Y] + E[Y \mid X + Y] = E[X + Y \mid X + Y] $$
-3. Vì $X + Y$ đo được đối với chính $\sigma$-đại số $\sigma(X + Y)$, ta có:
-   $$ E[X + Y \mid X + Y] = X + Y \quad a.s. $$
-4. Do đó:
-   $$ 2 E[X \mid X + Y] = X + Y \implies E[X \mid X + Y] = \frac{X + Y}{2} \quad a.s. $$
-5. **Kết luận**: $E[X \mid X + Y] = \frac{X + Y}{2}$.
-
+> [!hint]- Hướng dẫn
+> 1. Do tính chất đối xứng của hai biến ngẫu nhiên độc lập cùng phân phối $X$ và $Y$:
+>    Biến ngẫu nhiên $E[X \mid X + Y]$ và $E[Y \mid X + Y]$ có cùng phân phối và đồng nhất hầu chắc chắn:
+>    $$ E[X \mid X + Y] = E[Y \mid X + Y] \quad a.s. $$
+> 2. Mặt khác, do tính tuyến tính của kỳ vọng có điều kiện:
+>    $$ E[X \mid X + Y] + E[Y \mid X + Y] = E[X + Y \mid X + Y] $$
+> 3. Vì $X + Y$ đo được đối với chính $\sigma$-đại số $\sigma(X + Y)$, ta có:
+>    $$ E[X + Y \mid X + Y] = X + Y \quad a.s. $$
+> 4. Do đó:
+>    $$ 2 E[X \mid X + Y] = X + Y \implies E[X \mid X + Y] = \frac{X + Y}{2} \quad a.s. $$
+> 5. **Kết luận**: $E[X \mid X + Y] = \frac{X + Y}{2}$.
+>
 ---
 
 ### Bài 4: Luật Số Lớn Tính Giới Hạn Tích Phân Đa Biến (Kỷ yếu 2018 GT Bảng B C2)
 **Đề bài**: Tính giới hạn:
 $$ I = \lim_{n \to \infty} \int_0^1 \int_0^1 \dots \int_0^1 \frac{x_1^2 + x_2^2 + \dots + x_n^2}{x_1 + x_2 + \dots + x_n} dx_1 dx_2 \dots dx_n $$
 
-**Phân tích & Hướng dẫn**:
-1. Gọi $X_1, X_2, \dots, X_n$ là các biến ngẫu nhiên i.i.d. tuân theo phân phối đều trên $[0, 1]$ ($X_i \sim \mathcal{U}(0, 1)$).
-2. Biểu thức tích phân chính là kỳ vọng:
-   $$ I_n = E\left[ \frac{\sum_{i=1}^n X_i^2}{\sum_{i=1}^n X_i} \right] = E\left[ \frac{\frac{1}{n}\sum_{i=1}^n X_i^2}{\frac{1}{n}\sum_{i=1}^n X_i} \right] $$
-3. Tính các kỳ vọng thành phần:
-   $$ E[X_1] = \int_0^1 x dx = \frac{1}{2} $$
-   $$ E[X_1^2] = \int_0^1 x^2 dx = \frac{1}{3} $$
-4. Theo **Luật Mạnh Số Lớn**:
-   $$ \frac{1}{n}\sum_{i=1}^n X_i \xrightarrow{a.s.} E[X_1] = \frac{1}{2} $$
-   $$ \frac{1}{n}\sum_{i=1}^n X_i^2 \xrightarrow{a.s.} E[X_1^2] = \frac{1}{3} $$
-5. Do đó, tỉ số hội tụ hầu chắc chắn:
-   $$ \frac{\frac{1}{n}\sum X_i^2}{\frac{1}{n}\sum X_i} \xrightarrow{a.s.} \frac{1/3}{1/2} = \frac{2}{3} $$
-6. Áp dụng Định lý Hội tụ Bị chặn Lebesgue (do tỉ số luôn bị chặn trên $[0, 1]$ vì $\sum X_i^2 \le \sum X_i$ với $X_i \in [0, 1]$):
-   $$ I = \lim_{n \to \infty} I_n = \frac{2}{3} $$
-
+> [!hint]- Hướng dẫn
+> 1. Gọi $X_1, X_2, \dots, X_n$ là các biến ngẫu nhiên i.i.d. tuân theo phân phối đều trên $[0, 1]$ ($X_i \sim \mathcal{U}(0, 1)$).
+> 2. Biểu thức tích phân chính là kỳ vọng:
+>    $$ I_n = E\left[ \frac{\sum_{i=1}^n X_i^2}{\sum_{i=1}^n X_i} \right] = E\left[ \frac{\frac{1}{n}\sum_{i=1}^n X_i^2}{\frac{1}{n}\sum_{i=1}^n X_i} \right] $$
+> 3. Tính các kỳ vọng thành phần:
+>    $$ E[X_1] = \int_0^1 x dx = \frac{1}{2} $$
+>    $$ E[X_1^2] = \int_0^1 x^2 dx = \frac{1}{3} $$
+> 4. Theo **Luật Mạnh Số Lớn**:
+>    $$ \frac{1}{n}\sum_{i=1}^n X_i \xrightarrow{a.s.} E[X_1] = \frac{1}{2} $$
+>    $$ \frac{1}{n}\sum_{i=1}^n X_i^2 \xrightarrow{a.s.} E[X_1^2] = \frac{1}{3} $$
+> 5. Do đó, tỉ số hội tụ hầu chắc chắn:
+>    $$ \frac{\frac{1}{n}\sum X_i^2}{\frac{1}{n}\sum X_i} \xrightarrow{a.s.} \frac{1/3}{1/2} = \frac{2}{3} $$
+> 6. Áp dụng Định lý Hội tụ Bị chặn Lebesgue (do tỉ số luôn bị chặn trên $[0, 1]$ vì $\sum X_i^2 \le \sum X_i$ với $X_i \in [0, 1]$):
+>    $$ I = \lim_{n \to \infty} I_n = \frac{2}{3} $$
+>
 ---
 
 ### Bài 7: CLT cho Chuỗi Poisson (Tuyển tập OLP)
 **Đề bài**: Tính giới hạn:
 $$ L = \lim_{n \to \infty} e^{-n} \sum_{k=0}^n \frac{n^k}{k!} $$
 
-**Phân tích & Hướng dẫn**:
-1. Xét $Y_n \sim \operatorname{Poisson}(n)$. Ta có:
-   $$ P(Y_n \le n) = e^{-n} \sum_{k=0}^n \frac{n^k}{k!} $$
-2. Biểu diễn $Y_n = \sum_{i=1}^n X_i$ với $X_i \sim \operatorname{Poisson}(1)$ i.i.d.
-   Khi đó $E[X_1] = 1$ và $\operatorname{Var}(X_1) = 1$.
-3. Theo CLT:
-   $$ \frac{Y_n - n}{\sqrt{n}} \xrightarrow{d} \mathcal{N}(0, 1) $$
-4. Do đó:
-   $$ L = \lim_{n \to \infty} P(Y_n \le n) = \lim_{n \to \infty} P\left( \frac{Y_n - n}{\sqrt{n}} \le 0 \right) = \Phi(0) = \frac{1}{2} $$
-
+> [!hint]- Hướng dẫn
+> 1. Xét $Y_n \sim \operatorname{Poisson}(n)$. Ta có:
+>    $$ P(Y_n \le n) = e^{-n} \sum_{k=0}^n \frac{n^k}{k!} $$
+> 2. Biểu diễn $Y_n = \sum_{i=1}^n X_i$ với $X_i \sim \operatorname{Poisson}(1)$ i.i.d.
+>    Khi đó $E[X_1] = 1$ và $\operatorname{Var}(X_1) = 1$.
+> 3. Theo CLT:
+>    $$ \frac{Y_n - n}{\sqrt{n}} \xrightarrow{d} \mathcal{N}(0, 1) $$
+> 4. Do đó:
+>    $$ L = \lim_{n \to \infty} P(Y_n \le n) = \lim_{n \to \infty} P\left( \frac{Y_n - n}{\sqrt{n}} \le 0 \right) = \Phi(0) = \frac{1}{2} $$
+>
 ---
 
 ### Bài 8: Bước Ngẫu Nhiên và Thời Gian Dừng Phá Sản (Tuyển tập OLP)
@@ -139,35 +139,35 @@ $$ \tau = \inf\{n \ge 0 \mid S_n = a \text{ hoặc } S_n = -b\} $$
 1. Tính xác suất $P(S_\tau = a)$.
 2. Tính kỳ vọng thời gian dừng $E[\tau]$.
 
-**Phân tích & Hướng dẫn**:
-1. Dãy $S_n$ là Martingale. Dùng Doob's OST cho $S_n$:
-   $$ E[S_\tau] = S_0 = 0 \iff a \cdot P(S_\tau = a) + (-b) \cdot P(S_\tau = -b) = 0 $$
-   Đặt $p = P(S_\tau = a)$, vì $P(S_\tau = -b) = 1 - p$:
-   $$ a p - b(1 - p) = 0 \implies (a + b)p = b \implies p = \frac{b}{a + b} $$
-2. Dãy $M_n = S_n^2 - n$ là Martingale. Dùng Doob's OST cho $M_n$:
-   $$ E[S_\tau^2 - \tau] = S_0^2 - 0 = 0 \implies E[\tau] = E[S_\tau^2] $$
-3. Tính $E[S_\tau^2]$:
-   $$ E[S_\tau^2] = a^2 P(S_\tau = a) + (-b)^2 P(S_\tau = -b) = a^2 \left( \frac{b}{a + b} \right) + b^2 \left( \frac{a}{a + b} \right) = \frac{ab(a + b)}{a + b} = ab $$
-4. **Kết luận**: $P(S_\tau = a) = \frac{b}{a + b}$ và $E[\tau] = ab$.
-
+> [!hint]- Hướng dẫn
+> 1. Dãy $S_n$ là Martingale. Dùng Doob's OST cho $S_n$:
+>    $$ E[S_\tau] = S_0 = 0 \iff a \cdot P(S_\tau = a) + (-b) \cdot P(S_\tau = -b) = 0 $$
+>    Đặt $p = P(S_\tau = a)$, vì $P(S_\tau = -b) = 1 - p$:
+>    $$ a p - b(1 - p) = 0 \implies (a + b)p = b \implies p = \frac{b}{a + b} $$
+> 2. Dãy $M_n = S_n^2 - n$ là Martingale. Dùng Doob's OST cho $M_n$:
+>    $$ E[S_\tau^2 - \tau] = S_0^2 - 0 = 0 \implies E[\tau] = E[S_\tau^2] $$
+> 3. Tính $E[S_\tau^2]$:
+>    $$ E[S_\tau^2] = a^2 P(S_\tau = a) + (-b)^2 P(S_\tau = -b) = a^2 \left( \frac{b}{a + b} \right) + b^2 \left( \frac{a}{a + b} \right) = \frac{ab(a + b)}{a + b} = ab $$
+> 4. **Kết luận**: $P(S_\tau = a) = \frac{b}{a + b}$ và $E[\tau] = ab$.
+>
 ---
 
 ### Bài 9: Hàm Đặc Trưng của Phân Phối Chuẩn (Tuyển tập OLP)
 **Đề bài**: Cho $X \sim \mathcal{N}(0, 1)$. Chứng minh rằng hàm đặc trưng của $X$ là $\phi_X(t) = e^{-t^2/2}$.
 
-**Phân tích & Hướng dẫn**:
-1. Theo định nghĩa hàm đặc trưng:
-   $$ \phi_X(t) = E[e^{itX}] = \frac{1}{\sqrt{2\pi}} \int_{-\infty}^{+\infty} e^{itx} e^{-x^2/2} dx $$
-2. Đạo hàm theo tham số $t$ dưới dấu tích phân (hợp lệ do tính khả tích đều):
-   $$ \phi_X'(t) = \frac{1}{\sqrt{2\pi}} \int_{-\infty}^{+\infty} (ix) e^{itx - x^2/2} dx $$
-3. Tích phân từng phần với $u = e^{itx} \implies du = i t e^{itx} dx$ và $dv = x e^{-x^2/2} dx \implies v = -e^{-x^2/2}$:
-   $$ \phi_X'(t) = \frac{i}{\sqrt{2\pi}} \left[ \left. -e^{itx} e^{-x^2/2} \right|_{-\infty}^{+\infty} - \int_{-\infty}^{+\infty} (-e^{-x^2/2})(i t e^{itx}) dx \right] $$
-   $$ = \frac{i}{\sqrt{2\pi}} \left[ 0 + it \int_{-\infty}^{+\infty} e^{itx - x^2/2} dx \right] = -t \cdot \frac{1}{\sqrt{2\pi}} \int_{-\infty}^{+\infty} e^{itx - x^2/2} dx = -t \phi_X(t) $$
-4. Giải phương trình vi phân:
-   $$ \frac{\phi_X'(t)}{\phi_X(t)} = -t \implies \ln \phi_X(t) = -\frac{t^2}{2} + C \implies \phi_X(t) = C e^{-t^2/2} $$
-5. Tại $t = 0$: $\phi_X(0) = E[e^0] = 1 \implies C = 1$.
-6. **Kết luận**: $\phi_X(t) = e^{-t^2/2}$.
-
+> [!hint]- Hướng dẫn
+> 1. Theo định nghĩa hàm đặc trưng:
+>    $$ \phi_X(t) = E[e^{itX}] = \frac{1}{\sqrt{2\pi}} \int_{-\infty}^{+\infty} e^{itx} e^{-x^2/2} dx $$
+> 2. Đạo hàm theo tham số $t$ dưới dấu tích phân (hợp lệ do tính khả tích đều):
+>    $$ \phi_X'(t) = \frac{1}{\sqrt{2\pi}} \int_{-\infty}^{+\infty} (ix) e^{itx - x^2/2} dx $$
+> 3. Tích phân từng phần với $u = e^{itx} \implies du = i t e^{itx} dx$ và $dv = x e^{-x^2/2} dx \implies v = -e^{-x^2/2}$:
+>    $$ \phi_X'(t) = \frac{i}{\sqrt{2\pi}} \left[ \left. -e^{itx} e^{-x^2/2} \right|_{-\infty}^{+\infty} - \int_{-\infty}^{+\infty} (-e^{-x^2/2})(i t e^{itx}) dx \right] $$
+>    $$ = \frac{i}{\sqrt{2\pi}} \left[ 0 + it \int_{-\infty}^{+\infty} e^{itx - x^2/2} dx \right] = -t \cdot \frac{1}{\sqrt{2\pi}} \int_{-\infty}^{+\infty} e^{itx - x^2/2} dx = -t \phi_X(t) $$
+> 4. Giải phương trình vi phân:
+>    $$ \frac{\phi_X'(t)}{\phi_X(t)} = -t \implies \ln \phi_X(t) = -\frac{t^2}{2} + C \implies \phi_X(t) = C e^{-t^2/2} $$
+> 5. Tại $t = 0$: $\phi_X(0) = E[e^0] = 1 \implies C = 1$.
+> 6. **Kết luận**: $\phi_X(t) = e^{-t^2/2}$.
+>
 ---
 
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI

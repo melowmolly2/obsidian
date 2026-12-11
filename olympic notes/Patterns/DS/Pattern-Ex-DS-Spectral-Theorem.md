@@ -43,113 +43,113 @@ related:
 ### Bài 1: Chéo hóa trực giao ma trận có nghiệm bội (DS 2026 Tuần 2)
 **Đề bài**: Cho ma trận đối xứng thực $A = \begin{pmatrix} 3 & 1 & 1 \\ 1 & 3 & 1 \\ 1 & 1 & 3 \end{pmatrix}$. Tìm ma trận trực giao $Q$ và ma trận đường chéo $\Lambda$ sao cho $A = Q \Lambda Q^T$.
 
-**Phân tích & Hướng dẫn**:
-1. Đa thức đặc trưng:
-   $$ \chi_A(\lambda) = \det(\lambda I - A) = \begin{vmatrix} \lambda-3 & -1 & -1 \\ -1 & \lambda-3 & -1 \\ -1 & -1 & \lambda-3 \end{vmatrix} $$
-   Cộng tất cả các dòng vào dòng 1: $(\lambda - 5, \lambda - 5, \lambda - 5)$. Đặt $(\lambda - 5)$ ra ngoài:
-   $$ \chi_A(\lambda) = (\lambda - 5) \begin{vmatrix} 1 & 1 & 1 \\ -1 & \lambda-3 & -1 \\ -1 & -1 & \lambda-3 \end{vmatrix} = (\lambda - 5)(\lambda - 2)^2 $$
-   Các giá trị riêng: $\lambda_1 = 5$ (đơn), $\lambda_2 = \lambda_3 = 2$ (bội 2).
-2. Không gian riêng ứng với $\lambda_1 = 5$:
-   $$ (A - 5I)x = 0 \iff \begin{pmatrix} -2 & 1 & 1 \\ 1 & -2 & 1 \\ 1 & 1 & -2 \end{pmatrix} \begin{pmatrix} x_1 \\ x_2 \\ x_3 \end{pmatrix} = 0 \implies x_1 = x_2 = x_3 $$
-   Vector riêng trực chuẩn: $q_1 = \frac{1}{\sqrt{3}} (1, 1, 1)^T$.
-3. Không gian riêng ứng với $\lambda_2 = 2$:
-   $$ (A - 2I)x = 0 \iff x_1 + x_2 + x_3 = 0 $$
-   Đây là mặt phẳng trực giao với $(1, 1, 1)^T$. Chọn cơ sở bất kỳ: $v_2 = (1, -1, 0)^T$ và $v_3 = (1, 0, -1)^T$.
-4. **Trực chuẩn hóa Gram-Schmidt**:
-   - $u_2 = v_2 = (1, -1, 0)^T \implies q_2 = \frac{1}{\sqrt{2}} (1, -1, 0)^T$.
-   - $u_3 = v_3 - \frac{v_3 \cdot u_2}{\|u_2\|^2} u_2 = (1, 0, -1)^T - \frac{1}{2} (1, -1, 0)^T = \left(\frac{1}{2}, \frac{1}{2}, -1\right)^T$.
-   - Chuẩn hóa: $q_3 = \frac{1}{\sqrt{6}} (1, 1, -2)^T$.
-5. **Kết luận**:
-   $$ Q = \begin{pmatrix} \frac{1}{\sqrt{3}} & \frac{1}{\sqrt{2}} & \frac{1}{\sqrt{6}} \\ \frac{1}{\sqrt{3}} & -\frac{1}{\sqrt{2}} & \frac{1}{\sqrt{6}} \\ \frac{1}{\sqrt{3}} & 0 & -\frac{2}{\sqrt{6}} \end{pmatrix}, \qquad \Lambda = \begin{pmatrix} 5 & 0 & 0 \\ 0 & 2 & 0 \\ 0 & 0 & 2 \end{pmatrix} $$
+> [!hint]- Hướng dẫn
+> 1. Đa thức đặc trưng:
+>    $$ \chi_A(\lambda) = \det(\lambda I - A) = \begin{vmatrix} \lambda-3 & -1 & -1 \\ -1 & \lambda-3 & -1 \\ -1 & -1 & \lambda-3 \end{vmatrix} $$
+>    Cộng tất cả các dòng vào dòng 1: $(\lambda - 5, \lambda - 5, \lambda - 5)$. Đặt $(\lambda - 5)$ ra ngoài:
+>    $$ \chi_A(\lambda) = (\lambda - 5) \begin{vmatrix} 1 & 1 & 1 \\ -1 & \lambda-3 & -1 \\ -1 & -1 & \lambda-3 \end{vmatrix} = (\lambda - 5)(\lambda - 2)^2 $$
+>    Các giá trị riêng: $\lambda_1 = 5$ (đơn), $\lambda_2 = \lambda_3 = 2$ (bội 2).
+> 2. Không gian riêng ứng với $\lambda_1 = 5$:
+>    $$ (A - 5I)x = 0 \iff \begin{pmatrix} -2 & 1 & 1 \\ 1 & -2 & 1 \\ 1 & 1 & -2 \end{pmatrix} \begin{pmatrix} x_1 \\ x_2 \\ x_3 \end{pmatrix} = 0 \implies x_1 = x_2 = x_3 $$
+>    Vector riêng trực chuẩn: $q_1 = \frac{1}{\sqrt{3}} (1, 1, 1)^T$.
+> 3. Không gian riêng ứng với $\lambda_2 = 2$:
+>    $$ (A - 2I)x = 0 \iff x_1 + x_2 + x_3 = 0 $$
+>    Đây là mặt phẳng trực giao với $(1, 1, 1)^T$. Chọn cơ sở bất kỳ: $v_2 = (1, -1, 0)^T$ và $v_3 = (1, 0, -1)^T$.
+> 4. **Trực chuẩn hóa Gram-Schmidt**:
+>    - $u_2 = v_2 = (1, -1, 0)^T \implies q_2 = \frac{1}{\sqrt{2}} (1, -1, 0)^T$.
+>    - $u_3 = v_3 - \frac{v_3 \cdot u_2}{\|u_2\|^2} u_2 = (1, 0, -1)^T - \frac{1}{2} (1, -1, 0)^T = \left(\frac{1}{2}, \frac{1}{2}, -1\right)^T$.
+>    - Chuẩn hóa: $q_3 = \frac{1}{\sqrt{6}} (1, 1, -2)^T$.
+> 5. **Kết luận**:
+>    $$ Q = \begin{pmatrix} \frac{1}{\sqrt{3}} & \frac{1}{\sqrt{2}} & \frac{1}{\sqrt{6}} \\ \frac{1}{\sqrt{3}} & -\frac{1}{\sqrt{2}} & \frac{1}{\sqrt{6}} \\ \frac{1}{\sqrt{3}} & 0 & -\frac{2}{\sqrt{6}} \end{pmatrix}, \qquad \Lambda = \begin{pmatrix} 5 & 0 & 0 \\ 0 & 2 & 0 \\ 0 & 0 & 2 \end{pmatrix} $$
 
 ### Bài 2: Khai triển SVD của ma trận chữ nhật (DS 2026 Tuần 2)
 **Đề bài**: Tìm khai triển SVD của ma trận $A = \begin{pmatrix} 1 & 1 \\ 0 & 1 \\ -1 & 1 \end{pmatrix}$.
 
-**Phân tích & Hướng dẫn**:
-1. Tính ma trận đối xứng $A^T A \in M_2(\mathbb{R})$:
-   $$ A^T A = \begin{pmatrix} 1 & 0 & -1 \\ 1 & 1 & 1 \end{pmatrix} \begin{pmatrix} 1 & 1 \\ 0 & 1 \\ -1 & 1 \end{pmatrix} = \begin{pmatrix} 2 & 0 \\ 0 & 3 \end{pmatrix} $$
-2. Các giá trị riêng của $A^T A$: $\lambda_1 = 3, \lambda_2 = 2$.
-   Các giá trị kỳ dị (sắp xếp giảm dần):
-   $$ \sigma_1 = \sqrt{3}, \qquad \sigma_2 = \sqrt{2} $$
-3. Ma trận $\Sigma \in M_{3 \times 2}(\mathbb{R})$:
-   $$ \Sigma = \begin{pmatrix} \sqrt{3} & 0 \\ 0 & \sqrt{2} \\ 0 & 0 \end{pmatrix} $$
-4. Các vector kỳ dị phải (vector riêng trực chuẩn của $A^T A$):
-   Vì $A^T A$ đã là ma trận đường chéo, vector riêng ứng với $\lambda_1 = 3$ là $v_1 = (0, 1)^T$, ứng với $\lambda_2 = 2$ là $v_2 = (1, 0)^T$.
-   $$ V = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix} $$
-5. Các vector kỳ dị trái $u_1, u_2 \in \mathbb{R}^3$:
-   $$ u_1 = \frac{1}{\sigma_1} A v_1 = \frac{1}{\sqrt{3}} \begin{pmatrix} 1 & 1 \\ 0 & 1 \\ -1 & 1 \end{pmatrix} \begin{pmatrix} 0 \\ 1 \end{pmatrix} = \frac{1}{\sqrt{3}} \begin{pmatrix} 1 \\ 1 \\ 1 \end{pmatrix} $$
-   $$ u_2 = \frac{1}{\sigma_2} A v_2 = \frac{1}{\sqrt{2}} \begin{pmatrix} 1 & 1 \\ 0 & 1 \\ -1 & 1 \end{pmatrix} \begin{pmatrix} 1 \\ 0 \end{pmatrix} = \frac{1}{\sqrt{2}} \begin{pmatrix} 1 \\ 0 \\ -1 \end{pmatrix} $$
-6. Tìm vector trực chuẩn $u_3$ bổ sung cho không gian $\mathbb{R}^3$ ($u_3 \perp u_1, u_2$):
-   Tích có hướng: $u_1 \times u_2 = \frac{1}{\sqrt{6}} (-1, 2, -1)^T \implies u_3 = \frac{1}{\sqrt{6}} (-1, 2, -1)^T$.
-7. Ghép thành ma trận trực giao $U \in O(3)$:
-   $$ U = \begin{pmatrix} \frac{1}{\sqrt{3}} & \frac{1}{\sqrt{2}} & -\frac{1}{\sqrt{6}} \\ \frac{1}{\sqrt{3}} & 0 & \frac{2}{\sqrt{6}} \\ \frac{1}{\sqrt{3}} & -\frac{1}{\sqrt{2}} & -\frac{1}{\sqrt{6}} \end{pmatrix} $$
-8. Kiểm tra lại đẳng thức $A = U \Sigma V^T$.
+> [!hint]- Hướng dẫn
+> 1. Tính ma trận đối xứng $A^T A \in M_2(\mathbb{R})$:
+>    $$ A^T A = \begin{pmatrix} 1 & 0 & -1 \\ 1 & 1 & 1 \end{pmatrix} \begin{pmatrix} 1 & 1 \\ 0 & 1 \\ -1 & 1 \end{pmatrix} = \begin{pmatrix} 2 & 0 \\ 0 & 3 \end{pmatrix} $$
+> 2. Các giá trị riêng của $A^T A$: $\lambda_1 = 3, \lambda_2 = 2$.
+>    Các giá trị kỳ dị (sắp xếp giảm dần):
+>    $$ \sigma_1 = \sqrt{3}, \qquad \sigma_2 = \sqrt{2} $$
+> 3. Ma trận $\Sigma \in M_{3 \times 2}(\mathbb{R})$:
+>    $$ \Sigma = \begin{pmatrix} \sqrt{3} & 0 \\ 0 & \sqrt{2} \\ 0 & 0 \end{pmatrix} $$
+> 4. Các vector kỳ dị phải (vector riêng trực chuẩn của $A^T A$):
+>    Vì $A^T A$ đã là ma trận đường chéo, vector riêng ứng với $\lambda_1 = 3$ là $v_1 = (0, 1)^T$, ứng với $\lambda_2 = 2$ là $v_2 = (1, 0)^T$.
+>    $$ V = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix} $$
+> 5. Các vector kỳ dị trái $u_1, u_2 \in \mathbb{R}^3$:
+>    $$ u_1 = \frac{1}{\sigma_1} A v_1 = \frac{1}{\sqrt{3}} \begin{pmatrix} 1 & 1 \\ 0 & 1 \\ -1 & 1 \end{pmatrix} \begin{pmatrix} 0 \\ 1 \end{pmatrix} = \frac{1}{\sqrt{3}} \begin{pmatrix} 1 \\ 1 \\ 1 \end{pmatrix} $$
+>    $$ u_2 = \frac{1}{\sigma_2} A v_2 = \frac{1}{\sqrt{2}} \begin{pmatrix} 1 & 1 \\ 0 & 1 \\ -1 & 1 \end{pmatrix} \begin{pmatrix} 1 \\ 0 \end{pmatrix} = \frac{1}{\sqrt{2}} \begin{pmatrix} 1 \\ 0 \\ -1 \end{pmatrix} $$
+> 6. Tìm vector trực chuẩn $u_3$ bổ sung cho không gian $\mathbb{R}^3$ ($u_3 \perp u_1, u_2$):
+>    Tích có hướng: $u_1 \times u_2 = \frac{1}{\sqrt{6}} (-1, 2, -1)^T \implies u_3 = \frac{1}{\sqrt{6}} (-1, 2, -1)^T$.
+> 7. Ghép thành ma trận trực giao $U \in O(3)$:
+>    $$ U = \begin{pmatrix} \frac{1}{\sqrt{3}} & \frac{1}{\sqrt{2}} & -\frac{1}{\sqrt{6}} \\ \frac{1}{\sqrt{3}} & 0 & \frac{2}{\sqrt{6}} \\ \frac{1}{\sqrt{3}} & -\frac{1}{\sqrt{2}} & -\frac{1}{\sqrt{6}} \end{pmatrix} $$
+> 8. Kiểm tra lại đẳng thức $A = U \Sigma V^T$.
 
 ### Bài 3: Cực trị thương số Rayleigh (Kỷ yếu 2023 ĐS Bảng A C2)
 **Đề bài**: Cho ma trận $A = \begin{pmatrix} 4 & 1 \\ 1 & 2 \end{pmatrix}$. Tìm giá trị lớn nhất và giá trị nhỏ nhất của thương số Rayleigh $R_A(x) = \frac{x^T A x}{x^T x}$ trên $\mathbb{R}^2 \setminus \{0\}$.
 
-**Phân tích & Hướng dẫn**:
-1. Tính đa thức đặc trưng:
-   $$ \det(\lambda I - A) = \begin{vmatrix} \lambda - 4 & -1 \\ -1 & \lambda - 2 \end{vmatrix} = (\lambda - 4)(\lambda - 2) - 1 = \lambda^2 - 6\lambda + 7 = 0 $$
-2. Các giá trị riêng:
-   $$ \lambda_{1, 2} = \frac{6 \pm \sqrt{36 - 28}}{2} = 3 \pm \sqrt{2} $$
-   $$ \lambda_{\min} = 3 - \sqrt{2}, \qquad \lambda_{\max} = 3 + \sqrt{2} $$
-3. Theo tính chất cực trị của thương số Rayleigh:
-   $$ \min_{x \neq 0} R_A(x) = \lambda_{\min} = 3 - \sqrt{2} $$
-   $$ \max_{x \neq 0} R_A(x) = \lambda_{\max} = 3 + \sqrt{2} $$
-4. Các điểm đạt cực trị tương ứng là các vector riêng chuẩn hóa của $\lambda_{\min}$ và $\lambda_{\max}$.
+> [!hint]- Hướng dẫn
+> 1. Tính đa thức đặc trưng:
+>    $$ \det(\lambda I - A) = \begin{vmatrix} \lambda - 4 & -1 \\ -1 & \lambda - 2 \end{vmatrix} = (\lambda - 4)(\lambda - 2) - 1 = \lambda^2 - 6\lambda + 7 = 0 $$
+> 2. Các giá trị riêng:
+>    $$ \lambda_{1, 2} = \frac{6 \pm \sqrt{36 - 28}}{2} = 3 \pm \sqrt{2} $$
+>    $$ \lambda_{\min} = 3 - \sqrt{2}, \qquad \lambda_{\max} = 3 + \sqrt{2} $$
+> 3. Theo tính chất cực trị của thương số Rayleigh:
+>    $$ \min_{x \neq 0} R_A(x) = \lambda_{\min} = 3 - \sqrt{2} $$
+>    $$ \max_{x \neq 0} R_A(x) = \lambda_{\max} = 3 + \sqrt{2} $$
+> 4. Các điểm đạt cực trị tương ứng là các vector riêng chuẩn hóa của $\lambda_{\min}$ và $\lambda_{\max}$.
 
 ### Bài 4: Kiểm tra xác định dương bằng Tiêu chuẩn Sylvester (Kỷ yếu 2022)
 **Đề bài**: Tìm tất cả tham số thực $a$ để ma trận sau là xác định dương:
 $$ A = \begin{pmatrix} 2 & 1 & 0 \\ 1 & a & 1 \\ 0 & 1 & 2 \end{pmatrix} $$
 
-**Phân tích & Hướng dẫn**:
-1. Ma trận $A$ là ma trận đối xứng thực với mọi $a \in \mathbb{R}$.
-2. Áp dụng tiêu chuẩn Sylvester: $A \succ 0 \iff$ tất cả các định thức con chính góc $\Delta_1, \Delta_2, \Delta_3 > 0$.
-   - $\Delta_1 = 2 > 0$ (luôn thỏa mãn).
-   - $\Delta_2 = \begin{vmatrix} 2 & 1 \\ 1 & a \end{vmatrix} = 2a - 1 > 0 \iff a > \frac{1}{2}$.
-   - $\Delta_3 = \det(A)$: Khai triển theo dòng 1:
-     $$ \det(A) = 2 \begin{vmatrix} a & 1 \\ 1 & 2 \end{vmatrix} - 1 \begin{vmatrix} 1 & 1 \\ 0 & 2 \end{vmatrix} = 2(2a - 1) - 2 = 4a - 4 $$
-     Điều kiện: $4a - 4 > 0 \iff a > 1$.
-3. Kết hợp các điều kiện: $a > 1$.
+> [!hint]- Hướng dẫn
+> 1. Ma trận $A$ là ma trận đối xứng thực với mọi $a \in \mathbb{R}$.
+> 2. Áp dụng tiêu chuẩn Sylvester: $A \succ 0 \iff$ tất cả các định thức con chính góc $\Delta_1, \Delta_2, \Delta_3 > 0$.
+>    - $\Delta_1 = 2 > 0$ (luôn thỏa mãn).
+>    - $\Delta_2 = \begin{vmatrix} 2 & 1 \\ 1 & a \end{vmatrix} = 2a - 1 > 0 \iff a > \frac{1}{2}$.
+>    - $\Delta_3 = \det(A)$: Khai triển theo dòng 1:
+>      $$ \det(A) = 2 \begin{vmatrix} a & 1 \\ 1 & 2 \end{vmatrix} - 1 \begin{vmatrix} 1 & 1 \\ 0 & 2 \end{vmatrix} = 2(2a - 1) - 2 = 4a - 4 $$
+>      Điều kiện: $4a - 4 > 0 \iff a > 1$.
+> 3. Kết hợp các điều kiện: $a > 1$.
    **Kết luận**: $A$ xác định dương khi và chỉ khi $a > 1$.
 
 ### Bài 5: Chéo hóa unita ma trận chuẩn tắc (Kỷ yếu 2019)
 **Đề bài**: Cho ma trận phức $A = \begin{pmatrix} 1 & i \\ -i & 1 \end{pmatrix}$. Chứng minh $A$ chuẩn tắc và tìm phép chéo hóa unita $A = U \Lambda U^*$.
 
-**Phân tích & Hướng dẫn**:
-1. Tính ma trận liên hợp phức $A^*$:
-   $$ A^* = \overline{A}^T = \begin{pmatrix} 1 & -i \\ i & 1 \end{pmatrix}^T = \begin{pmatrix} 1 & i \\ -i & 1 \end{pmatrix} = A $$
-   Vì $A^* = A$, $A$ là ma trận Hermitian, do đó $A$ là ma trận chuẩn tắc ($A^* A = A A^*$).
-2. Tìm các giá trị riêng:
-   $$ \det(\lambda I - A) = \begin{vmatrix} \lambda - 1 & -i \\ i & \lambda - 1 \end{vmatrix} = (\lambda - 1)^2 - (-i)(i) = (\lambda - 1)^2 - 1 = \lambda(\lambda - 2) = 0 $$
-   Các giá trị riêng: $\lambda_1 = 0, \lambda_2 = 2$ (đều là số thực).
-3. Tìm các vector riêng trực chuẩn:
-   - Với $\lambda_1 = 0$: $(A - 0I)x = 0 \iff x_1 + i x_2 = 0 \implies x_1 = -i x_2$.
-     Chọn $x_2 = 1 \implies x = (-i, 1)^T$. Chuẩn hóa: $u_1 = \frac{1}{\sqrt{2}} (-i, 1)^T$.
-   - Với $\lambda_2 = 2$: $(A - 2I)x = 0 \iff -x_1 + i x_2 = 0 \implies x_1 = i x_2$.
-     Chọn $x_2 = 1 \implies x = (i, 1)^T$. Chuẩn hóa: $u_2 = \frac{1}{\sqrt{2}} (i, 1)^T$.
-4. Ma trận unita $U$ và ma trận đường chéo $\Lambda$:
-   $$ U = \frac{1}{\sqrt{2}} \begin{pmatrix} -i & i \\ 1 & 1 \end{pmatrix}, \qquad \Lambda = \begin{pmatrix} 0 & 0 \\ 0 & 2 \end{pmatrix} $$
-   Kiểm tra: $U^* U = I_2$ và $U \Lambda U^* = A$.
+> [!hint]- Hướng dẫn
+> 1. Tính ma trận liên hợp phức $A^*$:
+>    $$ A^* = \overline{A}^T = \begin{pmatrix} 1 & -i \\ i & 1 \end{pmatrix}^T = \begin{pmatrix} 1 & i \\ -i & 1 \end{pmatrix} = A $$
+>    Vì $A^* = A$, $A$ là ma trận Hermitian, do đó $A$ là ma trận chuẩn tắc ($A^* A = A A^*$).
+> 2. Tìm các giá trị riêng:
+>    $$ \det(\lambda I - A) = \begin{vmatrix} \lambda - 1 & -i \\ i & \lambda - 1 \end{vmatrix} = (\lambda - 1)^2 - (-i)(i) = (\lambda - 1)^2 - 1 = \lambda(\lambda - 2) = 0 $$
+>    Các giá trị riêng: $\lambda_1 = 0, \lambda_2 = 2$ (đều là số thực).
+> 3. Tìm các vector riêng trực chuẩn:
+>    - Với $\lambda_1 = 0$: $(A - 0I)x = 0 \iff x_1 + i x_2 = 0 \implies x_1 = -i x_2$.
+>      Chọn $x_2 = 1 \implies x = (-i, 1)^T$. Chuẩn hóa: $u_1 = \frac{1}{\sqrt{2}} (-i, 1)^T$.
+>    - Với $\lambda_2 = 2$: $(A - 2I)x = 0 \iff -x_1 + i x_2 = 0 \implies x_1 = i x_2$.
+>      Chọn $x_2 = 1 \implies x = (i, 1)^T$. Chuẩn hóa: $u_2 = \frac{1}{\sqrt{2}} (i, 1)^T$.
+> 4. Ma trận unita $U$ và ma trận đường chéo $\Lambda$:
+>    $$ U = \frac{1}{\sqrt{2}} \begin{pmatrix} -i & i \\ 1 & 1 \end{pmatrix}, \qquad \Lambda = \begin{pmatrix} 0 & 0 \\ 0 & 2 \end{pmatrix} $$
+>    Kiểm tra: $U^* U = I_2$ và $U \Lambda U^* = A$.
 
 ### Bài 8: Giả nghịch đảo Moore-Penrose từ SVD
 **Đề bài**: Cho ma trận $A = \begin{pmatrix} 1 & 0 \\ 0 & 1 \\ 0 & 0 \end{pmatrix}$. Tìm giả nghịch đảo Moore-Penrose $A^+$.
 
-**Phân tích & Hướng dẫn**:
-1. Khai triển SVD của $A$:
-   $$ A = U \Sigma V^T $$
-   với $U = I_3$, $V = I_2$, $\Sigma = \begin{pmatrix} 1 & 0 \\ 0 & 1 \\ 0 & 0 \end{pmatrix}$.
-2. Nghịch đảo ma trận giá trị kỳ dị: $\Sigma^+$ có được bằng cách chuyển vị $\Sigma$ và nghịch đảo các phần tử khác 0 trên đường chéo:
-   $$ \Sigma^+ = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix} $$
-3. Giả nghịch đảo:
-   $$ A^+ = V \Sigma^+ U^T = I_2 \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix} I_3 = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix} $$
-4. Kiểm tra lại 4 điều kiện Penrose:
-   - $A A^+ A = A$
-   - $A^+ A A^+ = A^+$
-   - $(A A^+)^T = A A^+$ (hình chiếu lên cột của $A$)
-   - $(A^+ A)^T = A^+ A = I_2$
-
+> [!hint]- Hướng dẫn
+> 1. Khai triển SVD của $A$:
+>    $$ A = U \Sigma V^T $$
+>    với $U = I_3$, $V = I_2$, $\Sigma = \begin{pmatrix} 1 & 0 \\ 0 & 1 \\ 0 & 0 \end{pmatrix}$.
+> 2. Nghịch đảo ma trận giá trị kỳ dị: $\Sigma^+$ có được bằng cách chuyển vị $\Sigma$ và nghịch đảo các phần tử khác 0 trên đường chéo:
+>    $$ \Sigma^+ = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix} $$
+> 3. Giả nghịch đảo:
+>    $$ A^+ = V \Sigma^+ U^T = I_2 \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix} I_3 = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix} $$
+> 4. Kiểm tra lại 4 điều kiện Penrose:
+>    - $A A^+ A = A$
+>    - $A^+ A A^+ = A^+$
+>    - $(A A^+)^T = A A^+$ (hình chiếu lên cột của $A$)
+>    - $(A^+ A)^T = A^+ A = I_2$
+>
 ---
 
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI

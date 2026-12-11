@@ -45,166 +45,166 @@ related:
 **Đề bài**: Tìm khai triển tiệm cận khi $\lambda \to +\infty$ của tích phân:
 $$ I(\lambda) = \int_0^\infty e^{-\lambda x} x^2 dx $$
 
-**Phân tích & Hướng dẫn**:
-1. Đổi biến $u = \lambda x \implies x = \frac{u}{\lambda}, dx = \frac{du}{\lambda}$.
-2. Thay vào tích phân:
-   $$ I(\lambda) = \int_0^\infty e^{-u} \left(\frac{u}{\lambda}\right)^2 \frac{du}{\lambda} = \frac{1}{\lambda^3} \int_0^\infty u^2 e^{-u} du $$
-3. Nhận dạng hàm Gamma:
-   $$ \int_0^\infty u^2 e^{-u} du = \Gamma(3) = 2! = 2 $$
-4. **Kết luận**:
-   $$ I(\lambda) = \frac{2}{\lambda^3} $$
-   (Trường hợp này tích phân tính được chính xác tuyệt đối với mọi $\lambda > 0$).
-
+> [!hint]- Hướng dẫn
+> 1. Đổi biến $u = \lambda x \implies x = \frac{u}{\lambda}, dx = \frac{du}{\lambda}$.
+> 2. Thay vào tích phân:
+>    $$ I(\lambda) = \int_0^\infty e^{-u} \left(\frac{u}{\lambda}\right)^2 \frac{du}{\lambda} = \frac{1}{\lambda^3} \int_0^\infty u^2 e^{-u} du $$
+> 3. Nhận dạng hàm Gamma:
+>    $$ \int_0^\infty u^2 e^{-u} du = \Gamma(3) = 2! = 2 $$
+> 4. **Kết luận**:
+>    $$ I(\lambda) = \frac{2}{\lambda^3} $$
+>    (Trường hợp này tích phân tính được chính xác tuyệt đối với mọi $\lambda > 0$).
+>
 ---
 
 ### Bài 2: Phương Pháp Laplace Tại Mút Biên $x = 0$ (GT 2026 Tuần 5)
 **Đề bài**: Khai triển tiệm cận khi $\lambda \to +\infty$ của tích phân $I(\lambda) = \int_0^\infty e^{-\lambda x^2} dx$.
 
-**Phân tích & Hướng dẫn**:
-1. Hàm số ở số mũ là $f(x) = x^2$ trên $[0, +\infty)$.
-2. Cực tiểu toàn cục đạt tại mút biên trái $x = 0$ với $f(0) = 0$.
-3. Tính các đạo hàm tại 0:
-   $$ f'(0) = 0, \qquad f''(0) = 2 > 0 $$
-4. Vì cực tiểu nằm tại mút biên và $f'(0) = 0$, áp dụng công thức Laplace cho mút biên:
-   $$ I(\lambda) \sim \frac{1}{2} g(0) e^{-\lambda f(0)} \sqrt{\frac{2\pi}{\lambda f''(0)}} = \frac{1}{2} \cdot 1 \cdot e^0 \cdot \sqrt{\frac{2\pi}{2\lambda}} = \frac{1}{2} \sqrt{\frac{\pi}{\lambda}} $$
-5. Kiểm tra bằng cách đổi biến chính xác:
-   Đặt $t = \lambda x^2 \implies x = \lambda^{-1/2} t^{1/2}, dx = \frac{1}{2} \lambda^{-1/2} t^{-1/2} dt$.
-   $$ I(\lambda) = \frac{1}{2} \lambda^{-1/2} \int_0^\infty e^{-t} t^{-1/2} dt = \frac{1}{2} \lambda^{-1/2} \Gamma(1/2) = \frac{\sqrt{\pi}}{2\sqrt{\lambda}} $$
-6. **Kết luận**: $I(\lambda) = \frac{\sqrt{\pi}}{2\sqrt{\lambda}}$.
-
+> [!hint]- Hướng dẫn
+> 1. Hàm số ở số mũ là $f(x) = x^2$ trên $[0, +\infty)$.
+> 2. Cực tiểu toàn cục đạt tại mút biên trái $x = 0$ với $f(0) = 0$.
+> 3. Tính các đạo hàm tại 0:
+>    $$ f'(0) = 0, \qquad f''(0) = 2 > 0 $$
+> 4. Vì cực tiểu nằm tại mút biên và $f'(0) = 0$, áp dụng công thức Laplace cho mút biên:
+>    $$ I(\lambda) \sim \frac{1}{2} g(0) e^{-\lambda f(0)} \sqrt{\frac{2\pi}{\lambda f''(0)}} = \frac{1}{2} \cdot 1 \cdot e^0 \cdot \sqrt{\frac{2\pi}{2\lambda}} = \frac{1}{2} \sqrt{\frac{\pi}{\lambda}} $$
+> 5. Kiểm tra bằng cách đổi biến chính xác:
+>    Đặt $t = \lambda x^2 \implies x = \lambda^{-1/2} t^{1/2}, dx = \frac{1}{2} \lambda^{-1/2} t^{-1/2} dt$.
+>    $$ I(\lambda) = \frac{1}{2} \lambda^{-1/2} \int_0^\infty e^{-t} t^{-1/2} dt = \frac{1}{2} \lambda^{-1/2} \Gamma(1/2) = \frac{\sqrt{\pi}}{2\sqrt{\lambda}} $$
+> 6. **Kết luận**: $I(\lambda) = \frac{\sqrt{\pi}}{2\sqrt{\lambda}}$.
+>
 ---
 
 ### Bài 3: Khai Triển Tiệm Cận Của $\int_0^\infty e^{-\lambda x^p} dx$ (Kỷ yếu 2023 GT Bảng B C2)
 **Đề bài**: Cho $p > 0$. Tìm khai triển tiệm cận khi $\lambda \to +\infty$ của tích phân:
 $$ I(\lambda) = \int_0^\infty e^{-\lambda x^p} dx $$
 
-**Phân tích & Hướng dẫn**:
-1. Đổi biến $t = \lambda x^p \implies x = \left(\frac{t}{\lambda}\right)^{1/p} = \lambda^{-1/p} t^{1/p}$.
-2. Vi phân:
-   $$ dx = \frac{1}{p} \lambda^{-1/p} t^{\frac{1}{p} - 1} dt $$
-3. Thay vào tích phân:
-   $$ I(\lambda) = \frac{1}{p} \lambda^{-1/p} \int_0^\infty e^{-t} t^{\frac{1}{p} - 1} dt $$
-4. Nhận dạng tích phân Euler loại 2 (Hàm Gamma):
-   $$ \int_0^\infty e^{-t} t^{\frac{1}{p} - 1} dt = \Gamma\left(\frac{1}{p}\right) $$
-5. **Kết luận**:
-   $$ I(\lambda) = \frac{1}{p} \Gamma\left(\frac{1}{p}\right) \lambda^{-1/p} = \Gamma\left(1 + \frac{1}{p}\right) \lambda^{-1/p} $$
-
+> [!hint]- Hướng dẫn
+> 1. Đổi biến $t = \lambda x^p \implies x = \left(\frac{t}{\lambda}\right)^{1/p} = \lambda^{-1/p} t^{1/p}$.
+> 2. Vi phân:
+>    $$ dx = \frac{1}{p} \lambda^{-1/p} t^{\frac{1}{p} - 1} dt $$
+> 3. Thay vào tích phân:
+>    $$ I(\lambda) = \frac{1}{p} \lambda^{-1/p} \int_0^\infty e^{-t} t^{\frac{1}{p} - 1} dt $$
+> 4. Nhận dạng tích phân Euler loại 2 (Hàm Gamma):
+>    $$ \int_0^\infty e^{-t} t^{\frac{1}{p} - 1} dt = \Gamma\left(\frac{1}{p}\right) $$
+> 5. **Kết luận**:
+>    $$ I(\lambda) = \frac{1}{p} \Gamma\left(\frac{1}{p}\right) \lambda^{-1/p} = \Gamma\left(1 + \frac{1}{p}\right) \lambda^{-1/p} $$
+>
 ---
 
 ### Bài 4: Hai Cực Tiểu Đối Xứng (Kỷ yếu 2022 GT Bảng A C2)
 **Đề bài**: Tìm số hạng tiệm cận dẫn đầu khi $\lambda \to +\infty$ của tích phân:
 $$ I(\lambda) = \int_{-\infty}^{+\infty} e^{-\lambda (x^4 - 2x^2)} dx $$
 
-**Phân tích & Hướng dẫn**:
-1. Khảo sát hàm số $f(x) = x^4 - 2x^2$ trên $\mathbb{R}$:
-   $$ f'(x) = 4x(x^2 - 1) = 0 \iff x \in \{-1, 0, 1\} $$
-2. Tính giá trị:
-   - Tại $x = 0$: $f(0) = 0$ (cực đại địa phương).
-   - Tại $x = 1$: $f(1) = -1$ (cực tiểu toàn cục).
-   - Tại $x = -1$: $f(-1) = -1$ (cực tiểu toàn cục).
-3. Vì $f(x)$ đạt cùng giá trị nhỏ nhất toàn cục $f_{min} = -1$ tại hai điểm đối xứng $x = \pm 1$, cả hai điểm đều đóng góp ngang nhau vào tiệm cận của tích phân.
-4. Tính đạo hàm cấp hai tại hai cực tiểu:
-   $$ f''(x) = 12x^2 - 4 \implies f''(1) = f''(-1) = 12 - 4 = 8 > 0 $$
-5. Cả hai điểm đều là điểm trong của miền tích phân $(-\infty, +\infty)$.
-   Áp dụng phương pháp Laplace nội tại mỗi điểm:
-   $$ I_1(\lambda) \sim e^{-\lambda f(1)} \sqrt{\frac{2\pi}{\lambda f''(1)}} = e^\lambda \sqrt{\frac{2\pi}{8\lambda}} = e^\lambda \sqrt{\frac{\pi}{4\lambda}} = \frac{\sqrt{\pi}}{2} \frac{e^\lambda}{\sqrt{\lambda}} $$
-   $$ I_2(\lambda) \sim e^{-\lambda f(-1)} \sqrt{\frac{2\pi}{\lambda f''(-1)}} = \frac{\sqrt{\pi}}{2} \frac{e^\lambda}{\sqrt{\lambda}} $$
-6. Tổng đóng góp tiệm cận:
-   $$ I(\lambda) \sim I_1(\lambda) + I_2(\lambda) = 2 \times \frac{\sqrt{\pi}}{2} \frac{e^\lambda}{\sqrt{\lambda}} = \sqrt{\frac{\pi}{\lambda}} e^\lambda $$
-7. **Kết luận**: $I(\lambda) \sim \sqrt{\frac{\pi}{\lambda}} e^\lambda$ khi $\lambda \to +\infty$.
-
+> [!hint]- Hướng dẫn
+> 1. Khảo sát hàm số $f(x) = x^4 - 2x^2$ trên $\mathbb{R}$:
+>    $$ f'(x) = 4x(x^2 - 1) = 0 \iff x \in \{-1, 0, 1\} $$
+> 2. Tính giá trị:
+>    - Tại $x = 0$: $f(0) = 0$ (cực đại địa phương).
+>    - Tại $x = 1$: $f(1) = -1$ (cực tiểu toàn cục).
+>    - Tại $x = -1$: $f(-1) = -1$ (cực tiểu toàn cục).
+> 3. Vì $f(x)$ đạt cùng giá trị nhỏ nhất toàn cục $f_{min} = -1$ tại hai điểm đối xứng $x = \pm 1$, cả hai điểm đều đóng góp ngang nhau vào tiệm cận của tích phân.
+> 4. Tính đạo hàm cấp hai tại hai cực tiểu:
+>    $$ f''(x) = 12x^2 - 4 \implies f''(1) = f''(-1) = 12 - 4 = 8 > 0 $$
+> 5. Cả hai điểm đều là điểm trong của miền tích phân $(-\infty, +\infty)$.
+>    Áp dụng phương pháp Laplace nội tại mỗi điểm:
+>    $$ I_1(\lambda) \sim e^{-\lambda f(1)} \sqrt{\frac{2\pi}{\lambda f''(1)}} = e^\lambda \sqrt{\frac{2\pi}{8\lambda}} = e^\lambda \sqrt{\frac{\pi}{4\lambda}} = \frac{\sqrt{\pi}}{2} \frac{e^\lambda}{\sqrt{\lambda}} $$
+>    $$ I_2(\lambda) \sim e^{-\lambda f(-1)} \sqrt{\frac{2\pi}{\lambda f''(-1)}} = \frac{\sqrt{\pi}}{2} \frac{e^\lambda}{\sqrt{\lambda}} $$
+> 6. Tổng đóng góp tiệm cận:
+>    $$ I(\lambda) \sim I_1(\lambda) + I_2(\lambda) = 2 \times \frac{\sqrt{\pi}}{2} \frac{e^\lambda}{\sqrt{\lambda}} = \sqrt{\frac{\pi}{\lambda}} e^\lambda $$
+> 7. **Kết luận**: $I(\lambda) \sim \sqrt{\frac{\pi}{\lambda}} e^\lambda$ khi $\lambda \to +\infty$.
+>
 ---
 
 ### Bài 5: Chứng Minh Công Thức Tiệm Cận Stirling (Kỷ yếu 2019 GT Bảng B C3)
 **Đề bài**: Chứng minh rằng $n! \sim \sqrt{2\pi n} \left(\frac{n}{e}\right)^n$ khi $n \to \infty$.
 
-**Phân tích & Hướng dẫn**:
-1. Sử dụng định nghĩa giải tích của giai thừa qua hàm Gamma:
-   $$ n! = \Gamma(n + 1) = \int_0^\infty t^n e^{-t} dt = \int_0^\infty e^{n \ln t - t} dt $$
-2. Tham số lớn $n$ xuất hiện ở số mũ. Thực hiện phép đổi biến tỉ lệ $t = n x$ ($dt = n dx$):
-   $$ n! = \int_0^\infty e^{n \ln(nx) - nx} n dx = n^{n+1} \int_0^\infty e^{-n(x - \ln x)} dx $$
-3. Đặt $f(x) = x - \ln x$ trên $(0, +\infty)$.
-   $$ f'(x) = 1 - \frac{1}{x} = 0 \iff x = 1 $$
-   $$ f''(x) = \frac{1}{x^2} \implies f''(1) = 1 > 0 $$
-   Điểm $x = 1$ là điểm cực tiểu toàn cục duy nhất bên trong khoảng $(0, +\infty)$, với $f(1) = 1 - 0 = 1$.
-4. Áp dụng **Phương pháp Laplace cho cực tiểu nội**:
-   $$ \int_0^\infty e^{-n(x - \ln x)} dx \sim e^{-n f(1)} \sqrt{\frac{2\pi}{n f''(1)}} = e^{-n} \sqrt{\frac{2\pi}{n}} $$
-5. Thay lại vào biểu thức giai thừa:
-   $$ n! \sim n^{n+1} \cdot e^{-n} \sqrt{\frac{2\pi}{n}} = n \cdot n^n e^{-n} \frac{\sqrt{2\pi}}{\sqrt{n}} = \sqrt{2\pi n} \left(\frac{n}{e}\right)^n $$
-6. Công thức được chứng minh hoàn toàn chặt chẽ!
-
+> [!hint]- Hướng dẫn
+> 1. Sử dụng định nghĩa giải tích của giai thừa qua hàm Gamma:
+>    $$ n! = \Gamma(n + 1) = \int_0^\infty t^n e^{-t} dt = \int_0^\infty e^{n \ln t - t} dt $$
+> 2. Tham số lớn $n$ xuất hiện ở số mũ. Thực hiện phép đổi biến tỉ lệ $t = n x$ ($dt = n dx$):
+>    $$ n! = \int_0^\infty e^{n \ln(nx) - nx} n dx = n^{n+1} \int_0^\infty e^{-n(x - \ln x)} dx $$
+> 3. Đặt $f(x) = x - \ln x$ trên $(0, +\infty)$.
+>    $$ f'(x) = 1 - \frac{1}{x} = 0 \iff x = 1 $$
+>    $$ f''(x) = \frac{1}{x^2} \implies f''(1) = 1 > 0 $$
+>    Điểm $x = 1$ là điểm cực tiểu toàn cục duy nhất bên trong khoảng $(0, +\infty)$, với $f(1) = 1 - 0 = 1$.
+> 4. Áp dụng **Phương pháp Laplace cho cực tiểu nội**:
+>    $$ \int_0^\infty e^{-n(x - \ln x)} dx \sim e^{-n f(1)} \sqrt{\frac{2\pi}{n f''(1)}} = e^{-n} \sqrt{\frac{2\pi}{n}} $$
+> 5. Thay lại vào biểu thức giai thừa:
+>    $$ n! \sim n^{n+1} \cdot e^{-n} \sqrt{\frac{2\pi}{n}} = n \cdot n^n e^{-n} \frac{\sqrt{2\pi}}{\sqrt{n}} = \sqrt{2\pi n} \left(\frac{n}{e}\right)^n $$
+> 6. Công thức được chứng minh hoàn toàn chặt chẽ!
+>
 ---
 
 ### Bài 7: Khai Triển Tiệm Cận Chứa Hàm Logarit (Tuyển tập OLP)
 **Đề bài**: Tìm số hạng tiệm cận dẫn đầu khi $\lambda \to +\infty$ của tích phân:
 $$ I(\lambda) = \int_0^1 e^{-\lambda x} \ln x dx $$
 
-**Phân tích & Hướng dẫn**:
-1. Tách miền tích phân: $\int_0^1 = \int_0^\infty - \int_1^\infty$.
-2. Đánh giá phần đuôi tích phân trên $[1, +\infty)$:
-   Với mọi $x \ge 1$, ta có $0 \le \ln x \le x$, do đó:
-   $$ 0 \le \int_1^\infty e^{-\lambda x} \ln x dx \le \int_1^\infty x e^{-\lambda x} dx = e^{-\lambda} \left( \frac{1}{\lambda} + \frac{1}{\lambda^2} \right) = O(e^{-\lambda}) $$
-   Đại lượng này suy giảm theo hàm mũ, nhỏ hơn mọi lũy thừa của $1/\lambda$.
-3. Khảo sát tích phân trên $[0, +\infty)$:
-   Đổi biến $u = \lambda x \implies x = \frac{u}{\lambda}, dx = \frac{du}{\lambda}$:
-   $$ \int_0^\infty e^{-\lambda x} \ln x dx = \int_0^\infty e^{-u} \ln\left(\frac{u}{\lambda}\right) \frac{du}{\lambda} = \frac{1}{\lambda} \int_0^\infty e^{-u} (\ln u - \ln \lambda) du $$
-   $$ = \frac{1}{\lambda} \left[ \int_0^\infty e^{-u} \ln u du - \ln \lambda \int_0^\infty e^{-u} du \right] $$
-4. Nhớ lại định nghĩa đạo hàm của hàm Gamma tại 1:
-   $$ \Gamma'(1) = \int_0^\infty e^{-u} \ln u du = -\gamma $$
-   trong đó $\gamma \approx 0.577215...$ là hằng số Euler-Mascheroni.
-   Và $\int_0^\infty e^{-u} du = 1$.
-5. Do đó:
-   $$ \int_0^\infty e^{-\lambda x} \ln x dx = \frac{-\gamma - \ln \lambda}{\lambda} = -\frac{\ln \lambda + \gamma}{\lambda} $$
-6. **Kết luận**:
-   $$ I(\lambda) = -\frac{\ln \lambda + \gamma}{\lambda} + O(e^{-\lambda}) \sim -\frac{\ln \lambda}{\lambda} \quad (\lambda \to +\infty) $$
-
+> [!hint]- Hướng dẫn
+> 1. Tách miền tích phân: $\int_0^1 = \int_0^\infty - \int_1^\infty$.
+> 2. Đánh giá phần đuôi tích phân trên $[1, +\infty)$:
+>    Với mọi $x \ge 1$, ta có $0 \le \ln x \le x$, do đó:
+>    $$ 0 \le \int_1^\infty e^{-\lambda x} \ln x dx \le \int_1^\infty x e^{-\lambda x} dx = e^{-\lambda} \left( \frac{1}{\lambda} + \frac{1}{\lambda^2} \right) = O(e^{-\lambda}) $$
+>    Đại lượng này suy giảm theo hàm mũ, nhỏ hơn mọi lũy thừa của $1/\lambda$.
+> 3. Khảo sát tích phân trên $[0, +\infty)$:
+>    Đổi biến $u = \lambda x \implies x = \frac{u}{\lambda}, dx = \frac{du}{\lambda}$:
+>    $$ \int_0^\infty e^{-\lambda x} \ln x dx = \int_0^\infty e^{-u} \ln\left(\frac{u}{\lambda}\right) \frac{du}{\lambda} = \frac{1}{\lambda} \int_0^\infty e^{-u} (\ln u - \ln \lambda) du $$
+>    $$ = \frac{1}{\lambda} \left[ \int_0^\infty e^{-u} \ln u du - \ln \lambda \int_0^\infty e^{-u} du \right] $$
+> 4. Nhớ lại định nghĩa đạo hàm của hàm Gamma tại 1:
+>    $$ \Gamma'(1) = \int_0^\infty e^{-u} \ln u du = -\gamma $$
+>    trong đó $\gamma \approx 0.577215...$ là hằng số Euler-Mascheroni.
+>    Và $\int_0^\infty e^{-u} du = 1$.
+> 5. Do đó:
+>    $$ \int_0^\infty e^{-\lambda x} \ln x dx = \frac{-\gamma - \ln \lambda}{\lambda} = -\frac{\ln \lambda + \gamma}{\lambda} $$
+> 6. **Kết luận**:
+>    $$ I(\lambda) = -\frac{\ln \lambda + \gamma}{\lambda} + O(e^{-\lambda}) \sim -\frac{\ln \lambda}{\lambda} \quad (\lambda \to +\infty) $$
+>
 ---
 
 ### Bài 9: Chuỗi Tiệm Cận Của Tích Phân Mũ $E_1(\lambda)$ (Tuyển tập OLP)
 **Đề bài**: Cho tích phân $I(\lambda) = \int_0^\infty \frac{e^{-\lambda x}}{1 + x} dx$. Chứng minh rằng:
 $$ I(\lambda) \sim \sum_{n=0}^\infty (-1)^n \frac{n!}{\lambda^{n+1}} = \frac{1}{\lambda} - \frac{1}{\lambda^2} + \frac{2}{\lambda^3} - \frac{6}{\lambda^4} + \dots \quad (\lambda \to +\infty) $$
 
-**Phân tích & Hướng dẫn**:
-1. Xét hàm $g(x) = \frac{1}{1 + x}$. Tại lân cận $x = 0$, $g(x)$ có chuỗi khai triển Taylor:
-   $$ \frac{1}{1 + x} = \sum_{k=0}^N (-1)^k x^k + R_N(x), \qquad \text{với } R_N(x) = \frac{(-1)^{N+1} x^{N+1}}{1 + x} $$
-2. Nhân hai vế với $e^{-\lambda x}$ và lấy tích phân từ 0 đến $+\infty$:
-   $$ I(\lambda) = \sum_{k=0}^N (-1)^k \int_0^\infty x^k e^{-\lambda x} dx + \int_0^\infty R_N(x) e^{-\lambda x} dx $$
-3. Tính tích phân của từng đơn thức:
-   $$ \int_0^\infty x^k e^{-\lambda x} dx = \frac{\Gamma(k+1)}{\lambda^{k+1}} = \frac{k!}{\lambda^{k+1}} $$
-4. Đánh giá phần dư:
-   Vì $1 + x \ge 1$ trên $[0, +\infty)$, ta có:
-   $$ \left| \int_0^\infty R_N(x) e^{-\lambda x} dx \right| \le \int_0^\infty \frac{x^{N+1}}{1 + x} e^{-\lambda x} dx \le \int_0^\infty x^{N+1} e^{-\lambda x} dx = \frac{(N+1)!}{\lambda^{N+2}} = O\left(\frac{1}{\lambda^{N+2}}\right) $$
-5. Theo định nghĩa chuỗi tiệm cận Poincaré:
-   $$ I(\lambda) - \sum_{k=0}^N (-1)^k \frac{k!}{\lambda^{k+1}} = O\left(\frac{1}{\lambda^{N+2}}\right) = o\left(\frac{1}{\lambda^{N+1}}\right) $$
-6. **Kết luận**: $I(\lambda) \sim \sum_{n=0}^\infty (-1)^n \frac{n!}{\lambda^{n+1}}$ khi $\lambda \to +\infty$.
-
+> [!hint]- Hướng dẫn
+> 1. Xét hàm $g(x) = \frac{1}{1 + x}$. Tại lân cận $x = 0$, $g(x)$ có chuỗi khai triển Taylor:
+>    $$ \frac{1}{1 + x} = \sum_{k=0}^N (-1)^k x^k + R_N(x), \qquad \text{với } R_N(x) = \frac{(-1)^{N+1} x^{N+1}}{1 + x} $$
+> 2. Nhân hai vế với $e^{-\lambda x}$ và lấy tích phân từ 0 đến $+\infty$:
+>    $$ I(\lambda) = \sum_{k=0}^N (-1)^k \int_0^\infty x^k e^{-\lambda x} dx + \int_0^\infty R_N(x) e^{-\lambda x} dx $$
+> 3. Tính tích phân của từng đơn thức:
+>    $$ \int_0^\infty x^k e^{-\lambda x} dx = \frac{\Gamma(k+1)}{\lambda^{k+1}} = \frac{k!}{\lambda^{k+1}} $$
+> 4. Đánh giá phần dư:
+>    Vì $1 + x \ge 1$ trên $[0, +\infty)$, ta có:
+>    $$ \left| \int_0^\infty R_N(x) e^{-\lambda x} dx \right| \le \int_0^\infty \frac{x^{N+1}}{1 + x} e^{-\lambda x} dx \le \int_0^\infty x^{N+1} e^{-\lambda x} dx = \frac{(N+1)!}{\lambda^{N+2}} = O\left(\frac{1}{\lambda^{N+2}}\right) $$
+> 5. Theo định nghĩa chuỗi tiệm cận Poincaré:
+>    $$ I(\lambda) - \sum_{k=0}^N (-1)^k \frac{k!}{\lambda^{k+1}} = O\left(\frac{1}{\lambda^{N+2}}\right) = o\left(\frac{1}{\lambda^{N+1}}\right) $$
+> 6. **Kết luận**: $I(\lambda) \sim \sum_{n=0}^\infty (-1)^n \frac{n!}{\lambda^{n+1}}$ khi $\lambda \to +\infty$.
+>
 ---
 
 ### Bài 10: Phương Pháp Pha Dừng Cho Tích Phân Dao Động Nhanh (Chuyên sâu)
 **Đề bài**: Tìm số hạng tiệm cận dẫn đầu khi $\lambda \to +\infty$ của tích phân:
 $$ I(\lambda) = \int_0^\pi \cos(\lambda(x - \sin x)) dx $$
 
-**Phân tích & Hướng dẫn**:
-1. Đưa về dạng phần thực: $I(\lambda) = \operatorname{Re} \int_0^\pi e^{i \lambda f(x)} dx$ với $f(x) = x - \sin x$.
-2. Tìm điểm dừng của pha:
-   $$ f'(x) = 1 - \cos x = 0 \iff x = 0 \quad (\text{trên } [0, \pi]) $$
-   Điểm dừng nằm tại mút biên trái $x = 0$.
-3. Khảo sát bậc triệt tiêu của đạo hàm tại 0:
-   $$ f(0) = 0, \quad f'(0) = 0, \quad f''(0) = \sin(0) = 0, \quad f'''(0) = \cos(0) = 1 > 0 $$
-   Đây là điểm dừng bậc cao (bậc triệt tiêu 3):
-   $$ f(x) = x - \left(x - \frac{x^3}{6} + O(x^5)\right) = \frac{x^3}{6} + O(x^5) $$
-4. Đổi biến tiệm cận: Đặt $u = \lambda \frac{x^3}{6} \implies x = \left(\frac{6u}{\lambda}\right)^{1/3} = 6^{1/3} \lambda^{-1/3} u^{1/3}$.
-   Vi phân: $dx = \frac{1}{3} 6^{1/3} \lambda^{-1/3} u^{-2/3} du$.
-5. Tích phân tiệm cận đưa về:
-   $$ \int_0^\infty e^{i u} \cdot \frac{1}{3} 6^{1/3} \lambda^{-1/3} u^{-2/3} du = \frac{6^{1/3}}{3 \lambda^{1/3}} \int_0^\infty u^{-2/3} e^{i u} du $$
-6. Tính tích phân Euler phức bằng cách quay trục sang trục ảo ($u = i t$):
-   $$ \int_0^\infty u^{-2/3} e^{i u} du = e^{i \frac{\pi}{2}(1/3)} \Gamma(1/3) = e^{i \pi/6} \Gamma(1/3) $$
-7. Lấy phần thực:
-   $$ I(\lambda) \sim \frac{6^{1/3}}{3 \lambda^{1/3}} \Gamma(1/3) \cos\left(\frac{\pi}{6}\right) = \frac{6^{1/3}}{3 \lambda^{1/3}} \Gamma(1/3) \frac{\sqrt{3}}{2} $$
-8. Rút gọn hệ số:
-   $$ \frac{\sqrt{3} \cdot 6^{1/3}}{6 \lambda^{1/3}} \Gamma(1/3) = \frac{3^{1/2} 2^{1/3} 3^{1/3}}{6 \lambda^{1/3}} \Gamma(1/3) = \frac{3^{5/6}}{2^{2/3} 3 \, \lambda^{1/3}} \Gamma(1/3) = \frac{\Gamma(1/3)}{2^{2/3} 3^{1/6} \lambda^{1/3}} $$
-9. **Kết luận**: $I(\lambda) \sim \frac{\Gamma(1/3)}{2^{2/3} 3^{1/6} \lambda^{1/3}}$ khi $\lambda \to +\infty$.
-
+> [!hint]- Hướng dẫn
+> 1. Đưa về dạng phần thực: $I(\lambda) = \operatorname{Re} \int_0^\pi e^{i \lambda f(x)} dx$ với $f(x) = x - \sin x$.
+> 2. Tìm điểm dừng của pha:
+>    $$ f'(x) = 1 - \cos x = 0 \iff x = 0 \quad (\text{trên } [0, \pi]) $$
+>    Điểm dừng nằm tại mút biên trái $x = 0$.
+> 3. Khảo sát bậc triệt tiêu của đạo hàm tại 0:
+>    $$ f(0) = 0, \quad f'(0) = 0, \quad f''(0) = \sin(0) = 0, \quad f'''(0) = \cos(0) = 1 > 0 $$
+>    Đây là điểm dừng bậc cao (bậc triệt tiêu 3):
+>    $$ f(x) = x - \left(x - \frac{x^3}{6} + O(x^5)\right) = \frac{x^3}{6} + O(x^5) $$
+> 4. Đổi biến tiệm cận: Đặt $u = \lambda \frac{x^3}{6} \implies x = \left(\frac{6u}{\lambda}\right)^{1/3} = 6^{1/3} \lambda^{-1/3} u^{1/3}$.
+>    Vi phân: $dx = \frac{1}{3} 6^{1/3} \lambda^{-1/3} u^{-2/3} du$.
+> 5. Tích phân tiệm cận đưa về:
+>    $$ \int_0^\infty e^{i u} \cdot \frac{1}{3} 6^{1/3} \lambda^{-1/3} u^{-2/3} du = \frac{6^{1/3}}{3 \lambda^{1/3}} \int_0^\infty u^{-2/3} e^{i u} du $$
+> 6. Tính tích phân Euler phức bằng cách quay trục sang trục ảo ($u = i t$):
+>    $$ \int_0^\infty u^{-2/3} e^{i u} du = e^{i \frac{\pi}{2}(1/3)} \Gamma(1/3) = e^{i \pi/6} \Gamma(1/3) $$
+> 7. Lấy phần thực:
+>    $$ I(\lambda) \sim \frac{6^{1/3}}{3 \lambda^{1/3}} \Gamma(1/3) \cos\left(\frac{\pi}{6}\right) = \frac{6^{1/3}}{3 \lambda^{1/3}} \Gamma(1/3) \frac{\sqrt{3}}{2} $$
+> 8. Rút gọn hệ số:
+>    $$ \frac{\sqrt{3} \cdot 6^{1/3}}{6 \lambda^{1/3}} \Gamma(1/3) = \frac{3^{1/2} 2^{1/3} 3^{1/3}}{6 \lambda^{1/3}} \Gamma(1/3) = \frac{3^{5/6}}{2^{2/3} 3 \, \lambda^{1/3}} \Gamma(1/3) = \frac{\Gamma(1/3)}{2^{2/3} 3^{1/6} \lambda^{1/3}} $$
+> 9. **Kết luận**: $I(\lambda) \sim \frac{\Gamma(1/3)}{2^{2/3} 3^{1/6} \lambda^{1/3}}$ khi $\lambda \to +\infty$.
+>
 ---
 
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI

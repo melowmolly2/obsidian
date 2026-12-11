@@ -41,102 +41,102 @@ related:
 ## 2. GỢI Ý GIẢI CHI TIẾT CHO TỪNG BÀI
 
 ### Bài 1: $\int_{-\infty}^\infty \frac{dx}{x^2+1}$ (GT 2026 Tuần 4)
-**Phân tích & Hướng dẫn**:
-- Xét hàm phức $f(z) = \frac{1}{z^2+1} = \frac{1}{(z-i)(z+i)}$.
-- Cực điểm đơn: $z = \pm i$. Nằm ở nửa mặt phẳng trên: $z = i$.
-- Contour: $[-R, R] \cup C_R$ với $C_R = \{Re^{i\theta} : \theta \in [0, \pi]\}$.
-- Tính thặng dư tại $z = i$:
-  $$ \text{Res}(f, i) = \lim_{z \to i} (z - i) \frac{1}{(z-i)(z+i)} = \frac{1}{2i} $$
-- Theo định lý thặng dư:
-  $$ \oint_{\Gamma_R} f(z) dz = 2\pi i \cdot \frac{1}{2i} = \pi $$
-- Đánh giá trên $C_R$: $|f(z)| \le \frac{1}{R^2-1}$, độ dài $\pi R \Rightarrow |\int_{C_R}| \le \frac{\pi R}{R^2-1} \to 0$ khi $R \to \infty$.
-- **Kết luận**: $I = \pi$.
+> [!hint]- Hướng dẫn
+> - Xét hàm phức $f(z) = \frac{1}{z^2+1} = \frac{1}{(z-i)(z+i)}$.
+> - Cực điểm đơn: $z = \pm i$. Nằm ở nửa mặt phẳng trên: $z = i$.
+> - Contour: $[-R, R] \cup C_R$ với $C_R = \{Re^{i\theta} : \theta \in [0, \pi]\}$.
+> - Tính thặng dư tại $z = i$:
+>   $$ \text{Res}(f, i) = \lim_{z \to i} (z - i) \frac{1}{(z-i)(z+i)} = \frac{1}{2i} $$
+> - Theo định lý thặng dư:
+>   $$ \oint_{\Gamma_R} f(z) dz = 2\pi i \cdot \frac{1}{2i} = \pi $$
+> - Đánh giá trên $C_R$: $|f(z)| \le \frac{1}{R^2-1}$, độ dài $\pi R \Rightarrow |\int_{C_R}| \le \frac{\pi R}{R^2-1} \to 0$ khi $R \to \infty$.
+> - **Kết luận**: $I = \pi$.
 
 ### Bài 2: $\int_0^{2\pi} \frac{d\theta}{5+4\cos\theta}$ (GT 2026 Tuần 4)
-**Phân tích & Hướng dẫn**:
-- Đặt $z = e^{i\theta}$, $dz = i e^{i\theta} d\theta \Rightarrow d\theta = \frac{dz}{iz}$.
-- $\cos\theta = \frac{z + z^{-1}}{2} = \frac{z^2+1}{2z}$.
-- Biến đổi tích phân về đường tròn đơn vị $\gamma: |z|=1$:
-  $$ I = \oint_{|z|=1} \frac{1}{5 + 4\frac{z^2+1}{2z}} \frac{dz}{iz} = \frac{1}{i} \oint_{|z|=1} \frac{dz}{2z^2 + 5z + 2} $$
-- Phân tích mẫu số: $2z^2 + 5z + 2 = (2z + 1)(z + 2)$.
-- Các cực điểm đơn: $z_1 = -1/2$, $z_2 = -2$.
-- Chỉ có $z_1 = -1/2$ nằm bên trong đường tròn $|z|=1$.
-- Tính thặng dư:
-  $$ \text{Res}\left( \frac{1}{2z^2+5z+2}, -\frac{1}{2} \right) = \left. \frac{1}{4z + 5} \right|_{z=-1/2} = \frac{1}{-2 + 5} = \frac{1}{3} $$
-- Tích phân: $I = \frac{1}{i} \cdot 2\pi i \cdot \frac{1}{3} = \frac{2\pi}{3}$.
-- **Kết luận**: $I = \frac{2\pi}{3}$.
+> [!hint]- Hướng dẫn
+> - Đặt $z = e^{i\theta}$, $dz = i e^{i\theta} d\theta \Rightarrow d\theta = \frac{dz}{iz}$.
+> - $\cos\theta = \frac{z + z^{-1}}{2} = \frac{z^2+1}{2z}$.
+> - Biến đổi tích phân về đường tròn đơn vị $\gamma: |z|=1$:
+>   $$ I = \oint_{|z|=1} \frac{1}{5 + 4\frac{z^2+1}{2z}} \frac{dz}{iz} = \frac{1}{i} \oint_{|z|=1} \frac{dz}{2z^2 + 5z + 2} $$
+> - Phân tích mẫu số: $2z^2 + 5z + 2 = (2z + 1)(z + 2)$.
+> - Các cực điểm đơn: $z_1 = -1/2$, $z_2 = -2$.
+> - Chỉ có $z_1 = -1/2$ nằm bên trong đường tròn $|z|=1$.
+> - Tính thặng dư:
+>   $$ \text{Res}\left( \frac{1}{2z^2+5z+2}, -\frac{1}{2} \right) = \left. \frac{1}{4z + 5} \right|_{z=-1/2} = \frac{1}{-2 + 5} = \frac{1}{3} $$
+> - Tích phân: $I = \frac{1}{i} \cdot 2\pi i \cdot \frac{1}{3} = \frac{2\pi}{3}$.
+> - **Kết luận**: $I = \frac{2\pi}{3}$.
 
 ### Bài 3: Kỷ yếu 2023 - $\int_{-\infty}^\infty \frac{x^2}{(x^2+1)(x^2+4)} dx$
-**Phân tích & Hướng dẫn**:
-- Hàm $f(z) = \frac{z^2}{(z^2+1)(z^2+4)}$ có bậc mẫu $\ge$ bậc tử $+ 2$ ($4 \ge 2+2$), thỏa mãn bổ đề ước lượng.
-- Các cực điểm trong nửa mặt phẳng trên: $z = i$ và $z = 2i$ (đều là cực điểm đơn).
-- Thặng dư tại $z = i$:
-  $$ \text{Res}(f, i) = \left. \frac{z^2}{2z(z^2+4)} \right|_{z=i} = \frac{i^2}{2i(i^2+4)} = \frac{-1}{6i} = \frac{i}{6} $$
-- Thặng dư tại $z = 2i$:
-  $$ \text{Res}(f, 2i) = \left. \frac{z^2}{(z^2+1) \cdot 2z} \right|_{z=2i} = \frac{(2i)^2}{((2i)^2+1) \cdot 4i} = \frac{-4}{-3 \cdot 4i} = \frac{1}{3i} = -\frac{i}{3} $$
-- Tổng các thặng dư: $\frac{i}{6} - \frac{i}{3} = -\frac{i}{6}$.
-- Tích phân: $I = 2\pi i \left(-\frac{i}{6}\right) = \frac{\pi}{3}$.
-- **Kết luận**: $I = \frac{\pi}{3}$.
+> [!hint]- Hướng dẫn
+> - Hàm $f(z) = \frac{z^2}{(z^2+1)(z^2+4)}$ có bậc mẫu $\ge$ bậc tử $+ 2$ ($4 \ge 2+2$), thỏa mãn bổ đề ước lượng.
+> - Các cực điểm trong nửa mặt phẳng trên: $z = i$ và $z = 2i$ (đều là cực điểm đơn).
+> - Thặng dư tại $z = i$:
+>   $$ \text{Res}(f, i) = \left. \frac{z^2}{2z(z^2+4)} \right|_{z=i} = \frac{i^2}{2i(i^2+4)} = \frac{-1}{6i} = \frac{i}{6} $$
+> - Thặng dư tại $z = 2i$:
+>   $$ \text{Res}(f, 2i) = \left. \frac{z^2}{(z^2+1) \cdot 2z} \right|_{z=2i} = \frac{(2i)^2}{((2i)^2+1) \cdot 4i} = \frac{-4}{-3 \cdot 4i} = \frac{1}{3i} = -\frac{i}{3} $$
+> - Tổng các thặng dư: $\frac{i}{6} - \frac{i}{3} = -\frac{i}{6}$.
+> - Tích phân: $I = 2\pi i \left(-\frac{i}{6}\right) = \frac{\pi}{3}$.
+> - **Kết luận**: $I = \frac{\pi}{3}$.
 
 ### Bài 4: Kỷ yếu 2022 - Chuỗi Laurent của $f(z) = \frac{1}{z(z-2)}$
-**Phân tích & Hướng dẫn**:
-- Phân tích thành phân thức đơn giản: $f(z) = \frac{1}{2}\left( \frac{1}{z-2} - \frac{1}{z} \right)$.
-- **Vùng 1: $0 < |z| < 2$**:
-  - Số hạng $-\frac{1}{2z}$ giữ nguyên (thuộc phần chính).
-  - Khai triển $\frac{1}{z-2} = -\frac{1}{2} \frac{1}{1 - z/2} = -\frac{1}{2} \sum_{n=0}^\infty \left(\frac{z}{2}\right)^n = -\sum_{n=0}^\infty \frac{z^n}{2^{n+1}}$.
-  - Kết hợp: $f(z) = -\frac{1}{2z} - \sum_{n=0}^\infty \frac{z^n}{2^{n+2}}$.
-- **Vùng 2: $|z| > 2$**:
-  - Khai triển theo lũy thừa của $1/z$:
-    $$ \frac{1}{z-2} = \frac{1}{z} \frac{1}{1 - 2/z} = \frac{1}{z} \sum_{n=0}^\infty \left(\frac{2}{z}\right)^n = \sum_{n=0}^\infty \frac{2^n}{z^{n+1}} $$
-  - Kết hợp: $f(z) = \frac{1}{2} \left[ \sum_{n=0}^\infty \frac{2^n}{z^{n+1}} - \frac{1}{z} \right] = \sum_{n=1}^\infty \frac{2^{n-1}}{z^{n+1}} = \frac{1}{z^2} + \frac{2}{z^3} + \frac{4}{z^4} + \dots$
+> [!hint]- Hướng dẫn
+> - Phân tích thành phân thức đơn giản: $f(z) = \frac{1}{2}\left( \frac{1}{z-2} - \frac{1}{z} \right)$.
+> - **Vùng 1: $0 < |z| < 2$**:
+>   - Số hạng $-\frac{1}{2z}$ giữ nguyên (thuộc phần chính).
+>   - Khai triển $\frac{1}{z-2} = -\frac{1}{2} \frac{1}{1 - z/2} = -\frac{1}{2} \sum_{n=0}^\infty \left(\frac{z}{2}\right)^n = -\sum_{n=0}^\infty \frac{z^n}{2^{n+1}}$.
+>   - Kết hợp: $f(z) = -\frac{1}{2z} - \sum_{n=0}^\infty \frac{z^n}{2^{n+2}}$.
+> - **Vùng 2: $|z| > 2$**:
+>   - Khai triển theo lũy thừa của $1/z$:
+>     $$ \frac{1}{z-2} = \frac{1}{z} \frac{1}{1 - 2/z} = \frac{1}{z} \sum_{n=0}^\infty \left(\frac{2}{z}\right)^n = \sum_{n=0}^\infty \frac{2^n}{z^{n+1}} $$
+>   - Kết hợp: $f(z) = \frac{1}{2} \left[ \sum_{n=0}^\infty \frac{2^n}{z^{n+1}} - \frac{1}{z} \right] = \sum_{n=1}^\infty \frac{2^{n-1}}{z^{n+1}} = \frac{1}{z^2} + \frac{2}{z^3} + \frac{4}{z^4} + \dots$
 
 ### Bài 5: Kỷ yếu 2019 - Ánh xạ bảo giác nửa đĩa đơn vị
-**Phân tích & Hướng dẫn**:
-- Miền ban đầu: $D^+ = \{z \in \mathbb{C} : |z| < 1, \text{Im}(z) > 0\}$.
-- Bước 1: Ánh xạ $w_1 = \left( \frac{1+z}{1-z} \right)^2$.
-  - Phép biến đổi Möbius $u = \frac{1+z}{1-z}$ biến nửa đĩa đơn vị thành góc phần tư thứ nhất $\{u : \text{Re}(u) > 0, \text{Im}(u) > 0\}$.
-  - Ánh xạ $w_1 = u^2$ mở rộng góc phần tư thứ nhất thành nửa mặt phẳng trên $\mathbb{H} = \{w_1 : \text{Im}(w_1) > 0\}$.
-- Bước 2: Dùng ánh xạ Cayley biến nửa mặt phẳng trên thành đĩa đơn vị:
-  $$ w = \frac{w_1 - i}{w_1 + i} $$
-- Hợp thành hai ánh xạ cho ta kết quả bảo giác mong muốn.
+> [!hint]- Hướng dẫn
+> - Miền ban đầu: $D^+ = \{z \in \mathbb{C} : |z| < 1, \text{Im}(z) > 0\}$.
+> - Bước 1: Ánh xạ $w_1 = \left( \frac{1+z}{1-z} \right)^2$.
+>   - Phép biến đổi Möbius $u = \frac{1+z}{1-z}$ biến nửa đĩa đơn vị thành góc phần tư thứ nhất $\{u : \text{Re}(u) > 0, \text{Im}(u) > 0\}$.
+>   - Ánh xạ $w_1 = u^2$ mở rộng góc phần tư thứ nhất thành nửa mặt phẳng trên $\mathbb{H} = \{w_1 : \text{Im}(w_1) > 0\}$.
+> - Bước 2: Dùng ánh xạ Cayley biến nửa mặt phẳng trên thành đĩa đơn vị:
+>   $$ w = \frac{w_1 - i}{w_1 + i} $$
+> - Hợp thành hai ánh xạ cho ta kết quả bảo giác mong muốn.
 
 ### Bài 6: Kỷ yếu 2018 - Định lý Rouché đếm nghiệm
-**Phân tích & Hướng dẫn**:
-- Phương trình: $z^5 + 3z + 1 = 0$ trong miền $|z| < 1$.
-- Trên đường tròn $|z| = 1$:
-  - Chọn $f(z) = 3z$ (hoặc $3z+1$) và phần còn lại $g(z) = z^5 + 1$ (hoặc $z^5$).
-  - Xét $f(z) = 3z$, $g(z) = z^5 + 1$.
-  - Trên $|z|=1$: $|f(z)| = 3|z| = 3$.
-  - $|g(z)| = |z^5 + 1| \le |z|^5 + 1 = 2$.
-  - Vì $|g(z)| < |f(z)|$ ngặt trên toàn bộ biên $|z|=1$, theo định lý Rouché, hàm $f(z) + g(z) = z^5 + 3z + 1$ có cùng số nghiệm với $f(z) = 3z$ trong $|z| < 1$.
-  - $f(z) = 3z$ có đúng 1 nghiệm là $z = 0$.
-- **Kết luận**: Phương trình có đúng **1 nghiệm** trong đĩa đơn vị $|z| < 1$.
+> [!hint]- Hướng dẫn
+> - Phương trình: $z^5 + 3z + 1 = 0$ trong miền $|z| < 1$.
+> - Trên đường tròn $|z| = 1$:
+>   - Chọn $f(z) = 3z$ (hoặc $3z+1$) và phần còn lại $g(z) = z^5 + 1$ (hoặc $z^5$).
+>   - Xét $f(z) = 3z$, $g(z) = z^5 + 1$.
+>   - Trên $|z|=1$: $|f(z)| = 3|z| = 3$.
+>   - $|g(z)| = |z^5 + 1| \le |z|^5 + 1 = 2$.
+>   - Vì $|g(z)| < |f(z)|$ ngặt trên toàn bộ biên $|z|=1$, theo định lý Rouché, hàm $f(z) + g(z) = z^5 + 3z + 1$ có cùng số nghiệm với $f(z) = 3z$ trong $|z| < 1$.
+>   - $f(z) = 3z$ có đúng 1 nghiệm là $z = 0$.
+> - **Kết luận**: Phương trình có đúng **1 nghiệm** trong đĩa đơn vị $|z| < 1$.
 
 ### Bài 8: Tích phân Dirichlet $\int_0^\infty \frac{\sin x}{x} dx$ (Tránh kỳ dị tại 0)
-**Phân tích & Hướng dẫn**:
-- Hàm $\frac{\sin x}{x}$ là hàm chẵn, do đó $\int_0^\infty \frac{\sin x}{x} dx = \frac{1}{2} \int_{-\infty}^\infty \frac{\sin x}{x} dx$.
-- Xét hàm phức $f(z) = \frac{e^{iz}}{z}$. Điểm $z=0$ là cực điểm đơn trên trục thực.
-- Contour thụt lề (Indented contour): Gồm đoạn $[-R, -\epsilon]$, nửa đường tròn nhỏ $C_\epsilon$ đi theo chiều kim đồng hồ quanh 0, đoạn $[\epsilon, R]$, và nửa đường tròn lớn $C_R$ ngược chiều kim đồng hồ.
-- Bên trong contour không có cực điểm nào: $\oint f(z) dz = 0$.
-- Khi $\epsilon \to 0$, tích phân trên nửa đường tròn nhỏ ngược chiều:
-  $$ \lim_{\epsilon \to 0} \int_{C_\epsilon} \frac{e^{iz}}{z} dz = -i\pi \text{Res}(f, 0) = -i\pi \cdot 1 = -i\pi $$
-- Khi $R \to \infty$, theo bổ đề Jordan, tích phân trên $C_R \to 0$.
-- Suy ra: $\text{v.p.} \int_{-\infty}^\infty \frac{e^{ix}}{x} dx - i\pi = 0 \Rightarrow \int_{-\infty}^\infty \frac{\sin x}{x} dx = \pi$.
-- **Kết luận**: $\int_0^\infty \frac{\sin x}{x} dx = \frac{\pi}{2}$.
+> [!hint]- Hướng dẫn
+> - Hàm $\frac{\sin x}{x}$ là hàm chẵn, do đó $\int_0^\infty \frac{\sin x}{x} dx = \frac{1}{2} \int_{-\infty}^\infty \frac{\sin x}{x} dx$.
+> - Xét hàm phức $f(z) = \frac{e^{iz}}{z}$. Điểm $z=0$ là cực điểm đơn trên trục thực.
+> - Contour thụt lề (Indented contour): Gồm đoạn $[-R, -\epsilon]$, nửa đường tròn nhỏ $C_\epsilon$ đi theo chiều kim đồng hồ quanh 0, đoạn $[\epsilon, R]$, và nửa đường tròn lớn $C_R$ ngược chiều kim đồng hồ.
+> - Bên trong contour không có cực điểm nào: $\oint f(z) dz = 0$.
+> - Khi $\epsilon \to 0$, tích phân trên nửa đường tròn nhỏ ngược chiều:
+>   $$ \lim_{\epsilon \to 0} \int_{C_\epsilon} \frac{e^{iz}}{z} dz = -i\pi \text{Res}(f, 0) = -i\pi \cdot 1 = -i\pi $$
+> - Khi $R \to \infty$, theo bổ đề Jordan, tích phân trên $C_R \to 0$.
+> - Suy ra: $\text{v.p.} \int_{-\infty}^\infty \frac{e^{ix}}{x} dx - i\pi = 0 \Rightarrow \int_{-\infty}^\infty \frac{\sin x}{x} dx = \pi$.
+> - **Kết luận**: $\int_0^\infty \frac{\sin x}{x} dx = \frac{\pi}{2}$.
 
 ### Bài 9: Tích phân Mellin $\int_0^\infty \frac{x^{p-1}}{1+x} dx$ (Contour chìa khóa)
-**Phân tích & Hướng dẫn**:
-- Với $0 < p < 1$, xét hàm đa trị $f(z) = \frac{z^{p-1}}{1+z}$ với vết cắt nhánh $[0, \infty)$ và quy ước góc $\arg z \in [0, 2\pi)$.
-- Contour chìa khóa (Keyhole contour):
-  - Nhánh trên vết cắt: $z = x e^{i0} \Rightarrow f(z) = \frac{x^{p-1}}{1+x}$.
-  - Nhánh dưới vết cắt: $z = x e^{i2\pi} \Rightarrow f(z) = \frac{x^{p-1} e^{i2\pi(p-1)}}{1+x} = \frac{x^{p-1} e^{i2\pi p}}{1+x}$.
-  - Tích phân dọc hai mép: $\left( 1 - e^{i2\pi p} \right) \int_0^\infty \frac{x^{p-1}}{1+x} dx$.
-- Cực điểm bên trong: $z = -1 = e^{i\pi}$.
-- Thặng dư tại $z = -1$: $\text{Res}(f, -1) = (e^{i\pi})^{p-1} = e^{i\pi(p-1)} = -e^{i\pi p}$.
-- Định lý thặng dư:
-  $$ \left( 1 - e^{i2\pi p} \right) I = 2\pi i \left( -e^{i\pi p} \right) \Rightarrow I = \frac{2\pi i e^{i\pi p}}{e^{i2\pi p} - 1} = \frac{2\pi i}{e^{i\pi p} - e^{-i\pi p}} = \frac{\pi}{\sin(\pi p)} $$
-- **Kết luận**: $I = \frac{\pi}{\sin(\pi p)}$.
-
+> [!hint]- Hướng dẫn
+> - Với $0 < p < 1$, xét hàm đa trị $f(z) = \frac{z^{p-1}}{1+z}$ với vết cắt nhánh $[0, \infty)$ và quy ước góc $\arg z \in [0, 2\pi)$.
+> - Contour chìa khóa (Keyhole contour):
+>   - Nhánh trên vết cắt: $z = x e^{i0} \Rightarrow f(z) = \frac{x^{p-1}}{1+x}$.
+>   - Nhánh dưới vết cắt: $z = x e^{i2\pi} \Rightarrow f(z) = \frac{x^{p-1} e^{i2\pi(p-1)}}{1+x} = \frac{x^{p-1} e^{i2\pi p}}{1+x}$.
+>   - Tích phân dọc hai mép: $\left( 1 - e^{i2\pi p} \right) \int_0^\infty \frac{x^{p-1}}{1+x} dx$.
+> - Cực điểm bên trong: $z = -1 = e^{i\pi}$.
+> - Thặng dư tại $z = -1$: $\text{Res}(f, -1) = (e^{i\pi})^{p-1} = e^{i\pi(p-1)} = -e^{i\pi p}$.
+> - Định lý thặng dư:
+>   $$ \left( 1 - e^{i2\pi p} \right) I = 2\pi i \left( -e^{i\pi p} \right) \Rightarrow I = \frac{2\pi i e^{i\pi p}}{e^{i2\pi p} - 1} = \frac{2\pi i}{e^{i\pi p} - e^{-i\pi p}} = \frac{\pi}{\sin(\pi p)} $$
+> - **Kết luận**: $I = \frac{\pi}{\sin(\pi p)}$.
+>
 ---
 
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI

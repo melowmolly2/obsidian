@@ -44,122 +44,122 @@ related:
 ### Bài 1: Chéo hóa cơ bản tính $A^n$ (DS 2026 Tuần 4)
 **Đề bài**: Cho ma trận $A = \begin{pmatrix} 3 & 1 \\ 0 & 2 \end{pmatrix}$. Tính $A^n$ với mọi $n \in \mathbb{N}^*$.
 
-**Phân tích & Hướng dẫn**:
-1. Ma trận tam giác trên có các giá trị riêng trên đường chéo chính: $\lambda_1 = 3, \lambda_2 = 2$.
-   Vì 2 giá trị riêng đôi một phân biệt, ma trận $A$ chéo hóa được.
-2. Tìm các vector riêng tương ứng:
-   - Với $\lambda_1 = 3$: $(A - 3I)v = 0 \iff \begin{pmatrix} 0 & 1 \\ 0 & -1 \end{pmatrix} \begin{pmatrix} x_1 \\ x_2 \end{pmatrix} = 0 \implies x_2 = 0$. Chọn $v_1 = (1, 0)^T$.
-   - Với $\lambda_2 = 2$: $(A - 2I)v = 0 \iff \begin{pmatrix} 1 & 1 \\ 0 & 0 \end{pmatrix} \begin{pmatrix} x_1 \\ x_2 \end{pmatrix} = 0 \implies x_1 + x_2 = 0$. Chọn $v_2 = (1, -1)^T$.
-3. Lập ma trận chuyển cơ sở $P$ và ma trận nghịch đảo $P^{-1}$:
-   $$ P = \begin{pmatrix} 1 & 1 \\ 0 & -1 \end{pmatrix} \implies P^{-1} = \frac{1}{-1} \begin{pmatrix} -1 & -1 \\ 0 & 1 \end{pmatrix} = \begin{pmatrix} 1 & 1 \\ 0 & -1 \end{pmatrix} = P $$
-   (Ma trận $P$ là ma trận đối hợp, $P = P^{-1}$).
-4. Tính $A^n$:
-   $$ A^n = P D^n P^{-1} = \begin{pmatrix} 1 & 1 \\ 0 & -1 \end{pmatrix} \begin{pmatrix} 3^n & 0 \\ 0 & 2^n \end{pmatrix} \begin{pmatrix} 1 & 1 \\ 0 & -1 \end{pmatrix} $$
-   $$ = \begin{pmatrix} 3^n & 2^n \\ 0 & -2^n \end{pmatrix} \begin{pmatrix} 1 & 1 \\ 0 & -1 \end{pmatrix} = \begin{pmatrix} 3^n & 3^n - 2^n \\ 0 & 2^n \end{pmatrix} $$
-5. Kiểm tra với $n = 1$: $A^1 = \begin{pmatrix} 3 & 1 \\ 0 & 2 \end{pmatrix} = A$ (đúng).
+> [!hint]- Hướng dẫn
+> 1. Ma trận tam giác trên có các giá trị riêng trên đường chéo chính: $\lambda_1 = 3, \lambda_2 = 2$.
+>    Vì 2 giá trị riêng đôi một phân biệt, ma trận $A$ chéo hóa được.
+> 2. Tìm các vector riêng tương ứng:
+>    - Với $\lambda_1 = 3$: $(A - 3I)v = 0 \iff \begin{pmatrix} 0 & 1 \\ 0 & -1 \end{pmatrix} \begin{pmatrix} x_1 \\ x_2 \end{pmatrix} = 0 \implies x_2 = 0$. Chọn $v_1 = (1, 0)^T$.
+>    - Với $\lambda_2 = 2$: $(A - 2I)v = 0 \iff \begin{pmatrix} 1 & 1 \\ 0 & 0 \end{pmatrix} \begin{pmatrix} x_1 \\ x_2 \end{pmatrix} = 0 \implies x_1 + x_2 = 0$. Chọn $v_2 = (1, -1)^T$.
+> 3. Lập ma trận chuyển cơ sở $P$ và ma trận nghịch đảo $P^{-1}$:
+>    $$ P = \begin{pmatrix} 1 & 1 \\ 0 & -1 \end{pmatrix} \implies P^{-1} = \frac{1}{-1} \begin{pmatrix} -1 & -1 \\ 0 & 1 \end{pmatrix} = \begin{pmatrix} 1 & 1 \\ 0 & -1 \end{pmatrix} = P $$
+>    (Ma trận $P$ là ma trận đối hợp, $P = P^{-1}$).
+> 4. Tính $A^n$:
+>    $$ A^n = P D^n P^{-1} = \begin{pmatrix} 1 & 1 \\ 0 & -1 \end{pmatrix} \begin{pmatrix} 3^n & 0 \\ 0 & 2^n \end{pmatrix} \begin{pmatrix} 1 & 1 \\ 0 & -1 \end{pmatrix} $$
+>    $$ = \begin{pmatrix} 3^n & 2^n \\ 0 & -2^n \end{pmatrix} \begin{pmatrix} 1 & 1 \\ 0 & -1 \end{pmatrix} = \begin{pmatrix} 3^n & 3^n - 2^n \\ 0 & 2^n \end{pmatrix} $$
+> 5. Kiểm tra với $n = 1$: $A^1 = \begin{pmatrix} 3 & 1 \\ 0 & 2 \end{pmatrix} = A$ (đúng).
 
 ### Bài 2: Ma trận Không Chéo hóa được (DS 2026 Tuần 4)
 **Đề bài**: Cho ma trận $A = \begin{pmatrix} 2 & 1 \\ 0 & 2 \end{pmatrix}$. Tính $A^n$ với mọi $n \in \mathbb{N}^*$.
 
-**Phân tích & Hướng dẫn**:
-1. Nhận dạng: $A$ là một khối Jordan cấp 2 ứng với giá trị riêng $\lambda = 2$: $A = J_2(2)$.
-2. Phương pháp tách lũy linh:
-   $$ A = 2 I_2 + N, \qquad N = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix} $$
-   Kiểm tra: $N^2 = 0$.
-3. Vì $2I_2$ và $N$ giao hoán với nhau, áp dụng nhị thức Newton:
-   $$ A^n = (2 I_2 + N)^n = \sum_{k=0}^n \binom{n}{k} 2^{n-k} N^k $$
-   Vì $N^k = 0$ với mọi $k \ge 2$, chuỗi chỉ có 2 số hạng đầu tiên:
-   $$ A^n = 2^n I_2 + \binom{n}{1} 2^{n-1} N = 2^n \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} + n 2^{n-1} \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix} = \begin{pmatrix} 2^n & n 2^{n-1} \\ 0 & 2^n \end{pmatrix} $$
+> [!hint]- Hướng dẫn
+> 1. Nhận dạng: $A$ là một khối Jordan cấp 2 ứng với giá trị riêng $\lambda = 2$: $A = J_2(2)$.
+> 2. Phương pháp tách lũy linh:
+>    $$ A = 2 I_2 + N, \qquad N = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix} $$
+>    Kiểm tra: $N^2 = 0$.
+> 3. Vì $2I_2$ và $N$ giao hoán với nhau, áp dụng nhị thức Newton:
+>    $$ A^n = (2 I_2 + N)^n = \sum_{k=0}^n \binom{n}{k} 2^{n-k} N^k $$
+>    Vì $N^k = 0$ với mọi $k \ge 2$, chuỗi chỉ có 2 số hạng đầu tiên:
+>    $$ A^n = 2^n I_2 + \binom{n}{1} 2^{n-1} N = 2^n \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} + n 2^{n-1} \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix} = \begin{pmatrix} 2^n & n 2^{n-1} \\ 0 & 2^n \end{pmatrix} $$
 
 ### Bài 3: Chia Đa thức Đặc trưng Tính $A^n$ (Kỷ yếu 2023 ĐS Bảng A C2)
 **Đề bài**: Cho ma trận $A \in M_3(\mathbb{R})$ thỏa mãn $A^3 - 3A^2 + 3A - I = 0$. Tính $A^{2023}$.
 
-**Phân tích & Hướng dẫn**:
-1. Phương trình đại số:
-   $$ P(x) = x^3 - 3x^2 + 3x - 1 = (x - 1)^3 $$
-   Đa thức triệt tiêu $P(A) = 0$ có nghiệm duy nhất $x = 1$ bội 3.
-2. Thực hiện chia $x^{2023}$ cho $(x - 1)^3$:
-   $$ x^{2023} = Q(x)(x - 1)^3 + ax^2 + bx + c $$
-   Thay ma trận $A$ vào hai vế và do $(A - I)^3 = 0$:
-   $$ A^{2023} = a A^2 + b A + c I $$
-3. Đặt $f(x) = x^{2023}$ và $R(x) = ax^2 + bx + c$. Theo điều kiện chia hết cho $(x-1)^3$:
-   - $f(1) = R(1) \implies a + b + c = 1$.
-   - $f'(1) = R'(1) \implies 2a + b = 2023$.
-   - $f''(1) = R''(1) \implies 2a = 2023 \times 2022 = 4090506 \implies a = 2045253$.
-4. Tính các hệ số:
-   - $a = \frac{2023 \times 2022}{2} = 2045253$.
-   - $b = 2023 - 2a = 2023 - 4090506 = -4088483$.
-   - $c = 1 - a - b = 1 - 2045253 - (-4088483) = 2043231$.
-5. Biểu diễn qua lũy thừa của $N = A - I$:
-   Cách làm tối ưu hơn: Đặt $N = A - I$, khi đó $N^3 = 0$ và $A = I + N$.
-   $$ A^{2023} = (I + N)^{2023} = I + 2023 N + \frac{2023 \times 2022}{2} N^2 $$
-   $$ = I + 2023(A - I) + 2045253(A - I)^2 $$
-   Cách biểu diễn qua $N$ gọn gàng và tránh sai số tính toán của hệ số bậc hai!
+> [!hint]- Hướng dẫn
+> 1. Phương trình đại số:
+>    $$ P(x) = x^3 - 3x^2 + 3x - 1 = (x - 1)^3 $$
+>    Đa thức triệt tiêu $P(A) = 0$ có nghiệm duy nhất $x = 1$ bội 3.
+> 2. Thực hiện chia $x^{2023}$ cho $(x - 1)^3$:
+>    $$ x^{2023} = Q(x)(x - 1)^3 + ax^2 + bx + c $$
+>    Thay ma trận $A$ vào hai vế và do $(A - I)^3 = 0$:
+>    $$ A^{2023} = a A^2 + b A + c I $$
+> 3. Đặt $f(x) = x^{2023}$ và $R(x) = ax^2 + bx + c$. Theo điều kiện chia hết cho $(x-1)^3$:
+>    - $f(1) = R(1) \implies a + b + c = 1$.
+>    - $f'(1) = R'(1) \implies 2a + b = 2023$.
+>    - $f''(1) = R''(1) \implies 2a = 2023 \times 2022 = 4090506 \implies a = 2045253$.
+> 4. Tính các hệ số:
+>    - $a = \frac{2023 \times 2022}{2} = 2045253$.
+>    - $b = 2023 - 2a = 2023 - 4090506 = -4088483$.
+>    - $c = 1 - a - b = 1 - 2045253 - (-4088483) = 2043231$.
+> 5. Biểu diễn qua lũy thừa của $N = A - I$:
+>    Cách làm tối ưu hơn: Đặt $N = A - I$, khi đó $N^3 = 0$ và $A = I + N$.
+>    $$ A^{2023} = (I + N)^{2023} = I + 2023 N + \frac{2023 \times 2022}{2} N^2 $$
+>    $$ = I + 2023(A - I) + 2045253(A - I)^2 $$
+>    Cách biểu diễn qua $N$ gọn gàng và tránh sai số tính toán của hệ số bậc hai!
 
 ### Bài 4: Tính Ma trận Mũ $e^{At}$ giải PTVP (Kỷ yếu 2022 ĐS Bảng A C3)
 **Đề bài**: Cho ma trận $A = \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{pmatrix}$.
 1. Tính $e^{At}$.
 2. Giải hệ phương trình vi phân $\mathbf{x}'(t) = A \mathbf{x}(t)$ với $\mathbf{x}(0) = (c_1, c_2, c_3)^T$.
 
-**Phân tích & Hướng dẫn**:
-1. Ma trận $A$ là ma trận lũy linh cấp 3:
-   $$ A^2 = \begin{pmatrix} 0 & 0 & 1 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}, \qquad A^3 = 0 $$
-2. Tính $e^{At}$ bằng chuỗi định nghĩa:
-   $$ e^{At} = \sum_{k=0}^\infty \frac{t^k}{k!} A^k = I_3 + t A + \frac{t^2}{2!} A^2 = \begin{pmatrix} 1 & t & t^2/2 \\ 0 & 1 & t \\ 0 & 0 & 1 \end{pmatrix} $$
-3. Nghiệm của hệ phương trình vi phân:
-   $$ \mathbf{x}(t) = e^{At} \mathbf{x}(0) = \begin{pmatrix} 1 & t & t^2/2 \\ 0 & 1 & t \\ 0 & 0 & 1 \end{pmatrix} \begin{pmatrix} c_1 \\ c_2 \\ c_3 \end{pmatrix} = \begin{pmatrix} c_1 + c_2 t + \frac{1}{2} c_3 t^2 \\ c_2 + c_3 t \\ c_3 \end{pmatrix} $$
+> [!hint]- Hướng dẫn
+> 1. Ma trận $A$ là ma trận lũy linh cấp 3:
+>    $$ A^2 = \begin{pmatrix} 0 & 0 & 1 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}, \qquad A^3 = 0 $$
+> 2. Tính $e^{At}$ bằng chuỗi định nghĩa:
+>    $$ e^{At} = \sum_{k=0}^\infty \frac{t^k}{k!} A^k = I_3 + t A + \frac{t^2}{2!} A^2 = \begin{pmatrix} 1 & t & t^2/2 \\ 0 & 1 & t \\ 0 & 0 & 1 \end{pmatrix} $$
+> 3. Nghiệm của hệ phương trình vi phân:
+>    $$ \mathbf{x}(t) = e^{At} \mathbf{x}(0) = \begin{pmatrix} 1 & t & t^2/2 \\ 0 & 1 & t \\ 0 & 0 & 1 \end{pmatrix} \begin{pmatrix} c_1 \\ c_2 \\ c_3 \end{pmatrix} = \begin{pmatrix} c_1 + c_2 t + \frac{1}{2} c_3 t^2 \\ c_2 + c_3 t \\ c_3 \end{pmatrix} $$
 
 ### Bài 5: Lũy thừa Ma trận Luân hoàn Circulant (Kỷ yếu 2019 ĐS Bảng B C1)
 **Đề bài**: Cho ma trận luân hoàn $C = \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 1 \\ 1 & 0 & 0 \end{pmatrix}$.
 1. Tính các giá trị riêng của $C$.
 2. Tính $C^n$ với mọi số nguyên dương $n$.
 
-**Phân tích & Hướng dẫn**:
-1. Đa thức đặc trưng:
-   $$ \chi_C(\lambda) = \det(\lambda I - C) = \lambda^3 - 1 = 0 $$
-   Các giá trị riêng là các căn bậc ba của đơn vị:
-   $$ \lambda_k = \omega^k = e^{2k\pi i/3} \quad (k = 0, 1, 2) $$
-2. Nhận xét đại số:
-   $$ C^2 = \begin{pmatrix} 0 & 0 & 1 \\ 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix}, \qquad C^3 = I_3 $$
-3. Do $C^3 = I_3$, chu kỳ lũy thừa là 3. Xét số dư của $n$ khi chia cho 3:
-   - Nếu $n \equiv 0 \pmod 3$: $C^n = I_3 = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{pmatrix}$.
-   - Nếu $n \equiv 1 \pmod 3$: $C^n = C = \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 1 \\ 1 & 0 & 0 \end{pmatrix}$.
-   - Nếu $n \equiv 2 \pmod 3$: $C^n = C^2 = \begin{pmatrix} 0 & 0 & 1 \\ 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix}$.
+> [!hint]- Hướng dẫn
+> 1. Đa thức đặc trưng:
+>    $$ \chi_C(\lambda) = \det(\lambda I - C) = \lambda^3 - 1 = 0 $$
+>    Các giá trị riêng là các căn bậc ba của đơn vị:
+>    $$ \lambda_k = \omega^k = e^{2k\pi i/3} \quad (k = 0, 1, 2) $$
+> 2. Nhận xét đại số:
+>    $$ C^2 = \begin{pmatrix} 0 & 0 & 1 \\ 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix}, \qquad C^3 = I_3 $$
+> 3. Do $C^3 = I_3$, chu kỳ lũy thừa là 3. Xét số dư của $n$ khi chia cho 3:
+>    - Nếu $n \equiv 0 \pmod 3$: $C^n = I_3 = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{pmatrix}$.
+>    - Nếu $n \equiv 1 \pmod 3$: $C^n = C = \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 1 \\ 1 & 0 & 0 \end{pmatrix}$.
+>    - Nếu $n \equiv 2 \pmod 3$: $C^n = C^2 = \begin{pmatrix} 0 & 0 & 1 \\ 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix}$.
 
 ### Bài 6: Khai triển Nhị thức cho Ma trận Lũy linh (Kỷ yếu 2018 ĐS Bảng A C2)
 **Đề bài**: Cho ma trận $A \in M_n(\mathbb{R})$ thỏa mãn $A^k = 0$ và $A^{k-1} \neq 0$ ($k \le n$).
 1. Chứng minh ma trận $I_n + A$ khả nghịch và tìm ma trận nghịch đảo $(I_n + A)^{-1}$.
 2. Tính $(I_n + A)^m$ với mọi số nguyên dương $m$.
 
-**Phân tích & Hướng dẫn**:
-1. Tìm ma trận nghịch đảo:
-   - Sử dụng hằng đẳng thức hình học hữu hạn:
-     $$ (I_n + A)(I_n - A + A^2 - A^3 + \dots + (-1)^{k-1} A^{k-1}) = I_n + (-1)^{k-1} A^k = I_n + 0 = I_n $$
-   - Vì tích bằng ma trận đơn vị, ma trận $I_n + A$ khả nghịch và:
-     $$ (I_n + A)^{-1} = \sum_{j=0}^{k-1} (-1)^j A^j = I_n - A + A^2 - \dots + (-1)^{k-1} A^{k-1} $$
-2. Tính lũy thừa $(I_n + A)^m$:
-   - Vì $I_n$ và $A$ giao hoán với nhau, áp dụng công thức nhị thức Newton:
-     $$ (I_n + A)^m = \sum_{j=0}^m \binom{m}{j} I_n^{m-j} A^j $$
-   - Vì $A^j = 0$ với mọi $j \ge k$, chuỗi nhị thức dừng lại ở số hạng thứ $k-1$:
-     $$ (I_n + A)^m = \sum_{j=0}^{\min(m, k-1)} \binom{m}{j} A^j = I_n + m A + \binom{m}{2} A^2 + \dots + \binom{m}{k-1} A^{k-1} $$
+> [!hint]- Hướng dẫn
+> 1. Tìm ma trận nghịch đảo:
+>    - Sử dụng hằng đẳng thức hình học hữu hạn:
+>      $$ (I_n + A)(I_n - A + A^2 - A^3 + \dots + (-1)^{k-1} A^{k-1}) = I_n + (-1)^{k-1} A^k = I_n + 0 = I_n $$
+>    - Vì tích bằng ma trận đơn vị, ma trận $I_n + A$ khả nghịch và:
+>      $$ (I_n + A)^{-1} = \sum_{j=0}^{k-1} (-1)^j A^j = I_n - A + A^2 - \dots + (-1)^{k-1} A^{k-1} $$
+> 2. Tính lũy thừa $(I_n + A)^m$:
+>    - Vì $I_n$ và $A$ giao hoán với nhau, áp dụng công thức nhị thức Newton:
+>      $$ (I_n + A)^m = \sum_{j=0}^m \binom{m}{j} I_n^{m-j} A^j $$
+>    - Vì $A^j = 0$ với mọi $j \ge k$, chuỗi nhị thức dừng lại ở số hạng thứ $k-1$:
+>      $$ (I_n + A)^m = \sum_{j=0}^{\min(m, k-1)} \binom{m}{j} A^j = I_n + m A + \binom{m}{2} A^2 + \dots + \binom{m}{k-1} A^{k-1} $$
 
 ### Bài 9: Ma trận Mũ với Giá trị Riêng Phức (`Ung Dung Caley - Hamilton.pdf`)
 **Đề bài**: Cho ma trận $A = \begin{pmatrix} 0 & -\omega \\ \omega & 0 \end{pmatrix}$ ($\omega \in \mathbb{R}$). Tìm tường minh ma trận mũ $e^{At}$.
 
-**Phân tích & Hướng dẫn**:
-1. Đa thức đặc trưng:
-   $$ \chi_A(\lambda) = \det(\lambda I - A) = \begin{vmatrix} \lambda & \omega \\ -\omega & \lambda \end{vmatrix} = \lambda^2 + \omega^2 = 0 \implies \lambda = \pm i\omega $$
-2. Tính các lũy thừa của ma trận $A$:
-   $$ A^2 = \begin{pmatrix} 0 & -\omega \\ \omega & 0 \end{pmatrix} \begin{pmatrix} 0 & -\omega \\ \omega & 0 \end{pmatrix} = \begin{pmatrix} -\omega^2 & 0 \\ 0 & -\omega^2 \end{pmatrix} = -\omega^2 I_2 $$
-   $$ A^3 = A^2 A = -\omega^2 A, \qquad A^4 = (A^2)^2 = (-\omega^2 I)^2 = \omega^4 I_2 $$
-3. Tách chuỗi Taylor thành phần chẵn và phần lẻ:
-   $$ e^{At} = \sum_{k=0}^\infty \frac{t^k}{k!} A^k = \sum_{m=0}^\infty \frac{t^{2m}}{(2m)!} A^{2m} + \sum_{m=0}^\infty \frac{t^{2m+1}}{(2m+1)!} A^{2m+1} $$
-   $$ = \left( \sum_{m=0}^\infty \frac{(-1)^m (\omega t)^{2m}}{(2m)!} \right) I_2 + \left( \sum_{m=0}^\infty \frac{(-1)^m (\omega t)^{2m+1}}{(2m+1)!} \right) \frac{1}{\omega} A $$
-   $$ = \cos(\omega t) I_2 + \frac{\sin(\omega t)}{\omega} A $$
-4. Thay ma trận $I_2$ và $A$ vào:
-   $$ e^{At} = \cos(\omega t) \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} + \frac{\sin(\omega t)}{\omega} \begin{pmatrix} 0 & -\omega \\ \omega & 0 \end{pmatrix} = \begin{pmatrix} \cos(\omega t) & -\sin(\omega t) \\ \sin(\omega t) & \cos(\omega t) \end{pmatrix} $$
-   Đây chính là **ma trận quay góc $\omega t$** trong mặt phẳng, mô tả chính xác dao động điều hòa hai chiều.
-
+> [!hint]- Hướng dẫn
+> 1. Đa thức đặc trưng:
+>    $$ \chi_A(\lambda) = \det(\lambda I - A) = \begin{vmatrix} \lambda & \omega \\ -\omega & \lambda \end{vmatrix} = \lambda^2 + \omega^2 = 0 \implies \lambda = \pm i\omega $$
+> 2. Tính các lũy thừa của ma trận $A$:
+>    $$ A^2 = \begin{pmatrix} 0 & -\omega \\ \omega & 0 \end{pmatrix} \begin{pmatrix} 0 & -\omega \\ \omega & 0 \end{pmatrix} = \begin{pmatrix} -\omega^2 & 0 \\ 0 & -\omega^2 \end{pmatrix} = -\omega^2 I_2 $$
+>    $$ A^3 = A^2 A = -\omega^2 A, \qquad A^4 = (A^2)^2 = (-\omega^2 I)^2 = \omega^4 I_2 $$
+> 3. Tách chuỗi Taylor thành phần chẵn và phần lẻ:
+>    $$ e^{At} = \sum_{k=0}^\infty \frac{t^k}{k!} A^k = \sum_{m=0}^\infty \frac{t^{2m}}{(2m)!} A^{2m} + \sum_{m=0}^\infty \frac{t^{2m+1}}{(2m+1)!} A^{2m+1} $$
+>    $$ = \left( \sum_{m=0}^\infty \frac{(-1)^m (\omega t)^{2m}}{(2m)!} \right) I_2 + \left( \sum_{m=0}^\infty \frac{(-1)^m (\omega t)^{2m+1}}{(2m+1)!} \right) \frac{1}{\omega} A $$
+>    $$ = \cos(\omega t) I_2 + \frac{\sin(\omega t)}{\omega} A $$
+> 4. Thay ma trận $I_2$ và $A$ vào:
+>    $$ e^{At} = \cos(\omega t) \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} + \frac{\sin(\omega t)}{\omega} \begin{pmatrix} 0 & -\omega \\ \omega & 0 \end{pmatrix} = \begin{pmatrix} \cos(\omega t) & -\sin(\omega t) \\ \sin(\omega t) & \cos(\omega t) \end{pmatrix} $$
+>    Đây chính là **ma trận quay góc $\omega t$** trong mặt phẳng, mô tả chính xác dao động điều hòa hai chiều.
+>
 ---
 
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI

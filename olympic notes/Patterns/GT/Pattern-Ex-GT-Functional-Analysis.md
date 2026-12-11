@@ -42,55 +42,55 @@ related:
 1. Chứng minh $T$ bị chặn, tự liên hợp và compact.
 2. Tìm tất cả các giá trị riêng và phổ của $T$.
 
-**Phân tích & Hướng dẫn**:
-1. **Tính bị chặn**:
-   $$ \|Tx\|^2 = \sum_{n=1}^\infty \left|\frac{x_n}{n}\right|^2 \le \sum_{n=1}^\infty |x_n|^2 = \|x\|^2 \implies \|T\| \le 1 $$
-   Chọn $x = e_1 = (1, 0, 0, \dots)$, ta có $\|Te_1\| = \|e_1\| = 1 \implies \|T\| = 1$.
-2. **Tính tự liên hợp**:
-   Với mọi $x, y \in \ell^2$:
-   $$ \langle Tx, y \rangle = \sum_{n=1}^\infty \frac{x_n}{n} \overline{y}_n = \sum_{n=1}^\infty x_n \overline{\left(\frac{y_n}{n}\right)} = \langle x, Ty \rangle \implies T^* = T $$
-3. **Tính compact**:
-   Xét dãy toán tử hữu hạn chiều $T_N$:
-   $$ T_N(x) = \left( \frac{x_1}{1}, \frac{x_2}{2}, \dots, \frac{x_N}{N}, 0, 0, \dots \right) $$
-   Vì $\text{dim}(\text{Im}(T_N)) = N < \infty$, $T_N$ là toán tử compact.
-   Đánh giá sai số:
-   $$ \|(T - T_N)x\|^2 = \sum_{n=N+1}^\infty \frac{|x_n|^2}{n^2} \le \frac{1}{(N+1)^2} \sum_{n=N+1}^\infty |x_n|^2 \le \frac{1}{(N+1)^2} \|x\|^2 $$
-   Suy ra $\|T - T_N\| \le \frac{1}{N+1} \xrightarrow{N \to \infty} 0$. Giới hạn đều của dãy toán tử compact là toán tử compact $\implies T$ compact.
-4. **Giá trị riêng và phổ**:
-   - $T e_n = \frac{1}{n} e_n$, do đó các số $\lambda_n = \frac{1}{n}$ ($n \in \mathbb{N}^*$) là các giá trị riêng với vector riêng tương ứng $e_n$.
-   - Điểm $\lambda = 0$: Nếu $Tx = 0$ thì $\frac{x_n}{n} = 0 \implies x_n = 0 \ \forall n \implies x = 0$. Vậy $0$ không phải giá trị riêng (toán tử đơn ánh).
-   - Tuy nhiên, $T$ không phải toàn ánh vì dãy $y = (1/n)_{n=1}^\infty \in \ell^2$ không có tạo ảnh trong $\ell^2$ (tạo ảnh là $(1, 1, 1, \dots) \notin \ell^2$). Do đó $0 \in \sigma(T)$.
-   - Phổ của toán tử: $\sigma(T) = \left\{ \frac{1}{n} : n \in \mathbb{N}^* \right\} \cup \{0\}$.
+> [!hint]- Hướng dẫn
+> 1. **Tính bị chặn**:
+>    $$ \|Tx\|^2 = \sum_{n=1}^\infty \left|\frac{x_n}{n}\right|^2 \le \sum_{n=1}^\infty |x_n|^2 = \|x\|^2 \implies \|T\| \le 1 $$
+>    Chọn $x = e_1 = (1, 0, 0, \dots)$, ta có $\|Te_1\| = \|e_1\| = 1 \implies \|T\| = 1$.
+> 2. **Tính tự liên hợp**:
+>    Với mọi $x, y \in \ell^2$:
+>    $$ \langle Tx, y \rangle = \sum_{n=1}^\infty \frac{x_n}{n} \overline{y}_n = \sum_{n=1}^\infty x_n \overline{\left(\frac{y_n}{n}\right)} = \langle x, Ty \rangle \implies T^* = T $$
+> 3. **Tính compact**:
+>    Xét dãy toán tử hữu hạn chiều $T_N$:
+>    $$ T_N(x) = \left( \frac{x_1}{1}, \frac{x_2}{2}, \dots, \frac{x_N}{N}, 0, 0, \dots \right) $$
+>    Vì $\text{dim}(\text{Im}(T_N)) = N < \infty$, $T_N$ là toán tử compact.
+>    Đánh giá sai số:
+>    $$ \|(T - T_N)x\|^2 = \sum_{n=N+1}^\infty \frac{|x_n|^2}{n^2} \le \frac{1}{(N+1)^2} \sum_{n=N+1}^\infty |x_n|^2 \le \frac{1}{(N+1)^2} \|x\|^2 $$
+>    Suy ra $\|T - T_N\| \le \frac{1}{N+1} \xrightarrow{N \to \infty} 0$. Giới hạn đều của dãy toán tử compact là toán tử compact $\implies T$ compact.
+> 4. **Giá trị riêng và phổ**:
+>    - $T e_n = \frac{1}{n} e_n$, do đó các số $\lambda_n = \frac{1}{n}$ ($n \in \mathbb{N}^*$) là các giá trị riêng với vector riêng tương ứng $e_n$.
+>    - Điểm $\lambda = 0$: Nếu $Tx = 0$ thì $\frac{x_n}{n} = 0 \implies x_n = 0 \ \forall n \implies x = 0$. Vậy $0$ không phải giá trị riêng (toán tử đơn ánh).
+>    - Tuy nhiên, $T$ không phải toàn ánh vì dãy $y = (1/n)_{n=1}^\infty \in \ell^2$ không có tạo ảnh trong $\ell^2$ (tạo ảnh là $(1, 1, 1, \dots) \notin \ell^2$). Do đó $0 \in \sigma(T)$.
+>    - Phổ của toán tử: $\sigma(T) = \left\{ \frac{1}{n} : n \in \mathbb{N}^* \right\} \cup \{0\}$.
 
 ### Bài 2: Hội tụ yếu trong $L^2([0, \pi])$ (Kỷ yếu 2022 Bảng B C2)
 **Đề bài**: Cho dãy hàm $f_n(x) = \sin(nx)$ trên đoạn $[0, \pi]$. Xét sự hội tụ mạnh và hội tụ yếu của dãy trong $L^2([0, \pi])$.
 
-**Phân tích & Hướng dẫn**:
-1. **Xét hội tụ mạnh**:
-   $$ \|f_n\|_2^2 = \int_0^\pi \sin^2(nx) dx = \int_0^\pi \frac{1 - \cos(2nx)}{2} dx = \frac{\pi}{2} $$
-   Với $m \neq n$:
-   $$ \|f_n - f_m\|_2^2 = \|f_n\|_2^2 + \|f_m\|_2^2 - 2 \langle f_n, f_m \rangle = \frac{\pi}{2} + \frac{\pi}{2} - 0 = \pi $$
-   Khoảng cách giữa hai phần tử bất kỳ luôn bằng $\sqrt{\pi} \not\to 0$. Do đó $(f_n)$ không phải dãy Cauchy trong $L^2$, nên **không thể hội tụ mạnh** về bất kỳ phần tử nào.
-2. **Xét hội tụ yếu**:
-   Theo định lý biểu diễn Riesz, mọi phiếm hàm liên tục trên $L^2$ đều có dạng $\phi(f) = \int_0^\pi f(x) g(x) dx$ với $g \in L^2([0, \pi])$.
-   Cần xét: $\lim_{n \to \infty} \int_0^\pi \sin(nx) g(x) dx$.
-   - Theo **Bổ đề Riemann-Lebesgue**, với mọi $g \in L^1([0, \pi])$ (và do đó với mọi $g \in L^2([0, \pi])$ vì $[0, \pi]$ bị chặn):
-     $$ \lim_{n \to \infty} \int_0^\pi g(x) \sin(nx) dx = 0 $$
-   - Điều này chứng minh $\langle f_n, g \rangle \to \langle 0, g \rangle = 0$ với mọi $g \in L^2$.
-3. **Kết luận**: Dãy $f_n \rightharpoonup 0$ hội tụ yếu về 0 trong $L^2([0, \pi])$, nhưng không hội tụ mạnh.
+> [!hint]- Hướng dẫn
+> 1. **Xét hội tụ mạnh**:
+>    $$ \|f_n\|_2^2 = \int_0^\pi \sin^2(nx) dx = \int_0^\pi \frac{1 - \cos(2nx)}{2} dx = \frac{\pi}{2} $$
+>    Với $m \neq n$:
+>    $$ \|f_n - f_m\|_2^2 = \|f_n\|_2^2 + \|f_m\|_2^2 - 2 \langle f_n, f_m \rangle = \frac{\pi}{2} + \frac{\pi}{2} - 0 = \pi $$
+>    Khoảng cách giữa hai phần tử bất kỳ luôn bằng $\sqrt{\pi} \not\to 0$. Do đó $(f_n)$ không phải dãy Cauchy trong $L^2$, nên **không thể hội tụ mạnh** về bất kỳ phần tử nào.
+> 2. **Xét hội tụ yếu**:
+>    Theo định lý biểu diễn Riesz, mọi phiếm hàm liên tục trên $L^2$ đều có dạng $\phi(f) = \int_0^\pi f(x) g(x) dx$ với $g \in L^2([0, \pi])$.
+>    Cần xét: $\lim_{n \to \infty} \int_0^\pi \sin(nx) g(x) dx$.
+>    - Theo **Bổ đề Riemann-Lebesgue**, với mọi $g \in L^1([0, \pi])$ (và do đó với mọi $g \in L^2([0, \pi])$ vì $[0, \pi]$ bị chặn):
+>      $$ \lim_{n \to \infty} \int_0^\pi g(x) \sin(nx) dx = 0 $$
+>    - Điều này chứng minh $\langle f_n, g \rangle \to \langle 0, g \rangle = 0$ với mọi $g \in L^2$.
+> 3. **Kết luận**: Dãy $f_n \rightharpoonup 0$ hội tụ yếu về 0 trong $L^2([0, \pi])$, nhưng không hội tụ mạnh.
 
 ### Bài 3: Định lý Tách Hahn-Banach (Kỷ yếu 2019 Bảng A C2)
 **Đề bài**: Cho $X$ là không gian định chuẩn thực, $A, B \subset X$ là hai tập con lồi, khác rỗng, rời nhau ($A \cap B = \emptyset$). Giả sử $A$ là tập mở. Chứng minh tồn tại phiếm hàm tuyến tính liên tục $f \in X^*$ và hằng số $\alpha \in \mathbb{R}$ sao cho $f(x) < \alpha \le f(y)$ với mọi $x \in A, y \in B$.
 
-**Phân tích & Hướng dẫn**:
-1. Xét tập hiệu $C = A - B = \{a - b : a \in A, b \in B\}$.
-   - Vì $A$ mở, $C = \bigcup_{b \in B} (A - b)$ là hợp của các tập mở, nên $C$ là tập mở.
-   - Do $A, B$ lồi, $C$ cũng là tập lồi.
-   - Do $A \cap B = \emptyset$, điểm gốc $0 \notin C$.
-2. Chọn điểm $x_0 \in C$ và đặt $D = C - x_0$. Khi đó $D$ là lân cận mở lồi của $0$.
-3. Xét phiếm hàm Minkowski (gauge function) của $D$: $p(x) = \inf \{ t > 0 : x/t \in D \}$.
-4. Áp dụng dạng giải tích định lý Hahn-Banach để xây dựng phiếm hàm $f \in X^*$ bị chặn bởi $p$.
-5. Tách thành công siêu phẳng: $f(a - b) < 0 \implies f(a) < f(b)$. Lấy supremum theo $a \in A$ ta được $\alpha = \sup_{a \in A} f(a)$.
+> [!hint]- Hướng dẫn
+> 1. Xét tập hiệu $C = A - B = \{a - b : a \in A, b \in B\}$.
+>    - Vì $A$ mở, $C = \bigcup_{b \in B} (A - b)$ là hợp của các tập mở, nên $C$ là tập mở.
+>    - Do $A, B$ lồi, $C$ cũng là tập lồi.
+>    - Do $A \cap B = \emptyset$, điểm gốc $0 \notin C$.
+> 2. Chọn điểm $x_0 \in C$ và đặt $D = C - x_0$. Khi đó $D$ là lân cận mở lồi của $0$.
+> 3. Xét phiếm hàm Minkowski (gauge function) của $D$: $p(x) = \inf \{ t > 0 : x/t \in D \}$.
+> 4. Áp dụng dạng giải tích định lý Hahn-Banach để xây dựng phiếm hàm $f \in X^*$ bị chặn bởi $p$.
+> 5. Tách thành công siêu phẳng: $f(a - b) < 0 \implies f(a) < f(b)$. Lấy supremum theo $a \in A$ ta được $\alpha = \sup_{a \in A} f(a)$.
 
 ### Bài 4: Toán tử dịch chuyển phải (Right Shift Operator)
 **Đề bài**: Trên không gian Hilbert $\ell^2$, xét toán tử dịch chuyển phải $S(x_1, x_2, \dots) = (0, x_1, x_2, \dots)$.
@@ -98,23 +98,23 @@ related:
 2. Tìm các giá trị riêng của $S$ và $S^*$.
 3. Xác định phổ $\sigma(S)$.
 
-**Phân tích & Hướng dẫn**:
-1. **Tìm $S^*$**:
-   $$ \langle Sx, y \rangle = \sum_{n=1}^\infty x_n \bar{y}_{n+1} = \langle x, (y_2, y_3, \dots) \rangle \implies S^*(y_1, y_2, \dots) = (y_2, y_3, \dots) $$
-   Toán tử $S^*$ là toán tử dịch chuyển trái (Left Shift).
-2. **Giá trị riêng**:
-   - Đối với $S$: Phương trình $Sx = \lambda x \iff (0, x_1, x_2, \dots) = (\lambda x_1, \lambda x_2, \dots)$.
-     Từ đó suy ra $\lambda x_1 = 0$, $x_1 = \lambda x_2, \dots$. Nếu $\lambda = 0 \implies x = 0$. Nếu $\lambda \neq 0 \implies x_1 = 0 \implies x_2 = 0 \dots \implies x = 0$.
-     Vậy $S$ **không có bất kỳ giá trị riêng nào** ($\sigma_p(S) = \emptyset$).
-   - Đối với $S^*$: $S^* x = \lambda x \iff x_{n+1} = \lambda x_n \implies x_n = \lambda^{n-1} x_1$.
-     Vector $x = x_1 (1, \lambda, \lambda^2, \dots) \in \ell^2 \iff \sum |\lambda|^{2(n-1)} < \infty \iff |\lambda| < 1$.
-     Vậy mọi số phức $|\lambda| < 1$ đều là giá trị riêng của $S^*$.
-3. **Phổ của $S$**:
-   Vì $\|S\| = 1$, phổ $\sigma(S) \subset \{\lambda \in \mathbb{C} : |\lambda| \le 1\}$.
-   Vì $\sigma(S^*) = \overline{\sigma(S)}$ và đĩa đơn vị mở $\{|\lambda| < 1\} \subset \sigma(S^*)$, cộng với tính đóng của phổ:
-   $$ \sigma(S) = \{ \lambda \in \mathbb{C} : |\lambda| \le 1 \} $$
-   Phổ của $S$ là toàn bộ đĩa đơn vị đóng.
-
+> [!hint]- Hướng dẫn
+> 1. **Tìm $S^*$**:
+>    $$ \langle Sx, y \rangle = \sum_{n=1}^\infty x_n \bar{y}_{n+1} = \langle x, (y_2, y_3, \dots) \rangle \implies S^*(y_1, y_2, \dots) = (y_2, y_3, \dots) $$
+>    Toán tử $S^*$ là toán tử dịch chuyển trái (Left Shift).
+> 2. **Giá trị riêng**:
+>    - Đối với $S$: Phương trình $Sx = \lambda x \iff (0, x_1, x_2, \dots) = (\lambda x_1, \lambda x_2, \dots)$.
+>      Từ đó suy ra $\lambda x_1 = 0$, $x_1 = \lambda x_2, \dots$. Nếu $\lambda = 0 \implies x = 0$. Nếu $\lambda \neq 0 \implies x_1 = 0 \implies x_2 = 0 \dots \implies x = 0$.
+>      Vậy $S$ **không có bất kỳ giá trị riêng nào** ($\sigma_p(S) = \emptyset$).
+>    - Đối với $S^*$: $S^* x = \lambda x \iff x_{n+1} = \lambda x_n \implies x_n = \lambda^{n-1} x_1$.
+>      Vector $x = x_1 (1, \lambda, \lambda^2, \dots) \in \ell^2 \iff \sum |\lambda|^{2(n-1)} < \infty \iff |\lambda| < 1$.
+>      Vậy mọi số phức $|\lambda| < 1$ đều là giá trị riêng của $S^*$.
+> 3. **Phổ của $S$**:
+>    Vì $\|S\| = 1$, phổ $\sigma(S) \subset \{\lambda \in \mathbb{C} : |\lambda| \le 1\}$.
+>    Vì $\sigma(S^*) = \overline{\sigma(S)}$ và đĩa đơn vị mở $\{|\lambda| < 1\} \subset \sigma(S^*)$, cộng với tính đóng của phổ:
+>    $$ \sigma(S) = \{ \lambda \in \mathbb{C} : |\lambda| \le 1 \} $$
+>    Phổ của $S$ là toàn bộ đĩa đơn vị đóng.
+>
 ---
 
 ## 3. BẢNG PHÂN LOẠI DẠNG TOÁN

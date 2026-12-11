@@ -44,164 +44,164 @@ related:
 ### Bài 1: Kỹ Thuật Feynman Cho Mẫu $\ln x$ (GT 2026 Tuần 4)
 **Đề bài**: Tính $I(a) = \int_0^1 \frac{x^a - 1}{\ln x} dx$ với $a > -1$.
 
-**Phân tích & Hướng dẫn**:
-1. Đạo hàm theo tham số $a$:
-   $$ I'(a) = \int_0^1 \frac{\partial}{\partial a}\left(\frac{x^a - 1}{\ln x}\right) dx = \int_0^1 \frac{x^a \ln x}{\ln x} dx = \int_0^1 x^a dx $$
-2. Tính tích phân cơ bản:
-   $$ I'(a) = \left[ \frac{x^{a+1}}{a + 1} \right]_0^1 = \frac{1}{a + 1} $$
-3. Lấy nguyên hàm: $I(a) = \ln(a + 1) + C$.
-4. Tại $a = 0$: $I(0) = \int_0^1 0 \, dx = 0 \implies \ln(1) + C = 0 \implies C = 0$.
-5. **Kết luận**: $I(a) = \ln(a + 1)$.
-
+> [!hint]- Hướng dẫn
+> 1. Đạo hàm theo tham số $a$:
+>    $$ I'(a) = \int_0^1 \frac{\partial}{\partial a}\left(\frac{x^a - 1}{\ln x}\right) dx = \int_0^1 \frac{x^a \ln x}{\ln x} dx = \int_0^1 x^a dx $$
+> 2. Tính tích phân cơ bản:
+>    $$ I'(a) = \left[ \frac{x^{a+1}}{a + 1} \right]_0^1 = \frac{1}{a + 1} $$
+> 3. Lấy nguyên hàm: $I(a) = \ln(a + 1) + C$.
+> 4. Tại $a = 0$: $I(0) = \int_0^1 0 \, dx = 0 \implies \ln(1) + C = 0 \implies C = 0$.
+> 5. **Kết luận**: $I(a) = \ln(a + 1)$.
+>
 ---
 
 ### Bài 2: Tích Phân Dirichlet (GT 2026 Tuần 5)
 **Đề bài**: Tính $J = \int_0^{+\infty} \frac{\sin x}{x} dx$.
 
-**Phân tích & Hướng dẫn**:
-1. Chèn tham số mũ phụ: $I(t) = \int_0^{+\infty} e^{-tx} \frac{\sin x}{x} dx$ ($t \ge 0$).
-2. Rõ ràng $I(0) = J$ và $\lim_{t \to +\infty} I(t) = 0$.
-3. Đạo hàm theo $t$ với $t > 0$:
-   $$ I'(t) = \int_0^{+\infty} -e^{-tx} \sin x dx = -\frac{1}{t^2 + 1} $$
-4. Nguyên hàm: $I(t) = -\arctan t + C$.
-5. Cho $t \to +\infty \implies -\frac{\pi}{2} + C = 0 \implies C = \frac{\pi}{2}$.
-6. Cho $t \to 0^+ \implies I(0) = \frac{\pi}{2} - \arctan 0 = \frac{\pi}{2}$.
-7. **Kết luận**: $J = \frac{\pi}{2}$.
-
+> [!hint]- Hướng dẫn
+> 1. Chèn tham số mũ phụ: $I(t) = \int_0^{+\infty} e^{-tx} \frac{\sin x}{x} dx$ ($t \ge 0$).
+> 2. Rõ ràng $I(0) = J$ và $\lim_{t \to +\infty} I(t) = 0$.
+> 3. Đạo hàm theo $t$ với $t > 0$:
+>    $$ I'(t) = \int_0^{+\infty} -e^{-tx} \sin x dx = -\frac{1}{t^2 + 1} $$
+> 4. Nguyên hàm: $I(t) = -\arctan t + C$.
+> 5. Cho $t \to +\infty \implies -\frac{\pi}{2} + C = 0 \implies C = \frac{\pi}{2}$.
+> 6. Cho $t \to 0^+ \implies I(0) = \frac{\pi}{2} - \arctan 0 = \frac{\pi}{2}$.
+> 7. **Kết luận**: $J = \frac{\pi}{2}$.
+>
 ---
 
 ### Bài 3: Tích Phân Poisson-Laplace (Kỷ yếu 2023 GT Bảng A C2)
 **Đề bài**: Tính $I(a) = \int_0^{+\infty} \frac{\cos(ax)}{1 + x^2} dx$ với $a > 0$.
 
-**Phân tích & Hướng dẫn**:
-1. Biểu diễn phân thức qua tích phân theo biến $y$:
-   $$ \frac{1}{1 + x^2} = \int_0^{+\infty} e^{-y(1 + x^2)} dy = \int_0^{+\infty} e^{-y} e^{-y x^2} dy $$
-2. Hoán đổi thứ tự tích phân (Fubini):
-   $$ I(a) = \int_0^{+\infty} e^{-y} \left( \int_0^{+\infty} e^{-y x^2} \cos(ax) dx \right) dy $$
-3. Tích phân trong là tích phân Gauss: $\int_0^{+\infty} e^{-y x^2} \cos(ax) dx = \frac{\sqrt{\pi}}{2\sqrt{y}} e^{-\frac{a^2}{4y}}$.
-4. Thay vào:
-   $$ I(a) = \frac{\sqrt{\pi}}{2} \int_0^{+\infty} y^{-1/2} e^{-\left(y + \frac{a^2}{4y}\right)} dy $$
-5. Đổi biến số đối xứng đưa về tích phân chuẩn thu được: $I(a) = \frac{\pi}{2} e^{-a}$.
-6. **Kết luận**: $I(a) = \frac{\pi}{2} e^{-a}$.
-
+> [!hint]- Hướng dẫn
+> 1. Biểu diễn phân thức qua tích phân theo biến $y$:
+>    $$ \frac{1}{1 + x^2} = \int_0^{+\infty} e^{-y(1 + x^2)} dy = \int_0^{+\infty} e^{-y} e^{-y x^2} dy $$
+> 2. Hoán đổi thứ tự tích phân (Fubini):
+>    $$ I(a) = \int_0^{+\infty} e^{-y} \left( \int_0^{+\infty} e^{-y x^2} \cos(ax) dx \right) dy $$
+> 3. Tích phân trong là tích phân Gauss: $\int_0^{+\infty} e^{-y x^2} \cos(ax) dx = \frac{\sqrt{\pi}}{2\sqrt{y}} e^{-\frac{a^2}{4y}}$.
+> 4. Thay vào:
+>    $$ I(a) = \frac{\sqrt{\pi}}{2} \int_0^{+\infty} y^{-1/2} e^{-\left(y + \frac{a^2}{4y}\right)} dy $$
+> 5. Đổi biến số đối xứng đưa về tích phân chuẩn thu được: $I(a) = \frac{\pi}{2} e^{-a}$.
+> 6. **Kết luận**: $I(a) = \frac{\pi}{2} e^{-a}$.
+>
 ---
 
 ### Bài 4: Tích Phân Dao Động Gauss (Kỷ yếu 2022 GT Bảng B C2)
 **Đề bài**: Tính $I(a) = \int_0^{+\infty} e^{-x^2} \cos(2ax) dx$.
 
-**Phân tích & Hướng dẫn**:
-1. Đạo hàm theo $a$:
-   $$ I'(a) = \int_0^{+\infty} -2x e^{-x^2} \sin(2ax) dx $$
-2. Tích phân từng phần với $dv = -2x e^{-x^2} dx = d(e^{-x^2})$ và $u = \sin(2ax)$:
-   $$ I'(a) = [e^{-x^2} \sin(2ax)]_0^{+\infty} - \int_0^{+\infty} e^{-x^2} [2a \cos(2ax)] dx = 0 - 2a I(a) $$
-3. Giải PTVP: $I'(a) = -2a I(a) \implies I(a) = C e^{-a^2}$.
-4. Tại $a = 0$: $I(0) = \int_0^{+\infty} e^{-x^2} dx = \frac{\sqrt{\pi}}{2} \implies C = \frac{\sqrt{\pi}}{2}$.
-5. **Kết luận**: $I(a) = \frac{\sqrt{\pi}}{2} e^{-a^2}$.
-
+> [!hint]- Hướng dẫn
+> 1. Đạo hàm theo $a$:
+>    $$ I'(a) = \int_0^{+\infty} -2x e^{-x^2} \sin(2ax) dx $$
+> 2. Tích phân từng phần với $dv = -2x e^{-x^2} dx = d(e^{-x^2})$ và $u = \sin(2ax)$:
+>    $$ I'(a) = [e^{-x^2} \sin(2ax)]_0^{+\infty} - \int_0^{+\infty} e^{-x^2} [2a \cos(2ax)] dx = 0 - 2a I(a) $$
+> 3. Giải PTVP: $I'(a) = -2a I(a) \implies I(a) = C e^{-a^2}$.
+> 4. Tại $a = 0$: $I(0) = \int_0^{+\infty} e^{-x^2} dx = \frac{\sqrt{\pi}}{2} \implies C = \frac{\sqrt{\pi}}{2}$.
+> 5. **Kết luận**: $I(a) = \frac{\sqrt{\pi}}{2} e^{-a^2}$.
+>
 ---
 
 ### Bài 5: Tích Phân Hàm Lượng Giác Ngược (Kỷ yếu 2019 GT Bảng A C1)
 **Đề bài**: Tính $I(a) = \int_0^{+\infty} \frac{\arctan(ax)}{x(1 + x^2)} dx$ với $a \ge 0$.
 
-**Phân tích & Hướng dẫn**:
-1. Đạo hàm theo tham số $a$:
-   $$ I'(a) = \int_0^{+\infty} \frac{x}{1 + a^2 x^2} \cdot \frac{1}{x(1 + x^2)} dx = \int_0^{+\infty} \frac{dx}{(1 + a^2 x^2)(1 + x^2)} $$
-2. Phân tích phân thức hữu tỉ (khi $a \neq 1$):
-   $$ \frac{1}{(1 + a^2 x^2)(1 + x^2)} = \frac{1}{1 - a^2} \left[ \frac{1}{1 + x^2} - \frac{a^2}{1 + a^2 x^2} \right] $$
-3. Tính tích phân:
-   $$ I'(a) = \frac{1}{1 - a^2} \left[ \frac{\pi}{2} - a \cdot \frac{\pi}{2} \right] = \frac{\pi}{2(1 - a^2)} (1 - a) = \frac{\pi}{2(1 + a)} $$
-4. Tích phân tìm $I(a)$:
-   $$ I(a) = \int \frac{\pi}{2(1 + a)} da = \frac{\pi}{2} \ln(1 + a) + C $$
-5. Tại $a = 0$: $I(0) = 0 \implies C = 0$.
-6. **Kết luận**: $I(a) = \frac{\pi}{2} \ln(1 + a)$.
-
+> [!hint]- Hướng dẫn
+> 1. Đạo hàm theo tham số $a$:
+>    $$ I'(a) = \int_0^{+\infty} \frac{x}{1 + a^2 x^2} \cdot \frac{1}{x(1 + x^2)} dx = \int_0^{+\infty} \frac{dx}{(1 + a^2 x^2)(1 + x^2)} $$
+> 2. Phân tích phân thức hữu tỉ (khi $a \neq 1$):
+>    $$ \frac{1}{(1 + a^2 x^2)(1 + x^2)} = \frac{1}{1 - a^2} \left[ \frac{1}{1 + x^2} - \frac{a^2}{1 + a^2 x^2} \right] $$
+> 3. Tính tích phân:
+>    $$ I'(a) = \frac{1}{1 - a^2} \left[ \frac{\pi}{2} - a \cdot \frac{\pi}{2} \right] = \frac{\pi}{2(1 - a^2)} (1 - a) = \frac{\pi}{2(1 + a)} $$
+> 4. Tích phân tìm $I(a)$:
+>    $$ I(a) = \int \frac{\pi}{2(1 + a)} da = \frac{\pi}{2} \ln(1 + a) + C $$
+> 5. Tại $a = 0$: $I(0) = 0 \implies C = 0$.
+> 6. **Kết luận**: $I(a) = \frac{\pi}{2} \ln(1 + a)$.
+>
 ---
 
 ### Bài 6: Đạo Hàm Hàm Tích Phân Cận Biến Thiên (`ly thuyet tich phan (1).pdf`)
 **Đề bài**: Cho $F(t) = \int_t^{t^2} \sqrt{1 + x^3} dx$. Tính $F'(1)$.
 
-**Phân tích & Hướng dẫn**:
-1. Áp dụng công thức Leibniz cho $a(t) = t, b(t) = t^2$ và $f(x, t) = \sqrt{1 + x^3}$ (không phụ thuộc trực tiếp vào $t$):
-   $$ F'(t) = f(b(t), t) \cdot b'(t) - f(a(t), t) \cdot a'(t) + \int_{a(t)}^{b(t)} \frac{\partial f}{\partial t} dx $$
-2. Vì $\frac{\partial f}{\partial t} = 0$, số hạng tích phân triệt tiêu.
-3. Ta có: $b'(t) = 2t$, $a'(t) = 1$.
-   $$ F'(t) = \sqrt{1 + (t^2)^3} \cdot (2t) - \sqrt{1 + t^3} \cdot 1 = 2t \sqrt{1 + t^6} - \sqrt{1 + t^3} $$
-4. Thay $t = 1$:
-   $$ F'(1) = 2(1) \sqrt{1 + 1} - \sqrt{1 + 1} = 2\sqrt{2} - \sqrt{2} = \sqrt{2} $$
-5. **Kết luận**: $F'(1) = \sqrt{2}$.
-
+> [!hint]- Hướng dẫn
+> 1. Áp dụng công thức Leibniz cho $a(t) = t, b(t) = t^2$ và $f(x, t) = \sqrt{1 + x^3}$ (không phụ thuộc trực tiếp vào $t$):
+>    $$ F'(t) = f(b(t), t) \cdot b'(t) - f(a(t), t) \cdot a'(t) + \int_{a(t)}^{b(t)} \frac{\partial f}{\partial t} dx $$
+> 2. Vì $\frac{\partial f}{\partial t} = 0$, số hạng tích phân triệt tiêu.
+> 3. Ta có: $b'(t) = 2t$, $a'(t) = 1$.
+>    $$ F'(t) = \sqrt{1 + (t^2)^3} \cdot (2t) - \sqrt{1 + t^3} \cdot 1 = 2t \sqrt{1 + t^6} - \sqrt{1 + t^3} $$
+> 4. Thay $t = 1$:
+>    $$ F'(1) = 2(1) \sqrt{1 + 1} - \sqrt{1 + 1} = 2\sqrt{2} - \sqrt{2} = \sqrt{2} $$
+> 5. **Kết luận**: $F'(1) = \sqrt{2}$.
+>
 ---
 
 ### Bài 7: Tích Phân Bình Phương Dirichlet (Tuyển chọn OLP)
 **Đề bài**: Tính tích phân $J = \int_0^{+\infty} \frac{\sin^2 x}{x^2} dx$.
 
-**Phân tích & Hướng dẫn**:
-1. Chèn tham số: $I(t) = \int_0^{+\infty} \frac{\sin^2(tx)}{x^2} dx$ ($t \ge 0$).
-2. Rõ ràng $I(0) = 0$ và $I(1) = J$.
-3. Đạo hàm theo $t$:
-   $$ I'(t) = \int_0^{+\infty} \frac{2\sin(tx) \cos(tx) \cdot x}{x^2} dx = \int_0^{+\infty} \frac{\sin(2tx)}{x} dx $$
-4. Theo kết quả tích phân Dirichlet (Bài 2), với $t > 0$:
-   $$ \int_0^{+\infty} \frac{\sin(2tx)}{x} dx = \frac{\pi}{2} $$
-5. Do đó $I'(t) = \frac{\pi}{2}$ là hằng số với mọi $t > 0$.
-6. Tích phân hai vế từ $0$ đến $1$:
-   $$ I(1) - I(0) = \int_0^1 \frac{\pi}{2} dt = \frac{\pi}{2} \implies J = \frac{\pi}{2} $$
-7. **Kết luận**: $\int_0^{+\infty} \frac{\sin^2 x}{x^2} dx = \frac{\pi}{2}$.
-
+> [!hint]- Hướng dẫn
+> 1. Chèn tham số: $I(t) = \int_0^{+\infty} \frac{\sin^2(tx)}{x^2} dx$ ($t \ge 0$).
+> 2. Rõ ràng $I(0) = 0$ và $I(1) = J$.
+> 3. Đạo hàm theo $t$:
+>    $$ I'(t) = \int_0^{+\infty} \frac{2\sin(tx) \cos(tx) \cdot x}{x^2} dx = \int_0^{+\infty} \frac{\sin(2tx)}{x} dx $$
+> 4. Theo kết quả tích phân Dirichlet (Bài 2), với $t > 0$:
+>    $$ \int_0^{+\infty} \frac{\sin(2tx)}{x} dx = \frac{\pi}{2} $$
+> 5. Do đó $I'(t) = \frac{\pi}{2}$ là hằng số với mọi $t > 0$.
+> 6. Tích phân hai vế từ $0$ đến $1$:
+>    $$ I(1) - I(0) = \int_0^1 \frac{\pi}{2} dt = \frac{\pi}{2} \implies J = \frac{\pi}{2} $$
+> 7. **Kết luận**: $\int_0^{+\infty} \frac{\sin^2 x}{x^2} dx = \frac{\pi}{2}$.
+>
 ---
 
 ### Bài 8: Tích Phân Hiệu Mũ Phân Nhánh (Tuyển chọn OLP)
 **Đề bài**: Cho $a, b > 0$. Tính $I(a, b) = \int_0^{+\infty} \frac{1 - e^{-ax}}{x} e^{-bx} dx$.
 
-**Phân tích & Hướng dẫn**:
-1. Cố định $b > 0$, coi tích phân là hàm theo $a$: $I(a) = \int_0^{+\infty} \frac{e^{-bx} - e^{-(a+b)x}}{x} dx$.
-2. Đạo hàm theo $a$:
-   $$ I'(a) = \int_0^{+\infty} \frac{x e^{-(a+b)x}}{x} dx = \int_0^{+\infty} e^{-(a+b)x} dx = \left[ -\frac{e^{-(a+b)x}}{a + b} \right]_0^{+\infty} = \frac{1}{a + b} $$
-3. Nguyên hàm theo $a$:
-   $$ I(a) = \ln(a + b) + C $$
-4. Tại $a = 0$: $I(0) = \int_0^{+\infty} 0 \, dx = 0 \implies \ln b + C = 0 \implies C = -\ln b$.
-5. Suy ra: $I(a) = \ln(a + b) - \ln b = \ln\left( \frac{a + b}{b} \right) = \ln\left( 1 + \frac{a}{b} \right)$.
-6. **Kết luận**: $I(a, b) = \ln\left( 1 + \frac{a}{b} \right)$.
-
+> [!hint]- Hướng dẫn
+> 1. Cố định $b > 0$, coi tích phân là hàm theo $a$: $I(a) = \int_0^{+\infty} \frac{e^{-bx} - e^{-(a+b)x}}{x} dx$.
+> 2. Đạo hàm theo $a$:
+>    $$ I'(a) = \int_0^{+\infty} \frac{x e^{-(a+b)x}}{x} dx = \int_0^{+\infty} e^{-(a+b)x} dx = \left[ -\frac{e^{-(a+b)x}}{a + b} \right]_0^{+\infty} = \frac{1}{a + b} $$
+> 3. Nguyên hàm theo $a$:
+>    $$ I(a) = \ln(a + b) + C $$
+> 4. Tại $a = 0$: $I(0) = \int_0^{+\infty} 0 \, dx = 0 \implies \ln b + C = 0 \implies C = -\ln b$.
+> 5. Suy ra: $I(a) = \ln(a + b) - \ln b = \ln\left( \frac{a + b}{b} \right) = \ln\left( 1 + \frac{a}{b} \right)$.
+> 6. **Kết luận**: $I(a, b) = \ln\left( 1 + \frac{a}{b} \right)$.
+>
 ---
 
 ### Bài 9: Tích Phân Serret (Tuyển chọn OLP)
 **Đề bài**: Tính $J = \int_0^1 \frac{\ln(1 + x)}{1 + x^2} dx$.
 
-**Phân tích & Hướng dẫn**:
-1. Chèn tham số: $I(a) = \int_0^1 \frac{\ln(1 + ax)}{1 + x^2} dx$ với $a \in [0, 1]$.
-   Khi đó $I(0) = 0$ và $I(1) = J$.
-2. Đạo hàm theo $a$:
-   $$ I'(a) = \int_0^1 \frac{x}{(1 + ax)(1 + x^2)} dx $$
-3. Phân tích phân thức hữu tỉ:
-   $$ \frac{x}{(1 + ax)(1 + x^2)} = \frac{1}{1 + a^2} \left[ -\frac{a}{1 + ax} + \frac{x + a}{1 + x^2} \right] $$
-4. Lấy tích phân từ $0$ đến $1$:
-   $$ \int_0^1 \frac{-a}{1 + ax} dx = [-\ln(1 + ax)]_0^1 = -\ln(1 + a) $$
-   $$ \int_0^1 \frac{x}{1 + x^2} dx = \left[ \frac{1}{2} \ln(1 + x^2) \right]_0^1 = \frac{1}{2} \ln 2 $$
-   $$ \int_0^1 \frac{a}{1 + x^2} dx = [a \arctan x]_0^1 = \frac{\pi}{4} a $$
-5. Suy ra:
-   $$ I'(a) = \frac{1}{1 + a^2} \left( -\ln(1 + a) + \frac{1}{2}\ln 2 + \frac{\pi}{4} a \right) $$
-6. Tích phân từ $0$ đến $1$:
-   $$ \int_0^1 I'(a) da = I(1) - I(0) = J $$
-   Vế phải có số hạng $-\int_0^1 \frac{\ln(1 + a)}{1 + a^2} da = -J$.
-   Chuyển vế:
-   $$ 2J = \frac{1}{2}\ln 2 \int_0^1 \frac{da}{1 + a^2} + \frac{\pi}{4} \int_0^1 \frac{a da}{1 + a^2} = \frac{1}{2}\ln 2 \left(\frac{\pi}{4}\right) + \frac{\pi}{4} \left(\frac{1}{2}\ln 2\right) = \frac{\pi}{4} \ln 2 $$
-7. Chia cho 2: $J = \frac{\pi}{8} \ln 2$.
-8. **Kết luận**: $J = \frac{\pi}{8} \ln 2$.
-
+> [!hint]- Hướng dẫn
+> 1. Chèn tham số: $I(a) = \int_0^1 \frac{\ln(1 + ax)}{1 + x^2} dx$ với $a \in [0, 1]$.
+>    Khi đó $I(0) = 0$ và $I(1) = J$.
+> 2. Đạo hàm theo $a$:
+>    $$ I'(a) = \int_0^1 \frac{x}{(1 + ax)(1 + x^2)} dx $$
+> 3. Phân tích phân thức hữu tỉ:
+>    $$ \frac{x}{(1 + ax)(1 + x^2)} = \frac{1}{1 + a^2} \left[ -\frac{a}{1 + ax} + \frac{x + a}{1 + x^2} \right] $$
+> 4. Lấy tích phân từ $0$ đến $1$:
+>    $$ \int_0^1 \frac{-a}{1 + ax} dx = [-\ln(1 + ax)]_0^1 = -\ln(1 + a) $$
+>    $$ \int_0^1 \frac{x}{1 + x^2} dx = \left[ \frac{1}{2} \ln(1 + x^2) \right]_0^1 = \frac{1}{2} \ln 2 $$
+>    $$ \int_0^1 \frac{a}{1 + x^2} dx = [a \arctan x]_0^1 = \frac{\pi}{4} a $$
+> 5. Suy ra:
+>    $$ I'(a) = \frac{1}{1 + a^2} \left( -\ln(1 + a) + \frac{1}{2}\ln 2 + \frac{\pi}{4} a \right) $$
+> 6. Tích phân từ $0$ đến $1$:
+>    $$ \int_0^1 I'(a) da = I(1) - I(0) = J $$
+>    Vế phải có số hạng $-\int_0^1 \frac{\ln(1 + a)}{1 + a^2} da = -J$.
+>    Chuyển vế:
+>    $$ 2J = \frac{1}{2}\ln 2 \int_0^1 \frac{da}{1 + a^2} + \frac{\pi}{4} \int_0^1 \frac{a da}{1 + a^2} = \frac{1}{2}\ln 2 \left(\frac{\pi}{4}\right) + \frac{\pi}{4} \left(\frac{1}{2}\ln 2\right) = \frac{\pi}{4} \ln 2 $$
+> 7. Chia cho 2: $J = \frac{\pi}{8} \ln 2$.
+> 8. **Kết luận**: $J = \frac{\pi}{8} \ln 2$.
+>
 ---
 
 ### Bài 10: Tích Phân Phản Xạ Euler (Đề thi OLP Nâng cao)
 **Đề bài**: Cho $p \in (0, 1)$. Tính $I(p) = \int_0^{+\infty} \frac{x^{p-1}}{1 + x} dx$.
 
-**Phân tích & Hướng dẫn**:
-1. Nhận dạng hàm Beta:
-   $$ B(p, 1 - p) = \int_0^{+\infty} \frac{x^{p-1}}{1 + x} dx $$
-2. Theo hệ thức liên hệ Gamma-Beta:
-   $$ B(p, 1 - p) = \frac{\Gamma(p)\Gamma(1 - p)}{\Gamma(1)} = \Gamma(p)\Gamma(1 - p) $$
-3. Áp dụng Công thức phản xạ Euler (Euler's Reflection Formula):
-   $$ \Gamma(p)\Gamma(1 - p) = \frac{\pi}{\sin(\pi p)} $$
-4. **Kết luận**: $I(p) = \frac{\pi}{\sin(\pi p)}$.
-
+> [!hint]- Hướng dẫn
+> 1. Nhận dạng hàm Beta:
+>    $$ B(p, 1 - p) = \int_0^{+\infty} \frac{x^{p-1}}{1 + x} dx $$
+> 2. Theo hệ thức liên hệ Gamma-Beta:
+>    $$ B(p, 1 - p) = \frac{\Gamma(p)\Gamma(1 - p)}{\Gamma(1)} = \Gamma(p)\Gamma(1 - p) $$
+> 3. Áp dụng Công thức phản xạ Euler (Euler's Reflection Formula):
+>    $$ \Gamma(p)\Gamma(1 - p) = \frac{\pi}{\sin(\pi p)} $$
+> 4. **Kết luận**: $I(p) = \frac{\pi}{\sin(\pi p)}$.
+>
 ---
 
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI

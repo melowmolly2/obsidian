@@ -44,15 +44,15 @@ related:
 - **(a)** Dãy truy hồi tuyến tính cấp 1: $u_{n+1} = a u_n + b$ ($\forall n \in \mathbb{N}$, $a, b \in \mathbb{R}$).
 - **(b)** Dãy truy hồi tuyến tính cấp 2: $u_{n+2} = a u_{n+1} + b u_n$ ($\forall n \in \mathbb{N}$, $a, b \in \mathbb{R}$) theo nghiệm của phương trình đặc trưng $\lambda^2 - a\lambda - b = 0$.
 
-**Hướng dẫn**:
-1. **(a)**:
-   - Nếu $a = 1$: cấp số cộng $u_n = u_0 + n b$.
-   - Nếu $a \ne 1$: nghiệm riêng hằng $c = \frac{b}{1 - a} \implies u_{n+1} - c = a(u_n - c) \implies u_n = c + (u_0 - c)a^n$.
-2. **(b)**: Xét phương trình đặc trưng $\lambda^2 - a\lambda - b = 0$:
-   - Có 2 nghiệm thực phân biệt $\lambda_1 \ne \lambda_2$: $u_n = A \lambda_1^n + B \lambda_2^n$.
-   - Có nghiệm thực kép $\lambda_0$: $u_n = (A + Bn)\lambda_0^n$.
-   - Có 2 nghiệm phức liên hợp $\lambda = r(\cos\varphi \pm i\sin\varphi)$: $u_n = r^n(A\cos n\varphi + B\sin n\varphi)$.
-
+> [!hint]- Hướng dẫn
+> 1. **(a)**:
+>    - Nếu $a = 1$: cấp số cộng $u_n = u_0 + n b$.
+>    - Nếu $a \ne 1$: nghiệm riêng hằng $c = \frac{b}{1 - a} \implies u_{n+1} - c = a(u_n - c) \implies u_n = c + (u_0 - c)a^n$.
+> 2. **(b)**: Xét phương trình đặc trưng $\lambda^2 - a\lambda - b = 0$:
+>    - Có 2 nghiệm thực phân biệt $\lambda_1 \ne \lambda_2$: $u_n = A \lambda_1^n + B \lambda_2^n$.
+>    - Có nghiệm thực kép $\lambda_0$: $u_n = (A + Bn)\lambda_0^n$.
+>    - Có 2 nghiệm phức liên hợp $\lambda = r(\cos\varphi \pm i\sin\varphi)$: $u_n = r^n(A\cos n\varphi + B\sin n\varphi)$.
+>
 ---
 
 ### Bài 2 (GT 2026 Tuần 5 — Bài 7)
@@ -62,15 +62,15 @@ $$ x_{n+1} = \frac{x_n^3 + 12x_n}{3x_n^2 + 4} \quad (\forall n \ge 1). $$
 - **(b)** Có tồn tại hay không số $a > 0$ sao cho $\lim_{n\to\infty} n^a (x_n - 2)$ tồn tại, hữu hạn và khác $0$? Tại sao?
 - **(c)** Cho $y_n = \frac{x_n}{2} + \frac{x_{n-1}}{2^2} + \dots + \frac{x_1}{2^n}$ ($\forall n \in \mathbb{N}^*$). Tìm $\lim_{n\to\infty} y_n$.
 
-**Hướng dẫn**:
-1. **(a)**: Lập hiệu và tổng với nghiệm $2$ và $-2$:
-   $$ x_{n+1} - 2 = \frac{(x_n - 2)^3}{3x_n^2 + 4}, \qquad x_{n+1} + 2 = \frac{(x_n + 2)^3}{3x_n^2 + 4}. $$
-   - Chia hai đẳng thức: $\frac{x_{n+1} - 2}{x_{n+1} + 2} = \left(\frac{x_n - 2}{x_n + 2}\right)^3$.
-   - Đặt $q = \frac{x_1 - 2}{x_1 + 2} = \frac{2023}{2027} \in (0, 1)$, bằng quy nạp $\frac{x_n - 2}{x_n + 2} = q^{3^{n-1}} \xrightarrow{n \to \infty} 0 \implies \lim_{n \to \infty} x_n = 2$.
-2. **(b)**: Từ $x_n - 2 = \frac{4 q^{3^{n-1}}}{1 - q^{3^{n-1}}}$, dãy $(x_n - 2)$ giảm theo tốc độ **hàm mũ kép** $q^{3^{n-1}}$, nhanh hơn mọi lũy thừa $n^{-a}$. Do đó với mọi $a > 0$, $\lim_{n\to\infty} n^a (x_n - 2) = 0$ — **không tồn tại** $a > 0$ để giới hạn khác $0$.
-3. **(c)**: Viết $y_n = \sum_{k=1}^n \frac{x_k}{2^{n - k + 1}}$. Khi $x_k \to 2$, theo Định lý Toeplitz (hoặc tách $x_k = 2 + (x_k - 2)$):
-   $$ \lim_{n \to \infty} y_n = 2 \sum_{j=1}^\infty \frac{1}{2^j} = 2 \cdot 1 = 2. $$
-
+> [!hint]- Hướng dẫn
+> 1. **(a)**: Lập hiệu và tổng với nghiệm $2$ và $-2$:
+>    $$ x_{n+1} - 2 = \frac{(x_n - 2)^3}{3x_n^2 + 4}, \qquad x_{n+1} + 2 = \frac{(x_n + 2)^3}{3x_n^2 + 4}. $$
+>    - Chia hai đẳng thức: $\frac{x_{n+1} - 2}{x_{n+1} + 2} = \left(\frac{x_n - 2}{x_n + 2}\right)^3$.
+>    - Đặt $q = \frac{x_1 - 2}{x_1 + 2} = \frac{2023}{2027} \in (0, 1)$, bằng quy nạp $\frac{x_n - 2}{x_n + 2} = q^{3^{n-1}} \xrightarrow{n \to \infty} 0 \implies \lim_{n \to \infty} x_n = 2$.
+> 2. **(b)**: Từ $x_n - 2 = \frac{4 q^{3^{n-1}}}{1 - q^{3^{n-1}}}$, dãy $(x_n - 2)$ giảm theo tốc độ **hàm mũ kép** $q^{3^{n-1}}$, nhanh hơn mọi lũy thừa $n^{-a}$. Do đó với mọi $a > 0$, $\lim_{n\to\infty} n^a (x_n - 2) = 0$ — **không tồn tại** $a > 0$ để giới hạn khác $0$.
+> 3. **(c)**: Viết $y_n = \sum_{k=1}^n \frac{x_k}{2^{n - k + 1}}$. Khi $x_k \to 2$, theo Định lý Toeplitz (hoặc tách $x_k = 2 + (x_k - 2)$):
+>    $$ \lim_{n \to \infty} y_n = 2 \sum_{j=1}^\infty \frac{1}{2^j} = 2 \cdot 1 = 2. $$
+>
 ---
 
 ### Bài 3 (GT 2026 Tuần 6 — Bài 3)
@@ -80,26 +80,26 @@ $$ x_{n+1} = \frac{x_n^3 + 12x_n}{3x_n^2 + 4} \quad (\forall n \ge 1). $$
 
 Tính $\lim_{n\to\infty} n^2 f(n)$.
 
-**Hướng dẫn**:
-1. Đặt $S_n = \sum_{k=1}^n f(k) = n^2 f(n)$. Khi đó $S_1 = f(1) = 2$ và với $n \ge 2$, $f(n) = S_n - S_{n-1}$.
-2. Thay vào giả thiết:
-   $$ S_n = n^2 (S_n - S_{n-1}) \iff (n^2 - 1) S_n = n^2 S_{n-1} \iff S_n = \frac{n^2}{(n-1)(n+1)} S_{n-1}. $$
-3. Nhân dồn từ $k = 2$ đến $n$ (telescoping):
-   $$ S_n = S_1 \prod_{k=2}^n \frac{k^2}{(k-1)(k+1)} = 2 \cdot \frac{2 \cdot 3 \cdots n}{1 \cdot 2 \cdots (n-1)} \cdot \frac{2 \cdot 3 \cdots n}{3 \cdot 4 \cdots (n+1)} = 2 \cdot \frac{n}{1} \cdot \frac{2}{n+1} = \frac{4n}{n+1}. $$
-4. Lấy giới hạn: $\lim_{n \to \infty} n^2 f(n) = \lim_{n \to \infty} S_n = 4$.
-
+> [!hint]- Hướng dẫn
+> 1. Đặt $S_n = \sum_{k=1}^n f(k) = n^2 f(n)$. Khi đó $S_1 = f(1) = 2$ và với $n \ge 2$, $f(n) = S_n - S_{n-1}$.
+> 2. Thay vào giả thiết:
+>    $$ S_n = n^2 (S_n - S_{n-1}) \iff (n^2 - 1) S_n = n^2 S_{n-1} \iff S_n = \frac{n^2}{(n-1)(n+1)} S_{n-1}. $$
+> 3. Nhân dồn từ $k = 2$ đến $n$ (telescoping):
+>    $$ S_n = S_1 \prod_{k=2}^n \frac{k^2}{(k-1)(k+1)} = 2 \cdot \frac{2 \cdot 3 \cdots n}{1 \cdot 2 \cdots (n-1)} \cdot \frac{2 \cdot 3 \cdots n}{3 \cdot 4 \cdots (n+1)} = 2 \cdot \frac{n}{1} \cdot \frac{2}{n+1} = \frac{4n}{n+1}. $$
+> 4. Lấy giới hạn: $\lim_{n \to \infty} n^2 f(n) = \lim_{n \to \infty} S_n = 4$.
+>
 ---
 
 ### Bài 4 (GT 2026 Tuần 5 — Bài 5)
 **Đề bài**: Chứng minh rằng tồn tại dãy số thực $\{a_n\}$ sao cho $\cos a_n = \frac{a_n}{n}$ với mọi số tự nhiên $n \ge 1$. Tìm giới hạn của dãy đó.
 
-**Hướng dẫn**:
-1. Xét hàm số $g_n(x) = \cos x - \frac{x}{n}$ trên $\left[0, \frac{\pi}{2}\right]$.
-2. Ta có $g_n$ liên tục, $g_n'(x) = -\sin x - \frac{1}{n} < 0$ (giảm ngặt), $g_n(0) = 1 > 0$, và $g_n\left(\frac{\pi}{2}\right) = -\frac{\pi}{2n} < 0$.
-3. Theo IVT và tính đơn điệu ngặt, với mỗi $n \ge 1$ tồn tại duy nhất $a_n \in \left(0, \frac{\pi}{2}\right)$ sao cho $\cos a_n = \frac{a_n}{n}$.
-4. Từ $0 < \cos a_n = \frac{a_n}{n} < \frac{\pi}{2n} \xrightarrow{n \to \infty} 0$, suy ra $\lim_{n \to \infty} \cos a_n = 0$.
-5. Vì $a_n \in \left(0, \frac{\pi}{2}\right)$ và $\arccos$ liên tục trên $[0, 1]$, ta kết luận $\lim_{n \to \infty} a_n = \frac{\pi}{2}$.
-
+> [!hint]- Hướng dẫn
+> 1. Xét hàm số $g_n(x) = \cos x - \frac{x}{n}$ trên $\left[0, \frac{\pi}{2}\right]$.
+> 2. Ta có $g_n$ liên tục, $g_n'(x) = -\sin x - \frac{1}{n} < 0$ (giảm ngặt), $g_n(0) = 1 > 0$, và $g_n\left(\frac{\pi}{2}\right) = -\frac{\pi}{2n} < 0$.
+> 3. Theo IVT và tính đơn điệu ngặt, với mỗi $n \ge 1$ tồn tại duy nhất $a_n \in \left(0, \frac{\pi}{2}\right)$ sao cho $\cos a_n = \frac{a_n}{n}$.
+> 4. Từ $0 < \cos a_n = \frac{a_n}{n} < \frac{\pi}{2n} \xrightarrow{n \to \infty} 0$, suy ra $\lim_{n \to \infty} \cos a_n = 0$.
+> 5. Vì $a_n \in \left(0, \frac{\pi}{2}\right)$ và $\arccos$ liên tục trên $[0, 1]$, ta kết luận $\lim_{n \to \infty} a_n = \frac{\pi}{2}$.
+>
 ---
 
 ### Bài 5 (GT 2026 Tuần 6 — Bài 7)
@@ -107,15 +107,15 @@ Tính $\lim_{n\to\infty} n^2 f(n)$.
 $$ P_n(x) = x^{2n} + c_1 x^{2n-2} + c_2 x^{2n-4} + \dots + c_{n-1} x^2 + c_n. $$
 Chứng minh rằng dãy $\{c_n\}$ luôn xác định và là dãy giảm ngặt khi $n \ge 2$.
 
-**Hướng dẫn**:
-1. Với $n = 1$: $P_1(x) = x^2 + c_1$. Vì $c_1 < 0$, $P_1$ có hai nghiệm $\pm \sqrt{-c_1}$, nên nghiệm nhỏ nhất $c_2 = -\sqrt{-c_1} < 0$.
-2. Quy nạp chứng minh $c_n < 0$ với mọi $n \ge 1$: giả sử $c_1, \dots, c_n$ xác định và $c_n < 0$. Khi đó $P_n(0) = c_n < 0$ và $\lim_{x \to -\infty} P_n(x) = +\infty$. Theo IVT, $P_n$ luôn có nghiệm thực âm, và vì $P_n$ là đa thức (có hữu hạn nghiệm) nên nghiệm thực nhỏ nhất $c_{n+1} < 0$ luôn xác định.
-3. So sánh $c_{n+1}$ với $c_n$ ($n \ge 2$):
-   - Ta có quan hệ đệ quy giữa hai đa thức liên tiếp: $P_n(x) = x^2 P_{n-1}(x) + c_n$.
-   - Vì $c_n$ là nghiệm của $P_{n-1}$ nên $P_{n-1}(c_n) = 0 \implies P_n(c_n) = c_n^2 \cdot 0 + c_n = c_n < 0$.
-   - Mặt khác $\lim_{x \to -\infty} P_n(x) = +\infty$, nên theo IVT tồn tại nghiệm $r < c_n$ của $P_n$.
-   - Vì $c_{n+1}$ là nghiệm **nhỏ nhất** của $P_n$, suy ra $c_{n+1} \le r < c_n$. Vậy $(c_n)_{n \ge 2}$ giảm ngặt!
-
+> [!hint]- Hướng dẫn
+> 1. Với $n = 1$: $P_1(x) = x^2 + c_1$. Vì $c_1 < 0$, $P_1$ có hai nghiệm $\pm \sqrt{-c_1}$, nên nghiệm nhỏ nhất $c_2 = -\sqrt{-c_1} < 0$.
+> 2. Quy nạp chứng minh $c_n < 0$ với mọi $n \ge 1$: giả sử $c_1, \dots, c_n$ xác định và $c_n < 0$. Khi đó $P_n(0) = c_n < 0$ và $\lim_{x \to -\infty} P_n(x) = +\infty$. Theo IVT, $P_n$ luôn có nghiệm thực âm, và vì $P_n$ là đa thức (có hữu hạn nghiệm) nên nghiệm thực nhỏ nhất $c_{n+1} < 0$ luôn xác định.
+> 3. So sánh $c_{n+1}$ với $c_n$ ($n \ge 2$):
+>    - Ta có quan hệ đệ quy giữa hai đa thức liên tiếp: $P_n(x) = x^2 P_{n-1}(x) + c_n$.
+>    - Vì $c_n$ là nghiệm của $P_{n-1}$ nên $P_{n-1}(c_n) = 0 \implies P_n(c_n) = c_n^2 \cdot 0 + c_n = c_n < 0$.
+>    - Mặt khác $\lim_{x \to -\infty} P_n(x) = +\infty$, nên theo IVT tồn tại nghiệm $r < c_n$ của $P_n$.
+>    - Vì $c_{n+1}$ là nghiệm **nhỏ nhất** của $P_n$, suy ra $c_{n+1} \le r < c_n$. Vậy $(c_n)_{n \ge 2}$ giảm ngặt!
+>
 ---
 
 ### Bài 6 (OLP 2022 GT B.1)
@@ -124,12 +124,12 @@ $$ u_n = \sum_{k=1}^n \frac{1}{k!} = \frac{1}{1!} + \frac{1}{2!} + \dots + \frac
 - **(a)** Tìm tất cả các số nguyên dương $n$ sao cho $u_n > \frac{3}{2}$.
 - **(b)** Chứng minh rằng dãy số $(u_n)_{n=1}^\infty$ hội tụ.
 
-**Hướng dẫn**:
-1. **(a)**: Tính trực tiếp: $u_1 = 1$, $u_2 = 1 + \frac{1}{2} = \frac{3}{2}$, $u_3 = \frac{5}{3} > \frac{3}{2}$. Vì $u_{n+1} - u_n = \frac{1}{(n+1)!} > 0$, $(u_n)$ tăng ngặt nên $u_n > \frac{3}{2} \iff n \ge 3$.
-2. **(b)**: Với mọi $k \ge 2$, ta có $k! \ge 2^{k-1}$, nên:
-   $$ u_n \le 1 + \sum_{k=2}^n \frac{1}{2^{k-1}} = 1 + 1 - \frac{1}{2^{n-1}} < 2. $$
-   Dãy $(u_n)$ tăng ngặt và bị chặn trên bởi $2$ nên hội tụ (về $e - 1$).
-
+> [!hint]- Hướng dẫn
+> 1. **(a)**: Tính trực tiếp: $u_1 = 1$, $u_2 = 1 + \frac{1}{2} = \frac{3}{2}$, $u_3 = \frac{5}{3} > \frac{3}{2}$. Vì $u_{n+1} - u_n = \frac{1}{(n+1)!} > 0$, $(u_n)$ tăng ngặt nên $u_n > \frac{3}{2} \iff n \ge 3$.
+> 2. **(b)**: Với mọi $k \ge 2$, ta có $k! \ge 2^{k-1}$, nên:
+>    $$ u_n \le 1 + \sum_{k=2}^n \frac{1}{2^{k-1}} = 1 + 1 - \frac{1}{2^{n-1}} < 2. $$
+>    Dãy $(u_n)$ tăng ngặt và bị chặn trên bởi $2$ nên hội tụ (về $e - 1$).
+>
 ---
 
 ### Bài 7 (OLP 2023 GT A.1 / B.1)
@@ -139,12 +139,12 @@ $$ u_n = \left(1 + \frac{1}{4}\right)\left(1 + \frac{1}{4^2}\right)\cdots\left(1
 - **(b)** Chứng minh rằng $u_n \le 2023$ với mọi số nguyên dương $n$.
 - **(c)** Chứng minh rằng dãy số $(u_n)_{n=1}^\infty$ hội tụ.
 
-**Hướng dẫn**:
-1. **(a)**: Vì $u_{n+1} = u_n \left(1 + \frac{1}{4^{n+1}}\right) > u_n > 0$ và $u_1 = \frac{5}{4}$, suy ra $u_n > \frac{5}{4} \iff n \ge 2$.
-2. **(b)**: Dùng bất đẳng thức cơ bản $\ln(1 + x) < x$ ($\forall x > 0$):
-   $$ \ln u_n = \sum_{k=1}^n \ln\left(1 + \frac{1}{4^k}\right) < \sum_{k=1}^n \frac{1}{4^k} = \frac{1}{3}\left(1 - \frac{1}{4^n}\right) < 1 \implies u_n < e < 2023. $$
-3. **(c)**: Dãy $(u_n)$ tăng ngặt và bị chặn trên bởi $2023$ nên hội tụ.
-
+> [!hint]- Hướng dẫn
+> 1. **(a)**: Vì $u_{n+1} = u_n \left(1 + \frac{1}{4^{n+1}}\right) > u_n > 0$ và $u_1 = \frac{5}{4}$, suy ra $u_n > \frac{5}{4} \iff n \ge 2$.
+> 2. **(b)**: Dùng bất đẳng thức cơ bản $\ln(1 + x) < x$ ($\forall x > 0$):
+>    $$ \ln u_n = \sum_{k=1}^n \ln\left(1 + \frac{1}{4^k}\right) < \sum_{k=1}^n \frac{1}{4^k} = \frac{1}{3}\left(1 - \frac{1}{4^n}\right) < 1 \implies u_n < e < 2023. $$
+> 3. **(c)**: Dãy $(u_n)$ tăng ngặt và bị chặn trên bởi $2023$ nên hội tụ.
+>
 ---
 
 ### Bài 8 (OLP 2019 GT A.1)
@@ -154,30 +154,30 @@ $$ x_1 = 2019, \qquad x_{n+1} = \ln(1 + x_n) - \frac{2x_n}{2 + x_n} \quad (\fora
 - **(2)** Chứng minh rằng tồn tại số thực $c \in (0, 1)$ sao cho $|x_{n+1} - x_n| \le c |x_n - x_{n-1}|$ với mọi $n \ge 2$.
 - **(3)** Chứng minh rằng dãy $(x_n)_{n=1}^\infty$ có giới hạn hữu hạn. Tìm giới hạn đó.
 
-**Hướng dẫn**:
-1. **(1)**: Xét $f(x) = \ln(1 + x) - \frac{2x}{2 + x}$ trên $[0, +\infty)$. Ta có $f(0) = 0$ và:
-   $$ f'(x) = \frac{1}{1 + x} - \frac{4}{(2 + x)^2} = \frac{x^2}{(1 + x)(2 + x)^2} \ge 0 \quad (\forall x \ge 0). $$
-   Do đó $f(x) \ge f(0) = 0$ với mọi $x \ge 0 \implies x_n \ge 0$ với mọi $n \ge 1$.
-2. **(2)**: Xét $f'(x) = \frac{x^2}{(1 + x)(2 + x)^2}$ trên $[0, +\infty)$: dễ thấy $1 + x > x$ và $(2 + x)^2 > 4x$, nên với $x > 0$:
-   $$ 0 \le f'(x) < \frac{x^2}{x \cdot 4x} = \frac{1}{4} \quad (\forall x \ge 0). $$
-   Theo Định lý Lagrange, $|x_{n+1} - x_n| = |f(x_n) - f(x_{n-1})| \le \frac{1}{4} |x_n - x_{n-1}|$ (chọn $c = \frac{1}{4} \in (0, 1)$).
-3. **(3)**: Từ $|x_{n+1} - x_n| \le \left(\frac{1}{4}\right)^{n-1} |x_2 - x_1|$, $(x_n)$ là dãy Cauchy nên hội tụ về $L \ge 0$ thỏa $f(L) = L \iff \ln(1 + L) - \frac{2L}{2 + L} = L$. Vì $f'(x) \le \frac{1}{4} < 1$, hàm $g(x) = f(x) - x$ giảm ngặt trên $[0, +\infty)$ với $g(0) = 0$, suy ra nghiệm duy nhất $L = 0$.
-
+> [!hint]- Hướng dẫn
+> 1. **(1)**: Xét $f(x) = \ln(1 + x) - \frac{2x}{2 + x}$ trên $[0, +\infty)$. Ta có $f(0) = 0$ và:
+>    $$ f'(x) = \frac{1}{1 + x} - \frac{4}{(2 + x)^2} = \frac{x^2}{(1 + x)(2 + x)^2} \ge 0 \quad (\forall x \ge 0). $$
+>    Do đó $f(x) \ge f(0) = 0$ với mọi $x \ge 0 \implies x_n \ge 0$ với mọi $n \ge 1$.
+> 2. **(2)**: Xét $f'(x) = \frac{x^2}{(1 + x)(2 + x)^2}$ trên $[0, +\infty)$: dễ thấy $1 + x > x$ và $(2 + x)^2 > 4x$, nên với $x > 0$:
+>    $$ 0 \le f'(x) < \frac{x^2}{x \cdot 4x} = \frac{1}{4} \quad (\forall x \ge 0). $$
+>    Theo Định lý Lagrange, $|x_{n+1} - x_n| = |f(x_n) - f(x_{n-1})| \le \frac{1}{4} |x_n - x_{n-1}|$ (chọn $c = \frac{1}{4} \in (0, 1)$).
+> 3. **(3)**: Từ $|x_{n+1} - x_n| \le \left(\frac{1}{4}\right)^{n-1} |x_2 - x_1|$, $(x_n)$ là dãy Cauchy nên hội tụ về $L \ge 0$ thỏa $f(L) = L \iff \ln(1 + L) - \frac{2L}{2 + L} = L$. Vì $f'(x) \le \frac{1}{4} < 1$, hàm $g(x) = f(x) - x$ giảm ngặt trên $[0, +\infty)$ với $g(0) = 0$, suy ra nghiệm duy nhất $L = 0$.
+>
 ---
 
 ### Bài 9 (Tuyển chọn OLP — Dãy phân tuyến tính nghịch biến)
 **Đề bài**: Cho dãy số $(x_n)_{n=1}^\infty$ xác định bởi $x_1 = 2$ và $x_{n+1} = \frac{2}{1 + x_n}$ với mọi $n \ge 1$. Tìm $\lim_{n\to\infty} x_n$.
 
-**Hướng dẫn**:
-- **Cách 1 (Dãy con chẵn-lẻ)**:
-  - Dễ thấy $x_n > 0$ và $f(x) = \frac{2}{1 + x}$ nghịch biến trên $(0, +\infty)$, nên $g(x) = f(f(x)) = \frac{2(1+x)}{3+x}$ đồng biến trên $(0, +\infty)$.
-  - Tính các số hạng đầu: $x_1 = 2, x_2 = \frac{2}{3}, x_3 = \frac{6}{5}, x_4 = \frac{10}{11}$.
-  - Vì $x_3 < x_1$, dãy con lẻ $(x_{2k-1})$ giảm bị chặn dưới bởi $0$ nên hội tụ về $L_1 \ge 0$; vì $x_4 > x_2$, dãy con chẵn $(x_{2k})$ tăng bị chặn trên bởi $2$ nên hội tụ về $L_2 > 0$.
-  - Cả $L_1, L_2$ đều là nghiệm không âm của $g(L) = L \iff \frac{2(1+L)}{3+L} = L \iff L^2 + L - 2 = 0 \implies L = 1$. Do đó $L_1 = L_2 = 1 \implies \lim_{n \to \infty} x_n = 1$.
-- **Cách 2 (Biến đổi phân tuyến tính — cực nhanh)**:
-  - Hai nghiệm của $x = \frac{2}{1+x}$ là $r_1 = 1, r_2 = -2$.
-  - Đặt $y_n = \frac{x_n - 1}{x_n + 2} \implies y_{n+1} = \frac{\frac{2}{1+x_n} - 1}{\frac{2}{1+x_n} + 2} = \frac{1 - x_n}{2 x_n + 4} = -\frac{1}{2} y_n \implies y_n = \left(-\frac{1}{2}\right)^{n-1} y_1 \to 0 \implies x_n \to 1$.
-
+> [!hint]- Hướng dẫn
+> - **Cách 1 (Dãy con chẵn-lẻ)**:
+>   - Dễ thấy $x_n > 0$ và $f(x) = \frac{2}{1 + x}$ nghịch biến trên $(0, +\infty)$, nên $g(x) = f(f(x)) = \frac{2(1+x)}{3+x}$ đồng biến trên $(0, +\infty)$.
+>   - Tính các số hạng đầu: $x_1 = 2, x_2 = \frac{2}{3}, x_3 = \frac{6}{5}, x_4 = \frac{10}{11}$.
+>   - Vì $x_3 < x_1$, dãy con lẻ $(x_{2k-1})$ giảm bị chặn dưới bởi $0$ nên hội tụ về $L_1 \ge 0$; vì $x_4 > x_2$, dãy con chẵn $(x_{2k})$ tăng bị chặn trên bởi $2$ nên hội tụ về $L_2 > 0$.
+>   - Cả $L_1, L_2$ đều là nghiệm không âm của $g(L) = L \iff \frac{2(1+L)}{3+L} = L \iff L^2 + L - 2 = 0 \implies L = 1$. Do đó $L_1 = L_2 = 1 \implies \lim_{n \to \infty} x_n = 1$.
+> - **Cách 2 (Biến đổi phân tuyến tính — cực nhanh)**:
+>   - Hai nghiệm của $x = \frac{2}{1+x}$ là $r_1 = 1, r_2 = -2$.
+>   - Đặt $y_n = \frac{x_n - 1}{x_n + 2} \implies y_{n+1} = \frac{\frac{2}{1+x_n} - 1}{\frac{2}{1+x_n} + 2} = \frac{1 - x_n}{2 x_n + 4} = -\frac{1}{2} y_n \implies y_n = \left(-\frac{1}{2}\right)^{n-1} y_1 \to 0 \implies x_n \to 1$.
+>
 ---
 
 ## 3. BẢNG PHÂN TÍCH SAI LẦM

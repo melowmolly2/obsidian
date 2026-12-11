@@ -43,59 +43,59 @@ related:
 ### Bài 1: Chứng minh $\mathbb{Z}[i]$ là Vành Euclid và Vành PID (DS 2026 Tuần 2)
 **Đề bài**: Cho vành các số nguyên Gauss $\mathbb{Z}[i] = \{a + bi : a, b \in \mathbb{Z}\}$. Chứng minh $\mathbb{Z}[i]$ là một vành Euclid (suy ra là PID).
 
-**Phân tích & Hướng dẫn**:
-1. Xét hàm chuẩn $N: \mathbb{Z}[i] \setminus \{0\} \to \mathbb{Z}^+$ cho bởi $N(a + bi) = a^2 + b^2 = |a + bi|^2$.
-   Chuẩn $N$ có tính chất nhân tính: $N(\alpha \beta) = N(\alpha) N(\beta)$.
-2. Cần chứng minh phép chia có dư: Với mọi $\alpha, \beta \in \mathbb{Z}[i]$ với $\beta \neq 0$, tồn tại $q, r \in \mathbb{Z}[i]$ sao cho:
-   $$ \alpha = \beta q + r \quad \text{với} \quad N(r) < N(\beta) $$
-3. Thực hiện phép chia trong trường số phức $\mathbb{C}$ (hoặc trường phân thức $\mathbb{Q}(i)$):
-   $$ \frac{\alpha}{\beta} = x + yi \quad (x, y \in \mathbb{Q}) $$
-4. Chọn các số nguyên $u, v \in \mathbb{Z}$ gần $x, y$ nhất:
-   $$ |x - u| \le \frac{1}{2}, \qquad |y - v| \le \frac{1}{2} $$
-   Đặt $q = u + vi \in \mathbb{Z}[i]$.
-5. Đặt phần dư $r = \alpha - \beta q = \beta \left( \frac{\alpha}{\beta} - q \right) = \beta ((x - u) + (y - v)i)$.
-6. Tính chuẩn của phần dư:
-   $$ N(r) = N(\beta) N((x - u) + (y - v)i) = N(\beta) \left( (x - u)^2 + (y - v)^2 \right) $$
-   $$ \le N(\beta) \left( \left(\frac{1}{2}\right)^2 + \left(\frac{1}{2}\right)^2 \right) = N(\beta) \left( \frac{1}{4} + \frac{1}{4} \right) = \frac{1}{2} N(\beta) < N(\beta) $$
-7. Vì $\frac{1}{2} < 1$, điều kiện $N(r) < N(\beta)$ được thỏa mãn nghiêm ngặt.
-   Do đó $\mathbb{Z}[i]$ là một **vành Euclid**, và theo định lý tổng quát, mọi vành Euclid đều là **vành Iđêan chính (PID)**.
+> [!hint]- Hướng dẫn
+> 1. Xét hàm chuẩn $N: \mathbb{Z}[i] \setminus \{0\} \to \mathbb{Z}^+$ cho bởi $N(a + bi) = a^2 + b^2 = |a + bi|^2$.
+>    Chuẩn $N$ có tính chất nhân tính: $N(\alpha \beta) = N(\alpha) N(\beta)$.
+> 2. Cần chứng minh phép chia có dư: Với mọi $\alpha, \beta \in \mathbb{Z}[i]$ với $\beta \neq 0$, tồn tại $q, r \in \mathbb{Z}[i]$ sao cho:
+>    $$ \alpha = \beta q + r \quad \text{với} \quad N(r) < N(\beta) $$
+> 3. Thực hiện phép chia trong trường số phức $\mathbb{C}$ (hoặc trường phân thức $\mathbb{Q}(i)$):
+>    $$ \frac{\alpha}{\beta} = x + yi \quad (x, y \in \mathbb{Q}) $$
+> 4. Chọn các số nguyên $u, v \in \mathbb{Z}$ gần $x, y$ nhất:
+>    $$ |x - u| \le \frac{1}{2}, \qquad |y - v| \le \frac{1}{2} $$
+>    Đặt $q = u + vi \in \mathbb{Z}[i]$.
+> 5. Đặt phần dư $r = \alpha - \beta q = \beta \left( \frac{\alpha}{\beta} - q \right) = \beta ((x - u) + (y - v)i)$.
+> 6. Tính chuẩn của phần dư:
+>    $$ N(r) = N(\beta) N((x - u) + (y - v)i) = N(\beta) \left( (x - u)^2 + (y - v)^2 \right) $$
+>    $$ \le N(\beta) \left( \left(\frac{1}{2}\right)^2 + \left(\frac{1}{2}\right)^2 \right) = N(\beta) \left( \frac{1}{4} + \frac{1}{4} \right) = \frac{1}{2} N(\beta) < N(\beta) $$
+> 7. Vì $\frac{1}{2} < 1$, điều kiện $N(r) < N(\beta)$ được thỏa mãn nghiêm ngặt.
+>    Do đó $\mathbb{Z}[i]$ là một **vành Euclid**, và theo định lý tổng quát, mọi vành Euclid đều là **vành Iđêan chính (PID)**.
 
 ### Bài 2: Phân loại toàn bộ Iđêan của $\mathbb{Z}[x]$ (DS 2026 Tuần 2)
 **Đề bài**: Xác định toàn bộ các iđêan nguyên tố và iđêan tối đại của vành đa thức $\mathbb{Z}[x]$.
 
-**Phân tích & Hướng dẫn**:
-1. Vành $\mathbb{Z}[x]$ có chiều Krull bằng 2. Các iđêan nguyên tố phân thành 3 cấp (chiều cao 0, 1, 2):
-   - **Cấp 0**: $(0)$ (vì $\mathbb{Z}[x]$ là miền nguyên).
-   - **Cấp 1**:
-     - $(p)$ với $p$ là số nguyên tố. Khi đó $\mathbb{Z}[x]/(p) \cong \mathbb{F}_p[x]$ là miền nguyên (nhưng không phải là trường, nên $(p)$ là nguyên tố nhưng **không tối đại**).
-     - $(f(x))$ với $f(x) \in \mathbb{Z}[x]$ là đa thức nguyên thủy bất khả quy trong $\mathbb{Q}[x]$. Khi đó $\mathbb{Z}[x]/(f(x))$ là miền nguyên nhưng không phải trường.
-   - **Cấp 2 (Các iđêan tối đại)**:
-     - $(p, f(x))$ trong đó $p$ là số nguyên tố và $f(x) \in \mathbb{Z}[x]$ là đa thức có ảnh modulo $p$ là đa thức bất khả quy trong $\mathbb{F}_p[x]$.
-2. Kiểm tra tính tối đại:
-   $$ \mathbb{Z}[x] / (p, f(x)) \cong (\mathbb{Z}[x] / (p)) / (\overline{f}(x)) \cong \mathbb{F}_p[x] / (\overline{f}(x)) $$
-   Vì $\overline{f}(x)$ bất khả quy trong $\mathbb{F}_p[x]$ (vốn là PID), nên $(\overline{f}(x))$ là iđêan tối đại trong $\mathbb{F}_p[x]$, do đó vành thương là một **trường hữu hạn** $\mathbb{F}_{p^d}$ với $d = \deg f$.
-   Vậy $(p, f(x))$ là **iđêan tối đại**.
-3. **Kết luận**: Mọi iđêan tối đại của $\mathbb{Z}[x]$ đều có dạng $(p, f(x))$ với $f(x)$ bất khả quy mod $p$.
+> [!hint]- Hướng dẫn
+> 1. Vành $\mathbb{Z}[x]$ có chiều Krull bằng 2. Các iđêan nguyên tố phân thành 3 cấp (chiều cao 0, 1, 2):
+>    - **Cấp 0**: $(0)$ (vì $\mathbb{Z}[x]$ là miền nguyên).
+>    - **Cấp 1**:
+>      - $(p)$ với $p$ là số nguyên tố. Khi đó $\mathbb{Z}[x]/(p) \cong \mathbb{F}_p[x]$ là miền nguyên (nhưng không phải là trường, nên $(p)$ là nguyên tố nhưng **không tối đại**).
+>      - $(f(x))$ với $f(x) \in \mathbb{Z}[x]$ là đa thức nguyên thủy bất khả quy trong $\mathbb{Q}[x]$. Khi đó $\mathbb{Z}[x]/(f(x))$ là miền nguyên nhưng không phải trường.
+>    - **Cấp 2 (Các iđêan tối đại)**:
+>      - $(p, f(x))$ trong đó $p$ là số nguyên tố và $f(x) \in \mathbb{Z}[x]$ là đa thức có ảnh modulo $p$ là đa thức bất khả quy trong $\mathbb{F}_p[x]$.
+> 2. Kiểm tra tính tối đại:
+>    $$ \mathbb{Z}[x] / (p, f(x)) \cong (\mathbb{Z}[x] / (p)) / (\overline{f}(x)) \cong \mathbb{F}_p[x] / (\overline{f}(x)) $$
+>    Vì $\overline{f}(x)$ bất khả quy trong $\mathbb{F}_p[x]$ (vốn là PID), nên $(\overline{f}(x))$ là iđêan tối đại trong $\mathbb{F}_p[x]$, do đó vành thương là một **trường hữu hạn** $\mathbb{F}_{p^d}$ với $d = \deg f$.
+>    Vậy $(p, f(x))$ là **iđêan tối đại**.
+> 3. **Kết luận**: Mọi iđêan tối đại của $\mathbb{Z}[x]$ đều có dạng $(p, f(x))$ với $f(x)$ bất khả quy mod $p$.
 
 ### Bài 3: Phép Bản địa hóa $\mathbb{Z}_{(2)}$ (Kỷ yếu 2023 ĐS Bảng A C2)
 **Đề bài**: Xét vành số nguyên $\mathbb{Z}$ và tập con $S = \mathbb{Z} \setminus 2\mathbb{Z}$ (tập các số nguyên lẻ).
 1. Chứng minh $S$ là hệ nhân tử đóng và mô tả vành $S^{-1}\mathbb{Z}$.
 2. Xác định các iđêan nguyên tố và iđêan tối đại của $S^{-1}\mathbb{Z}$.
 
-**Phân tích & Hướng dẫn**:
-1. $S$ gồm các số lẻ: $1 \in S$, và tích hai số lẻ $(2k+1)(2m+1) = 2(2km+k+m)+1 \in S$. Do đó $S$ là hệ nhân tử đóng.
-2. Vành bản địa hóa:
-   $$ S^{-1}\mathbb{Z} = \mathbb{Z}_{(2)} = \left\{ \frac{a}{b} \in \mathbb{Q} : a, b \in \mathbb{Z}, b \text{ là số lẻ, } \gcd(a, b) = 1 \right\} $$
-3. Khảo sát phần tử khả nghịch:
-   Phần tử $\frac{a}{b} \in \mathbb{Z}_{(2)}$ khả nghịch khi và chỉ khi $\frac{b}{a} \in \mathbb{Z}_{(2)} \iff a$ là số lẻ.
-4. Tập các phần tử không khả nghịch:
-   $$ \mathfrak{m} = \left\{ \frac{a}{b} \in \mathbb{Z}_{(2)} : a \text{ là số chẵn, } b \text{ là số lẻ} \right\} = 2\mathbb{Z}_{(2)} $$
-   Rõ ràng $\mathfrak{m}$ là một iđêan. Vì mọi phần tử nằm ngoài $\mathfrak{m}$ đều khả nghịch, mọi iđêan chân phương của $\mathbb{Z}_{(2)}$ đều phải chứa toàn phần tử không khả nghịch, tức là phải nằm trong $\mathfrak{m}$.
-5. Do đó $\mathfrak{m} = 2\mathbb{Z}_{(2)}$ là **iđêan tối đại duy nhất**. Vành $\mathbb{Z}_{(2)}$ là một **vành địa phương**.
-6. Các iđêan nguyên tố của $\mathbb{Z}_{(2)}$ tương ứng 1-1 với các iđêan nguyên tố của $\mathbb{Z}$ không giao với $S$:
-   - Iđêan $(0)$ (không giao với $S$): tương ứng với $(0)$ trong $\mathbb{Z}_{(2)}$.
-   - Iđêan $(2)$ (không giao với $S$): tương ứng với $2\mathbb{Z}_{(2)}$.
-   - Với mọi số nguyên tố lẻ $p \neq 2$: $p \in S$, nên $(p) \cap S \neq \emptyset$, các iđêan này trở thành toàn bộ vành $(1)$.
+> [!hint]- Hướng dẫn
+> 1. $S$ gồm các số lẻ: $1 \in S$, và tích hai số lẻ $(2k+1)(2m+1) = 2(2km+k+m)+1 \in S$. Do đó $S$ là hệ nhân tử đóng.
+> 2. Vành bản địa hóa:
+>    $$ S^{-1}\mathbb{Z} = \mathbb{Z}_{(2)} = \left\{ \frac{a}{b} \in \mathbb{Q} : a, b \in \mathbb{Z}, b \text{ là số lẻ, } \gcd(a, b) = 1 \right\} $$
+> 3. Khảo sát phần tử khả nghịch:
+>    Phần tử $\frac{a}{b} \in \mathbb{Z}_{(2)}$ khả nghịch khi và chỉ khi $\frac{b}{a} \in \mathbb{Z}_{(2)} \iff a$ là số lẻ.
+> 4. Tập các phần tử không khả nghịch:
+>    $$ \mathfrak{m} = \left\{ \frac{a}{b} \in \mathbb{Z}_{(2)} : a \text{ là số chẵn, } b \text{ là số lẻ} \right\} = 2\mathbb{Z}_{(2)} $$
+>    Rõ ràng $\mathfrak{m}$ là một iđêan. Vì mọi phần tử nằm ngoài $\mathfrak{m}$ đều khả nghịch, mọi iđêan chân phương của $\mathbb{Z}_{(2)}$ đều phải chứa toàn phần tử không khả nghịch, tức là phải nằm trong $\mathfrak{m}$.
+> 5. Do đó $\mathfrak{m} = 2\mathbb{Z}_{(2)}$ là **iđêan tối đại duy nhất**. Vành $\mathbb{Z}_{(2)}$ là một **vành địa phương**.
+> 6. Các iđêan nguyên tố của $\mathbb{Z}_{(2)}$ tương ứng 1-1 với các iđêan nguyên tố của $\mathbb{Z}$ không giao với $S$:
+>    - Iđêan $(0)$ (không giao với $S$): tương ứng với $(0)$ trong $\mathbb{Z}_{(2)}$.
+>    - Iđêan $(2)$ (không giao với $S$): tương ứng với $2\mathbb{Z}_{(2)}$.
+>    - Với mọi số nguyên tố lẻ $p \neq 2$: $p \in S$, nên $(p) \cap S \neq \emptyset$, các iđêan này trở thành toàn bộ vành $(1)$.
    **Kết luận**: $\mathbb{Z}_{(2)}$ chỉ có đúng 2 iđêan nguyên tố là $(0)$ và $2\mathbb{Z}_{(2)}$.
 
 ### Bài 4: Định lý Thặng dư Trung Hoa trên $\mathbb{Q}[x]$ (Kỷ yếu 2022)
@@ -103,42 +103,42 @@ related:
 1. Chứng minh $I + J = R$.
 2. Phân tích cấu trúc của vành thương $R / (I \cap J)$.
 
-**Phân tích & Hướng dẫn**:
-1. Ta có đồng nhất thức Bézout:
-   $$ (x^2 + 1) - (x^2 - 1) = 2 \implies \frac{1}{2}(x^2 + 1) - \frac{1}{2}(x^2 - 1) = 1 $$
-   Vì $1 \in I + J$, suy ra $I + J = \mathbb{Q}[x] = R$. Hai iđêan $I, J$ nguyên tố cùng nhau.
-2. Theo Định lý Thặng dư Trung Hoa:
-   $$ I \cap J = I \cdot J = ((x^2 - 1)(x^2 + 1)) = (x^4 - 1) $$
-   $$ R / (I \cap J) = \mathbb{Q}[x] / (x^4 - 1) \cong \mathbb{Q}[x] / (x^2 - 1) \times \mathbb{Q}[x] / (x^2 + 1) $$
-3. Tiếp tục phân tích $\mathbb{Q}[x] / (x^2 - 1)$:
-   Vì $x^2 - 1 = (x - 1)(x + 1)$ và $\gcd(x - 1, x + 1) = 1$ trong $\mathbb{Q}[x]$:
-   $$ \mathbb{Q}[x] / (x^2 - 1) \cong \mathbb{Q}[x] / (x - 1) \times \mathbb{Q}[x] / (x + 1) \cong \mathbb{Q} \times \mathbb{Q} $$
-4. Đối với $\mathbb{Q}[x] / (x^2 + 1)$:
-   Vì $x^2 + 1$ bất khả quy trên $\mathbb{Q}$, vành thương là một trường:
-   $$ \mathbb{Q}[x] / (x^2 + 1) \cong \mathbb{Q}(i) $$
-5. **Kết luận**:
-   $$ \mathbb{Q}[x] / (x^4 - 1) \cong \mathbb{Q} \times \mathbb{Q} \times \mathbb{Q}(i) $$
+> [!hint]- Hướng dẫn
+> 1. Ta có đồng nhất thức Bézout:
+>    $$ (x^2 + 1) - (x^2 - 1) = 2 \implies \frac{1}{2}(x^2 + 1) - \frac{1}{2}(x^2 - 1) = 1 $$
+>    Vì $1 \in I + J$, suy ra $I + J = \mathbb{Q}[x] = R$. Hai iđêan $I, J$ nguyên tố cùng nhau.
+> 2. Theo Định lý Thặng dư Trung Hoa:
+>    $$ I \cap J = I \cdot J = ((x^2 - 1)(x^2 + 1)) = (x^4 - 1) $$
+>    $$ R / (I \cap J) = \mathbb{Q}[x] / (x^4 - 1) \cong \mathbb{Q}[x] / (x^2 - 1) \times \mathbb{Q}[x] / (x^2 + 1) $$
+> 3. Tiếp tục phân tích $\mathbb{Q}[x] / (x^2 - 1)$:
+>    Vì $x^2 - 1 = (x - 1)(x + 1)$ và $\gcd(x - 1, x + 1) = 1$ trong $\mathbb{Q}[x]$:
+>    $$ \mathbb{Q}[x] / (x^2 - 1) \cong \mathbb{Q}[x] / (x - 1) \times \mathbb{Q}[x] / (x + 1) \cong \mathbb{Q} \times \mathbb{Q} $$
+> 4. Đối với $\mathbb{Q}[x] / (x^2 + 1)$:
+>    Vì $x^2 + 1$ bất khả quy trên $\mathbb{Q}$, vành thương là một trường:
+>    $$ \mathbb{Q}[x] / (x^2 + 1) \cong \mathbb{Q}(i) $$
+> 5. **Kết luận**:
+>    $$ \mathbb{Q}[x] / (x^4 - 1) \cong \mathbb{Q} \times \mathbb{Q} \times \mathbb{Q}(i) $$
 
 ### Bài 5: Tương đương của Vành Noether (Kỷ yếu 2019 ĐS Bảng A C3)
 **Đề bài**: Chứng minh rằng vành giao hoán $R$ thỏa mãn điều kiện dây chuyền tăng trên các iđêan (ACC) khi và chỉ khi mọi iđêan của $R$ đều là hữu hạn sinh.
 
-**Phân tích & Hướng dẫn**:
-1. **Chiều thuận ($\implies$)**: Giả sử $R$ thỏa ACC. Giả sử tồn tại iđêan $I \subset R$ không hữu hạn sinh.
-   - Chọn $x_1 \in I$, vì $I \neq (x_1)$, tồn tại $x_2 \in I \setminus (x_1)$.
-   - Đặt $I_2 = (x_1, x_2) \subsetneq I$. Tiếp tục, tồn tại $x_3 \in I \setminus I_2$.
-   - Bằng quy nạp, ta xây dựng được chuỗi tăng vô hạn các iđêan:
-     $$ I_1 \subsetneq I_2 \subsetneq I_3 \subsetneq \dots \subsetneq I_n \subsetneq \dots $$
-   - Điều này mâu thuẫn trực tiếp với điều kiện ACC! Do đó, mọi iđêan của $R$ đều hữu hạn sinh.
-2. **Chiều đảo ($\Longleftarrow$)**: Giả sử mọi iđêan của $R$ đều hữu hạn sinh. Cho chuỗi tăng bất kỳ:
-   $$ I_1 \subset I_2 \subset I_3 \subset \dots $$
-   - Xét tập hợp hợp: $I = \bigcup_{n=1}^\infty I_n$. Dễ kiểm tra $I$ là một iđêan của $R$.
-   - Theo giả thiết, $I$ hữu hạn sinh: $I = (a_1, a_2, \dots, a_k)$.
-   - Với mỗi phần tử sinh $a_i \in I$, tồn tại chỉ số $n_i$ sao cho $a_i \in I_{n_i}$.
-   - Đặt $N = \max(n_1, n_2, \dots, n_k)$. Khi đó toàn bộ các phần tử sinh $a_1, \dots, a_k \in I_N$.
-   - Suy ra $I = (a_1, \dots, a_k) \subset I_N$.
-   - Mặt khác $I_N \subset I_{N+1} \subset \dots \subset I$, do đó $I_n = I_N = I$ với mọi $n \ge N$.
-   - Chuỗi dừng tại bước $N$. Vậy $R$ thỏa mãn ACC.
-
+> [!hint]- Hướng dẫn
+> 1. **Chiều thuận ($\implies$)**: Giả sử $R$ thỏa ACC. Giả sử tồn tại iđêan $I \subset R$ không hữu hạn sinh.
+>    - Chọn $x_1 \in I$, vì $I \neq (x_1)$, tồn tại $x_2 \in I \setminus (x_1)$.
+>    - Đặt $I_2 = (x_1, x_2) \subsetneq I$. Tiếp tục, tồn tại $x_3 \in I \setminus I_2$.
+>    - Bằng quy nạp, ta xây dựng được chuỗi tăng vô hạn các iđêan:
+>      $$ I_1 \subsetneq I_2 \subsetneq I_3 \subsetneq \dots \subsetneq I_n \subsetneq \dots $$
+>    - Điều này mâu thuẫn trực tiếp với điều kiện ACC! Do đó, mọi iđêan của $R$ đều hữu hạn sinh.
+> 2. **Chiều đảo ($\Longleftarrow$)**: Giả sử mọi iđêan của $R$ đều hữu hạn sinh. Cho chuỗi tăng bất kỳ:
+>    $$ I_1 \subset I_2 \subset I_3 \subset \dots $$
+>    - Xét tập hợp hợp: $I = \bigcup_{n=1}^\infty I_n$. Dễ kiểm tra $I$ là một iđêan của $R$.
+>    - Theo giả thiết, $I$ hữu hạn sinh: $I = (a_1, a_2, \dots, a_k)$.
+>    - Với mỗi phần tử sinh $a_i \in I$, tồn tại chỉ số $n_i$ sao cho $a_i \in I_{n_i}$.
+>    - Đặt $N = \max(n_1, n_2, \dots, n_k)$. Khi đó toàn bộ các phần tử sinh $a_1, \dots, a_k \in I_N$.
+>    - Suy ra $I = (a_1, \dots, a_k) \subset I_N$.
+>    - Mặt khác $I_N \subset I_{N+1} \subset \dots \subset I$, do đó $I_n = I_N = I$ với mọi $n \ge N$.
+>    - Chuỗi dừng tại bước $N$. Vậy $R$ thỏa mãn ACC.
+>
 ---
 
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI

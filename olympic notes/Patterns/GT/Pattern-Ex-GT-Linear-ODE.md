@@ -44,207 +44,207 @@ related:
 ### Bài 1: PTVP Tuyến Tính Cấp Hai Thuần Nhất (GT 2026 Tuần 1)
 **Đề bài**: Giải bài toán Cauchy $y'' + 4y = 0$ thỏa mãn điều kiện ban đầu $y(0) = 1, y'(0) = 0$.
 
-**Phân tích & Hướng dẫn**:
-1. Xét phương trình đặc trưng: $r^2 + 4 = 0 \iff r = \pm 2i$.
-2. Cặp nghiệm thực độc lập tuyến tính tương ứng:
-   $$ y_1(x) = \cos(2x), \qquad y_2(x) = \sin(2x) $$
-3. Nghiệm tổng quát của phương trình thuần nhất:
-   $$ y(x) = C_1 \cos(2x) + C_2 \sin(2x) $$
-4. Tính đạo hàm cấp một:
-   $$ y'(x) = -2 C_1 \sin(2x) + 2 C_2 \cos(2x) $$
-5. Thay điều kiện ban đầu tại $x = 0$:
-   $$ \begin{cases} y(0) = C_1 \cdot 1 + C_2 \cdot 0 = 1 \implies C_1 = 1 \\ y'(0) = -2C_1 \cdot 0 + 2C_2 \cdot 1 = 0 \implies C_2 = 0 \end{cases} $$
-6. **Kết luận**: $y(x) = \cos(2x)$.
-
+> [!hint]- Hướng dẫn
+> 1. Xét phương trình đặc trưng: $r^2 + 4 = 0 \iff r = \pm 2i$.
+> 2. Cặp nghiệm thực độc lập tuyến tính tương ứng:
+>    $$ y_1(x) = \cos(2x), \qquad y_2(x) = \sin(2x) $$
+> 3. Nghiệm tổng quát của phương trình thuần nhất:
+>    $$ y(x) = C_1 \cos(2x) + C_2 \sin(2x) $$
+> 4. Tính đạo hàm cấp một:
+>    $$ y'(x) = -2 C_1 \sin(2x) + 2 C_2 \cos(2x) $$
+> 5. Thay điều kiện ban đầu tại $x = 0$:
+>    $$ \begin{cases} y(0) = C_1 \cdot 1 + C_2 \cdot 0 = 1 \implies C_1 = 1 \\ y'(0) = -2C_1 \cdot 0 + 2C_2 \cdot 1 = 0 \implies C_2 = 0 \end{cases} $$
+> 6. **Kết luận**: $y(x) = \cos(2x)$.
+>
 ---
 
 ### Bài 2: Hiện Tượng Cộng Hưởng Trong Hệ Số Bất Định (GT 2026 Tuần 2)
 **Đề bài**: Tìm nghiệm tổng quát của phương trình $y'' - 3y' + 2y = e^{2x}$.
 
-**Phân tích & Hướng dẫn**:
-1. Phương trình thuần nhất tương ứng: $y'' - 3y' + 2y = 0$.
-   Phương trình đặc trưng: $r^2 - 3r + 2 = 0 \iff r_1 = 1, r_2 = 2$.
-   Nghiệm tổng quát thuần nhất: $y_h(x) = C_1 e^x + C_2 e^{2x}$.
-2. Xét vế phải $f(x) = e^{2x}$.
-   Số mũ đặc trưng là $\gamma = 2$. Nhận thấy $\gamma = 2$ trùng với nghiệm đơn của phương trình đặc trưng ($s = 1$).
-3. Do đó nghiệm riêng có dạng:
-   $$ y_p(x) = A x e^{2x} $$
-4. Tính các đạo hàm:
-   $$ y_p'(x) = A(1 + 2x)e^{2x}, \qquad y_p''(x) = A(4 + 4x)e^{2x} $$
-5. Thay vào phương trình:
-   $$ A(4 + 4x)e^{2x} - 3A(1 + 2x)e^{2x} + 2A x e^{2x} = e^{2x} $$
-   $$ \iff A[(4 - 3) + (4 - 6 + 2)x]e^{2x} = e^{2x} \iff A e^{2x} = e^{2x} \implies A = 1 $$
-6. Nghiệm riêng là $y_p(x) = x e^{2x}$.
-7. **Kết luận**: $y(x) = C_1 e^x + C_2 e^{2x} + x e^{2x}$ với $C_1, C_2 \in \mathbb{R}$.
-
+> [!hint]- Hướng dẫn
+> 1. Phương trình thuần nhất tương ứng: $y'' - 3y' + 2y = 0$.
+>    Phương trình đặc trưng: $r^2 - 3r + 2 = 0 \iff r_1 = 1, r_2 = 2$.
+>    Nghiệm tổng quát thuần nhất: $y_h(x) = C_1 e^x + C_2 e^{2x}$.
+> 2. Xét vế phải $f(x) = e^{2x}$.
+>    Số mũ đặc trưng là $\gamma = 2$. Nhận thấy $\gamma = 2$ trùng với nghiệm đơn của phương trình đặc trưng ($s = 1$).
+> 3. Do đó nghiệm riêng có dạng:
+>    $$ y_p(x) = A x e^{2x} $$
+> 4. Tính các đạo hàm:
+>    $$ y_p'(x) = A(1 + 2x)e^{2x}, \qquad y_p''(x) = A(4 + 4x)e^{2x} $$
+> 5. Thay vào phương trình:
+>    $$ A(4 + 4x)e^{2x} - 3A(1 + 2x)e^{2x} + 2A x e^{2x} = e^{2x} $$
+>    $$ \iff A[(4 - 3) + (4 - 6 + 2)x]e^{2x} = e^{2x} \iff A e^{2x} = e^{2x} \implies A = 1 $$
+> 6. Nghiệm riêng là $y_p(x) = x e^{2x}$.
+> 7. **Kết luận**: $y(x) = C_1 e^x + C_2 e^{2x} + x e^{2x}$ với $C_1, C_2 \in \mathbb{R}$.
+>
 ---
 
 ### Bài 3: Phương Trình Euler-Cauchy Cấp Hai (GT 2026 Tuần 1)
 **Đề bài**: Giải phương trình vi phân $x^2 y'' + 3x y' + y = \frac{1}{x}$ ($x > 0$).
 
-**Phân tích & Hướng dẫn**:
-1. Thực hiện phép đổi biến số: Đặt $x = e^t \iff t = \ln x$. Đặt $y(x) = z(t)$.
-2. Chuyển đổi các đạo hàm:
-   $$ x y' = z', \qquad x^2 y'' = z'' - z' $$
-3. Thay vào phương trình:
-   $$ (z'' - z') + 3z' + z = e^{-t} \iff z'' + 2z' + z = e^{-t} $$
-4. Giải phương trình thuần nhất cho $z(t)$:
-   Phương trình đặc trưng: $r^2 + 2r + 1 = 0 \iff (r + 1)^2 = 0 \implies r = -1$ (nghiệm bội 2).
-   Do đó: $z_h(t) = (C_1 + C_2 t)e^{-t}$.
-5. Tìm nghiệm riêng $z_p(t)$:
-   Vế phải là $e^{-t}$, ứng với số mũ $\gamma = -1$.
-   Vì $\gamma = -1$ là nghiệm bội 2 của phương trình đặc trưng ($s = 2$), nghiệm riêng có dạng:
-   $$ z_p(t) = A t^2 e^{-t} $$
-   Tính đạo hàm và thế vào:
-   $$ z_p'(t) = A(2t - t^2)e^{-t}, \qquad z_p''(t) = A(t^2 - 4t + 2)e^{-t} $$
-   $$ z_p'' + 2z_p' + z_p = A(t^2 - 4t + 2 + 4t - 2t^2 + t^2)e^{-t} = 2A e^{-t} = e^{-t} \implies A = \frac{1}{2} $$
-   Suy ra $z_p(t) = \frac{1}{2} t^2 e^{-t}$.
-6. Nghiệm tổng quát theo biến $t$:
-   $$ z(t) = \left( C_1 + C_2 t + \frac{1}{2} t^2 \right) e^{-t} $$
-7. Chuyển về biến $x = e^t \implies t = \ln x, e^{-t} = \frac{1}{x}$:
-   $$ y(x) = \frac{1}{x} \left( C_1 + C_2 \ln x + \frac{1}{2} (\ln x)^2 \right) $$
-8. **Kết luận**: $y(x) = \frac{1}{x} \left( C_1 + C_2 \ln x + \frac{1}{2} \ln^2 x \right)$.
-
+> [!hint]- Hướng dẫn
+> 1. Thực hiện phép đổi biến số: Đặt $x = e^t \iff t = \ln x$. Đặt $y(x) = z(t)$.
+> 2. Chuyển đổi các đạo hàm:
+>    $$ x y' = z', \qquad x^2 y'' = z'' - z' $$
+> 3. Thay vào phương trình:
+>    $$ (z'' - z') + 3z' + z = e^{-t} \iff z'' + 2z' + z = e^{-t} $$
+> 4. Giải phương trình thuần nhất cho $z(t)$:
+>    Phương trình đặc trưng: $r^2 + 2r + 1 = 0 \iff (r + 1)^2 = 0 \implies r = -1$ (nghiệm bội 2).
+>    Do đó: $z_h(t) = (C_1 + C_2 t)e^{-t}$.
+> 5. Tìm nghiệm riêng $z_p(t)$:
+>    Vế phải là $e^{-t}$, ứng với số mũ $\gamma = -1$.
+>    Vì $\gamma = -1$ là nghiệm bội 2 của phương trình đặc trưng ($s = 2$), nghiệm riêng có dạng:
+>    $$ z_p(t) = A t^2 e^{-t} $$
+>    Tính đạo hàm và thế vào:
+>    $$ z_p'(t) = A(2t - t^2)e^{-t}, \qquad z_p''(t) = A(t^2 - 4t + 2)e^{-t} $$
+>    $$ z_p'' + 2z_p' + z_p = A(t^2 - 4t + 2 + 4t - 2t^2 + t^2)e^{-t} = 2A e^{-t} = e^{-t} \implies A = \frac{1}{2} $$
+>    Suy ra $z_p(t) = \frac{1}{2} t^2 e^{-t}$.
+> 6. Nghiệm tổng quát theo biến $t$:
+>    $$ z(t) = \left( C_1 + C_2 t + \frac{1}{2} t^2 \right) e^{-t} $$
+> 7. Chuyển về biến $x = e^t \implies t = \ln x, e^{-t} = \frac{1}{x}$:
+>    $$ y(x) = \frac{1}{x} \left( C_1 + C_2 \ln x + \frac{1}{2} (\ln x)^2 \right) $$
+> 8. **Kết luận**: $y(x) = \frac{1}{x} \left( C_1 + C_2 \ln x + \frac{1}{2} \ln^2 x \right)$.
+>
 ---
 
 ### Bài 4: Hệ PTVP Tuyến Tính Có Khối Jordan (Kỷ yếu 2023 GT Bảng A C1)
 **Đề bài**: Giải hệ phương trình vi phân $\mathbf{x}'(t) = \begin{pmatrix} 2 & 1 \\ 0 & 2 \end{pmatrix} \mathbf{x}(t)$ với điều kiện ban đầu $\mathbf{x}(0) = \begin{pmatrix} 1 \\ 3 \end{pmatrix}$.
 
-**Phân tích & Hướng dẫn**:
-1. Ma trận hệ số là một khối Jordan cấp 2: $A = \begin{pmatrix} 2 & 1 \\ 0 & 2 \end{pmatrix}$.
-2. Phân tích ma trận thành tổng: $A = 2I + N$, với $I = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}$ và $N = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}$.
-3. Nhận xét rằng $N$ là ma trận lũy linh bậc 2: $N^2 = \begin{pmatrix} 0 & 0 \\ 0 & 0 \end{pmatrix} = O$.
-   Hơn nữa, $2I$ và $N$ giao hoán với nhau: $(2I)N = N(2I)$.
-4. Tính hàm mũ ma trận $e^{At}$:
-   $$ e^{At} = e^{(2It + Nt)} = e^{2It} e^{Nt} = (e^{2t} I) (I + Nt + \frac{N^2 t^2}{2!} + \dots) = e^{2t} (I + Nt) $$
-   $$ e^{At} = e^{2t} \begin{pmatrix} 1 & t \\ 0 & 1 \end{pmatrix} = \begin{pmatrix} e^{2t} & t e^{2t} \\ 0 & e^{2t} \end{pmatrix} $$
-5. Nghiệm của bài toán Cauchy:
-   $$ \mathbf{x}(t) = e^{At} \mathbf{x}(0) = \begin{pmatrix} e^{2t} & t e^{2t} \\ 0 & e^{2t} \end{pmatrix} \begin{pmatrix} 1 \\ 3 \end{pmatrix} = \begin{pmatrix} e^{2t} + 3t e^{2t} \\ 3e^{2t} \end{pmatrix} $$
-6. **Kết luận**: $\begin{cases} x_1(t) = (1 + 3t)e^{2t} \\ x_2(t) = 3e^{2t} \end{cases}$.
-
+> [!hint]- Hướng dẫn
+> 1. Ma trận hệ số là một khối Jordan cấp 2: $A = \begin{pmatrix} 2 & 1 \\ 0 & 2 \end{pmatrix}$.
+> 2. Phân tích ma trận thành tổng: $A = 2I + N$, với $I = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}$ và $N = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}$.
+> 3. Nhận xét rằng $N$ là ma trận lũy linh bậc 2: $N^2 = \begin{pmatrix} 0 & 0 \\ 0 & 0 \end{pmatrix} = O$.
+>    Hơn nữa, $2I$ và $N$ giao hoán với nhau: $(2I)N = N(2I)$.
+> 4. Tính hàm mũ ma trận $e^{At}$:
+>    $$ e^{At} = e^{(2It + Nt)} = e^{2It} e^{Nt} = (e^{2t} I) (I + Nt + \frac{N^2 t^2}{2!} + \dots) = e^{2t} (I + Nt) $$
+>    $$ e^{At} = e^{2t} \begin{pmatrix} 1 & t \\ 0 & 1 \end{pmatrix} = \begin{pmatrix} e^{2t} & t e^{2t} \\ 0 & e^{2t} \end{pmatrix} $$
+> 5. Nghiệm của bài toán Cauchy:
+>    $$ \mathbf{x}(t) = e^{At} \mathbf{x}(0) = \begin{pmatrix} e^{2t} & t e^{2t} \\ 0 & e^{2t} \end{pmatrix} \begin{pmatrix} 1 \\ 3 \end{pmatrix} = \begin{pmatrix} e^{2t} + 3t e^{2t} \\ 3e^{2t} \end{pmatrix} $$
+> 6. **Kết luận**: $\begin{cases} x_1(t) = (1 + 3t)e^{2t} \\ x_2(t) = 3e^{2t} \end{cases}$.
+>
 ---
 
 ### Bài 5: Phương Pháp Biến Thiên Hằng Số Lagrange (Kỷ yếu 2022 GT Bảng B C1)
 **Đề bài**: Giải phương trình vi phân $y'' + y = \sec x$ trên khoảng $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$.
 
-**Phân tích & Hướng dẫn**:
-1. Phương trình thuần nhất: $y'' + y = 0 \implies r^2 + 1 = 0 \implies r = \pm i$.
-   Hệ nghiệm cơ bản: $y_1(x) = \cos x, y_2(x) = \sin x$.
-2. Tính định thức Wronskian:
-   $$ W(x) = \det \begin{pmatrix} \cos x & \sin x \\ -\sin x & \cos x \end{pmatrix} = \cos^2 x + \sin^2 x = 1 $$
-3. Vế phải: $f(x) = \sec x = \frac{1}{\cos x}$.
-4. Tìm nghiệm riêng $y_p(x) = u_1(x) y_1(x) + u_2(x) y_2(x)$ theo công thức Lagrange:
-   $$ u_1'(x) = -\frac{y_2(x) f(x)}{W(x)} = -\sin x \sec x = -\tan x $$
-   $$ u_2'(x) = \frac{y_1(x) f(x)}{W(x)} = \cos x \sec x = 1 $$
-5. Lấy nguyên hàm:
-   $$ u_1(x) = \int (-\tan x) dx = \ln(\cos x) \quad (\text{vì } \cos x > 0 \text{ trên } (-\pi/2, \pi/2)) $$
-   $$ u_2(x) = \int 1 \, dx = x $$
-6. Nghiệm riêng:
-   $$ y_p(x) = \cos x \ln(\cos x) + x \sin x $$
-7. **Kết luận**: $y(x) = C_1 \cos x + C_2 \sin x + \cos x \ln(\cos x) + x \sin x$ với $C_1, C_2 \in \mathbb{R}$.
-
+> [!hint]- Hướng dẫn
+> 1. Phương trình thuần nhất: $y'' + y = 0 \implies r^2 + 1 = 0 \implies r = \pm i$.
+>    Hệ nghiệm cơ bản: $y_1(x) = \cos x, y_2(x) = \sin x$.
+> 2. Tính định thức Wronskian:
+>    $$ W(x) = \det \begin{pmatrix} \cos x & \sin x \\ -\sin x & \cos x \end{pmatrix} = \cos^2 x + \sin^2 x = 1 $$
+> 3. Vế phải: $f(x) = \sec x = \frac{1}{\cos x}$.
+> 4. Tìm nghiệm riêng $y_p(x) = u_1(x) y_1(x) + u_2(x) y_2(x)$ theo công thức Lagrange:
+>    $$ u_1'(x) = -\frac{y_2(x) f(x)}{W(x)} = -\sin x \sec x = -\tan x $$
+>    $$ u_2'(x) = \frac{y_1(x) f(x)}{W(x)} = \cos x \sec x = 1 $$
+> 5. Lấy nguyên hàm:
+>    $$ u_1(x) = \int (-\tan x) dx = \ln(\cos x) \quad (\text{vì } \cos x > 0 \text{ trên } (-\pi/2, \pi/2)) $$
+>    $$ u_2(x) = \int 1 \, dx = x $$
+> 6. Nghiệm riêng:
+>    $$ y_p(x) = \cos x \ln(\cos x) + x \sin x $$
+> 7. **Kết luận**: $y(x) = C_1 \cos x + C_2 \sin x + \cos x \ln(\cos x) + x \sin x$ với $C_1, C_2 \in \mathbb{R}$.
+>
 ---
 
 ### Bài 6: Tiêu Chuẩn Ổn Định Tiệm Cận (Kỷ yếu 2019 GT Bảng A C2)
 **Đề bài**: Xét tính ổn định của điểm cân bằng gốc tọa độ của hệ phương trình vi phân:
 $$ \mathbf{x}'(t) = \begin{pmatrix} -1 & 2 \\ 0 & -3 \end{pmatrix} \mathbf{x}(t) $$
 
-**Phân tích & Hướng dẫn**:
-1. Ma trận hệ số là ma trận tam giác trên $A = \begin{pmatrix} -1 & 2 \\ 0 & -3 \end{pmatrix}$.
-2. Giá trị riêng của ma trận tam giác chính là các phần tử trên đường chéo chính:
-   $$ \lambda_1 = -1, \qquad \lambda_2 = -3 $$
-3. Nhận xét về phần thực của các giá trị riêng:
-   $$ \text{Re}(\lambda_1) = -1 < 0, \qquad \text{Re}(\lambda_2) = -3 < 0 $$
-4. Cả hai giá trị riêng đều có phần thực âm ngặt.
-5. Theo Định lý Ổn định Tiệm cận Lyapunov cho hệ tuyến tính:
-   - Nghiệm tổng quát $\mathbf{x}(t)$ được biểu diễn dưới dạng tổ hợp tuyến tính của $e^{-t} \mathbf{v}_1$ và $e^{-3t} \mathbf{v}_2$.
-   - Khi $t \to +\infty$, ta có $\lim_{t \to +\infty} e^{-t} = 0$ và $\lim_{t \to +\infty} e^{-3t} = 0$.
-   - Do đó $\lim_{t \to +\infty} \mathbf{x}(t) = \mathbf{0}$ với mọi điều kiện ban đầu $\mathbf{x}(0)$.
-6. **Kết luận**: Điểm cân bằng gốc tọa độ $\mathbf{x} = \mathbf{0}$ là **ổn định tiệm cận (asymptotically stable)**.
-
+> [!hint]- Hướng dẫn
+> 1. Ma trận hệ số là ma trận tam giác trên $A = \begin{pmatrix} -1 & 2 \\ 0 & -3 \end{pmatrix}$.
+> 2. Giá trị riêng của ma trận tam giác chính là các phần tử trên đường chéo chính:
+>    $$ \lambda_1 = -1, \qquad \lambda_2 = -3 $$
+> 3. Nhận xét về phần thực của các giá trị riêng:
+>    $$ \text{Re}(\lambda_1) = -1 < 0, \qquad \text{Re}(\lambda_2) = -3 < 0 $$
+> 4. Cả hai giá trị riêng đều có phần thực âm ngặt.
+> 5. Theo Định lý Ổn định Tiệm cận Lyapunov cho hệ tuyến tính:
+>    - Nghiệm tổng quát $\mathbf{x}(t)$ được biểu diễn dưới dạng tổ hợp tuyến tính của $e^{-t} \mathbf{v}_1$ và $e^{-3t} \mathbf{v}_2$.
+>    - Khi $t \to +\infty$, ta có $\lim_{t \to +\infty} e^{-t} = 0$ và $\lim_{t \to +\infty} e^{-3t} = 0$.
+>    - Do đó $\lim_{t \to +\infty} \mathbf{x}(t) = \mathbf{0}$ với mọi điều kiện ban đầu $\mathbf{x}(0)$.
+> 6. **Kết luận**: Điểm cân bằng gốc tọa độ $\mathbf{x} = \mathbf{0}$ là **ổn định tiệm cận (asymptotically stable)**.
+>
 ---
 
 ### Bài 7: Định Lý Liouville-Abel Cho Wronskian (Kỷ yếu 2018 GT Bảng B C2)
 **Đề bài**: Cho $y_1, y_2$ là hai nghiệm độc lập tuyến tính của phương trình $y'' + p(x)y' + q(x)y = 0$ trên $(a, b)$. Chứng minh rằng định thức Wronskian $W(x) = y_1 y_2' - y_1' y_2$ thỏa mãn công thức Abel:
 $$ W(x) = W(x_0) \exp\left( -\int_{x_0}^x p(t) dt \right) $$
 
-**Phân tích & Hướng dẫn**:
-1. Tính đạo hàm của Wronskian:
-   $$ W'(x) = (y_1 y_2' - y_1' y_2)' = y_1' y_2' + y_1 y_2'' - (y_1'' y_2 + y_1' y_2') = y_1 y_2'' - y_1'' y_2 $$
-2. Vì $y_1, y_2$ thỏa mãn phương trình vi phân:
-   $$ y_1'' = -p(x) y_1' - q(x) y_1, \qquad y_2'' = -p(x) y_2' - q(x) y_2 $$
-3. Thay vào biểu thức $W'(x)$:
-   $$ W'(x) = y_1 [-p(x) y_2' - q(x) y_2] - [-p(x) y_1' - q(x) y_1] y_2 $$
-   $$ = -p(x)(y_1 y_2' - y_1' y_2) - q(x)(y_1 y_2 - y_1 y_2) = -p(x) W(x) $$
-4. Ta thu được PTVP tuyến tính cấp 1 tách biến cho $W(x)$:
-   $$ \frac{dW}{W} = -p(x) dx $$
-5. Tích phân hai vế từ $x_0$ đến $x$:
-   $$ \ln\left| \frac{W(x)}{W(x_0)} \right| = -\int_{x_0}^x p(t) dt \implies W(x) = W(x_0) \exp\left( -\int_{x_0}^x p(t) dt \right) $$
-6. **Kết luận**: Công thức Liouville-Abel được chứng minh hoàn tất.
-
+> [!hint]- Hướng dẫn
+> 1. Tính đạo hàm của Wronskian:
+>    $$ W'(x) = (y_1 y_2' - y_1' y_2)' = y_1' y_2' + y_1 y_2'' - (y_1'' y_2 + y_1' y_2') = y_1 y_2'' - y_1'' y_2 $$
+> 2. Vì $y_1, y_2$ thỏa mãn phương trình vi phân:
+>    $$ y_1'' = -p(x) y_1' - q(x) y_1, \qquad y_2'' = -p(x) y_2' - q(x) y_2 $$
+> 3. Thay vào biểu thức $W'(x)$:
+>    $$ W'(x) = y_1 [-p(x) y_2' - q(x) y_2] - [-p(x) y_1' - q(x) y_1] y_2 $$
+>    $$ = -p(x)(y_1 y_2' - y_1' y_2) - q(x)(y_1 y_2 - y_1 y_2) = -p(x) W(x) $$
+> 4. Ta thu được PTVP tuyến tính cấp 1 tách biến cho $W(x)$:
+>    $$ \frac{dW}{W} = -p(x) dx $$
+> 5. Tích phân hai vế từ $x_0$ đến $x$:
+>    $$ \ln\left| \frac{W(x)}{W(x_0)} \right| = -\int_{x_0}^x p(t) dt \implies W(x) = W(x_0) \exp\left( -\int_{x_0}^x p(t) dt \right) $$
+> 6. **Kết luận**: Công thức Liouville-Abel được chứng minh hoàn tất.
+>
 ---
 
 ### Bài 8: Tìm Nghiệm Thứ Hai Qua Wronskian (`Tai Lieu Giai Tich.pdf`)
 **Đề bài**: Cho phương trình vi phân $x^2 y'' - 2x y' + 2y = 0$ ($x > 0$). Biết một nghiệm là $y_1(x) = x$. Tìm nghiệm độc lập tuyến tính thứ hai $y_2(x)$.
 
-**Phân tích & Hướng dẫn**:
-1. Đưa phương trình về dạng chuẩn tắc ($y'' + p(x)y' + q(x)y = 0$):
-   $$ y'' - \frac{2}{x} y' + \frac{2}{x^2} y = 0 \implies p(x) = -\frac{2}{x} $$
-2. Tính Wronskian theo công thức Liouville-Abel:
-   $$ W(x) = C \exp\left( -\int \left(-\frac{2}{x}\right) dx \right) = C \exp(2\ln x) = C x^2 $$
-   Chọn hằng số $C = 1 \implies W(x) = x^2$.
-3. Biểu diễn định thức Wronskian theo định nghĩa:
-   $$ W(x) = y_1 y_2' - y_1' y_2 = x y_2' - (1) y_2 = x^2 $$
-4. Chia hai vế cho $x^2$:
-   $$ \frac{x y_2' - y_2}{x^2} = 1 \iff \frac{d}{dx} \left( \frac{y_2}{x} \right) = 1 $$
-5. Tích phân hai vế:
-   $$ \frac{y_2}{x} = x \implies y_2(x) = x^2 $$
-6. Kiểm tra tính độc lập tuyến tính:
-   $$ \frac{y_2(x)}{y_1(x)} = \frac{x^2}{x} = x \neq \text{const} $$
-   Vậy $y_2(x) = x^2$ độc lập tuyến tính với $y_1(x) = x$.
-7. **Kết luận**: Cặp nghiệm cơ bản là $y_1(x) = x, y_2(x) = x^2$.
-
+> [!hint]- Hướng dẫn
+> 1. Đưa phương trình về dạng chuẩn tắc ($y'' + p(x)y' + q(x)y = 0$):
+>    $$ y'' - \frac{2}{x} y' + \frac{2}{x^2} y = 0 \implies p(x) = -\frac{2}{x} $$
+> 2. Tính Wronskian theo công thức Liouville-Abel:
+>    $$ W(x) = C \exp\left( -\int \left(-\frac{2}{x}\right) dx \right) = C \exp(2\ln x) = C x^2 $$
+>    Chọn hằng số $C = 1 \implies W(x) = x^2$.
+> 3. Biểu diễn định thức Wronskian theo định nghĩa:
+>    $$ W(x) = y_1 y_2' - y_1' y_2 = x y_2' - (1) y_2 = x^2 $$
+> 4. Chia hai vế cho $x^2$:
+>    $$ \frac{x y_2' - y_2}{x^2} = 1 \iff \frac{d}{dx} \left( \frac{y_2}{x} \right) = 1 $$
+> 5. Tích phân hai vế:
+>    $$ \frac{y_2}{x} = x \implies y_2(x) = x^2 $$
+> 6. Kiểm tra tính độc lập tuyến tính:
+>    $$ \frac{y_2(x)}{y_1(x)} = \frac{x^2}{x} = x \neq \text{const} $$
+>    Vậy $y_2(x) = x^2$ độc lập tuyến tính với $y_1(x) = x$.
+> 7. **Kết luận**: Cặp nghiệm cơ bản là $y_1(x) = x, y_2(x) = x^2$.
+>
 ---
 
 ### Bài 9: Hàm Mũ Ma Trận Của Hệ Dao Động (Đề thi OLP Tuyển chọn)
 **Đề bài**: Giải hệ vi phân $\mathbf{x}'(t) = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix} \mathbf{x}(t)$ với $\mathbf{x}(0) = \begin{pmatrix} 1 \\ 0 \end{pmatrix}$.
 
-**Phân tích & Hướng dẫn**:
-1. Đặt $J = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$.
-2. Tính các lũy thừa của $J$:
-   $$ J^2 = \begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix} = -I, \quad J^3 = -J, \quad J^4 = I, \quad \dots $$
-3. Tính hàm mũ ma trận $e^{Jt}$ bằng khai triển chuỗi lũy thừa:
-   $$ e^{Jt} = \sum_{k=0}^\infty \frac{t^k}{k!} J^k = \left( 1 - \frac{t^2}{2!} + \frac{t^4}{4!} - \dots \right) I + \left( t - \frac{t^3}{3!} + \frac{t^5}{5!} - \dots \right) J $$
-   $$ e^{Jt} = \cos t \cdot I + \sin t \cdot J = \begin{pmatrix} \cos t & \sin t \\ -\sin t & \cos t \end{pmatrix} $$
-4. Đây chính là ma trận quay một góc $-t$ trong mặt phẳng pha.
-5. Nghiệm của bài toán Cauchy:
-   $$ \mathbf{x}(t) = e^{Jt} \mathbf{x}(0) = \begin{pmatrix} \cos t & \sin t \\ -\sin t & \cos t \end{pmatrix} \begin{pmatrix} 1 \\ 0 \end{pmatrix} = \begin{pmatrix} \cos t \\ -\sin t \end{pmatrix} $$
-6. **Kết luận**: $x_1(t) = \cos t, x_2(t) = -\sin t$.
-
+> [!hint]- Hướng dẫn
+> 1. Đặt $J = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$.
+> 2. Tính các lũy thừa của $J$:
+>    $$ J^2 = \begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix} = -I, \quad J^3 = -J, \quad J^4 = I, \quad \dots $$
+> 3. Tính hàm mũ ma trận $e^{Jt}$ bằng khai triển chuỗi lũy thừa:
+>    $$ e^{Jt} = \sum_{k=0}^\infty \frac{t^k}{k!} J^k = \left( 1 - \frac{t^2}{2!} + \frac{t^4}{4!} - \dots \right) I + \left( t - \frac{t^3}{3!} + \frac{t^5}{5!} - \dots \right) J $$
+>    $$ e^{Jt} = \cos t \cdot I + \sin t \cdot J = \begin{pmatrix} \cos t & \sin t \\ -\sin t & \cos t \end{pmatrix} $$
+> 4. Đây chính là ma trận quay một góc $-t$ trong mặt phẳng pha.
+> 5. Nghiệm của bài toán Cauchy:
+>    $$ \mathbf{x}(t) = e^{Jt} \mathbf{x}(0) = \begin{pmatrix} \cos t & \sin t \\ -\sin t & \cos t \end{pmatrix} \begin{pmatrix} 1 \\ 0 \end{pmatrix} = \begin{pmatrix} \cos t \\ -\sin t \end{pmatrix} $$
+> 6. **Kết luận**: $x_1(t) = \cos t, x_2(t) = -\sin t$.
+>
 ---
 
 ### Bài 10: Biến Thiên Hằng Số Cho PTVP Tuyến Tính Cấp Ba (Đề thi OLP Nâng cao)
 **Đề bài**: Giải phương trình vi phân $y''' + y' = \sec x$ trên $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$.
 
-**Phân tích & Hướng dẫn**:
-1. Phương trình thuần nhất: $y''' + y' = 0 \implies r(r^2 + 1) = 0 \implies r = 0, \pm i$.
-   Hệ nghiệm cơ bản: $y_1(x) = 1, y_2(x) = \cos x, y_3(x) = \sin x$.
-2. Tính định thức Wronskian cấp ba:
-   $$ W(x) = \det \begin{pmatrix} 1 & \cos x & \sin x \\ 0 & -\sin x & \cos x \\ 0 & -\cos x & -\sin x \end{pmatrix} = 1 \cdot (\sin^2 x + \cos^2 x) = 1 $$
-3. Áp dụng hệ thức Lagrange tìm $u_1', u_2', u_3'$:
-   $$ \begin{pmatrix} 1 & \cos x & \sin x \\ 0 & -\sin x & \cos x \\ 0 & -\cos x & -\sin x \end{pmatrix} \begin{pmatrix} u_1' \\ u_2' \\ u_3' \end{pmatrix} = \begin{pmatrix} 0 \\ 0 \\ \sec x \end{pmatrix} $$
-4. Giải hệ bằng quy tắc Cramer:
-   - $u_1'(x) = \frac{W_1(x)}{W(x)} = \det \begin{pmatrix} 0 & \cos x & \sin x \\ 0 & -\sin x & \cos x \\ \sec x & -\cos x & -\sin x \end{pmatrix} = \sec x (\cos^2 x + \sin^2 x) = \sec x$.
-   - $u_2'(x) = \frac{W_2(x)}{W(x)} = \det \begin{pmatrix} 1 & 0 & \sin x \\ 0 & 0 & \cos x \\ 0 & \sec x & -\sin x \end{pmatrix} = 1 \cdot (-\cos x \sec x) = -1$.
-   - $u_3'(x) = \frac{W_3(x)}{W(x)} = \det \begin{pmatrix} 1 & \cos x & 0 \\ 0 & -\sin x & 0 \\ 0 & -\cos x & \sec x \end{pmatrix} = 1 \cdot (-\sin x \sec x) = -\tan x$.
-5. Tích phân tìm $u_1, u_2, u_3$:
-   $$ u_1(x) = \int \sec x dx = \ln|\sec x + \tan x| $$
-   $$ u_2(x) = \int -1 dx = -x $$
-   $$ u_3(x) = \int -\tan x dx = \ln(\cos x) $$
-6. Nghiệm riêng:
-   $$ y_p(x) = u_1 y_1 + u_2 y_2 + u_3 y_3 = \ln|\sec x + \tan x| - x \cos x + \sin x \ln(\cos x) $$
-7. **Kết luận**: $y(x) = C_1 + C_2 \cos x + C_3 \sin x + \ln|\sec x + \tan x| - x \cos x + \sin x \ln(\cos x)$.
-
+> [!hint]- Hướng dẫn
+> 1. Phương trình thuần nhất: $y''' + y' = 0 \implies r(r^2 + 1) = 0 \implies r = 0, \pm i$.
+>    Hệ nghiệm cơ bản: $y_1(x) = 1, y_2(x) = \cos x, y_3(x) = \sin x$.
+> 2. Tính định thức Wronskian cấp ba:
+>    $$ W(x) = \det \begin{pmatrix} 1 & \cos x & \sin x \\ 0 & -\sin x & \cos x \\ 0 & -\cos x & -\sin x \end{pmatrix} = 1 \cdot (\sin^2 x + \cos^2 x) = 1 $$
+> 3. Áp dụng hệ thức Lagrange tìm $u_1', u_2', u_3'$:
+>    $$ \begin{pmatrix} 1 & \cos x & \sin x \\ 0 & -\sin x & \cos x \\ 0 & -\cos x & -\sin x \end{pmatrix} \begin{pmatrix} u_1' \\ u_2' \\ u_3' \end{pmatrix} = \begin{pmatrix} 0 \\ 0 \\ \sec x \end{pmatrix} $$
+> 4. Giải hệ bằng quy tắc Cramer:
+>    - $u_1'(x) = \frac{W_1(x)}{W(x)} = \det \begin{pmatrix} 0 & \cos x & \sin x \\ 0 & -\sin x & \cos x \\ \sec x & -\cos x & -\sin x \end{pmatrix} = \sec x (\cos^2 x + \sin^2 x) = \sec x$.
+>    - $u_2'(x) = \frac{W_2(x)}{W(x)} = \det \begin{pmatrix} 1 & 0 & \sin x \\ 0 & 0 & \cos x \\ 0 & \sec x & -\sin x \end{pmatrix} = 1 \cdot (-\cos x \sec x) = -1$.
+>    - $u_3'(x) = \frac{W_3(x)}{W(x)} = \det \begin{pmatrix} 1 & \cos x & 0 \\ 0 & -\sin x & 0 \\ 0 & -\cos x & \sec x \end{pmatrix} = 1 \cdot (-\sin x \sec x) = -\tan x$.
+> 5. Tích phân tìm $u_1, u_2, u_3$:
+>    $$ u_1(x) = \int \sec x dx = \ln|\sec x + \tan x| $$
+>    $$ u_2(x) = \int -1 dx = -x $$
+>    $$ u_3(x) = \int -\tan x dx = \ln(\cos x) $$
+> 6. Nghiệm riêng:
+>    $$ y_p(x) = u_1 y_1 + u_2 y_2 + u_3 y_3 = \ln|\sec x + \tan x| - x \cos x + \sin x \ln(\cos x) $$
+> 7. **Kết luận**: $y(x) = C_1 + C_2 \cos x + C_3 \sin x + \ln|\sec x + \tan x| - x \cos x + \sin x \ln(\cos x)$.
+>
 ---
 
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI

@@ -45,142 +45,142 @@ related:
 **Đề bài**: Cho $p > -1$. Tính giới hạn:
 $$ L = \lim_{n \to \infty} \frac{1^p + 2^p + \dots + n^p}{n^{p+1}} $$
 
-**Phân tích & Hướng dẫn**:
-1. Đặt $a_n = \sum_{k=1}^n k^p$ và $b_n = n^{p+1}$.
-2. Kiểm tra điều kiện:
-   - Vì $p + 1 > 0$, hàm $x^{p+1}$ đồng biến ngặt trên $[1, \infty)$, do đó dãy $(b_n)$ tăng ngặt: $b_{n+1} > b_n$.
-   - $\lim_{n \to \infty} b_n = +\infty$.
-3. Tính sai phân:
-   $$ a_{n+1} - a_n = (n + 1)^p $$
-   $$ b_{n+1} - b_n = (n + 1)^{p+1} - n^{p+1} = n^{p+1} \left[ \left(1 + \frac{1}{n}\right)^{p+1} - 1 \right] $$
-4. Áp dụng khai triển nhị thức $(1 + u)^\alpha - 1 = \alpha u + O(u^2)$ với $u = 1/n$:
-   $$ b_{n+1} - b_n = n^{p+1} \left[ \frac{p+1}{n} + O\left(\frac{1}{n^2}\right) \right] = (p + 1) n^p + O(n^{p-1}) $$
-5. Lập tỉ số sai phân:
-   $$ \frac{a_{n+1} - a_n}{b_{n+1} - b_n} = \frac{n^p (1 + 1/n)^p}{(p + 1) n^p + O(n^{p-1})} = \frac{(1 + 1/n)^p}{p + 1 + O(1/n)} \to \frac{1}{p + 1} $$
-6. Theo Định lý Stolz-Cesàro Thể 1:
-   $$ L = \lim_{n \to \infty} \frac{a_n}{b_n} = \frac{1}{p + 1} $$
-
+> [!hint]- Hướng dẫn
+> 1. Đặt $a_n = \sum_{k=1}^n k^p$ và $b_n = n^{p+1}$.
+> 2. Kiểm tra điều kiện:
+>    - Vì $p + 1 > 0$, hàm $x^{p+1}$ đồng biến ngặt trên $[1, \infty)$, do đó dãy $(b_n)$ tăng ngặt: $b_{n+1} > b_n$.
+>    - $\lim_{n \to \infty} b_n = +\infty$.
+> 3. Tính sai phân:
+>    $$ a_{n+1} - a_n = (n + 1)^p $$
+>    $$ b_{n+1} - b_n = (n + 1)^{p+1} - n^{p+1} = n^{p+1} \left[ \left(1 + \frac{1}{n}\right)^{p+1} - 1 \right] $$
+> 4. Áp dụng khai triển nhị thức $(1 + u)^\alpha - 1 = \alpha u + O(u^2)$ với $u = 1/n$:
+>    $$ b_{n+1} - b_n = n^{p+1} \left[ \frac{p+1}{n} + O\left(\frac{1}{n^2}\right) \right] = (p + 1) n^p + O(n^{p-1}) $$
+> 5. Lập tỉ số sai phân:
+>    $$ \frac{a_{n+1} - a_n}{b_{n+1} - b_n} = \frac{n^p (1 + 1/n)^p}{(p + 1) n^p + O(n^{p-1})} = \frac{(1 + 1/n)^p}{p + 1 + O(1/n)} \to \frac{1}{p + 1} $$
+> 6. Theo Định lý Stolz-Cesàro Thể 1:
+>    $$ L = \lim_{n \to \infty} \frac{a_n}{b_n} = \frac{1}{p + 1} $$
+>
 ---
 
 ### Bài 2: Giới Hạn Stirling Yếu (GT 2026 Đợt 2)
 **Đề bài**: Tính giới hạn:
 $$ L = \lim_{n \to \infty} \frac{\ln(n!)}{n \ln n} = \lim_{n \to \infty} \frac{\ln 1 + \ln 2 + \dots + \ln n}{n \ln n} $$
 
-**Phân tích & Hướng dẫn**:
-1. Đặt $a_n = \ln(n!) = \sum_{k=1}^n \ln k$ và $b_n = n \ln n$.
-2. Kiểm tra điều kiện:
-   - Dãy $b_n = n \ln n$ tăng ngặt với $n \ge 1$ và $b_n \to +\infty$.
-3. Tính các sai phân:
-   $$ a_{n+1} - a_n = \ln(n + 1) $$
-   $$ b_{n+1} - b_n = (n + 1)\ln(n + 1) - n \ln n = n[\ln(n + 1) - \ln n] + \ln(n + 1) = n \ln\left(1 + \frac{1}{n}\right) + \ln(n + 1) $$
-4. Lập tỉ số sai phân:
-   $$ \frac{a_{n+1} - a_n}{b_{n+1} - b_n} = \frac{\ln(n + 1)}{\ln(n + 1) + n \ln(1 + 1/n)} = \frac{1}{1 + \frac{n \ln(1 + 1/n)}{\ln(n + 1)}} $$
-5. Chú ý rằng $\lim_{n \to \infty} n \ln(1 + 1/n) = 1$ và $\lim_{n \to \infty} \ln(n + 1) = +\infty$.
-   Do đó:
-   $$ \lim_{n \to \infty} \frac{n \ln(1 + 1/n)}{\ln(n + 1)} = \frac{1}{+\infty} = 0 $$
-6. Giới hạn tỉ số sai phân:
-   $$ \lim_{n \to \infty} \frac{a_{n+1} - a_n}{b_{n+1} - b_n} = \frac{1}{1 + 0} = 1 $$
-7. Theo Định lý Stolz-Cesàro Thể 1:
-   $$ L = \lim_{n \to \infty} \frac{\ln(n!)}{n \ln n} = 1 $$
-
+> [!hint]- Hướng dẫn
+> 1. Đặt $a_n = \ln(n!) = \sum_{k=1}^n \ln k$ và $b_n = n \ln n$.
+> 2. Kiểm tra điều kiện:
+>    - Dãy $b_n = n \ln n$ tăng ngặt với $n \ge 1$ và $b_n \to +\infty$.
+> 3. Tính các sai phân:
+>    $$ a_{n+1} - a_n = \ln(n + 1) $$
+>    $$ b_{n+1} - b_n = (n + 1)\ln(n + 1) - n \ln n = n[\ln(n + 1) - \ln n] + \ln(n + 1) = n \ln\left(1 + \frac{1}{n}\right) + \ln(n + 1) $$
+> 4. Lập tỉ số sai phân:
+>    $$ \frac{a_{n+1} - a_n}{b_{n+1} - b_n} = \frac{\ln(n + 1)}{\ln(n + 1) + n \ln(1 + 1/n)} = \frac{1}{1 + \frac{n \ln(1 + 1/n)}{\ln(n + 1)}} $$
+> 5. Chú ý rằng $\lim_{n \to \infty} n \ln(1 + 1/n) = 1$ và $\lim_{n \to \infty} \ln(n + 1) = +\infty$.
+>    Do đó:
+>    $$ \lim_{n \to \infty} \frac{n \ln(1 + 1/n)}{\ln(n + 1)} = \frac{1}{+\infty} = 0 $$
+> 6. Giới hạn tỉ số sai phân:
+>    $$ \lim_{n \to \infty} \frac{a_{n+1} - a_n}{b_{n+1} - b_n} = \frac{1}{1 + 0} = 1 $$
+> 7. Theo Định lý Stolz-Cesàro Thể 1:
+>    $$ L = \lim_{n \to \infty} \frac{\ln(n!)}{n \ln n} = 1 $$
+>
 ---
 
 ### Bài 5: Dãy Đệ Quy $x_{n+1} = x_n + \frac{1}{x_n}$ (Kỷ yếu 2018 GT Bảng B C2)
 **Đề bài**: Cho $x_1 = 1$ và $x_{n+1} = x_n + \frac{1}{x_n}$ ($n \ge 1$). Tìm $\lim_{n \to \infty} \frac{x_n}{\sqrt{n}}$.
 
-**Phân tích & Hướng dẫn**:
-1. Rõ ràng $x_n > 0$ và $x_{n+1} - x_n = \frac{1}{x_n} > 0$, dãy $(x_n)$ tăng ngặt.
-   Nếu $(x_n)$ bị chặn thì $\lim x_n = L \implies L = L + 1/L$, vô lý. Do đó $x_n \to +\infty$.
-2. Bình phương hai vế hệ thức truy hồi:
-   $$ x_{n+1}^2 = x_n^2 + 2 + \frac{1}{x_n^2} \implies x_{n+1}^2 - x_n^2 = 2 + \frac{1}{x_n^2} $$
-3. Áp dụng Stolz-Cesàro cho $a_n = x_n^2$ và $b_n = n$:
-   $$ \lim_{n \to \infty} \frac{x_{n+1}^2 - x_n^2}{(n+1) - n} = \lim_{n \to \infty} \left( 2 + \frac{1}{x_n^2} \right) = 2 + 0 = 2 $$
-4. Suy ra:
-   $$ \lim_{n \to \infty} \frac{x_n^2}{n} = 2 \implies \lim_{n \to \infty} \frac{x_n}{\sqrt{n}} = \sqrt{2} $$
-
+> [!hint]- Hướng dẫn
+> 1. Rõ ràng $x_n > 0$ và $x_{n+1} - x_n = \frac{1}{x_n} > 0$, dãy $(x_n)$ tăng ngặt.
+>    Nếu $(x_n)$ bị chặn thì $\lim x_n = L \implies L = L + 1/L$, vô lý. Do đó $x_n \to +\infty$.
+> 2. Bình phương hai vế hệ thức truy hồi:
+>    $$ x_{n+1}^2 = x_n^2 + 2 + \frac{1}{x_n^2} \implies x_{n+1}^2 - x_n^2 = 2 + \frac{1}{x_n^2} $$
+> 3. Áp dụng Stolz-Cesàro cho $a_n = x_n^2$ và $b_n = n$:
+>    $$ \lim_{n \to \infty} \frac{x_{n+1}^2 - x_n^2}{(n+1) - n} = \lim_{n \to \infty} \left( 2 + \frac{1}{x_n^2} \right) = 2 + 0 = 2 $$
+> 4. Suy ra:
+>    $$ \lim_{n \to \infty} \frac{x_n^2}{n} = 2 \implies \lim_{n \to \infty} \frac{x_n}{\sqrt{n}} = \sqrt{2} $$
+>
 ---
 
 ### Bài 6: Tổng Căn Thức (Đoàn Chí GT2)
 **Đề bài**: Tính giới hạn:
 $$ L = \lim_{n \to \infty} \frac{\sum_{k=1}^n \frac{1}{\sqrt{k}}}{\sqrt{n}} $$
 
-**Phân tích & Hướng dẫn**:
-1. Đặt $a_n = \sum_{k=1}^n \frac{1}{\sqrt{k}}$ và $b_n = \sqrt{n}$.
-2. Dãy $b_n = \sqrt{n}$ tăng ngặt ra $+\infty$.
-3. Sai phân:
-   $$ a_{n+1} - a_n = \frac{1}{\sqrt{n+1}} $$
-   $$ b_{n+1} - b_n = \sqrt{n+1} - \sqrt{n} = \frac{1}{\sqrt{n+1} + \sqrt{n}} $$
-4. Tỉ số sai phân:
-   $$ \frac{a_{n+1} - a_n}{b_{n+1} - b_n} = \frac{\frac{1}{\sqrt{n+1}}}{\frac{1}{\sqrt{n+1} + \sqrt{n}}} = \frac{\sqrt{n+1} + \sqrt{n}}{\sqrt{n+1}} = 1 + \sqrt{\frac{n}{n+1}} \to 1 + 1 = 2 $$
-5. Theo Stolz-Cesàro Thể 1:
-   $$ L = \lim_{n \to \infty} \frac{a_n}{b_n} = 2 $$
-
+> [!hint]- Hướng dẫn
+> 1. Đặt $a_n = \sum_{k=1}^n \frac{1}{\sqrt{k}}$ và $b_n = \sqrt{n}$.
+> 2. Dãy $b_n = \sqrt{n}$ tăng ngặt ra $+\infty$.
+> 3. Sai phân:
+>    $$ a_{n+1} - a_n = \frac{1}{\sqrt{n+1}} $$
+>    $$ b_{n+1} - b_n = \sqrt{n+1} - \sqrt{n} = \frac{1}{\sqrt{n+1} + \sqrt{n}} $$
+> 4. Tỉ số sai phân:
+>    $$ \frac{a_{n+1} - a_n}{b_{n+1} - b_n} = \frac{\frac{1}{\sqrt{n+1}}}{\frac{1}{\sqrt{n+1} + \sqrt{n}}} = \frac{\sqrt{n+1} + \sqrt{n}}{\sqrt{n+1}} = 1 + \sqrt{\frac{n}{n+1}} \to 1 + 1 = 2 $$
+> 5. Theo Stolz-Cesàro Thể 1:
+>    $$ L = \lim_{n \to \infty} \frac{a_n}{b_n} = 2 $$
+>
 ---
 
 ### Bài 7: Tiệm Cận Của $x_{n+1} = \sin(x_n)$ (Kỷ yếu 2020 GT Bảng A C1)
 **Đề bài**: Cho $x_1 \in (0, \pi/2)$ và $x_{n+1} = \sin(x_n)$. Chứng minh $\lim_{n \to \infty} \sqrt{n} x_n = \sqrt{3}$.
 
-**Phân tích & Hướng dẫn**:
-1. Dãy $(x_n)$ giảm ngặt và bị chặn dưới bởi 0, do đó $x_n \to 0$.
-2. Khai triển Taylor: $\sin x = x - \frac{x^3}{6} + O(x^5)$.
-   $$ x_{n+1} = x_n \left( 1 - \frac{x_n^2}{6} + O(x_n^4) \right) $$
-3. Lấy lũy thừa bậc $-2$:
-   $$ \frac{1}{x_{n+1}^2} = \frac{1}{x_n^2} \left( 1 - \frac{x_n^2}{6} + O(x_n^4) \right)^{-2} = \frac{1}{x_n^2} \left( 1 + \frac{x_n^2}{3} + O(x_n^4) \right) = \frac{1}{x_n^2} + \frac{1}{3} + O(x_n^2) $$
-4. Hiệu số:
-   $$ \frac{1}{x_{n+1}^2} - \frac{1}{x_n^2} = \frac{1}{3} + O(x_n^2) \to \frac{1}{3} $$
-5. Áp dụng Stolz-Cesàro với mẫu số $b_n = n$:
-   $$ \lim_{n \to \infty} \frac{1/x_n^2}{n} = \frac{1}{3} \implies \lim_{n \to \infty} n x_n^2 = 3 \implies \lim_{n \to \infty} \sqrt{n} x_n = \sqrt{3} $$
-
+> [!hint]- Hướng dẫn
+> 1. Dãy $(x_n)$ giảm ngặt và bị chặn dưới bởi 0, do đó $x_n \to 0$.
+> 2. Khai triển Taylor: $\sin x = x - \frac{x^3}{6} + O(x^5)$.
+>    $$ x_{n+1} = x_n \left( 1 - \frac{x_n^2}{6} + O(x_n^4) \right) $$
+> 3. Lấy lũy thừa bậc $-2$:
+>    $$ \frac{1}{x_{n+1}^2} = \frac{1}{x_n^2} \left( 1 - \frac{x_n^2}{6} + O(x_n^4) \right)^{-2} = \frac{1}{x_n^2} \left( 1 + \frac{x_n^2}{3} + O(x_n^4) \right) = \frac{1}{x_n^2} + \frac{1}{3} + O(x_n^2) $$
+> 4. Hiệu số:
+>    $$ \frac{1}{x_{n+1}^2} - \frac{1}{x_n^2} = \frac{1}{3} + O(x_n^2) \to \frac{1}{3} $$
+> 5. Áp dụng Stolz-Cesàro với mẫu số $b_n = n$:
+>    $$ \lim_{n \to \infty} \frac{1/x_n^2}{n} = \frac{1}{3} \implies \lim_{n \to \infty} n x_n^2 = 3 \implies \lim_{n \to \infty} \sqrt{n} x_n = \sqrt{3} $$
+>
 ---
 
 ### Bài 8: Tiêu Chuẩn Cauchy-D'Alembert Cho Căn Bậc $n$ (Tuyển tập OLP)
 **Đề bài**: Tính giới hạn:
 $$ L = \lim_{n \to \infty} \sqrt[n]{\frac{(2n)!}{(n!)^2}} $$
 
-**Phân tích & Hướng dẫn**:
-1. Đặt $u_n = \frac{(2n)!}{(n!)^2} > 0$.
-2. Lập tỉ số hai số hạng liên tiếp:
-   $$ \frac{u_{n+1}}{u_n} = \frac{(2n+2)!}{[(n+1)!]^2} \cdot \frac{(n!)^2}{(2n)!} = \frac{(2n+2)(2n+1) (2n)!}{(n+1)^2 (n!)^2} \cdot \frac{(n!)^2}{(2n)!} = \frac{(2n+2)(2n+1)}{(n+1)^2} = \frac{2(2n+1)}{n+1} $$
-3. Tính giới hạn của tỉ số:
-   $$ \lim_{n \to \infty} \frac{u_{n+1}}{u_n} = \lim_{n \to \infty} \frac{4n + 2}{n + 1} = 4 $$
-4. Theo Tiêu chuẩn Cauchy-D'Alembert:
-   $$ L = \lim_{n \to \infty} \sqrt[n]{u_n} = \lim_{n \to \infty} \frac{u_{n+1}}{u_n} = 4 $$
-
+> [!hint]- Hướng dẫn
+> 1. Đặt $u_n = \frac{(2n)!}{(n!)^2} > 0$.
+> 2. Lập tỉ số hai số hạng liên tiếp:
+>    $$ \frac{u_{n+1}}{u_n} = \frac{(2n+2)!}{[(n+1)!]^2} \cdot \frac{(n!)^2}{(2n)!} = \frac{(2n+2)(2n+1) (2n)!}{(n+1)^2 (n!)^2} \cdot \frac{(n!)^2}{(2n)!} = \frac{(2n+2)(2n+1)}{(n+1)^2} = \frac{2(2n+1)}{n+1} $$
+> 3. Tính giới hạn của tỉ số:
+>    $$ \lim_{n \to \infty} \frac{u_{n+1}}{u_n} = \lim_{n \to \infty} \frac{4n + 2}{n + 1} = 4 $$
+> 4. Theo Tiêu chuẩn Cauchy-D'Alembert:
+>    $$ L = \lim_{n \to \infty} \sqrt[n]{u_n} = \lim_{n \to \infty} \frac{u_{n+1}}{u_n} = 4 $$
+>
 ---
 
 ### Bài 9: Bậc Tiệm Cận Của $x_{n+1} = x_n - x_n^2$ (Tuyển tập OLP)
 **Đề bài**: Cho $x_1 \in (0, 1)$ và $x_{n+1} = x_n - x_n^2$ ($n \ge 1$). Chứng minh $\lim_{n \to \infty} n x_n = 1$.
 
-**Phân tích & Hướng dẫn**:
-1. Vì $x_1 \in (0, 1)$, quy nạp suy ra $0 < x_n < 1$ và $x_{n+1} - x_n = -x_n^2 < 0$. Dãy $(x_n)$ giảm ngặt về 0.
-2. Nghịch đảo hai vế:
-   $$ \frac{1}{x_{n+1}} = \frac{1}{x_n(1 - x_n)} = \frac{1}{x_n} (1 - x_n)^{-1} = \frac{1}{x_n} (1 + x_n + O(x_n^2)) = \frac{1}{x_n} + 1 + O(x_n) $$
-3. Sai phân:
-   $$ \frac{1}{x_{n+1}} - \frac{1}{x_n} = 1 + O(x_n) \to 1 \quad (n \to \infty) $$
-4. Áp dụng Stolz-Cesàro với $a_n = \frac{1}{x_n}$ và $b_n = n$:
-   $$ \lim_{n \to \infty} \frac{1/x_n}{n} = 1 \implies \lim_{n \to \infty} n x_n = 1 $$
-
+> [!hint]- Hướng dẫn
+> 1. Vì $x_1 \in (0, 1)$, quy nạp suy ra $0 < x_n < 1$ và $x_{n+1} - x_n = -x_n^2 < 0$. Dãy $(x_n)$ giảm ngặt về 0.
+> 2. Nghịch đảo hai vế:
+>    $$ \frac{1}{x_{n+1}} = \frac{1}{x_n(1 - x_n)} = \frac{1}{x_n} (1 - x_n)^{-1} = \frac{1}{x_n} (1 + x_n + O(x_n^2)) = \frac{1}{x_n} + 1 + O(x_n) $$
+> 3. Sai phân:
+>    $$ \frac{1}{x_{n+1}} - \frac{1}{x_n} = 1 + O(x_n) \to 1 \quad (n \to \infty) $$
+> 4. Áp dụng Stolz-Cesàro với $a_n = \frac{1}{x_n}$ và $b_n = n$:
+>    $$ \lim_{n \to \infty} \frac{1/x_n}{n} = 1 \implies \lim_{n \to \infty} n x_n = 1 $$
+>
 ---
 
 ### Bài 10: Tiệm Cận Bậc Hai Qua Lặp Stolz-Cesàro (Chuyên sâu)
 **Đề bài**: Cho $x_1 = 1, x_{n+1} = x_n + \frac{1}{x_n}$. Ta đã biết $x_n \sim \sqrt{2n}$. Tính giới hạn:
 $$ \lim_{n \to \infty} \frac{x_n - \sqrt{2n}}{\frac{\ln n}{\sqrt{n}}} $$
 
-**Phân tích & Hướng dẫn**:
-1. Từ Bài 5, ta đã có kết quả bậc hai:
-   $$ \lim_{n \to \infty} \frac{x_n^2 - 2n}{\ln n} = \frac{1}{2} $$
-2. Biến đổi đại số:
-   $$ x_n - \sqrt{2n} = \frac{x_n^2 - 2n}{x_n + \sqrt{2n}} $$
-3. Nhân và chia với các đại lượng thích hợp:
-   $$ \frac{x_n - \sqrt{2n}}{\frac{\ln n}{\sqrt{n}}} = \frac{x_n^2 - 2n}{\ln n} \cdot \frac{\sqrt{n}}{x_n + \sqrt{2n}} = \frac{x_n^2 - 2n}{\ln n} \cdot \frac{1}{\frac{x_n}{\sqrt{n}} + \sqrt{2}} $$
-4. Lấy giới hạn khi $n \to \infty$:
-   - $\lim_{n \to \infty} \frac{x_n^2 - 2n}{\ln n} = \frac{1}{2}$.
-   - $\lim_{n \to \infty} \frac{x_n}{\sqrt{n}} = \sqrt{2}$.
-5. Do đó:
-   $$ \lim_{n \to \infty} \frac{x_n - \sqrt{2n}}{\frac{\ln n}{\sqrt{n}}} = \frac{1}{2} \cdot \frac{1}{\sqrt{2} + \sqrt{2}} = \frac{1}{2} \cdot \frac{1}{2\sqrt{2}} = \frac{1}{4\sqrt{2}} = \frac{\sqrt{2}}{8} $$
-6. **Kết luận**: Giới hạn bằng $\frac{\sqrt{2}}{8}$. Khai triển tiệm cận hai số hạng của $x_n$ là:
-   $$ x_n = \sqrt{2n} + \frac{\sqrt{2}}{8} \frac{\ln n}{\sqrt{n}} + o\left(\frac{\ln n}{\sqrt{n}}\right) $$
-
+> [!hint]- Hướng dẫn
+> 1. Từ Bài 5, ta đã có kết quả bậc hai:
+>    $$ \lim_{n \to \infty} \frac{x_n^2 - 2n}{\ln n} = \frac{1}{2} $$
+> 2. Biến đổi đại số:
+>    $$ x_n - \sqrt{2n} = \frac{x_n^2 - 2n}{x_n + \sqrt{2n}} $$
+> 3. Nhân và chia với các đại lượng thích hợp:
+>    $$ \frac{x_n - \sqrt{2n}}{\frac{\ln n}{\sqrt{n}}} = \frac{x_n^2 - 2n}{\ln n} \cdot \frac{\sqrt{n}}{x_n + \sqrt{2n}} = \frac{x_n^2 - 2n}{\ln n} \cdot \frac{1}{\frac{x_n}{\sqrt{n}} + \sqrt{2}} $$
+> 4. Lấy giới hạn khi $n \to \infty$:
+>    - $\lim_{n \to \infty} \frac{x_n^2 - 2n}{\ln n} = \frac{1}{2}$.
+>    - $\lim_{n \to \infty} \frac{x_n}{\sqrt{n}} = \sqrt{2}$.
+> 5. Do đó:
+>    $$ \lim_{n \to \infty} \frac{x_n - \sqrt{2n}}{\frac{\ln n}{\sqrt{n}}} = \frac{1}{2} \cdot \frac{1}{\sqrt{2} + \sqrt{2}} = \frac{1}{2} \cdot \frac{1}{2\sqrt{2}} = \frac{1}{4\sqrt{2}} = \frac{\sqrt{2}}{8} $$
+> 6. **Kết luận**: Giới hạn bằng $\frac{\sqrt{2}}{8}$. Khai triển tiệm cận hai số hạng của $x_n$ là:
+>    $$ x_n = \sqrt{2n} + \frac{\sqrt{2}}{8} \frac{\ln n}{\sqrt{n}} + o\left(\frac{\ln n}{\sqrt{n}}\right) $$
+>
 ---
 
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI

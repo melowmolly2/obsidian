@@ -44,116 +44,116 @@ related:
 **Đề bài**: Tính định thức của ma trận khối cấp 4 sau:
 $$ M = \begin{pmatrix} 2 & 1 & 1 & 0 \\ 1 & 2 & 0 & 1 \\ 1 & 1 & 3 & 1 \\ 0 & 1 & 1 & 3 \end{pmatrix} $$
 
-**Phân tích & Hướng dẫn**:
-1. Phân chia ma trận thành các khối $2 \times 2$:
-   $$ A = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}, \quad B = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} = I_2, \quad C = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}, \quad D = \begin{pmatrix} 3 & 1 \\ 1 & 3 \end{pmatrix} $$
-2. Tính định thức và nghịch đảo của khối $A$:
-   $$ \det(A) = 2(2) - 1(1) = 3 \neq 0 \implies A \text{ khả nghịch} $$
-   $$ A^{-1} = \frac{1}{3} \begin{pmatrix} 2 & -1 \\ -1 & 2 \end{pmatrix} $$
-3. Tính phần bù Schur $S_A = D - C A^{-1} B$:
-   Vì $B = I_2$, ta có:
-   $$ C A^{-1} = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix} \frac{1}{3} \begin{pmatrix} 2 & -1 \\ -1 & 2 \end{pmatrix} = \frac{1}{3} \begin{pmatrix} 1 & 1 \\ -1 & 2 \end{pmatrix} $$
-   $$ S_A = D - C A^{-1} = \begin{pmatrix} 3 & 1 \\ 1 & 3 \end{pmatrix} - \begin{pmatrix} 1/3 & 1/3 \\ -1/3 & 2/3 \end{pmatrix} = \begin{pmatrix} 8/3 & 2/3 \\ 4/3 & 7/3 \end{pmatrix} $$
-4. Tính định thức của phần bù Schur:
-   $$ \det(S_A) = \left(\frac{8}{3}\right)\left(\frac{7}{3}\right) - \left(\frac{2}{3}\right)\left(\frac{4}{3}\right) = \frac{56 - 8}{9} = \frac{48}{9} = \frac{16}{3} $$
-5. Theo công thức phần bù Schur:
-   $$ \det(M) = \det(A) \det(S_A) = 3 \times \frac{16}{3} = 16 $$
+> [!hint]- Hướng dẫn
+> 1. Phân chia ma trận thành các khối $2 \times 2$:
+>    $$ A = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}, \quad B = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} = I_2, \quad C = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}, \quad D = \begin{pmatrix} 3 & 1 \\ 1 & 3 \end{pmatrix} $$
+> 2. Tính định thức và nghịch đảo của khối $A$:
+>    $$ \det(A) = 2(2) - 1(1) = 3 \neq 0 \implies A \text{ khả nghịch} $$
+>    $$ A^{-1} = \frac{1}{3} \begin{pmatrix} 2 & -1 \\ -1 & 2 \end{pmatrix} $$
+> 3. Tính phần bù Schur $S_A = D - C A^{-1} B$:
+>    Vì $B = I_2$, ta có:
+>    $$ C A^{-1} = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix} \frac{1}{3} \begin{pmatrix} 2 & -1 \\ -1 & 2 \end{pmatrix} = \frac{1}{3} \begin{pmatrix} 1 & 1 \\ -1 & 2 \end{pmatrix} $$
+>    $$ S_A = D - C A^{-1} = \begin{pmatrix} 3 & 1 \\ 1 & 3 \end{pmatrix} - \begin{pmatrix} 1/3 & 1/3 \\ -1/3 & 2/3 \end{pmatrix} = \begin{pmatrix} 8/3 & 2/3 \\ 4/3 & 7/3 \end{pmatrix} $$
+> 4. Tính định thức của phần bù Schur:
+>    $$ \det(S_A) = \left(\frac{8}{3}\right)\left(\frac{7}{3}\right) - \left(\frac{2}{3}\right)\left(\frac{4}{3}\right) = \frac{56 - 8}{9} = \frac{48}{9} = \frac{16}{3} $$
+> 5. Theo công thức phần bù Schur:
+>    $$ \det(M) = \det(A) \det(S_A) = 3 \times \frac{16}{3} = 16 $$
 
 ### Bài 2: Định lý Cauchy-Binet cho Ma trận Chữ nhật (`BaiGiang_2026-DS-38-41 (1).pdf`)
 **Đề bài**: Cho hai ma trận $A = \begin{pmatrix} 1 & 2 & 1 \\ 0 & 1 & 2 \end{pmatrix}$ và $B = \begin{pmatrix} 1 & 0 \\ 2 & 1 \\ 1 & 2 \end{pmatrix}$. Tính $\det(AB)$ bằng định lý Cauchy-Binet.
 
-**Phân tích & Hướng dẫn**:
-1. Kích thước ma trận: $A \in M_{2 \times 3}, B \in M_{3 \times 2}$. Tích $AB \in M_2$.
-   Số cột của $A$ là $n = 3$, số hàng của $A$ là $m = 2$.
-2. Các tập con 2 phần tử của $\{1, 2, 3\}$ gồm $\binom{3}{2} = 3$ tập:
-   - $S_1 = \{1, 2\}$:
-     $$ A_{\{1, 2\}} = \begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix} \implies \det(A_{\{1, 2\}}) = 1 $$
-     $$ B^{\{1, 2\}} = \begin{pmatrix} 1 & 0 \\ 2 & 1 \end{pmatrix} \implies \det(B^{\{1, 2\}}) = 1 $$
-   - $S_2 = \{1, 3\}$:
-     $$ A_{\{1, 3\}} = \begin{pmatrix} 1 & 1 \\ 0 & 2 \end{pmatrix} \implies \det(A_{\{1, 3\}}) = 2 $$
-     $$ B^{\{1, 3\}} = \begin{pmatrix} 1 & 0 \\ 1 & 2 \end{pmatrix} \implies \det(B^{\{1, 3\}}) = 2 $$
-   - $S_3 = \{2, 3\}$:
-     $$ A_{\{2, 3\}} = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix} \implies \det(A_{\{2, 3\}}) = 4 - 1 = 3 $$
-     $$ B^{\{2, 3\}} = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix} \implies \det(B^{\{2, 3\}}) = 4 - 1 = 3 $$
-3. Áp dụng định lý Cauchy-Binet:
-   $$ \det(AB) = \sum_{k=1}^3 \det(A_{S_k}) \det(B^{S_k}) = (1)(1) + (2)(2) + (3)(3) = 1 + 4 + 9 = 14 $$
-4. Kiểm tra lại bằng cách nhân trực tiếp:
-   $$ AB = \begin{pmatrix} 1 & 2 & 1 \\ 0 & 1 & 2 \end{pmatrix} \begin{pmatrix} 1 & 0 \\ 2 & 1 \\ 1 & 2 \end{pmatrix} = \begin{pmatrix} 1+4+1 & 0+2+2 \\ 0+2+2 & 0+1+4 \end{pmatrix} = \begin{pmatrix} 6 & 4 \\ 4 & 5 \end{pmatrix} $$
-   $$ \det(AB) = 6(5) - 4(4) = 30 - 16 = 14 \quad (\text{Khớp hoàn toàn!}) $$
+> [!hint]- Hướng dẫn
+> 1. Kích thước ma trận: $A \in M_{2 \times 3}, B \in M_{3 \times 2}$. Tích $AB \in M_2$.
+>    Số cột của $A$ là $n = 3$, số hàng của $A$ là $m = 2$.
+> 2. Các tập con 2 phần tử của $\{1, 2, 3\}$ gồm $\binom{3}{2} = 3$ tập:
+>    - $S_1 = \{1, 2\}$:
+>      $$ A_{\{1, 2\}} = \begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix} \implies \det(A_{\{1, 2\}}) = 1 $$
+>      $$ B^{\{1, 2\}} = \begin{pmatrix} 1 & 0 \\ 2 & 1 \end{pmatrix} \implies \det(B^{\{1, 2\}}) = 1 $$
+>    - $S_2 = \{1, 3\}$:
+>      $$ A_{\{1, 3\}} = \begin{pmatrix} 1 & 1 \\ 0 & 2 \end{pmatrix} \implies \det(A_{\{1, 3\}}) = 2 $$
+>      $$ B^{\{1, 3\}} = \begin{pmatrix} 1 & 0 \\ 1 & 2 \end{pmatrix} \implies \det(B^{\{1, 3\}}) = 2 $$
+>    - $S_3 = \{2, 3\}$:
+>      $$ A_{\{2, 3\}} = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix} \implies \det(A_{\{2, 3\}}) = 4 - 1 = 3 $$
+>      $$ B^{\{2, 3\}} = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix} \implies \det(B^{\{2, 3\}}) = 4 - 1 = 3 $$
+> 3. Áp dụng định lý Cauchy-Binet:
+>    $$ \det(AB) = \sum_{k=1}^3 \det(A_{S_k}) \det(B^{S_k}) = (1)(1) + (2)(2) + (3)(3) = 1 + 4 + 9 = 14 $$
+> 4. Kiểm tra lại bằng cách nhân trực tiếp:
+>    $$ AB = \begin{pmatrix} 1 & 2 & 1 \\ 0 & 1 & 2 \end{pmatrix} \begin{pmatrix} 1 & 0 \\ 2 & 1 \\ 1 & 2 \end{pmatrix} = \begin{pmatrix} 1+4+1 & 0+2+2 \\ 0+2+2 & 0+1+4 \end{pmatrix} = \begin{pmatrix} 6 & 4 \\ 4 & 5 \end{pmatrix} $$
+>    $$ \det(AB) = 6(5) - 4(4) = 30 - 16 = 14 \quad (\text{Khớp hoàn toàn!}) $$
 
 ### Bài 3: Bổ đề Định thức Ma trận $\det(D + uv^T)$ (Kỷ yếu 2023 ĐS Bảng A C1)
 **Đề bài**: Tính định thức của ma trận cấp $n$:
 $$ M_n = \begin{pmatrix} x + 1 & 1 & \dots & 1 \\ 1 & x + 1 & \dots & 1 \\ \vdots & \vdots & \ddots & \vdots \\ 1 & 1 & \dots & x + 1 \end{pmatrix} $$
 
-**Phân tích & Hướng dẫn**:
-1. Phân tích ma trận:
-   $$ M_n = x I_n + J_n = x I_n + u u^T $$
-   với $u = (1, 1, \dots, 1)^T \in \mathbb{R}^n$.
-2. Giả sử $x \neq 0$. Khi đó $A = x I_n$ là ma trận khả nghịch với $A^{-1} = \frac{1}{x} I_n$.
-3. Tính đại lượng vô hướng:
-   $$ u^T A^{-1} u = u^T \left(\frac{1}{x} I_n\right) u = \frac{1}{x} \|u\|^2 = \frac{n}{x} $$
-4. Áp dụng Matrix Determinant Lemma:
-   $$ \det(M_n) = \det(x I_n + u u^T) = \det(x I_n) (1 + u^T A^{-1} u) $$
-   $$ = x^n \left( 1 + \frac{n}{x} \right) = x^n \left( \frac{x + n}{x} \right) = x^{n-1} (x + n) $$
-5. Với $x = 0$, $M_n = J_n$ có hạng 1 (với $n \ge 2$), định thức bằng 0, công thức $0^{n-1}(0 + n) = 0$ vẫn đúng hoàn toàn.
-6. **Kết luận**: $\det(M_n) = x^{n-1} (x + n)$.
+> [!hint]- Hướng dẫn
+> 1. Phân tích ma trận:
+>    $$ M_n = x I_n + J_n = x I_n + u u^T $$
+>    với $u = (1, 1, \dots, 1)^T \in \mathbb{R}^n$.
+> 2. Giả sử $x \neq 0$. Khi đó $A = x I_n$ là ma trận khả nghịch với $A^{-1} = \frac{1}{x} I_n$.
+> 3. Tính đại lượng vô hướng:
+>    $$ u^T A^{-1} u = u^T \left(\frac{1}{x} I_n\right) u = \frac{1}{x} \|u\|^2 = \frac{n}{x} $$
+> 4. Áp dụng Matrix Determinant Lemma:
+>    $$ \det(M_n) = \det(x I_n + u u^T) = \det(x I_n) (1 + u^T A^{-1} u) $$
+>    $$ = x^n \left( 1 + \frac{n}{x} \right) = x^n \left( \frac{x + n}{x} \right) = x^{n-1} (x + n) $$
+> 5. Với $x = 0$, $M_n = J_n$ có hạng 1 (với $n \ge 2$), định thức bằng 0, công thức $0^{n-1}(0 + n) = 0$ vẫn đúng hoàn toàn.
+> 6. **Kết luận**: $\det(M_n) = x^{n-1} (x + n)$.
 
 ### Bài 4: Định thức Khối Giao hoán (Kỷ yếu 2022 ĐS Bảng B C1)
 **Đề bài**: Cho ma trận khối cấp $2n$: $M = \begin{pmatrix} A & B \\ C & D \end{pmatrix}$ thỏa mãn $CD = DC$ và $D$ khả nghịch. Chứng minh $\det(M) = \det(AD - BC)$.
 
-**Phân tích & Hướng dẫn**:
-1. Áp dụng công thức phần bù Schur của khối $D$ (vì $D$ khả nghịch):
-   $$ \det(M) = \det(D) \det(A - B D^{-1} C) $$
-2. Vì $CD = DC$, nhân hai vế với $D^{-1}$ ở trước và sau:
-   $$ D^{-1}(CD)D^{-1} = D^{-1}(DC)D^{-1} \iff D^{-1} C = C D^{-1} $$
-   Do đó $C$ và $D^{-1}$ cũng giao hoán với nhau!
-3. Thay vào biểu thức phần bù Schur:
-   $$ B D^{-1} C = B (D^{-1} C) = B (C D^{-1}) = B C D^{-1} $$
-4. Khi đó:
-   $$ A - B D^{-1} C = A - B C D^{-1} = (A D - B C) D^{-1} $$
-5. Lấy định thức:
-   $$ \det(A - B D^{-1} C) = \det((AD - BC) D^{-1}) = \det(AD - BC) \det(D^{-1}) = \frac{\det(AD - BC)}{\det(D)} $$
-6. Thay lại vào công thức:
-   $$ \det(M) = \det(D) \cdot \frac{\det(AD - BC)}{\det(D)} = \det(AD - BC) $$
-   Đẳng thức được chứng minh hoàn toàn.
+> [!hint]- Hướng dẫn
+> 1. Áp dụng công thức phần bù Schur của khối $D$ (vì $D$ khả nghịch):
+>    $$ \det(M) = \det(D) \det(A - B D^{-1} C) $$
+> 2. Vì $CD = DC$, nhân hai vế với $D^{-1}$ ở trước và sau:
+>    $$ D^{-1}(CD)D^{-1} = D^{-1}(DC)D^{-1} \iff D^{-1} C = C D^{-1} $$
+>    Do đó $C$ và $D^{-1}$ cũng giao hoán với nhau!
+> 3. Thay vào biểu thức phần bù Schur:
+>    $$ B D^{-1} C = B (D^{-1} C) = B (C D^{-1}) = B C D^{-1} $$
+> 4. Khi đó:
+>    $$ A - B D^{-1} C = A - B C D^{-1} = (A D - B C) D^{-1} $$
+> 5. Lấy định thức:
+>    $$ \det(A - B D^{-1} C) = \det((AD - BC) D^{-1}) = \det(AD - BC) \det(D^{-1}) = \frac{\det(AD - BC)}{\det(D)} $$
+> 6. Thay lại vào công thức:
+>    $$ \det(M) = \det(D) \cdot \frac{\det(AD - BC)}{\det(D)} = \det(AD - BC) $$
+>    Đẳng thức được chứng minh hoàn toàn.
 
 ### Bài 5: Định thức Cauchy $C_{ij} = \frac{1}{x_i + y_j}$ (Kỷ yếu 2019 ĐS Bảng A C2)
 **Đề bài**: Cho các số thực phân biệt $x_1, \dots, x_n$ và $y_1, \dots, y_n$ sao cho $x_i + y_j \neq 0$ với mọi $i, j$. Tính định thức của ma trận Cauchy $C_n = \left( \frac{1}{x_i + y_j} \right)_{1 \le i, j \le n}$.
 
-**Phân tích & Hướng dẫn**:
-1. Trừ dòng cuối cùng $H_n$ khỏi các dòng $H_i$ ($i = 1, \dots, n-1$):
-   Phần tử ở vị trí $(i, j)$ trở thành:
-   $$ \frac{1}{x_i + y_j} - \frac{1}{x_n + y_j} = \frac{x_n - x_i}{(x_i + y_j)(x_n + y_j)} $$
-2. Đặt nhân tử $(x_n - x_i)$ ra ngoài dòng $i$ (với $i = 1, \dots, n-1$):
-   $$ \det(C_n) = \left( \prod_{i=1}^{n-1} (x_n - x_i) \right) \det(C') $$
-   trong đó dòng $i$ của $C'$ có phần tử là $\frac{1}{(x_i + y_j)(x_n + y_j)}$.
-3. Đặt nhân tử $\frac{1}{x_n + y_j}$ ra ngoài mỗi cột $j$ ($j = 1, \dots, n$):
-   $$ \det(C_n) = \frac{\prod_{i=1}^{n-1} (x_n - x_i)}{\prod_{j=1}^n (x_n + y_j)} \det(C'') $$
-4. Tiếp tục trừ cột cuối khỏi các cột trước và đặt nhân tử $(y_n - y_j)$ ra ngoài.
-   Bằng quy nạp toán học theo cấp $n$, ta thu được công thức đóng:
-   $$ \det(C_n) = \frac{\prod_{1 \le i < j \le n} (x_j - x_i) (y_j - y_i)}{\prod_{i=1}^n \prod_{j=1}^n (x_i + y_j)} $$
+> [!hint]- Hướng dẫn
+> 1. Trừ dòng cuối cùng $H_n$ khỏi các dòng $H_i$ ($i = 1, \dots, n-1$):
+>    Phần tử ở vị trí $(i, j)$ trở thành:
+>    $$ \frac{1}{x_i + y_j} - \frac{1}{x_n + y_j} = \frac{x_n - x_i}{(x_i + y_j)(x_n + y_j)} $$
+> 2. Đặt nhân tử $(x_n - x_i)$ ra ngoài dòng $i$ (với $i = 1, \dots, n-1$):
+>    $$ \det(C_n) = \left( \prod_{i=1}^{n-1} (x_n - x_i) \right) \det(C') $$
+>    trong đó dòng $i$ của $C'$ có phần tử là $\frac{1}{(x_i + y_j)(x_n + y_j)}$.
+> 3. Đặt nhân tử $\frac{1}{x_n + y_j}$ ra ngoài mỗi cột $j$ ($j = 1, \dots, n$):
+>    $$ \det(C_n) = \frac{\prod_{i=1}^{n-1} (x_n - x_i)}{\prod_{j=1}^n (x_n + y_j)} \det(C'') $$
+> 4. Tiếp tục trừ cột cuối khỏi các cột trước và đặt nhân tử $(y_n - y_j)$ ra ngoài.
+>    Bằng quy nạp toán học theo cấp $n$, ta thu được công thức đóng:
+>    $$ \det(C_n) = \frac{\prod_{1 \le i < j \le n} (x_j - x_i) (y_j - y_i)}{\prod_{i=1}^n \prod_{j=1}^n (x_i + y_j)} $$
 
 ### Bài 7: Định thức Ma trận Ba đường chéo (Tuyển tập OLP)
 **Đề bài**: Tính định thức cấp $n$:
 $$ D_n = \begin{vmatrix} 5 & 2 & 0 & \dots & 0 \\ 2 & 5 & 2 & \dots & 0 \\ 0 & 2 & 5 & \dots & 0 \\ \vdots & \vdots & \ddots & \ddots & \vdots \\ 0 & 0 & \dots & 2 & 5 \end{vmatrix} $$
 
-**Phân tích & Hướng dẫn**:
-1. Khai triển Laplace theo dòng cuối cùng:
-   $$ D_n = 5 D_{n-1} - 2 \begin{vmatrix} 5 & 2 & \dots & 0 \\ \vdots & \ddots & \ddots & \vdots \\ 0 & \dots & 5 & 2 \\ 0 & \dots & 0 & 2 \end{vmatrix} = 5 D_{n-1} - 2(2 D_{n-2}) = 5 D_{n-1} - 4 D_{n-2} $$
-2. Phương trình sai phân tuyến tính thuần nhất:
-   $$ D_n - 5 D_{n-1} + 4 D_{n-2} = 0 $$
-   Phương trình đặc trưng:
-   $$ r^2 - 5r + 4 = 0 \iff (r - 1)(r - 4) = 0 \implies r_1 = 1, \quad r_2 = 4 $$
-3. Nghiệm tổng quát có dạng:
-   $$ D_n = c_1 \cdot 1^n + c_2 \cdot 4^n = c_1 + c_2 \cdot 4^n $$
-4. Xác định hằng số từ các giá trị ban đầu:
-   - $D_1 = 5$
-   - $D_2 = \begin{vmatrix} 5 & 2 \\ 2 & 5 \end{vmatrix} = 25 - 4 = 21$
-   Hệ phương trình:
-   $$ \begin{cases} c_1 + 4 c_2 = 5 \\ c_1 + 16 c_2 = 21 \end{cases} \iff \begin{cases} 12 c_2 = 16 \implies c_2 = 4/3 \\ c_1 = 5 - 4(4/3) = -1/3 \end{cases} $$
-5. Biểu thức tường minh:
-   $$ D_n = -\frac{1}{3} + \frac{4}{3} \cdot 4^n = \frac{4^{n+1} - 1}{3} $$
-
+> [!hint]- Hướng dẫn
+> 1. Khai triển Laplace theo dòng cuối cùng:
+>    $$ D_n = 5 D_{n-1} - 2 \begin{vmatrix} 5 & 2 & \dots & 0 \\ \vdots & \ddots & \ddots & \vdots \\ 0 & \dots & 5 & 2 \\ 0 & \dots & 0 & 2 \end{vmatrix} = 5 D_{n-1} - 2(2 D_{n-2}) = 5 D_{n-1} - 4 D_{n-2} $$
+> 2. Phương trình sai phân tuyến tính thuần nhất:
+>    $$ D_n - 5 D_{n-1} + 4 D_{n-2} = 0 $$
+>    Phương trình đặc trưng:
+>    $$ r^2 - 5r + 4 = 0 \iff (r - 1)(r - 4) = 0 \implies r_1 = 1, \quad r_2 = 4 $$
+> 3. Nghiệm tổng quát có dạng:
+>    $$ D_n = c_1 \cdot 1^n + c_2 \cdot 4^n = c_1 + c_2 \cdot 4^n $$
+> 4. Xác định hằng số từ các giá trị ban đầu:
+>    - $D_1 = 5$
+>    - $D_2 = \begin{vmatrix} 5 & 2 \\ 2 & 5 \end{vmatrix} = 25 - 4 = 21$
+>    Hệ phương trình:
+>    $$ \begin{cases} c_1 + 4 c_2 = 5 \\ c_1 + 16 c_2 = 21 \end{cases} \iff \begin{cases} 12 c_2 = 16 \implies c_2 = 4/3 \\ c_1 = 5 - 4(4/3) = -1/3 \end{cases} $$
+> 5. Biểu thức tường minh:
+>    $$ D_n = -\frac{1}{3} + \frac{4}{3} \cdot 4^n = \frac{4^{n+1} - 1}{3} $$
+>
 ---
 
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI

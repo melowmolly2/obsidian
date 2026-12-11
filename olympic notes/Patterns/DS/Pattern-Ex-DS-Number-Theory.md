@@ -45,160 +45,160 @@ related:
 **Đề bài**: Tìm số nguyên dương $x$ nhỏ nhất thỏa mãn:
 $$ \begin{cases} x \equiv 1 \pmod 5 \\ x \equiv 2 \pmod 7 \\ x \equiv 3 \pmod{11} \end{cases} $$
 
-**Phân tích & Hướng dẫn**:
-1. Các modulo là $m_1 = 5, m_2 = 7, m_3 = 11$ đôi một nguyên tố cùng nhau.
-2. Môđun tích: $M = 5 \times 7 \times 11 = 385$.
-3. Các môđun thành phần:
-   - $M_1 = \frac{385}{5} = 77$. Tìm nghịch đảo: $77 y_1 \equiv 1 \pmod 5 \iff 2 y_1 \equiv 1 \pmod 5 \implies y_1 = 3$.
-   - $M_2 = \frac{385}{7} = 55$. Tìm nghịch đảo: $55 y_2 \equiv 1 \pmod 7 \iff 6 y_2 \equiv 1 \pmod 7 \implies y_2 = 6$.
-   - $M_3 = \frac{385}{11} = 35$. Tìm nghịch đảo: $35 y_3 \equiv 1 \pmod{11} \iff 2 y_3 \equiv 1 \pmod{11} \implies y_3 = 6$.
-4. Lắp ráp công thức nghiệm CRT:
-   $$ x \equiv a_1 M_1 y_1 + a_2 M_2 y_2 + a_3 M_3 y_3 \pmod M $$
-   $$ x \equiv 1(77)(3) + 2(55)(6) + 3(35)(6) = 231 + 660 + 630 = 1521 \pmod{385} $$
-5. Lấy dư modulo 385:
-   $$ 1521 = 3 \times 385 + 366 \implies x \equiv 366 \pmod{385} $$
-   Số nguyên dương nhỏ nhất là $x = 366$.
-6. Thử lại:
-   - $366 = 73 \times 5 + 1 \equiv 1 \pmod 5$.
-   - $366 = 52 \times 7 + 2 \equiv 2 \pmod 7$.
-   - $366 = 33 \times 11 + 3 \equiv 3 \pmod{11}$. (Chính xác hoàn toàn).
-
+> [!hint]- Hướng dẫn
+> 1. Các modulo là $m_1 = 5, m_2 = 7, m_3 = 11$ đôi một nguyên tố cùng nhau.
+> 2. Môđun tích: $M = 5 \times 7 \times 11 = 385$.
+> 3. Các môđun thành phần:
+>    - $M_1 = \frac{385}{5} = 77$. Tìm nghịch đảo: $77 y_1 \equiv 1 \pmod 5 \iff 2 y_1 \equiv 1 \pmod 5 \implies y_1 = 3$.
+>    - $M_2 = \frac{385}{7} = 55$. Tìm nghịch đảo: $55 y_2 \equiv 1 \pmod 7 \iff 6 y_2 \equiv 1 \pmod 7 \implies y_2 = 6$.
+>    - $M_3 = \frac{385}{11} = 35$. Tìm nghịch đảo: $35 y_3 \equiv 1 \pmod{11} \iff 2 y_3 \equiv 1 \pmod{11} \implies y_3 = 6$.
+> 4. Lắp ráp công thức nghiệm CRT:
+>    $$ x \equiv a_1 M_1 y_1 + a_2 M_2 y_2 + a_3 M_3 y_3 \pmod M $$
+>    $$ x \equiv 1(77)(3) + 2(55)(6) + 3(35)(6) = 231 + 660 + 630 = 1521 \pmod{385} $$
+> 5. Lấy dư modulo 385:
+>    $$ 1521 = 3 \times 385 + 366 \implies x \equiv 366 \pmod{385} $$
+>    Số nguyên dương nhỏ nhất là $x = 366$.
+> 6. Thử lại:
+>    - $366 = 73 \times 5 + 1 \equiv 1 \pmod 5$.
+>    - $366 = 52 \times 7 + 2 \equiv 2 \pmod 7$.
+>    - $366 = 33 \times 11 + 3 \equiv 3 \pmod{11}$. (Chính xác hoàn toàn).
+>
 ---
 
 ### Bài 2: Tính Ký hiệu Legendre và Luật Tương hỗ (DS 2026 Tuần 1)
 **Đề bài**: Cho $p = 73$ và $q = 89$ là hai số nguyên tố. Tính ký hiệu Legendre $\left(\frac{73}{89}\right)$.
 
-**Phân tích & Hướng dẫn**:
-1. Xét tính chẵn lẻ modulo 4:
-   $73 = 18 \times 4 + 1 \equiv 1 \pmod 4$ và $89 = 22 \times 4 + 1 \equiv 1 \pmod 4$.
-2. Áp dụng Luật Tương hỗ Bậc hai của Gauss:
-   Vì $73 \equiv 1 \pmod 4$, ta có:
-   $$ \left(\frac{73}{89}\right) = \left(\frac{89}{73}\right) $$
-3. Giảm trừ modulo 73: $89 = 73 + 16 \equiv 16 \pmod{73}$:
-   $$ \left(\frac{89}{73}\right) = \left(\frac{16}{73}\right) = \left(\frac{4^2}{73}\right) = 1 $$
-4. **Kết luận**: $\left(\frac{73}{89}\right) = 1$. Phương trình $x^2 \equiv 73 \pmod{89}$ có đúng 2 nghiệm phân biệt!
-
+> [!hint]- Hướng dẫn
+> 1. Xét tính chẵn lẻ modulo 4:
+>    $73 = 18 \times 4 + 1 \equiv 1 \pmod 4$ và $89 = 22 \times 4 + 1 \equiv 1 \pmod 4$.
+> 2. Áp dụng Luật Tương hỗ Bậc hai của Gauss:
+>    Vì $73 \equiv 1 \pmod 4$, ta có:
+>    $$ \left(\frac{73}{89}\right) = \left(\frac{89}{73}\right) $$
+> 3. Giảm trừ modulo 73: $89 = 73 + 16 \equiv 16 \pmod{73}$:
+>    $$ \left(\frac{89}{73}\right) = \left(\frac{16}{73}\right) = \left(\frac{4^2}{73}\right) = 1 $$
+> 4. **Kết luận**: $\left(\frac{73}{89}\right) = 1$. Phương trình $x^2 \equiv 73 \pmod{89}$ có đúng 2 nghiệm phân biệt!
+>
 ---
 
 ### Bài 3: Kiểm tra Căn Nguyên thủy (Kỷ yếu 2023 ĐS Bảng A C1)
 **Đề bài**: Chứng minh rằng $g = 2$ là một căn nguyên thủy modulo $p = 19$. Tìm tất cả các căn nguyên thủy modulo 19.
 
-**Phân tích & Hướng dẫn**:
-1. Với $p = 19$, ta có $\phi(19) = 18$.
-2. Phân tích nguyên tố: $18 = 2 \times 3^2$. Các ước nguyên tố của 18 là $q_1 = 2$ và $q_2 = 3$.
-3. Các lũy thừa cần kiểm tra:
-   - $\frac{18}{2} = 9$: Tính $2^9 \pmod{19}$:
-     $2^4 = 16 \equiv -3 \implies 2^8 \equiv (-3)^2 = 9 \implies 2^9 = 9 \times 2 = 18 \equiv -1 \not\equiv 1 \pmod{19}$.
-   - $\frac{18}{3} = 6$: Tính $2^6 \pmod{19}$:
-     $2^6 = 64 = 3 \times 19 + 7 \equiv 7 \not\equiv 1 \pmod{19}$.
-4. Vì $2^9 \not\equiv 1$ và $2^6 \not\equiv 1 \pmod{19}$, ta kết luận $g = 2$ có cấp đúng bằng 18, do đó **$g = 2$ là một căn nguyên thủy modulo 19**.
-5. Số lượng căn nguyên thủy modulo 19 là:
-   $$ \phi(\phi(19)) = \phi(18) = 18 \left(1 - \frac{1}{2}\right)\left(1 - \frac{1}{3}\right) = 18 \times \frac{1}{2} \times \frac{2}{3} = 6 $$
-6. Các căn nguyên thủy khác có dạng $2^k \pmod{19}$ với $\gcd(k, 18) = 1$, tức $k \in \{1, 5, 7, 11, 13, 17\}$:
-   - $2^1 \equiv 2$
-   - $2^5 = 32 \equiv 13$
-   - $2^7 = 13 \times 4 = 52 \equiv 14$
-   - $2^{11} \equiv 14 \times 16 \equiv 14 \times (-3) = -42 \equiv 15$
-   - $2^{13} = 15 \times 4 = 60 \equiv 3$
-   - $2^{17} = 2^{-1} \equiv 10$
-   Tập hợp 6 căn nguyên thủy là $\{2, 3, 10, 13, 14, 15\}$.
-
+> [!hint]- Hướng dẫn
+> 1. Với $p = 19$, ta có $\phi(19) = 18$.
+> 2. Phân tích nguyên tố: $18 = 2 \times 3^2$. Các ước nguyên tố của 18 là $q_1 = 2$ và $q_2 = 3$.
+> 3. Các lũy thừa cần kiểm tra:
+>    - $\frac{18}{2} = 9$: Tính $2^9 \pmod{19}$:
+>      $2^4 = 16 \equiv -3 \implies 2^8 \equiv (-3)^2 = 9 \implies 2^9 = 9 \times 2 = 18 \equiv -1 \not\equiv 1 \pmod{19}$.
+>    - $\frac{18}{3} = 6$: Tính $2^6 \pmod{19}$:
+>      $2^6 = 64 = 3 \times 19 + 7 \equiv 7 \not\equiv 1 \pmod{19}$.
+> 4. Vì $2^9 \not\equiv 1$ và $2^6 \not\equiv 1 \pmod{19}$, ta kết luận $g = 2$ có cấp đúng bằng 18, do đó **$g = 2$ là một căn nguyên thủy modulo 19**.
+> 5. Số lượng căn nguyên thủy modulo 19 là:
+>    $$ \phi(\phi(19)) = \phi(18) = 18 \left(1 - \frac{1}{2}\right)\left(1 - \frac{1}{3}\right) = 18 \times \frac{1}{2} \times \frac{2}{3} = 6 $$
+> 6. Các căn nguyên thủy khác có dạng $2^k \pmod{19}$ với $\gcd(k, 18) = 1$, tức $k \in \{1, 5, 7, 11, 13, 17\}$:
+>    - $2^1 \equiv 2$
+>    - $2^5 = 32 \equiv 13$
+>    - $2^7 = 13 \times 4 = 52 \equiv 14$
+>    - $2^{11} \equiv 14 \times 16 \equiv 14 \times (-3) = -42 \equiv 15$
+>    - $2^{13} = 15 \times 4 = 60 \equiv 3$
+>    - $2^{17} = 2^{-1} \equiv 10$
+>    Tập hợp 6 căn nguyên thủy là $\{2, 3, 10, 13, 14, 15\}$.
+>
 ---
 
 ### Bài 4: Giải Phương trình Pell $x^2 - 2y^2 = 1$ (Kỷ yếu 2022 ĐS Bảng B C1)
 **Đề bài**: Tìm công thức tổng quát của tất cả các nghiệm nguyên dương của phương trình Pell:
 $$ x^2 - 2y^2 = 1 $$
 
-**Phân tích & Hướng dẫn**:
-1. Khai triển liên phân số của $\sqrt{2}$:
-   $$ \sqrt{2} = [1; \overline{2}] $$
-   Độ dài chu kỳ $k = 1$ (lẻ). Giản phân thứ nhất là $\frac{p_0}{q_0} = 1 = \frac{1}{1}$ cho nghiệm của $x^2 - 2y^2 = -1$.
-   Giản phân thứ hai: $\frac{p_1}{q_1} = 1 + \frac{1}{2} = \frac{3}{2}$.
-   Kiểm tra: $3^2 - 2(2^2) = 9 - 8 = 1$.
-   Vậy nghiệm cơ bản nhỏ nhất là $(x_1, y_1) = (3, 2)$.
-2. Công thức lũy thừa sinh nghiệm:
-   Mọi nghiệm nguyên dương $(x_n, y_n)$ được cho bởi:
-   $$ x_n + y_n\sqrt{2} = (3 + 2\sqrt{2})^n \quad (n \ge 1) $$
-3. Hệ thức truy hồi tuyến tính:
-   $$ \begin{cases} x_{n+1} = 3x_n + 4y_n \\ y_{n+1} = 2x_n + 3y_n \end{cases} $$
-   với điều kiện ban đầu $(x_1, y_1) = (3, 2)$.
-
+> [!hint]- Hướng dẫn
+> 1. Khai triển liên phân số của $\sqrt{2}$:
+>    $$ \sqrt{2} = [1; \overline{2}] $$
+>    Độ dài chu kỳ $k = 1$ (lẻ). Giản phân thứ nhất là $\frac{p_0}{q_0} = 1 = \frac{1}{1}$ cho nghiệm của $x^2 - 2y^2 = -1$.
+>    Giản phân thứ hai: $\frac{p_1}{q_1} = 1 + \frac{1}{2} = \frac{3}{2}$.
+>    Kiểm tra: $3^2 - 2(2^2) = 9 - 8 = 1$.
+>    Vậy nghiệm cơ bản nhỏ nhất là $(x_1, y_1) = (3, 2)$.
+> 2. Công thức lũy thừa sinh nghiệm:
+>    Mọi nghiệm nguyên dương $(x_n, y_n)$ được cho bởi:
+>    $$ x_n + y_n\sqrt{2} = (3 + 2\sqrt{2})^n \quad (n \ge 1) $$
+> 3. Hệ thức truy hồi tuyến tính:
+>    $$ \begin{cases} x_{n+1} = 3x_n + 4y_n \\ y_{n+1} = 2x_n + 3y_n \end{cases} $$
+>    với điều kiện ban đầu $(x_1, y_1) = (3, 2)$.
+>
 ---
 
 ### Bài 6: Điều kiện Nghiệm của $x^2 \equiv -3 \pmod p$ (Kỷ yếu 2018 ĐS Bảng A C1)
 **Đề bài**: Cho $p$ là số nguyên tố lẻ khác 3. Chứng minh rằng phương trình $x^2 \equiv -3 \pmod p$ có nghiệm khi và chỉ khi $p \equiv 1 \pmod 3$.
 
-**Phân tích & Hướng dẫn**:
-1. Phương trình có nghiệm $\iff \left(\frac{-3}{p}\right) = 1$.
-2. Tách theo tính nhân tính:
-   $$ \left(\frac{-3}{p}\right) = \left(\frac{-1}{p}\right) \left(\frac{3}{p}\right) $$
-3. Áp dụng Luật Tương hỗ Gauss cho $\left(\frac{3}{p}\right)$:
-   $$ \left(\frac{3}{p}\right) = (-1)^{\frac{3-1}{2}\frac{p-1}{2}} \left(\frac{p}{3}\right) = (-1)^{\frac{p-1}{2}} \left(\frac{p}{3}\right) $$
-4. Thay vào biểu thức ban đầu và chú ý $\left(\frac{-1}{p}\right) = (-1)^{\frac{p-1}{2}}$:
-   $$ \left(\frac{-3}{p}\right) = (-1)^{\frac{p-1}{2}} \cdot (-1)^{\frac{p-1}{2}} \left(\frac{p}{3}\right) = (-1)^{p-1} \left(\frac{p}{3}\right) = \left(\frac{p}{3}\right) $$
-   (vì $p - 1$ luôn là số chẵn).
-5. Tính $\left(\frac{p}{3}\right)$:
-   - Nếu $p \equiv 1 \pmod 3$: $\left(\frac{p}{3}\right) = \left(\frac{1}{3}\right) = 1$.
-   - Nếu $p \equiv 2 \pmod 3$: $\left(\frac{p}{3}\right) = \left(\frac{2}{3}\right) = -1$.
-6. **Kết luận**: $\left(\frac{-3}{p}\right) = 1 \iff p \equiv 1 \pmod 3$.
-
+> [!hint]- Hướng dẫn
+> 1. Phương trình có nghiệm $\iff \left(\frac{-3}{p}\right) = 1$.
+> 2. Tách theo tính nhân tính:
+>    $$ \left(\frac{-3}{p}\right) = \left(\frac{-1}{p}\right) \left(\frac{3}{p}\right) $$
+> 3. Áp dụng Luật Tương hỗ Gauss cho $\left(\frac{3}{p}\right)$:
+>    $$ \left(\frac{3}{p}\right) = (-1)^{\frac{3-1}{2}\frac{p-1}{2}} \left(\frac{p}{3}\right) = (-1)^{\frac{p-1}{2}} \left(\frac{p}{3}\right) $$
+> 4. Thay vào biểu thức ban đầu và chú ý $\left(\frac{-1}{p}\right) = (-1)^{\frac{p-1}{2}}$:
+>    $$ \left(\frac{-3}{p}\right) = (-1)^{\frac{p-1}{2}} \cdot (-1)^{\frac{p-1}{2}} \left(\frac{p}{3}\right) = (-1)^{p-1} \left(\frac{p}{3}\right) = \left(\frac{p}{3}\right) $$
+>    (vì $p - 1$ luôn là số chẵn).
+> 5. Tính $\left(\frac{p}{3}\right)$:
+>    - Nếu $p \equiv 1 \pmod 3$: $\left(\frac{p}{3}\right) = \left(\frac{1}{3}\right) = 1$.
+>    - Nếu $p \equiv 2 \pmod 3$: $\left(\frac{p}{3}\right) = \left(\frac{2}{3}\right) = -1$.
+> 6. **Kết luận**: $\left(\frac{-3}{p}\right) = 1 \iff p \equiv 1 \pmod 3$.
+>
 ---
 
 ### Bài 8: Khảo sát $(\frac{3}{p})$ theo Modulo 12 (Tuyển tập OLP)
 **Đề bài**: Cho $p > 3$ là số nguyên tố. Chứng minh rằng:
 $$ \left(\frac{3}{p}\right) = \begin{cases} 1 & \text{nếu } p \equiv \pm 1 \pmod{12} \\ -1 & \text{nếu } p \equiv \pm 5 \pmod{12} \end{cases} $$
 
-**Phân tích & Hướng dẫn**:
-1. Theo Luật Tương hỗ Gauss:
-   $$ \left(\frac{3}{p}\right) = (-1)^{\frac{p-1}{2}} \left(\frac{p}{3}\right) $$
-2. Vì $\gcd(p, 12) = 1$, số nguyên tố $p$ chỉ có thể thuộc 4 lớp thặng dư modulo 12: $1, 5, 7, 11$:
-   - Trường hợp $p \equiv 1 \pmod{12}$: $p \equiv 1 \pmod 4 \implies (-1)^{\frac{p-1}{2}} = 1$; và $p \equiv 1 \pmod 3 \implies \left(\frac{p}{3}\right) = 1$.
-     Do đó $\left(\frac{3}{p}\right) = 1 \times 1 = 1$.
-   - Trường hợp $p \equiv 11 \equiv -1 \pmod{12}$: $p \equiv 3 \pmod 4 \implies (-1)^{\frac{p-1}{2}} = -1$; và $p \equiv 2 \pmod 3 \implies \left(\frac{p}{3}\right) = -1$.
-     Do đó $\left(\frac{3}{p}\right) = (-1) \times (-1) = 1$.
-   - Trường hợp $p \equiv 5 \pmod{12}$: $p \equiv 1 \pmod 4 \implies 1$; và $p \equiv 2 \pmod 3 \implies -1$.
-     Do đó $\left(\frac{3}{p}\right) = 1 \times (-1) = -1$.
-   - Trường hợp $p \equiv 7 \equiv -5 \pmod{12}$: $p \equiv 3 \pmod 4 \implies -1$; và $p \equiv 1 \pmod 3 \implies 1$.
-     Do đó $\left(\frac{3}{p}\right) = (-1) \times 1 = -1$.
-3. Tổng hợp lại: $\left(\frac{3}{p}\right) = 1 \iff p \equiv \pm 1 \pmod{12}$.
-
+> [!hint]- Hướng dẫn
+> 1. Theo Luật Tương hỗ Gauss:
+>    $$ \left(\frac{3}{p}\right) = (-1)^{\frac{p-1}{2}} \left(\frac{p}{3}\right) $$
+> 2. Vì $\gcd(p, 12) = 1$, số nguyên tố $p$ chỉ có thể thuộc 4 lớp thặng dư modulo 12: $1, 5, 7, 11$:
+>    - Trường hợp $p \equiv 1 \pmod{12}$: $p \equiv 1 \pmod 4 \implies (-1)^{\frac{p-1}{2}} = 1$; và $p \equiv 1 \pmod 3 \implies \left(\frac{p}{3}\right) = 1$.
+>      Do đó $\left(\frac{3}{p}\right) = 1 \times 1 = 1$.
+>    - Trường hợp $p \equiv 11 \equiv -1 \pmod{12}$: $p \equiv 3 \pmod 4 \implies (-1)^{\frac{p-1}{2}} = -1$; và $p \equiv 2 \pmod 3 \implies \left(\frac{p}{3}\right) = -1$.
+>      Do đó $\left(\frac{3}{p}\right) = (-1) \times (-1) = 1$.
+>    - Trường hợp $p \equiv 5 \pmod{12}$: $p \equiv 1 \pmod 4 \implies 1$; và $p \equiv 2 \pmod 3 \implies -1$.
+>      Do đó $\left(\frac{3}{p}\right) = 1 \times (-1) = -1$.
+>    - Trường hợp $p \equiv 7 \equiv -5 \pmod{12}$: $p \equiv 3 \pmod 4 \implies -1$; và $p \equiv 1 \pmod 3 \implies 1$.
+>      Do đó $\left(\frac{3}{p}\right) = (-1) \times 1 = -1$.
+> 3. Tổng hợp lại: $\left(\frac{3}{p}\right) = 1 \iff p \equiv \pm 1 \pmod{12}$.
+>
 ---
 
 ### Bài 9: Tìm Căn Bậc Hai Modulo $p \equiv 3 \pmod 4$ (Tuyển tập OLP)
 **Đề bài**: Tìm tất cả các nghiệm của phương trình đồng dư $x^2 \equiv 5 \pmod{11}$.
 
-**Phân tích & Hướng dẫn**:
-1. Kiểm tra điều kiện có nghiệm qua ký hiệu Legendre:
-   $$ \left(\frac{5}{11}\right) = \left(\frac{11}{5}\right) = \left(\frac{1}{5}\right) = 1 $$
-   Phương trình có nghiệm.
-2. Vì $p = 11 \equiv 3 \pmod 4$, số mũ $\frac{p+1}{4} = \frac{11+1}{4} = 3$.
-3. Công thức nghiệm trực tiếp:
-   $$ x \equiv \pm 5^{\frac{11+1}{4}} = \pm 5^3 \pmod{11} $$
-4. Tính lũy thừa:
-   $$ 5^2 = 25 \equiv 3 \pmod{11} \implies 5^3 = 5 \times 3 = 15 \equiv 4 \pmod{11} $$
-5. Hai nghiệm của phương trình là:
-   $$ x \equiv 4 \pmod{11} \quad \text{và} \quad x \equiv -4 \equiv 7 \pmod{11} $$
-6. Thử lại: $4^2 = 16 \equiv 5 \pmod{11}$ và $7^2 = 49 = 4 \times 11 + 5 \equiv 5 \pmod{11}$ (chính xác).
-
+> [!hint]- Hướng dẫn
+> 1. Kiểm tra điều kiện có nghiệm qua ký hiệu Legendre:
+>    $$ \left(\frac{5}{11}\right) = \left(\frac{11}{5}\right) = \left(\frac{1}{5}\right) = 1 $$
+>    Phương trình có nghiệm.
+> 2. Vì $p = 11 \equiv 3 \pmod 4$, số mũ $\frac{p+1}{4} = \frac{11+1}{4} = 3$.
+> 3. Công thức nghiệm trực tiếp:
+>    $$ x \equiv \pm 5^{\frac{11+1}{4}} = \pm 5^3 \pmod{11} $$
+> 4. Tính lũy thừa:
+>    $$ 5^2 = 25 \equiv 3 \pmod{11} \implies 5^3 = 5 \times 3 = 15 \equiv 4 \pmod{11} $$
+> 5. Hai nghiệm của phương trình là:
+>    $$ x \equiv 4 \pmod{11} \quad \text{và} \quad x \equiv -4 \equiv 7 \pmod{11} $$
+> 6. Thử lại: $4^2 = 16 \equiv 5 \pmod{11}$ và $7^2 = 49 = 4 \times 11 + 5 \equiv 5 \pmod{11}$ (chính xác).
+>
 ---
 
 ### Bài 10: Đồng nhất thức Euler $\sum_{d \mid n} \phi(d) = n$ (Tuyển tập OLP)
 **Đề bài**: Chứng minh đồng nhất thức số học $\sum_{d \mid n} \phi(d) = n$ với mọi số nguyên dương $n$.
 
-**Phân tích & Hướng dẫn**:
-1. Xét tập hợp $n$ phân số:
-   $$ S = \left\{ \frac{1}{n}, \frac{2}{n}, \frac{3}{n}, \dots, \frac{n}{n} \right\} $$
-   Tập $S$ có đúng $n$ phần tử.
-2. Rút gọn mỗi phân số $\frac{k}{n}$ về dạng tối giản $\frac{a}{d}$ với $\gcd(a, d) = 1$:
-   $$ d = \frac{n}{\gcd(k, n)}, \qquad a = \frac{k}{\gcd(k, n)} $$
-   Rõ ràng $d$ là một ước dương của $n$ ($d \mid n$) và $1 \le a \le d$ với $\gcd(a, d) = 1$.
-3. Phân hoạch tập $S$ thành các lớp rời nhau theo mẫu số tối giản $d$:
-   $$ S = \bigcup_{d \mid n} S_d, \qquad \text{với } S_d = \left\{ \frac{a}{d} \;\middle|\; 1 \le a \le d, \ \gcd(a, d) = 1 \right\} $$
-4. Số phần tử của mỗi tập $S_d$ theo định nghĩa phi hàm Euler chính là $|S_d| = \phi(d)$.
-5. Vì các tập $S_d$ đôi một rời nhau và hợp thành toàn bộ $S$, ta có:
-   $$ |S| = \sum_{d \mid n} |S_d| \iff n = \sum_{d \mid n} \phi(d) $$
-   Đồng nhất thức được chứng minh hoàn toàn và tuyệt đẹp!
-
+> [!hint]- Hướng dẫn
+> 1. Xét tập hợp $n$ phân số:
+>    $$ S = \left\{ \frac{1}{n}, \frac{2}{n}, \frac{3}{n}, \dots, \frac{n}{n} \right\} $$
+>    Tập $S$ có đúng $n$ phần tử.
+> 2. Rút gọn mỗi phân số $\frac{k}{n}$ về dạng tối giản $\frac{a}{d}$ với $\gcd(a, d) = 1$:
+>    $$ d = \frac{n}{\gcd(k, n)}, \qquad a = \frac{k}{\gcd(k, n)} $$
+>    Rõ ràng $d$ là một ước dương của $n$ ($d \mid n$) và $1 \le a \le d$ với $\gcd(a, d) = 1$.
+> 3. Phân hoạch tập $S$ thành các lớp rời nhau theo mẫu số tối giản $d$:
+>    $$ S = \bigcup_{d \mid n} S_d, \qquad \text{với } S_d = \left\{ \frac{a}{d} \;\middle|\; 1 \le a \le d, \ \gcd(a, d) = 1 \right\} $$
+> 4. Số phần tử của mỗi tập $S_d$ theo định nghĩa phi hàm Euler chính là $|S_d| = \phi(d)$.
+> 5. Vì các tập $S_d$ đôi một rời nhau và hợp thành toàn bộ $S$, ta có:
+>    $$ |S| = \sum_{d \mid n} |S_d| \iff n = \sum_{d \mid n} \phi(d) $$
+>    Đồng nhất thức được chứng minh hoàn toàn và tuyệt đẹp!
+>
 ---
 
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI

@@ -40,66 +40,66 @@ related:
 ### Bài 1: Biến đổi Fourier của hàm Poisson (GT 2026 Tuần 5)
 **Đề bài**: Cho $a > 0$, tính biến đổi Fourier của hàm $f(x) = \frac{1}{x^2 + a^2}$.
 
-**Phân tích & Hướng dẫn**:
-1. Theo định nghĩa:
-   $$ \hat{f}(\xi) = \int_{-\infty}^\infty \frac{e^{-2\pi i x \xi}}{x^2 + a^2} dx $$
-2. Vì $f(x)$ là hàm thực và chẵn, $\hat{f}(\xi)$ cũng là hàm thực và chẵn. Ta chỉ cần xét trường hợp $\xi > 0$.
-3. Với $\xi > 0$, hàm số mũ $e^{-2\pi i z \xi} = e^{-2\pi i (x+iy)\xi} = e^{-2\pi i x \xi} e^{2\pi y \xi}$.
-   Để số mũ triệt tiêu khi $|z| \to \infty$, ta cần $y = \text{Im}(z) < 0$. Do đó, chọn contour nửa đường tròn ở nửa mặt phẳng **dưới** $\Gamma_R = [-R, R] \cup C_R^-$.
-   - Chiều đi của contour là cùng chiều kim đồng hồ, nên định lý thặng dư mang dấu âm:
-     $$ \oint_{\Gamma_R} \frac{e^{-2\pi i z \xi}}{z^2 + a^2} dz = -2\pi i \sum_{\text{Im}(z_k) < 0} \text{Res} $$
-   - Cực điểm duy nhất ở nửa mặt phẳng dưới là $z = -ia$.
-   - Thặng dư tại $z = -ia$:
-     $$ \text{Res}\left( \frac{e^{-2\pi i z \xi}}{(z-ia)(z+ia)}, -ia \right) = \left. \frac{e^{-2\pi i z \xi}}{2z} \right|_{z=-ia} = \frac{e^{-2\pi i (-ia)\xi}}{-2ia} = \frac{e^{-2\pi a \xi}}{-2ia} $$
-   - Theo định lý thặng dư:
-     $$ \hat{f}(\xi) = -2\pi i \left( \frac{e^{-2\pi a \xi}}{-2ia} \right) = \frac{\pi}{a} e^{-2\pi a \xi} $$
-4. Tổng quát cho mọi $\xi \in \mathbb{R}$:
-   $$ \hat{f}(\xi) = \frac{\pi}{a} e^{-2\pi a |\xi|} $$
+> [!hint]- Hướng dẫn
+> 1. Theo định nghĩa:
+>    $$ \hat{f}(\xi) = \int_{-\infty}^\infty \frac{e^{-2\pi i x \xi}}{x^2 + a^2} dx $$
+> 2. Vì $f(x)$ là hàm thực và chẵn, $\hat{f}(\xi)$ cũng là hàm thực và chẵn. Ta chỉ cần xét trường hợp $\xi > 0$.
+> 3. Với $\xi > 0$, hàm số mũ $e^{-2\pi i z \xi} = e^{-2\pi i (x+iy)\xi} = e^{-2\pi i x \xi} e^{2\pi y \xi}$.
+>    Để số mũ triệt tiêu khi $|z| \to \infty$, ta cần $y = \text{Im}(z) < 0$. Do đó, chọn contour nửa đường tròn ở nửa mặt phẳng **dưới** $\Gamma_R = [-R, R] \cup C_R^-$.
+>    - Chiều đi của contour là cùng chiều kim đồng hồ, nên định lý thặng dư mang dấu âm:
+>      $$ \oint_{\Gamma_R} \frac{e^{-2\pi i z \xi}}{z^2 + a^2} dz = -2\pi i \sum_{\text{Im}(z_k) < 0} \text{Res} $$
+>    - Cực điểm duy nhất ở nửa mặt phẳng dưới là $z = -ia$.
+>    - Thặng dư tại $z = -ia$:
+>      $$ \text{Res}\left( \frac{e^{-2\pi i z \xi}}{(z-ia)(z+ia)}, -ia \right) = \left. \frac{e^{-2\pi i z \xi}}{2z} \right|_{z=-ia} = \frac{e^{-2\pi i (-ia)\xi}}{-2ia} = \frac{e^{-2\pi a \xi}}{-2ia} $$
+>    - Theo định lý thặng dư:
+>      $$ \hat{f}(\xi) = -2\pi i \left( \frac{e^{-2\pi a \xi}}{-2ia} \right) = \frac{\pi}{a} e^{-2\pi a \xi} $$
+> 4. Tổng quát cho mọi $\xi \in \mathbb{R}$:
+>    $$ \hat{f}(\xi) = \frac{\pi}{a} e^{-2\pi a |\xi|} $$
 
 ### Bài 2: Tích chập hai hàm mũ suy giảm (Kỷ yếu 2023)
 **Đề bài**: Cho $f(x) = e^{-x} \mathbf{1}_{[0, \infty)}(x)$ và $g(x) = e^{-2x} \mathbf{1}_{[0, \infty)}(x)$. Tính $(f * g)(x)$.
 
-**Phân tích & Hướng dẫn**:
-1. Theo định nghĩa tích chập:
-   $$ (f * g)(x) = \int_{-\infty}^\infty f(y) g(x - y) dy = \int_{-\infty}^\infty e^{-y} \mathbf{1}_{[0, \infty)}(y) e^{-2(x-y)} \mathbf{1}_{[0, \infty)}(x - y) dy $$
-2. Điều kiện hàm chỉ thị: $y \ge 0$ và $x - y \ge 0 \implies 0 \le y \le x$.
-   - Nếu $x < 0$: miền lấy tích phân là rỗng, $(f * g)(x) = 0$.
-   - Nếu $x \ge 0$:
-     $$ (f * g)(x) = \int_0^x e^{-y} e^{-2x + 2y} dy = e^{-2x} \int_0^x e^y dy = e^{-2x} (e^x - 1) = e^{-x} - e^{-2x} $$
-3. Kết luận: $(f * g)(x) = (e^{-x} - e^{-2x}) \mathbf{1}_{[0, \infty)}(x)$.
-   Hàm kết quả là hàm liên tục trên $\mathbb{R}$ (tại $x=0$, giá trị là $1 - 1 = 0$).
+> [!hint]- Hướng dẫn
+> 1. Theo định nghĩa tích chập:
+>    $$ (f * g)(x) = \int_{-\infty}^\infty f(y) g(x - y) dy = \int_{-\infty}^\infty e^{-y} \mathbf{1}_{[0, \infty)}(y) e^{-2(x-y)} \mathbf{1}_{[0, \infty)}(x - y) dy $$
+> 2. Điều kiện hàm chỉ thị: $y \ge 0$ và $x - y \ge 0 \implies 0 \le y \le x$.
+>    - Nếu $x < 0$: miền lấy tích phân là rỗng, $(f * g)(x) = 0$.
+>    - Nếu $x \ge 0$:
+>      $$ (f * g)(x) = \int_0^x e^{-y} e^{-2x + 2y} dy = e^{-2x} \int_0^x e^y dy = e^{-2x} (e^x - 1) = e^{-x} - e^{-2x} $$
+> 3. Kết luận: $(f * g)(x) = (e^{-x} - e^{-2x}) \mathbf{1}_{[0, \infty)}(x)$.
+>    Hàm kết quả là hàm liên tục trên $\mathbb{R}$ (tại $x=0$, giá trị là $1 - 1 = 0$).
 
 ### Bài 3: Tích phân Plancherel $\int_{-\infty}^\infty \frac{\sin^4 x}{x^4} dx$ (Kỷ yếu 2022)
 **Đề bài**: Tính giá trị tích phân $I = \int_{-\infty}^\infty \frac{\sin^4 x}{x^4} dx$.
 
-**Phân tích & Hướng dẫn**:
-1. Đặt $g(x) = \frac{\sin^2 x}{x^2}$. Ta nhận thấy $I = \int_{-\infty}^\infty |g(x)|^2 dx$.
-   Theo định lý Plancherel, $I$ bằng chuẩn $L^2$ của ảnh Fourier của hàm sinc bình phương.
-2. Ta đã biết: $\frac{\sin(\pi \xi)}{\pi \xi} = \mathcal{F}[\mathbf{1}_{[-1/2, 1/2]}](\xi)$.
-   Do đó hàm sinc bình phương chính là biến đổi Fourier của hàm xung tam giác (tích chập của hai hàm chữ nhật):
-   $$ T(x) = (\mathbf{1}_{[-1/2, 1/2]} * \mathbf{1}_{[-1/2, 1/2]})(x) = \begin{cases} 1 - |x| & \text{với } |x| \le 1 \\ 0 & \text{với } |x| > 1 \end{cases} $$
-   Khi đó $\mathcal{F}[T](\xi) = \left( \frac{\sin(\pi \xi)}{\pi \xi} \right)^2$.
-3. Áp dụng đẳng thức Plancherel:
-   $$ \int_{-\infty}^\infty \left( \frac{\sin(\pi \xi)}{\pi \xi} \right)^4 d\xi = \int_{-\infty}^\infty |T(x)|^2 dx = \int_{-1}^1 (1 - |x|)^2 dx = 2 \int_0^1 (1 - x)^2 dx = 2 \left[ -\frac{(1-x)^3}{3} \right]_0^1 = \frac{2}{3} $$
-4. Đổi biến số $u = \pi \xi \implies d\xi = \frac{du}{\pi}$:
-   $$ \int_{-\infty}^\infty \frac{\sin^4 u}{u^4} \frac{\pi^4}{\pi^4} \frac{du}{\pi} = \frac{1}{\pi} \int_{-\infty}^\infty \frac{\sin^4 u}{u^4} du = \frac{2}{3} $$
-5. Do đó: $I = \int_{-\infty}^\infty \frac{\sin^4 x}{x^4} dx = \frac{2\pi}{3}$.
+> [!hint]- Hướng dẫn
+> 1. Đặt $g(x) = \frac{\sin^2 x}{x^2}$. Ta nhận thấy $I = \int_{-\infty}^\infty |g(x)|^2 dx$.
+>    Theo định lý Plancherel, $I$ bằng chuẩn $L^2$ của ảnh Fourier của hàm sinc bình phương.
+> 2. Ta đã biết: $\frac{\sin(\pi \xi)}{\pi \xi} = \mathcal{F}[\mathbf{1}_{[-1/2, 1/2]}](\xi)$.
+>    Do đó hàm sinc bình phương chính là biến đổi Fourier của hàm xung tam giác (tích chập của hai hàm chữ nhật):
+>    $$ T(x) = (\mathbf{1}_{[-1/2, 1/2]} * \mathbf{1}_{[-1/2, 1/2]})(x) = \begin{cases} 1 - |x| & \text{với } |x| \le 1 \\ 0 & \text{với } |x| > 1 \end{cases} $$
+>    Khi đó $\mathcal{F}[T](\xi) = \left( \frac{\sin(\pi \xi)}{\pi \xi} \right)^2$.
+> 3. Áp dụng đẳng thức Plancherel:
+>    $$ \int_{-\infty}^\infty \left( \frac{\sin(\pi \xi)}{\pi \xi} \right)^4 d\xi = \int_{-\infty}^\infty |T(x)|^2 dx = \int_{-1}^1 (1 - |x|)^2 dx = 2 \int_0^1 (1 - x)^2 dx = 2 \left[ -\frac{(1-x)^3}{3} \right]_0^1 = \frac{2}{3} $$
+> 4. Đổi biến số $u = \pi \xi \implies d\xi = \frac{du}{\pi}$:
+>    $$ \int_{-\infty}^\infty \frac{\sin^4 u}{u^4} \frac{\pi^4}{\pi^4} \frac{du}{\pi} = \frac{1}{\pi} \int_{-\infty}^\infty \frac{\sin^4 u}{u^4} du = \frac{2}{3} $$
+> 5. Do đó: $I = \int_{-\infty}^\infty \frac{\sin^4 x}{x^4} dx = \frac{2\pi}{3}$.
 
 ### Bài 6: Biến đổi Fourier của hàm Gauss qua ODE
 **Đề bài**: Tính biến đổi Fourier của $f(x) = e^{-x^2/2}$ (chuẩn hóa $e^{-i x \xi}$).
 
-**Phân tích & Hướng dẫn**:
-1. Hàm $f(x)$ thỏa mãn phương trình vi phân: $f'(x) + x f(x) = 0$.
-2. Lấy biến đổi Fourier hai vế của phương trình vi phân:
-   - $\mathcal{F}[f'](\xi) = i\xi \hat{f}(\xi)$
-   - $\mathcal{F}[x f(x)](\xi) = i \frac{d}{d\xi} \hat{f}(\xi)$
-   - Do đó: $i\xi \hat{f}(\xi) + i \hat{f}'(\xi) = 0 \implies \hat{f}'(\xi) + \xi \hat{f}(\xi) = 0$.
-3. Đây chính là cùng phương trình vi phân mà hàm Gauss thỏa mãn!
-   Nghiệm tổng quát: $\hat{f}(\xi) = C e^{-\xi^2/2}$.
-4. Xác định hằng số $C$:
-   $$ C = \hat{f}(0) = \int_{-\infty}^\infty f(x) dx = \int_{-\infty}^\infty e^{-x^2/2} dx = \sqrt{2\pi} $$
-5. Kết luận: $\hat{f}(\xi) = \sqrt{2\pi} e^{-\xi^2/2}$. (Hàm Gauss là hàm riêng của toán tử Fourier).
-
+> [!hint]- Hướng dẫn
+> 1. Hàm $f(x)$ thỏa mãn phương trình vi phân: $f'(x) + x f(x) = 0$.
+> 2. Lấy biến đổi Fourier hai vế của phương trình vi phân:
+>    - $\mathcal{F}[f'](\xi) = i\xi \hat{f}(\xi)$
+>    - $\mathcal{F}[x f(x)](\xi) = i \frac{d}{d\xi} \hat{f}(\xi)$
+>    - Do đó: $i\xi \hat{f}(\xi) + i \hat{f}'(\xi) = 0 \implies \hat{f}'(\xi) + \xi \hat{f}(\xi) = 0$.
+> 3. Đây chính là cùng phương trình vi phân mà hàm Gauss thỏa mãn!
+>    Nghiệm tổng quát: $\hat{f}(\xi) = C e^{-\xi^2/2}$.
+> 4. Xác định hằng số $C$:
+>    $$ C = \hat{f}(0) = \int_{-\infty}^\infty f(x) dx = \int_{-\infty}^\infty e^{-x^2/2} dx = \sqrt{2\pi} $$
+> 5. Kết luận: $\hat{f}(\xi) = \sqrt{2\pi} e^{-\xi^2/2}$. (Hàm Gauss là hàm riêng của toán tử Fourier).
+>
 ---
 
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI

@@ -46,99 +46,99 @@ related:
 1. Viết cơ sở chính tắc của không gian $V \otimes W$.
 2. Tính số chiều $\dim(V \otimes W)$.
 
-**Phân tích & Hướng dẫn**:
-1. Cơ sở của $V \otimes W$ gồm các tích tensor của các vector cơ sở thành phần:
-   $$ \mathcal{B} = \{e_i \otimes f_j \mid i \in \{1, 2\}, \ j \in \{1, 2, 3\}\} $$
-   Bao gồm 6 phần tử:
-   $$ e_1 \otimes f_1, \quad e_1 \otimes f_2, \quad e_1 \otimes f_3, \quad e_2 \otimes f_1, \quad e_2 \otimes f_2, \quad e_2 \otimes f_3 $$
-2. Số chiều:
-   $$ \dim(V \otimes W) = \dim V \cdot \dim W = 2 \times 3 = 6 $$
+> [!hint]- Hướng dẫn
+> 1. Cơ sở của $V \otimes W$ gồm các tích tensor của các vector cơ sở thành phần:
+>    $$ \mathcal{B} = \{e_i \otimes f_j \mid i \in \{1, 2\}, \ j \in \{1, 2, 3\}\} $$
+>    Bao gồm 6 phần tử:
+>    $$ e_1 \otimes f_1, \quad e_1 \otimes f_2, \quad e_1 \otimes f_3, \quad e_2 \otimes f_1, \quad e_2 \otimes f_2, \quad e_2 \otimes f_3 $$
+> 2. Số chiều:
+>    $$ \dim(V \otimes W) = \dim V \cdot \dim W = 2 \times 3 = 6 $$
 
 ### Bài 2: Ánh xạ Cảm sinh qua Tính chất Phổ dụng (Kỷ yếu 2023 ĐS Bảng A C3)
 **Đề bài**: Cho $V, W$ là hai không gian vector. Chứng minh rằng tồn tại duy nhất một ánh xạ tuyến tính $\widetilde{B}: V \otimes W \to F$ sao cho $\widetilde{B}(v \otimes w) = \langle v, w \rangle$ với $\langle \cdot, \cdot \rangle$ là một tích vô hướng trên $V$.
 
-**Phân tích & Hướng dẫn**:
-1. Ánh xạ $B(v, w) = \langle v, w \rangle$ là một dạng song tuyến tính trên $V \times V$ vì tích vô hướng có tính tuyến tính theo biến thứ nhất và biến thứ hai.
-2. Theo **Tính chất Phổ dụng của Tích Tensor**:
-   Với không gian đích là $X = F$, vì $B$ là song tuyến tính, tồn tại duy nhất ánh xạ tuyến tính $\widetilde{B}: V \otimes V \to F$ sao cho $\widetilde{B}(v \otimes w) = B(v, w) = \langle v, w \rangle$.
-3. Ánh xạ này được gọi là **phép co vết (Trace contraction)** trên không gian tensor.
+> [!hint]- Hướng dẫn
+> 1. Ánh xạ $B(v, w) = \langle v, w \rangle$ là một dạng song tuyến tính trên $V \times V$ vì tích vô hướng có tính tuyến tính theo biến thứ nhất và biến thứ hai.
+> 2. Theo **Tính chất Phổ dụng của Tích Tensor**:
+>    Với không gian đích là $X = F$, vì $B$ là song tuyến tính, tồn tại duy nhất ánh xạ tuyến tính $\widetilde{B}: V \otimes V \to F$ sao cho $\widetilde{B}(v \otimes w) = B(v, w) = \langle v, w \rangle$.
+> 3. Ánh xạ này được gọi là **phép co vết (Trace contraction)** trên không gian tensor.
 
 ### Bài 3: Phân rã Đối xứng và Phản đối xứng (Kỷ yếu 2022 ĐS Bảng B C2)
 **Đề bài**: Cho $V = \mathbb{R}^2$ có cơ sở $\{e_1, e_2\}$. Xét tensor $t = e_1 \otimes e_2 + 3 e_2 \otimes e_1 \in V \otimes V$. Phân tích $t = t_{\text{sym}} + t_{\text{alt}}$ với $t_{\text{sym}} \in \operatorname{Sym}^2(V)$ và $t_{\text{alt}} \in \wedge^2(V)$.
 
-**Phân tích & Hướng dẫn**:
-1. Tác động của toán tử hoán vị $\tau$:
-   $$ \tau(t) = \tau(e_1 \otimes e_2 + 3 e_2 \otimes e_1) = e_2 \otimes e_1 + 3 e_1 \otimes e_2 $$
-2. Thành phần đối xứng $t_{\text{sym}} = \frac{t + \tau(t)}{2}$:
-   $$ t_{\text{sym}} = \frac{1}{2} \left[ (1 + 3) e_1 \otimes e_2 + (3 + 1) e_2 \otimes e_1 \right] = 2(e_1 \otimes e_2 + e_2 \otimes e_1) $$
-3. Thành phần phản đối xứng $t_{\text{alt}} = \frac{t - \tau(t)}{2}$:
-   $$ t_{\text{alt}} = \frac{1}{2} \left[ (1 - 3) e_1 \otimes e_2 + (3 - 1) e_2 \otimes e_1 \right] = e_2 \otimes e_1 - e_1 \otimes e_2 = -e_1 \wedge e_2 $$
-4. Kiểm tra:
-   $t_{\text{sym}} + t_{\text{alt}} = 2(e_1 \otimes e_2 + e_2 \otimes e_1) + (e_2 \otimes e_1 - e_1 \otimes e_2) = e_1 \otimes e_2 + 3 e_2 \otimes e_1 = t$ (đúng).
+> [!hint]- Hướng dẫn
+> 1. Tác động của toán tử hoán vị $\tau$:
+>    $$ \tau(t) = \tau(e_1 \otimes e_2 + 3 e_2 \otimes e_1) = e_2 \otimes e_1 + 3 e_1 \otimes e_2 $$
+> 2. Thành phần đối xứng $t_{\text{sym}} = \frac{t + \tau(t)}{2}$:
+>    $$ t_{\text{sym}} = \frac{1}{2} \left[ (1 + 3) e_1 \otimes e_2 + (3 + 1) e_2 \otimes e_1 \right] = 2(e_1 \otimes e_2 + e_2 \otimes e_1) $$
+> 3. Thành phần phản đối xứng $t_{\text{alt}} = \frac{t - \tau(t)}{2}$:
+>    $$ t_{\text{alt}} = \frac{1}{2} \left[ (1 - 3) e_1 \otimes e_2 + (3 - 1) e_2 \otimes e_1 \right] = e_2 \otimes e_1 - e_1 \otimes e_2 = -e_1 \wedge e_2 $$
+> 4. Kiểm tra:
+>    $t_{\text{sym}} + t_{\text{alt}} = 2(e_1 \otimes e_2 + e_2 \otimes e_1) + (e_2 \otimes e_1 - e_1 \otimes e_2) = e_1 \otimes e_2 + 3 e_2 \otimes e_1 = t$ (đúng).
 
 ### Bài 4: Xác định Hạng Tensor (Kỷ yếu 2020 ĐS Bảng A C2)
 **Đề bài**: Tìm hạng tensor của $t = e_1 \otimes f_1 + e_1 \otimes f_2 + e_2 \otimes f_1 + e_2 \otimes f_2 \in V \otimes W$.
 
-**Phân tích & Hướng dẫn**:
-1. Biến đổi đại số:
-   $$ t = e_1 \otimes (f_1 + f_2) + e_2 \otimes (f_1 + f_2) = (e_1 + e_2) \otimes (f_1 + f_2) $$
-2. Nhận xét: Tensor $t$ được viết dưới dạng tích của duy nhất một vector $v = e_1 + e_2 \in V$ và một vector $w = f_1 + f_2 \in W$.
-3. Vì $v \neq 0$ và $w \neq 0$, $t$ là một tensor thuần nhất khác không.
-4. **Kết luận**: Hạng tensor $\operatorname{rank}(t) = 1$.
+> [!hint]- Hướng dẫn
+> 1. Biến đổi đại số:
+>    $$ t = e_1 \otimes (f_1 + f_2) + e_2 \otimes (f_1 + f_2) = (e_1 + e_2) \otimes (f_1 + f_2) $$
+> 2. Nhận xét: Tensor $t$ được viết dưới dạng tích của duy nhất một vector $v = e_1 + e_2 \in V$ và một vector $w = f_1 + f_2 \in W$.
+> 3. Vì $v \neq 0$ và $w \neq 0$, $t$ là một tensor thuần nhất khác không.
+> 4. **Kết luận**: Hạng tensor $\operatorname{rank}(t) = 1$.
 
 ### Bài 5: Cơ sở và Số chiều của $\operatorname{Sym}^2(V)$ và $\wedge^2(V)$ (Kỷ yếu 2018 ĐS Bảng B C2)
 **Đề bài**: Cho không gian vector $V$ có số chiều $n = 3$. Tìm số chiều và cơ sở của $\operatorname{Sym}^2(V)$ và $\wedge^2(V)$.
 
-**Phân tích & Hướng dẫn**:
-1. Cơ sở $\{e_1, e_2, e_3\}$ của $V$.
-2. Không gian phản đối xứng $\wedge^2(V)$:
-   - Cơ sở gồm các tích nêm $e_i \wedge e_j = e_i \otimes e_j - e_j \otimes e_i$ với $1 \le i < j \le 3$:
-     $$ \{e_1 \wedge e_2, \ e_1 \wedge e_3, \ e_2 \wedge e_3\} $$
-   - Số chiều: $\dim \wedge^2(V) = \binom{3}{2} = 3$.
-3. Không gian đối xứng $\operatorname{Sym}^2(V)$:
-   - Cơ sở gồm các tích đối xứng:
-     $$ \{e_1 \otimes e_1, \ e_2 \otimes e_2, \ e_3 \otimes e_3, \ e_1 \otimes e_2 + e_2 \otimes e_1, \ e_1 \otimes e_3 + e_3 \otimes e_1, \ e_2 \otimes e_3 + e_3 \otimes e_2\} $$
-   - Số chiều: $\dim \operatorname{Sym}^2(V) = \binom{3+1}{2} = \frac{3 \times 4}{2} = 6$.
-4. Tổng kiểm tra: $6 + 3 = 9 = 3^2 = \dim(V \otimes V)$ (khớp hoàn toàn).
+> [!hint]- Hướng dẫn
+> 1. Cơ sở $\{e_1, e_2, e_3\}$ của $V$.
+> 2. Không gian phản đối xứng $\wedge^2(V)$:
+>    - Cơ sở gồm các tích nêm $e_i \wedge e_j = e_i \otimes e_j - e_j \otimes e_i$ với $1 \le i < j \le 3$:
+>      $$ \{e_1 \wedge e_2, \ e_1 \wedge e_3, \ e_2 \wedge e_3\} $$
+>    - Số chiều: $\dim \wedge^2(V) = \binom{3}{2} = 3$.
+> 3. Không gian đối xứng $\operatorname{Sym}^2(V)$:
+>    - Cơ sở gồm các tích đối xứng:
+>      $$ \{e_1 \otimes e_1, \ e_2 \otimes e_2, \ e_3 \otimes e_3, \ e_1 \otimes e_2 + e_2 \otimes e_1, \ e_1 \otimes e_3 + e_3 \otimes e_1, \ e_2 \otimes e_3 + e_3 \otimes e_2\} $$
+>    - Số chiều: $\dim \operatorname{Sym}^2(V) = \binom{3+1}{2} = \frac{3 \times 4}{2} = 6$.
+> 4. Tổng kiểm tra: $6 + 3 = 9 = 3^2 = \dim(V \otimes V)$ (khớp hoàn toàn).
 
 ### Bài 7: Đẳng cấu Tuyến tính $V^* \otimes W \cong \operatorname{Hom}(V, W)$ (Tuyển tập OLP)
 **Đề bài**: Chứng minh rằng ánh xạ $\Phi: V^* \otimes W \to \operatorname{Hom}(V, W)$ xác định bởi $\Phi(f \otimes w)(v) = f(v)w$ là một đẳng cấu tuyến tính.
 
-**Phân tích & Hướng dẫn**:
-1. Ánh xạ $B: V^* \times W \to \operatorname{Hom}(V, W)$ cho bởi $B(f, w)(v) = f(v)w$ là song tuyến tính.
-   Theo tính chất phổ dụng, tồn tại duy nhất ánh xạ tuyến tính $\Phi: V^* \otimes W \to \operatorname{Hom}(V, W)$ thỏa mãn $\Phi(f \otimes w) = B(f, w)$.
-2. Chứng minh $\Phi$ là đơn ánh:
-   - Giả sử $\Phi(t) = 0$ với $t = \sum_{j=1}^m f_j \otimes w_j$, trong đó $\{w_1, \dots, w_m\}$ độc lập tuyến tính trong $W$.
-   - Khi đó $\Phi(t)(v) = \sum_{j=1}^m f_j(v) w_j = 0$ với mọi $v \in V$.
-   - Vì $\{w_j\}$ độc lập tuyến tính, ta phải có $f_j(v) = 0$ với mọi $j = 1, \dots, m$ và mọi $v \in V$.
-   - Suy ra $f_j = 0$ trong $V^*$ với mọi $j$, dẫn đến $t = 0$.
-   - Vậy $\ker(\Phi) = \{0\}$, tức $\Phi$ là đơn ánh.
-3. So sánh số chiều:
-   $$ \dim(V^* \otimes W) = \dim(V^*) \cdot \dim W = n \cdot m = \dim \operatorname{Hom}(V, W) $$
-4. Vì $\Phi$ là đơn ánh giữa hai không gian vector có cùng số chiều hữu hạn, $\Phi$ là một **đẳng cấu tuyến tính**.
+> [!hint]- Hướng dẫn
+> 1. Ánh xạ $B: V^* \times W \to \operatorname{Hom}(V, W)$ cho bởi $B(f, w)(v) = f(v)w$ là song tuyến tính.
+>    Theo tính chất phổ dụng, tồn tại duy nhất ánh xạ tuyến tính $\Phi: V^* \otimes W \to \operatorname{Hom}(V, W)$ thỏa mãn $\Phi(f \otimes w) = B(f, w)$.
+> 2. Chứng minh $\Phi$ là đơn ánh:
+>    - Giả sử $\Phi(t) = 0$ với $t = \sum_{j=1}^m f_j \otimes w_j$, trong đó $\{w_1, \dots, w_m\}$ độc lập tuyến tính trong $W$.
+>    - Khi đó $\Phi(t)(v) = \sum_{j=1}^m f_j(v) w_j = 0$ với mọi $v \in V$.
+>    - Vì $\{w_j\}$ độc lập tuyến tính, ta phải có $f_j(v) = 0$ với mọi $j = 1, \dots, m$ và mọi $v \in V$.
+>    - Suy ra $f_j = 0$ trong $V^*$ với mọi $j$, dẫn đến $t = 0$.
+>    - Vậy $\ker(\Phi) = \{0\}$, tức $\Phi$ là đơn ánh.
+> 3. So sánh số chiều:
+>    $$ \dim(V^* \otimes W) = \dim(V^*) \cdot \dim W = n \cdot m = \dim \operatorname{Hom}(V, W) $$
+> 4. Vì $\Phi$ là đơn ánh giữa hai không gian vector có cùng số chiều hữu hạn, $\Phi$ là một **đẳng cấu tuyến tính**.
 
 ### Bài 10: Hạng Tensor và Hạng Ma trận (Chuyên sâu)
 **Đề bài**: Cho tensor $t = \sum_{i=1}^n \sum_{j=1}^m a_{ij} (e_i \otimes f_j) \in V \otimes W$. Gọi $A = (a_{ij}) \in M_{n \times m}(F)$ là ma trận liên kết. Chứng minh rằng hạng tensor của $t$ đúng bằng hạng ma trận của $A$: $\operatorname{rank}(t) = \operatorname{rank}(A)$.
 
-**Phân tích & Hướng dẫn**:
-1. Xét phân tích của ma trận $A$ theo các ma trận hạng 1:
-   - Giả sử $\operatorname{rank}(A) = r$.
-   - Khi đó ma trận $A$ phân tích được thành tổng của $r$ ma trận hạng 1 (ví dụ qua SVD hoặc phân rã cột độc lập):
-     $$ A = \sum_{k=1}^r x_k y_k^T $$
-     với $x_k \in F^n$ và $y_k \in F^m$.
-2. Chuyển sang tensor:
-   $$ t = \sum_{k=1}^r \left( \sum_{i=1}^n x_{ki} e_i \right) \otimes \left( \sum_{j=1}^m y_{kj} f_j \right) = \sum_{k=1}^r v_k \otimes w_k $$
-   Điều này chứng tỏ $t$ viết được dưới dạng tổng của $r$ tensor thuần nhất, do đó:
-   $$ \operatorname{rank}(t) \le r = \operatorname{rank}(A) $$
-3. Ngược lại, giả sử $\operatorname{rank}(t) = s$, tức là tồn tại phân tích $t = \sum_{k=1}^s u_k \otimes z_k$.
-   Khi đó ma trận tọa độ $A$ tương ứng là tổng của $s$ ma trận hạng 1:
-   $$ A = \sum_{k=1}^s [u_k] [z_k]^T $$
-   Theo bất đẳng thức cộng tính của hạng ma trận:
-   $$ \operatorname{rank}(A) \le \sum_{k=1}^s \operatorname{rank}([u_k][z_k]^T) = \sum_{k=1}^s 1 = s = \operatorname{rank}(t) $$
-4. Kết hợp hai bất đẳng thức ngược chiều:
-   $$ \operatorname{rank}(t) = \operatorname{rank}(A) $$
-   Đẳng thức được chứng minh hoàn toàn.
-
+> [!hint]- Hướng dẫn
+> 1. Xét phân tích của ma trận $A$ theo các ma trận hạng 1:
+>    - Giả sử $\operatorname{rank}(A) = r$.
+>    - Khi đó ma trận $A$ phân tích được thành tổng của $r$ ma trận hạng 1 (ví dụ qua SVD hoặc phân rã cột độc lập):
+>      $$ A = \sum_{k=1}^r x_k y_k^T $$
+>      với $x_k \in F^n$ và $y_k \in F^m$.
+> 2. Chuyển sang tensor:
+>    $$ t = \sum_{k=1}^r \left( \sum_{i=1}^n x_{ki} e_i \right) \otimes \left( \sum_{j=1}^m y_{kj} f_j \right) = \sum_{k=1}^r v_k \otimes w_k $$
+>    Điều này chứng tỏ $t$ viết được dưới dạng tổng của $r$ tensor thuần nhất, do đó:
+>    $$ \operatorname{rank}(t) \le r = \operatorname{rank}(A) $$
+> 3. Ngược lại, giả sử $\operatorname{rank}(t) = s$, tức là tồn tại phân tích $t = \sum_{k=1}^s u_k \otimes z_k$.
+>    Khi đó ma trận tọa độ $A$ tương ứng là tổng của $s$ ma trận hạng 1:
+>    $$ A = \sum_{k=1}^s [u_k] [z_k]^T $$
+>    Theo bất đẳng thức cộng tính của hạng ma trận:
+>    $$ \operatorname{rank}(A) \le \sum_{k=1}^s \operatorname{rank}([u_k][z_k]^T) = \sum_{k=1}^s 1 = s = \operatorname{rank}(t) $$
+> 4. Kết hợp hai bất đẳng thức ngược chiều:
+>    $$ \operatorname{rank}(t) = \operatorname{rank}(A) $$
+>    Đẳng thức được chứng minh hoàn toàn.
+>
 ---
 
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
