@@ -152,41 +152,50 @@ related:
 
 ---
 
-## 🔗 PATTERNS GIẢI TÍCH (Link nhanh)
+## 🔗 PATTERNS GIẢI TÍCH (31 Patterns — Đồng bộ với [[INDEX-Patterns]])
 
-| Pattern | File Lý thuyết | File Bài tập |
-|---------|----------------|--------------|
-| **Biến phân** | [[Pattern-GT-Calculus-Variations]] | [[Pattern-Ex-GT-Calculus-Variations]] |
-| **Hình học vi phân** | [[Pattern-GT-Differential-Geometry]] | [[Pattern-Ex-GT-Differential-Geometry]] |
-| **Chuỗi lũy thừa** | [[Pattern-GT-Series-Power]] | [[Pattern-Ex-GT-Series-Power]] |
-| **PTVP cơ bản** | [[Pattern-GT-PDE-Basics]] | [[Pattern-Ex-GT-PDE-Basics]] |
-| **Phức biến** | [[Pattern-GT-Complex-Analysis]] | [[Pattern-Ex-GT-Complex-Analysis]] |
-| **Đo lường & Lebesgue** | [[Pattern-GT-Measure-Lebesgue]] | [[Pattern-Ex-GT-Measure-Lebesgue]] |
-| **Phân tích Fourier** | [[Pattern-GT-Fourier-Analysis]] | [[Pattern-Ex-GT-Fourier-Analysis]] |
-| **Giải tích hàm** | [[Pattern-GT-Functional-Analysis]] | [[Pattern-Ex-GT-Functional-Analysis]] |
-| **Tôpôlôgi** | [[Pattern-GT-Topology]] | [[Pattern-Ex-GT-Topology]] |
-| **Xác suất** | [[Pattern-GT-Probability]] | [[Pattern-Ex-GT-Probability]] |
-| **Phân tích tiệm cận** | [[Pattern-GT-Asymptotic-Expansion]] | [[Pattern-Ex-GT-Asymptotic-Expansion]] |
-| **Cesaro-Stolz** | [[Pattern-GT-Cesaro-Stolz]] | [[Pattern-Ex-GT-Cesaro-Stolz]] |
-| **Đổi biến tích phân** | [[Pattern-GT-Change-Variables]] | [[Pattern-Ex-GT-Change-Variables]] |
-| **Cauchy Residue** | [[Pattern-GT-Complex-Residue]] | [[Pattern-Ex-GT-Complex-Residue]] |
-| **Convex & Jensen** | [[Pattern-GT-Convex-Jensen]] | [[Pattern-Ex-GT-Convex-Jensen]] |
-| **Bất đẳng thức vi phân** | [[Pattern-GT-Differential-Inequality]] | [[Pattern-Ex-GT-Differential-Inequality]] |
-| **Đổi thứ tự tích phân** | [[Pattern-GT-Double-Integral-Change-Order]] | [[Pattern-Ex-GT-Double-Integral-Change-Order]] |
-| **Điểm bất động** | [[Pattern-GT-Fixed-Point]] | [[Pattern-Ex-GT-Fixed-Point]] |
-| **Chuỗi Fourier** | [[Pattern-GT-Fourier-Series]] | [[Pattern-Ex-GT-Fourier-Series]] |
-| **Phương trình hàm** | [[Pattern-GT-Functional-Equation]] | [[Pattern-Ex-GT-Functional-Equation]] |
-| **Tích phân rộng** | [[Pattern-GT-Improper-Integral]] | [[Pattern-Ex-GT-Improper-Integral]] |
-| **Bất đẳng thức tích phân** | [[Pattern-GT-Integral-Inequalities]] | [[Pattern-Ex-GT-Integral-Inequalities]] |
-| **PTV tuyến tính** | [[Pattern-GT-Linear-ODE]] | [[Pattern-Ex-GT-Linear-ODE]] |
-| **Hội tụ đo lường** | [[Pattern-GT-Measure-Convergence]] | [[Pattern-Ex-GT-Measure-Convergence]] |
-| **Metric & Compac** | [[Pattern-GT-Metric-Compact]] | [[Pattern-Ex-GT-Metric-Compact]] |
-| **Giới hạn đa biến** | [[Pattern-GT-Multivariable-Limit]] | [[Pattern-Ex-GT-Multivariable-Limit]] |
-| **Tích phân tham số** | [[Pattern-GT-Parametric-Integral]] | [[Pattern-Ex-GT-Parametric-Integral]] |
-| **Tổng Riemann & Giới hạn** | [[Pattern-GT-Riemann-Sum-Limit]] | [[Pattern-Ex-GT-Riemann-Sum-Limit]] |
-| **Hội tụ chuỗi số** | [[Pattern-GT-Series-Convergence]] | [[Pattern-Ex-GT-Series-Convergence]] |
-| **Dư Taylor** | [[Pattern-GT-Taylor-Remainder]] | [[Pattern-Ex-GT-Taylor-Remainder]] |
-| **Hội tụ đều** | [[Pattern-GT-Uniform-Convergence]] | [[Pattern-Ex-GT-Uniform-Convergence]] |
+### 🟢 Nhóm 1: Trọng tâm OLP Toán SV Việt Nam (18 Patterns)
+
+| Ưu tiên | Pattern | File Lý thuyết | File Bài tập |
+|---|---|---|---|
+| 🔥 1 | **Cesàro-Stolz** | [[Pattern-GT-Cesaro-Stolz]] | [[Pattern-Ex-GT-Cesaro-Stolz]] |
+| 🔥 1 | **Phương trình hàm** | [[Pattern-GT-Functional-Equation]] | [[Pattern-Ex-GT-Functional-Equation]] |
+| 🔥 1 | **Bất đẳng thức vi phân** | [[Pattern-GT-Differential-Inequality]] | [[Pattern-Ex-GT-Differential-Inequality]] |
+| 🔥 1 | **Điểm bất động** | [[Pattern-GT-Fixed-Point]] | [[Pattern-Ex-GT-Fixed-Point]] |
+| 🔥 1 | **Dư Taylor** | [[Pattern-GT-Taylor-Remainder]] | [[Pattern-Ex-GT-Taylor-Remainder]] |
+| 🔥 1 | **Bất đẳng thức tích phân** | [[Pattern-GT-Integral-Inequalities]] | [[Pattern-Ex-GT-Integral-Inequalities]] |
+| 📈 2 | **Tổng Riemann & Giới hạn** | [[Pattern-GT-Riemann-Sum-Limit]] | [[Pattern-Ex-GT-Riemann-Sum-Limit]] |
+| 📈 2 | **Tích phân tham số** | [[Pattern-GT-Parametric-Integral]] | [[Pattern-Ex-GT-Parametric-Integral]] |
+| 📈 2 | **Tích phân suy rộng** | [[Pattern-GT-Improper-Integral]] | [[Pattern-Ex-GT-Improper-Integral]] |
+| 📈 2 | **Hội tụ chuỗi số** | [[Pattern-GT-Series-Convergence]] | [[Pattern-Ex-GT-Series-Convergence]] |
+| 📈 2 | **Hội tụ đều** | [[Pattern-GT-Uniform-Convergence]] | [[Pattern-Ex-GT-Uniform-Convergence]] |
+| 📈 2 | **Chuỗi & Chuỗi lũy thừa** | [[Pattern-GT-Series-Power]] | [[Pattern-Ex-GT-Series-Power]] |
+| 📈 2 | **Convex & Jensen** | [[Pattern-GT-Convex-Jensen]] | [[Pattern-Ex-GT-Convex-Jensen]] |
+| 📊 3 | **Metric & Compac** | [[Pattern-GT-Metric-Compact]] | [[Pattern-Ex-GT-Metric-Compact]] |
+| 📊 3 | **PTVP tuyến tính (ODE)** | [[Pattern-GT-Linear-ODE]] | [[Pattern-Ex-GT-Linear-ODE]] |
+| 📊 3 | **Đổi biến tích phân** | [[Pattern-GT-Change-Variables]] | [[Pattern-Ex-GT-Change-Variables]] |
+| 📊 3 | **Đổi thứ tự tích phân** | [[Pattern-GT-Double-Integral-Change-Order]] | [[Pattern-Ex-GT-Double-Integral-Change-Order]] |
+| 📊 3 | **Giới hạn đa biến** | [[Pattern-GT-Multivariable-Limit]] | [[Pattern-Ex-GT-Multivariable-Limit]] |
+
+### 🔵 Nhóm 2: Chuyên đề nâng cao / Cao học / Quốc tế (13 Patterns)
+
+> Tham khảo mở rộng sau khi đã vững Nhóm 1 (hoặc luyện thi IMC, Putnam, Vojtěch Jarník).
+
+| Pattern | File Lý thuyết | File Bài tập | Phạm vi |
+|---|---|---|---|
+| **Giải tích phức** | [[Pattern-GT-Complex-Analysis]] | [[Pattern-Ex-GT-Complex-Analysis]] | Chuyên ngành / IMC |
+| **Thặng dư Cauchy** | [[Pattern-GT-Complex-Residue]] | [[Pattern-Ex-GT-Complex-Residue]] | Mẹo tính tích phân / IMC |
+| **Độ đo & Tích phân Lebesgue** | [[Pattern-GT-Measure-Lebesgue]] | [[Pattern-Ex-GT-Measure-Lebesgue]] | Cao học / Chuyên ngành |
+| **Hội tụ độ đo** | [[Pattern-GT-Measure-Convergence]] | [[Pattern-Ex-GT-Measure-Convergence]] | Cao học / Chuyên ngành |
+| **Chuỗi Fourier** | [[Pattern-GT-Fourier-Series]] | [[Pattern-Ex-GT-Fourier-Series]] | Mở rộng / IMC |
+| **Phân tích Fourier** | [[Pattern-GT-Fourier-Analysis]] | [[Pattern-Ex-GT-Fourier-Analysis]] | Cao học / Chuyên ngành |
+| **Giải tích hàm** | [[Pattern-GT-Functional-Analysis]] | [[Pattern-Ex-GT-Functional-Analysis]] | Cao học / Chuyên ngành |
+| **Tôpô đại cương** | [[Pattern-GT-Topology]] | [[Pattern-Ex-GT-Topology]] | Cao học / Chuyên ngành |
+| **PTVP đạo hàm riêng (PDE)** | [[Pattern-GT-PDE-Basics]] | [[Pattern-Ex-GT-PDE-Basics]] | Cao học / Vật lý toán |
+| **Phép tính biến phân** | [[Pattern-GT-Calculus-Variations]] | [[Pattern-Ex-GT-Calculus-Variations]] | Cao học / Vật lý toán |
+| **Hình học vi phân** | [[Pattern-GT-Differential-Geometry]] | [[Pattern-Ex-GT-Differential-Geometry]] | Cao học / Chuyên ngành |
+| **Phân tích tiệm cận nâng cao** | [[Pattern-GT-Asymptotic-Expansion]] | [[Pattern-Ex-GT-Asymptotic-Expansion]] | Cao học / IMC |
+| **Xác suất nâng cao** | [[Pattern-GT-Probability]] | [[Pattern-Ex-GT-Probability]] | Chuyên ngành / Cao học |
 
 ---
 

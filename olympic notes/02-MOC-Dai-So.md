@@ -153,25 +153,34 @@ related:
 
 ---
 
-## 🔗 PATTERNS ĐẠI SỐ (Link nhanh)
+## 🔗 PATTERNS ĐẠI SỐ (15 Patterns — Đồng bộ với [[INDEX-Patterns]])
 
-| Pattern | File Lý thuyết | File Bài tập |
-|---------|----------------|--------------|
-| **Dạng chuẩn hữu tỷ** | [[Pattern-DS-Rational-Canonical]] | [[Pattern-Ex-DS-Rational-Canonical]] |
-| **Biểu diễn nhóm** | [[Pattern-DS-Group-Representation]] | [[Pattern-Ex-DS-Group-Representation]] |
-| **Lý thuyết số** | [[Pattern-DS-Number-Theory]] | [[Pattern-Ex-DS-Number-Theory]] |
-| **Định lý phổ** | [[Pattern-DS-Spectral-Theorem]] | [[Pattern-Ex-DS-Spectral-Theorem]] |
-| **Lý thuyết Module** | [[Pattern-DS-Module-Theory]] | [[Pattern-Ex-DS-Module-Theory]] |
-| **Lý thuyết Galois** | [[Pattern-DS-Galois-Theory]] | [[Pattern-Ex-DS-Galois-Theory]] |
-| **Lý thuyết Vành** | [[Pattern-DS-Ring-Theory]] | [[Pattern-Ex-DS-Ring-Theory]] |
-| **Tensor Product** | [[Pattern-DS-Tensor-Product]] | [[Pattern-Ex-DS-Tensor-Product]] |
-| **Định thức & Identity** | [[Pattern-DS-Determinant-Identities]] | [[Pattern-Ex-DS-Determinant-Identities]] |
-| **Dạng Jordan** | [[Pattern-DS-Jordan-Form]] | [[Pattern-Ex-DS-Jordan-Form]] |
-| **Lũy thừa ma trận** | [[Pattern-DS-Matrix-Power]] | [[Pattern-Ex-DS-Matrix-Power]] |
-| **Bất đẳng thức đa thức** | [[Pattern-DS-Polynomial-Inequalities]] | [[Pattern-Ex-DS-Polynomial-Inequalities]] |
-| **Quadratic Forms** | [[Pattern-DS-Quadratic-Forms]] | [[Pattern-Ex-DS-Quadratic-Forms]] |
-| **Rank Inequalities** | [[Pattern-DS-Rank-Inequalities]] | [[Pattern-Ex-DS-Rank-Inequalities]] |
-| **Số phức** | [[Pattern-DS-Complex-Numbers]] | [[Pattern-Ex-DS-Complex-Numbers]] |
+### 🟢 Nhóm 1: Trọng tâm OLP Toán SV Việt Nam (9 Patterns)
+
+| Ưu tiên | Pattern | File Lý thuyết | File Bài tập |
+|---|---|---|---|
+| 🔥 1 | **Định thức & Identity** | [[Pattern-DS-Determinant-Identities]] | [[Pattern-Ex-DS-Determinant-Identities]] |
+| 🔥 1 | **Rank Inequalities** | [[Pattern-DS-Rank-Inequalities]] | [[Pattern-Ex-DS-Rank-Inequalities]] |
+| 🔥 1 | **Lũy thừa ma trận** | [[Pattern-DS-Matrix-Power]] | [[Pattern-Ex-DS-Matrix-Power]] |
+| 🔥 1 | **Dạng Jordan** | [[Pattern-DS-Jordan-Form]] | [[Pattern-Ex-DS-Jordan-Form]] |
+| 📈 2 | **Bất đẳng thức & Nghiệm đa thức** | [[Pattern-DS-Polynomial-Inequalities]] | [[Pattern-Ex-DS-Polynomial-Inequalities]] |
+| 📈 2 | **Số phức** | [[Pattern-DS-Complex-Numbers]] | [[Pattern-Ex-DS-Complex-Numbers]] |
+| 📈 2 | **Định lý phổ** | [[Pattern-DS-Spectral-Theorem]] | [[Pattern-Ex-DS-Spectral-Theorem]] |
+| 📈 2 | **Dạng toàn phương** | [[Pattern-DS-Quadratic-Forms]] | [[Pattern-Ex-DS-Quadratic-Forms]] |
+| 📊 3 | **Lý thuyết số bổ trợ** | [[Pattern-DS-Number-Theory]] | [[Pattern-Ex-DS-Number-Theory]] |
+
+### 🔵 Nhóm 2: Chuyên đề nâng cao / Cao học / Quốc tế (6 Patterns)
+
+> Tham khảo mở rộng sau khi đã vững Nhóm 1 (Đại số trừu tượng & Tuyến tính cao cấp).
+
+| Pattern | File Lý thuyết | File Bài tập | Phạm vi |
+|---|---|---|---|
+| **Dạng chuẩn hữu tỷ** | [[Pattern-DS-Rational-Canonical]] | [[Pattern-Ex-DS-Rational-Canonical]] | ĐSTT nâng cao / IMC |
+| **Lý thuyết Vành** | [[Pattern-DS-Ring-Theory]] | [[Pattern-Ex-DS-Ring-Theory]] | Đại số trừu tượng |
+| **Lý thuyết Module** | [[Pattern-DS-Module-Theory]] | [[Pattern-Ex-DS-Module-Theory]] | Cao học / Chuyên ngành |
+| **Lý thuyết Galois** | [[Pattern-DS-Galois-Theory]] | [[Pattern-Ex-DS-Galois-Theory]] | Cao học / Chuyên ngành |
+| **Biểu diễn nhóm** | [[Pattern-DS-Group-Representation]] | [[Pattern-Ex-DS-Group-Representation]] | Cao học / Chuyên ngành |
+| **Tích Tensor** | [[Pattern-DS-Tensor-Product]] | [[Pattern-Ex-DS-Tensor-Product]] | Cao học / Chuyên ngành |
 
 ---
 
@@ -180,7 +189,7 @@ related:
 - `#OLP/dai-so/he-ptlt`
 - `#OLP/dai-so/ma-tran`
 - `#OLP/dai-so/dinh-thuc`
-- `#OLP/dai-so/khoang-gian-vector`
+- `#OLP/dai-so/khong-gian-vector`
 - `#OLP/dai-so/phep-tuyen-tinh`
 - `#OLP/dai-so/gia-tri-rieng`
 - `#OLP/dai-so/cheo-hoa`
