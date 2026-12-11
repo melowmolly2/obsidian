@@ -133,11 +133,25 @@ related:
 > - $\Rightarrow$ $f(x)$ **KHÔNG giải được bằng căn thức**
 
 ### Bài 6: Các bài tính nhóm Galois cơ bản (Tài liệu Đại số)
-**Các dạng thường gặp**:
-1. $x^2 - a$ ($a$ không phải bình phương): $\text{Gal} \cong \mathbb{Z}/2\mathbb{Z}$
-2. $x^3 - 3x - 1$: Discriminant $\Delta = 81$ là bình phương $\Rightarrow \text{Gal} \cong A_3 \cong \mathbb{Z}/3\mathbb{Z}$
-3. $x^4 - 5x^2 + 6 = (x^2-2)(x^2-3)$: $E = \mathbb{Q}(\sqrt{2},\sqrt{3})$, $\text{Gal} \cong \mathbb{Z}/2\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z}$
-4. $x^4 + 1 = \Phi_8(x)$: $E = \mathbb{Q}(\zeta_8)$, $\text{Gal} \cong (\mathbb{Z}/8\mathbb{Z})^\times \cong \mathbb{Z}/2\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z}$
+**Đề bài**: Xác định nhóm Galois của các đa thức sau trên $\mathbb{Q}$:
+
+1. **Bậc 2**: $f(x) = x^2 - a$ với $a \in \mathbb{Q}$ không phải bình phương.  
+   $\to$ $E = \mathbb{Q}(\sqrt{a})$, $\text{Gal}(E/\mathbb{Q}) \cong \mathbb{Z}/2\mathbb{Z}$.
+
+2. **Bậc 3 cyclic**: $f(x) = x^3 - 3x - 1$.  
+   $\to$ Discriminant $\Delta = 81 = 9^2$ là bình phương $\Rightarrow \text{Gal} \cong A_3 \cong \mathbb{Z}/3\mathbb{Z}$.
+
+3. **Bậc 4 biquadratic**: $f(x) = x^4 - 5x^2 + 6 = (x^2-2)(x^2-3)$.  
+   $\to$ $E = \mathbb{Q}(\sqrt{2}, \sqrt{3})$, $\text{Gal} \cong \mathbb{Z}/2\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z}$ (Klein 4).
+
+4. **Đa thức cyclo $\Phi_8$**: $f(x) = x^4 + 1 = \Phi_8(x)$.  
+   $\to$ $E = \mathbb{Q}(\zeta_8) = \mathbb{Q}(i, \sqrt{2})$, $\text{Gal} \cong (\mathbb{Z}/8\mathbb{Z})^\times \cong \mathbb{Z}/2\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z}$.
+
+5. **Bậc 3 $S_3$**: $f(x) = x^3 - 2$.  
+   $\to$ $E = \mathbb{Q}(\sqrt[3]{2}, \zeta_3)$, $[E:\mathbb{Q}] = 6$, $\text{Gal} \cong S_3$.
+
+6. **Bậc 4 $D_8$**: $f(x) = x^4 - 2$.  
+   $\to$ $E = \mathbb{Q}(\sqrt[4]{2}, i)$, $[E:\mathbb{Q}] = 8$, $\text{Gal} \cong D_8$ (nhóm diedral bậc 8).
 
 ---
 

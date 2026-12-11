@@ -98,10 +98,22 @@ related:
 > - Parametrization: $y = k(1-\cos\theta)$, $x = k(\theta - \sin\theta)$ (xích tuyến)
 
 ### Bài 6: Các bài E-L cơ bản (Tài liệu Giải tích)
-**Các dạng thường gặp**:
-1. $J[y] = \int (y'^2 + f(x)y) dx$ $\to$ E-L: $y'' = f(x)/2$
-2. $J[y] = \int (y'^2 - \omega^2 y^2) dx$ $\to$ E-L: $y'' + \omega^2 y = 0$ (dao động hài)
-3. $J[y] = \int x^2 y'^2 dx$ $\to$ E-L: $(x^2 y')' = 0 \Rightarrow y' = C/x^2$
+**Đề bài**: Các dạng phương trình Euler-Lagrange thường gặp trong bài tập biến phân cơ bản:
+
+1. **Dạng chính phương + nguồn**: $J[y] = \int_a^b (y'(x)^2 + f(x) y(x)) \, dx$
+   $\to$ Phương trình E-L: $y'' = \frac{1}{2} f(x)$
+
+2. **Dao động hài / Quan tử**: $J[y] = \int_a^b (y'(x)^2 - \omega^2 y(x)^2) \, dx$
+   $\to$ Phương trình E-L: $y'' + \omega^2 y = 0$
+
+3. **Hệ số biến đổi**: $J[y] = \int_a^b x^2 y'(x)^2 \, dx$
+   $\to$ Phương trình E-L: $(x^2 y')' = 0 \Rightarrow y'(x) = \frac{C}{x^2}$
+
+4. **Brachistochrone**: $J[y] = \int_a^b \sqrt{\frac{1+y'^2}{-y}} \, dx$ (không phụ thuộc $x$)
+   $\to$ Dùng Beltrami: $y(1+y'^2) = C$
+
+5. **Catenary (Dây treo)**: $J[y] = \int_a^b y \sqrt{1+y'^2} \, dx$
+   $\to$ E-L cho ra $y = C \cosh(\frac{x-x_0}{C})$
 
 ### Bài 7: Second variation, Legendre-Jacobi (Nâng cao)
 **Đề bài**: Xét hàm toán $J[y] = \int_0^1 (y'(x)^2 - y(x)^2) \, dx$ với điều kiện biên $y(0) = 0$, $y(1) = 0$. Kiểm tra xem hàm $y(x) \equiv 0$ có cho **cực tiểu cục bộ** của $J$ hay không bằng cách sử dụng điều kiện cần Legendre và điều kiện đủ Jacobi (điểm liên hợp).

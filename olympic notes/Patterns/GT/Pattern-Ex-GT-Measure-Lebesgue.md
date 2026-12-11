@@ -119,11 +119,16 @@ related:
 - Cách làm: $\int_0^A \frac{\sin x}{x} dx = \int_0^1 \frac{\sin(At)}{t} dt \to \frac{\pi}{2}$ khi $A \to \infty$
 
 ### Bài 7: Các bài tập cơ bản (Tài liệu Giải tích)
-**Các dạng thường gặp**:
-1. **MCT**: $f_n(x) = n \mathbf{1}_{(0,1/n]}(x)$ trên $[0,1]$. $f_n \ge 0$ nhưng **KHÔNG tăng** (MCT không áp dụng). $\int f_n = 1$, $\lim f_n = 0$ a.e. $\to$ DCT cũng không áp dụng (không có $g \in L^1$ chặn).
-2. **DCT thất bại**: $f_n = n \mathbf{1}_{(0,1/n]}$, $\int f_n = 1$, $f_n \to 0$ a.e., $\lim \int f_n = 1 \neq 0 = \int \lim f_n$.
-3. **Fatou**: $f_n = n \mathbf{1}_{(0,1/n]}$, $f_n \ge 0$, $\int \liminf f_n = 0 \le 1 = \liminf \int f_n$. ✓
-4. **L^p không hoàn chỉnh**: $C[0,1]$ với norma $L^1$ không hoàn chỉnh (cần $L^1$).
+**Đề bài**: Các ví dụ điển hình minh họa điều kiện áp dụng của các định lý hội tụ:
+
+1. **MCT thất bại do dãy không tăng**: $f_n(x) = n \mathbf{1}_{(0,1/n]}(x)$ trên $[0,1]$.  
+   $f_n \ge 0$ nhưng $f_{n+1}(x) \not\ge f_n(x)$ (dãy không đơn điệu tăng). MCT **không áp dụng**. $\int f_n = 1$, $\lim f_n = 0$ a.e., DCT cũng **không áp dụng** (không tìm được $g \in L^1$ chặn $|f_n| \le g$).
+
+2. **DCT thất bại khi thiếu hàm chặn**: Cùng dãy $f_n = n \mathbf{1}_{(0,1/n]}$, $\int f_n = 1$, $f_n \to 0$ a.e., nhưng $\lim \int f_n = 1 \neq 0 = \int \lim f_n$. Nguyên nhân: không tồn tại $g \in L^1$ sao cho $|f_n| \le g$.
+
+3. **Fatou lemma đúng**: $f_n = n \mathbf{1}_{(0,1/n]}$, $f_n \ge 0$, $\int \liminf f_n = 0 \le 1 = \liminf \int f_n$. Fatou luôn đúng khi $f_n \ge 0$.
+
+4. **Không gian $L^p$ không hoàn chỉnh**: $C[0,1]$ với norma $L^1$ **không hoàn chỉnh** (cần lấy closure là $L^1[0,1]$).
 
 ---
 
