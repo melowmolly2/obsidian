@@ -42,11 +42,11 @@ related:
 ### Bài 1 (GT 2026 Tuần 2 — Bài 4)
 **Đề bài**: Cho hàm số $f$ có đạo hàm cấp 2 trên $[0, 2]$ thỏa mãn $f(0) = 2024$, $f(1) = 2025$, $f(2) = 2026$. Chứng minh rằng tồn tại $c \in (0, 2)$ sao cho $f''(c) = 0$.
 
-**Hướng dẫn**:
-1. Xét hàm phụ $g(x) = f(x) - (x + 2024)$ trên $[0, 2]$.
-2. Dễ thấy $g(0) = g(1) = g(2) = 0$.
-3. Áp dụng Định lý Rolle cho $g$ trên $[0, 1]$ và $[1, 2]$, tồn tại $c_1 \in (0, 1)$ và $c_2 \in (1, 2)$ sao cho $g'(c_1) = g'(c_2) = 0$.
-4. Áp dụng Định lý Rolle cho $g'$ trên $[c_1, c_2]$, tồn tại $c \in (c_1, c_2) \subset (0, 2)$ sao cho $g''(c) = 0 \implies f''(c) = 0$.
+> [!hint]- Hướng dẫn
+> 1. Xét hàm phụ $g(x) = f(x) - (x + 2024)$ trên $[0, 2]$.
+> 2. Dễ thấy $g(0) = g(1) = g(2) = 0$.
+> 3. Áp dụng Định lý Rolle cho $g$ trên $[0, 1]$ và $[1, 2]$, tồn tại $c_1 \in (0, 1)$ và $c_2 \in (1, 2)$ sao cho $g'(c_1) = g'(c_2) = 0$.
+> 4. Áp dụng Định lý Rolle cho $g'$ trên $[c_1, c_2]$, tồn tại $c \in (c_1, c_2) \subset (0, 2)$ sao cho $g''(c) = 0 \implies f''(c) = 0$.
 
 ---
 
@@ -54,13 +54,13 @@ related:
 **Đề bài**: Cho $f : \left[-\frac{\pi}{2}, \frac{\pi}{2}\right] \to [-1, 1]$ là một hàm khả vi có đạo hàm liên tục và không âm. Chứng minh rằng tồn tại $x_0 \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ sao cho:
 $$ \big(f(x_0)\big)^2 + \big(f'(x_0)\big)^2 \le 1. $$
 
-**Hướng dẫn**:
-1. **Xét trường hợp biên trước**: Nếu tồn tại $x_0 \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ sao cho $|f(x_0)| = 1$, thì vì $-1 \le f(x) \le 1$, $x_0$ là điểm cực trị địa phương của $f$, nên $f'(x_0) = 0 \implies (f(x_0))^2 + (f'(x_0))^2 = 1 \le 1$.
-2. **Trường hợp $|f(x)| < 1$ với mọi $x \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$**:
-   - Hàm $g(x) = \arcsin(f(x))$ liên tục trên $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$ và khả vi trên $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ với $g'(x) = \frac{f'(x)}{\sqrt{1 - f^2(x)}}$.
-   - Áp dụng **Định lý Lagrange** cho $g$ trên $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$: tồn tại $x_0 \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ sao cho:
-     $$ \frac{f'(x_0)}{\sqrt{1 - f^2(x_0)}} = \frac{\arcsin f(\pi/2) - \arcsin f(-\pi/2)}{\pi} \le \frac{\frac{\pi}{2} - \left(-\frac{\pi}{2}\right)}{\pi} = 1. $$
-   - Vì $f'(x_0) \ge 0$, bình phương hai vế thu ngay $(f'(x_0))^2 \le 1 - f^2(x_0) \iff (f(x_0))^2 + (f'(x_0))^2 \le 1$.
+> [!hint]- Hướng dẫn
+> 1. **Xét trường hợp biên trước**: Nếu tồn tại $x_0 \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ sao cho $|f(x_0)| = 1$, thì vì $-1 \le f(x) \le 1$, $x_0$ là điểm cực trị địa phương của $f$, nên $f'(x_0) = 0 \implies (f(x_0))^2 + (f'(x_0))^2 = 1 \le 1$.
+> 2. **Trường hợp $|f(x)| < 1$ với mọi $x \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$**:
+>    - Hàm $g(x) = \arcsin(f(x))$ liên tục trên $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$ và khả vi trên $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ với $g'(x) = \frac{f'(x)}{\sqrt{1 - f^2(x)}}$.
+>    - Áp dụng **Định lý Lagrange** cho $g$ trên $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$: tồn tại $x_0 \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ sao cho:
+>      $$ \frac{f'(x_0)}{\sqrt{1 - f^2(x_0)}} = \frac{\arcsin f(\pi/2) - \arcsin f(-\pi/2)}{\pi} \le \frac{\frac{\pi}{2} - \left(-\frac{\pi}{2}\right)}{\pi} = 1. $$
+>    - Vì $f'(x_0) \ge 0$, bình phương hai vế thu ngay $(f'(x_0))^2 \le 1 - f^2(x_0) \iff (f(x_0))^2 + (f'(x_0))^2 \le 1$.
 
 ---
 
