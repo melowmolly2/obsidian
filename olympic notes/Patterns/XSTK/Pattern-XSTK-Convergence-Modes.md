@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern] Probability Convergence"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-XSTK-Convergence-Modes]]"
 ---
 
@@ -131,6 +131,6 @@ $(X_n, \mathcal{F}_n)$ martingale $\Leftrightarrow$ $E[|X_n|] < \infty$, $E[X_{n
 ## 6. LIÊN KẾT
 
 - **File bài tập**: [[Pattern-Ex-XSTK-Convergence-Modes]]
-- **MOC**: [[03-MOC-XSTK#1️⃣ HỘI TỤ & LLN/CLT]]
-- **Nguồn gốc**: ![[obsidian/olpnotes/tong hop bai giang/Tai Lieu XSTK.pdf]]
-- **Kỷ yếu**: [[ky yeu chinh thuc/ky-yeu-olp#XSTK / Hội tụ / LLN / CLT / Hàm đặc trưng]]
+- **MOC**: [[Pattern-GT-Probability]]
+- **Nguồn gốc**: *(Chưa có PDF: `Tai Lieu XSTK.pdf`)*
+- **Kỷ yếu**: [[ky-yeu-olp#XSTK / Hội tụ / LLN / CLT / Hàm đặc trưng]]

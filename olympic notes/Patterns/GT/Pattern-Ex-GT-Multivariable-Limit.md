@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern-Ex] Multivariable Limit"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-GT-Multivariable-Limit]]"
   - "[[Pattern-GT-Taylor-Remainder]]"
   - "[[Pattern-GT-Double-Integral-Change-Order]]"
@@ -26,12 +26,12 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | GT 2026 Tuần 1 | Phân thức không tồn tại giới hạn $\lim \frac{x^2 y}{x^4 + y^2}$ | ![[obsidian/olpnotes/2026/pdf_sources/Giải tích tuần 1 (PTVP).pdf#page=2]] | 2 | ⭐⭐ | | | Thử đường $y = x^2$ |
-| 2 | GT 2026 Tuần 1 | Tọa độ cực và nguyên lý kẹp cho $\lim \frac{x^3 + y^3}{x^2 + y^2} = 0$ | ![[obsidian/olpnotes/2026/pdf_sources/Giải tích tuần 1 (PTVP).pdf#page=2]] | 2 | ⭐⭐ | | | Chặn đều $|\cos^3\theta + \sin^3\theta| \le 2$ |
-| 3 | Kỷ yếu 2023 | GT Bảng A C1 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | $\lim \frac{\sin(x^2 + y^2)}{x^2 + y^2} = 1$ |
-| 4 | Kỷ yếu 2022 | GT Bảng B C1 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=22]] | 22 | ⭐⭐⭐ | | | $\lim \frac{x^2 y^2}{x^4 + y^4}$ (phụ thuộc đường thẳng) |
-| 5 | Kỷ yếu 2019 | GT Bảng A C1 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=10]] | 10 | ⭐⭐⭐ | | | Tiêu chuẩn số mũ $\lim \frac{x^a y^b}{x^c + y^d}$ |
-| 6 | Kỷ yếu 2018 | GT Bảng B C1 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐⭐ | | | Đánh giá AM-GM cho $\lim \frac{x^3 y}{x^4 + y^2} = 0$ |
+| 1 | GT 2026 Tuần 1 | Phân thức không tồn tại giới hạn $\lim \frac{x^2 y}{x^4 + y^2}$ | *(Chưa có PDF: `Giải tích tuần 1 (PTVP).pdf`)* | 2 | ⭐⭐ | | | Thử đường $y = x^2$ |
+| 2 | GT 2026 Tuần 1 | Tọa độ cực và nguyên lý kẹp cho $\lim \frac{x^3 + y^3}{x^2 + y^2} = 0$ | *(Chưa có PDF: `Giải tích tuần 1 (PTVP).pdf`)* | 2 | ⭐⭐ | | | Chặn đều $|\cos^3\theta + \sin^3\theta| \le 2$ |
+| 3 | Kỷ yếu 2023 | GT Bảng A C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | $\lim \frac{\sin(x^2 + y^2)}{x^2 + y^2} = 1$ |
+| 4 | Kỷ yếu 2022 | GT Bảng B C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=22]] | 22 | ⭐⭐⭐ | | | $\lim \frac{x^2 y^2}{x^4 + y^4}$ (phụ thuộc đường thẳng) |
+| 5 | Kỷ yếu 2019 | GT Bảng A C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=10]] | 10 | ⭐⭐⭐ | | | Tiêu chuẩn số mũ $\lim \frac{x^a y^b}{x^c + y^d}$ |
+| 6 | Kỷ yếu 2018 | GT Bảng B C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐⭐ | | | Đánh giá AM-GM cho $\lim \frac{x^3 y}{x^4 + y^2} = 0$ |
 | 7 | Tuyển chọn OLP | Khử căn thức đa biến $\lim \frac{x y}{\sqrt{x^2 + y^2}} = 0$ | Tuyển chọn OLP | - | ⭐⭐ | | | Tọa độ cực $r \cos\theta\sin\theta$ |
 | 8 | Tuyển chọn OLP | Phân thức bậc 6 và bậc 4 $\lim \frac{x^2 y^2}{x^2 y^2 + (x - y)^2}$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Thử đường $y = x$ và $y = 0$ |
 | 9 | Tuyển chọn OLP | Khai triển Maclaurin tương đương $\lim \frac{\ln(1 + x^2 + y^2)}{x^2 + y^2} = 1$ | Tuyển chọn OLP | - | ⭐⭐ | | | Đặt $t = x^2 + y^2 \to 0$ |
@@ -257,5 +257,5 @@ related:
 - **File lý thuyết**: [[Pattern-GT-Multivariable-Limit]]
 - **Chuyên đề Khai triển Taylor**: [[Pattern-GT-Taylor-Remainder]]
 - **Chuyên đề Tích phân Kép**: [[Pattern-GT-Double-Integral-Change-Order]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#1️⃣ DÃY SỐ & HÀM SỐ]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#1️⃣ DÃY SỐ & HÀM SỐ]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

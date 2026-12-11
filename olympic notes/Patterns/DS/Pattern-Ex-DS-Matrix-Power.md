@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern-Ex] Lũy thừa ma trận"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-DS-Matrix-Power]]"
   - "[[Pattern-DS-Jordan-Form]]"
   - "[[Pattern-DS-Spectral-Theorem]]"
@@ -26,15 +26,15 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | DS 2026 Tuần 4 | Chéo hóa cơ bản tính $A^n$ cấp 2 | ![[obsidian/olpnotes/2026/pdf_sources/Đại bài giảng tuần 4 (Hạng của trận Giá trị riêng, vector riêng, chéo hóa).pdf#page=5]] | 5 | ⭐⭐ | | | 2 GTR phân biệt, tính $P D^n P^{-1}$ |
-| 2 | DS 2026 Tuần 4 | Ma trận không chéo hóa được | ![[obsidian/olpnotes/2026/pdf_sources/Đại trên lớp tuần 3p2 (Hạng của ma trận - GT/VT riêng, chéo hóa).pdf#page=3]] | 3 | ⭐⭐⭐ | | | GTR bội, dùng Cayley-Hamilton / Jordan |
-| 3 | Kỷ yếu 2023 | ĐS Bảng A C2 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=10]] | 10 | ⭐⭐⭐ | | | $A^n$ qua chia đa thức đặc trưng |
-| 4 | Kỷ yếu 2022 | ĐS Bảng A C3 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=15]] | 15 | ⭐⭐⭐⭐ | | | Tính ma trận mũ $e^{At}$ giải hệ PTVP |
-| 5 | Kỷ yếu 2019 | ĐS Bảng B C1 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=8]] | 8 | ⭐⭐⭐ | | | Lũy thừa ma trận luân hoàn Circulant |
-| 6 | Kỷ yếu 2018 | ĐS Bảng A C2 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐⭐ | | | Ma trận lũy linh và khai triển $(I+A)^n$ |
-| 7 | `luy thua ma tran.pdf` | Bài toán 7 phương pháp so sánh | ![[obsidian/olpnotes/tong hop bai giang/luy thua ma tran.pdf]] | - | ⭐⭐⭐⭐ | | | Áp dụng 7 phương pháp trên 1 ma trận |
-| 8 | `BT khong gian vector.pdf` | Căn bậc hai ma trận $B^2 = A$ | ![[obsidian/olpnotes/tong hop bai giang/BT khong gian vector.pdf#page=10]] | 10 | ⭐⭐⭐ | | | Phương pháp nội suy Hermite |
-| 9 | `Ung Dung Caley - Hamilton.pdf` | Ma trận mũ $e^{At}$ với GTR phức | ![[obsidian/olpnotes/tong hop bai giang/Ung Dung Caley - Hamilton.pdf#page=5]] | 5 | ⭐⭐⭐ | | | Dao động điều hòa và ma trận quay |
+| 1 | DS 2026 Tuần 4 | Chéo hóa cơ bản tính $A^n$ cấp 2 | ![[olympic notes/2026/pdf_sources/Đại số bài giảng tuần 4 (Hạng của ma trận - Giá trị riêng, vector riêng, chéo hóa).pdf#page=5]] | 5 | ⭐⭐ | | | 2 GTR phân biệt, tính $P D^n P^{-1}$ |
+| 2 | DS 2026 Tuần 4 | Ma trận không chéo hóa được | ![[olympic notes/2026/pdf_sources/Đại số trên lớp tuần 3 p2 (Hạng của ma trận - Giá trị riêng, vector riêng, chéo hóa).pdf#page=3]] | 3 | ⭐⭐⭐ | | | GTR bội, dùng Cayley-Hamilton / Jordan |
+| 3 | Kỷ yếu 2023 | ĐS Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=10]] | 10 | ⭐⭐⭐ | | | $A^n$ qua chia đa thức đặc trưng |
+| 4 | Kỷ yếu 2022 | ĐS Bảng A C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=15]] | 15 | ⭐⭐⭐⭐ | | | Tính ma trận mũ $e^{At}$ giải hệ PTVP |
+| 5 | Kỷ yếu 2019 | ĐS Bảng B C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=8]] | 8 | ⭐⭐⭐ | | | Lũy thừa ma trận luân hoàn Circulant |
+| 6 | Kỷ yếu 2018 | ĐS Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐⭐ | | | Ma trận lũy linh và khai triển $(I+A)^n$ |
+| 7 | `luy thua ma tran.pdf` | Bài toán 7 phương pháp so sánh | ![[olympic notes/tong hop bai giang/pdf_sources/luy thua ma tran.pdf]] | - | ⭐⭐⭐⭐ | | | Áp dụng 7 phương pháp trên 1 ma trận |
+| 8 | `BT khong gian vector.pdf` | Căn bậc hai ma trận $B^2 = A$ | ![[olympic notes/tong hop bai giang/pdf_sources/BT khong gian vector.pdf#page=10]] | 10 | ⭐⭐⭐ | | | Phương pháp nội suy Hermite |
+| 9 | `Ung Dung Caley - Hamilton.pdf` | Ma trận mũ $e^{At}$ với GTR phức | ![[olympic notes/tong hop bai giang/pdf_sources/Ung Dung Caley - Hamilton.pdf#page=5]] | 5 | ⭐⭐⭐ | | | Dao động điều hòa và ma trận quay |
 | 10 | Tuyển tập OLP | Dãy truy hồi vector $X_{n+1} = A X_n + B$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Quy về cấp số nhân ma trận |
 
 ---
@@ -244,5 +244,5 @@ related:
 - **File lý thuyết**: [[Pattern-DS-Matrix-Power]]
 - **Chuyên đề Dạng chuẩn Jordan**: [[Pattern-DS-Jordan-Form]]
 - **Chuyên đề Định lý Phổ**: [[Pattern-DS-Spectral-Theorem]]
-- **MOC Đại số**: [[../../02-MOC-Dai-So#1️⃣ MA TRẬN & GIÁ TRỊ RIÊNG]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]
+- **MOC Đại số**: [[02-MOC-Dai-So#1️⃣ MA TRẬN & GIÁ TRỊ RIÊNG]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]

@@ -14,14 +14,14 @@ tags:
   - OLP/tich-vo-huong
   - OLP/cheo-hoa
 related:
-  - "[[../02-MOC-Dai-So]]"
+  - "[[02-MOC-Dai-So]]"
   - "[[tai lieu dai so]]"
   - "[[rank cua ma tran]]"
   - "[[luy thua ma tran]]"
   - "[[BT tong hop ma tran]]"
   - "[[BT khong gian vector]]"
   - "[[bai giang dai so - KTQD]]"
-source: obsidian/olpnotes/tong hop bai giang/bai giang dai so - DHSP HCM.pdf
+source: olympic notes/tong hop bai giang/bai giang dai so - DHSP HCM.pdf
 author: PGS.TS Mỵ Vinh Quang
 date_created: 2004-2006
 ---
@@ -355,7 +355,7 @@ Cho A:
     │       │       │       => CHÉO HÓA ĐƯỢC: A = TDT⁻¹
     │       │       │
     │       │       └─> Ngược lại: DẠNG JORDAN
-    │       │               Tìm chuỗi vectơ广义
+    │       │               Tìm chuỗi vectơ riêng suy rộng
     │       │               A = PJP⁻¹
     │       │
     │       └─> Tính A^n: D^n hoặc J^n (Newton)
@@ -380,15 +380,15 @@ Cho A:
 
 | MOC / Note | Nội dung liên quan |
 |------------|-------------------|
-| [[../02-MOC-Dai-So]] | MOC Đại số tổng quát |
+| [[02-MOC-Dai-So]] | MOC Đại số tổng quát |
 | [[tai lieu dai so]] | Lý thuyết + Bài tập Đại số |
 | [[rank cua ma tran]] | Hạng ma trận chuyên sâu |
 | [[luy thua ma tran]] | 7 phương pháp tính $A^n$ |
 | [[BT tong hop ma tran]] | 200+ bài tập ma trận |
 | [[BT khong gian vector]] | 100+ bài tập không gian vector |
 | [[bai giang dai so - KTQD]] | Bài giảng KTQD (định thức, Jordan, Newton) |
-| [[tong hop bai giang/dai so 2006-2011]] | 6 đề thi OLP Đại số |
-| [[../Templates/Formula-Cheatsheet-Template]] | Mẫu cheatsheet Đại số |
+| [[dai 2006-2011]] | 6 đề thi OLP Đại số |
+| [[Formula-Cheatsheet-Template]] | Mẫu cheatsheet Đại số |
 
 ---
 

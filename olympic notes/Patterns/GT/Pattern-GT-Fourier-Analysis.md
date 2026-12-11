@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern] Phân tích Fourier"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-Fourier-Analysis]]"
   - "[[Pattern-GT-Fourier-Series]]"
 ---
@@ -184,5 +184,5 @@ Vì $L^1 \cap L^2$ trù mật trong $L^2$, toán tử biến đổi Fourier đư
 
 - **File bài tập tương ứng**: [[Pattern-Ex-GT-Fourier-Analysis]]
 - **File chuỗi Fourier**: [[Pattern-GT-Fourier-Series]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#6️⃣ CHUỖI HÀM & FOURIER]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#6️⃣ CHUỖI HÀM & FOURIER]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

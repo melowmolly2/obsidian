@@ -17,7 +17,7 @@ related:
 
 **Dùng khi**: Nắm vững khóa 2026, muốn chinh phục khó, vòng 2-3, hoặc sâu chuyên đề.
 
-Xem chi tiết: [[sach & de thi/sach-de-thi|Sách & Đề Thí Index]]
+Xem chi tiết: [[sach-de-thi|Sách & Đề Thi Index]]
 
 ---
 
@@ -26,13 +26,13 @@ Xem chi tiết: [[sach & de thi/sach-de-thi|Sách & Đề Thí Index]]
 ### GIẢI TÍCH
 | File | Mức độ | Phân trọng | Ghi chú |
 |------|--------|------------|---------|
-| `Giai Tich - Van Phu Quoc - Tap 1.pdf` | ⭐⭐⭐ | Cao | Thuyết đầy đủ, bài tập từ bản đến nâng cao. **Sách chính** |
-| `Giai Tich - Van Phu Quoc - Tap 2.pdf` | ⭐⭐⭐⭐ | Cao | Phần nâng cao: chuỗi, hàm nhiều biến, phương trình phân |
-| `Bai Tap Giai Tich Tap 1-Doan Chi.pdf` | ⭐⭐⭐ | Trung bình | Bài tập bản trung bình, tốt drill kỹ năng |
+| `Giai Tich - Van Phu Quoc - Tap 1.pdf` | ⭐⭐⭐ | Cao | Lý thuyết đầy đủ, bài tập từ cơ bản đến nâng cao. **Sách chính** |
+| `Giai Tich - Van Phu Quoc - Tap 2.pdf` | ⭐⭐⭐⭐ | Cao | Phần nâng cao: chuỗi, hàm nhiều biến, phương trình vi phân |
+| `Bai Tap Giai Tich Tap 1-Doan Chi.pdf` | ⭐⭐⭐ | Trung bình | Bài tập cơ bản - trung bình, tốt để drill kỹ năng |
 | `Bai Tap Giai Tich Tap 2-Doan Chi.pdf` | ⭐⭐⭐⭐⭐ | Rất cao | Bài tập khó, kiểu Olympic, **bắt buộc làm** |
 | `Real Calculus_TiTu.pdf` | ⭐⭐⭐⭐ | Cao | Góc nhìn hiện đại (Real Analysis), rigor cao |
-| `A collection of limits.pdf` | ⭐⭐⭐⭐ | Trung bình | Kho giới hạn kinh điển, thuật tính limit |
-| `Annual Vojtech Jarnik.pdf` | ⭐⭐⭐⭐ | Cao | Thi quốc tế Czech, rất hay cho analysis |
+| `A collection of limits.pdf` | ⭐⭐⭐⭐ | Trung bình | Kho giới hạn kinh điển, kỹ thuật tính limit |
+| `Annual Vojtěch Jarník.pdf` | ⭐⭐⭐⭐ | Cao | Thi quốc tế Czech, rất hay cho analysis |
 | `Mathematical Bridges.pdf` | ⭐⭐⭐ | Trung bình | Cầu nối giữa high school & olympiad |
 
 ### ĐẠI SỐ & TUYẾN TÍNH
@@ -42,7 +42,7 @@ Xem chi tiết: [[sach & de thi/sach-de-thi|Sách & Đề Thí Index]]
 | `problems in matrix calculs.pdf` | ⭐⭐⭐⭐ | Cao | Steeb/Hardy - Matrix calculus, Kronecker, Lie |
 | `Barkaley Problems (chap 1 & 7).pdf` | ⭐⭐⭐⭐ | Cao | Berkeley Math - Ch 1: Real Analysis, Ch 7: Linear Algebra |
 | `Nowak Tap 1.pdf` | ⭐⭐⭐⭐ | Cao | Zadania z Analizy - Phân tích thực nâng cao |
-| `Nowak Tap 2.pdf` | ⭐⭐⭐⭐ | Cao | Zadania z Analizy - Tiếp theo tập 1 |
+| `Nowak Tap 2.pdf` | ⭐⭐⭐⭐ | Cao | ⚠️ **Lưu ý**: File hiện tại đang bị lưu nhầm (trùng MD5 với `Bai Tap Giai Tich Tap 2-Doan Chi.pdf`), cần thay bằng bản Nowak Tập 2 thật |
 | `UIUC 1996-2008.pdf` | ⭐⭐⭐ | Trung bình | UIUC Undergrad Contest - Tư duy olympiad |
 
 ### ĐỀ THI LỊCH SỬ (Bổ sung Kỷ yếu)
@@ -72,7 +72,7 @@ Xem chi tiết: [[sach & de thi/sach-de-thi|Sách & Đề Thí Index]]
 3. **Barkaley Problems (Ch 7)** — Linear Algebra olympiad style
 4. **UIUC 1996-2008** — Combinatorics, matrix inequalities, functional equations
 
-**Đề Thí Lịch Sử (Bổ sung):**
+**Đề Thi Lịch Sử (Bổ sung):**
 1. **DeOLP1993-2005** — 13 năm đề cũ, pattern lặp lại nhiều
 2. **7 nam de OLP SV 2006-2011** — Có lời giải chi tiết Giải tích
 
@@ -80,10 +80,10 @@ Xem chi tiết: [[sach & de thi/sach-de-thi|Sách & Đề Thí Index]]
 
 ## 🔗 CROSS-LINKS
 
-- [[sach & de thi/sach-de-thi]] — Index chi tiết 14 PDF + cheatsheet từ mỗi sách
-- [[yeu chinh thuc/ky-yeu-olp]] — Kỷ yếu 2009-2023 (đề thực tế gần nhất)
-- [[2026/olp-2026-lectures]] — Bài giảng 2026 (nền tảng trước khi làm sách chuyên sâu)
-- [[tong hop bai giang/README]] — Lý thuyết cốt lõi
+- [[sach-de-thi]] — Index chi tiết 14 PDF + cheatsheet từ mỗi sách
+- [[ky-yeu-olp]] — Kỷ yếu 2009-2023 (đề thực tế gần nhất)
+- [[olp-2026-lectures]] — Bài giảng 2026 (nền tảng trước khi làm sách chuyên sâu)
+- [[olympic notes/tong hop bai giang/README]] — Lý thuyết cốt lõi
 
 ### Mapping sách → Lý thuyết trong `tong hop bai giang/`
 | Sách | Chương liên quan | File lý thuyết |

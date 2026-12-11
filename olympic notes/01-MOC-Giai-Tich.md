@@ -24,42 +24,42 @@ related:
 ### 1️⃣ DÃY SỐ & HÀM SỐ (Cơ bản - Bắt buộc)
 | Chủ đề | File nguồn | Trạng thái |
 |--------|------------|------------|
-| Dãy số: định nghĩa, giới hạn, tính chất | `tong hop bai giang/bai giang ve ham so.pdf` | ⬜ |
-| Dãy đơn điệu, Cauchy, Cesaro-Stolz | `2026/Đợt 2/định lý Cesaro-Stolz (1).pdf` | ⬜ |
-| Hàm số: limit, liên tục, tính chất | `2026/Trước đợt 1/Giải tích tuần 1 (Tính liên tục của hàm số).pdf` | ⬜ |
-| Hàm số đặc biệt: exp, log, lượng giác, ngược | `tong hop bai giang/Ly Thuyet Chuoi.pdf` | ⬜ |
+| Dãy số: định nghĩa, giới hạn, tính chất | `tong hop bai giang/pdf_sources/bai giang ve ham so.pdf` | ⬜ |
+| Dãy đơn điệu, Cauchy, Cesaro-Stolz | `2026/pdf_sources/định lý Cesaro-Stolz (1).pdf` | ⬜ |
+| Hàm số: limit, liên tục, tính chất | `2026/pdf_sources/Giải tích tuần 1 (Tính liên tục của hàm số).pdf` | ⬜ |
+| Hàm số đặc biệt: exp, log, lượng giác, ngược | `tong hop bai giang/pdf_sources/Ly Thuyet Chuoi.pdf` | ⬜ |
 
 ### 2️⃣ ĐẠO HÀM & VI PHÂN (Nâng cao - Quan trọng)
 | Chủ đề                                      | File nguồn                                                    | Trạng thái |
 | ------------------------------------------- | ------------------------------------------------------------- | ---------- |
-| Định nghĩa, quy tắc tính, đạo hàm cao cấp   | `2026/Trước đợt 1/Giải tích tuần 2 (Đạo hàm).pdf`             | ⬜          |
-| Vi phân, vi phân bậc cao, công thức Taylor  | `2026/Đợt 2/Phép tính vi phân (phần 2) + toán thực tế.pdf`    | ⬜          |
-| Ứng dụng: cực trị, vẽ đồ thị, bất đẳng thức | `2026/Trước đợt 1/Giải tích tuần 3 (Đạo hàm (tiếp theo)).pdf` | ⬜          |
-| Định lý Rolle, Lagrange, Cauchy, L'Hospital | `tong hop bai giang/Tai Lieu Giai Tich.pdf`                   | ⬜          |
+| Định nghĩa, quy tắc tính, đạo hàm cao cấp   | `2026/pdf_sources/Giải tích tuần 2 (Đạo hàm).pdf`             | ⬜          |
+| Vi phân, vi phân bậc cao, công thức Taylor  | `2026/pdf_sources/Phép tính vi phân (phần 2) + toán thực tế.pdf`    | ⬜          |
+| Ứng dụng: cực trị, vẽ đồ thị, bất đẳng thức | `2026/pdf_sources/Giải tích tuần 3 (Đạo hàm (tiếp theo)).pdf` | ⬜          |
+| Định lý Rolle, Lagrange, Cauchy, L'Hospital | `tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf`                   | ⬜          |
 
 ### 3️⃣ TÍCH PHÂN (Nâng cao - Quan trọng)
 | Chủ đề                                    | File nguồn                                                                    | Trạng thái |
 | ----------------------------------------- | ----------------------------------------------------------------------------- | ---------- |
-| Tích phân Riemann, Newton-Leibniz         | `2026/Trước đợt 1/Giải tích tuần 4 (Tích phân).pdf`                           | ⬜          |
-| Kỹ thuật: đổi biến, phân phần, hàm hữu tỉ | `2026/Đợt 1/Giải tích trên lớp tuần 3 (Phép tính tích phân hàm một biến).pdf` | ⬜          |
-| Tích phân rộng, hội tụ, so sánh           | `tong hop bai giang/BDT tich phan 1.pdf` + `BDT tich phan 2.pdf`              | ⬜          |
-| Ứng dụng: diện tích, thể tích, đường cong | `2026/Đợt 1/Giải tích btvn tuần 3 (Phép tính tích phân hàm một biến).pdf`     | ⬜          |
+| Tích phân Riemann, Newton-Leibniz         | `2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf`                           | ⬜          |
+| Kỹ thuật: đổi biến, phân phần, hàm hữu tỉ | `2026/pdf_sources/Giải tích trên lớp tuần 3 (Phép tính tích phân hàm một biến).pdf` | ⬜          |
+| Tích phân rộng, hội tụ, so sánh           | `tong hop bai giang/pdf_sources/BDT tich phan 1.pdf` + `BDT tich phan 2.pdf`              | ⬜          |
+| Ứng dụng: diện tích, thể tích, đường cong | `2026/pdf_sources/Giải tích btvn tuần 3 (Phép tính tích phân hàm một biến).pdf`     | ⬜          |
 
 ### 4️⃣ CHUỖI SỐ & CHUỖI HÀM (Chuyên sâu - Tách biệt)
 | Chủ đề | File nguồn | Trạng thái |
 |--------|------------|------------|
-| Chuỗi số: hội tụ, tuyệt đối, điều kiện | `tong hop bai giang/Ly Thuyet Chuoi.pdf` | ⬜ |
-| Chuỗi hàm: hội tụ điểm, đều, Majorant | `2026/Đợt 2/lý thuyết chuỗi, dày hàm, chuổi hàm.pdf` | ⬜ |
-| Chuỗi lũy thừa, Taylor, Fourier | `tong hop bai giang/luy thua ma tran.pdf` | ⬜ |
-| Ứng dụng tính giới hạn, tích phân, vi phân | `tong hop bai giang/A collection of limits.pdf` | ⬜ |
+| Chuỗi số: hội tụ, tuyệt đối, điều kiện | `tong hop bai giang/pdf_sources/Ly Thuyet Chuoi.pdf` | ⬜ |
+| Chuỗi hàm: hội tụ điểm, đều, Majorant | `2026/pdf_sources/lý thuyết chuỗi, dày hàm, chuổi hàm.pdf` | ⬜ |
+| Chuỗi lũy thừa, Taylor, Fourier | `tong hop bai giang/pdf_sources/Ly Thuyet Chuoi.pdf` + [[Pattern-GT-Series-Power]] | ⬜ |
+| Ứng dụng tính giới hạn, tích phân, vi phân | `tong hop bai giang/pdf_sources/A collection of limits.pdf` | ⬜ |
 
-### 5️⃣ KHÔNG GIAN METRIX & CẤP TÍNH (Chuyên sâu - Khó)
-| Chủ đề                                | File nguồn                                         | Trạng thái |
-| ------------------------------------- | -------------------------------------------------- | ---------- |
-| Không gian metrix, Cauchy, đầy đủ     | `2026/Đợt 2/lý thuyết không gian mêtric (2).pdf`   | ⬜          |
-| Không gian Banach, Hilbert (sơ lược)  | `tong hop bai giang/tai lieu dai so.pdf`           | ⬜          |
-| Cấp tính, điểm tập trung, compac      | `tong hop bai giang/BT khong gian vector.pdf`      | ⬜          |
-| Ứng dụng phương trình vi phân, tối ưu | `tong hop bai giang/Ung Dung Caley - Hamilton.pdf` | ⬜          |
+### 5️⃣ KHÔNG GIAN METRIC & COMPAC (Chuyên sâu - Khó)
+| Chủ đề                                | File nguồn                                                               | Trạng thái |
+| ------------------------------------- | ------------------------------------------------------------------------ | ---------- |
+| Không gian metric, Cauchy, đầy đủ     | `2026/pdf_sources/lý thuyết không gian mêtric (2).pdf`                   | ⬜          |
+| Không gian Banach, Hilbert (sơ lược)  | [[Pattern-GT-Functional-Analysis]]                                       | ⬜          |
+| Tính đầy đủ, điểm tụ, compac          | `2026/pdf_sources/Giải tích trên lớp tuần 6 (Không gian metric) .pdf`    | ⬜          |
+| Ứng dụng phương trình vi phân, tối ưu | `tong hop bai giang/pdf_sources/Giai Tich - Van Phu Quoc - Tap 2.pdf`    | ⬜          |
 
 ---
 
@@ -91,21 +91,21 @@ related:
 
 ### Bài giảng khóa 2026 (Theo tuần)
 ```dataview
-LIST FROM "obsidian/olpnotes/2026"
+LIST FROM "olympic notes/2026"
 WHERE contains(file.folder, "Giải tích") OR contains(file.name, "Giải tích")
 SORT file.path ASC
 ```
 
 ### Bài tập & Đáp án 2026
 ```dataview
-LIST FROM "obsidian/olpnotes/2026"
+LIST FROM "olympic notes/2026"
 WHERE contains(file.name, "Giải tích") AND (contains(file.name, "btvn") OR contains(file.name, "đáp án"))
 SORT file.path ASC
 ```
 
 ### Tổng hợp bài giảng cũ
 ```dataview
-LIST FROM "obsidian/olpnotes/tong hop bai giang"
+LIST FROM "olympic notes/tong hop bai giang"
 WHERE contains(file.name, "giai tich") OR contains(file.name, "dao ham") OR contains(file.name, "tich phan") OR contains(file.name, "chuoi") OR contains(file.name, "ham so") OR contains(file.name, "limit")
 SORT file.name ASC
 ```
@@ -156,37 +156,37 @@ related:
 
 | Pattern | File Lý thuyết | File Bài tập |
 |---------|----------------|--------------|
-| **Biến phân** | [[Patterns/GT/Pattern-GT-Calculus-Variations]] | [[Patterns/GT/Pattern-Ex-GT-Calculus-Variations]] |
-| **Hình học vi phân** | [[Patterns/GT/Pattern-GT-Differential-Geometry]] | [[Patterns/GT/Pattern-Ex-GT-Differential-Geometry]] |
-| **Chuỗi lũy thừa** | [[Patterns/GT/Pattern-GT-Series-Power]] | [[Patterns/GT/Pattern-Ex-GT-Series-Power]] |
-| **PTVP cơ bản** | [[Patterns/GT/Pattern-GT-PDE-Basics]] | [[Patterns/GT/Pattern-Ex-GT-PDE-Basics]] |
-| **Phức biến** | [[Patterns/GT/Pattern-GT-Complex-Analysis]] | [[Patterns/GT/Pattern-Ex-GT-Complex-Analysis]] |
-| **Đo lường & Lebesgue** | [[Patterns/GT/Pattern-GT-Measure-Lebesgue]] | [[Patterns/GT/Pattern-Ex-GT-Measure-Lebesgue]] |
-| **Phân tích Fourier** | [[Patterns/GT/Pattern-GT-Fourier-Analysis]] | [[Patterns/GT/Pattern-Ex-GT-Fourier-Analysis]] |
-| **Giải tích hàm** | [[Patterns/GT/Pattern-GT-Functional-Analysis]] | [[Patterns/GT/Pattern-Ex-GT-Functional-Analysis]] |
-| **Tôpôlôgi** | [[Patterns/GT/Pattern-GT-Topology]] | [[Patterns/GT/Pattern-Ex-GT-Topology]] |
-| **Xác suất** | [[Patterns/GT/Pattern-GT-Probability]] | [[Patterns/GT/Pattern-Ex-GT-Probability]] |
-| **Phân tích tiệm cận** | [[Patterns/GT/Pattern-GT-Asymptotic-Expansion]] | [[Patterns/GT/Pattern-Ex-GT-Asymptotic-Expansion]] |
-| **Cesaro-Stolz** | [[Patterns/GT/Pattern-GT-Cesaro-Stolz]] | [[Patterns/GT/Pattern-Ex-GT-Cesaro-Stolz]] |
-| **Đổi biến tích phân** | [[Patterns/GT/Pattern-GT-Change-Variables]] | [[Patterns/GT/Pattern-Ex-GT-Change-Variables]] |
-| **Cauchy Residue** | [[Patterns/GT/Pattern-GT-Complex-Residue]] | [[Patterns/GT/Pattern-Ex-GT-Complex-Residue]] |
-| **Convex & Jensen** | [[Patterns/GT/Pattern-GT-Convex-Jensen]] | [[Patterns/GT/Pattern-Ex-GT-Convex-Jensen]] |
-| **Bất đẳng thức vi phân** | [[Patterns/GT/Pattern-GT-Differential-Inequality]] | [[Patterns/GT/Pattern-Ex-GT-Differential-Inequality]] |
-| **Đổi thứ tự tích phân** | [[Patterns/GT/Pattern-GT-Double-Integral-Change-Order]] | [[Patterns/GT/Pattern-Ex-GT-Double-Integral-Change-Order]] |
-| **Điểm bất động** | [[Patterns/GT/Pattern-GT-Fixed-Point]] | [[Patterns/GT/Pattern-Ex-GT-Fixed-Point]] |
-| **Chuỗi Fourier** | [[Patterns/GT/Pattern-GT-Fourier-Series]] | [[Patterns/GT/Pattern-Ex-GT-Fourier-Series]] |
-| **Phương trình hàm** | [[Patterns/GT/Pattern-GT-Functional-Equation]] | [[Patterns/GT/Pattern-Ex-GT-Functional-Equation]] |
-| **Tích phân rộng** | [[Patterns/GT/Pattern-GT-Improper-Integral]] | [[Patterns/GT/Pattern-Ex-GT-Improper-Integral]] |
-| **Bất đẳng thức tích phân** | [[Patterns/GT/Pattern-GT-Integral-Inequalities]] | [[Patterns/GT/Pattern-Ex-GT-Integral-Inequalities]] |
-| **PTV tuyến tính** | [[Patterns/GT/Pattern-GT-Linear-ODE]] | [[Patterns/GT/Pattern-Ex-GT-Linear-ODE]] |
-| **Hội tụ đo lường** | [[Patterns/GT/Pattern-GT-Measure-Convergence]] | [[Patterns/GT/Pattern-Ex-GT-Measure-Convergence]] |
-| **Metrix & Compac** | [[Patterns/GT/Pattern-GT-Metric-Compact]] | [[Patterns/GT/Pattern-Ex-GT-Metric-Compact]] |
-| **Giới hạn đa biến** | [[Patterns/GT/Pattern-GT-Multivariable-Limit]] | [[Patterns/GT/Pattern-Ex-GT-Multivariable-Limit]] |
-| **Tích phân tham số** | [[Patterns/GT/Pattern-GT-Parametric-Integral]] | [[Patterns/GT/Pattern-Ex-GT-Parametric-Integral]] |
-| **Tổng Riemann & Giới hạn** | [[Patterns/GT/Pattern-GT-Riemann-Sum-Limit]] | [[Patterns/GT/Pattern-Ex-GT-Riemann-Sum-Limit]] |
-| **Hội tụ chuỗi số** | [[Patterns/GT/Pattern-GT-Series-Convergence]] | [[Patterns/GT/Pattern-Ex-GT-Series-Convergence]] |
-| **Dư Taylor** | [[Patterns/GT/Pattern-GT-Taylor-Remainder]] | [[Patterns/GT/Pattern-Ex-GT-Taylor-Remainder]] |
-| **Hội tụ đều** | [[Patterns/GT/Pattern-GT-Uniform-Convergence]] | [[Patterns/GT/Pattern-Ex-GT-Uniform-Convergence]] |
+| **Biến phân** | [[Pattern-GT-Calculus-Variations]] | [[Pattern-Ex-GT-Calculus-Variations]] |
+| **Hình học vi phân** | [[Pattern-GT-Differential-Geometry]] | [[Pattern-Ex-GT-Differential-Geometry]] |
+| **Chuỗi lũy thừa** | [[Pattern-GT-Series-Power]] | [[Pattern-Ex-GT-Series-Power]] |
+| **PTVP cơ bản** | [[Pattern-GT-PDE-Basics]] | [[Pattern-Ex-GT-PDE-Basics]] |
+| **Phức biến** | [[Pattern-GT-Complex-Analysis]] | [[Pattern-Ex-GT-Complex-Analysis]] |
+| **Đo lường & Lebesgue** | [[Pattern-GT-Measure-Lebesgue]] | [[Pattern-Ex-GT-Measure-Lebesgue]] |
+| **Phân tích Fourier** | [[Pattern-GT-Fourier-Analysis]] | [[Pattern-Ex-GT-Fourier-Analysis]] |
+| **Giải tích hàm** | [[Pattern-GT-Functional-Analysis]] | [[Pattern-Ex-GT-Functional-Analysis]] |
+| **Tôpôlôgi** | [[Pattern-GT-Topology]] | [[Pattern-Ex-GT-Topology]] |
+| **Xác suất** | [[Pattern-GT-Probability]] | [[Pattern-Ex-GT-Probability]] |
+| **Phân tích tiệm cận** | [[Pattern-GT-Asymptotic-Expansion]] | [[Pattern-Ex-GT-Asymptotic-Expansion]] |
+| **Cesaro-Stolz** | [[Pattern-GT-Cesaro-Stolz]] | [[Pattern-Ex-GT-Cesaro-Stolz]] |
+| **Đổi biến tích phân** | [[Pattern-GT-Change-Variables]] | [[Pattern-Ex-GT-Change-Variables]] |
+| **Cauchy Residue** | [[Pattern-GT-Complex-Residue]] | [[Pattern-Ex-GT-Complex-Residue]] |
+| **Convex & Jensen** | [[Pattern-GT-Convex-Jensen]] | [[Pattern-Ex-GT-Convex-Jensen]] |
+| **Bất đẳng thức vi phân** | [[Pattern-GT-Differential-Inequality]] | [[Pattern-Ex-GT-Differential-Inequality]] |
+| **Đổi thứ tự tích phân** | [[Pattern-GT-Double-Integral-Change-Order]] | [[Pattern-Ex-GT-Double-Integral-Change-Order]] |
+| **Điểm bất động** | [[Pattern-GT-Fixed-Point]] | [[Pattern-Ex-GT-Fixed-Point]] |
+| **Chuỗi Fourier** | [[Pattern-GT-Fourier-Series]] | [[Pattern-Ex-GT-Fourier-Series]] |
+| **Phương trình hàm** | [[Pattern-GT-Functional-Equation]] | [[Pattern-Ex-GT-Functional-Equation]] |
+| **Tích phân rộng** | [[Pattern-GT-Improper-Integral]] | [[Pattern-Ex-GT-Improper-Integral]] |
+| **Bất đẳng thức tích phân** | [[Pattern-GT-Integral-Inequalities]] | [[Pattern-Ex-GT-Integral-Inequalities]] |
+| **PTV tuyến tính** | [[Pattern-GT-Linear-ODE]] | [[Pattern-Ex-GT-Linear-ODE]] |
+| **Hội tụ đo lường** | [[Pattern-GT-Measure-Convergence]] | [[Pattern-Ex-GT-Measure-Convergence]] |
+| **Metric & Compac** | [[Pattern-GT-Metric-Compact]] | [[Pattern-Ex-GT-Metric-Compact]] |
+| **Giới hạn đa biến** | [[Pattern-GT-Multivariable-Limit]] | [[Pattern-Ex-GT-Multivariable-Limit]] |
+| **Tích phân tham số** | [[Pattern-GT-Parametric-Integral]] | [[Pattern-Ex-GT-Parametric-Integral]] |
+| **Tổng Riemann & Giới hạn** | [[Pattern-GT-Riemann-Sum-Limit]] | [[Pattern-Ex-GT-Riemann-Sum-Limit]] |
+| **Hội tụ chuỗi số** | [[Pattern-GT-Series-Convergence]] | [[Pattern-Ex-GT-Series-Convergence]] |
+| **Dư Taylor** | [[Pattern-GT-Taylor-Remainder]] | [[Pattern-Ex-GT-Taylor-Remainder]] |
+| **Hội tụ đều** | [[Pattern-GT-Uniform-Convergence]] | [[Pattern-Ex-GT-Uniform-Convergence]] |
 
 ---
 
@@ -198,6 +198,6 @@ related:
 - `#OLP/giai-tich/tich-phan`
 - `#OLP/giai-tich/chuoi-so`
 - `#OLP/giai-tich/chuoi-ham`
-- `#OLP/giai-tich/khong-gian-metrix`
+- `#OLP/giai-tich/khong-gian-metric`
 - `#OLP/giai-tich/taylor`
 - `#OLP/giai-tich/bat-dang-thuc`

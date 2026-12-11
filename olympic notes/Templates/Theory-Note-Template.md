@@ -27,7 +27,7 @@ related:
 > [!info] Định nghĩa: {Khái niệm 2}
 > {Nội dung}
 
-**Ký hiệu quan trọng**: {Ví dụ: $(X, d)$ là không gian metrix, $f \in C^1[a,b]$, ...}
+**Ký hiệu quan trọng**: {Ví dụ: $(X, d)$ là không gian metric, $f \in C^1[a,b]$, ...}
 
 ---
 

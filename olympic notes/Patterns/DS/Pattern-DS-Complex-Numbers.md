@@ -9,9 +9,9 @@ tags:
 aliases:
   - "[Pattern] Số phức đại số"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-DS-Complex-Numbers]]"
-  - "[[../GT/Pattern-GT-Complex-Analysis]]"
+  - "[[Pattern-GT-Complex-Analysis]]"
   - "[[Pattern-DS-Polynomial-Inequalities]]"
   - "[[Pattern-DS-Number-Theory]]"
 ---
@@ -265,8 +265,8 @@ graph TD
 ## 7. LIÊN KẾT TÀI LIỆU
 
 - **File bài tập tương ứng**: [[Pattern-Ex-DS-Complex-Numbers]]
-- **Giải tích phức (tích phân, thặng dư)**: [[../GT/Pattern-GT-Complex-Analysis]], [[../GT/Pattern-GT-Complex-Residue]]
+- **Giải tích phức (tích phân, thặng dư)**: [[Pattern-GT-Complex-Analysis]], [[Pattern-GT-Complex-Residue]]
 - **Bất đẳng thức đa thức**: [[Pattern-DS-Polynomial-Inequalities]]
 - **Lý thuyết số (căn nguyên thủy, đồng dư)**: [[Pattern-DS-Number-Theory]]
-- **MOC Đại số**: [[../../02-MOC-Dai-So#1️⃣ SỐ PHỨC & ĐA THỨC]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]
+- **MOC Đại số**: [[02-MOC-Dai-So#1️⃣ SỐ PHỨC & ĐA THỨC]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]

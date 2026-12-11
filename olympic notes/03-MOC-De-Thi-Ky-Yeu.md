@@ -1,5 +1,5 @@
 ---
-title: "MOC Thi Yếu OLP"
+title: "MOC Đề Thi & Kỷ Yếu OLP"
 date: 2026-11-20
 tags:
   - MOC
@@ -7,29 +7,29 @@ tags:
   - de-thi
   - ky-yeu
 aliases:
-  - MOC Thi
+  - MOC Đề Thi
 related:
   - "[[00-MOC-OLP-Main]]"
   - "[[01-MOC-Giai-Tich]]"
   - "[[02-MOC-Dai-So]]"
   - "[[04-MOC-Khoa-2026]]"
 ---
-# MOC THI YẾU OLP
+# MOC ĐỀ THI & KỶ YẾU OLP
 
-**Chiến lược**: Làm đề thật cách tốt nhất hiểu "phong cách OLP". Kỷ yếu giúp hiểu cách chấm, trọng tâm, cạm bẫy.
+**Chiến lược**: Làm đề thật là cách tốt nhất hiểu "phong cách OLP". Kỷ yếu giúp hiểu cách chấm, trọng tâm, cạm bẫy.
 
 ---
 
 ## 📋 DANH SÁCH CHÍNH THỨC (2009-2023)
 
-Xem chi tiết: [[yeu chinh thuc/ky-yeu-olp|Kỷ Yếu OLP Index]]
+Xem chi tiết: [[ky-yeu-olp|Kỷ Yếu OLP Index]]
 
 | Năm | Kỷ yếu chính thức | Trạng thái |
 |-----|-------------------|------------|
-| 2023 | `OTSV2023_Ky_yeu.pdf` | ✅ Parsed |
+| 2023 | `OTSV2023_Ky_yeu.pdf` *(BTC chỉ phát hành đáp án)* | ✅ Parsed |
 | 2022 | `OTSV2022_Ky_yeu.pdf` | ✅ Parsed |
-| 2021 | (thiếu) | ❌ |
-| 2020 | (thiếu) | ❌ |
+| 2021 | *(Không thi do COVID)* | — |
+| 2020 | *(Không thi do COVID)* | — |
 | 2019 | `OTSV2019_Ky_yeu.pdf` | ✅ Parsed |
 | 2018 | `OTSV2018_Ky_yeu.pdf` | ✅ Parsed |
 | 2017 | `OTSV2017_Ky_Yeu.pdf` | ✅ Parsed |
@@ -38,7 +38,7 @@ Xem chi tiết: [[yeu chinh thuc/ky-yeu-olp|Kỷ Yếu OLP Index]]
 | 2014 | `OTSV2014_Ky_yeu.pdf` | ✅ Parsed |
 | 2013 | `OTSV2013_Ky_yeu.pdf` | ✅ Parsed |
 | 2012 | `OTSV2012_Ky_yeu.pdf` | ✅ Parsed |
-| 2011 | (có trong `7 nam de OLP SV 2006-2011.pdf`) | ✅ Parsed |
+| 2011 | *(Chỉ có bản cứng; một phần đề trong `7 nam de OLP SV 2006-2011.pdf`)* | ✅ Parsed |
 | 2010 | `OTSV2010_Ky_yeu.pdf` | ✅ Parsed |
 | 2009 | `OTSV2009_Ky_yeu.PDF` | ✅ Parsed |
 
@@ -70,14 +70,14 @@ Week 2: 2017, 2016, 2015, 2014, 2013, 2012, 2010, 2009 (còn lại)
 - Sau đó đối chiếu lời giải trong kỷ yếu
 
 ### Phase 2: Phân Loại & Drill Theo Chủ Đề (2 tuần)
-Dùng cheatsheet trong [[yeu chinh thuc/ky-yeu-olp]] để phân loại bài đã làm:
-- Ma trận Aⁿ / Jordan / Cayley-Hamilton → drill [[tong hop bai giang/luy thua ma tran]]
-- Rank inequalities → drill [[tong hop bai giang/rank cua ma tran]]
-- Nilpotent / idempotent / involutory → drill [[tong hop bai giang/BT khong gian vector]]
-- Differential inequalities / Landau → drill [[tong hop bai giang/bai giang ve ham so]]
-- Limit under integral / MVT integrals → drill [[tong hop bai giang/Tai Lieu Giai Tich]]
-- Functional equations → drill [[tong hop bai giang/Giai Tich Van Phu Quoc Tap 2]]
-- Polynomial root inequalities → drill [[tong hop bai giang/bai giang dai so KTQD]]
+Dùng cheatsheet trong [[ky-yeu-olp]] để phân loại bài đã làm:
+- Ma trận Aⁿ / Jordan / Cayley-Hamilton → drill [[luy thua ma tran]]
+- Rank inequalities → drill [[rank cua ma tran]]
+- Nilpotent / idempotent / involutory → drill [[BT khong gian vector]]
+- Differential inequalities / Landau → drill [[bai giang ve ham so]]
+- Limit under integral / MVT integrals → drill [[Tai Lieu Giai Tich]]
+- Functional equations → drill [[Giai Tich Van Phu Quoc Tap 2]]
+- Polynomial root inequalities → drill [[bai giang dai so - KTQD]]
 
 ### Phase 3: Đề Xuất (Proposed Problems) - Chọn Lọc (1 tuần)
 - Mỗi kỷ yếu có 50-100 bài đề xuất
@@ -110,21 +110,21 @@ Tạo note cho từng năm:
 - [ ] Chủ đề 2
 
 ### Lời giải tham khảo
-Link: [[yeu chinh thuc/ky-yeu-olp#{năm}]]
+Link: [[ky yeu + de chinh thuc/ky-yeu-olp#{năm}]]
 ```
 
 ---
 
 ## 🔗 CROSS-LINKS
 
-- [[yeu chinh thuc/ky-yeu-olp]] — Index chi tiết 12 kỷ yếu + cheatsheet
-- [[sach & de thi/sach-de-thi]] — Đề thi 1993-2005 + 2006-2011 (bổ sung)
-- [[2026/olp-2026-lectures]] — Bài giảng 2026 để ôn lý thuyết trước khi làm đề
-- [[tong hop bai giang/README]] — Lý thuyết cốt lõi
+- [[ky-yeu-olp]] — Index chi tiết 12 kỷ yếu + cheatsheet
+- [[sach-de-thi]] — Đề thi 1993-2005 + 2006-2011 (bổ sung)
+- [[olp-2026-lectures]] — Bài giảng 2026 để ôn lý thuyết trước khi làm đề
+- [[olympic notes/tong hop bai giang/README]] — Lý thuyết cốt lõi
 
 ---
 
-## 🏷️ TAG CHO THI
+## 🏷️ TAG CHO ĐỀ THI
 
 `#OLP/de-thi/2023` (theo năm)
 `#OLP/de-thi/vong-1` / `#OLP/de-thi/vong-2` / `#OLP/de-thi/vong-3`

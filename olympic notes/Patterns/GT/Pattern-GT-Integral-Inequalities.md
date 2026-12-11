@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern] Bất đẳng thức tích phân"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-Integral-Inequalities]]"
   - "[[Pattern-GT-Convex-Jensen]]"
   - "[[Pattern-GT-Improper-Integral]]"
@@ -269,5 +269,5 @@ graph TD
 - **File bài tập tương ứng**: [[Pattern-Ex-GT-Integral-Inequalities]]
 - **Chuyên đề Hàm Lồi & BĐT Jensen**: [[Pattern-GT-Convex-Jensen]]
 - **Chuyên đề Tích phân Suy rộng**: [[Pattern-GT-Improper-Integral]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#3️⃣ TÍCH PHÂN]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#3️⃣ TÍCH PHÂN]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

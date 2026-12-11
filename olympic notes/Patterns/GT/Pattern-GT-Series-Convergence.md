@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern] Chuỗi số hội tụ"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-Series-Convergence]]"
   - "[[Pattern-GT-Series-Power]]"
   - "[[Pattern-GT-Uniform-Convergence]]"
@@ -284,5 +284,5 @@ graph TD
 - **Chuyên đề Chuỗi Lũy Thừa**: [[Pattern-GT-Series-Power]]
 - **Chuyên đề Hội Tụ Đều**: [[Pattern-GT-Uniform-Convergence]]
 - **Chuyên đề Khai Triển Tiệm Cận**: [[Pattern-GT-Asymptotic-Expansion]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#2️⃣ CHUỖI SỐ & CHUỖI HÀM]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#2️⃣ CHUỖI SỐ & CHUỖI HÀM]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

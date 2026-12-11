@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern-Ex] Bất đẳng thức vi phân"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-GT-Differential-Inequality]]"
   - "[[Pattern-GT-Linear-ODE]]"
   - "[[Pattern-GT-Integral-Inequalities]]"
@@ -26,12 +26,12 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | GT 2026 Tuần 1 | Bổ đề Gronwall vi phân với nhân tử tích phân biến thiên | ![[obsidian/olpnotes/2026/pdf_sources/Giải tích tuần 1 (PTVP).pdf#page=7]] | 7 | ⭐⭐ | | | $y' \le 2xy + x$ |
-| 2 | GT 2026 Tuần 1 | Bổ đề Gronwall dạng tích phân cơ bản | ![[obsidian/olpnotes/2026/pdf_sources/Giải tích tuần 1 (PTVP).pdf#page=8]] | 8 | ⭐⭐ | | | $u(t) \le 2 + \int_0^t 3u(s) ds$ |
-| 3 | Kỷ yếu 2023 | GT Bảng A C2 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐ | | | So sánh dao động Sturm cho $y'' + x^2 y = 0$ |
-| 4 | Kỷ yếu 2022 | GT Bảng B C2 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=26]] | 26 | ⭐⭐⭐ | | | Gronwall phi tuyến $u' \le u^2$ và thời gian nổ nghiệm |
-| 5 | Kỷ yếu 2020 | GT Bảng A C3 | ![[OTSV2020_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐ | | | Bổ đề Bihari-LaSalle cho $u' \le t u^p$ ($p > 1$) |
-| 6 | `Tai Lieu Giai Tich.pdf` | Tính duy nhất nghiệm PTVP qua Bổ đề Gronwall | ![[obsidian/olpnotes/tong hop bai giang/Tai Lieu Giai Tich.pdf#page=70]] | 70 | ⭐⭐ | | | Điều kiện Lipschitz |
+| 1 | GT 2026 Tuần 1 | Bổ đề Gronwall vi phân với nhân tử tích phân biến thiên | *(Chưa có PDF: `Giải tích tuần 1 (PTVP).pdf`)* | 7 | ⭐⭐ | | | $y' \le 2xy + x$ |
+| 2 | GT 2026 Tuần 1 | Bổ đề Gronwall dạng tích phân cơ bản | *(Chưa có PDF: `Giải tích tuần 1 (PTVP).pdf`)* | 8 | ⭐⭐ | | | $u(t) \le 2 + \int_0^t 3u(s) ds$ |
+| 3 | Kỷ yếu 2023 | GT Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐ | | | So sánh dao động Sturm cho $y'' + x^2 y = 0$ |
+| 4 | Kỷ yếu 2022 | GT Bảng B C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=26]] | 26 | ⭐⭐⭐ | | | Gronwall phi tuyến $u' \le u^2$ và thời gian nổ nghiệm |
+| 5 | Kỷ yếu 2020 | GT Bảng A C3 | *(Chưa có PDF: `OTSV2020_Ky_yeu.pdf`)* | 18 | ⭐⭐⭐ | | | Bổ đề Bihari-LaSalle cho $u' \le t u^p$ ($p > 1$) |
+| 6 | `Tai Lieu Giai Tich.pdf` | Tính duy nhất nghiệm PTVP qua Bổ đề Gronwall | ![[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=70]] | 70 | ⭐⭐ | | | Điều kiện Lipschitz |
 | 7 | Tuyển tập OLP | Nổ nghiệm siêu tuyến tính $y' \ge y^{1+\alpha}$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Thời gian nổ $T^* \le \frac{1}{\alpha y_0^\alpha}$ |
 | 8 | Tuyển tập OLP | Bất đẳng thức tích phân phi tuyến $u(t) \le 1 + \int_0^t u(s)^2 ds$ | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Chuyển đổi sang PTVP tương đương |
 | 9 | Tuyển tập OLP | Ước lượng khoảng cách không điểm của nghiệm Airy | Tuyển chọn OLP | - | ⭐⭐⭐ | | | So sánh Sturm với hàm điều hòa |
@@ -294,5 +294,5 @@ related:
 - **File lý thuyết**: [[Pattern-GT-Differential-Inequality]]
 - **Chuyên đề PTVP Tuyến tính**: [[Pattern-GT-Linear-ODE]]
 - **Chuyên đề Bất đẳng thức tích phân**: [[Pattern-GT-Integral-Inequalities]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#1️⃣ PTVP]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#1️⃣ PTVP]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

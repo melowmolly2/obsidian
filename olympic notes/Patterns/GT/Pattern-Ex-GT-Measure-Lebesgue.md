@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern-Ex] Đo lường & Lebesgue"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-GT-Measure-Lebesgue]]"
 ---
 
@@ -24,13 +24,13 @@ related:
 
 | STT | Nguồn | Bài | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|-----|----------|-------|--------|------------|----------|-------------|
-| 1 | GT 2026 Tuần 4 | MCT cơ bản | ![[obsidian/olpnotes/2026/pdf_sources/Giải tích trên lớp tuần 4 (Đo lường Lebesgue).pdf#page=3]] | 3 | ⭐⭐ | | | $\lim \int f_n$, $f_n \uparrow$ |
-| 2 | GT 2026 Tuần 5 | DCT cơ bản | ![[obsidian/olpnotes/2026/pdf_sources/Giải tích trên lớp tuần 5 (Đo lường Lebesgue tiếp).pdf#page=4]] | 4 | ⭐⭐⭐ | | | Tìm hàm chặn $g \in L^1$ |
-| 3 | GT 2026 Tuần 5 | Fatou lemma | ![[obsidian/olpnotes/2026/pdf_sources/Giải tích trên lớp tuần 5 (Đo lường Lebesgue tiếp).pdf#page=6]] | 6 | ⭐⭐ | | | Bất đẳng thức $\int \liminf \le \liminf \int$ |
-| 4 | Kỷ yếu 2023 | Bảng A C2 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐⭐ | | | DCT + Fubini |
-| 5 | Kỷ yếu 2022 | Bảng B C3 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=22]] | 22 | ⭐⭐⭐⭐ | | | L^p spaces, Hölder, Minkowski |
-| 6 | Kỷ yếu 2019 | Bảng A C2 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Fubini-Tonelli đổi thứ tự tích phân |
-| 7 | `Tai Lieu Giai Tich.pdf` | Chương đo lường | ![[obsidian/olpnotes/tong hop bai giang/Tai Lieu Giai Tich.pdf#page=90]] | 90 | ⭐⭐ | | | Các bài tập MCT, DCT, Fatou cơ bản |
+| 1 | GT 2026 Tuần 4 | MCT cơ bản | *(Chưa có PDF: `Giải tích trên lớp tuần 4 (Đo lường Lebesgue).pdf`)* | 3 | ⭐⭐ | | | $\lim \int f_n$, $f_n \uparrow$ |
+| 2 | GT 2026 Tuần 5 | DCT cơ bản | *(Chưa có PDF: `Giải tích trên lớp tuần 5 (Đo lường Lebesgue tiếp).pdf`)* | 4 | ⭐⭐⭐ | | | Tìm hàm chặn $g \in L^1$ |
+| 3 | GT 2026 Tuần 5 | Fatou lemma | *(Chưa có PDF: `Giải tích trên lớp tuần 5 (Đo lường Lebesgue tiếp).pdf`)* | 6 | ⭐⭐ | | | Bất đẳng thức $\int \liminf \le \liminf \int$ |
+| 4 | Kỷ yếu 2023 | Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐⭐ | | | DCT + Fubini |
+| 5 | Kỷ yếu 2022 | Bảng B C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=22]] | 22 | ⭐⭐⭐⭐ | | | L^p spaces, Hölder, Minkowski |
+| 6 | Kỷ yếu 2019 | Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Fubini-Tonelli đổi thứ tự tích phân |
+| 7 | `Tai Lieu Giai Tich.pdf` | Chương đo lường | ![[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=90]] | 90 | ⭐⭐ | | | Các bài tập MCT, DCT, Fatou cơ bản |
 
 ---
 
@@ -200,7 +200,7 @@ related:
 > - Nếu không dùng được MCT/DCT $\to$ dùng **Fatou** (chỉ cho bất đẳng thức).
 > 
 > **Bước 4: Kiểm tra điều kiện định lý đã chọn**
-> (Ví dụ DCT: Chứng minh $g \in L^1$, t.е. $\int_X g d\mu < \infty$)
+> (Ví dụ DCT: Chứng minh $g \in L^1$, tức là $\int_X g d\mu < \infty$)
 > 
 > **Bước 5: Áp dụng định lý đổi limit**
 > Theo định lý \dots, ta có:
@@ -216,5 +216,5 @@ related:
 ## 7. LIÊN KẾT
 
 - **File lý thuyết**: [[Pattern-GT-Measure-Lebesgue]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#5️⃣ ĐO LƯỜNG & LEBESGUE]]
-- **INDEX Patterns**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#5️⃣ ĐO LƯỜNG & LEBESGUE]]
+- **INDEX Patterns**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern] Đo lường & Lebesgue"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-Measure-Lebesgue]]"
   - "[[Pattern-GT-Measure-Convergence]]"
 ---
@@ -131,8 +131,8 @@ related:
 - $L^p$ là **không gian Banach** (hoàn chỉnh) $\forall p \in [1,\infty]$
 - $L^2$ là **không gian Hilbert** (có tích vô hướng $\langle f,g \rangle = \int fg$)
 - Nếu $\mu(X) < \infty$: $L^q \subset L^p$ khi $1 \le p \le q \le \infty$ (ngược với $\mathbb{R}^n$)
-- **Hàm đơn giản**稠密 trong $L^p$ ($p < \infty$)
-- **Hàm liên tục có حامل nhỏ** (compactly supported)稠密 trong $L^p(\mathbb{R}^n)$
+- **Hàm đơn giản** trù mật trong $L^p$ ($p < \infty$)
+- **Hàm liên tục có giá compact** (compactly supported) trù mật trong $L^p(\mathbb{R}^n)$
 
 ### 2.7. Mối liên hệ L^p với các định lý hội tụ
 
@@ -243,7 +243,7 @@ related:
 > - Nếu không dùng được MCT/DCT $\to$ dùng **Fatou** (chỉ cho bất đẳng thức).
 > 
 > **Bước 4: Kiểm tra điều kiện định lý đã chọn**
-> (Ví dụ DCT: Chứng minh $g \in L^1$, t.е. $\int_X g d\mu < \infty$)
+> (Ví dụ DCT: Chứng minh $g \in L^1$, tức là $\int_X g d\mu < \infty$)
 > 
 > **Bước 5: Áp dụng định lý đổi limit**
 > Theo định lý \dots, ta có:
@@ -259,9 +259,9 @@ related:
 ## 7. LIÊN KẾT
 
 - **File bài tập**: [[Pattern-Ex-GT-Measure-Lebesgue]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#5️⃣ ĐO LƯỜNG & LEBESGUE]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#5️⃣ ĐO LƯỜNG & LEBESGUE]]
 - **Kỷ yếu liên quan**: 
-  - [[ky yeu chinh thuc/ky-yeu-olp#GT 2023 Bảng A C2]] - MCT, DCT, Fatou
-  - [[ky yeu chinh thuc/ky-yeu-olp#GT 2022 Bảng B C3]] - Fubini, L^p
-  - [[ky yeu chinh thuc/ky-yeu-olp#GT 2026 Tuần 4-5]] - Đo lường Lebesgue cơ bản
-- **INDEX Patterns**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+  - [[ky-yeu-olp#GT 2023 Bảng A C2]] - MCT, DCT, Fatou
+  - [[ky-yeu-olp#GT 2022 Bảng B C3]] - Fubini, L^p
+  - [[ky-yeu-olp#GT 2026 Tuần 4-5]] - Đo lường Lebesgue cơ bản
+- **INDEX Patterns**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

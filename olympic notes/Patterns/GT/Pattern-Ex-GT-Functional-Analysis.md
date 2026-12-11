@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern-Ex] Giải tích hàm"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-GT-Functional-Analysis]]"
 ---
 
@@ -24,11 +24,11 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | Kỷ yếu 2023 | GT Bảng A C3 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=24]] | 24 | ⭐⭐⭐ | | | Toán tử đường chéo compact & Phổ trên $\ell^2$ |
-| 2 | Kỷ yếu 2022 | GT Bảng B C2 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=26]] | 26 | ⭐⭐⭐ | | | Hội tụ yếu của họ hàm lượng giác trong $L^2$ |
-| 3 | Kỷ yếu 2019 | GT Bảng A C2 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐⭐ | | | Định lý tách Hahn-Banach cho tập lồi |
-| 4 | Kỷ yếu 2018 | GT Bảng B C3 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐ | | | Tính compact sao yếu Banach-Alaoglu |
-| 5 | GT 2026 Tuần 5 | Phiếm hàm tuyến tính liên tục | ![[obsidian/olpnotes/2026/pdf_sources/Giải tích trên lớp tuần 5 (Chuỗi số, dãy hàm chuỗi hàm).pdf#page=10]] | 10 | ⭐⭐ | | | Tính chuẩn phiếm hàm trên $C([0, 1])$ |
+| 1 | Kỷ yếu 2023 | GT Bảng A C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=24]] | 24 | ⭐⭐⭐ | | | Toán tử đường chéo compact & Phổ trên $\ell^2$ |
+| 2 | Kỷ yếu 2022 | GT Bảng B C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=26]] | 26 | ⭐⭐⭐ | | | Hội tụ yếu của họ hàm lượng giác trong $L^2$ |
+| 3 | Kỷ yếu 2019 | GT Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐⭐ | | | Định lý tách Hahn-Banach cho tập lồi |
+| 4 | Kỷ yếu 2018 | GT Bảng B C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐ | | | Tính compact sao yếu Banach-Alaoglu |
+| 5 | GT 2026 Tuần 5 | Phiếm hàm tuyến tính liên tục | ![[olympic notes/2026/pdf_sources/Giải tích trên lớp tuần 5 (Chuỗi số, dãy hàm và chuối hàm).pdf#page=10]] | 10 | ⭐⭐ | | | Tính chuẩn phiếm hàm trên $C([0, 1])$ |
 | 6 | Giáo trình OLP | Biểu diễn Riesz & Phương trình biến phân | Tuyển tập OLP | - | ⭐⭐⭐ | | | Bổ đề Lax-Milgram trong không gian Hilbert |
 | 7 | Tuyển chọn OLP | Toán tử dịch chuyển (Shift operator) | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Tính phổ của toán tử dịch chuyển phải $S$ |
 | 8 | Nâng cao | Định lý đồ thị đóng | Tuyển tập OLP | - | ⭐⭐⭐⭐ | | | Ứng dụng chứng minh toán tử vi phân liên tục |
@@ -174,5 +174,5 @@ related:
 ## 7. LIÊN KẾT
 
 - **File lý thuyết**: [[Pattern-GT-Functional-Analysis]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#7️⃣ GIẢI TÍCH HÀM]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#7️⃣ GIẢI TÍCH HÀM]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

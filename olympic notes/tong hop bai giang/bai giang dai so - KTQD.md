@@ -11,13 +11,13 @@ tags:
   - OLP/cheo-hoa
   - OLP/da-thuc-doi-xung
 related:
-  - "[[../02-MOC-Dai-So]]"
+  - "[[02-MOC-Dai-So]]"
   - "[[tai lieu dai so]]"
   - "[[luy thua ma tran]]"
   - "[[rank cua ma tran]]"
   - "[[BT tong hop ma tran]]"
-  - "[[tong hop bai giang/dai so 2006-2011]]"
-source: obsidian/olpnotes/tong hop bai giang/bai giang dai so - KTQD.pdf
+  - "[[dai 2006-2011]]"
+source: olympic notes/tong hop bai giang/bai giang dai so - KTQD.pdf
 author: Tài liệu hướng dẫn đội tuyển OLP 2011-2012 - ĐH Kinh Tế Quốc Dân
 ---
 
@@ -304,14 +304,14 @@ Các bài về:
 
 | MOC / Note | Nội dung liên quan |
 |------------|-------------------|
-| [[../02-MOC-Dai-So]] | MOC Đại số tổng quát |
+| [[02-MOC-Dai-So]] | MOC Đại số tổng quát |
 | [[tai lieu dai so]] | Lý thuyết + Bài tập Đại số |
 | [[luy thua ma tran]] | 7 phương pháp tính $A^n$ |
 | [[rank cua ma tran]] | Hạng ma trận chuyên sâu |
 | [[BT tong hop ma tran]] | 200+ bài tập ma trận |
-| [[tong hop bai giang/dai so 2006-2011]] | 6 đề thi OLP Đại số |
+| [[dai 2006-2011]] | 6 đề thi OLP Đại số |
 | [[bai giang ve ma tran]] | Bài giảng ma trận khác |
-| [[../Templates/Formula-Cheatsheet-Template]] | Mẫu cheatsheet Đại số |
+| [[Formula-Cheatsheet-Template]] | Mẫu cheatsheet Đại số |
 
 ---
 

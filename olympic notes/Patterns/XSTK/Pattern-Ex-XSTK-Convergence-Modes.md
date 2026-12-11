@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern-Ex] Probability Convergence"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-XSTK-Convergence-Modes]]"
 ---
 
@@ -23,11 +23,11 @@ related:
 
 | STT | Nguồn | Bài | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|-----|----------|-------|--------|------------|----------|-------------|
-| 1 | Kỷ yếu 2023 | XSTK Bảng A C1 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=30]] | 30 | ⭐⭐ | | | In prob vs a.s. |
-| 2 | Kỷ yếu 2022 | XSTK Bảng B C1 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=28]] | 28 | ⭐⭐⭐ | | | LLN/CLT |
-| 3 | Kỷ yếu 2019 | XSTK Bảng A C1 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=20]] | 20 | ⭐⭐⭐ | | | Characteristic function |
-| 4 | Kỷ yếu 2018 | XSTK Bảng B C2 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=22]] | 22 | ⭐⭐⭐ | | | Martingale cơ bản |
-| 5 | `Tai Lieu XSTK.pdf` | Chương 4 | ![[obsidian/olpnotes/tong hop bai giang/Tai Lieu XSTK.pdf#page=40]] | 40 | ⭐⭐ | | | Tổng hợp |
+| 1 | Kỷ yếu 2023 | XSTK Bảng A C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=30]] | 30 | ⭐⭐ | | | In prob vs a.s. |
+| 2 | Kỷ yếu 2022 | XSTK Bảng B C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=28]] | 28 | ⭐⭐⭐ | | | LLN/CLT |
+| 3 | Kỷ yếu 2019 | XSTK Bảng A C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=20]] | 20 | ⭐⭐⭐ | | | Characteristic function |
+| 4 | Kỷ yếu 2018 | XSTK Bảng B C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=22]] | 22 | ⭐⭐⭐ | | | Martingale cơ bản |
+| 5 | `Tai Lieu XSTK.pdf` | Chương 4 | *(Chưa có PDF: `Tai Lieu XSTK.pdf`)* | 40 | ⭐⭐ | | | Tổng hợp |
 | 6 | Tự tạo | $X_n = \frac{1}{n} \sum_{i=1}^n Y_i$, $Y_i \sim Cauchy$ | | | ⭐⭐⭐ | | | Không có LLN/CLT |
 | 7 | Tự tạo | $X_n \xrightarrow{P} X$, $Y_n \xrightarrow{P} Y \Rightarrow X_n+Y_n \xrightarrow{P} X+Y$ | | | ⭐⭐ | | | Slutsky |
 | 8 | Tự tạo | $\phi_X(t) = e^{-|t|}$ tìm phân phối | | | ⭐⭐ | | | Cauchy |
@@ -208,5 +208,5 @@ $f_X(x) = \frac{1}{\pi(1+x^2)}$.
 ## 6. LIÊN KẾT
 
 - **File lý thuyết**: [[Pattern-XSTK-Convergence-Modes]]
-- **MOC**: [[03-MOC-XSTK#1️⃣ HỘI TỤ & LLN/CLT]]
-- **Kỷ yếu pattern**: [[ky yeu chinh thuc/ky-yeu-olp#XSTK / Hội tụ / LLN / CLT / Hàm đặc trưng]]
+- **MOC**: [[Pattern-GT-Probability]]
+- **Kỷ yếu pattern**: [[ky-yeu-olp#XSTK / Hội tụ / LLN / CLT / Hàm đặc trưng]]

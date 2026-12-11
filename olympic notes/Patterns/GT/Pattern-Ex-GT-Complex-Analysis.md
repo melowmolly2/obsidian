@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern-Ex] Phức biến"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-GT-Complex-Analysis]]"
   - "[[Pattern-GT-Complex-Residue]]"
 ---
@@ -25,13 +25,13 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|--------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | GT 2026 Tuần 4 | Tích phân hữu tỷ trên $\mathbb{R}$ | ![[../../2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf#page=15]] | 15 | ⭐⭐ | | | $\int_{-\infty}^\infty \frac{dx}{x^2+1}$ |
-| 2 | GT 2026 Tuần 4 | Tích phân lượng giác $[0, 2\pi]$ | ![[../../2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf#page=16]] | 16 | ⭐⭐⭐ | | | $\int_0^{2\pi} \frac{d\theta}{5+4\cos\theta}$ |
-| 3 | Kỷ yếu 2023 | GT Bảng A C2 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐ | | | Định lý thặng dư hai cực điểm |
-| 4 | Kỷ yếu 2022 | GT Bảng B C2 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=26]] | 26 | ⭐⭐⭐ | | | Khai triển chuỗi Laurent đa vùng |
-| 5 | Kỷ yếu 2019 | GT Bảng A C3 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐ | | | Ánh xạ bảo giác nửa đĩa lên đĩa đơn vị |
-| 6 | Kỷ yếu 2018 | GT Bảng B C3 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐ | | | Đếm nghiệm bằng định lý Rouché |
-| 7 | `Tai Lieu Giai Tich.pdf` | Bài tập chương 9 | ![[obsidian/olpnotes/tong hop bai giang/Tai Lieu Giai Tich.pdf#page=90]] | 90 | ⭐⭐ | | | Tổng hợp thặng dư & ánh xạ |
+| 1 | GT 2026 Tuần 4 | Tích phân hữu tỷ trên $\mathbb{R}$ | ![[olympic notes/2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf#page=15]] | 15 | ⭐⭐ | | | $\int_{-\infty}^\infty \frac{dx}{x^2+1}$ |
+| 2 | GT 2026 Tuần 4 | Tích phân lượng giác $[0, 2\pi]$ | ![[olympic notes/2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf#page=16]] | 16 | ⭐⭐⭐ | | | $\int_0^{2\pi} \frac{d\theta}{5+4\cos\theta}$ |
+| 3 | Kỷ yếu 2023 | GT Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐ | | | Định lý thặng dư hai cực điểm |
+| 4 | Kỷ yếu 2022 | GT Bảng B C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=26]] | 26 | ⭐⭐⭐ | | | Khai triển chuỗi Laurent đa vùng |
+| 5 | Kỷ yếu 2019 | GT Bảng A C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐ | | | Ánh xạ bảo giác nửa đĩa lên đĩa đơn vị |
+| 6 | Kỷ yếu 2018 | GT Bảng B C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐ | | | Đếm nghiệm bằng định lý Rouché |
+| 7 | `Tai Lieu Giai Tich.pdf` | Bài tập chương 9 | ![[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=90]] | 90 | ⭐⭐ | | | Tổng hợp thặng dư & ánh xạ |
 | 8 | OLP Kinh điển | Tích phân Dirichlet | Tuyển tập OLP | - | ⭐⭐⭐ | | | $\int_0^\infty \frac{\sin x}{x} dx$ (tránh kỳ dị tại 0) |
 | 9 | OLP Nâng cao | Tích phân Mellin | Tuyển tập OLP | - | ⭐⭐⭐⭐ | | | $\int_0^\infty \frac{x^{p-1}}{1+x} dx$ (Contour chìa khóa) |
 | 10 | Cơ sở | Phân loại điểm kỳ dị | Giáo trình phức | - | ⭐⭐ | | | $e^{1/z}, \frac{\sin z}{z}, \frac{1}{z(z-1)}$ |
@@ -206,5 +206,5 @@ related:
 
 - **File lý thuyết**: [[Pattern-GT-Complex-Analysis]]
 - **Chuyên đề thặng dư**: [[Pattern-GT-Complex-Residue]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#5️⃣ PHỨC BIẾN]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#5️⃣ PHỨC BIẾN]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

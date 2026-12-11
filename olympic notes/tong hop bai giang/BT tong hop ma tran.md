@@ -6,7 +6,7 @@ folder: "tong hop bai giang"
 
 # Bài Tập Tổng Hợp Ma Trận - Olympic Toán
 
-> **Nguồn**: `obsidian/olpnotes/tong hop bai giang/BT tong hop ma tran.pdf`  
+> **Nguồn**: `olympic notes/tong hop bai giang/BT tong hop ma tran.pdf`  
 > **Nội dung**: 270+ bài tập từ các kỳ thi Olympic Toán (1993-2011+) bao gồm: Ma trận, Định thức, Hạng, Giá trị riêng, Đa thức, Không gian vector  
 > **Độ khó**: Olympic Sinh viên / Học sinh giỏi / ĐHSP - Rất đầy đủ, có hướng dẫn giải chi tiết
 
@@ -318,13 +318,13 @@ Tₙ(x) = 2x Tₙ₋₁(x) - Tₙ₋₂(x)
 ## 🔗 Cross-Links Vault
 
 ### Notes Cùng Chủ Đề
-- [[bai giang dai DHSP HCM]] — Đại số tuyến tính DHSP (9 bài giảng)
-- [[bai giang dai so KTQD]] — KTQD OLP 2011-2012
+- [[bai giang dai so - DHSP HCM]] — Đại số tuyến tính DHSP (9 bài giảng)
+- [[bai giang dai so - KTQD]] — KTQD OLP 2011-2012
 - [[bai giang ve ma tran]] — Ma trận Olympic
 - [[BT khong gian vector]] — Vector spaces, Jordan, spectral
 - [[tai lieu dai so]] — Nilpotent, eigenvalues, bài tập Olympic SV
-- [[luy thua tran]] — 7 phương pháp $A^n$ + 12 bài OLP
-- [[rank cua tran]] — Hạng ma trận (file riêng)
+- [[luy thua ma tran]] — 7 phương pháp $A^n$ + 12 bài OLP
+- [[rank cua ma tran]] — Hạng ma trận (file riêng)
 - [[Ung Dung Caley - Hamilton]] — Cayley-Hamilton chuyên sâu
 
 ### Tags Tìm Kiếm
@@ -364,14 +364,14 @@ Tₙ(x) = 2x Tₙ₋₁(x) - Tₙ₋₂(x)
 1. **Làm lại 15 bài** không nhìn lời giải: B1, B4, B20, B23, B91, B94, B97, B135, B161, B165, B181, B182, B214, B216, B224 (2h)
 2. **Viết cheatsheet** 1 trang A4: Rank inequalities + Determinant special forms + Eigenvalue patterns + Polynomial interpolation + Chebyshev
 3. **So sánh với [[bai giang ve ma tran]]** — Overlap lớn, file này là kho bài tập, file kia có lý thuyết
-4. **So sánh với [[luy thua tran]]** — 7 phương pháp $A^n$, file này có bài tập lũy thừa trong phần 1
+4. **So sánh với [[luy thua ma tran]]** — 7 phương pháp $A^n$, file này có bài tập lũy thừa trong phần 1
 5. **Tìm thêm bài OLP** dùng Chebyshev/Markov inequalities — nâng cao nhưng powerful
 
 ---
 
 ## 📂 File Structure
 ```
-obsidian/olpnotes/tong hop bai giang/
+olympic notes/tong hop bai giang/
 ├── BT tong hop ma tran.md           ← THIS FILE
 ├── BT tong hop ma tran.pdf          ← Source
 ├── bai giang ve ham so.md           ← Analysis

@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern] Hàm lồi và BĐT Jensen"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-Convex-Jensen]]"
   - "[[Pattern-GT-Integral-Inequalities]]"
   - "[[Pattern-GT-Taylor-Remainder]]"
@@ -286,5 +286,5 @@ graph TD
 - **File bài tập tương ứng**: [[Pattern-Ex-GT-Convex-Jensen]]
 - **Chuyên đề Bất đẳng thức tích phân**: [[Pattern-GT-Integral-Inequalities]]
 - **Chuyên đề Khai triển Taylor**: [[Pattern-GT-Taylor-Remainder]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#2️⃣ ĐẠO HÀM & VI PHÂN]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#2️⃣ ĐẠO HÀM & VI PHÂN]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

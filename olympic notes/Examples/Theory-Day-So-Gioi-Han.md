@@ -6,13 +6,13 @@ tags:
   - OLP/giai-tich
   - OLP/day-so-gioi-han
 related:
-  - "[[../01-MOC-Giai-Tich#1️⃣ DÃY SỐ & HÀM SỐ]]"
-  - "[[../04-MOC-Khoa-2026#🟢 GIAI ĐOẠN 1: TRƯỚC ĐỢT 1]]"
+  - "[[01-MOC-Giai-Tich#1️⃣ DÃY SỐ & HÀM SỐ]]"
+  - "[[04-MOC-Khoa-2026#🟢 GIAI ĐOẠN 1: TRƯỚC ĐỢT 1]]"
 ---
 
 # 🎯 Dãy số & Giới hạn
 
-> **Nguồn**: `2026/Trước đợt 1/Giải tích tuần 1 (Tính liên tục của hàm số).pdf` + `Van Phu Quoc Tap 1`
+> **Nguồn**: `2026/pdf_sources/Giải tích tuần 1 (Tính liên tục của hàm số).pdf` + `Van Phu Quoc Tap 1`
 > **Mức độ**: Cơ bản - **Bắt buộc nắm vững 100%**
 > **Ưu tiên OLP**: ⭐⭐⭐⭐⭐ / 5 (Xuất hiện mọi đề, nền tảng cho toàn bộ GT)
 
@@ -52,7 +52,7 @@ related:
 
 > [!tip] **Quy trình chuẩn**
 > 1. **Nhận dạng**: Dãy số / Hàm số / Dạng bất định
-> 2. **Thử trực tiếp**: Thay $n\to\infty$, xem có dạng 확 định không
+> 2. **Thử trực tiếp**: Thay $n\to\infty$, xem có dạng xác định không
 > 3. **Nếu dạng bất định** ($\frac{0}{0}, \frac{\infty}{\infty}, 0\cdot\infty, \infty-\infty, 1^\infty, 0^0, \infty^0$):
 >    - **Dãy**: Cesàro-Stolz, kẹp, biến đổi về giới hạn nổi tiếng, $\ln$ cho dạng lũy thừa
 >    - **Hàm**: L'Hospital, Taylor, biến đổi, kẹp
@@ -87,7 +87,7 @@ related:
 
 | Cạm bẫy | Mô tả | Cách tránh | Note sai lầm |
 |---------|-------|------------|--------------|
-| 1. **Quên DK Cesàro-Stolz** | $b_n$ phải **tăng chặt** VÀ $b_n \to \infty$ | Luôn kiểm tra 2 điều kiện trước khi áp dụng | [[OLP/sai-lam/Cesaro-Stolz-DK]] |
+| 1. **Quên DK Cesàro-Stolz** | $b_n$ phải **tăng chặt** VÀ $b_n \to \infty$ | Luôn kiểm tra 2 điều kiện trước khi áp dụng | [[Mistake-Cesaro-Stolz-DK]] |
 | 2. **Nhầm $\limsup$ vs $\sup$** | $\limsup$ là limit của sup đuôi, không phải sup toàn dãy | Vẽ đồ thị dãy, hiểu $\limsup$ = limit điểm tích lũy lớn nhất | |
 | 3. **Dùng L'Hospital cho dãy** | L'Hospital chỉ cho **hàm số**, không dùng trực tiếp cho dãy | Dãy $\to$ Cesàro-Stolz hoặc biến đổi về hàm | |
 | 4. **Quên kiểm tra đơn điệu** | Weierstrass cần đơn điệu + chặn | Luôn chứng minh 2 điều kiện | |
@@ -115,7 +115,7 @@ related:
 | **Đạo hàm** | $\lim_{h\to 0} \frac{f(x+h)-f(x)}{h}$ - bản chất là limit | [[Theory-Dao-Ham]] |
 | **Tích phân** | Tích phân Riemann = limit tổng Riemann | [[Theory-Tich-Phan]] |
 | **Chuỗi số** | $\sum a_n$ hội tụ $\iff$ dãy tổng phần $S_n$ hội tụ | [[Theory-Chuoi-So]] |
-| **Không gian metrix** | Giới hạn tổng quát hóa trong metric space | [[Theory-Khong-Gian-Metrix]] |
+| **Không gian metric** | Giới hạn tổng quát hóa trong metric space | [[Theory-Khong-Gian-Metrix]] |
 
 ---
 

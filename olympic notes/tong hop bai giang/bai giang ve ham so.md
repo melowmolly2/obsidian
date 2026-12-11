@@ -6,7 +6,7 @@ folder: "tong hop bai giang"
 
 # Bài Giảng Về Hàm Số - Lý Thuyết & Bài Tập OLP
 
-> **Nguồn**: `obsidian/olpnotes/tong hop bai giang/bai giang ve ham so.pdf`  
+> **Nguồn**: `olympic notes/tong hop bai giang/bai giang ve ham so.pdf`  
 > **Chủ đề**: Các định lý giá trị trung bình, khai triển Taylor, quy tắc L'Hospital, mối liên hệ nguyên hàm - tích phân, bài tập Olympic
 
 ---
@@ -129,7 +129,7 @@ d/dx ∫_{α(x)}^{β(x)} f(t)dt = f(β(x))β'(x) - f(α(x))α'(x)
 
 ### Bất Đẳng Thức Cauchy-Schwarz (cho đạo hàm)
 ```
-M₁ ≤ √(2 M₀ M₂)  где Mₖ = sup|f⁽ᵏ⁾|
+M₁ ≤ √(2 M₀ M₂)  với Mₖ = sup|f⁽ᵏ⁾|
 ```
 
 ---
@@ -137,14 +137,14 @@ M₁ ≤ √(2 M₀ M₂)  где Mₖ = sup|f⁽ᵏ⁾|
 ## 🔗 Cross-Links (Liên Kết Vault)
 
 ### Notes Cùng Chủ Đề
-- [[A collection limits]] — 82 bài limit, bổ sung L'Hospital/Taylor
+- [[A collection of limits]] — 82 bài limit, bổ sung L'Hospital/Taylor
 - [[giai tich 2006-2012]] — 35 bài Olympic Giải tích 2006-2012
 - [[BDT tich phan 1]] / [[BDT tich phan 2]] — Bất đẳng thức tích phân
 - [[Ly Thuyet Chuoi]] — Lý thuyết chuỗi (Taylor series mở rộng)
 
 ### Kỹ Thuật Liên Quan
-- [[bai giang dai DHSP HCM]] — Đại số tuyến tính (vector space, linear map)
-- [[luy thua tran]] — Lũy thừa ma trận (Cayley-Hamilton, Jordan)
+- [[bai giang dai so - DHSP HCM]] — Đại số tuyến tính (vector space, linear map)
+- [[luy thua ma tran]] — Lũy thừa ma trận (Cayley-Hamilton, Jordan)
 - [[Ung Dung Caley - Hamilton]] — Ứng dụng Cayley-Hamilton
 
 ### Tags untuk Tìm Kiếm
@@ -172,14 +172,14 @@ M₁ ≤ √(2 M₀ M₂)  где Mₖ = sup|f⁽ᵏ⁾|
 ### Next Steps
 1. **Làm lại B2.1 B3, B5, B6, B8** không nhìn lời giải (30')
 2. **Viết cheatsheet** 1 trang A4: MVT toolkit + Taylor forms + Landau inequality
-3. **Link sang [[A collection limits]]** — so sánh cách dùng L'Hospital vs Taylor cho cùng bài limit
+3. **Link sang [[A collection of limits]]** — so sánh cách dùng L'Hospital vs Taylor cho cùng bài limit
 4. **Tìm thêm bài OLP** dạng "f'' ≥ f" (bất đẳng thức vi phân) — pattern B2.1 B10
 
 ---
 
 ## 📂 File Structure
 ```
-obsidian/olpnotes/tong hop bai giang/
+olympic notes/tong hop bai giang/
 ├── bai giang ve ham so.md          ← THIS FILE
 ├── bai giang ve ham so.pdf         ← Source
 ├── bai giang dai DHSP HCM.md       ← Linear Algebra

@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern-Ex] Lý thuyết số"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-DS-Number-Theory]]"
   - "[[Pattern-DS-Ring-Theory]]"
   - "[[Pattern-DS-Group-Representation]]"
@@ -26,13 +26,13 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | DS 2026 Tuần 1 | Giải hệ phương trình đồng dư CRT | ![[obsidian/olpnotes/2026/pdf_sources/Đại trên lớp tuần 1 (Number Theory).pdf#page=5]] | 5 | ⭐⭐ | | | CRT ba modulo nguyên tố cùng nhau |
-| 2 | DS 2026 Tuần 1 | Tính ký hiệu Legendre & Luật tương hỗ | ![[obsidian/olpnotes/2026/pdf_sources/Đại trên lớp tuần 1 (Number Theory).pdf#page=6]] | 6 | ⭐⭐⭐ | | | Đảo dấu modulo 4 |
-| 3 | Kỷ yếu 2023 | ĐS Bảng A C1 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=8]] | 8 | ⭐⭐⭐ | | | Căn nguyên thủy modulo số nguyên tố |
-| 4 | Kỷ yếu 2022 | ĐS Bảng B C1 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐⭐ | | | Giải phương trình Pell $x^2 - 2y^2 = 1$ |
-| 5 | Kỷ yếu 2019 | ĐS Bảng A C1 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=6]] | 6 | ⭐⭐⭐ | | | Cấp của phần tử và Định lý Euler |
-| 6 | Kỷ yếu 2018 | ĐS Bảng A C1 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=8]] | 8 | ⭐⭐⭐ | | | Điều kiện có nghiệm của $x^2 \equiv -3 \pmod p$ |
-| 7 | `Ung Dung Caley - Hamilton.pdf` | Cấu trúc nhóm $\mathbb{Z}_n^\times$ và số căn nguyên thủy | ![[obsidian/olpnotes/tong hop bai giang/Ung Dung Caley - Hamilton.pdf#page=8]] | 8 | ⭐⭐ | | | $\phi(\phi(n))$ |
+| 1 | DS 2026 Tuần 1 | Giải hệ phương trình đồng dư CRT | *(Chưa có PDF: `Đại trên lớp tuần 1 (Number Theory).pdf`)* | 5 | ⭐⭐ | | | CRT ba modulo nguyên tố cùng nhau |
+| 2 | DS 2026 Tuần 1 | Tính ký hiệu Legendre & Luật tương hỗ | *(Chưa có PDF: `Đại trên lớp tuần 1 (Number Theory).pdf`)* | 6 | ⭐⭐⭐ | | | Đảo dấu modulo 4 |
+| 3 | Kỷ yếu 2023 | ĐS Bảng A C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=8]] | 8 | ⭐⭐⭐ | | | Căn nguyên thủy modulo số nguyên tố |
+| 4 | Kỷ yếu 2022 | ĐS Bảng B C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐⭐ | | | Giải phương trình Pell $x^2 - 2y^2 = 1$ |
+| 5 | Kỷ yếu 2019 | ĐS Bảng A C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=6]] | 6 | ⭐⭐⭐ | | | Cấp của phần tử và Định lý Euler |
+| 6 | Kỷ yếu 2018 | ĐS Bảng A C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=8]] | 8 | ⭐⭐⭐ | | | Điều kiện có nghiệm của $x^2 \equiv -3 \pmod p$ |
+| 7 | `Ung Dung Caley - Hamilton.pdf` | Cấu trúc nhóm $\mathbb{Z}_n^\times$ và số căn nguyên thủy | ![[olympic notes/tong hop bai giang/pdf_sources/Ung Dung Caley - Hamilton.pdf#page=8]] | 8 | ⭐⭐ | | | $\phi(\phi(n))$ |
 | 8 | Tuyển tập OLP | Đặc trưng số nguyên tố dạng $(\frac{3}{p})$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Khảo sát modulo 12 |
 | 9 | Tuyển tập OLP | Tìm căn bậc hai modulo $p \equiv 3 \pmod 4$ | Tuyển chọn OLP | - | ⭐⭐ | | | Nghiệm $x \equiv \pm a^{(p+1)/4}$ |
 | 10 | Tuyển tập OLP | Đồng nhất thức phi hàm Euler $\sum_{d \mid n} \phi(d) = n$ | Tuyển chọn OLP | - | ⭐⭐ | | | Đếm qua các phân số tối giản |
@@ -279,5 +279,5 @@ $$ \left(\frac{3}{p}\right) = \begin{cases} 1 & \text{nếu } p \equiv \pm 1 \pm
 - **File lý thuyết**: [[Pattern-DS-Number-Theory]]
 - **Chuyên đề Lý thuyết Vành**: [[Pattern-DS-Ring-Theory]]
 - **Chuyên đề Biểu diễn Nhóm**: [[Pattern-DS-Group-Representation]]
-- **MOC Đại số**: [[../../02-MOC-Dai-So#4️⃣ LÝ THUYẾT SỐ]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]
+- **MOC Đại số**: [[02-MOC-Dai-So#4️⃣ LÝ THUYẾT SỐ]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]

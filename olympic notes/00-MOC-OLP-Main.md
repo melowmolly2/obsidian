@@ -16,9 +16,9 @@ related:
   - "[[04-MOC-Khoa-2026]]"
   - "[[05-MOC-Sach-Tham-Khao]]"
 ---
-# OLP Olympic Toán Sinh Viên Thống Kiến Thức
+# OLP Olympic Toán Sinh Viên — Hệ Thống Kiến Thức
 
-**Mục tiêu**: Thi Olympic Toán Sinh Viên (OLP) học trình, tập trung trọng tâm, luyện chiến lược.
+**Mục tiêu**: Thi Olympic Toán Sinh Viên (OLP) có lộ trình, tập trung trọng tâm, luyện chiến lược.
 
 ---
 
@@ -26,29 +26,30 @@ related:
 
 | Thư mục | Nội dung | File Index (MD) | Vai trò |
 |---------|----------|-----------------|---------|
-| `tong hop bai giang/` | Slide thuyết các chuyên đề | [[tong hop bai giang/README]] | **Lý thuyết nền tảng** |
-| `sach & de thi/` | Sách bài tập + đề thi 1993-2011 | [[sach & de thi/sach-de-thi]] | **Luyện tập sâu thực chiến** |
-| `yeu chinh thuc/` | Kỷ yếu + đề chính thức 2009-2023 | [[yeu chinh thuc/ky-yeu-olp]] | **Chuẩn đề thi thực tế** |
-| `2026/` | Khóa học năm 2026 (3 đợt) | [[2026/olp-2026-lectures]] | **Lộ trình học hướng dẫn** |
+| `tong hop bai giang/` | Slide lý thuyết các chuyên đề | [[olympic notes/tong hop bai giang/README\|Tổng hợp bài giảng]] | **Lý thuyết nền tảng** |
+| `sach & de thi/` | Sách bài tập + đề thi 1993-2011 | [[sach-de-thi]] | **Luyện tập sâu thực chiến** |
+| `ky yeu + de chinh thuc/` | Kỷ yếu + đề chính thức 2009-2023 | [[ky-yeu-olp]] | **Chuẩn đề thi thực tế** |
+| `2026/` | Khóa học năm 2026 (3 đợt) | [[olp-2026-lectures]] | **Lộ trình học hướng dẫn** |
+| `Patterns/` | 47 bộ Pattern (Lý thuyết + Bài tập) | [[INDEX-Patterns]] | **Hệ thống dạng bài & kỹ thuật** |
 
 ---
 
-## 📚 MOC THEO CHUYÊN
+## 📚 MOC THEO CHUYÊN ĐỀ
 
 ### [[01-MOC-Giai-Tich|📈 1. Giải Tích]]
 Dãy số, Hàm số, Liên tục
-Đạo hàm, phân, Ứng dụng
-Tích phân, Tích phân tổng quát
+Đạo hàm, Vi phân, Ứng dụng
+Tích phân, Tích phân suy rộng
 Chuỗi số, Chuỗi hàm, Chuỗi lũy thừa
-Không gian metrix, Cấp tính
+Không gian metric, Tính compac
 
-### [[02-MOC-Dai-So|📐 2. Đại Tuyến Tính]]
+### [[02-MOC-Dai-So|📐 2. Đại Số Tuyến Tính]]
 Hệ PTLT, Ma trận, Định thức
 Không gian vectơ, Biến đổi tuyến tính
 Giá trị riêng, Vector riêng, Chéo hóa
 Đa thức, Tổ hợp, Xác suất
 
-### [[03-MOC-De-Thi-Ky-Yeu|📝 3. Thi & Kỷ Yếu]]
+### [[03-MOC-De-Thi-Ky-Yeu|📝 3. Đề Thi & Kỷ Yếu]]
 Đề thi chính thức 2009-2023
 Đề đề xuất, Lời giải chi tiết
 Phân tích trọng tâm, Cạm bẫy
@@ -88,8 +89,9 @@ Giải tích: Văn Phú Quốc, Đoàn Chí, Titu, Berkeley
 **Đề thi**: 0/15 năm xong
 **Sách chuyên sâu**: 0/10 cuốn xong
 
-**Cập nhật**: [[2026-11-20]] Tạo thống MOC ban đầu + parse PDFs
-- ✅ `tong hop bai giang/` - 19 PDFs → README.md index
-- ✅ `yeu chinh thuc/` - 12 PDFs → ky-yeu-olp.md index
-- ✅ `sach & de thi/` - 14 PDFs → sach-de-thi.md index
-- ✅ `2026/` - 87 PDFs → olp-2026-lectures.md index
+**Cập nhật**: 2026-11-20 — Tạo hệ thống MOC ban đầu + parse PDFs (đã chuẩn hóa link & dọn file trùng 2026-12-11)
+- ✅ `tong hop bai giang/` - 19 PDFs → [[olympic notes/tong hop bai giang/README|README.md]] index
+- ✅ `ky yeu + de chinh thuc/` - 12 PDFs → [[ky-yeu-olp]] index
+- ✅ `sach & de thi/` - 14 PDFs → [[sach-de-thi]] index
+- ✅ `2026/` - 69 PDFs gốc → [[olp-2026-lectures]] index
+- ✅ `Patterns/` - 47 bộ Pattern (31 GT + 15 DS + 1 XSTK) → [[INDEX-Patterns]]

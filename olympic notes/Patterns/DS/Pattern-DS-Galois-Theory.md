@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern] Lý thuyết Galois"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-DS-Galois-Theory]]"
 ---
 
@@ -230,9 +230,9 @@ related:
 ## 7. LIÊN KẾT
 
 - **File bài tập**: [[Pattern-Ex-DS-Galois-Theory]]
-- **MOC Đại số**: [[../../02-MOC-Dai-So#4️⃣ LÝ THUYẾT GALOIS]]
+- **MOC Đại số**: [[02-MOC-Dai-So#4️⃣ LÝ THUYẾT GALOIS]]
 - **Kỷ yếu liên quan**: 
-  - [[ky yeu chinh thuc/ky-yeu-olp#DS 2023 Bảng A C3]] - Nhóm Galois bậc 4
-  - [[ky yeu chinh thuc/ky-yeu-olp#DS 2022 Bảng B C2]] - Trường cyclo
-  - [[ky yeu chinh thuc/ky-yeu-olp#DS 2026 Tuần 4-5]] - Lý thuyết Galois cơ bản
-- **INDEX Patterns**: [[../INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]
+  - [[ky-yeu-olp#DS 2023 Bảng A C3]] - Nhóm Galois bậc 4
+  - [[ky-yeu-olp#DS 2022 Bảng B C2]] - Trường cyclo
+  - [[ky-yeu-olp#DS 2026 Tuần 4-5]] - Lý thuyết Galois cơ bản
+- **INDEX Patterns**: [[INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]

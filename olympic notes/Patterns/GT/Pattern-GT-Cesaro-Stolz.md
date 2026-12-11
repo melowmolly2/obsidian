@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern] Định lý Stolz-Cesàro"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-Cesaro-Stolz]]"
   - "[[Pattern-GT-Asymptotic-Expansion]]"
   - "[[Pattern-GT-Riemann-Sum-Limit]]"
@@ -297,5 +297,5 @@ graph TD
 - **Chuyên đề Khai triển Tiệm cận**: [[Pattern-GT-Asymptotic-Expansion]]
 - **Chuyên đề Tổng Riemann & Giới hạn**: [[Pattern-GT-Riemann-Sum-Limit]]
 - **Chuyên đề Điểm Bất Động**: [[Pattern-GT-Fixed-Point]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#1️⃣ DÃY SỐ & HÀM SỐ]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#1️⃣ DÃY SỐ & HÀM SỐ]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

@@ -9,10 +9,10 @@ tags:
 aliases:
   - "[Pattern-Ex] Bất đẳng thức đa thức"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-DS-Polynomial-Inequalities]]"
   - "[[Pattern-DS-Quadratic-Forms]]"
-  - "[[../GT/Pattern-GT-Uniform-Convergence]]"
+  - "[[Pattern-GT-Uniform-Convergence]]"
 ---
 
 # 🎯 BẤT ĐẲNG THỨC ĐA THỨC - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -26,14 +26,14 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | `bai giang dai so KTQD.pdf` | Bất đẳng thức Markov cơ bản trên đoạn $[-1, 1]$ | ![[obsidian/olpnotes/tong hop bai giang/bai giang dai so KTQD.pdf#page=25]] | 25 | ⭐⭐ | | | $|P'(1)| \le n^2$ |
-| 2 | `BaiGiang_2026-DS-38-41.pdf` | Tính chất cực trị của đa thức Chebyshev $T_n(x)$ | ![[../../2026/pdf_sources/BaiGiang_2026-DS-38-41 (1).pdf#page=5]] | 5 | ⭐⭐⭐ | | | $T_n'(1) = n^2$, hệ số dẫn đầu $2^{n-1}$ |
-| 3 | Kỷ yếu 2023 | ĐS Bảng B C2 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Cực trị đạo hàm tại biên với $P(1) = 1$ |
-| 4 | Kỷ yếu 2020 | ĐS Bảng A C3 | ![[OTSV2020_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐⭐ | | | Bất đẳng thức Bernstein trên khoảng trong $(-1, 1)$ |
-| 5 | Kỷ yếu 2018 | ĐS Bảng B C1 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=10]] | 10 | ⭐⭐⭐ | | | Chặn đạo hàm cấp hai $|P''(x)| \le \frac{n^2(n^2-1)}{3}$ |
-| 6 | Kỷ yếu 2014 | ĐS Bảng A C2 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2014_Ky_yeu.pdf#page=8]] | 8 | ⭐⭐⭐⭐ | | | Bất đẳng thức Bernstein cho đa thức phức trên $|z|=1$ |
-| 7 | `BaiTap_2026-DS.pdf` | Đa thức monic có chuẩn cực đại nhỏ nhất | ![[../../2026/pdf_sources/BaiTap_2026-DS.pdf#page=8]] | 8 | ⭐⭐ | | | Định lý Minimax Chebyshev |
-| 8 | `BT khong gian vector.pdf` | Chặn hệ số bậc cao nhất $|a_n| \le 2^{n-1}$ | ![[obsidian/olpnotes/tong hop bai giang/BT khong gian vector.pdf#page=15]] | 15 | ⭐⭐⭐ | | | Đa thức Chebyshev đạt dấu bằng |
+| 1 | `bai giang dai so - KTQD.pdf` | Bất đẳng thức Markov cơ bản trên đoạn $[-1, 1]$ | ![[olympic notes/tong hop bai giang/pdf_sources/bai giang dai so - KTQD.pdf#page=25]] | 25 | ⭐⭐ | | | $|P'(1)| \le n^2$ |
+| 2 | `BaiGiang_2026-DS-38-41 (1).pdf` | Tính chất cực trị của đa thức Chebyshev $T_n(x)$ | ![[olympic notes/2026/pdf_sources/BaiGiang_2026-DS-38-41 (1).pdf#page=5]] | 5 | ⭐⭐⭐ | | | $T_n'(1) = n^2$, hệ số dẫn đầu $2^{n-1}$ |
+| 3 | Kỷ yếu 2023 | ĐS Bảng B C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Cực trị đạo hàm tại biên với $P(1) = 1$ |
+| 4 | Kỷ yếu 2020 | ĐS Bảng A C3 | *(Chưa có PDF: `OTSV2020_Ky_yeu.pdf`)* | 12 | ⭐⭐⭐ | | | Bất đẳng thức Bernstein trên khoảng trong $(-1, 1)$ |
+| 5 | Kỷ yếu 2018 | ĐS Bảng B C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=10]] | 10 | ⭐⭐⭐ | | | Chặn đạo hàm cấp hai $|P''(x)| \le \frac{n^2(n^2-1)}{3}$ |
+| 6 | Kỷ yếu 2014 | ĐS Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2014_Ky_yeu.pdf#page=8]] | 8 | ⭐⭐⭐⭐ | | | Bất đẳng thức Bernstein cho đa thức phức trên $|z|=1$ |
+| 7 | `BaiTap_2026-DS.pdf` | Đa thức monic có chuẩn cực đại nhỏ nhất | ![[olympic notes/2026/pdf_sources/BaiTap_2026-DS.pdf#page=8]] | 8 | ⭐⭐ | | | Định lý Minimax Chebyshev |
+| 8 | `BT khong gian vector.pdf` | Chặn hệ số bậc cao nhất $|a_n| \le 2^{n-1}$ | ![[olympic notes/tong hop bai giang/pdf_sources/BT khong gian vector.pdf#page=15]] | 15 | ⭐⭐⭐ | | | Đa thức Chebyshev đạt dấu bằng |
 | 9 | Tuyển tập OLP | Ước lượng giá trị đa thức ngoài đoạn $|x_0| > 1$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | $|P(x_0)| \le |T_n(x_0)|$ |
 | 10 | Tuyển tập OLP | Bất đẳng thức Markov trên đoạn tổng quát $[a, b]$ | Tuyển chọn OLP | - | ⭐⭐ | | | Biến đổi affin tỉ lệ $\frac{2}{b-a}$ |
 
@@ -41,7 +41,7 @@ related:
 
 ## 2. GỢI Ý GIẢI CHI TIẾT TỪNG BÀI
 
-### Bài 1: Bất đẳng thức Markov Cơ bản (`bai giang dai so KTQD.pdf`)
+### Bài 1: Bất đẳng thức Markov Cơ bản (`bai giang dai so - KTQD.pdf`)
 **Đề bài**: Cho đa thức $P \in \mathbb{R}_n[x]$ thỏa mãn $|P(x)| \le 1$ với mọi $x \in [-1, 1]$. Chứng minh rằng $|P'(x)| \le n^2$ với mọi $x \in [-1, 1]$.
 
 **Phân tích & Hướng dẫn**:
@@ -62,7 +62,7 @@ related:
 
 ---
 
-### Bài 2: Đa thức Chebyshev và Đạo hàm tại Mút Biên (`BaiGiang_2026-DS-38-41.pdf`)
+### Bài 2: Đa thức Chebyshev và Đạo hàm tại Mút Biên (`BaiGiang_2026-DS-38-41 (1).pdf`)
 **Đề bài**: Cho $T_n(x) = \cos(n \arccos x)$. Chứng minh:
 1. $\deg T_n = n$ và hệ số bậc cao nhất là $2^{n-1}$ ($n \ge 1$).
 2. $T_n'(1) = n^2$.
@@ -286,6 +286,6 @@ $$ \max_{x \in [a, b]} |P'(x)| \le \frac{2 M n^2}{b - a} $$
 
 - **File lý thuyết**: [[Pattern-DS-Polynomial-Inequalities]]
 - **Chuyên đề Dạng toàn phương**: [[Pattern-DS-Quadratic-Forms]]
-- **Chuyên đề Hội tụ đều**: [[../GT/Pattern-GT-Uniform-Convergence]]
-- **MOC Đại số**: [[../../02-MOC-Dai-So#3️⃣ ĐA THỨC & TỔ HỢP]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]
+- **Chuyên đề Hội tụ đều**: [[Pattern-GT-Uniform-Convergence]]
+- **MOC Đại số**: [[02-MOC-Dai-So#3️⃣ ĐA THỨC & TỔ HỢP]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]

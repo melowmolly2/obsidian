@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern] Lý thuyết số"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-DS-Number-Theory]]"
   - "[[Pattern-DS-Ring-Theory]]"
   - "[[Pattern-DS-Group-Representation]]"
@@ -342,5 +342,5 @@ graph TD
 - **File bài tập tương ứng**: [[Pattern-Ex-DS-Number-Theory]]
 - **Chuyên đề Lý thuyết Vành**: [[Pattern-DS-Ring-Theory]]
 - **Chuyên đề Biểu diễn Nhóm**: [[Pattern-DS-Group-Representation]]
-- **MOC Đại số**: [[../../02-MOC-Dai-So#4️⃣ LÝ THUYẾT SỐ]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]
+- **MOC Đại số**: [[02-MOC-Dai-So#4️⃣ LÝ THUYẾT SỐ]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]

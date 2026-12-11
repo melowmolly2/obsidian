@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern-Ex] Biểu diễn nhóm"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-DS-Group-Representation]]"
   - "[[Pattern-DS-Module-Theory]]"
   - "[[Pattern-DS-Tensor-Product]]"
@@ -26,13 +26,13 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | DS 2026 Tuần 4 | Bảng đặc trưng nhóm đối xứng $S_3$ | ![[obsidian/olpnotes/2026/pdf_sources/Đại trên lớp tuần 4 (Group Rep).pdf#page=5]] | 5 | ⭐⭐⭐ | | | 3 lớp liên hợp, bậc 1, 1, 2 |
-| 2 | DS 2026 Tuần 4 | Phân rã tích tensor biểu diễn chuẩn $V \otimes V$ | ![[obsidian/olpnotes/2026/pdf_sources/Đại trên lớp tuần 4 (Group Rep).pdf#page=6]] | 6 | ⭐⭐⭐ | | | Phân tích qua tích vô hướng đặc trưng |
-| 3 | Kỷ yếu 2023 | ĐS Bảng B C1 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Hệ thức trực giao hàng và cột |
-| 4 | Kỷ yếu 2022 | ĐS Bảng A C2 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐⭐ | | | Định lý Burnside về nhóm cấp $p^a q^b$ |
-| 5 | Kỷ yếu 2019 | ĐS Bảng B C1 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Bảng đặc trưng nhóm nhị diện $D_8$ |
-| 6 | Kỷ yếu 2018 | ĐS Bảng A C1 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=10]] | 10 | ⭐⭐ | | | Tiêu chuẩn bất khả quy $\langle \chi, \chi \rangle = 1$ |
-| 7 | `bai giang dai so KTQD.pdf` | Bảng đặc trưng nhóm Quaternion $Q_8$ | ![[obsidian/olpnotes/tong hop bai giang/bai giang dai so KTQD.pdf#page=35]] | 35 | ⭐⭐⭐ | | | 5 lớp liên hợp, so sánh với $D_8$ |
+| 1 | DS 2026 Tuần 4 | Bảng đặc trưng nhóm đối xứng $S_3$ | *(Chưa có PDF: `Đại trên lớp tuần 4 (Group Rep).pdf`)* | 5 | ⭐⭐⭐ | | | 3 lớp liên hợp, bậc 1, 1, 2 |
+| 2 | DS 2026 Tuần 4 | Phân rã tích tensor biểu diễn chuẩn $V \otimes V$ | *(Chưa có PDF: `Đại trên lớp tuần 4 (Group Rep).pdf`)* | 6 | ⭐⭐⭐ | | | Phân tích qua tích vô hướng đặc trưng |
+| 3 | Kỷ yếu 2023 | ĐS Bảng B C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Hệ thức trực giao hàng và cột |
+| 4 | Kỷ yếu 2022 | ĐS Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐⭐ | | | Định lý Burnside về nhóm cấp $p^a q^b$ |
+| 5 | Kỷ yếu 2019 | ĐS Bảng B C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Bảng đặc trưng nhóm nhị diện $D_8$ |
+| 6 | Kỷ yếu 2018 | ĐS Bảng A C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=10]] | 10 | ⭐⭐ | | | Tiêu chuẩn bất khả quy $\langle \chi, \chi \rangle = 1$ |
+| 7 | `bai giang dai so - KTQD.pdf` | Bảng đặc trưng nhóm Quaternion $Q_8$ | ![[olympic notes/tong hop bai giang/pdf_sources/bai giang dai so - KTQD.pdf#page=35]] | 35 | ⭐⭐⭐ | | | 5 lớp liên hợp, so sánh với $D_8$ |
 | 8 | Tuyển tập OLP | Bảng đặc trưng nhóm luân phiên $A_4$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Căn bậc ba đơn vị $\omega = e^{2\pi i/3}$ |
 | 9 | Tuyển tập OLP | Biểu diễn cảm sinh $\operatorname{Ind}_H^G$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Định lý tương hỗ Frobenius |
 | 10 | Chuyên sâu | Bậc của biểu diễn bất khả quy của $A_5$ | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Nhóm đơn cấp 60, các bậc 1, 3, 3, 4, 5 |
@@ -270,5 +270,5 @@ related:
 - **File lý thuyết**: [[Pattern-DS-Group-Representation]]
 - **Chuyên đề Tích Tensor**: [[Pattern-DS-Tensor-Product]]
 - **Chuyên đề Lý thuyết Module**: [[Pattern-DS-Module-Theory]]
-- **MOC Đại số**: [[../../02-MOC-Dai-So#3️⃣ BIỂU DIỄN NHÓM]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]
+- **MOC Đại số**: [[02-MOC-Dai-So#3️⃣ BIỂU DIỄN NHÓM]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]

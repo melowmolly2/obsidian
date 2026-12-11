@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern] Không gian metric compac"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-Metric-Compact]]"
   - "[[Pattern-GT-Topology]]"
   - "[[Pattern-GT-Functional-Analysis]]"
@@ -284,5 +284,5 @@ graph TD
 - **Chuyên đề Topo đại cương**: [[Pattern-GT-Topology]]
 - **Chuyên đề Giải tích hàm**: [[Pattern-GT-Functional-Analysis]]
 - **Chuyên đề Điểm bất động**: [[Pattern-GT-Fixed-Point]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#4️⃣ KHÔNG GIAN METRIC]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#4️⃣ KHÔNG GIAN METRIC]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern] Khai triển tiệm cận"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-Asymptotic-Expansion]]"
   - "[[Pattern-GT-Taylor-Remainder]]"
   - "[[Pattern-GT-Improper-Integral]]"
@@ -297,5 +297,5 @@ graph TD
 - **Chuyên đề Khai triển Taylor**: [[Pattern-GT-Taylor-Remainder]]
 - **Chuyên đề Tích phân Suy rộng**: [[Pattern-GT-Improper-Integral]]
 - **Chuyên đề Tích phân Phụ thuộc Tham số**: [[Pattern-GT-Parametric-Integral]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#3️⃣ TÍCH PHÂN]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#3️⃣ TÍCH PHÂN]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

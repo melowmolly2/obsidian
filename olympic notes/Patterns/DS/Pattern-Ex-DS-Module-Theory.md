@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern-Ex] Lý thuyết Module"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-DS-Module-Theory]]"
   - "[[Pattern-DS-Ring-Theory]]"
   - "[[Pattern-DS-Jordan-Form]]"
@@ -26,12 +26,12 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | DS 2026 Tuần 3 | Dạng chuẩn tắc Smith trên $\mathbb{Z}$ | ![[obsidian/olpnotes/2026/pdf_sources/Đại trên lớp tuần 3 (Module).pdf#page=5]] | 5 | ⭐⭐⭐ | | | Ma trận quan hệ suy biến hạng 1 |
-| 2 | DS 2026 Tuần 3 | Cấu trúc $K[x]$-module của ma trận quay | ![[obsidian/olpnotes/2026/pdf_sources/Đại trên lớp tuần 3 (Module).pdf#page=6]] | 6 | ⭐⭐⭐ | | | Smith form của $xI - A$ trên $\mathbb{R}[x]$ |
-| 3 | Kỷ yếu 2023 | ĐS Bảng A C3 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐⭐ | | | Tìm nhân tử bất biến của nhóm thương $\mathbb{Z}^4 / N$ |
-| 4 | Kỷ yếu 2022 | ĐS Bảng B C3 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=28]] | 28 | ⭐⭐⭐ | | | Phân tích module con xoắn và phần tự do |
-| 5 | Kỷ yếu 2019 | ĐS Bảng A C2 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐⭐ | | | Smith form của khối Jordan $J_3(\lambda)$ trên $K[x]$ |
-| 6 | Kỷ yếu 2018 | ĐS Bảng B C2 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Xác định hạng tự do $r = n - \text{rank}(A)$ |
+| 1 | DS 2026 Tuần 3 | Dạng chuẩn tắc Smith trên $\mathbb{Z}$ | *(Chưa có PDF: `Đại trên lớp tuần 3 (Module).pdf`)* | 5 | ⭐⭐⭐ | | | Ma trận quan hệ suy biến hạng 1 |
+| 2 | DS 2026 Tuần 3 | Cấu trúc $K[x]$-module của ma trận quay | *(Chưa có PDF: `Đại trên lớp tuần 3 (Module).pdf`)* | 6 | ⭐⭐⭐ | | | Smith form của $xI - A$ trên $\mathbb{R}[x]$ |
+| 3 | Kỷ yếu 2023 | ĐS Bảng A C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐⭐ | | | Tìm nhân tử bất biến của nhóm thương $\mathbb{Z}^4 / N$ |
+| 4 | Kỷ yếu 2022 | ĐS Bảng B C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=28]] | 28 | ⭐⭐⭐ | | | Phân tích module con xoắn và phần tự do |
+| 5 | Kỷ yếu 2019 | ĐS Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐⭐ | | | Smith form của khối Jordan $J_3(\lambda)$ trên $K[x]$ |
+| 6 | Kỷ yếu 2018 | ĐS Bảng B C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Xác định hạng tự do $r = n - \text{rank}(A)$ |
 | 7 | Tuyển tập OLP | Module với 1 quan hệ trên $\mathbb{Z}^3$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | $M = \mathbb{Z}^3 / \langle(6, 10, 15)\rangle \cong \mathbb{Z}^2$ |
 | 8 | Tuyển tập OLP | Phân loại tất cả nhóm Abel cấp 72 | Tuyển chọn OLP | - | ⭐⭐ | | | 6 nhóm qua nhân tử bất biến |
 | 9 | Nâng cao OLP | Phân rã xyclic của toán tử lũy linh | Tuyển tập OLP | - | ⭐⭐⭐ | | | $K[x]$-module của ma trận lũy linh bậc $n$ |
@@ -270,5 +270,5 @@ $$ v_1 = (2, 0, 0, 0), \quad v_2 = (0, 2, 0, 0), \quad v_3 = (0, 0, 4, 0), \quad
 - **File lý thuyết vành**: [[Pattern-DS-Ring-Theory]]
 - **Chuyên đề Dạng chuẩn Jordan**: [[Pattern-DS-Jordan-Form]]
 - **Chuyên đề Dạng chuẩn Hữu tỷ**: [[Pattern-DS-Rational-Canonical]]
-- **MOC Đại số**: [[../../02-MOC-Dai-So#2️⃣ VÀNH & MODULE]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]
+- **MOC Đại số**: [[02-MOC-Dai-So#2️⃣ VÀNH & MODULE]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]

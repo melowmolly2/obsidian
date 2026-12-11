@@ -6,7 +6,7 @@ folder: "tong hop bai giang"
 
 # Tài Liệu Giải Tích - Ôn Thi Olympic Toán
 
-> **Nguồn**: `obsidian/olpnotes/tong hop bai giang/Tai Lieu Giai Tich.pdf`  
+> **Nguồn**: `olympic notes/tong hop bai giang/Tai Lieu Giai Tich.pdf`  
 > **Chủ đề**: 3 chương: Tính liên tục, Đạo hàm & Ứng dụng, Tính tích phân  
 > **Độ khó**: Olympic Sinh viên / ĐHSP - Có lời giải chi tiết, tập trung kỹ thuật cốt lõi
 
@@ -234,7 +234,7 @@ lim ∫₀^π (sin nx)/x f(x) dx = π/2 f(0+)  (Dirichlet)
 
 ### Notes Cùng Chủ Đề
 - [[bai giang ve ham so]] — Mean value theorems, Taylor, L'Hospital, integrals
-- [[A collection limits]] — 82 bài limit chi tiết
+- [[A collection of limits]] — 82 bài limit chi tiết
 - [[giai tich 2006-2012]] — 35 bài Olympic Giải tích 2006-2012
 - [[BDT tich phan 1]] / [[BDT tich phan 2]] — Bất đẳng thức tích phân
 - [[Ly Thuyet Chuoi]] — Lý thuyết chuỗi (Taylor series, power series)
@@ -282,7 +282,7 @@ lim ∫₀^π (sin nx)/x f(x) dx = π/2 f(0+)  (Dirichlet)
 
 ## 📂 File Structure
 ```
-obsidian/olpnotes/tong hop bai giang/
+olympic notes/tong hop bai giang/
 ├── Tai Lieu Giai Tich.md            ← THIS FILE
 ├── Tai Lieu Giai Tich.pdf           ← Source
 ├── bai giang ve ham so.md           ← Analysis (MVT, Taylor, integrals)

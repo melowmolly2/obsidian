@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern-Ex] Lý thuyết Galois"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-DS-Galois-Theory]]"
 ---
 
@@ -24,12 +24,12 @@ related:
 
 | STT | Nguồn | Bài | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|-----|----------|-------|--------|------------|----------|-------------|
-| 1 | DS 2026 Tuần 4 | Trường phân rã cơ bản | ![[obsidian/olpnotes/2026/pdf_sources/Đại số trên lớp tuần 4 (Lý thuyết Galois).pdf#page=3]] | 3 | ⭐⭐ | | | $x^3-2$, $x^4-2$ |
-| 2 | DS 2026 Tuần 5 | Correspondence cơ bản | ![[obsidian/olpnotes/2026/pdf_sources/Đại số trên lớp tuần 5 (Lý thuyết Galois tiếp).pdf#page=4]] | 4 | ⭐⭐⭐ | | | Tìm trường trung gian |
-| 3 | Kỷ yếu 2023 | Bảng A C3 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=20]] | 20 | ⭐⭐⭐ | | | Nhóm Galois bậc 4 |
-| 4 | Kỷ yếu 2022 | Bảng B C2 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=24]] | 24 | ⭐⭐⭐ | | | Trường cyclo $\mathbb{Q}(\zeta_n)$ |
-| 5 | Kỷ yếu 2021 | Bảng A C3 | ![[OTSV2021_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐⭐ | | | Giải được bằng căn thức |
-| 6 | `Tai Lieu Dai So.pdf` | Chương Galois | ![[obsidian/olpnotes/tong hop bai giang/Tai Lieu Dai So.pdf#page=80]] | 80 | ⭐⭐ | | | Các bài tính nhóm Galois |
+| 1 | DS 2026 Tuần 4 | Trường phân rã cơ bản | *(Chưa có PDF: `Đại số trên lớp tuần 4 (Lý thuyết Galois).pdf`)* | 3 | ⭐⭐ | | | $x^3-2$, $x^4-2$ |
+| 2 | DS 2026 Tuần 5 | Correspondence cơ bản | *(Chưa có PDF: `Đại số trên lớp tuần 5 (Lý thuyết Galois tiếp).pdf`)* | 4 | ⭐⭐⭐ | | | Tìm trường trung gian |
+| 3 | Kỷ yếu 2023 | Bảng A C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=20]] | 20 | ⭐⭐⭐ | | | Nhóm Galois bậc 4 |
+| 4 | Kỷ yếu 2022 | Bảng B C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=24]] | 24 | ⭐⭐⭐ | | | Trường cyclo $\mathbb{Q}(\zeta_n)$ |
+| 5 | Kỷ yếu 2021 | Bảng A C3 | *(Chưa có PDF: `OTSV2021_Ky_yeu.pdf`)* | 18 | ⭐⭐⭐⭐ | | | Giải được bằng căn thức |
+| 6 | `tai lieu dai so.pdf` | Chương Galois | ![[olympic notes/tong hop bai giang/pdf_sources/tai lieu dai so.pdf#page=80]] | 80 | ⭐⭐ | | | Các bài tính nhóm Galois |
 
 ---
 
@@ -233,5 +233,5 @@ related:
 ## 7. LIÊN KẾT
 
 - **File lý thuyết**: [[Pattern-DS-Galois-Theory]]
-- **MOC Đại số**: [[../../02-MOC-Dai-So#4️⃣ LÝ THUYẾT GALOIS]]
-- **INDEX Patterns**: [[../INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]
+- **MOC Đại số**: [[02-MOC-Dai-So#4️⃣ LÝ THUYẾT GALOIS]]
+- **INDEX Patterns**: [[INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]

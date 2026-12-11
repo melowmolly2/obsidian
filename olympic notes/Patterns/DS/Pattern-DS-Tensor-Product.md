@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern] Tích tensor"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-DS-Tensor-Product]]"
   - "[[Pattern-DS-Group-Representation]]"
   - "[[Pattern-DS-Module-Theory]]"
@@ -266,5 +266,5 @@ Rõ ràng $\tau^2 = \operatorname{id}$, nên các giá trị riêng của $\tau$
 - **File bài tập tương ứng**: [[Pattern-Ex-DS-Tensor-Product]]
 - **Chuyên đề Biểu diễn Nhóm**: [[Pattern-DS-Group-Representation]]
 - **Chuyên đề Lý thuyết Module**: [[Pattern-DS-Module-Theory]]
-- **MOC Đại số**: [[../../02-MOC-Dai-So#2️⃣ KHÔNG GIAN VECTOR & BIẾN ĐỔI TUYẾN TÍNH]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]
+- **MOC Đại số**: [[02-MOC-Dai-So#2️⃣ KHÔNG GIAN VECTOR & BIẾN ĐỔI TUYẾN TÍNH]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]

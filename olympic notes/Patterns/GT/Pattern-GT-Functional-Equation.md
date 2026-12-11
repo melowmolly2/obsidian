@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern] Phương trình hàm"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-Functional-Equation]]"
   - "[[Pattern-GT-Fixed-Point]]"
   - "[[Pattern-GT-Taylor-Remainder]]"
@@ -288,5 +288,5 @@ graph TD
 - **File bài tập tương ứng**: [[Pattern-Ex-GT-Functional-Equation]]
 - **Chuyên đề Điểm bất động**: [[Pattern-GT-Fixed-Point]]
 - **Chuyên đề Khai triển Taylor**: [[Pattern-GT-Taylor-Remainder]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#1️⃣ DÃY SỐ & HÀM SỐ]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#1️⃣ DÃY SỐ & HÀM SỐ]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

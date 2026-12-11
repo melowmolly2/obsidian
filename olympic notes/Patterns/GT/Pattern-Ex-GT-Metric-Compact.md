@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern-Ex] Metric Compact"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-GT-Metric-Compact]]"
   - "[[Pattern-GT-Topology]]"
   - "[[Pattern-GT-Functional-Analysis]]"
@@ -26,12 +26,12 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | `thuyet khong gian metric.pdf` | Chứng minh tính hoàn chỉnh (Banach) của không gian $l^p$ ($1 \le p < \infty$) | ![[obsidian/olpnotes/2026/pdf_sources/thuyet khong gian metric.pdf#page=5]] | 5 | ⭐⭐ | | | Dãy Cauchy tọa độ + Fatou |
-| 2 | `thuyet khong gian metric.pdf` | Định lý Heine-Borel trong $\mathbb{R}^n$: $K$ compac $\iff$ Đóng và Bị chặn | ![[obsidian/olpnotes/2026/pdf_sources/thuyet khong gian metric.pdf#page=8]] | 8 | ⭐⭐⭐ | | | Lưới hữu hạn $\varepsilon$-net |
-| 3 | GT 2026 Đợt 2 | Tiêu chuẩn Arzelà-Ascoli cho họ hàm có đạo hàm bị chặn $|f'(x)| \le 1$ | ![[obsidian/olpnotes/2026/pdf_sources/Giải tích trên lớp tuần 6 (Fourier).pdf#page=4]] | 4 | ⭐⭐⭐ | | | Đồng liên tục Lipschitz |
-| 4 | Kỷ yếu 2023 | GT Bảng B C3 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=24]] | 24 | ⭐⭐⭐⭐ | | | Tính đầy đủ của không gian $L^p$ (Định lý Riesz-Fischer) |
-| 5 | Kỷ yếu 2019 | GT Bảng A C2 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Định lý Phạm trù Baire & Hàm không đâu khả vi |
-| 6 | `BT khong gian vector.pdf` | Sự không hoàn chỉnh của $(C[0, 1], \|\cdot\|_1)$ | ![[obsidian/olpnotes/tong hop bai giang/BT khong gian vector.pdf#page=20]] | 20 | ⭐⭐⭐ | | | Dãy hàm trơn hội tụ về hàm bước nhảy |
+| 1 | `lý thuyết không gian mêtric (2).pdf` | Chứng minh tính hoàn chỉnh (Banach) của không gian $l^p$ ($1 \le p < \infty$) | ![[olympic notes/2026/pdf_sources/lý thuyết không gian mêtric (2).pdf#page=5]] | 5 | ⭐⭐ | | | Dãy Cauchy tọa độ + Fatou |
+| 2 | `lý thuyết không gian mêtric (2).pdf` | Định lý Heine-Borel trong $\mathbb{R}^n$: $K$ compac $\iff$ Đóng và Bị chặn | ![[olympic notes/2026/pdf_sources/lý thuyết không gian mêtric (2).pdf#page=8]] | 8 | ⭐⭐⭐ | | | Lưới hữu hạn $\varepsilon$-net |
+| 3 | GT 2026 Đợt 2 | Tiêu chuẩn Arzelà-Ascoli cho họ hàm có đạo hàm bị chặn $|f'(x)| \le 1$ | *(Chưa có PDF: `Giải tích trên lớp tuần 6 (Fourier).pdf`)* | 4 | ⭐⭐⭐ | | | Đồng liên tục Lipschitz |
+| 4 | Kỷ yếu 2023 | GT Bảng B C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=24]] | 24 | ⭐⭐⭐⭐ | | | Tính đầy đủ của không gian $L^p$ (Định lý Riesz-Fischer) |
+| 5 | Kỷ yếu 2019 | GT Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Định lý Phạm trù Baire & Hàm không đâu khả vi |
+| 6 | `BT khong gian vector.pdf` | Sự không hoàn chỉnh của $(C[0, 1], \|\cdot\|_1)$ | ![[olympic notes/tong hop bai giang/pdf_sources/BT khong gian vector.pdf#page=20]] | 20 | ⭐⭐⭐ | | | Dãy hàm trơn hội tụ về hàm bước nhảy |
 | 7 | Bài toán kinh điển | Quả cầu đơn vị đóng không compac trong $l^2$ | Tuyển chọn OLP | - | ⭐⭐ | | | Hệ trực chuẩn $d(e_n, e_m) = \sqrt{2}$ |
 | 8 | Bài toán kinh điển | Định lý Cantor: Hàm liên tục trên metric compac thì liên tục đều | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Trích phủ con hữu hạn $B(p_i, \delta/2)$ |
 | 9 | Đề thi OLP Nâng cao | Ánh xạ co suy rộng Edelstein: $d(Tx, Ty) < d(x, y)$ trên không gian compac | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Cực tiểu hóa hàm khoảng cách $d(x, Tx)$ |
@@ -41,7 +41,7 @@ related:
 
 ## 2. GỢI Ý GIẢI CHI TIẾT TỪNG BÀI
 
-### Bài 1: Tính Đầy Đủ Của Không Gian $l^p$ (`thuyet khong gian metric.pdf`)
+### Bài 1: Tính Đầy Đủ Của Không Gian $l^p$ (`lý thuyết không gian mêtric (2).pdf`)
 **Đề bài**: Cho $1 \le p < \infty$. Chứng minh rằng không gian các dãy số $l^p = \{x = (x_k) : \sum_{k=1}^\infty |x_k|^p < \infty\}$ với chuẩn $\|x\|_p = (\sum_{k=1}^\infty |x_k|^p)^{1/p}$ là một không gian Banach hoàn chỉnh.
 
 **Phân tích & Hướng dẫn**:
@@ -62,7 +62,7 @@ related:
 
 ---
 
-### Bài 2: Định Lý Heine-Borel Trong $\mathbb{R}^n$ (`thuyet khong gian metric.pdf`)
+### Bài 2: Định Lý Heine-Borel Trong $\mathbb{R}^n$ (`lý thuyết không gian mêtric (2).pdf`)
 **Đề bài**: Chứng minh rằng tập con $K \subset \mathbb{R}^n$ là compac khi và chỉ khi $K$ đóng và bị chặn.
 
 **Phân tích & Hướng dẫn**:
@@ -301,5 +301,5 @@ $$ \lim_{N \to \infty} \sup_{x \in K} \sum_{k=N}^\infty x_k^2 = 0 $$
 - **Chuyên đề Topo đại cương**: [[Pattern-GT-Topology]]
 - **Chuyên đề Giải tích hàm**: [[Pattern-GT-Functional-Analysis]]
 - **Chuyên đề Điểm bất động**: [[Pattern-GT-Fixed-Point]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#4️⃣ KHÔNG GIAN METRIC]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#4️⃣ KHÔNG GIAN METRIC]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

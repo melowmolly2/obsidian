@@ -6,7 +6,7 @@ folder: "tong hop bai giang"
 
 # Bài Giảng Về Ma Trận - Olympic Toán ĐSTT
 
-> **Nguồn**: `obsidian/olpnotes/tong hop bai giang/bai giang ve ma tran.pdf`  
+> **Nguồn**: `olympic notes/tong hop bai giang/bai giang ve ma tran.pdf`  
 > **Tác giả**: Th.S. Trần Thị Thúy - ĐH XSTK  
 > **Chương trình**: Olympic Toán ĐSTT (Ma trận + Định thức + Hệ phương trình + Giá trị riêng + Đa thức)  
 > **Độ khó**: OLP Quốc gia / ĐHSP - Rất đầy đủ, có lời giải chi tiết
@@ -291,11 +291,11 @@ Circulant           →  λₖ = Σ aⱼ ω^{jk}
 ## 🔗 Cross-Links Vault
 
 ### Notes Cùng Chủ Đề
-- [[bai giang dai DHSP HCM]] — Đại số tuyến tính DHSP (9 bài giảng)
-- [[bai giang dai so KTQD]] — KTQD OLP 2011-2012 (chi tiết hơn)
-- [[luy thua tran]] — 7 phương pháp $A^n$ + 12 bài OLP
+- [[bai giang dai so - DHSP HCM]] — Đại số tuyến tính DHSP (9 bài giảng)
+- [[bai giang dai so - KTQD]] — KTQD OLP 2011-2012 (chi tiết hơn)
+- [[luy thua ma tran]] — 7 phương pháp $A^n$ + 12 bài OLP
 - [[Ung Dung Caley - Hamilton]] — Cayley-Hamilton chuyên sâu
-- [[rank cua tran]] — Hạng ma trận (file riêng)
+- [[rank cua ma tran]] — Hạng ma trận (file riêng)
 - [[dai 2006-2011]] — Đề thi Đại số OLP 2006-2011
 
 ### Tags Tìm Kiếm
@@ -329,15 +329,15 @@ Circulant           →  λₖ = Σ aⱼ ω^{jk}
 ### Next Steps
 1. **Làm lại 5 bài OLP** trong file này không nhìn lời giải: 1995, 1996, 1999, 2002, 2003 (1h)
 2. **Viết cheatsheet** 1 trang A4: Rank inequalities + Trace tricks + Nilpotent/Idempotent properties
-3. **So sánh với [[bai giang dai so KTQD]]** — KTQD có phần Ma trận khối & Đa thức đối xứng bổ sung
-4. **So sánh với [[luy thua tran]]** — 7 phương pháp $A^n$, tìm overlap và gaps
+3. **So sánh với [[bai giang dai so - KTQD]]** — KTQD có phần Ma trận khối & Đa thức đối xứng bổ sung
+4. **So sánh với [[luy thua ma tran]]** — 7 phương pháp $A^n$, tìm overlap và gaps
 5. **Tìm thêm bài OLP** dùng symmetric polynomials (Newton identities) — ít gặp nhưng "killer"
 
 ---
 
 ## 📂 File Structure
 ```
-obsidian/olpnotes/tong hop bai giang/
+olympic notes/tong hop bai giang/
 ├── bai giang ve ma tran.md          ← THIS FILE
 ├── bai giang ve ma tran.pdf         ← Source
 ├── bai giang dai DHSP HCM.md        ← Linear Algebra DHSP (9 lectures)

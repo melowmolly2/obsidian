@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern] Dạng chuẩn hữu tỷ"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-DS-Rational-Canonical]]"
   - "[[Pattern-DS-Jordan-Form]]"
   - "[[Pattern-DS-Module-Theory]]"
@@ -286,5 +286,5 @@ graph TD
 - **File bài tập tương ứng**: [[Pattern-Ex-DS-Rational-Canonical]]
 - **Chuyên đề Dạng chuẩn Jordan**: [[Pattern-DS-Jordan-Form]]
 - **Chuyên đề Lý thuyết Module**: [[Pattern-DS-Module-Theory]]
-- **MOC Đại số**: [[../../02-MOC-Dai-So#1️⃣ MA TRẬN & GIÁ TRỊ RIÊNG]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]
+- **MOC Đại số**: [[02-MOC-Dai-So#1️⃣ MA TRẬN & GIÁ TRỊ RIÊNG]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]

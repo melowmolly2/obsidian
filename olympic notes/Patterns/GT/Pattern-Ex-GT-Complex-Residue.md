@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern-Ex] Thặng dư phức"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-GT-Complex-Residue]]"
   - "[[Pattern-GT-Complex-Analysis]]"
 ---
@@ -25,12 +25,12 @@ related:
 
 | STT | Nguồn | Tên bài / Dạng toán | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|---------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | GT 2026 Tuần 6 | Tích phân hữu tỷ bậc 4 | ![[obsidian/olpnotes/2026/pdf_sources/Giải tích trên lớp tuần 6 (Fourier).pdf#page=5]] | 5 | ⭐⭐ | | | $\int_{-\infty}^\infty \frac{dx}{1+x^4}$ |
-| 2 | GT 2026 Tuần 6 | Tích phân lượng giác tổng quát | ![[obsidian/olpnotes/2026/pdf_sources/Giải tích trên lớp tuần 6 (Fourier).pdf#page=6]] | 6 | ⭐⭐⭐ | | | $\int_0^{2\pi} \frac{d\theta}{a+b\cos\theta}$ |
-| 3 | Kỷ yếu 2023 | GT Bảng B C3 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=24]] | 24 | ⭐⭐⭐ | | | $\int_{-\infty}^\infty \frac{\cos(ax)}{x^4+1} dx$ |
-| 4 | Kỷ yếu 2022 | GT Bảng A C3 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=20]] | 20 | ⭐⭐⭐⭐ | | | $\int_0^\infty \frac{x^{p-1}}{1+x^q} dx$ |
-| 5 | Kỷ yếu 2019 | GT Bảng B C2 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐⭐ | | | $\int_{-\infty}^\infty \frac{\sin x}{x(x^2+1)} dx$ |
-| 6 | Kỷ yếu 2018 | GT Bảng A C2 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐⭐ | | | Contour thụt lề cho $\frac{\sin x}{x}$ |
+| 1 | GT 2026 Tuần 6 | Tích phân hữu tỷ bậc 4 | *(Chưa có PDF: `Giải tích trên lớp tuần 6 (Fourier).pdf`)* | 5 | ⭐⭐ | | | $\int_{-\infty}^\infty \frac{dx}{1+x^4}$ |
+| 2 | GT 2026 Tuần 6 | Tích phân lượng giác tổng quát | *(Chưa có PDF: `Giải tích trên lớp tuần 6 (Fourier).pdf`)* | 6 | ⭐⭐⭐ | | | $\int_0^{2\pi} \frac{d\theta}{a+b\cos\theta}$ |
+| 3 | Kỷ yếu 2023 | GT Bảng B C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=24]] | 24 | ⭐⭐⭐ | | | $\int_{-\infty}^\infty \frac{\cos(ax)}{x^4+1} dx$ |
+| 4 | Kỷ yếu 2022 | GT Bảng A C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=20]] | 20 | ⭐⭐⭐⭐ | | | $\int_0^\infty \frac{x^{p-1}}{1+x^q} dx$ |
+| 5 | Kỷ yếu 2019 | GT Bảng B C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐⭐ | | | $\int_{-\infty}^\infty \frac{\sin x}{x(x^2+1)} dx$ |
+| 6 | Kỷ yếu 2018 | GT Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐⭐ | | | Contour thụt lề cho $\frac{\sin x}{x}$ |
 | 7 | Tuyển tập OLP | Tích phân hữu tỷ có nghiệm bội | Tuyển chọn OLP | - | ⭐⭐⭐ | | | $\int_{-\infty}^\infty \frac{x^2}{(x^2+1)^2} dx$ |
 | 8 | Tuyển tập OLP | Tích phân chứa hàm Logarit | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | $\int_0^\infty \frac{\ln x}{(x^2+1)^2} dx$ |
 
@@ -170,5 +170,5 @@ related:
 ## 7. LIÊN KẾT
 
 - **File lý thuyết**: [[Pattern-GT-Complex-Residue]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#5️⃣ PHỨC BIẾN]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#5️⃣ PHỨC BIẾN]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

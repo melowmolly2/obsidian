@@ -10,13 +10,13 @@ tags:
   - OLP/cayley-hamilton
   - OLP/gia-tri-rieng
 related:
-  - "[[../02-MOC-Dai-So#1️⃣ HỆ PHƯƠNG TRÌNH TUYẾN TÍNH & MA TRẬN]]"
-  - "[[../02-MOC-Dai-So#2️⃣ KHÔNG GIAN VECTOR & BIẾN ĐỔI TUYẾN TÍNH]]"
+  - "[[02-MOC-Dai-So#1️⃣ HỆ PHƯƠNG TRÌNH TUYẾN TÍNH & MA TRẬN]]"
+  - "[[02-MOC-Dai-So#2️⃣ KHÔNG GIAN VECTOR & BIẾN ĐỔI TUYẾN TÍNH]]"
   - "[[tai lieu dai so]]"
   - "[[bai giang ve ma tran]]"
   - "[[Ung Dung Caley - Hamilton]]"
   - "[[BT tong hop ma tran]]"
-source: obsidian/olpnotes/tong hop bai giang/luy thua ma tran.pdf
+source: olympic notes/tong hop bai giang/luy thua ma tran.pdf
 author: TS. Hoàng Việt Long (ĐH Giao thông Vận tải)
 ---
 
@@ -285,14 +285,14 @@ $A^2 = I \Rightarrow A^{2k} = I, A^{2k+1} = A$
 
 | MOC / Note | Nội dung liên quan |
 |------------|-------------------|
-| [[../02-MOC-Dai-So#1️⃣ HỆ PHƯƠNG TRÌNH TUYẾN TÍNH & MA TRẬN]] | Ma trận, Nghịch đảo, Định thức, Hạng |
-| [[../02-MOC-Dai-So#2️⃣ KHÔNG GIAN VECTOR & BIẾN ĐỔI TUYẾN TÍNH]] | Trị riêng, Chéo hóa, Jordan |
+| [[02-MOC-Dai-So#1️⃣ HỆ PHƯƠNG TRÌNH TUYẾN TÍNH & MA TRẬN]] | Ma trận, Nghịch đảo, Định thức, Hạng |
+| [[02-MOC-Dai-So#2️⃣ KHÔNG GIAN VECTOR & BIẾN ĐỔI TUYẾN TÍNH]] | Trị riêng, Chéo hóa, Jordan |
 | [[tai lieu dai so]] | Ma trận lũy linh, Giá trị riêng, Bài tập |
 | [[bai giang ve ma tran]] | Bài giảng ma trận (Cayley-Hamilton cấp 2) |
 | [[Ung Dung Caley - Hamilton]] | Cayley-Hamilton cấp 2 chi tiết |
 | [[BT tong hop ma tran]] | 200+ bài tập ma trận |
 | [[bai giang dai so - KTQD]] | Bài giảng KTQD (Jordan, Newton, Circulant) |
-| [[../Templates/Formula-Cheatsheet-Template]] | Mẫu cheatsheet Đại số |
+| [[Formula-Cheatsheet-Template]] | Mẫu cheatsheet Đại số |
 
 ---
 

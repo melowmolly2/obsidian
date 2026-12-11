@@ -5,7 +5,7 @@ folder: "ky yeu + de chinh thuc"
 
 # Kỷ Yếu Olympic Toán Sinh Viên Toàn Quốc (2009-2023)
 
-> **Nguồn**: `obsidian/olpnotes/ky yeu chinh thuc/pdf_sources/` (12 file PDF)  
+> **Nguồn**: `olympic notes/ky yeu + de chinh thuc/pdf_sources/` (12 file PDF)  
 > **Năm**: 2009, 2010, 2012-2023 (thiếu 2011, 2020, 2021)  
 > **Nội dung**: Đề thi chính thức + Đề đề xuất + Lời giải chi tiết  
 > **Môn**: Đại số & Giải tích  
@@ -202,16 +202,16 @@ Mỗi file thường có 3 phần chính:
 ## 🔗 Cross-Links Vault
 
 ### Liên Kết Nội Bộ (Trong Vault Này)
-- [[../tong hop bai giang/README]] — Index tổng hợp bài giảng OLP
-- [[../tong hop bai giang/bai giang ve ham so]] — MVT, Taylor, L'Hospital (cốt lõi Giải tích)
-- [[tong hop bai giang/bai giang dai so KTQD]] — KTQD OLP 2011-2012 (cốt lõi Đại số)
-- [[../tong hop bai giang/luy thua ma tran]] — 7 methods Aⁿ
-- [[../tong hop bai giang/rank cua ma tran]] — Rank inequalities (Sylvester, Frobenius)
-- [[../tong hop bai giang/BT khong gian vector]] — Jordan, spectral, min poly
-- [[../tong hop bai giang/Ung Dung Caley - Hamilton]] — Cayley-Hamilton cấp 2
-- [[../tong hop bai giang/Tai Lieu Giai Tich]] — Tổng hợp liên tục, đạo hàm, tích phân
-- [[../tong hop bai giang/Ly Thuyet Chuoi]] — Series, Taylor, high-order derivatives
-- [[../tong hop bai giang/Giai Tich Van Phu Quoc Tap 2]] — 78 bài Olympic nâng cao
+- [[olympic notes/tong hop bai giang/README]] — Index tổng hợp bài giảng OLP
+- [[bai giang ve ham so]] — MVT, Taylor, L'Hospital (cốt lõi Giải tích)
+- [[bai giang dai so - KTQD]] — KTQD OLP 2011-2012 (cốt lõi Đại số)
+- [[luy thua ma tran]] — 7 methods Aⁿ
+- [[rank cua ma tran]] — Rank inequalities (Sylvester, Frobenius)
+- [[BT khong gian vector]] — Jordan, spectral, min poly
+- [[Ung Dung Caley - Hamilton]] — Cayley-Hamilton cấp 2
+- [[Tai Lieu Giai Tich]] — Tổng hợp liên tục, đạo hàm, tích phân
+- [[Ly Thuyet Chuoi]] — Series, Taylor, high-order derivatives
+- [[Giai Tich Van Phu Quoc Tap 2]] — 78 bài Olympic nâng cao
 
 ### Tags Tìm Kiếm
 `#olp/ky-yeu` `#olp/past-papers` `#olp/algebra` `#olp/analysis` `#olp/olympiad-2009` thru `#olp/olympiad-2023` `#study/cheatsheet`
@@ -249,7 +249,7 @@ Dùng cheatsheet trên để phân loại bài đã làm:
 
 ## 📂 File Structure
 ```
-obsidian/olpnotes/ky yeu chinh thuc/
+olympic notes/ky yeu chinh thuc/
 ├── ky-yeu-olp.md                    ← THIS FILE (index)
 ├── pdf_sources/                     ← 12 file PDF gốc
 │   ├── OTSV2009_Ky_yeu.PDF

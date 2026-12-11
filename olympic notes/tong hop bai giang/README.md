@@ -5,7 +5,7 @@ folder: "tong hop bai giang"
 
 # 📚 Tổng Hợp Bài Giảng Olympic Toán - Vault Index
 
-> **Thư mục**: `obsidian/olpnotes/tong hop bai giang/`  
+> **Thư mục**: `olympic notes/tong hop bai giang/`  
 > **Nguồn PDF**: `pdf_sources/` (19 file)  
 > **Notes Markdown**: 22 file (đã chuyển đổi)  
 > **Mục tiêu**: Ôn thi Olympic Toán Sinh Viên / ĐHSP / HSG Quốc gia
@@ -79,13 +79,13 @@ tong hop bai giang/
 
 ### 🔢 Đại Số & Ma Trận
 - [[bai giang dai so - DHSP HCM]] — **9 bài giảng** DHSP (vector space, linear map, spectral)
-- [[bai giang dai so KTQD]] — **KTQD OLP 2011-2012**: matrix powers, rank, trace, block matrix, symmetric polys
+- [[bai giang dai so - KTQD]] — **KTQD OLP 2011-2012**: matrix powers, rank, trace, block matrix, symmetric polys
 - [[bai giang ve ma tran]] — **Matrix Olympic**: lũy thừa, hạng, định thức, gt riêng, bài tập 1993+
 - [[BT tong hop ma tran]] — **270+ bài** ma trận từ Olympic 1993-2011
 - [[BT khong gian vector]] — **Vector spaces, Jordan, spectral**: 70+ bài lý thuyết sâu
 - [[luy thua ma tran]] — **7 methods** tính $A^n$ + 12 bài OLP
 - [[Ung Dung Caley - Hamilton]] — **Cayley-Hamilton** cấp 2: $A^n$, $A^{-1}$ công thức nhanh
-- [[rank cua tran]] — **Rank inequalities**: Sylvester, Frobenius, special cases
+- [[rank cua ma tran]] — **Rank inequalities**: Sylvester, Frobenius, special cases
 - [[tai lieu dai so]] — **Nilpotent, eigenvalues**: Olympic SV style
 - [[dai 2006-2011]] — **Đề thi Đại số** OLP 2006-2011 (6 năm)
 
@@ -140,9 +140,9 @@ Day 5: Review weak spots, viết cheatsheet 1 trang A4 tổng hợp
 | **MVT & Taylor** | [[bai giang ve ham so]] | Rolle, Lagrange, Cauchy, Peano, Lagrange remainder |
 | **Landau Inequality** | [[bai giang ve ham so]], [[Tai Lieu Giai Tich]] | $M_1^2 \le 2M_0M_2$ |
 | **Limit Techniques** | [[A collection of limits]] | L'Hospital, Taylor, sandwich, standard limits |
-| **Matrix Powers** | [[luy thua ma tran]], [[bai giang dai so KTQD]] | 7 methods: diagonalization, Jordan, Cayley-Hamilton, nilpotent, block, recursion, generating function |
+| **Matrix Powers** | [[luy thua ma tran]], [[bai giang dai so - KTQD]] | 7 methods: diagonalization, Jordan, Cayley-Hamilton, nilpotent, block, recursion, generating function |
 | **Cayley-Hamilton (2×2)** | [[Ung Dung Caley - Hamilton]] | $A^n = \alpha A + \beta E$, $A^{-1} = \frac{1}{\det A}(\operatorname{tr}A\cdot E - A)$ |
-| **Rank Inequalities** | [[rank cua tran]], [[BT khong gian vector]] | Sylvester, Frobenius, $r(A)+r(B)\le n+r(AB)$ |
+| **Rank Inequalities** | [[rank cua ma tran]], [[BT khong gian vector]] | Sylvester, Frobenius, $r(A)+r(B)\le n+r(AB)$ |
 | **Nilpotent/Idempotent** | [[tai lieu dai so]], [[BT khong gian vector]] | $A^k=0 \Rightarrow E\pm A$ inv, $A^2=A \Rightarrow \lambda\in\{0,1\}, r=\operatorname{tr}$ |
 | **Jordan/Spectral** | [[BT khong gian vector]], [[bai giang dai so - DHSP HCM]] | Primary decomp, min poly, spectral resolution |
 | **Series Convergence** | [[Ly Thuyet Chuoi]], [[Giai Tich Van Phu Quoc Tap 1]] | Cauchy, D'Alembert, Raabe, Dirichlet, Abel, Weierstrass M-test |
@@ -158,8 +158,8 @@ Day 5: Review weak spots, viết cheatsheet 1 trang A4 tổng hợp
 | `#olp/mvt` | Mean Value Theorems | [[bai giang ve ham so]], [[Tai Lieu Giai Tich]] |
 | `#olp/taylor` | Taylor series/expansion | [[bai giang ve ham so]], [[Ly Thuyet Chuoi]] |
 | `#olp/limits` | Limit problems | [[A collection of limits]] |
-| `#olp/matrix-powers` | $A^n$ methods | [[luy thua ma tran]], [[bai giang dai so KTQD]] |
-| `#olp/rank` | Rank inequalities | [[rank cua tran]], [[BT khong gian vector]] |
+| `#olp/matrix-powers` | $A^n$ methods | [[luy thua ma tran]], [[bai giang dai so - KTQD]] |
+| `#olp/rank` | Rank inequalities | [[rank cua ma tran]], [[BT khong gian vector]] |
 | `#olp/eigenvalues` | Eigenvalues/vectors | [[bai giang ve ma tran]], [[BT khong gian vector]] |
 | `#olp/nilpotent` | Nilpotent matrices | [[tai lieu dai so]], [[BT khong gian vector]] |
 | `#olp/jordan` | Jordan form | [[BT khong gian vector]], [[bai giang dai so - DHSP HCM]] |
@@ -173,7 +173,7 @@ Day 5: Review weak spots, viết cheatsheet 1 trang A4 tổng hợp
 ## 📌 Ghi Chú Quan Trọng
 
 1. **PDF gốc** đã được di chuyển vào `pdf_sources/` để giữ thư mục markdown gọn gàng
-2. **Tất cả cross-links** trong các file `.md` dùng wikilink [[ten-file]] (không cần đường dẫn)
+2. **Tất cả cross-links** trong các file `.md` dùng wikilink `[[ten-file]]` (không cần đường dẫn)
 3. **Duplicate files** đã được merge:
    - `bai giang dai so KTQD.md` = `bai giang dai so - KTQD.md` (đã gộp)
    - `Giai Tich Van Phu Quoc Tap 1.md` = `Giai Tich - Van Phu Quoc - Tap 1.md` (đã gộp)
@@ -195,4 +195,4 @@ Day 5: Review weak spots, viết cheatsheet 1 trang A4 tổng hợp
 
 ---
 
-*Last updated: 2026-11-20 | Vault: obsidian/olpnotes/tong hop bai giang/ | Total: 19 PDF sources → 22 Markdown notes*
+*Last updated: 2026-11-20 | Vault: olympic notes/tong hop bai giang/ | Total: 19 PDF sources → 22 Markdown notes*

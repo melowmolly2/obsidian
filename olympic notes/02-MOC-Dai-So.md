@@ -25,37 +25,37 @@ related:
 ### 1️⃣ HỆ PHƯƠNG TRÌNH TUYẾN TÍNH & MA TRẬN (Cơ bản - Bắt buộc)
 | Chủ đề | File nguồn | Trạng thái |
 |--------|------------|------------|
-| Hệ PTLT: Gauss, Gauss-Jordan, hạng | `2026/Trước đợt 1/Đại số tuần 1 (Hệ phương trình tuyến tính).pdf` | ⬜ |
-| Ma trận: phép toán, khối, nghịch đảo | `2026/Trước đợt 1/Đại số tuần 2 (Ma trận, định thức).pdf` | ⬜ |
-| Định thức: tính chất, khai triển, Cramer | `2026/Đợt 1/Đại số btvn tuần 1 (Ma trận - Định thức).pdf` | ⬜ |
-| Hạng ma trận, giải hệ, dạng Jordan (sơ lược) | `tong hop bai giang/bai giang ve ma tran.pdf` | ⬜ |
-| Ma trận đặc biệt: đối xứng, trực giao, đơn vị | `tong hop bai giang/rank cua ma tran.pdf` | ⬜ |
+| Hệ PTLT: Gauss, Gauss-Jordan, hạng | `2026/pdf_sources/Đại số tuần 1 (Hệ phương trình tuyến tính).pdf` | ⬜ |
+| Ma trận: phép toán, khối, nghịch đảo | `2026/pdf_sources/Đại số tuần 2 (Ma trận, định thức).pdf` | ⬜ |
+| Định thức: tính chất, khai triển, Cramer | `2026/pdf_sources/Đại số btvn tuần 1 (Ma trận - Định thức).pdf` | ⬜ |
+| Hạng ma trận, giải hệ, dạng Jordan (sơ lược) | `tong hop bai giang/pdf_sources/bai giang ve ma tran.pdf` | ⬜ |
+| Ma trận đặc biệt: đối xứng, trực giao, đơn vị | `tong hop bai giang/pdf_sources/rank cua ma tran.pdf` | ⬜ |
 
 ### 2️⃣ KHÔNG GIAN VECTOR & BIẾN ĐỔI TUYẾN TÍNH (Nâng cao - Cốt lõi)
 | Chủ đề | File nguồn | Trạng thái |
 |--------|------------|------------|
-| KG Vector: định nghĩa, cơ sở, chiều | `tong hop bai giang/tai lieu dai so.pdf` | ⬜ |
-| Phép tuyến tính: Kernel, Image, Rank-Nullity | `2026/Trước đợt 1/Đại số tuần 5 (Ma trận, định thức).pdf` | ⬜ |
-| Ma trận biểu diễn phép tuyến tính, đổi cơ sở | `2026/Đợt 2/Đại số trên lớp tuần 1.pdf` | ⬜ |
-| Giá trị riêng, Vector riêng, Đa thức đặc trưng | `2026/Đợt 2/Đại số trên lớp tuần 2.pdf` | ⬜ |
-| Chéo hóa, Jordan, Cayley-Hamilton | `tong hop bai giang/Ung Dung Caley - Hamilton.pdf` | ⬜ |
+| KG Vector: định nghĩa, cơ sở, chiều | `tong hop bai giang/pdf_sources/tai lieu dai so.pdf` | ⬜ |
+| Phép tuyến tính: Kernel, Image, Rank-Nullity | `2026/pdf_sources/Đại số tuần 5 (Ma trận, định thức).pdf` | ⬜ |
+| Ma trận biểu diễn phép tuyến tính, đổi cơ sở | `2026/pdf_sources/Đại số trên lớp tuần 1.pdf` | ⬜ |
+| Giá trị riêng, Vector riêng, Đa thức đặc trưng | `2026/pdf_sources/Đại số trên lớp tuần 2.pdf` | ⬜ |
+| Chéo hóa, Jordan, Cayley-Hamilton | `tong hop bai giang/pdf_sources/Ung Dung Caley - Hamilton.pdf` | ⬜ |
 
 ### 3️⃣ ĐA THỨC & TỔ HỢP (Chuyên sâu - Thường xuất hiện)
 | Chủ đề | File nguồn | Trạng thái |
 |--------|------------|------------|
-| Đa thức: chia dư, nghiệm, Vieta, Eisenstein | `2026/Trước đợt 1/Đại số tuần 4 (Đa thức).pdf` | ⬜ |
-| Đa thức trên C, R: phân tích, nghiệm phức | `2026/Trước đợt 1/Đại số tuần 6 (Đa thức).pdf` | ⬜ |
-| Tổ hợp: hoán vị, tổ hợp, nhị thức Newton | `2026/Trước đợt 1/Đại số tuần 3 (Tổ hợp).pdf` | ⬜ |
-| Xác suất cơ bản, kỳ vọng, phương sai | `tong hop bai giang/bai giang dai so - KTQD.pdf` | ⬜ |
+| Đa thức: chia dư, nghiệm, Vieta, Eisenstein | `2026/pdf_sources/Đại số tuần 4 (Đa thức).pdf` | ⬜ |
+| Đa thức trên C, R: phân tích, nghiệm phức | `2026/pdf_sources/Đại số tuần 6 (Đa thức).pdf` | ⬜ |
+| Tổ hợp: hoán vị, tổ hợp, nhị thức Newton | `2026/pdf_sources/Đại số tuần 3 (Tổ hợp).pdf` | ⬜ |
+| Xác suất cơ bản, kỳ vọng, phương sai | `tong hop bai giang/pdf_sources/bai giang dai so - KTQD.pdf` | ⬜ |
 
 ### 4️⃣ NÂNG CAO & CHUYÊN SÂU (Vòng 2, 3 - Khó)
 | Chủ đề | File nguồn | Trạng thái |
 |--------|------------|------------|
-| Tích vô hướng, không gian Euclid | `2026/Đợt 2/Đại số trên lớp tuần 3.pdf` | ⬜ |
-| Ma trận trực giao, QR, SVD (sơ lược) | `2026/Đợt 2/Đại số trên lớp tuần 4.pdf` | ⬜ |
-| Dạng Jordan, hàm ma trận, exp(At) | `2026/Đợt 2/Đại số trên lớp tuần 5.pdf` | ⬜ |
-| Bất đẳng thức ma trận, giá trị riêng | `2026/Đợt 2/Đại số trên lớp tuần 6.pdf` | ⬜ |
-| Ứng dụng: vi phân, tối ưu, đồ thị | `2026/Đợt 2/Đại số btvn tuần 7.pdf` | ⬜ |
+| Tích vô hướng, không gian Euclid | `2026/pdf_sources/Đại số trên lớp tuần 3.pdf` | ⬜ |
+| Ma trận trực giao, QR, SVD (sơ lược) | `2026/pdf_sources/Đại số trên lớp tuần 4.pdf` | ⬜ |
+| Dạng Jordan, hàm ma trận, exp(At) | `2026/pdf_sources/Đại số trên lớp tuần 5.pdf` | ⬜ |
+| Bất đẳng thức ma trận, giá trị riêng | `2026/pdf_sources/Đại số trên lớp tuần 6.pdf` | ⬜ |
+| Ứng dụng: vi phân, tối ưu, đồ thị | `2026/pdf_sources/Đại số btvn tuần 7.pdf` | ⬜ |
 
 ---
 
@@ -88,21 +88,21 @@ related:
 
 ### Bài giảng khóa 2026 (Theo tuần)
 ```dataview
-LIST FROM "obsidian/olpnotes/2026"
+LIST FROM "olympic notes/2026"
 WHERE contains(file.folder, "Đại số") OR contains(file.name, "Đại số")
 SORT file.path ASC
 ```
 
 ### Bài tập & Đáp án 2026
 ```dataview
-LIST FROM "obsidian/olpnotes/2026"
+LIST FROM "olympic notes/2026"
 WHERE contains(file.name, "Đại số") AND (contains(file.name, "btvn") OR contains(file.name, "đáp án"))
 SORT file.path ASC
 ```
 
 ### Tổng hợp bài giảng cũ
 ```dataview
-LIST FROM "obsidian/olpnotes/tong hop bai giang"
+LIST FROM "olympic notes/tong hop bai giang"
 WHERE contains(file.name, "dai so") OR contains(file.name, "ma tran") OR contains(file.name, "khong gian") OR contains(file.name, "da thuc") OR contains(file.name, "to hop") OR contains(file.name, "Caley")
 SORT file.name ASC
 ```
@@ -157,20 +157,21 @@ related:
 
 | Pattern | File Lý thuyết | File Bài tập |
 |---------|----------------|--------------|
-| **Dạng chuẩn hữu tỷ** | [[Patterns/DS/Pattern-DS-Rational-Canonical]] | [[Patterns/DS/Pattern-Ex-DS-Rational-Canonical]] |
-| **Biểu diễn nhóm** | [[Patterns/DS/Pattern-DS-Group-Representation]] | [[Patterns/DS/Pattern-Ex-DS-Group-Representation]] |
-| **Lý thuyết số** | [[Patterns/DS/Pattern-DS-Number-Theory]] | [[Patterns/DS/Pattern-Ex-DS-Number-Theory]] |
-| **Định lý phổ** | [[Patterns/DS/Pattern-DS-Spectral-Theorem]] | [[Patterns/DS/Pattern-Ex-DS-Spectral-Theorem]] |
-| **Lý thuyết Module** | [[Patterns/DS/Pattern-DS-Module-Theory]] | [[Patterns/DS/Pattern-Ex-DS-Module-Theory]] |
-| **Lý thuyết Galois** | [[Patterns/DS/Pattern-DS-Galois-Theory]] | [[Patterns/DS/Pattern-Ex-DS-Galois-Theory]] |
-| **Lý thuyết Vành** | [[Patterns/DS/Pattern-DS-Ring-Theory]] | [[Patterns/DS/Pattern-Ex-DS-Ring-Theory]] |
-| **Tensor Product** | [[Patterns/DS/Pattern-DS-Tensor-Product]] | [[Patterns/DS/Pattern-Ex-DS-Tensor-Product]] |
-| **Định thức & Identity** | [[Patterns/DS/Pattern-DS-Determinant-Identities]] | [[Patterns/DS/Pattern-Ex-DS-Determinant-Identities]] |
-| **Dạng Jordan** | [[Patterns/DS/Pattern-DS-Jordan-Form]] | [[Patterns/DS/Pattern-Ex-DS-Jordan-Form]] |
-| **Lũy thừa ma trận** | [[Patterns/DS/Pattern-DS-Matrix-Power]] | [[Patterns/DS/Pattern-Ex-DS-Matrix-Power]] |
-| **Bất đẳng thức đa thức** | [[Patterns/DS/Pattern-DS-Polynomial-Inequalities]] | [[Patterns/DS/Pattern-Ex-DS-Polynomial-Inequalities]] |
-| **Quadratic Forms** | [[Patterns/DS/Pattern-DS-Quadratic-Forms]] | [[Patterns/DS/Pattern-Ex-DS-Quadratic-Forms]] |
-| **Rank Inequalities** | [[Patterns/DS/Pattern-DS-Rank-Inequalities]] | [[Patterns/DS/Pattern-Ex-DS-Rank-Inequalities]] |
+| **Dạng chuẩn hữu tỷ** | [[Pattern-DS-Rational-Canonical]] | [[Pattern-Ex-DS-Rational-Canonical]] |
+| **Biểu diễn nhóm** | [[Pattern-DS-Group-Representation]] | [[Pattern-Ex-DS-Group-Representation]] |
+| **Lý thuyết số** | [[Pattern-DS-Number-Theory]] | [[Pattern-Ex-DS-Number-Theory]] |
+| **Định lý phổ** | [[Pattern-DS-Spectral-Theorem]] | [[Pattern-Ex-DS-Spectral-Theorem]] |
+| **Lý thuyết Module** | [[Pattern-DS-Module-Theory]] | [[Pattern-Ex-DS-Module-Theory]] |
+| **Lý thuyết Galois** | [[Pattern-DS-Galois-Theory]] | [[Pattern-Ex-DS-Galois-Theory]] |
+| **Lý thuyết Vành** | [[Pattern-DS-Ring-Theory]] | [[Pattern-Ex-DS-Ring-Theory]] |
+| **Tensor Product** | [[Pattern-DS-Tensor-Product]] | [[Pattern-Ex-DS-Tensor-Product]] |
+| **Định thức & Identity** | [[Pattern-DS-Determinant-Identities]] | [[Pattern-Ex-DS-Determinant-Identities]] |
+| **Dạng Jordan** | [[Pattern-DS-Jordan-Form]] | [[Pattern-Ex-DS-Jordan-Form]] |
+| **Lũy thừa ma trận** | [[Pattern-DS-Matrix-Power]] | [[Pattern-Ex-DS-Matrix-Power]] |
+| **Bất đẳng thức đa thức** | [[Pattern-DS-Polynomial-Inequalities]] | [[Pattern-Ex-DS-Polynomial-Inequalities]] |
+| **Quadratic Forms** | [[Pattern-DS-Quadratic-Forms]] | [[Pattern-Ex-DS-Quadratic-Forms]] |
+| **Rank Inequalities** | [[Pattern-DS-Rank-Inequalities]] | [[Pattern-Ex-DS-Rank-Inequalities]] |
+| **Số phức** | [[Pattern-DS-Complex-Numbers]] | [[Pattern-Ex-DS-Complex-Numbers]] |
 
 ---
 

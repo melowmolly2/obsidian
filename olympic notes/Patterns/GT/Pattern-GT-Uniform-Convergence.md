@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern] Hội tụ đều"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-Uniform-Convergence]]"
 ---
 
@@ -168,12 +168,12 @@ Dãy $(f_n)$ hội tụ đều trên $E$ $\Leftrightarrow$ $\forall \epsilon > 0
 ## 6. LIÊN KẾT VÀ TÀI LIỆU THAM KHẢO
 
 - **File bài tập**: [[Pattern-Ex-GT-Uniform-Convergence]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#6️⃣ CHUỖI HÀM & HỘI TỤ]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#6️⃣ CHUỖI HÀM & HỘI TỤ]]
 - **Kỷ yếu liên quan**: 
-  - [[ky yeu chinh thuc/ky-yeu-olp#GT 2022 Bảng A C3]] - Đổi limit tích phân
-  - [[ky yeu chinh thuc/ky-yeu-olp#GT 2019 Bảng B C2]] - Đổi limit đạo hàm
-  - [[ky yeu chinh thuc/ky-yeu-olp#GT 2018 Bảng A C3]] - $f_n(x)=x^n/(1+x^n)$
-- **Giảng đường 2026**: ![[obsidian/olpnotes/2026/pdf_sources/Giải tích trên lớp tuần 5 (Chuỗi số, dãy hàm chuỗi hàm).pdf]]
+  - [[ky-yeu-olp#GT 2022 Bảng A C3]] - Đổi limit tích phân
+  - [[ky-yeu-olp#GT 2019 Bảng B C2]] - Đổi limit đạo hàm
+  - [[ky-yeu-olp#GT 2018 Bảng A C3]] - $f_n(x)=x^n/(1+x^n)$
+- **Giảng đường 2026**: ![[olympic notes/2026/pdf_sources/Giải tích trên lớp tuần 5 (Chuỗi số, dãy hàm và chuối hàm).pdf]]
 
 ---
 

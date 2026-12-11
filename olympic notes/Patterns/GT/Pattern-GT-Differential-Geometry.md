@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern] Hình học vi phân"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-Differential-Geometry]]"
   - "[[Pattern-GT-Calculus-Variations]]"
 ---
@@ -221,5 +221,5 @@ Cho $\Omega^k(M)$ là không gian các dạng vi phân bậc $k$ trên đa tạp
 ## 7. LIÊN KẾT
 
 - **File bài tập tương ứng**: [[Pattern-Ex-GT-Differential-Geometry]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#4️⃣ HÌNH HỌC VI PHÂN]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#4️⃣ HÌNH HỌC VI PHÂN]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

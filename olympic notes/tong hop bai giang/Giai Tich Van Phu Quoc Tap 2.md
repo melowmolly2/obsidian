@@ -6,7 +6,7 @@ folder: "tong hop bai giang"
 
 # Bài Tập Giải Tích Dành Cho Olympic Toán - Văn Phú Quốc (Tập 2)
 
-> **Nguồn**: `obsidian/olpnotes/tong hop bai giang/Giai Tich - Van Phu Quoc - Tap 2.pdf`  
+> **Nguồn**: `olympic notes/tong hop bai giang/Giai Tich - Van Phu Quoc - Tap 2.pdf`  
 > **Tác giả**: Văn Phú Quốc - SV. ĐHSP Toán Khóa K07, ĐH Quảng Nam  
 > **Nguồn gốc**: MathVN.com - Ôn thi Olympic Toán Sinh Viên Toàn Quốc  
 > **Chủ đề**: 78 bài tập nâng cao: Phương trình hàm, Giới hạn, Tính liên tục, Đạo hàm, Tích phân, Chuỗi, Bất đẳng thức  
@@ -208,7 +208,7 @@ Abel: ∑aₙ convergent, bₙ monotone bounded → ∑aₙbₙ convergent
 ### Notes Cùng Chủ Đề
 - [[Giai Tich Van Phu Quoc Tap 1]] — Tập 1: Lý thuyết + Chuỗi, Dãy số, Giới hạn, Liên tục, Đạo hàm, Nguyên hàm, Chuỗi hàm
 - [[bai giang ve ham so]] — Mean value theorems, Taylor, L'Hospital, integrals (bản khác)
-- [[A collection limits]] — 82 bài limit chi tiết
+- [[A collection of limits]] — 82 bài limit chi tiết
 - [[giai tich 2006-2012]] — 35 bài Olympic Giải tích 2006-2012
 - [[BDT tich phan 1]] / [[BDT tich phan 2]] — Bất đẳng thức tích phân
 - [[Ly Thuyet Chuoi]] — Lý thuyết chuỗi (Taylor series, power series)
@@ -251,7 +251,7 @@ Abel: ∑aₙ convergent, bₙ monotone bounded → ∑aₙbₙ convergent
 
 ## 📂 File Structure
 ```
-obsidian/olpnotes/tong hop bai giang/
+olympic notes/tong hop bai giang/
 ├── Giai Tich Van Phu Quoc Tap 2.md  ← THIS FILE
 ├── Giai Tich - Van Phu Quoc - Tap 2.pdf  ← Source
 ├── Giai Tich Van Phu Quoc Tap 1.md  ← Tap 1 (theory + basic exercises)

@@ -6,7 +6,7 @@ folder: "tong hop bai giang"
 
 # Bài Tập Giải Tích Dành Cho Olympic Toán - Văn Phú Quốc (Tập 1)
 
-> **Nguồn**: `obsidian/olpnotes/tong hop bai giang/Giai Tich - Van Phu Quoc - Tap 1.pdf`  
+> **Nguồn**: `olympic notes/tong hop bai giang/Giai Tich - Van Phu Quoc - Tap 1.pdf`  
 > **Tác giả**: Văn Phú Quốc - GV. Trường Đại học Quảng Nam  
 > **Nguồn gốc**: MathVN.com  
 > **Chủ đề**: 7 chương: Chuỗi & Dãy số, Hàm số & Giới hạn, Tính liên tục & Đạo hàm, Nguyên hàm & Tích phân, Chuỗi số & Chuỗi hàm, Bài tập tổng hợp nâng cao, Đề thi Hội Toán học VN 1993-2011  
@@ -274,7 +274,7 @@ Weierstrass M-test: uniform convergence
 
 ### Notes Cùng Chủ Đề
 - [[bai giang ve ham so]] — Mean value theorems, Taylor, L'Hospital, integrals (bản khác)
-- [[A collection limits]] — 82 bài limit chi tiết
+- [[A collection of limits]] — 82 bài limit chi tiết
 - [[giai tich 2006-2012]] — 35 bài Olympic Giải tích 2006-2012
 - [[BDT tich phan 1]] / [[BDT tich phan 2]] — Bất đẳng thức tích phân
 - [[Ly Thuyet Chuoi]] — Lý thuyết chuỗi (Taylor series, power series)
@@ -313,13 +313,13 @@ Weierstrass M-test: uniform convergence
 2. **Viết cheatsheet** 1 trang A4: Taylor forms + MVT constructions + Integral symmetries + Series tests
 3. **Parse [[Giai Tich Van Phu Quoc Tap 2]]** — tiếp tục chương 5,6,7 và đề thi
 4. **So sánh với [[bai giang ve ham so]]** — overlap về MVT/Taylor, file này có thêm chuỗi/dãy số & đề thi
-5. **So sánh với [[A collection limits]]** — 82 bài limit vs các bài limit trong file này
+5. **So sánh với [[A collection of limits]]** — 82 bài limit vs các bài limit trong file này
 
 ---
 
 ## 📂 File Structure
 ```
-obsidian/olpnotes/tong hop bai giang/
+olympic notes/tong hop bai giang/
 ├── Giai Tich Van Phu Quoc Tap 1.md  ← THIS FILE
 ├── Giai Tich - Van Phu Quoc - Tap 1.pdf  ← Source
 ├── bai giang ve ham so.md           ← Analysis (MVT, Taylor, integrals)

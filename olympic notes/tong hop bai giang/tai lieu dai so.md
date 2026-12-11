@@ -6,7 +6,7 @@ folder: "tong hop bai giang"
 
 # Tài Liệu Đại Số - Ôn Tập Olympic Toán Sinh Viên
 
-> **Nguồn**: `obsidian/olpnotes/tong hop bai giang/tai lieu dai so.pdf`  
+> **Nguồn**: `olympic notes/tong hop bai giang/tai lieu dai so.pdf`  
 > **Chủ đề**: Ma trận lũy linh, giá trị riêng/vectơ riêng, Cayley-Hamilton, bài tập Olympic (SV toàn quốc, vòng trường)  
 > **Độ khó**: Olympic Sinh viên / ĐHSP - Tập trung vào kỹ thuật cốt lõi, có lời giải chi tiết
 
@@ -205,11 +205,11 @@ Rank-1: A = uvᵀ → A² = (vᵀu)A, eigenvalues: vᵀu, 0,...,0
 ## 🔗 Cross-Links Vault
 
 ### Notes Cùng Chủ Đề
-- [[bai giang dai DHSP HCM]] — Đại số tuyến tính DHSP (9 bài giảng)
-- [[bai giang dai so KTQD]] — KTQD OLP 2011-2012
+- [[bai giang dai so - DHSP HCM]] — Đại số tuyến tính DHSP (9 bài giảng)
+- [[bai giang dai so - KTQD]] — KTQD OLP 2011-2012
 - [[bai giang ve ma tran]] — Ma trận Olympic (lũy thừa, hạng, định thức, gt riêng)
 - [[BT khong gian vector]] — Không gian vector, Jordan, spectral (sâu hơn)
-- [[luy thua tran]] — 7 phương pháp $A^n$ + 12 bài OLP
+- [[luy thua ma tran]] — 7 phương pháp $A^n$ + 12 bài OLP
 - [[Ung Dung Caley - Hamilton]] — Cayley-Hamilton chuyên sâu
 
 ### Tags Tìm Kiếm
@@ -243,13 +243,13 @@ Rank-1: A = uvᵀ → A² = (vᵀu)A, eigenvalues: vᵀu, 0,...,0
 1. **Làm lại 10 bài** không nhìn lời giải: B3, B4, B5, B8, B20, B21, B28, B37, B41, B43 (1h)
 2. **Viết cheatsheet** 1 trang A4: Nilpotent tricks + Eigenvalue properties + Circulant/Permutation matrices
 3. **So sánh với [[BT khong gian vector]]** — File này tập trung bài tập, BT khong gian vector sâu theory hơn
-4. **So sánh với [[luy thua tran]]** — 7 phương pháp $A^n$, file này là kho bài tập ứng dụng
+4. **So sánh với [[luy thua ma tran]]** — 7 phương pháp $A^n$, file này là kho bài tập ứng dụng
 
 ---
 
 ## 📂 File Structure
 ```
-obsidian/olpnotes/tong hop bai giang/
+olympic notes/tong hop bai giang/
 ├── tai lieu dai so.md              ← THIS FILE
 ├── tai lieu dai so.pdf             ← Source
 ├── bai giang ve ham so.md          ← Analysis

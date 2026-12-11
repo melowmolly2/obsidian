@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern] Giới hạn nhiều biến"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-Multivariable-Limit]]"
   - "[[Pattern-GT-Taylor-Remainder]]"
   - "[[Pattern-GT-Double-Integral-Change-Order]]"
@@ -261,5 +261,5 @@ graph TD
 - **File bài tập tương ứng**: [[Pattern-Ex-GT-Multivariable-Limit]]
 - **Chuyên đề Khai triển Taylor**: [[Pattern-GT-Taylor-Remainder]]
 - **Chuyên đề Tích phân Kép**: [[Pattern-GT-Double-Integral-Change-Order]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#1️⃣ DÃY SỐ & HÀM SỐ]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#1️⃣ DÃY SỐ & HÀM SỐ]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

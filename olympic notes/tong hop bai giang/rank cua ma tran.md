@@ -7,9 +7,9 @@ tags:
   - OLP/ma-tran
   - OLP/hang-ma-tran
 related:
-  - "[[../02-MOC-Dai-So#1️⃣ HỆ PHƯƠNG TRÌNH TUYẾN TÍNH & MA TRẬN]]"
+  - "[[02-MOC-Dai-So#1️⃣ HỆ PHƯƠNG TRÌNH TUYẾN TÍNH & MA TRẬN]]"
   - "[[tai lieu dai so]]"
-source: obsidian/olpnotes/tong hop bai giang/rank cua ma tran.pdf
+source: olympic notes/tong hop bai giang/rank cua ma tran.pdf
 author: TS. Hoàng Việt Long - ĐH Giao thông Vận tải
 ---
 
@@ -296,10 +296,10 @@ Tính $CAB$ và CMR $(BCA)^2 = BCA$.
 
 | MOC / Note | Nội dung liên quan |
 |------------|-------------------|
-| [[../02-MOC-Dai-So#1️⃣ HỆ PHƯƠNG TRÌNH TUYẾN TÍNH & MA TRẬN]] | Hạng, Kernel, Image, Định thức |
+| [[02-MOC-Dai-So#1️⃣ HỆ PHƯƠNG TRÌNH TUYẾN TÍNH & MA TRẬN]] | Hạng, Kernel, Image, Định thức |
 | [[tai lieu dai so]] | Ma trận lũy linh, Giá trị riêng, Cayley-Hamilton |
 | [[Ung Dung Caley - Hamilton]] | Tính $A^n$ cho ma trận cấp 2 |
-| [[../Templates/Formula-Cheatsheet-Template]] | Mẫu cheatsheet hạng ma trận |
+| [[Formula-Cheatsheet-Template]] | Mẫu cheatsheet hạng ma trận |
 
 ---
 
@@ -332,4 +332,4 @@ Tính $CAB$ và CMR $(BCA)^2 = BCA$.
 
 ---
 
-> **Lưu ý**: File gốc PDF có đầy đủ lời giải chi tiết cho từng bài. Khi ôn tập, hãy mở PDF gốc (![[tong hop bai giang/rank cua ma tran.pdf]]) để xem các bước biến đổi sơ cấp, khai triển định thức, và phép biến đổi block matrix cụ thể. Note này tập trung vào **cấu trúc lý thuyết, các định lý/bất đẳng thức cốt lõi và danh sách bài tập điển hình** để bạn dễ dàng nắm bắt hệ thống kiến thức về hạng ma trận cho OLP.
+> **Lưu ý**: File gốc PDF có đầy đủ lời giải chi tiết cho từng bài. Khi ôn tập, hãy mở PDF gốc (![[olympic notes/tong hop bai giang/pdf_sources/rank cua ma tran.pdf]]) để xem các bước biến đổi sơ cấp, khai triển định thức, và phép biến đổi block matrix cụ thể. Note này tập trung vào **cấu trúc lý thuyết, các định lý/bất đẳng thức cốt lõi và danh sách bài tập điển hình** để bạn dễ dàng nắm bắt hệ thống kiến thức về hạng ma trận cho OLP.

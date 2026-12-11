@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern-Ex] Dạng toàn phương"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-DS-Quadratic-Forms]]"
   - "[[Pattern-DS-Spectral-Theorem]]"
 ---
@@ -25,13 +25,13 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | `bai giang dai so KTQD.pdf` | Hoàn thiện bình phương Gauss-Lagrange | ![[obsidian/olpnotes/tong hop bai giang/bai giang dai so KTQD.pdf#page=30]] | 30 | ⭐⭐ | | | Đưa về dạng chính tắc và tính quán tính $(p,q,r)$ |
-| 2 | `bai giang dai so KTQD.pdf` | Chéo hóa trực giao dạng toàn phương | ![[obsidian/olpnotes/tong hop bai giang/bai giang dai so KTQD.pdf#page=32]] | 32 | ⭐⭐⭐ | | | Tìm ma trận trực giao $P \in O(2)$ |
-| 3 | Kỷ yếu 2023 | ĐS Bảng A C2 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=10]] | 10 | ⭐⭐⭐ | | | Tiêu chuẩn Sylvester xét dấu dạng toàn phương |
-| 4 | Kỷ yếu 2022 | ĐS Bảng B C3 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐⭐ | | | Ma trận tam đối xứng $A = \text{tridiag}(2, 1, 2)$ |
-| 5 | Kỷ yếu 2019 | ĐS Bảng A C3 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐⭐ | | | Phân tích Cholesky $A = L L^T$ |
-| 6 | Kỷ yếu 2018 | ĐS Bảng B C1 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=10]] | 10 | ⭐⭐⭐ | | | Dạng toàn phương $Q(x) = \sum_{i<j} x_i x_j$ |
-| 7 | DS 2026 Tuần 2 | Tìm tham số để $Q$ xác định dương | ![[obsidian/olpnotes/2026/pdf_sources/Đại trên lớp tuần 2 (Symmetric).pdf#page=8]] | 8 | ⭐⭐ | | | Hệ bất phương trình định thức góc $\Delta_k > 0$ |
+| 1 | `bai giang dai so - KTQD.pdf` | Hoàn thiện bình phương Gauss-Lagrange | ![[olympic notes/tong hop bai giang/pdf_sources/bai giang dai so - KTQD.pdf#page=30]] | 30 | ⭐⭐ | | | Đưa về dạng chính tắc và tính quán tính $(p,q,r)$ |
+| 2 | `bai giang dai so - KTQD.pdf` | Chéo hóa trực giao dạng toàn phương | ![[olympic notes/tong hop bai giang/pdf_sources/bai giang dai so - KTQD.pdf#page=32]] | 32 | ⭐⭐⭐ | | | Tìm ma trận trực giao $P \in O(2)$ |
+| 3 | Kỷ yếu 2023 | ĐS Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=10]] | 10 | ⭐⭐⭐ | | | Tiêu chuẩn Sylvester xét dấu dạng toàn phương |
+| 4 | Kỷ yếu 2022 | ĐS Bảng B C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐⭐ | | | Ma trận tam đối xứng $A = \text{tridiag}(2, 1, 2)$ |
+| 5 | Kỷ yếu 2019 | ĐS Bảng A C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐⭐ | | | Phân tích Cholesky $A = L L^T$ |
+| 6 | Kỷ yếu 2018 | ĐS Bảng B C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=10]] | 10 | ⭐⭐⭐ | | | Dạng toàn phương $Q(x) = \sum_{i<j} x_i x_j$ |
+| 7 | DS 2026 Tuần 2 | Tìm tham số để $Q$ xác định dương | *(Chưa có PDF: `Đại trên lớp tuần 2 (Symmetric).pdf`)* | 8 | ⭐⭐ | | | Hệ bất phương trình định thức góc $\Delta_k > 0$ |
 | 8 | Tuyển tập OLP | Cực trị thương số Rayleigh trên mặt cầu | Tuyển chọn OLP | - | ⭐⭐⭐ | | | $\max_{\|x\|=1} x^T A x = \lambda_{\max}$ |
 | 9 | Tuyển tập OLP | Chéo hóa đồng thời hai dạng toàn phương | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Đưa $A \to I$ và $B \to \Lambda$ |
 | 10 | Chuyên sâu | Bất đẳng thức Hadamard qua Cholesky | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | $\det(A) \le \prod a_{ii}$ cho ma trận xác định dương |
@@ -40,7 +40,7 @@ related:
 
 ## 2. GỢI Ý GIẢI CHI TIẾT TỪNG BÀI
 
-### Bài 1: Hoàn thiện bình phương Gauss-Lagrange (`bai giang dai so KTQD.pdf`)
+### Bài 1: Hoàn thiện bình phương Gauss-Lagrange (`bai giang dai so - KTQD.pdf`)
 **Đề bài**: Cho dạng toàn phương trên $\mathbb{R}^3$:
 $$ Q(x_1, x_2, x_3) = x_1^2 + 2x_2^2 + 3x_3^2 + 4x_1 x_2 + 2x_1 x_3 + 6x_2 x_3 $$
 Đưa $Q$ về dạng chính tắc bằng phương pháp Gauss-Lagrange và xác định bộ ba chỉ số quán tính $(p, q, r)$.
@@ -64,7 +64,7 @@ $$ Q(x_1, x_2, x_3) = x_1^2 + 2x_2^2 + 3x_3^2 + 4x_1 x_2 + 2x_1 x_3 + 6x_2 x_3 $
    Bộ ba chỉ số quán tính: $(p, q, r) = (2, 1, 0)$ (2 hệ số dương, 1 hệ số âm, 0 hệ số triệt tiêu).
    Dạng toàn phương là **không xác định (indefinite)**.
 
-### Bài 2: Chéo hóa trực giao dạng toàn phương (`bai giang dai so KTQD.pdf`)
+### Bài 2: Chéo hóa trực giao dạng toàn phương (`bai giang dai so - KTQD.pdf`)
 **Đề bài**: Tìm một cơ sở trực chuẩn của $\mathbb{R}^2$ làm chéo hóa dạng toàn phương $Q(x_1, x_2) = 2x_1^2 + 2x_1 x_2 + 2x_2^2$.
 
 **Phân tích & Hướng dẫn**:
@@ -253,5 +253,5 @@ Tìm ma trận khả nghịch $C \in GL_2(\mathbb{R})$ làm chéo hóa đồng t
 - **File lý thuyết**: [[Pattern-DS-Quadratic-Forms]]
 - **Chuyên đề Định lý Phổ**: [[Pattern-DS-Spectral-Theorem]]
 - **Chuyên đề Bất đẳng thức Ma trận**: [[Pattern-DS-Rank-Inequalities]]
-- **MOC Đại số**: [[../../02-MOC-Dai-So#2️⃣ KHÔNG GIAN VECTOR & BIẾN ĐỔI TUYẾN TÍNH]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]
+- **MOC Đại số**: [[02-MOC-Dai-So#2️⃣ KHÔNG GIAN VECTOR & BIẾN ĐỔI TUYẾN TÍNH]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]

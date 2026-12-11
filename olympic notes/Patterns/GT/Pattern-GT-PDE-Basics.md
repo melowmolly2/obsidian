@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern] Phương trình đạo hàm riêng"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-PDE-Basics]]"
   - "[[Pattern-GT-Fourier-Series]]"
 ---
@@ -200,5 +200,5 @@ graph TD
 
 - **File bài tập tương ứng**: [[Pattern-Ex-GT-PDE-Basics]]
 - **File chuỗi Fourier**: [[Pattern-GT-Fourier-Series]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#7️⃣ BIẾN PHÂN & PTVP]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#7️⃣ BIẾN PHÂN & PTVP]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

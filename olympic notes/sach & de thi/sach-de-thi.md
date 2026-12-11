@@ -3,9 +3,9 @@ tags: [olp, reference-books, problem-books, olympiad, analysis, linear-algebra, 
 folder: "sach & de thi"
 ---
 
-# Sách & Đề Thí Tham Khảo Olympic Toán
+# Sách & Đề Thi Tham Khảo Olympic Toán
 
-> **Nguồn**: `obsidian/olpnotes/sach & de thi/pdf_sources/` (14 file PDF)  
+> **Nguồn**: `olympic notes/sach & de thi/pdf_sources/` (14 file PDF)  
 > **Phân loại**: Đề thi lịch sử, Sách bài tập kinh điển, Tài liệu quốc tế  
 > **Mục đích**: Luyện tập nâng cao, mở rộng kiến thức, tham khảo lời giải
 
@@ -21,7 +21,7 @@ folder: "sach & de thi"
 | 4 | `UIUC 1996-2008.pdf` | UIUC Undergrad Math Contest | 1.0 MB | ✅ Parsed | ⭐⭐ |
 | 5 | `Bai Tap Giai Tich Tap 1-Doan Chi.pdf` | Bài tập Giải tích (Đoàn Chí) - Tập 1 | 3.1 MB | ✅ Parsed | ⭐⭐⭐ |
 | 6 | `Bai Tap Giai Tich Tap 2-Doan Chi.pdf` | Bài tập Giải tích (Đoàn Chí) - Tập 2 | 2.2 MB | ✅ Parsed | ⭐⭐⭐ |
-| 7 | `Annual Vojtech Jarnik.pdf` | Vojtech Jarnik Competition | 3.3 MB | ⚠️ Parse fail | ⭐⭐ |
+| 7 | `Annual Vojtěch Jarník.pdf` | Vojtech Jarnik Competition | 3.3 MB | ⚠️ Parse fail | ⭐⭐ |
 | 8 | `problems in matrix calculs.pdf` | Matrix Calculus (Steeb/Hardy) | 0.8 MB | ✅ Parsed | ⭐⭐⭐ |
 | 9 | `Barkaley Problems (chap 1 & 7).pdf` | Berkeley Problems (chương 1, 7) | 10.5 MB | ⏳ Chưa parse | ⭐⭐ |
 | 10 | `Linear Algebra Challenging For Students.pdf` | Linear Algebra Challenging | 7.9 MB | ⏳ Chưa parse | ⭐⭐⭐ |
@@ -123,15 +123,15 @@ folder: "sach & de thi"
 ## 🔗 Cross-Links Vault
 
 ### Liên Kết Đến Các File Cốt Lõi
-- [[../tong hop bai giang/README]] — Index tổng hợp bài giảng
-- [[../tong hop bai giang/bai giang ve ham so]] — MVT, Taylor, L'Hospital (phù hợp Đoàn Chí Chương 5-6)
-- [[tong hop bai giang/bai giang dai so KTQD]] — Ma trận nâng cao (phù hợp Matrix Calculus)
-- [[../tong hop bai giang/luy thua ma tran]] — 7 methods $A^n$
-- [[../tong hop bai giang/rank cua ma tran]] — Rank inequalities
-- [[../tong hop bai giang/BT khong gian vector]] — Jordan, spectral
-- [[../tong hop bai giang/Tai Lieu Giai Tich]] — Tổng hợp Giải tích
-- [[../tong hop bai giang/Ly Thuyet Chuoi]] — Chuỗi số, Taylor (phù hợp Đoàn Chí Chương 3)
-- [[ky yeu chinh thuc/ky-yeu-olp]] — Kỷ yếu OLP 2009-2023
+- [[olympic notes/tong hop bai giang/README]] — Index tổng hợp bài giảng
+- [[bai giang ve ham so]] — MVT, Taylor, L'Hospital (phù hợp Đoàn Chí Chương 5-6)
+- [[bai giang dai so - KTQD]] — Ma trận nâng cao (phù hợp Matrix Calculus)
+- [[luy thua ma tran]] — 7 methods $A^n$
+- [[rank cua ma tran]] — Rank inequalities
+- [[BT khong gian vector]] — Jordan, spectral
+- [[Tai Lieu Giai Tich]] — Tổng hợp Giải tích
+- [[Ly Thuyet Chuoi]] — Chuỗi số, Taylor (phù hợp Đoàn Chí Chương 3)
+- [[ky-yeu-olp]] — Kỷ yếu OLP 2009-2023
 
 ### Tags Tìm Kiếm
 `#olp/reference` `#olp/problem-books` `#olp/past-papers` `#olp/analysis` `#olp/linear-algebra` `#olp/matrix-calculus` `#olp/functional-equations` `#study/cheatsheet`
@@ -166,7 +166,7 @@ folder: "sach & de thi"
 
 ## 📂 File Structure
 ```
-obsidian/olpnotes/sach & de thi/
+olympic notes/sach & de thi/
 ├── sach-de-thi.md                   ← THIS FILE (index)
 ├── pdf_sources/                     ← 14 file PDF gốc
 │   ├── 7 nam de OLP SV 2006-2011.pdf
@@ -191,7 +191,7 @@ obsidian/olpnotes/sach & de thi/
 ## ⚡ Next Actions (Ưu Tiên)
 
 - [ ] Parse `Dap an Dai so 2006-2011.pdf` (thử lại với tên file không dấu)
-- [ ] Parse `Annual Vojtech Jarnik.pdf` (fix encoding filename)
+- [ ] Parse `Annual Vojtěch Jarník.pdf` (fix encoding filename)
 - [ ] Parse `Linear Algebra Challenging For Students.pdf` (quan trọng cho LA nâng cao)
 - [ ] Parse `Barkaley Problems (chap 1 & 7).pdf` (chương 1: Real Analysis, Ch 7: Linear Algebra)
 - [ ] Parse `Nowak Tap 1.pdf` + `Nowak Tap 2.pdf` (kinh điển phân tích)

@@ -8,12 +8,12 @@ tags:
   - OLP/bat-dang-thuc
   - OLP/bai-tap
 related:
-  - "[[../01-MOC-Giai-Tich#3️⃣ TÍCH PHÂN]]"
+  - "[[01-MOC-Giai-Tich#3️⃣ TÍCH PHÂN]]"
   - "[[Tai Lieu Giai Tich]]"
   - "[[giai tich 2006-2012]]"
   - "[[BDT tich phan 1]]"
   - "[[bai giang ve ham so]]"
-source: obsidian/olpnotes/tong hop bai giang/BDT tich phan 2.pdf
+source: olympic notes/tong hop bai giang/BDT tich phan 2.pdf
 author: TOANMATH.com (Tổng hợp các kỳ thi Olympic)
 ---
 
@@ -187,7 +187,7 @@ author: TOANMATH.com (Tổng hợp các kỳ thi Olympic)
 
 | MOC / Note | Nội dung liên quan |
 |------------|-------------------|
-| [[../01-MOC-Giai-Tich#3️⃣ TÍCH PHÂN]] | MOC Giải tích - Phần tích phân |
+| [[01-MOC-Giai-Tich#3️⃣ TÍCH PHÂN]] | MOC Giải tích - Phần tích phân |
 | [[Tai Lieu Giai Tich]] | Lý thuyết Giải tích 3 chương |
 | [[giai tich 2006-2012]] | 35 bài Olympic Giải tích (có BDT tích phân) |
 | [[BDT tich phan 1]] | Bài báo khoa học 8 ví dụ Olympic |

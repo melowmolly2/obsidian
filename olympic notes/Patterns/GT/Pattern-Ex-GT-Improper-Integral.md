@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern-Ex] Tích phân suy rộng"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-GT-Improper-Integral]]"
   - "[[Pattern-GT-Parametric-Integral]]"
   - "[[Pattern-GT-Double-Integral-Change-Order]]"
@@ -26,14 +26,14 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | GT 2026 Tuần 4 | Tiêu chuẩn Dirichlet cho tích phân dao động $\int_1^\infty \frac{\sin x}{x} dx$ | ![[../../2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf#page=8]] | 8 | ⭐⭐ | | | Hội tụ có điều kiện |
-| 2 | GT 2026 Tuần 4 | Tính giá trị nửa nguyên của hàm Gamma $\Gamma(1/2) = \sqrt{\pi}$ | ![[../../2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf#page=8]] | 8 | ⭐⭐ | | | Đổi biến $x = t^2$ |
-| 3 | GT 2026 Tuần 5 | Công thức Frullani cho hiệu hai hàm mũ $\int_0^\infty \frac{e^{-ax}-e^{-bx}}{x} dx$ | ![[obsidian/olpnotes/2026/pdf_sources/Giải tích btvn tuần 5.pdf#page=3]] | 3 | ⭐⭐⭐ | | | Kết quả $\ln(b/a)$ |
-| 4 | `thuyet tichphan.pdf` | Tiêu chuẩn so sánh giới hạn $\int_1^\infty \frac{dx}{x^2 + \sin^2 x}$ | ![[obsidian/olpnotes/2026/pdf_sources/thuyet tichphan (1).pdf#page=12]] | 12 | ⭐⭐ | | | So sánh với $1/x^2$ |
-| 5 | Kỷ yếu 2023 | GT Bảng B C1 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=20]] | 20 | ⭐⭐⭐ | | | Miền hội tụ của $\int_0^\infty \frac{\sin x}{x^p} dx$ |
-| 6 | Kỷ yếu 2022 | GT Bảng A C2 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐⭐ | | | Hàm Beta dạng lượng giác $\int_0^{\pi/2} \sin^p x \cos^q x dx$ |
-| 7 | Kỷ yếu 2019 | GT Bảng B C1 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐⭐ | | | Tích phân Bertrand $\int_0^1 \frac{dx}{x^p |\ln x|^q}$ |
-| 8 | `Tai Lieu Giai Tich.pdf` | Tích phân suy rộng độc lập tham số $\int_0^\infty \frac{dx}{(1+x^2)(1+x^\alpha)}$ | ![[obsidian/olpnotes/tong hop bai giang/Tai Lieu Giai Tich.pdf#page=40]] | 40 | ⭐⭐⭐ | | | Đổi biến đối xứng $x \to 1/x$ |
+| 1 | GT 2026 Tuần 4 | Tiêu chuẩn Dirichlet cho tích phân dao động $\int_1^\infty \frac{\sin x}{x} dx$ | ![[olympic notes/2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf#page=8]] | 8 | ⭐⭐ | | | Hội tụ có điều kiện |
+| 2 | GT 2026 Tuần 4 | Tính giá trị nửa nguyên của hàm Gamma $\Gamma(1/2) = \sqrt{\pi}$ | ![[olympic notes/2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf#page=8]] | 8 | ⭐⭐ | | | Đổi biến $x = t^2$ |
+| 3 | GT 2026 Tuần 5 | Công thức Frullani cho hiệu hai hàm mũ $\int_0^\infty \frac{e^{-ax}-e^{-bx}}{x} dx$ | *(Chưa có PDF: `Giải tích btvn tuần 5.pdf`)* | 3 | ⭐⭐⭐ | | | Kết quả $\ln(b/a)$ |
+| 4 | `ly thuyet tich phan (1).pdf` | Tiêu chuẩn so sánh giới hạn $\int_1^\infty \frac{dx}{x^2 + \sin^2 x}$ | ![[olympic notes/2026/pdf_sources/ly thuyet tich phan (1).pdf#page=12]] | 12 | ⭐⭐ | | | So sánh với $1/x^2$ |
+| 5 | Kỷ yếu 2023 | GT Bảng B C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=20]] | 20 | ⭐⭐⭐ | | | Miền hội tụ của $\int_0^\infty \frac{\sin x}{x^p} dx$ |
+| 6 | Kỷ yếu 2022 | GT Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐⭐ | | | Hàm Beta dạng lượng giác $\int_0^{\pi/2} \sin^p x \cos^q x dx$ |
+| 7 | Kỷ yếu 2019 | GT Bảng B C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐⭐ | | | Tích phân Bertrand $\int_0^1 \frac{dx}{x^p |\ln x|^q}$ |
+| 8 | `Tai Lieu Giai Tich.pdf` | Tích phân suy rộng độc lập tham số $\int_0^\infty \frac{dx}{(1+x^2)(1+x^\alpha)}$ | ![[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=40]] | 40 | ⭐⭐⭐ | | | Đổi biến đối xứng $x \to 1/x$ |
 | 9 | Tuyển tập OLP | Tích phân mômen Gauss $\int_{-\infty}^{+\infty} x^2 e^{-x^2} dx$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Tích phân từng phần |
 | 10 | Tuyển tập OLP | Tích phân suy rộng đối xứng $\int_0^\infty \frac{\ln x}{1+x^2} dx = 0$ | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Tách đoạn $[0, 1]$ và $[1, \infty)$ |
 
@@ -88,7 +88,7 @@ $$ I = \int_0^{+\infty} \frac{e^{-ax} - e^{-bx}}{x} dx $$
 
 ---
 
-### Bài 4: Tiêu Chuẩn So Sánh Giới Hạn (`thuyet tichphan.pdf`)
+### Bài 4: Tiêu Chuẩn So Sánh Giới Hạn (`ly thuyet tich phan (1).pdf`)
 **Đề bài**: Xét sự hội tụ của tích phân suy rộng $I = \int_1^{+\infty} \frac{dx}{x^2 + \sin^2 x}$.
 
 **Phân tích & Hướng dẫn**:
@@ -287,5 +287,5 @@ $$ I = \int_0^{+\infty} \frac{dx}{(1 + x^2)(1 + x^\alpha)} $$
 - **File lý thuyết**: [[Pattern-GT-Improper-Integral]]
 - **Chuyên đề Tích phân Phụ thuộc Tham số**: [[Pattern-GT-Parametric-Integral]]
 - **Chuyên đề Tích phân Kép**: [[Pattern-GT-Double-Integral-Change-Order]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#3️⃣ TÍCH PHÂN]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#3️⃣ TÍCH PHÂN]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

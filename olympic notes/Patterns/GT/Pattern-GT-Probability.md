@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern] Xác suất trong giải tích"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-Probability]]"
   - "[[Pattern-GT-Measure-Lebesgue]]"
   - "[[Pattern-GT-Measure-Convergence]]"
@@ -318,5 +318,5 @@ Cho $\{X_n\}_{n=1}^\infty$ là dãy các biến ngẫu nhiên độc lập cùng
 - **Chuyên đề Độ đo & Lebesgue**: [[Pattern-GT-Measure-Lebesgue]]
 - **Chuyên đề Hội tụ trong Độ đo**: [[Pattern-GT-Measure-Convergence]]
 - **Chuyên đề Bất đẳng thức Tích phân**: [[Pattern-GT-Integral-Inequalities]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#4️⃣ GIẢI TÍCH NÂNG CAO]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#4️⃣ GIẢI TÍCH NÂNG CAO]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern] Giới hạn tổng Riemann"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-Riemann-Sum-Limit]]"
   - "[[Pattern-GT-Cesaro-Stolz]]"
   - "[[Pattern-GT-Asymptotic-Expansion]]"
@@ -260,5 +260,5 @@ graph TD
 - **File bài tập tương ứng**: [[Pattern-Ex-GT-Riemann-Sum-Limit]]
 - **Chuyên đề Định lý Cesàro-Stolz**: [[Pattern-GT-Cesaro-Stolz]]
 - **Chuyên đề Khai triển Tiệm cận**: [[Pattern-GT-Asymptotic-Expansion]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#3️⃣ TÍCH PHÂN]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#3️⃣ TÍCH PHÂN]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern] Phương trình vi phân tuyến tính"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-Linear-ODE]]"
   - "[[Pattern-GT-Differential-Inequality]]"
   - "[[Pattern-GT-Taylor-Remainder]]"
@@ -310,5 +310,5 @@ graph TD
 - **File bài tập tương ứng**: [[Pattern-Ex-GT-Linear-ODE]]
 - **Chuyên đề Bất đẳng thức vi phân**: [[Pattern-GT-Differential-Inequality]]
 - **Chuyên đề Khai triển Taylor**: [[Pattern-GT-Taylor-Remainder]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#1️⃣ PTVP]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#1️⃣ PTVP]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

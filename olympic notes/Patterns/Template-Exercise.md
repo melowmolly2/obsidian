@@ -100,4 +100,4 @@ related:
 
 - **File lý thuyết**: [[Pattern-[Tên dạng]]]
 - **MOC liên quan**: [[../01-MOC-Giai-Tich]] hoặc [[../02-MOC-Dai-So]]
-- **Kỷ yếu pattern**: [[ky yeu chinh thuc/ky-yeu-olp#Pattern cheatsheet]]
+- **Kỷ yếu pattern**: [[ky ky yeu + de chinh thuc/ky-yeu-olp#Pattern cheatsheet]]

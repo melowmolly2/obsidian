@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern-Ex] Series Convergence"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-GT-Series-Convergence]]"
   - "[[Pattern-GT-Series-Power]]"
   - "[[Pattern-GT-Uniform-Convergence]]"
@@ -26,14 +26,14 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | `Ly Thuyet Chuoi.pdf` | Bộ 3 tiêu chuẩn cơ bản: So sánh, D'Alembert tỉ số, Cauchy căn thức | ![[obsidian/olpnotes/tong hop bai giang/Ly Thuyet Chuoi.pdf#page=10]] | 10 | ⭐⭐ | | | $\frac{n^2+1}{n^4+1}, \frac{2^n}{n!}, \left(\frac{n}{n+1}\right)^{n^2}$ |
-| 2 | `Ly Thuyet Chuoi.pdf` | Tiêu chuẩn tích phân cho chuỗi Bertrand $\sum \frac{1}{n(\ln n)^p}$ | ![[obsidian/olpnotes/tong hop bai giang/Ly Thuyet Chuoi.pdf#page=12]] | 12 | ⭐⭐ | | | Hội tụ $\iff p > 1$ |
-| 3 | Kỷ yếu 2022 | GT Bảng B C1: Tiêu chuẩn Dirichlet cho chuỗi lượng giác $\sum \frac{\sin n}{n}$ | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=24]] | 24 | ⭐⭐⭐ | | | Tổng riêng $\sin n$ bị chặn |
-| 4 | Kỷ yếu 2019 | GT Bảng A C1: Phân loại hội tụ tuyệt đối vs điều kiện của $\sum \frac{(-1)^n}{\sqrt{n}}$ | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐⭐ | | | Leibniz hội tụ, trị tuyệt đối phân kỳ |
-| 5 | Kỷ yếu 2018 | GT Bảng B C2: Chuỗi đan dấu không thỏa mãn tính đơn điệu $\sum \frac{(-1)^n}{\sqrt{n}+(-1)^n}$ | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐⭐ | | | Tách thành chuỗi Leibniz trừ chuỗi điều hòa $\implies$ Phân kỳ |
-| 6 | `thuyet chuoi, day ham, chuoi ham.pdf` | Tiêu chuẩn Raabe khi D'Alembert cho $L = 1$: $\sum \frac{(2n-1)!!}{(2n)!!} \frac{1}{2n+1}$ | ![[obsidian/olpnotes/2026/pdf_sources/thuyet chuoi, day ham, chuoi ham.pdf#page=3]] | 3 | ⭐⭐⭐ | | | $R = \lim n(a_n/a_{n+1}-1) = 3/2 > 1$ |
-| 7 | `A collection of limits.pdf` | Chuỗi tiệm cận số mũ ma trận và khai triển Maclaurin $\sum \left(e^{1/n} - 1 - \frac{1}{n}\right)$ | ![[obsidian/olpnotes/tong hop bai giang/A collection of limits.pdf#page=5]] | 5 | ⭐⭐ | | | Khai triển $a_n \sim \frac{1}{2n^2} \implies$ Hội tụ |
-| 8 | Đoàn Chí GT2 | Chuỗi hàm mũ suy biến $a_n = \left(1 - \frac{1}{\sqrt{n}}\right)^n$ | ![[../../sach & de thi/pdf_sources/Bai Tap Giai Tich Tap 2-Doan Chi.pdf#page=15]] | 15 | ⭐⭐⭐ | | | $a_n \le 1/n^2 \implies$ Hội tụ |
+| 1 | `Ly Thuyet Chuoi.pdf` | Bộ 3 tiêu chuẩn cơ bản: So sánh, D'Alembert tỉ số, Cauchy căn thức | ![[olympic notes/tong hop bai giang/pdf_sources/Ly Thuyet Chuoi.pdf#page=10]] | 10 | ⭐⭐ | | | $\frac{n^2+1}{n^4+1}, \frac{2^n}{n!}, \left(\frac{n}{n+1}\right)^{n^2}$ |
+| 2 | `Ly Thuyet Chuoi.pdf` | Tiêu chuẩn tích phân cho chuỗi Bertrand $\sum \frac{1}{n(\ln n)^p}$ | ![[olympic notes/tong hop bai giang/pdf_sources/Ly Thuyet Chuoi.pdf#page=12]] | 12 | ⭐⭐ | | | Hội tụ $\iff p > 1$ |
+| 3 | Kỷ yếu 2022 | GT Bảng B C1: Tiêu chuẩn Dirichlet cho chuỗi lượng giác $\sum \frac{\sin n}{n}$ | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=24]] | 24 | ⭐⭐⭐ | | | Tổng riêng $\sin n$ bị chặn |
+| 4 | Kỷ yếu 2019 | GT Bảng A C1: Phân loại hội tụ tuyệt đối vs điều kiện của $\sum \frac{(-1)^n}{\sqrt{n}}$ | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐⭐ | | | Leibniz hội tụ, trị tuyệt đối phân kỳ |
+| 5 | Kỷ yếu 2018 | GT Bảng B C2: Chuỗi đan dấu không thỏa mãn tính đơn điệu $\sum \frac{(-1)^n}{\sqrt{n}+(-1)^n}$ | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐⭐ | | | Tách thành chuỗi Leibniz trừ chuỗi điều hòa $\implies$ Phân kỳ |
+| 6 | `lý thuyết chuỗi, dày hàm, chuổi hàm.pdf` | Tiêu chuẩn Raabe khi D'Alembert cho $L = 1$: $\sum \frac{(2n-1)!!}{(2n)!!} \frac{1}{2n+1}$ | ![[olympic notes/2026/pdf_sources/lý thuyết chuỗi, dày hàm, chuổi hàm.pdf#page=3]] | 3 | ⭐⭐⭐ | | | $R = \lim n(a_n/a_{n+1}-1) = 3/2 > 1$ |
+| 7 | `A collection of limits.pdf` | Chuỗi tiệm cận số mũ ma trận và khai triển Maclaurin $\sum \left(e^{1/n} - 1 - \frac{1}{n}\right)$ | ![[olympic notes/tong hop bai giang/pdf_sources/A collection of limits.pdf#page=5]] | 5 | ⭐⭐ | | | Khai triển $a_n \sim \frac{1}{2n^2} \implies$ Hội tụ |
+| 8 | Đoàn Chí GT2 | Chuỗi hàm mũ suy biến $a_n = \left(1 - \frac{1}{\sqrt{n}}\right)^n$ | ![[olympic notes/sach & de thi/pdf_sources/Bai Tap Giai Tich Tap 2-Doan Chi.pdf#page=15]] | 15 | ⭐⭐⭐ | | | $a_n \le 1/n^2 \implies$ Hội tụ |
 | 9 | Đề thi OLP Tuyển chọn | Tích Cauchy của hai chuỗi điều hòa đan dấu (Định lý Mertens) | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Tích của hai chuỗi bán hội tụ |
 | 10 | Đề thi OLP Nâng cao | Khảo sát chuỗi tổng quát $\sum_{n=1}^\infty \frac{(-1)^n n^\alpha}{1 + n^\beta}$ theo tham số $\alpha, \beta$ | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Biện luận tuyệt đối / bán hội tụ / phân kỳ |
 
@@ -127,7 +127,7 @@ related:
 
 ---
 
-### Bài 6: Tiêu Chuẩn Raabe Khi D'Alembert Bất Lực (`thuyet chuoi, day ham, chuoi ham.pdf`)
+### Bài 6: Tiêu Chuẩn Raabe Khi D'Alembert Bất Lực (`lý thuyết chuỗi, dày hàm, chuổi hàm.pdf`)
 **Đề bài**: Khảo sát sự hội tụ của $\sum_{n=1}^\infty \frac{(2n-1)!!}{(2n)!!} \frac{1}{2n+1}$.
 
 **Phân tích & Hướng dẫn**:
@@ -278,5 +278,5 @@ related:
 - **File lý thuyết**: [[Pattern-GT-Series-Convergence]]
 - **Chuyên đề Chuỗi Lũy Thừa**: [[Pattern-GT-Series-Power]]
 - **Chuyên đề Hội Tụ Đều**: [[Pattern-GT-Uniform-Convergence]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#2️⃣ CHUỖI SỐ & CHUỖI HÀM]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#2️⃣ CHUỖI SỐ & CHUỖI HÀM]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

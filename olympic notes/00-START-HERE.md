@@ -24,8 +24,8 @@ Chào bạn! Hệ thống này được xây dựng để bạn **học có lộ
 ### Bước 2: Chọn lộ trình (10 phút)
 | Tình trạng | Lộ trình khuyến nghị |
 |------------|----------------------|
-| **Mới bắt đầu / Yếu nền tảng** | Theo tuần: [[04-MOC-Khoa-2026#🟢 Giai đoạn 1: Trước đợt 1]] (12 tuần) |
-| **Đã có nền tảng, muốn nâng cao** | Nhảy tới: [[04-MOC-Khoa-2026#🟡 Giai đoạn 2: Đợt 1]] + [[04-MOC-Khoa-2026#🔴 Giai đoạn 3: Đợt 2]] |
+| **Mới bắt đầu / Yếu nền tảng** | Theo tuần: [[04-MOC-Khoa-2026#GIAI ĐOẠN 1: TRƯỚC ĐỢT 1 (Cơ bản - 12 tuần)]] |
+| **Đã có nền tảng, muốn nâng cao** | Nhảy tới: [[04-MOC-Khoa-2026#GIAI ĐOẠN 2: ĐỢT 2 (Chuyên sâu - 12 tuần)]] + [[INDEX-Patterns]] |
 | **Gần thi, cần thực chiến** | Làm đề: [[03-MOC-De-Thi-Ky-Yeu]] + Ôn sâu: [[05-MOC-Sach-Tham-Khao]] |
 
 ### Bước 3: Tạo note tuần đầu tiên (2 phút)
@@ -69,10 +69,10 @@ flowchart TD
 
 | Template | Dùng khi nào | Link |
 |----------|--------------|------|
-| **Weekly Study** | Mỗi tuần đầu, lập kế hoạch | [[Templates/Weekly-Study-Template]] |
-| **Theory Note** | Học xong 1 chuyên đề, tổng hợp lý thuyết | [[Templates/Theory-Note-Template]] |
-| **Mistake Tracking** | Làm sai bài tập/đề thi, cần phân tích gốc | [[Templates/Mistake-Tracking-Template]] |
-| **Formula Cheatsheet** | Ôn tập nhanh trước thi, in ra mang theo | [[Templates/Formula-Cheatsheet-Template]] |
+| **Weekly Study** | Mỗi tuần đầu, lập kế hoạch | [[Weekly-Study-Template]] |
+| **Theory Note** | Học xong 1 chuyên đề, tổng hợp lý thuyết | [[Theory-Note-Template]] |
+| **Mistake Tracking** | Làm sai bài tập/đề thi, cần phân tích gốc | [[Mistake-Tracking-Template]] |
+| **Formula Cheatsheet** | Ôn tập nhanh trước thi, in ra mang theo | [[Formula-Cheatsheet-Template]] |
 
 > **Cách dùng**: Mở template → `Ctrl+A` → `Ctrl+C` → Tạo note mới (`Ctrl+N`) → `Ctrl+V` → Điền thông tin
 
@@ -88,7 +88,7 @@ flowchart TD
 | `#OLP/sai-lam` | Note lỗi, pattern sai | Tránh lặp lại |
 | `#OLP/cong-thuc` | Cheatsheet công thức | Ôn nhanh |
 | `#OLP/2026/tuan-X` | Theo dõi tiến độ khóa 2026 | Lịch học |
-| `#OLP/giai-tich/day-so` | Phân loại chuyên đề细 | Lọc theo chủ đề |
+| `#OLP/giai-tich/day-so` | Phân loại chuyên đề chi tiết | Lọc theo chủ đề |
 
 ---
 
@@ -96,7 +96,7 @@ flowchart TD
 
 ### Embed trang cụ thể vào note
 ```markdown
-![[obsidian/olpnotes/2026/Trước đợt 1/Giải tích tuần 1 (Tính liên tục của hàm số).pdf#page=5]]
+![[olympic notes/2026/Trước đợt 1/Giải tích tuần 1 (Tính liên tục của hàm số).pdf#page=5]]
 ```
 
 ### Mở PDF song song (2 màn hình)
@@ -165,15 +165,15 @@ flowchart TD
 
 > [!tip] **Action đầu tiên**
 > 1. Mở [[04-MOC-Khoa-2026]] → Xem **Tuần 1**
-> 2. Tạo note: `Tuần 1 - Dãy số Hàm số - GT` từ [[Templates/Weekly-Study-Template]]
-> 3. Mở bài giảng: ![[obsidian/olpnotes/2026/Trước đợt 1/Giải tích tuần 1 (Tính liên tục của hàm số).pdf]]
+> 2. Tạo note: `Tuần 1 - Dãy số Hàm số - GT` từ [[Weekly-Study-Template]]
+> 3. Mở bài giảng: ![[olympic notes/2026/pdf_sources/Giải tích tuần 1 (Tính liên tục của hàm số).pdf]]
 > 4. Bắt đầu học!
 
 ---
 
 **Chúc bạn ôn thi hiệu quả, điểm cao OLP! 🎓**
 
-> *Hệ thống này làkeleton - bạn mới là người xây dựng nội dung. Mỗi note bạn viết, mỗi sai lầm bạn phân tích, mỗi cheatsheet bạn tóm tắt... đều là gạch xây nên thành công.*
+> *Hệ thống này là bộ khung (skeleton) - bạn mới là người xây dựng nội dung. Mỗi note bạn viết, mỗi sai lầm bạn phân tích, mỗi cheatsheet bạn tóm tắt... đều là gạch xây nên thành công.*
 
 ---
-*Tạo ngày: {{date:YYYY-MM-DD}} | Cập nhật: Tự động khi bạn dùng*
+*Tạo ngày: 2026-11-20 | Cập nhật: Tự động khi bạn dùng*

@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern-Ex] Tô-pô đại cương"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-GT-Topology]]"
   - "[[Pattern-GT-Metric-Compact]]"
   - "[[Pattern-GT-Functional-Analysis]]"
@@ -26,11 +26,11 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | Kỷ yếu 2023 | GT Bảng B C3 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=28]] | 28 | ⭐⭐⭐ | | | Song ánh liên tục từ Compact vào Hausdorff là đồng phôi |
-| 2 | Kỷ yếu 2022 | GT Bảng A C3 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐⭐ | | | Tính liên thông và Định lý giá trị trung gian tổng quát |
-| 3 | Kỷ yếu 2019 | GT Bảng B C1 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Tô-pô thương: Dán hai đầu mút của $[0, 1]$ thành $S^1$ |
-| 4 | Kỷ yếu 2018 | GT Bảng A C2 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐ | | | Bất biến tô-pô phân biệt $S^1$ và $[0, 1]$ qua cắt điểm |
-| 5 | `Tai Lieu Giai Tich.pdf` | Giao lồng nhau của các tập compact khác rỗng | ![[obsidian/olpnotes/tong hop bai giang/Tai Lieu Giai Tich.pdf#page=100]] | 100 | ⭐⭐ | | | Tính chất giao hữu hạn (FIP) |
+| 1 | Kỷ yếu 2023 | GT Bảng B C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=28]] | 28 | ⭐⭐⭐ | | | Song ánh liên tục từ Compact vào Hausdorff là đồng phôi |
+| 2 | Kỷ yếu 2022 | GT Bảng A C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐⭐ | | | Tính liên thông và Định lý giá trị trung gian tổng quát |
+| 3 | Kỷ yếu 2019 | GT Bảng B C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Tô-pô thương: Dán hai đầu mút của $[0, 1]$ thành $S^1$ |
+| 4 | Kỷ yếu 2018 | GT Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐ | | | Bất biến tô-pô phân biệt $S^1$ và $[0, 1]$ qua cắt điểm |
+| 5 | `Tai Lieu Giai Tich.pdf` | Giao lồng nhau của các tập compact khác rỗng | ![[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=100]] | 100 | ⭐⭐ | | | Tính chất giao hữu hạn (FIP) |
 | 6 | Tuyển tập OLP | Chứng minh $\mathbb{R}^n$ không đồng phôi với $\mathbb{R}^m$ ($n \neq m$) | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Trường hợp $n=1, m>1$ qua cắt điểm |
 | 7 | Tuyển tập OLP | Xây dựng hàm tách Urysohn trong không gian metric | Tuyển chọn OLP | - | ⭐⭐ | | | $f(x) = \frac{d(x, A)}{d(x, A) + d(x, B)}$ |
 | 8 | Tuyển tập OLP | Điểm bất động trên tập compact liên thông | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Định lý điểm bất động Brouwer |
@@ -247,5 +247,5 @@ related:
 - **Chuyên đề Không gian Metric & Tính Compact**: [[Pattern-GT-Metric-Compact]]
 - **Chuyên đề Giải tích Hàm**: [[Pattern-GT-Functional-Analysis]]
 - **Chuyên đề Điểm Bất Động**: [[Pattern-GT-Fixed-Point]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#1️⃣ TÔ-PÔ & KHÔNG GIAN METRIC]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#1️⃣ TÔ-PÔ & KHÔNG GIAN METRIC]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

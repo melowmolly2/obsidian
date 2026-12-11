@@ -8,12 +8,12 @@ tags:
   - OLP/bat-dang-thuc
   - OLP/bai-tap
 related:
-  - "[[../01-MOC-Giai-Tich#3️⃣ TÍCH PHÂN]]"
+  - "[[01-MOC-Giai-Tich#3️⃣ TÍCH PHÂN]]"
   - "[[Tai Lieu Giai Tich]]"
   - "[[giai tich 2006-2012]]"
   - "[[BDT tich phan 2]]"
   - "[[bai giang ve ham so]]"
-source: obsidian/olpnotes/tong hop bai giang/BDT tich phan 1.pdf
+source: olympic notes/tong hop bai giang/BDT tich phan 1.pdf
 author: Đào Thị Kim Chi (Trường Đại học Phú Yên)
 published: Tạp Chí Khoa Học 18, 2018
 ---
@@ -164,7 +164,7 @@ Cho bất đẳng thức tích phân cần CMR:
 
 | MOC / Note | Nội dung liên quan |
 |------------|-------------------|
-| [[../01-MOC-Giai-Tich#3️⃣ TÍCH PHÂN]] | MOC Giải tích - Phần tích phân |
+| [[01-MOC-Giai-Tich#3️⃣ TÍCH PHÂN]] | MOC Giải tích - Phần tích phân |
 | [[Tai Lieu Giai Tich]] | Lý thuyết Giải tích 3 chương |
 | [[giai tich 2006-2012]] | 35 bài Olympic Giải tích (có BDT tích phân) |
 | [[BDT tich phan 2]] | Bất đẳng thức tích phân chuyên đề 2 |

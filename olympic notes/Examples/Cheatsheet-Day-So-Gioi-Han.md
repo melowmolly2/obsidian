@@ -6,7 +6,7 @@ tags:
   - OLP/giai-tich
   - OLP/day-so-gioi-han
 related:
-  - "[[../01-MOC-Giai-Tich#1️⃣ DÃY SỐ & HÀM SỐ]]"
+  - "[[01-MOC-Giai-Tich#1️⃣ DÃY SỐ & HÀM SỐ]]"
   - "[[Theory-Day-So-Gioi-Han]]"
 ---
 

@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern-Ex] Phương trình đạo hàm riêng"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-GT-PDE-Basics]]"
   - "[[Pattern-GT-Fourier-Series]]"
 ---
@@ -25,13 +25,13 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | GT 2026 Tuần 2 | Phương trình truyền nhiệt biên Dirichlet | ![[obsidian/olpnotes/2026/pdf_sources/Giải tích tuần 2 (PTVP).pdf#page=5]] | 5 | ⭐⭐ | | | Tách biến và chuỗi Fourier sin |
-| 2 | GT 2026 Tuần 2 | Phương trình truyền nhiệt biên Neumann | ![[obsidian/olpnotes/2026/pdf_sources/Giải tích tuần 2 (PTVP).pdf#page=6]] | 6 | ⭐⭐⭐ | | | Biên cách nhiệt và bảo toàn năng lượng |
-| 3 | GT 2026 Tuần 3 | Phương trình sóng dây dao động tự do | ![[obsidian/olpnotes/2026/pdf_sources/Giải tích tuần 3 (PTVP).pdf#page=4]] | 4 | ⭐⭐ | | | Tách biến cho sóng hai đầu cố định |
-| 4 | GT 2026 Tuần 3 | Công thức d'Alembert trên toàn trục | ![[obsidian/olpnotes/2026/pdf_sources/Giải tích tuần 3 (PTVP).pdf#page=5]] | 5 | ⭐⭐⭐ | | | Sóng truyền vô hạn và nón ánh sáng |
-| 5 | Kỷ yếu 2023 | GT Bảng B C1 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Phương trình Laplace trên hình đĩa tròn |
-| 6 | Kỷ yếu 2022 | GT Bảng A C1 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐⭐ | | | Ứng dụng Nguyên lý Cực đại mạnh |
-| 7 | Kỷ yếu 2019 | GT Bảng B C2 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐⭐ | | | Laplace trên hình chữ nhật 2 biến |
+| 1 | GT 2026 Tuần 2 | Phương trình truyền nhiệt biên Dirichlet | *(Chưa có PDF: `Giải tích tuần 2 (PTVP).pdf`)* | 5 | ⭐⭐ | | | Tách biến và chuỗi Fourier sin |
+| 2 | GT 2026 Tuần 2 | Phương trình truyền nhiệt biên Neumann | *(Chưa có PDF: `Giải tích tuần 2 (PTVP).pdf`)* | 6 | ⭐⭐⭐ | | | Biên cách nhiệt và bảo toàn năng lượng |
+| 3 | GT 2026 Tuần 3 | Phương trình sóng dây dao động tự do | *(Chưa có PDF: `Giải tích tuần 3 (PTVP).pdf`)* | 4 | ⭐⭐ | | | Tách biến cho sóng hai đầu cố định |
+| 4 | GT 2026 Tuần 3 | Công thức d'Alembert trên toàn trục | *(Chưa có PDF: `Giải tích tuần 3 (PTVP).pdf`)* | 5 | ⭐⭐⭐ | | | Sóng truyền vô hạn và nón ánh sáng |
+| 5 | Kỷ yếu 2023 | GT Bảng B C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Phương trình Laplace trên hình đĩa tròn |
+| 6 | Kỷ yếu 2022 | GT Bảng A C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐⭐ | | | Ứng dụng Nguyên lý Cực đại mạnh |
+| 7 | Kỷ yếu 2019 | GT Bảng B C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐⭐ | | | Laplace trên hình chữ nhật 2 biến |
 | 8 | Nâng cao OLP | Phương pháp năng lượng cho PTVP phi tuyến | Tuyển tập OLP | - | ⭐⭐⭐⭐ | | | Đánh giá suy giảm $E(t) \le E(0) e^{-c t}$ |
 
 ---
@@ -184,5 +184,5 @@ $$ \begin{cases} \Delta u = 0 & (r < 2, 0 \le \theta < 2\pi) \\ u(2, \theta) = 3
 ## 7. LIÊN KẾT
 
 - **File lý thuyết**: [[Pattern-GT-PDE-Basics]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#7️⃣ BIẾN PHÂN & PTVP]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#7️⃣ BIẾN PHÂN & PTVP]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

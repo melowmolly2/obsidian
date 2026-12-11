@@ -10,7 +10,7 @@ aliases:
   - "[Pattern] Biến phân"
   - "[Pattern] Phép tính biến phân"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-Calculus-Variations]]"
 ---
 
@@ -210,8 +210,8 @@ với $P = \frac{\partial^2 L}{\partial y'^2}$, $Q = \frac{\partial^2 L}{\partia
 ## 7. LIÊN KẾT
 
 - **File bài tập**: [[Pattern-Ex-GT-Calculus-Variations]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#7️⃣ BIẾN PHÂN & PTVP]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#7️⃣ BIẾN PHÂN & PTVP]]
 - **Kỷ yếu liên quan**: 
-  - [[ky yeu chinh thuc/ky-yeu-olp#GT 2023 Bảng A C3]] - Euler-Lagrange
-  - [[ky yeu chinh thuc/ky-yeu-olp#GT 2022 Bảng B C2]] - Isoperimetric
-  - [[ky yeu chinh thuc/ky-yeu-olp#GT 2026 Tuần 4]] - Biến phân cơ bản
+  - [[ky-yeu-olp#GT 2023 Bảng A C3]] - Euler-Lagrange
+  - [[ky-yeu-olp#GT 2022 Bảng B C2]] - Isoperimetric
+  - [[ky-yeu-olp#GT 2026 Tuần 4]] - Biến phân cơ bản

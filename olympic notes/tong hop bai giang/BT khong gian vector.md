@@ -6,7 +6,7 @@ folder: "tong hop bai giang"
 
 # Bài Tập Không Gian Vector - Olympic Toán Đại Số
 
-> **Nguồn**: `obsidian/olpnotes/tong hop bai giang/BT khong gian vector.pdf`  
+> **Nguồn**: `olympic notes/tong hop bai giang/BT khong gian vector.pdf`  
 > **Chủ đề**: Không gian vector, ánh xạ tuyến tính, hạng/định thức, dạng chính tắc, giá trị riêng/vectơ riêng, Jordan form, phân tích spectral  
 > **Độ khó**: OLP Quốc gia / ĐHSP / Đại số đại cương nâng cao - Rất đầy đủ, có lời giải chi tiết
 
@@ -408,12 +408,12 @@ Positive matrix (Perron-Frobenius): positive eigenvector
 ## 🔗 Cross-Links Vault
 
 ### Notes Cùng Chủ Đề
-- [[bai giang dai DHSP HCM]] — Đại số tuyến tính DHSP (9 bài giảng)
-- [[bai giang dai so KTQD]] — KTQD OLP 2011-2012
+- [[bai giang dai so - DHSP HCM]] — Đại số tuyến tính DHSP (9 bài giảng)
+- [[bai giang dai so - KTQD]] — KTQD OLP 2011-2012
 - [[bai giang ve ma tran]] — Ma trận Olympic (lũy thừa, hạng, định thức, gt riêng)
-- [[luy thua tran]] — 7 phương pháp $A^n$ + 12 bài OLP
+- [[luy thua ma tran]] — 7 phương pháp $A^n$ + 12 bài OLP
 - [[Ung Dung Caley - Hamilton]] — Cayley-Hamilton chuyên sâu
-- [[rank cua tran]] — Hạng ma trận (file riêng)
+- [[rank cua ma tran]] — Hạng ma trận (file riêng)
 
 ### Tags Tìm Kiếm
 `#olp/linear-algebra` `#olp/vector-spaces` `#olp/jordan-form` `#olp/minimal-polynomial` `#olp/spectral-theorem` `#olp/rank-inequalities` `#olp/commutant` `#study/cheatsheet`
@@ -448,7 +448,7 @@ Positive matrix (Perron-Frobenius): positive eigenvector
 ### Next Steps
 1. **Làm lại 10 bài** không nhìn lời giải: B1.1, B1.2, B1.8, B1.13, B1.14, B2.3, B2.18, B3.11, B4.9, B4.16 (1.5h)
 2. **Viết cheatsheet** 1 trang A4: Dimension formulas + Rank inequalities + Minimal polynomial tricks
-3. **So sánh với [[bai giang dai so KTQD]]** — KTQD có phần Ma trận khối & Đa thức đối xứng bổ sung
+3. **So sánh với [[bai giang dai so - KTQD]]** — KTQD có phần Ma trận khối & Đa thức đối xứng bổ sung
 4. **So sánh với [[bai giang ve ma tran]]** — Overlap lớn, file này sâu hơn về theory (Jordan, spectral)
 5. **Tìm thêm bài OLP** dùng Spectral Resolution (B7.1) — rất hiếm nhưng powerful
 
@@ -456,7 +456,7 @@ Positive matrix (Perron-Frobenius): positive eigenvector
 
 ## 📂 File Structure
 ```
-obsidian/olpnotes/tong hop bai giang/
+olympic notes/tong hop bai giang/
 ├── BT khong gian vector.md           ← THIS FILE
 ├── BT khong gian vector.pdf          ← Source
 ├── bai giang ve ham so.md            ← Analysis

@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern] Tích phân kép và đổi thứ tự tích phân"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-Double-Integral-Change-Order]]"
   - "[[Pattern-GT-Change-Variables]]"
   - "[[Pattern-GT-Improper-Integral]]"
@@ -276,5 +276,5 @@ graph TD
 - **File bài tập tương ứng**: [[Pattern-Ex-GT-Double-Integral-Change-Order]]
 - **Chuyên đề Đổi biến tích phân**: [[Pattern-GT-Change-Variables]]
 - **Chuyên đề Tích phân Suy rộng**: [[Pattern-GT-Improper-Integral]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#3️⃣ TÍCH PHÂN]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#3️⃣ TÍCH PHÂN]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

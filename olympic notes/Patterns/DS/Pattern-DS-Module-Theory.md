@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern] Lý thuyết Module"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-DS-Module-Theory]]"
   - "[[Pattern-DS-Ring-Theory]]"
   - "[[Pattern-DS-Jordan-Form]]"
@@ -247,5 +247,5 @@ graph TD
 - **File lý thuyết vành**: [[Pattern-DS-Ring-Theory]]
 - **Chuyên đề Dạng chuẩn Jordan**: [[Pattern-DS-Jordan-Form]]
 - **Chuyên đề Dạng chuẩn Hữu tỷ**: [[Pattern-DS-Rational-Canonical]]
-- **MOC Đại số**: [[../../02-MOC-Dai-So#2️⃣ VÀNH & MODULE]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]
+- **MOC Đại số**: [[02-MOC-Dai-So#2️⃣ VÀNH & MODULE]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]

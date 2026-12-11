@@ -9,10 +9,10 @@ tags:
 aliases:
   - "[Pattern] Bất đẳng thức đa thức"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-DS-Polynomial-Inequalities]]"
   - "[[Pattern-DS-Quadratic-Forms]]"
-  - "[[../GT/Pattern-GT-Uniform-Convergence]]"
+  - "[[Pattern-GT-Uniform-Convergence]]"
 ---
 
 # 📐 BẤT ĐẲNG THỨC ĐA THỨC (POLYNOMIAL INEQUALITIES) - LÝ THUYẾT CHI TIẾT
@@ -315,6 +315,6 @@ graph TD
 
 - **File bài tập tương ứng**: [[Pattern-Ex-DS-Polynomial-Inequalities]]
 - **Chuyên đề Dạng toàn phương**: [[Pattern-DS-Quadratic-Forms]]
-- **Chuyên đề Hội tụ đều**: [[../GT/Pattern-GT-Uniform-Convergence]]
-- **MOC Đại số**: [[../../02-MOC-Dai-So#3️⃣ ĐA THỨC & TỔ HỢP]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]
+- **Chuyên đề Hội tụ đều**: [[Pattern-GT-Uniform-Convergence]]
+- **MOC Đại số**: [[02-MOC-Dai-So#3️⃣ ĐA THỨC & TỔ HỢP]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]

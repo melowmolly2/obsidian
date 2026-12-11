@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern] Thặng dư phức"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-Complex-Residue]]"
   - "[[Pattern-GT-Complex-Analysis]]"
 ---
@@ -188,5 +188,5 @@ graph TD
 ## 9. LIÊN KẾT
 
 - **File bài tập tương ứng**: [[Pattern-Ex-GT-Complex-Residue]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#5️⃣ PHỨC BIẾN]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#5️⃣ PHỨC BIẾN]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

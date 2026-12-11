@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern-Ex] Bất đẳng thức hạng ma trận"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-DS-Rank-Inequalities]]"
   - "[[Pattern-DS-Determinant-Identities]]"
 ---
@@ -25,13 +25,13 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | `rank cua ma tran.pdf` | Bất đẳng thức Sylvester cơ bản | ![[obsidian/olpnotes/tong hop bai giang/rank cua ma tran.pdf#page=2]] | 2 | ⭐⭐ | | | Chứng minh qua ánh xạ tuyến tính |
-| 2 | `rank cua ma tran.pdf` | Bất đẳng thức Frobenius cho 3 ma trận | ![[obsidian/olpnotes/tong hop bai giang/rank cua ma tran.pdf#page=3]] | 3 | ⭐⭐⭐ | | | Dùng ma trận khối và phép biến đổi sơ cấp |
-| 3 | DS 2026 Tuần 4 | Đánh giá hạng lũy thừa $\operatorname{rank}(A^2)$ | ![[obsidian/olpnotes/2026/pdf_sources/Đại bài giảng tuần 4 (Hạng của trận Giá trị riêng, vector riêng, chéo hóa).pdf#page=4]] | 4 | ⭐⭐ | | | $\operatorname{rank}(A^2) \ge 2\operatorname{rank}(A) - n$ |
-| 4 | Kỷ yếu 2023 | ĐS Bảng A C1 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=8]] | 8 | ⭐⭐⭐ | | | Ước lượng hạng tổng $\operatorname{rank}(A+B)$ |
-| 5 | Kỷ yếu 2022 | ĐS Bảng B C2 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Cực trị số chiều giao $\dim(\ker A \cap \ker B)$ |
-| 6 | Kỷ yếu 2019 | ĐS Bảng A C1 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=6]] | 6 | ⭐⭐⭐ | | | Đánh giá $\operatorname{rank}(A) + \operatorname{rank}(I_n - A) \ge n$ |
-| 7 | Kỷ yếu 2016 | ĐS Bảng B C3 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2016_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐⭐ | | | Hạng ma trận khối tam giác |
+| 1 | `rank cua ma tran.pdf` | Bất đẳng thức Sylvester cơ bản | ![[olympic notes/tong hop bai giang/pdf_sources/rank cua ma tran.pdf#page=2]] | 2 | ⭐⭐ | | | Chứng minh qua ánh xạ tuyến tính |
+| 2 | `rank cua ma tran.pdf` | Bất đẳng thức Frobenius cho 3 ma trận | ![[olympic notes/tong hop bai giang/pdf_sources/rank cua ma tran.pdf#page=3]] | 3 | ⭐⭐⭐ | | | Dùng ma trận khối và phép biến đổi sơ cấp |
+| 3 | DS 2026 Tuần 4 | Đánh giá hạng lũy thừa $\operatorname{rank}(A^2)$ | ![[olympic notes/2026/pdf_sources/Đại số bài giảng tuần 4 (Hạng của ma trận - Giá trị riêng, vector riêng, chéo hóa).pdf#page=4]] | 4 | ⭐⭐ | | | $\operatorname{rank}(A^2) \ge 2\operatorname{rank}(A) - n$ |
+| 4 | Kỷ yếu 2023 | ĐS Bảng A C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=8]] | 8 | ⭐⭐⭐ | | | Ước lượng hạng tổng $\operatorname{rank}(A+B)$ |
+| 5 | Kỷ yếu 2022 | ĐS Bảng B C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Cực trị số chiều giao $\dim(\ker A \cap \ker B)$ |
+| 6 | Kỷ yếu 2019 | ĐS Bảng A C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=6]] | 6 | ⭐⭐⭐ | | | Đánh giá $\operatorname{rank}(A) + \operatorname{rank}(I_n - A) \ge n$ |
+| 7 | Kỷ yếu 2016 | ĐS Bảng B C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2016_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐⭐ | | | Hạng ma trận khối tam giác |
 | 8 | Tuyển tập OLP | Công thức khuyết tật hạng Sylvester | Tuyển chọn OLP | - | ⭐⭐⭐ | | | $\operatorname{rank}(B) - \operatorname{rank}(AB) = \dim(\operatorname{Im} B \cap \ker A)$ |
 | 9 | Tuyển tập OLP | Hạng của tổng khi tích triệt tiêu | Tuyển chọn OLP | - | ⭐⭐⭐ | | | $AB = BA = 0 \implies \operatorname{rank}(A+B) = \operatorname{rank}A + \operatorname{rank}B$ |
 | 10 | Chuyên sâu | Dãy lồi của hạng các lũy thừa ma trận | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | $\operatorname{rank}(A^{k-1}) + \operatorname{rank}(A^{k+1}) \ge 2\operatorname{rank}(A^k)$ |
@@ -270,5 +270,5 @@ $$ \operatorname{rank}(A + B) = \operatorname{rank}(A) + \operatorname{rank}(B) 
 - **File lý thuyết**: [[Pattern-DS-Rank-Inequalities]]
 - **Chuyên đề Định thức**: [[Pattern-DS-Determinant-Identities]]
 - **Chuyên đề Dạng Jordan**: [[Pattern-DS-Jordan-Form]]
-- **MOC Đại số**: [[../../02-MOC-Dai-So#1️⃣ HỆ PHƯƠNG TRÌNH TUYẾN TÍNH & MA TRẬN]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]
+- **MOC Đại số**: [[02-MOC-Dai-So#1️⃣ HỆ PHƯƠNG TRÌNH TUYẾN TÍNH & MA TRẬN]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]

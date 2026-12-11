@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern] Bất đẳng thức hạng ma trận"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-DS-Rank-Inequalities]]"
   - "[[Pattern-DS-Determinant-Identities]]"
   - "[[Pattern-DS-Spectral-Theorem]]"
@@ -275,5 +275,5 @@ graph TD
 - **File bài tập tương ứng**: [[Pattern-Ex-DS-Rank-Inequalities]]
 - **Chuyên đề Định thức**: [[Pattern-DS-Determinant-Identities]]
 - **Chuyên đề Dạng Jordan**: [[Pattern-DS-Jordan-Form]]
-- **MOC Đại số**: [[../../02-MOC-Dai-So#1️⃣ HỆ PHƯƠNG TRÌNH TUYẾN TÍNH & MA TRẬN]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]
+- **MOC Đại số**: [[02-MOC-Dai-So#1️⃣ HỆ PHƯƠNG TRÌNH TUYẾN TÍNH & MA TRẬN]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]

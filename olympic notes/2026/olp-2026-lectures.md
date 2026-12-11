@@ -5,7 +5,7 @@ folder: "2026"
 
 # OLP 2026 - Bài Giảng & Bài Tập (2 Đợt + Trước Đợt 1)
 
-> **Nguồn**: `obsidian/olpnotes/2026/pdf_sources/` (87 file PDF)  
+> **Nguồn**: `olympic notes/2026/pdf_sources/` (87 file PDF)  
 > **Năm**: 2026 (học kỳ hiện tại)  
 > **Cấu trúc**: 3 giai đoạn - Trước đợt 1, Đợt 1, Đợt 2  
 > **Môn**: Đại số & Giải tích  
@@ -29,23 +29,23 @@ folder: "2026"
 
 | Tuần | Bài giảng | Bài tập | Chủ đề |
 |------|-----------|---------|--------|
-| 1 | `Giải tích tuần 1 (Tính liên tục của hàm số).pdf` | `Giải tích btvn tuần 1 (Day hàm số).pdf` | Liên tục, IVT, EVT, Baire category |
-| 2 | `Giải tích tuần 2 (Đạo hàm).pdf` | `Giải tích btvn tuần 2 (Phép tính phân hàm 1 biến).pdf` | Đạo hàm, MVT, L'Hospital |
+| 1 | `Giải tích tuần 1 (Tính liên tục của hàm số).pdf` | `Giải tích btvn tuần 1 (Dãy số và hàm số).pdf` | Liên tục, IVT, EVT, Baire category |
+| 2 | `Giải tích tuần 2 (Đạo hàm).pdf` | `Giải tích btvn tuần 2 (Phép tính vi phân hàm 1 biến).pdf` | Đạo hàm, MVT, L'Hospital |
 | 3 | `Giải tích tuần 3 (Đạo hàm (tiếp theo)).pdf` | `Giải tích btvn tuần 3 (Phép tính tích phân hàm một biến).pdf` | Taylor, L'Hospital nâng cao |
 | 4 | `Giải tích tuần 4 (Tích phân).pdf` | - | Riemann, FTC, kỹ thuật tính |
 | 5 | `Giải tích tuần 5.pdf` | - | Ứng dụng tích phân, bất đẳng thức |
 | 6 | `Giải tích tuần 6.pdf` | - | Chuỗi số, dãy hàm (intro) |
 
 **Bài giảng trên lớp (Có sẵn):**
-- `Giải tích trên lớp tuần 1 (Day hàm số).pdf`
-- `Giải tích trên lớp tuần 2 (Phép tính phân hàm 1 biến).pdf`
+- `Giải tích trên lớp tuần 1 (Dãy số và hàm số).pdf`
+- `Giải tích trên lớp tuần 2 (Phép tính vi phân hàm 1 biến).pdf`
 - `Giải tích trên lớp tuần 3 (Phép tính tích phân hàm một biến).pdf`
-- `Giải tích trên lớp tuần 5 (Chuỗi số, dãy hàm chuỗi hàm).pdf`
-- `Giải tích trên lớp tuần 6 (Không gian metric).pdf`
+- `Giải tích trên lớp tuần 5 (Chuỗi số, dãy hàm và chuối hàm).pdf`
+- `Giải tích trên lớp tuần 6 (Không gian metric) .pdf`
 
 **Đáp án thi thử:**
-- `Giải tích đáp thi thử 1.pdf`
-- `Giải tích đáp thi thử 2.pdf`
+- `Giải tích - đáp án đề thi thử 1.pdf`
+- `Giải tích - đáp án đề thi thử 2.pdf`
 
 ---
 
@@ -54,22 +54,22 @@ folder: "2026"
 #### Đại Số (Tuần 1-7)
 | Tuần | Bài giảng | Bài tập (BTVN) | Bài tập (Trên lớp) | Chủ đề |
 |------|-----------|----------------|-------------------|--------|
-| 1 | `Đại bài giảng tuần 1 (Ma trận Định thức).pdf` | `Đại btvn tuần 1 (Ma trận Định thức).pdf` | `Đại trên lớp tuần 1 (Ma trận Định thức).pdf` | Ma trận, phép toán, định thức |
-| 2p1 | `Đại bài giảng tuần 2p1 (Hệ phương trình tuyến tính).pdf` | `Đại btvn tuần 2 (Hệ phương trình tuyến tính).pdf` | `Đại trên lớp tuần 2p1 (Hệ phương trình tuyến tính).pdf` | Hệ PT, Gauss, Cramer |
-| 2p2 | `Đại bài giảng tuần 2p2 (Ma trận khối và ứng dụng).pdf` | - | `Đại trên lớp tuần 2p2 (Ứng dụng giải HPTT + Ma trận khối).pdf` | Block matrix, Schur complement |
-| 3 | `Đại bài giảng tuần 3 (Không gian vector Ánh tuyến tính).pdf` | `Đại btvn tuần 3 (Ma trận khối Không gian vector Ánh tuyến tính).pdf` | `Đại trên lớp tuần 3p1 (Không gian vector - Ánh tuyến tính).pdf` | Vector space, linear maps |
-| 4 | `Đại bài giảng tuần 4 (Hạng của trận Giá trị riêng, vector riêng, chéo hóa).pdf` | `Đại btvn tuần 4.pdf` | `Đại trên lớp tuần 3p2 (Hạng của ma trận - GT/VT riêng, chéo hóa).pdf` | Rank, eigen, diagonalization |
-| 5 | `Đại bài giảng tuần 5 (Ma trận, định thức).pdf` | `Đại btvn tuần 5.pdf` | `Đại trên lớp tuần 4.pdf`, `Đại trên lớp tuần 5.pdf` | Determinant nâng cao |
-| 6 | `Đại bài giảng tuần 6 (Tổ hợp thức).pdf` | `Đại btvn tuần 6.pdf` | `Đại trên lớp tuần 6.pdf`, `Đại trên lớp tuần 6 (Tổ hợp thức).pdf` | Combinatorics, polynomial |
-| 7 | - | `Đại btvn tuần 7.pdf` | - | Review |
+| 1 | `Đại số bài giảng tuần 1 (Ma trận - Định thức).pdf` | `Đại số btvn tuần 1 (Ma trận - Định thức).pdf` | `Đại số trên lớp tuần 1 (Ma trận - Định thức).pdf` | Ma trận, phép toán, định thức |
+| 2p1 | `Đại số bài giảng tuần 2 p1 (Hệ phương trình tuyến tính).pdf` | `Đại số btvn tuần 2 (Hệ phương trình tuyến tính).pdf` | `Đại số trên lớp tuần 2 p1 (Hệ phương trình tuyến tính).pdf` | Hệ PT, Gauss, Cramer |
+| 2p2 | `Đại số bài giảng tuần 2 p2 (Ma trận khối và ứng dụng).pdf` | - | `Đại số trên lớp tuần 2 p2 (Ứng dụng giải hệ phương trình tuyến tính + Ma trận khối).pdf` | Block matrix, Schur complement |
+| 3 | `Đại số bài giảng tuần 3 (Không gian vector - Ánh xạ tuyến tính).pdf` | `Đại số btvn tuần 3 (Ma trận khối - Không gian vector - Ánh xạ tuyến tính).pdf` | `Đại số trên lớp tuần 3 p1 (Không gian vector - Ánh xạ tuyến tính).pdf` | Vector space, linear maps |
+| 4 | `Đại số bài giảng tuần 4 (Hạng của ma trận - Giá trị riêng, vector riêng, chéo hóa).pdf` | `Đại số btvn tuần 4.pdf` | `Đại số trên lớp tuần 3 p2 (Hạng của ma trận - Giá trị riêng, vector riêng, chéo hóa).pdf` | Rank, eigen, diagonalization |
+| 5 | `Đại số tuần 5 (Ma trận, định thức).pdf` | `Đại số btvn tuần 5.pdf` | `Đại số trên lớp tuần 4.pdf`, `Đại số trên lớp tuần 5.pdf` | Determinant nâng cao |
+| 6 | `Đại số bài giảng tuần 6 (Tổ hợp - Đa thức).pdf` | `Đại số btvn tuần 6.pdf` | `Đại số trên lớp tuần 6.pdf`, `Đại số trên lớp tuần 6 (Tổ hợp - Đa thức).pdf` | Combinatorics, polynomial |
+| 7 | - | `Đại số btvn tuần 7.pdf` | - | Review |
 
 #### Giải Tích (Đợt 1)
 | Tuần | Bài tập | Chủ đề |
 |------|---------|--------|
-| 1 | `Đại btvn tuần 1.pdf` (có chứa GT) | Dãy số, limit |
-| 2 | `Đại btvn tuần 2.pdf` | Hàm số, liên tục |
-| 3 | `Đại btvn tuần 3.pdf` | Vi phân |
-| 4-7 | `Đại btvn tuần 4.pdf` - `Đại btvn tuần 7.pdf` | Tích phân, chuỗi |
+| 1 | `Đại số btvn tuần 1.pdf` (có chứa GT) | Dãy số, limit |
+| 2 | `Đại số btvn tuần 2.pdf` | Hàm số, liên tục |
+| 3 | `Đại số btvn tuần 3.pdf` | Vi phân |
+| 4-7 | `Đại số btvn tuần 4.pdf` - `Đại số btvn tuần 7.pdf` | Tích phân, chuỗi |
 
 ---
 
@@ -78,12 +78,12 @@ folder: "2026"
 #### Đại Số (Đa thức & Tổ hợp)
 | File | Chủ đề |
 |------|--------|
-| `Đại tuần 1 (Hệ phương trình tuyến tính).pdf` | Hệ PT (review) |
-| `Đại tuần 2 (Ma trận, định thức).pdf` | Ma trận, det (review) |
-| `Đại tuần 3 (Tổ hợp).pdf` | Tổ hợp, binomial |
-| `Đại tuần 4 (Đa thức).pdf` | Đa thức: roots, Vieta, symmetric sums |
-| `Đại tuần 5 (Ma trận, định thức).pdf` | Ma trận nâng cao |
-| `Đại tuần 6 (Đa thức).pdf` | Đa thức: factorization, Chebyshev, interpolation |
+| `Đại số tuần 1 (Hệ phương trình tuyến tính).pdf` | Hệ PT (review) |
+| `Đại số tuần 2 (Ma trận, định thức).pdf` | Ma trận, det (review) |
+| `Đại số tuần 3 (Tổ hợp).pdf` | Tổ hợp, binomial |
+| `Đại số tuần 4 (Đa thức).pdf` | Đa thức: roots, Vieta, symmetric sums |
+| `Đại số tuần 5 (Ma trận, định thức).pdf` | Ma trận nâng cao |
+| `Đại số tuần 6 (Đa thức).pdf` | Đa thức: factorization, Chebyshev, interpolation |
 | `BaiGiang_2026-DS-1-12 (1).pdf` | Slide bài giảng 1-12 |
 | `BaiGiang_2026-DS-13-20 (1).pdf` | Slide bài giảng 13-20 |
 | `BaiGiang_2026-DS-38-41 (1).pdf` | Slide bài giảng 38-41 |
@@ -92,25 +92,25 @@ folder: "2026"
 #### Giải Tích (Chuỗi, Dãy hàm, Metric, Cesàro-Stolz)
 | File | Chủ đề |
 |------|--------|
-| `thuyet phan dao ham.pdf` | Lý thuyết vi phân |
-| `thuyet tichphan (1).pdf` | Lý thuyết tích phân |
-| `thuyet chuoi, day ham, chuoi ham.pdf` | Chuỗi số, dãy hàm, chuỗi hàm |
-| `thuyet khong gian metric (2).pdf` | Không gian metric |
-| `định Cesaro-Stolz (1).pdf` | Định lý Cesàro-Stolz |
-| `một loại dãy quan trọng (1).pdf` | Special sequences (AGM, etc.) |
-| `Phép tính phân (phần 2) toán thực tế.pdf` | Ứng dụng vi phân thực tế |
+| `ly thuyet phan dao ham.pdf` | Lý thuyết vi phân |
+| `ly thuyet tich phan (1).pdf` | Lý thuyết tích phân |
+| `lý thuyết chuỗi, dày hàm, chuổi hàm.pdf` | Chuỗi số, dãy hàm, chuỗi hàm |
+| `lý thuyết không gian mêtric (2).pdf` | Không gian metric |
+| `định lý Cesaro-Stolz (1).pdf` | Định lý Cesàro-Stolz |
+| `một số loại dãy quan trọng (1).pdf` | Special sequences (AGM, etc.) |
+| `Phép tính vi phân (phần 2) + toán thực tế.pdf` | Ứng dụng vi phân thực tế |
 | `BaiGiang_2026-GT-1-13 (1).pdf` | Slide bài giảng GT 1-13 |
 | `BaiGiang_2026-GT-14-25 (1).pdf` | Slide bài giảng GT 14-25 |
 | `BaiTap_2026-GT (1).pdf` | Tổng hợp bài tập Giải tích |
-| `Giải tích btvn tuần 1 (Day hàm số).pdf` | Dãy, hàm |
-| `Giải tích btvn tuần 2.pdf`, `Giải tích btvn tuần 2 (Phép tính phân hàm 1 biến).pdf` | Vi phân |
+| `Giải tích btvn tuần 1 (Dãy số và hàm số).pdf` | Dãy, hàm |
+| `Giải tích btvn tuần 2.pdf`, `Giải tích btvn tuần 2 (Phép tính vi phân hàm 1 biến).pdf` | Vi phân |
 | `Giải tích btvn tuần 3 (Phép tính tích phân hàm một biến).pdf` | Tích phân |
-| `Giải tích trên lớp tuần 1 (Day hàm số).pdf` | Dãy, hàm (classwork) |
-| `Giải tích trên lớp tuần 2 (Phép tính phân hàm 1 biến).pdf` | Vi phân (classwork) |
+| `Giải tích trên lớp tuần 1 (Dãy số và hàm số).pdf` | Dãy, hàm (classwork) |
+| `Giải tích trên lớp tuần 2 (Phép tính vi phân hàm 1 biến).pdf` | Vi phân (classwork) |
 | `Giải tích trên lớp tuần 3 (Phép tính tích phân hàm một biến).pdf` | Tích phân (classwork) |
-| `Giải tích trên lớp tuần 5 (Chuỗi số, dãy hàm chuỗi hàm).pdf` | Series, function sequences (classwork) |
-| `Giải tích trên lớp tuần 6 (Không gian metric).pdf` | Metric space (classwork) |
-| `Bài tập nhà tết giải tích (1).pdf` | Holiday assignment |
+| `Giải tích trên lớp tuần 5 (Chuỗi số, dãy hàm và chuối hàm).pdf` | Series, function sequences (classwork) |
+| `Giải tích trên lớp tuần 6 (Không gian metric) .pdf` | Metric space (classwork) |
+| `bài tập về nhà tết giải tích (1).pdf` | Holiday assignment |
 
 ---
 
@@ -186,19 +186,19 @@ folder: "2026"
 ## 🔗 CROSS-LINKS VAULT
 
 ### Liên Kết Đến Bài Giảng Cốt Lõi (`tong hop bai giang/`)
-- [[tong hop bai giang/bai giang dai so KTQD]] — Đại số OLP 2011-2012 (cơ sở cho Đợt 1)
-- [[../tong hop bai giang/bai giang ve ham so]] — MVT, Taylor, L'Hospital (cơ sở cho Giải tích Tuần 1-4)
-- [[../tong hop bai giang/luy thua ma tran]] — 7 methods $A^n$ (Ma trận tuần 1-4)
-- [[../tong hop bai giang/rank cua ma tran]] — Rank inequalities (Tuần 3-4)
-- [[../tong hop bai giang/BT khong gian vector]] — Jordan, spectral, min poly (Tuần 3-4)
-- [[../tong hop bai giang/Ung Dung Caley - Hamilton]] — Cayley-Hamilton (Tuần 4)
-- [[../tong hop bai giang/Tai Lieu Giai Tich]] — Tổng hợp liên tục, đạo hàm, tích phân
-- [[../tong hop bai giang/Ly Thuyet Chuoi]] — Chuỗi số, Taylor (Đợt 2 Tuần 5-6)
-- [[../tong hop bai giang/Giai Tich Van Phu Quoc Tap 2]] — 78 bài Olympic nâng cao
+- [[bai giang dai so - KTQD]] — Đại số OLP 2011-2012 (cơ sở cho Đợt 1)
+- [[bai giang ve ham so]] — MVT, Taylor, L'Hospital (cơ sở cho Giải tích Tuần 1-4)
+- [[luy thua ma tran]] — 7 methods $A^n$ (Ma trận tuần 1-4)
+- [[rank cua ma tran]] — Rank inequalities (Tuần 3-4)
+- [[BT khong gian vector]] — Jordan, spectral, min poly (Tuần 3-4)
+- [[Ung Dung Caley - Hamilton]] — Cayley-Hamilton (Tuần 4)
+- [[Tai Lieu Giai Tich]] — Tổng hợp liên tục, đạo hàm, tích phân
+- [[Ly Thuyet Chuoi]] — Chuỗi số, Taylor (Đợt 2 Tuần 5-6)
+- [[Giai Tich Van Phu Quoc Tap 2]] — 78 bài Olympic nâng cao
 
 ### Liên Kết Đến Kỷ Yếu & Sách Tham Khảo
-- [[ky yeu chinh thuc/ky-yeu-olp]] — Kỷ yếu OLP 2009-2023 (đề thực tế)
-- [[../sach & de thi/sach-de-thi]] — Sách bài tập: Đoàn Chí, Matrix Calculus, UIUC, Berkeley, Nowak
+- [[ky-yeu-olp]] — Kỷ yếu OLP 2009-2023 (đề thực tế)
+- [[sach-de-thi]] — Sách bài tập: Đoàn Chí, Matrix Calculus, UIUC, Berkeley, Nowak
 
 ### Tags Tìm Kiếm
 `#olp/2026` `#olp/lectures` `#olp/algebra` `#olp/analysis` `#olp/batch-1` `#olp/batch-2` `#olp/pre-batch` `#study/cheatsheet`
@@ -240,7 +240,7 @@ Tuân 8: Đa thức & Tổ hợp (Đợt 2)
 ### Phase 3: Luyện Đề Thực Tế (2-3 tuần) - Dùng Kỷ Yếu
 ```
 Tuân 9-11: Làm đề OLP 2009-2023 (12 năm)
-  - Dùng: [[ky yeu chinh thuc/ky-yeu-olp]]
+  - Dùng: [[ky ky yeu + de chinh thuc/ky-yeu-olp]]
   - Phân loại theo pattern (xem cheatsheet trong ky-yeu-olp.md)
   - Drill weak spots với bài tập từ [[sach & de thi/sach-de-thi]]
 ```
@@ -249,7 +249,7 @@ Tuân 9-11: Làm đề OLP 2009-2023 (12 năm)
 
 ## 📂 FILE STRUCTURE
 ```
-obsidian/olpnotes/2026/
+olympic notes/2026/
 ├── olp-2026-lectures.md              ← THIS FILE (index)
 ├── pdf_sources/                       ← 87 file PDF gốc
 │   ├── [Pre-batch] Giải tích tuần 1-6, BTVN, Trên lớp
@@ -272,7 +272,7 @@ obsidian/olpnotes/2026/
 - [ ] Tạo file chi tiết cho **Đại số Đợt 2** (Đa thức, Tổ hợp) - polynomial/combinatorics
 - [ ] Link chéo tất cả bài tập có lời giải từ `file_7.pdf` đến `file_24.pdf` (đã parse)
 - [ ] Parse thêm `BaiGiang_2026-DS-*.pdf` và `BaiGiang_2026-GT-*.pdf` (slides chi tiết)
-- [ ] Parse `BaiTap_2026-DS.pdf` và `BaiTap_2026-GT.pdf` (tổng hợp bài tập)
+- [ ] Parse `BaiTap_2026-DS.pdf` và `BaiTap_2026-GT (1).pdf` (tổng hợp bài tập)
 
 ---
 

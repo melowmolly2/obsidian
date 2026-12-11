@@ -9,11 +9,11 @@ tags:
   - OLP/chuoi
   - OLP/bai-tap
 related:
-  - "[[../01-MOC-Giai-Tich#2️⃣ GIỚI HẠN, LIÊN TỤC]]"
+  - "[[01-MOC-Giai-Tich#2️⃣ GIỚI HẠN, LIÊN TỤC]]"
   - "[[Ly Thuyet Chuoi]]"
   - "[[Tai Lieu Giai Tich]]"
-  - "[[../Examples/Theory-Day-So-Gioi-Han]]"
-source: obsidian/olpnotes/tong hop bai giang/A collection of limits.pdf
+  - "[[Theory-Day-So-Gioi-Han]]"
+source: olympic notes/tong hop bai giang/A collection of limits.pdf
 author: Collection compiled March 28, 2011
 ---
 
@@ -74,12 +74,12 @@ author: Collection compiled March 28, 2011
 | Bài | Đề bài tóm tắt | Kỹ thuật | Mức độ |
 |-----|----------------|----------|--------|
 | **1** | $x_1=a, x_{n+1}=\frac{x_n}{1+x_n}$ | Biến đổi $\frac{1}{x_{n+1}} = \frac{1}{x_n} + 1$ | ⭐ |
-| **2** | $x_1=a, x_{n+1}=\sqrt{a+x_n}$ | Đơn điệu + bị chặn $\to$ phương trình不动 điểm | ⭐⭐ |
+| **2** | $x_1=a, x_{n+1}=\sqrt{a+x_n}$ | Đơn điệu + bị chặn $\to$ phương trình điểm bất động | ⭐⭐ |
 | **3** | $x_1=a>0, x_{n+1}=\frac{1}{2}(x_n+\frac{a}{x_n})$ | Newton-Raphson $\sqrt{a}$, bất đẳng thức AM-GM | ⭐⭐ |
 | **4** | $x_1=a, x_{n+1}=x_n(2-ax_n)$ | $1-ax_{n+1} = (1-ax_n)^2$ | ⭐⭐ |
 | **5** | $x_1=1, x_{n+1}=\frac{x_n}{1+\sqrt{1+x_n^2}}$ | $\frac{1}{x_{n+1}^2} - \frac{1}{x_n^2} = 1$ | ⭐⭐ |
 | **6** | $x_{n+1}=\frac{x_n+y_n}{2}, y_{n+1}=\sqrt{x_ny_n}$ (AGM) | $x_n \ge y_n$, cùng hội tụ $\to$ Gauss AGM | ⭐⭐⭐ |
-| **7** | $x_1=2, x_{n+1}=2+\frac{1}{x_n}$ | Liên phân số,不动 điểm $x^2-2x-1=0$ | ⭐⭐ |
+| **7** | $x_1=2, x_{n+1}=2+\frac{1}{x_n}$ | Liên phân số, điểm bất động $x^2-2x-1=0$ | ⭐⭐ |
 | **8** | $x_1=a>0, x_{n+1}=\frac{x_n^2+2}{2x_n}$ | Newton $\sqrt{2}$, $x_n \to \sqrt{2}$ | ⭐⭐ |
 | **9** | $x_1=1, x_{n+1}=x_n+\frac{1}{x_n}$ | $x_n^2 \sim 2n$, phân kỳ $+\infty$ | ⭐⭐ |
 | **10** | $x_n = \sqrt{n^2+n+1} - n$ | Nhân đồng thức $\frac{n+1}{\sqrt{n^2+n+1}+n} \to \frac12$ | ⭐ |
@@ -230,11 +230,11 @@ author: Collection compiled March 28, 2011
 
 | MOC / Note | Nội dung liên quan |
 |------------|-------------------|
-| [[../01-MOC-Giai-Tich#2️⃣ GIỚI HẠN, LIÊN TỤC]] | MOC Giải tích - Phần giới hạn |
+| [[01-MOC-Giai-Tich#2️⃣ GIỚI HẠN, LIÊN TỤC]] | MOC Giải tích - Phần giới hạn |
 | [[Ly Thuyet Chuoi]] | Chuỗi số, hàm, lũy thừa |
 | [[Tai Lieu Giai Tich]] | Lý thuyết Giải tích 3 chương |
-| [[../Examples/Theory-Day-So-Gioi-Han]] | Kỹ thuật giới hạn dãy/số |
-| [[../Templates/Formula-Cheatsheet-Template]] | Mẫu cheatsheet Giải tích |
+| [[Theory-Day-So-Gioi-Han]] | Kỹ thuật giới hạn dãy/số |
+| [[Formula-Cheatsheet-Template]] | Mẫu cheatsheet Giải tích |
 
 ---
 

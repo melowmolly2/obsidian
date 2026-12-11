@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern-Ex] Khai triển tiệm cận"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-GT-Asymptotic-Expansion]]"
   - "[[Pattern-GT-Taylor-Remainder]]"
   - "[[Pattern-GT-Improper-Integral]]"
@@ -26,12 +26,12 @@ related:
 
 | STT | Nguồn                    | Tên bài / Nội dung toán học                                                                  | Link PDF                                                                 | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi                                       |
 | --- | ------------------------ | -------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ | ----- | ------ | ---------- | -------- | ------------------------------------------------- |
-| 1   | GT 2026 Tuần 5           | Bổ đề Watson cơ bản cho tích phân lũy thừa                                                   | ![[obsidian/olpnotes/2026/pdf_sources/Giải tích btvn tuần 5.pdf#page=5]] | 5     | ⭐⭐     |            |          | $\int_0^\infty e^{-\lambda x} x^2 dx$             |
-| 2   | GT 2026 Tuần 5           | Phương pháp Laplace tại mút biên $x = 0$                                                     | ![[obsidian/olpnotes/2026/pdf_sources/Giải tích btvn tuần 5.pdf#page=6]] | 6     | ⭐⭐⭐    |            |          | Cực tiểu tại biên có $f'(0) = 0$                  |
-| 3   | Kỷ yếu 2023              | GT Bảng B C2                                                                                 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=26]]                                         | 26    | ⭐⭐⭐    |            |          | Tiệm cận của $\int_0^\infty e^{-\lambda x^p} dx$  |
-| 4   | Kỷ yếu 2022              | GT Bảng A C2                                                                                 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=16]]                                         | 16    | ⭐⭐⭐⭐   |            |          | Hai cực tiểu đối xứng $f(x) = x^4 - 2x^2$         |
-| 5   | Kỷ yếu 2019              | GT Bảng B C3                                                                                 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=18]]                                         | 18    | ⭐⭐⭐    |            |          | Chứng minh công thức Stirling qua Laplace         |
-| 6   | `Tai Lieu Giai Tich.pdf` | Tích phân hàm mũ tích lũy phân đoạn                                                          | ![[obsidian/olpnotes/tong hop bai giang/Tai Lieu Giai Tich.pdf#page=80]] | 80    | ⭐⭐     |            |          | Ước lượng phần đuôi tích phân                     |
+| 1   | GT 2026 Tuần 5           | Bổ đề Watson cơ bản cho tích phân lũy thừa                                                   | *(Chưa có PDF: `Giải tích btvn tuần 5.pdf`)* | 5     | ⭐⭐     |            |          | $\int_0^\infty e^{-\lambda x} x^2 dx$             |
+| 2   | GT 2026 Tuần 5           | Phương pháp Laplace tại mút biên $x = 0$                                                     | *(Chưa có PDF: `Giải tích btvn tuần 5.pdf`)* | 6     | ⭐⭐⭐    |            |          | Cực tiểu tại biên có $f'(0) = 0$                  |
+| 3   | Kỷ yếu 2023              | GT Bảng B C2                                                                                 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=26]]                                         | 26    | ⭐⭐⭐    |            |          | Tiệm cận của $\int_0^\infty e^{-\lambda x^p} dx$  |
+| 4   | Kỷ yếu 2022              | GT Bảng A C2                                                                                 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=16]]                                         | 16    | ⭐⭐⭐⭐   |            |          | Hai cực tiểu đối xứng $f(x) = x^4 - 2x^2$         |
+| 5   | Kỷ yếu 2019              | GT Bảng B C3                                                                                 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=18]]                                         | 18    | ⭐⭐⭐    |            |          | Chứng minh công thức Stirling qua Laplace         |
+| 6   | `Tai Lieu Giai Tich.pdf` | Tích phân hàm mũ tích lũy phân đoạn                                                          | ![[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=80]] | 80    | ⭐⭐     |            |          | Ước lượng phần đuôi tích phân                     |
 | 7   | Tuyển tập OLP            | Khai triển tiệm cận chứa hàm logarit $\int_0^1 e^{-\lambda x} \ln x dx$                      | Tuyển chọn OLP                                                           | -     | ⭐⭐⭐    |            |          | Xuất hiện hằng số Euler-Mascheroni $\gamma$       |
 | 8   | Tuyển tập OLP            | Phương pháp Laplace với cực tiểu tịnh tiến                                                   | Tuyển chọn OLP                                                           | -     | ⭐⭐     |            |          | Cực tiểu tại điểm trong $x = 1$                   |
 | 9   | Tuyển tập OLP            | Chuỗi tiệm cận của tích phân mũ $E_1(\lambda) = \int_0^\infty \frac{e^{-\lambda x}}{1+x} dx$ | Tuyển chọn OLP                                                           | -     | ⭐⭐⭐    |            |          | Bổ đề Watson cho chuỗi hình học                   |
@@ -289,5 +289,5 @@ $$ I(\lambda) = \int_0^\pi \cos(\lambda(x - \sin x)) dx $$
 - **File lý thuyết**: [[Pattern-GT-Asymptotic-Expansion]]
 - **Chuyên đề Khai triển Taylor**: [[Pattern-GT-Taylor-Remainder]]
 - **Chuyên đề Tích phân Suy rộng**: [[Pattern-GT-Improper-Integral]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#3️⃣ TÍCH PHÂN]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#3️⃣ TÍCH PHÂN]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

@@ -7,7 +7,7 @@ author: "ThS. Nguyễn Hữu Học - ĐH Đông Á"
 
 # Ứng Dụng Định Lý Cayley-Hamilton Cho Ma Trận Vuông Cấp 2
 
-> **Nguồn**: `obsidian/olpnotes/tong hop bai giang/Ung Dung Caley - Hamilton.pdf`  
+> **Nguồn**: `olympic notes/tong hop bai giang/Ung Dung Caley - Hamilton.pdf`  
 > **Tác giả**: ThS. Nguyễn Hữu Học - Phòng Khoa Học, Đại Học Đông Á  
 > **Chủ đề**: Ứng dụng Cayley-Hamilton tính $A^n$ và $A^{-1}$ cho ma trận $2\times2$  
 > **Độ khó**: Cơ bản đến trung bình - Phù hợp ôn tập nhanh, kỹ thuật cốt lõi
@@ -136,10 +136,10 @@ A⁻¹ = (1/det(A))(tr(A)E - A)   (if det(A)≠0)
 ## 🔗 Cross-Links Vault
 
 ### Notes Cùng Chủ Đề
-- [[bai giang dai DHSP HCM]] — Đại số tuyến tính DHSP (9 bài giảng)
-- [[bai giang dai so KTQD]] — KTQD OLP 2011-2012 (Cayley-Hamilton trong phần lũy thừa)
+- [[bai giang dai so - DHSP HCM]] — Đại số tuyến tính DHSP (9 bài giảng)
+- [[bai giang dai so - KTQD]] — KTQD OLP 2011-2012 (Cayley-Hamilton trong phần lũy thừa)
 - [[bai giang ve ma tran]] — Ma trận Olympic (có ứng dụng Cayley-Hamilton)
-- [[luy thua tran]] — 7 phương pháp $A^n$ + 12 bài OLP
+- [[luy thua ma tran]] — 7 phương pháp $A^n$ + 12 bài OLP
 - [[BT tong hop ma tran]] — 270+ bài tập ma trận
 - [[tai lieu dai so]] — Nilpotent, eigenvalues, bài tập Olympic SV
 
@@ -168,15 +168,15 @@ A⁻¹ = (1/det(A))(tr(A)E - A)   (if det(A)≠0)
 ### Next Steps
 1. **Làm lại 5 ví dụ** trong file không nhìn: VD1, VD2, VD3, VD4, và một ma trận nilpotent (15')
 2. **Viết cheatsheet** 1 nửa trang A4: Công thức $\alpha,\beta$ cho 3 trường hợp gt riêng
-3. **So sánh với [[luy thua tran]]** — 7 phương pháp $A^n$, Cayley-Hamilton là phương pháp 2
-4. **So sánh với [[bai giang dai so KTQD]]** — KTQD có phần "Tính lũy thừa ma trận" dùng Cayley-Hamilton chi tiết hơn
+3. **So sánh với [[luy thua ma tran]]** — 7 phương pháp $A^n$, Cayley-Hamilton là phương pháp 2
+4. **So sánh với [[bai giang dai so - KTQD]]** — KTQD có phần "Tính lũy thừa ma trận" dùng Cayley-Hamilton chi tiết hơn
 5. **Áp dụng cho bài OLP**: Bài thường gặp $A^n$ với $n$ lớn (2006, 2008, 2011...)
 
 ---
 
 ## 📂 File Structure
 ```
-obsidian/olpnotes/tong hop bai giang/
+olympic notes/tong hop bai giang/
 ├── Ung Dung Caley - Hamilton.md     ← THIS FILE
 ├── Ung Dung Caley - Hamilton.pdf    ← Source
 ├── bai giang ve ham so.md           ← Analysis

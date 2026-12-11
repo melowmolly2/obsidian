@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern] Biểu diễn nhóm"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-DS-Group-Representation]]"
   - "[[Pattern-DS-Module-Theory]]"
   - "[[Pattern-DS-Tensor-Product]]"
@@ -292,5 +292,5 @@ graph TD
 - **File bài tập tương ứng**: [[Pattern-Ex-DS-Group-Representation]]
 - **Chuyên đề Tích Tensor**: [[Pattern-DS-Tensor-Product]]
 - **Chuyên đề Lý thuyết Module**: [[Pattern-DS-Module-Theory]]
-- **MOC Đại số**: [[../../02-MOC-Dai-So#3️⃣ BIỂU DIỄN NHÓM]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]
+- **MOC Đại số**: [[02-MOC-Dai-So#3️⃣ BIỂU DIỄN NHÓM]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]

@@ -7,7 +7,7 @@ author: "PGS.TS. Lê Hoàn Hóa - Ôn thi cao học 2005"
 
 # Lý Thuyết Chuỗi - Ôn Thi Cao Học
 
-> **Nguồn**: `obsidian/olpnotes/tong hop bai giang/Ly Thuyet Chuoi.pdf`  
+> **Nguồn**: `olympic notes/tong hop bai giang/Ly Thuyet Chuoi.pdf`  
 > **Tác giả**: PGS.TS. Lê Hoàn Hóa  
 > **Chủ đề**: Chuỗi số, Chuỗi hàm, Chuỗi lũy thừa (Taylor), Hội tụ đều, Ứng dụng tính đạo hàm cấp cao  
 > **Độ khó**: Cao học / Olympic Sinh viên - Lý thuyết chặt chẽ + bài tập tiêu biểu
@@ -226,7 +226,7 @@ Even function ⇒  odd derivatives = 0 at 0
 
 ### Notes Cùng Chủ Đề
 - [[bai giang ve ham so]] — Mean value theorems, Taylor, L'Hospital, integrals
-- [[A collection limits]] — 82 bài limit chi tiết
+- [[A collection of limits]] — 82 bài limit chi tiết
 - [[giai tich 2006-2012]] — 35 bài Olympic Giải tích 2006-2012
 - [[BDT tich phan 1]] / [[BDT tich phan 2]] — Bất đẳng thức tích phân
 - [[Giai Tich Van Phu Quoc Tap 1]] — Chuỗi & dãy số (Chương 1, 5)
@@ -263,14 +263,14 @@ Even function ⇒  odd derivatives = 0 at 0
 1. **Làm lại 5 bài** tính đạo hàm cấp cao: B1-B7 trong file (30')
 2. **Viết cheatsheet** 1 trang A4: Convergence tests + Uniform convergence theorems + Maclaurin basic series + High-order derivative technique
 3. **So sánh với [[bai giang ve ham so]]** — Overlap về Taylor Peano/Lagrange, file này chuyên sâu series
-4. **So sánh với [[Giai Tich Van Phu Quoc Tap 1/2]]** — Chương 5 và Câu 36, 37 liên quan series
+4. **So sánh với [[Giai Tich Van Phu Quoc Tap 1]], [[Giai Tich Van Phu Quoc Tap 2]]** — Chương 5 và Câu 36, 37 liên quan series
 5. **Tìm thêm bài OLP** tính $f^{(n)}(0)$ bằng chuỗi Taylor — pattern hay gặp
 
 ---
 
 ## 📂 File Structure
 ```
-obsidian/olpnotes/tong hop bai giang/
+olympic notes/tong hop bai giang/
 ├── Ly Thuyet Chuoi.md               ← THIS FILE
 ├── Ly Thuyet Chuoi.pdf              ← Source
 ├── bai giang ve ham so.md           ← Analysis (MVT, Taylor, integrals)

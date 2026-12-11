@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern] Giải tích hàm"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-Functional-Analysis]]"
   - "[[Pattern-GT-Measure-Lebesgue]]"
 ---
@@ -222,5 +222,5 @@ Không gian $B(X, Y)$ các toán tử tuyến tính bị chặn là không gian 
 ## 7. LIÊN KẾT
 
 - **File bài tập tương ứng**: [[Pattern-Ex-GT-Functional-Analysis]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#7️⃣ GIẢI TÍCH HÀM]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#7️⃣ GIẢI TÍCH HÀM]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

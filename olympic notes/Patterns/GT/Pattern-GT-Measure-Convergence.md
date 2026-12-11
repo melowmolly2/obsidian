@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern] Measure Convergence"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-Measure-Convergence]]"
   - "[[Pattern-GT-Measure-Lebesgue]]"
   - "[[Pattern-GT-Uniform-Convergence]]"
@@ -275,5 +275,5 @@ graph TD
 - **File bài tập tương ứng**: [[Pattern-Ex-GT-Measure-Convergence]]
 - **Chuyên đề Độ đo & Tích phân Lebesgue**: [[Pattern-GT-Measure-Lebesgue]]
 - **Chuyên đề Hội tụ đều**: [[Pattern-GT-Uniform-Convergence]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#4️⃣ ĐỘ ĐO & TÍCH PHÂN LEBESGUE]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#4️⃣ ĐỘ ĐO & TÍCH PHÂN LEBESGUE]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

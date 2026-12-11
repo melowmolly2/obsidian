@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern-Ex] Phân tích Fourier"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-GT-Fourier-Analysis]]"
   - "[[Pattern-GT-Fourier-Series]]"
 ---
@@ -25,11 +25,11 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | GT 2026 Tuần 5 | Biến đổi Fourier của hàm Poisson | ![[obsidian/olpnotes/2026/pdf_sources/Giải tích tuần 5 (Fourier).pdf#page=6]] | 6 | ⭐⭐ | | | $\mathcal{F}\left[ \frac{1}{x^2+a^2} \right]$ qua định lý thặng dư |
-| 2 | Kỷ yếu 2023 | Tích chập hai hàm mũ suy giảm | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐ | | | Tính $(f * g)(x)$ và kiểm tra tính liên tục |
-| 3 | Kỷ yếu 2022 | Đẳng thức Plancherel tính tích phân | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐⭐ | | | $\int_{-\infty}^\infty \left( \frac{\sin x}{x} \right)^4 dx$ |
-| 4 | Kỷ yếu 2019 | Giải phương trình đạo hàm riêng | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐ | | | Phương trình truyền nhiệt nửa không gian |
-| 5 | Kỷ yếu 2018 | Bổ đề Riemann-Lebesgue | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐ | | | Giới hạn dao động nhanh $\lim_{\lambda \to \infty} \int f(x) \cos(\lambda x) dx$ |
+| 1 | GT 2026 Tuần 5 | Biến đổi Fourier của hàm Poisson | *(Chưa có PDF: `Giải tích tuần 5 (Fourier).pdf`)* | 6 | ⭐⭐ | | | $\mathcal{F}\left[ \frac{1}{x^2+a^2} \right]$ qua định lý thặng dư |
+| 2 | Kỷ yếu 2023 | Tích chập hai hàm mũ suy giảm | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐ | | | Tính $(f * g)(x)$ và kiểm tra tính liên tục |
+| 3 | Kỷ yếu 2022 | Đẳng thức Plancherel tính tích phân | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐⭐ | | | $\int_{-\infty}^\infty \left( \frac{\sin x}{x} \right)^4 dx$ |
+| 4 | Kỷ yếu 2019 | Giải phương trình đạo hàm riêng | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐ | | | Phương trình truyền nhiệt nửa không gian |
+| 5 | Kỷ yếu 2018 | Bổ đề Riemann-Lebesgue | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐ | | | Giới hạn dao động nhanh $\lim_{\lambda \to \infty} \int f(x) \cos(\lambda x) dx$ |
 | 6 | Giáo trình OLP | Biến đổi Fourier của hàm Gauss | Tuyển tập OLP | - | ⭐⭐ | | | Chứng minh $\mathcal{F}[e^{-\pi x^2}](\xi) = e^{-\pi \xi^2}$ qua ODE |
 | 7 | Tuyển tập OLP | Nguyên lý bất định Heisenberg | Tuyển tập OLP | - | ⭐⭐⭐⭐ | | | Bất đẳng thức $\|x f\|_2 \|\xi \hat{f}\|_2 \ge \frac{1}{4\pi} \|f\|_2^2$ |
 
@@ -162,5 +162,5 @@ related:
 
 - **File lý thuyết**: [[Pattern-GT-Fourier-Analysis]]
 - **File chuỗi Fourier**: [[Pattern-GT-Fourier-Series]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#6️⃣ CHUỖI HÀM & FOURIER]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#6️⃣ CHUỖI HÀM & FOURIER]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

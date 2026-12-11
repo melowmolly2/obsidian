@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern] Dạng toàn phương"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-DS-Quadratic-Forms]]"
   - "[[Pattern-DS-Spectral-Theorem]]"
   - "[[Pattern-DS-Jordan-Form]]"
@@ -247,5 +247,5 @@ graph TD
 - **File bài tập tương ứng**: [[Pattern-Ex-DS-Quadratic-Forms]]
 - **Chuyên đề Định lý Phổ**: [[Pattern-DS-Spectral-Theorem]]
 - **Chuyên đề Bất đẳng thức Ma trận**: [[Pattern-DS-Rank-Inequalities]]
-- **MOC Đại số**: [[../../02-MOC-Dai-So#2️⃣ KHÔNG GIAN VECTOR & BIẾN ĐỔI TUYẾN TÍNH]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]
+- **MOC Đại số**: [[02-MOC-Dai-So#2️⃣ KHÔNG GIAN VECTOR & BIẾN ĐỔI TUYẾN TÍNH]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]

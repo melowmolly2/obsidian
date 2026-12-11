@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern] Chuỗi Fourier"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-Fourier-Series]]"
   - "[[Pattern-GT-Fourier-Analysis]]"
 ---
@@ -173,5 +173,5 @@ Tại các điểm gián đoạn bước nhảy của hàm khả vi từng khúc
 
 - **File bài tập tương ứng**: [[Pattern-Ex-GT-Fourier-Series]]
 - **File phân tích Fourier sâu**: [[Pattern-GT-Fourier-Analysis]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#6️⃣ CHUỖI HÀM & FOURIER]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#6️⃣ CHUỖI HÀM & FOURIER]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

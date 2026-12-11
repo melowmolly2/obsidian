@@ -7,14 +7,14 @@ tags:
   - OLP/day-so-gioi-han
   - OLP/sai-lam/ly-thuyet
 related:
-  - "[[../01-MOC-Giai-Tich#1️⃣ DÃY SỐ & HÀM SỐ]]"
+  - "[[01-MOC-Giai-Tich#1️⃣ DÃY SỐ & HÀM SỐ]]"
   - "[[Theory-Day-So-Gioi-Han]]"
-  - "[[../03-MOC-De-Thi-Ky-Yeu]]"
+  - "[[03-MOC-De-Thi-Ky-Yeu]]"
 ---
 
 # ❌ Sai lầm: Quên điều kiện Cesàro-Stolz - $b_n$ phải tăng chặt
 
-> **Nguồn**: `2026/Đợt 2/định lý Cesaro-Stolz (1).pdf` - Bài tập 3, Trang 4
+> **Nguồn**: `2026/pdf_sources/định lý Cesaro-Stolz (1).pdf` - Bài tập 3, Trang 4
 > **Ngày**: 2026-11-20
 > **Loại**: Lý thuyết (Quên điều kiện định lý)
 
@@ -86,8 +86,8 @@ related:
 
 ## 🔗 LIÊN KẾT CHÉO
 
-- **Chuyên đề**: [[../01-MOC-Giai-Tich#1️⃣ DÃY SỐ & HÀM SỐ]]
-- **Bài tập gốc**: ![[obsidian/olpnotes/2026/Đợt 2/định lý Cesaro-Stolz (1).pdf#page=4]]
+- **Chuyên đề**: [[01-MOC-Giai-Tich#1️⃣ DÃY SỐ & HÀM SỐ]]
+- **Bài tập gốc**: ![[olympic notes/2026/pdf_sources/định lý Cesaro-Stolz (1).pdf#page=4]]
 - **Note lý thuyết liên quan**: [[Theory-Day-So-Gioi-Han]]
 - **Lần trước gặp lỗi tương tự**: (Chưa có - lần đầu)
 
@@ -98,7 +98,7 @@ related:
 > [!info] Pattern này đã gặp bao nhiêu lần?
 > - Tổng số lần: **1**
 > - Lần gần nhất: 2026-11-20
-> - Xu hướng: **Lần đầu** → Cần警惕 (cảnh giác)
+> - Xu hướng: **Lần đầu** → Cần cảnh giác
 > - **Đã khắc phục dứt điểm?**: ⬜ Có / ⬜ Chưa (Đang trong tuần khắc phục)
 
 ---

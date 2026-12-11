@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern-Ex] Kỹ thuật đổi biến tích phân"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-GT-Change-Variables]]"
   - "[[Pattern-GT-Double-Integral-Change-Order]]"
   - "[[Pattern-GT-Improper-Integral]]"
@@ -26,13 +26,13 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | GT 2026 Tuần 4 | Đổi biến đối xứng $x \to \pi - x$ | ![[../../2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf#page=10]] | 10 | ⭐⭐ | | | $\int_0^\pi \frac{x\sin x}{1+\cos^2 x} dx$ |
-| 2 | GT 2026 Tuần 4 | Tích phân Euler $\int_0^{\pi/2} \ln(\sin x) dx$ | ![[../../2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf#page=11]] | 11 | ⭐⭐ | | | $x \to \pi/2 - x$ và nhân đôi góc |
-| 3 | Kỷ yếu 2023 | GT Bảng A C3 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=22]] | 22 | ⭐⭐⭐ | | | Đổi biến nghịch đảo $x \to 1/x$ |
-| 4 | Kỷ yếu 2022 | GT Bảng B C2 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Phép đổi biến phân tuyến tính $x = \frac{1-t}{1+t}$ |
-| 5 | Kỷ yếu 2019 | GT Bảng A C2 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=10]] | 10 | ⭐⭐⭐ | | | Weierstrass $t = \tan(x/2)$ tích phân lượng giác |
-| 6 | Kỷ yếu 2018 | GT Bảng B C3 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=15]] | 15 | ⭐⭐⭐ | | | Tích phân suy rộng $\int_0^\infty \frac{dx}{(1+x^2)(1+x^\alpha)}$ |
-| 7 | `Tai Lieu Giai Tich.pdf` | Tích phân Dirichlet hàm Beta | ![[obsidian/olpnotes/tong hop bai giang/Tai Lieu Giai Tich.pdf#page=65]] | 65 | ⭐⭐⭐ | | | $B(p, q) = \frac{\Gamma(p)\Gamma(q)}{\Gamma(p+q)}$ |
+| 1 | GT 2026 Tuần 4 | Đổi biến đối xứng $x \to \pi - x$ | ![[olympic notes/2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf#page=10]] | 10 | ⭐⭐ | | | $\int_0^\pi \frac{x\sin x}{1+\cos^2 x} dx$ |
+| 2 | GT 2026 Tuần 4 | Tích phân Euler $\int_0^{\pi/2} \ln(\sin x) dx$ | ![[olympic notes/2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf#page=11]] | 11 | ⭐⭐ | | | $x \to \pi/2 - x$ và nhân đôi góc |
+| 3 | Kỷ yếu 2023 | GT Bảng A C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=22]] | 22 | ⭐⭐⭐ | | | Đổi biến nghịch đảo $x \to 1/x$ |
+| 4 | Kỷ yếu 2022 | GT Bảng B C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Phép đổi biến phân tuyến tính $x = \frac{1-t}{1+t}$ |
+| 5 | Kỷ yếu 2019 | GT Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=10]] | 10 | ⭐⭐⭐ | | | Weierstrass $t = \tan(x/2)$ tích phân lượng giác |
+| 6 | Kỷ yếu 2018 | GT Bảng B C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=15]] | 15 | ⭐⭐⭐ | | | Tích phân suy rộng $\int_0^\infty \frac{dx}{(1+x^2)(1+x^\alpha)}$ |
+| 7 | `Tai Lieu Giai Tich.pdf` | Tích phân Dirichlet hàm Beta | ![[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=65]] | 65 | ⭐⭐⭐ | | | $B(p, q) = \frac{\Gamma(p)\Gamma(q)}{\Gamma(p+q)}$ |
 | 8 | Tuyển tập OLP | Tích phân Gauss đa chiều bằng tọa độ cực | Tuyển chọn OLP | - | ⭐⭐ | | | $dx dy = r dr d\theta$ |
 | 9 | Tuyển tập OLP | Tham số hóa Feynman cho $\int_0^1 \frac{x^b - x^a}{\ln x} dx$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Biến đổi đạo hàm theo tham số |
 | 10 | Chuyên sâu | Tích phân Euler phản xạ $\int_0^\infty \frac{dx}{1+x^n}$ ($n > 1$) | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Kết quả $\frac{\pi}{n \sin(\pi/n)}$ |
@@ -289,5 +289,5 @@ $$ I_n = \int_0^\infty \frac{dx}{1 + x^n} = \frac{\pi}{n \sin(\pi/n)} $$
 - **File lý thuyết**: [[Pattern-GT-Change-Variables]]
 - **Chuyên đề Đổi thứ tự tích phân**: [[Pattern-GT-Double-Integral-Change-Order]]
 - **Chuyên đề Tích phân Suy rộng**: [[Pattern-GT-Improper-Integral]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#3️⃣ TÍCH PHÂN]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#3️⃣ TÍCH PHÂN]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

@@ -198,7 +198,7 @@ Cho $z \in \mathbb{C}$ thỏa $|z - 1| + |z + 1| = 4$. Tìm GTNN của $P = |z -
 ### Bài 6.3 (⭐⭐⭐) Đa thức & số phức - Tuyển sinh ĐH
 Tìm tất cả các đa thức $P(x)$ hệ số thực thỏa:
 $$ P(x)P(x+1) = P(x^2 + x + 1) \quad \forall x \in \mathbb{R} $$
-> **Gợi ý**: Xét bậc, nghiệm. Nếu $z$ là nghiệm thì $z^2+z+1$ cũng là nghiệm. Dãy nghiệm phải hữu hạn $\to$ nghiệm là điểm不动 của $f(z)=z^2+z+1$.
+> **Gợi ý**: Xét bậc, nghiệm. Nếu $z$ là nghiệm thì $z^2+z+1$ cũng là nghiệm. Dãy nghiệm phải hữu hạn $\to$ nghiệm là điểm bất động của $f(z)=z^2+z+1$.
 
 ---
 
@@ -239,6 +239,6 @@ $$ S = \sum_{k=0}^{n-1} \frac{1}{1 + \varepsilon^k} $$
 ## 8. LIÊN KẾT
 
 - **File lý thuyết**: [[Pattern-DS-Complex-Numbers]]
-- **Giải tích phức**: [[../GT/Pattern-Ex-GT-Complex-Analysis]], [[../GT/Pattern-Ex-GT-Complex-Residue]]
+- **Giải tích phức**: [[Pattern-Ex-GT-Complex-Analysis]], [[Pattern-Ex-GT-Complex-Residue]]
 - **Bất đẳng thức đa thức**: [[Pattern-Ex-DS-Polynomial-Inequalities]]
-- **MOC Đại số**: [[../../02-MOC-Dai-So]]
+- **MOC Đại số**: [[02-MOC-Dai-So]]

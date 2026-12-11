@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern] Định lý phổ"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-DS-Spectral-Theorem]]"
   - "[[Pattern-DS-Quadratic-Forms]]"
 ---
@@ -207,5 +207,5 @@ graph TD
 
 - **File bài tập tương ứng**: [[Pattern-Ex-DS-Spectral-Theorem]]
 - **File dạng toàn phương**: [[Pattern-DS-Quadratic-Forms]]
-- **MOC Đại số**: [[../../02-MOC-Dai-So#1️⃣ ĐẠI SỐ TUYẾN TÍNH]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]
+- **MOC Đại số**: [[02-MOC-Dai-So#1️⃣ ĐẠI SỐ TUYẾN TÍNH]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]

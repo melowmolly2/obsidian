@@ -9,7 +9,7 @@ tags:
 aliases:
   - "[Pattern-Ex] Taylor Remainder"
 related:
-  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-GT-Taylor-Remainder]]"
   - "[[Pattern-GT-Asymptotic-Expansion]]"
   - "[[Pattern-GT-Multivariable-Limit]]"
@@ -26,16 +26,16 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | GT 2026 Tuần 2 | Giới hạn Taylor Peano tổng điều hòa $\lim_{x \to 0} \frac{f(x)}{\sum_{k=2}^{2025} f(x/k)}$ | ![[../../2026/pdf_sources/Giải tích tuần 2 (Đạo hàm).pdf#page=3]] | 3 | ⭐⭐ | | | $f(x) = x + o(x) \implies \frac{1}{H_{2025}-1}$ |
-| 2 | GT 2026 Tuần 3 | Đạo hàm Leibniz cho PTVP cấp cao của $\arctan x$: $(1+x^2)f^{(n)} + \dots = 0$ | ![[../../2026/pdf_sources/Giải tích tuần 3 (Đạo hàm (tiếp theo)).pdf#page=2]] | 2 | ⭐⭐⭐ | | | $(1+x^2)f' = 1$ |
-| 3 | GT 2026 Tuần 3 | Định lý Rolle mở rộng qua Taylor Lagrange tại hai đầu mút | ![[../../2026/pdf_sources/Giải tích tuần 3 (Đạo hàm (tiếp theo)).pdf#page=3]] | 3 | ⭐⭐⭐⭐ | | | $\exists c: f^{(n+1)}(c) = 0$ |
-| 4 | GT 2026 Tuần 4 | Ước lượng tích phân qua phần dư tích phân $\int_0^1 f = f(0) + \frac{1}{2}f'(0) + \frac{1}{6}f''(c)$ | ![[../../2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf#page=2]] | 2 | ⭐⭐⭐ | | | Phần dư dạng tích phân chuyển thành điểm trung bình |
-| 5 | GT 2026 Tuần 3 | Bài toán cực trị góc nhìn màn hình $1.4$m qua đạo hàm | ![[../../2026/pdf_sources/Giải tích tuần 3 (Đạo hàm (tiếp theo)).pdf#page=4]] | 4 | ⭐⭐⭐ | | | $\theta(x) = \arctan(b/x) - \arctan(a/x)$ |
-| 6 | Kỷ yếu 2023 | GT Bảng A C3: Đánh giá chặn $f''(\xi) \ge 8$ khi $\min f = -1, f(0)=f(1)=0$ | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=22]] | 22 | ⭐⭐⭐⭐ | | | Taylor Lagrange tại điểm cực tiểu |
-| 7 | Kỷ yếu 2022 | GT Bảng B C2: Giới hạn sai số Maclaurin $\lim_{x \to 0} \frac{x - \sin x}{x^3} = \frac{1}{6}$ | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=28]] | 28 | ⭐⭐ | | | Peano bậc 3 |
-| 8 | `thuyet phan dao ham.pdf` | Bất đẳng thức vi phân $f(x) \ge 1 + x$ khi $f''(x) \ge 0, f(0)=1, f'(0)=1$ | ![[obsidian/olpnotes/2026/pdf_sources/thuyet phan dao ham.pdf#page=10]] | 10 | ⭐⭐ | | | Tính lồi và phần dư Lagrange bậc 1 |
-| 9 | `bai giang ve ham so.pdf` | Khai triển Maclaurin của hàm hợp $f(x) = \ln(\cos x)$ đến $x^4$ | ![[obsidian/olpnotes/tong hop bai giang/bai giang ve ham so.pdf#page=25]] | 25 | ⭐⭐⭐ | | | Thay Maclaurin $\cos x = 1 - u$ vào $\ln(1 - u)$ |
-| 10 | Đoàn Chí GT2 | Bất đẳng thức Landau-Kolmogorov giữa các chuẩn đạo hàm $\|f'\|_\infty^2 \le 4 \|f\|_\infty \|f''\|_\infty$ | ![[../../sach & de thi/pdf_sources/Bai Tap Giai Tich Tap 2-Doan Chi.pdf#page=30]] | 30 | ⭐⭐⭐⭐ | | | Khai triển Taylor bước $h$ và tối ưu tam thức bậc hai |
+| 1 | GT 2026 Tuần 2 | Giới hạn Taylor Peano tổng điều hòa $\lim_{x \to 0} \frac{f(x)}{\sum_{k=2}^{2025} f(x/k)}$ | ![[olympic notes/2026/pdf_sources/Giải tích tuần 2 (Đạo hàm).pdf#page=3]] | 3 | ⭐⭐ | | | $f(x) = x + o(x) \implies \frac{1}{H_{2025}-1}$ |
+| 2 | GT 2026 Tuần 3 | Đạo hàm Leibniz cho PTVP cấp cao của $\arctan x$: $(1+x^2)f^{(n)} + \dots = 0$ | ![[olympic notes/2026/pdf_sources/Giải tích tuần 3 (Đạo hàm (tiếp theo)).pdf#page=2]] | 2 | ⭐⭐⭐ | | | $(1+x^2)f' = 1$ |
+| 3 | GT 2026 Tuần 3 | Định lý Rolle mở rộng qua Taylor Lagrange tại hai đầu mút | ![[olympic notes/2026/pdf_sources/Giải tích tuần 3 (Đạo hàm (tiếp theo)).pdf#page=3]] | 3 | ⭐⭐⭐⭐ | | | $\exists c: f^{(n+1)}(c) = 0$ |
+| 4 | GT 2026 Tuần 4 | Ước lượng tích phân qua phần dư tích phân $\int_0^1 f = f(0) + \frac{1}{2}f'(0) + \frac{1}{6}f''(c)$ | ![[olympic notes/2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf#page=2]] | 2 | ⭐⭐⭐ | | | Phần dư dạng tích phân chuyển thành điểm trung bình |
+| 5 | GT 2026 Tuần 3 | Bài toán cực trị góc nhìn màn hình $1.4$m qua đạo hàm | ![[olympic notes/2026/pdf_sources/Giải tích tuần 3 (Đạo hàm (tiếp theo)).pdf#page=4]] | 4 | ⭐⭐⭐ | | | $\theta(x) = \arctan(b/x) - \arctan(a/x)$ |
+| 6 | Kỷ yếu 2023 | GT Bảng A C3: Đánh giá chặn $f''(\xi) \ge 8$ khi $\min f = -1, f(0)=f(1)=0$ | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=22]] | 22 | ⭐⭐⭐⭐ | | | Taylor Lagrange tại điểm cực tiểu |
+| 7 | Kỷ yếu 2022 | GT Bảng B C2: Giới hạn sai số Maclaurin $\lim_{x \to 0} \frac{x - \sin x}{x^3} = \frac{1}{6}$ | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=28]] | 28 | ⭐⭐ | | | Peano bậc 3 |
+| 8 | `ly thuyet phan dao ham.pdf` | Bất đẳng thức vi phân $f(x) \ge 1 + x$ khi $f''(x) \ge 0, f(0)=1, f'(0)=1$ | ![[olympic notes/2026/pdf_sources/ly thuyet phan dao ham.pdf#page=10]] | 10 | ⭐⭐ | | | Tính lồi và phần dư Lagrange bậc 1 |
+| 9 | `bai giang ve ham so.pdf` | Khai triển Maclaurin của hàm hợp $f(x) = \ln(\cos x)$ đến $x^4$ | ![[olympic notes/tong hop bai giang/pdf_sources/bai giang ve ham so.pdf#page=25]] | 25 | ⭐⭐⭐ | | | Thay Maclaurin $\cos x = 1 - u$ vào $\ln(1 - u)$ |
+| 10 | Đoàn Chí GT2 | Bất đẳng thức Landau-Kolmogorov giữa các chuẩn đạo hàm $\|f'\|_\infty^2 \le 4 \|f\|_\infty \|f''\|_\infty$ | ![[olympic notes/sach & de thi/pdf_sources/Bai Tap Giai Tich Tap 2-Doan Chi.pdf#page=30]] | 30 | ⭐⭐⭐⭐ | | | Khai triển Taylor bước $h$ và tối ưu tam thức bậc hai |
 
 ---
 
@@ -171,7 +171,7 @@ $$ \int_0^1 f(x) dx = f(0) + \frac{1}{2} f'(0) + \frac{1}{6} f''(\xi) $$
 
 ---
 
-### Bài 8: Bất Đẳng Thức Tiếp Tuyến Cho Hàm Lồi (`thuyet phan dao ham.pdf`)
+### Bài 8: Bất Đẳng Thức Tiếp Tuyến Cho Hàm Lồi (`ly thuyet phan dao ham.pdf`)
 **Đề bài**: Cho hàm số $f \in C^2(\mathbb{R})$ thỏa mãn $f''(x) \ge 0$ với mọi $x \in \mathbb{R}$. Chứng minh rằng với mọi $x \in \mathbb{R}$:
 $$ f(x) \ge f(0) + f'(0) x $$
 
@@ -321,5 +321,5 @@ $$ M_1^2 \le 4 M_0 M_2 $$
 - **Chuyên đề Khai triển Tiệm cận**: [[Pattern-GT-Asymptotic-Expansion]]
 - **Chuyên đề Giới hạn Nhiều biến**: [[Pattern-GT-Multivariable-Limit]]
 - **Chuyên đề Bất đẳng thức Tích phân**: [[Pattern-GT-Integral-Inequalities]]
-- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#1️⃣ ĐẠO HÀM & VI PHÂN]]
-- **INDEX Master**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#1️⃣ ĐẠO HÀM & VI PHÂN]]
+- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
