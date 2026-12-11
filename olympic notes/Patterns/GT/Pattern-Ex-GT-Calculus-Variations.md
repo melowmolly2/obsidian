@@ -1,0 +1,211 @@
+---
+title: "[Pattern-Ex] Biến Phân - Bài tập & Gợi ý giải"
+date: 2026-11-24
+tags:
+  - OLP/bai-tap
+  - OLP/pattern
+  - OLP/gt
+  - OLP/giai-tich/bien-phan
+aliases:
+  - "[Pattern-Ex] Biến phân"
+  - "[Pattern-Ex] Phép tính biến phân"
+related:
+  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Pattern-GT-Calculus-Variations]]"
+---
+
+# 🎯 BIẾN PHÂN (CALCULUS OF VARIATIONS) - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
+
+> **Cách dùng**: Làm bài → Chấm điểm → Điền cột "Sai/Đúng" → Ghi chú lỗi → Review theo spaced repetition.
+> **Mục tiêu**: Giải được trong 25-30 phút không tra tài liệu.
+
+---
+
+## 1. DANH SÁCH BÀI TẬP (TỪ CÁC NGUỒN CHÍNH THỨC)
+
+| STT | Nguồn | Bài | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
+|-----|-------|-----|----------|-------|--------|------------|----------|-------------|
+| 1 | GT 2026 Tuần 4 | Euler-Lagrange cơ bản | ![[obsidian/olpnotes/2026/pdf_sources/Giải tích trên lớp tuần 4 (Biến phân).pdf#page=3]] | 3 | ⭐⭐ | | | $J[y]=\int (y'^2 + y^2)dx$ |
+| 2 | GT 2026 Tuần 4 | Beltrami identity | ![[obsidian/olpnotes/2026/pdf_sources/Giải tích trên lớp tuần 4 (Biến phân).pdf#page=5]] | 5 | ⭐⭐⭐ | | | $L$ không phụ thuộc $x$ |
+| 3 | Kỷ yếu 2023 | Bảng A C3 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐ | | | Isoperimetric |
+| 4 | Kỷ yếu 2022 | Bảng B C2 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=22]] | 22 | ⭐⭐⭐ | | | Điều kiện biên tự do |
+| 5 | Kỷ yếu 2019 | Bảng A C3 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐⭐ | | | Brachistochrone / Geodesic |
+| 6 | `Tai Lieu Giai Tich.pdf` | Chương biến phân | ![[obsidian/olpnotes/tong hop bai giang/Tai Lieu Giai Tich.pdf#page=120]] | 120 | ⭐⭐ | | | Các bài E-L cơ bản |
+| 7 | `Ung Dung Caley - Hamilton.pdf` | Bài tập nâng cao | ![[obsidian/olpnotes/tong hop bai giang/Ung Dung Caley - Hamilton.pdf#page=30]] | 30 | ⭐⭐⭐⭐ | | | Second variation, Legendre-Jacobi |
+
+---
+
+## 2. GỢI Ý GIẢI CHI TIẾT CHO TỪNG BÀI
+
+### Bài 1: Euler-Lagrange cơ bản (GT 2026 Tuần 4)
+**Đề bài mẫu**: Tìm cực trị của $J[y] = \int_0^1 (y'^2 + y^2) dx$, $y(0)=0, y(1)=1$.
+
+**Phân tích**: 
+- $L = y'^2 + y^2$, có chứa $y$ và $y'$, không chứa $x$ tường minh
+- $L_y = 2y$, $L_{y'} = 2y'$
+- E-L: $2y - \frac{d}{dx}(2y') = 0 \Rightarrow y - y'' = 0 \Rightarrow y'' - y = 0$
+- Nghiệm: $y = C_1 e^x + C_2 e^{-x}$ (hoặc $C_1 \cosh x + C_2 \sinh x$)
+- Điều kiện biên: $y(0)=0 \Rightarrow C_1 + C_2 = 0$; $y(1)=1 \Rightarrow C_1 e + C_2 e^{-1} = 1$
+- Giải hệ tìm $C_1, C_2$
+
+**Kết quả**: $y(x) = \frac{\sinh x}{\sinh 1}$
+
+### Bài 2: Beltrami Identity (GT 2026 Tuần 4)
+**Đề bài mẫu**: $J[y] = \int_0^1 \sqrt{1+y'^2} dx$ (độ dài đường cong), $y(0)=0, y(1)=1$.
+
+**Phân tích**:
+- $L = \sqrt{1+y'^2}$ **không phụ thuộc $x$ và $y$** $\to$ dùng Beltrami
+- Beltrami: $L - y' L_{y'} = C$
+- $L_{y'} = \frac{y'}{\sqrt{1+y'^2}}$
+- $L - y' L_{y'} = \sqrt{1+y'^2} - \frac{y'^2}{\sqrt{1+y'^2}} = \frac{1}{\sqrt{1+y'^2}} = C$
+- $\Rightarrow \sqrt{1+y'^2} = 1/C \Rightarrow y' = \text{const} \Rightarrow y = ax + b$
+- Điều kiện biên: $y = x$
+
+**Kết quả**: Đường thẳng (ngắn nhất)
+
+### Bài 3: Isoperimetric - Kỷ yếu 2023 Bảng A C3
+**Đề bài mẫu**: Tìm đường cong $y(x)$ trên $[0,1]$ với $y(0)=y(1)=0$ tối đa hóa diện tích $A = \int_0^1 y dx$ với chu vi cố định $L = \int_0^1 \sqrt{1+y'^2} dx$.
+
+**Phân tích**:
+- Augmented Lagrangian: $L + \lambda M = y + \lambda \sqrt{1+y'^2}$
+- Không phụ thuộc $x$ $\to$ Beltrami: $(y + \lambda \sqrt{1+y'^2}) - y' \cdot \lambda \frac{y'}{\sqrt{1+y'^2}} = C$
+- $\Rightarrow y + \frac{\lambda}{\sqrt{1+y'^2}} = C \Rightarrow \sqrt{1+y'^2} = \frac{\lambda}{C-y}$
+- $\Rightarrow y' = \pm \sqrt{\frac{\lambda^2}{(C-y)^2} - 1}$
+- Giải ra: $(x - x_0)^2 + (y - C)^2 = \lambda^2$ (đường tròn)
+- Điều kiện biên $y(0)=y(1)=0$ $\to$ xac định $x_0, C, \lambda$
+- Ràng buộc chu vi $\to$ xác định bán kính
+
+### Bài 4: Điều kiện biên tự do - Kỷ yếu 2022 Bảng B C2
+**Đề bài mẫu**: Tìm cực trị của $J[y] = \int_0^1 (y'^2 - y^2) dx$ với $y(0)=0$, $y(1)$ **tự do**.
+
+**Phân tích**:
+- $L = y'^2 - y^2$
+- E-L: $L_y - \frac{d}{dx}L_{y'} = -2y - 2y'' = 0 \Rightarrow y'' + y = 0$
+- Nghiệm: $y = C_1 \cos x + C_2 \sin x$
+- Điều kiện biên:
+  - $y(0)=0 \Rightarrow C_1 = 0 \Rightarrow y = C_2 \sin x$
+  - $y(1)$ tự do $\Rightarrow L_{y'}(1) = 2y'(1) = 0 \Rightarrow y'(1) = 0$
+  - $y'(x) = C_2 \cos x \Rightarrow y'(1) = C_2 \cos 1 = 0 \Rightarrow C_2 = 0$ (vì $\cos 1 \neq 0$)
+- Kết quả: $y \equiv 0$
+
+### Bài 5: Brachistochrone / Geodesic - Kỷ yếu 2019 Bảng A C3
+**Đề bài**: Tìm đường cong trượt nhanh nhất từ $(0,0)$ đến $(a,b)$ ($b<0$) dưới trọng lực.
+
+**Phân tích**: (Xem ví dụ 1 trong file lý thuyết)
+- $T = \int \frac{\sqrt{1+y'^2}}{\sqrt{2g|y|}} dx$
+- $L = \sqrt{\frac{1+y'^2}{-y}}$ (không phụ thuộc $x$) $\to$ Beltrami
+- $\frac{1}{\sqrt{-y(1+y'^2)}} = C \Rightarrow y(1+y'^2) = k$
+- Parametrization: $y = k(1-\cos\theta)$, $x = k(\theta - \sin\theta)$ (xích tuyến)
+
+### Bài 6: Các bài E-L cơ bản (Tài liệu Giải tích)
+**Các dạng thường gặp**:
+1. $J[y] = \int (y'^2 + f(x)y) dx$ $\to$ E-L: $y'' = f(x)/2$
+2. $J[y] = \int (y'^2 - \omega^2 y^2) dx$ $\to$ E-L: $y'' + \omega^2 y = 0$ (dao động hài)
+3. $J[y] = \int x^2 y'^2 dx$ $\to$ E-L: $(x^2 y')' = 0 \Rightarrow y' = C/x^2$
+
+### Bài 7: Second variation, Legendre-Jacobi (Nâng cao)
+**Đề bài**: Xét cực tiểu của $J[y] = \int_0^1 (y'^2 - y^2) dx$, $y(0)=y(1)=0$.
+
+**Phân tích**:
+- $L = y'^2 - y^2$, $P = L_{y'y'} = 2 > 0$ $\to$ thỏa Legendre cho cực tiểu
+- Phương trình Jacobi: $-(P u')' + Q u = 0$ với $Q = L_{yy} - \frac{d}{dx}L_{yy'} = -2$
+- $\Rightarrow -2u'' - 2u = 0 \Rightarrow u'' + u = 0$
+- $u(0)=0, u'(0)=1 \Rightarrow u = \sin x$
+- Điểm liên hợp: $u(x)=0$ tại $x=\pi, 2\pi...$ $\to$ không có trong $(0,1]$
+- $\Rightarrow$ **Cực tiểu cục bộ**
+
+---
+
+## 3. BẢNG PHÂN LOẠI KIỂU BÀI (ĐỂ NHẬN DIỆN NHANH)
+
+| Kiểu bài | Đặc điểm nhận dạng | Công cụ chính | Mức độ |
+|----------|-------------------|---------------|--------|
+| **E-L cơ bản** | $L$ chứa $y, y'$, có điều kiện biên cố định | $L_y - \frac{d}{dx}L_{y'} = 0$ | ⭐⭐ |
+| **Beltrami** | $L$ **KHÔNG** chứa $x$ tường minh | $L - y'L_{y'} = C$ | ⭐⭐⭐ |
+| **Không phụ thuộc $y$** | $L = L(x, y')$ | $L_{y'} = C$ | ⭐⭐ |
+| **Không phụ thuộc $y'$** | $L = L(x, y)$ | $L_y = 0$ | ⭐⭐ |
+| **Isoperimetric** | Có ràng buộc $\int M = C$ | Lagrange multiplier $\lambda$, E-L cho $L+\lambda M$ | ⭐⭐⭐⭐ |
+| **Điều kiện biên tự do** | Một/both endpoint không cố định | $L_{y'} = 0$ tại endpoint tự do | ⭐⭐⭐ |
+| **Transversality** | Endpoint nằm trên đường cong $\phi(x,y)=0$ | Điều kiện xuyên qua | ⭐⭐⭐⭐ |
+| **Second variation** | Đề yêu cầu check Min/Max | Legendre ($P$) + Jacobi (điểm liên hợp) | ⭐⭐⭐⭐ |
+| **Bài kinh điển** | Brachistochrone, Geodesic, Catenoid, Dido | Beltrami + điều kiện biên đặc biệt | ⭐⭐⭐⭐ |
+
+---
+
+## 4. PHÂN TÍCH SAI LẦM (ĐIỀN SAU KHI LÀM BÀI)
+
+### Mẫu điền:
+| Bài | Sai lầm | Nguyên nhân | Cách sửa | Ngày review |
+|-----|---------|-------------|----------|-------------|
+| 1 | | | | |
+| 2 | | | | |
+| 3 | | | | |
+
+### Danh sách sai lầm điển hình cần tránh:
+- [ ] **Quên $\frac{d}{dx}$ trong E-L**: Viết $L_y - L_{y'} = 0$ thay vì $L_y - \frac{d}{dx}L_{y'} = 0$
+- [ ] **Sai Beltrami**: Dùng khi $L$ vẫn chứa $x$ (ví dụ $L = x y'^2$)
+- [ ] **Isoperimetric**: Quên $\lambda$, hoặc quên ràng buộc tích phân
+- [ ] **Điều kiện biên tự do**: Quên $L_{y'} = 0$ tại endpoint tự do
+- [ ] **Second variation**: Chỉ check Legendre mà quên Jacobi (điểm liên hợp)
+- [ ] **Tích phân từng phần sai dấu**: Khi chuyển $\int L_{y'} \eta' dx$ sang $-\int \frac{d}{dx}L_{y'} \eta dx$
+- [ ] **Nhầm $L_y$ với $L_{y'}$**: Partial derivative vs total derivative
+- [ ] **Không check $P = L_{y'y'}$ sign** khi xét Min/Max
+
+---
+
+## 5. PROGRESS TRACKING (THEO DÕI TIẾN ĐỘ)
+
+| Bài | Lần 1 (Ngày) | Đúng/Sai | Lần 2 (Ngày +3) | Lần 3 (Ngày +7) | Lần 4 (Tuần sau) | Đạt chuẩn (25-30p, không tra) |
+|-----|--------------|----------|-----------------|-----------------|------------------|-------------------------------|
+| 1 | | | | | | |
+| 2 | | | | | | |
+| 3 | | | | | | |
+| 4 | | | | | | |
+| 5 | | | | | | |
+| 6 | | | | | | |
+| 7 | | | | | | |
+
+> **Tiêu chí "Đạt chuẩn"**: Làm đúng toàn bộ, không tra tài liệu, thời gian 25-30 phút, viết lời giải chặt chẽ theo mẫu OLP.
+
+---
+
+## 6. MẪU GIẢI CHUẨN CHO BÀI TOÁN OLP (COPY ĐỂ DÙNG)
+
+> **Mẫu lời giải hoàn chỉnh**:
+> **Bài**: Tìm cực trị của $J[y] = \int_a^b L(x,y,y')dx$ với điều kiện $y(a)=A, y(b)=B$.
+> 
+> **Giải**:
+> 
+> **Bước 1: Xác định hàm toán và Lagrange function**
+> Hàm toán $J[y] = \int_a^b L(x,y,y')dx$ với $L(x,y,y') = \dots$
+> $L \in C^2$, $y \in C^2[a,b]$.
+> 
+> **Bước 2: Viết phương trình Euler-Lagrange**
+> Theo định lý Euler-Lagrange, điểm dừng $y_0$ thỏa mãn:
+> $$ \frac{\partial L}{\partial y} - \frac{d}{dx}\left(\frac{\partial L}{\partial y'}\right) = 0 $$
+> Tính: $\frac{\partial L}{\partial y} = \dots$, $\frac{\partial L}{\partial y'} = \dots$
+> $\Rightarrow \frac{d}{dx}\left(\frac{\partial L}{\partial y'}\right) = \dots$
+> $\Rightarrow$ Phương trình vi phân: $\dots = 0$
+> 
+> **Bước 3: Giải phương trình vi phân**
+> Nghiệm tổng quát: $y(x) = \dots$ (chứa 2 hằng số $C_1, C_2$)
+> 
+> **Bước 4: Áp dụng điều kiện biên**
+> $y(a)=A \Rightarrow \dots$, $y(b)=B \Rightarrow \dots$
+> $\Rightarrow C_1 = \dots, C_2 = \dots$
+> $\Rightarrow y_0(x) = \dots$
+> 
+> **Bước 5: Kiểm tra loại cực trị (nếu cần)**
+> $P = L_{y'y'} = \dots$
+> - Nếu $P > 0$ và không có điểm liên hợp $\to$ Cực tiểu
+> - Nếu $P < 0$ và không có điểm liên hợp $\to$ Cực đại
+> 
+> **Kết luận**: Hàm $y_0(x) = \dots$ cho cực trị (tiểu/đại) của hàm toán $J$.
+
+---
+
+## 7. LIÊN KẾT
+
+- **File lý thuyết**: [[Pattern-GT-Calculus-Variations]]
+- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#7️⃣ BIẾN PHÂN & PTVP]]
+- **INDEX Patterns**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

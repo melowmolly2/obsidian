@@ -1,0 +1,220 @@
+---
+title: "[Pattern-Ex] Đo lường & Lebesgue - Bài tập & Gợi ý giải"
+date: 2026-11-24
+tags:
+  - OLP/bai-tap
+  - OLP/pattern
+  - OLP/gt
+  - OLP/giai-tich/do-luong
+aliases:
+  - "[Pattern-Ex] Đo lường & Lebesgue"
+related:
+  - "[[../../Tong-Hop-Dang-Bai-OLP]]"
+  - "[[Pattern-GT-Measure-Lebesgue]]"
+---
+
+# 🎯 ĐO LƯỜNG & LEBESGUE - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
+
+> **Cách dùng**: Làm bài → Chấm điểm → Điền cột "Sai/Đúng" → Ghi chú lỗi → Review theo spaced repetition.
+> **Mục tiêu**: Giải được trong 20-25 phút không tra tài liệu.
+
+---
+
+## 1. DANH SÁCH BÀI TẬP (TỪ CÁC NGUỒN CHÍNH THỨC)
+
+| STT | Nguồn | Bài | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
+|-----|-------|-----|----------|-------|--------|------------|----------|-------------|
+| 1 | GT 2026 Tuần 4 | MCT cơ bản | ![[obsidian/olpnotes/2026/pdf_sources/Giải tích trên lớp tuần 4 (Đo lường Lebesgue).pdf#page=3]] | 3 | ⭐⭐ | | | $\lim \int f_n$, $f_n \uparrow$ |
+| 2 | GT 2026 Tuần 5 | DCT cơ bản | ![[obsidian/olpnotes/2026/pdf_sources/Giải tích trên lớp tuần 5 (Đo lường Lebesgue tiếp).pdf#page=4]] | 4 | ⭐⭐⭐ | | | Tìm hàm chặn $g \in L^1$ |
+| 3 | GT 2026 Tuần 5 | Fatou lemma | ![[obsidian/olpnotes/2026/pdf_sources/Giải tích trên lớp tuần 5 (Đo lường Lebesgue tiếp).pdf#page=6]] | 6 | ⭐⭐ | | | Bất đẳng thức $\int \liminf \le \liminf \int$ |
+| 4 | Kỷ yếu 2023 | Bảng A C2 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐⭐ | | | DCT + Fubini |
+| 5 | Kỷ yếu 2022 | Bảng B C3 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=22]] | 22 | ⭐⭐⭐⭐ | | | L^p spaces, Hölder, Minkowski |
+| 6 | Kỷ yếu 2019 | Bảng A C2 | ![[../../ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Fubini-Tonelli đổi thứ tự tích phân |
+| 7 | `Tai Lieu Giai Tich.pdf` | Chương đo lường | ![[obsidian/olpnotes/tong hop bai giang/Tai Lieu Giai Tich.pdf#page=90]] | 90 | ⭐⭐ | | | Các bài tập MCT, DCT, Fatou cơ bản |
+
+---
+
+## 2. GỢI Ý GIẢI CHI TIẾT CHO TỪNG BÀI
+
+### Bài 1: MCT cơ bản (GT 2026 Tuần 4)
+**Đề bài mẫu**: Tính $\lim_{n\to\infty} \int_0^1 \frac{n x^{n-1}}{1+x} dx$.
+
+**Phân tích**:
+- $f_n(x) = \frac{n x^{n-1}}{1+x}$ trên $[0,1]$
+- Không trực tiếp dùng MCT vì $f_n$ không tăng trên toàn $[0,1]$
+- **Thay đổi biến**: $u = x^n$, $du = n x^{n-1} dx$
+- Khi $x: 0 \to 1$, $u: 0 \to 1$
+- $\int_0^1 \frac{n x^{n-1}}{1+x} dx = \int_0^1 \frac{1}{1+u^{1/n}} du$
+- Gọi $g_n(u) = \frac{1}{1+u^{1/n}}$ trên $[0,1]$
+- $g_n(u) \ge 0$, và $g_n(u)$ **tăng dần** theo $n$ (vì $u^{1/n}$ giảm khi $n$ tăng)
+- Giới hạn: $g_n(u) \to \frac{1}{2}$ với $u \in (0,1]$, $g_n(0) = 1$
+- Áp dụng MCT: $\lim \int_0^1 g_n = \int_0^1 \lim g_n = \int_0^1 \frac{1}{2} du = \frac{1}{2}$
+
+**Kết quả**: $\frac{1}{2}$
+
+### Bài 2: DCT cơ bản (GT 2026 Tuần 5)
+**Đề bài mẫu**: Tính $\lim_{n\to\infty} \int_0^n \left(1 - \frac{x}{n}\right)^n e^{x/2} dx$.
+
+**Phân tích**:
+- $f_n(x) = \left(1 - \frac{x}{n}\right)^n e^{x/2} \mathbf{1}_{[0,n]}(x)$
+- Giới hạn điểm: $\left(1 - \frac{x}{n}\right)^n \to e^{-x}$ $\Rightarrow$ $f_n(x) \to e^{-x} e^{x/2} = e^{-x/2}$
+- Tìm hàm chặn $g \in L^1$: Sử dụng bất đẳng thức $\ln(1-t) \le -t$ cho $t \in [0,1)$
+  - $n \ln(1 - x/n) \le -x$ $\Rightarrow$ $(1 - x/n)^n \le e^{-x}$
+  - $|f_n(x)| \le e^{-x} e^{x/2} = e^{-x/2} =: g(x)$
+- Kiểm tra $g \in L^1[0,\infty)$: $\int_0^\infty e^{-x/2} dx = 2 < \infty$ ✓
+- Áp dụng DCT: $\lim \int f_n = \int \lim f_n = \int_0^\infty e^{-x/2} dx = 2$
+
+**Kết quả**: $2$
+
+### Bài 3: Fatou Lemma (GT 2026 Tuần 5)
+**Đề bài mẫu**: Cho $f_n \ge 0$ trên $[0,1]$ với $\int_0^1 f_n \le 1$ $\forall n$. Chứng minh $\int_0^1 \liminf f_n \le 1$.
+
+**Phân tích**:
+- Áp dụng trực tiếp Fatou Lemma: Với $f_n \ge 0$,
+  $$ \int_0^1 \liminf_{n\to\infty} f_n(x) dx \le \liminf_{n\to\infty} \int_0^1 f_n(x) dx $$
+- Vì $\int_0^1 f_n \le 1$ $\forall n$ $\Rightarrow$ $\liminf \int f_n \le 1$
+- $\Rightarrow \int \liminf f_n \le 1$
+
+**Lưu ý quan trọng**: Fatou chỉ cho **bất đẳng thức**, không cho đẳng thức. Không thể kết luận $\int \liminf f_n = \lim \int f_n$.
+
+### Bài 4: DCT + Fubini (Kỷ yếu 2023 Bảng A C2)
+**Đề bài mẫu**: Tính $\lim_{n\to\infty} \int_0^1 \int_0^1 \frac{x^n y^n}{1-xy} dx dy$.
+
+**Phân tích**:
+- $f_n(x,y) = \frac{x^n y^n}{1-xy}$ trên $[0,1]^2$
+- Giới hạn điểm: $x^n y^n \to 0$ với $(x,y) \in [0,1)^2$, và $=1$ tại $(1,1)$
+- $f_n \to 0$ gần khắp nơi trên $[0,1]^2$ (tập $\{(1,1)\}$ đo 0)
+- Tìm hàm chặn: $\frac{x^n y^n}{1-xy} \le \frac{1}{1-xy}$ trên $[0,1)^2$
+- Kiểm tra $g(x,y) = \frac{1}{1-xy} \in L^1([0,1]^2)$?
+  - $\int_0^1 \int_0^1 \frac{1}{1-xy} dx dy = \sum_{k=0}^\infty \int_0^1 \int_0^1 (xy)^k dx dy = \sum_{k=0}^\infty \frac{1}{(k+1)^2} = \frac{\pi^2}{6} < \infty$
+- Áp dụng DCT: $\lim \int f_n = \int 0 = 0$
+
+**Kết quả**: $0$
+
+### Bài 5: L^p spaces, Hölder, Minkowski (Kỷ yếu 2022 Bảng B C3)
+**Đề bài mẫu**: Cho $f \in L^p[0,1]$, $g \in L^q[0,1]$ với $\frac{1}{p}+\frac{1}{q}=1$. Chứng minh $fg \in L^1[0,1]$ và $\|fg\|_1 \le \|f\|_p \|g\|_q$.
+
+**Phân tích**:
+- Đây chính là **Bất đẳng thức Hölder** trên không gian đo Lebesgue $[0,1]$
+- Chứng minh chuẩn (dùng Young's inequality): Với $a,b \ge 0$, $\frac{a^p}{p} + \frac{b^q}{q} \ge ab$
+- Đặt $a = \frac{|f(x)|}{\|f\|_p}$, $b = \frac{|g(x)|}{\|g\|_q}$ $\Rightarrow$ tích phân cho $\|fg\|_1 \le \|f\|_p \|g\|_q$
+
+**Bài mở rộng**: Chứng minh Minkowski: $\|f+g\|_p \le \|f\|_p + \|g\|_p$
+- $|f+g|^p \le (|f|+|g|)^p \le 2^{p-1}(|f|^p + |g|^p)$ (convexity)
+- Hoặc dùng Hölder: $\int |f+g|^p = \int |f+g|^{p-1}|f+g| \le \dots$
+
+### Bài 6: Fubini-Tonelli (Kỷ yếu 2019 Bảng A C2)
+**Đề bài mẫu**: Tính $I = \int_0^\infty \int_0^\infty e^{-(x^2+y^2)} dx dy$.
+
+**Phân tích**:
+- $f(x,y) = e^{-(x^2+y^2)} \ge 0$ $\to$ dùng **Tonelli** (không cần check $L^1$)
+- $I = \int_0^\infty \left( \int_0^\infty e^{-x^2} e^{-y^2} dx \right) dy = \left( \int_0^\infty e^{-x^2} dx \right)^2$
+- $\int_0^\infty e^{-x^2} dx = \frac{\sqrt{\pi}}{2}$ (Gaussian integral)
+- $I = \frac{\pi}{4}$
+
+**Bài mở rộng**: Tính $\int_0^\infty \frac{\sin x}{x} dx$ bằng Fubini
+- $\frac{\sin x}{x} = \int_0^1 \cos(tx) dt$
+- $\int_0^\infty \frac{\sin x}{x} dx = \int_0^\infty \int_0^1 \cos(tx) dt dx$
+- Cần check Fubini: $|\cos(tx)| \le 1$ nhưng $\int_0^\infty 1 dx = \infty$ $\to$ **KHÔNG** dùng Fubini trực tiếp
+- Cách làm: $\int_0^A \frac{\sin x}{x} dx = \int_0^1 \frac{\sin(At)}{t} dt \to \frac{\pi}{2}$ khi $A \to \infty$
+
+### Bài 7: Các bài tập cơ bản (Tài liệu Giải tích)
+**Các dạng thường gặp**:
+1. **MCT**: $f_n(x) = n \mathbf{1}_{(0,1/n]}(x)$ trên $[0,1]$. $f_n \ge 0$ nhưng **KHÔNG tăng** (MCT không áp dụng). $\int f_n = 1$, $\lim f_n = 0$ a.e. $\to$ DCT cũng không áp dụng (không có $g \in L^1$ chặn).
+2. **DCT thất bại**: $f_n = n \mathbf{1}_{(0,1/n]}$, $\int f_n = 1$, $f_n \to 0$ a.e., $\lim \int f_n = 1 \neq 0 = \int \lim f_n$.
+3. **Fatou**: $f_n = n \mathbf{1}_{(0,1/n]}$, $f_n \ge 0$, $\int \liminf f_n = 0 \le 1 = \liminf \int f_n$. ✓
+4. **L^p không hoàn chỉnh**: $C[0,1]$ với norma $L^1$ không hoàn chỉnh (cần $L^1$).
+
+---
+
+## 3. BẢNG PHÂN LOẠI KIỂU BÀI (ĐỂ NHẬN DIỆN NHANH)
+
+| Kiểu bài | Đặc điểm nhận dạng | Công cụ chính | Mức độ |
+|----------|-------------------|---------------|--------|
+| **MCT** | $f_n \ge 0$, $f_n \uparrow f$ (tăng dần) | $\lim \int f_n = \int f$ | ⭐⭐ |
+| **DCT** | $f_n \to f$ điểm, tìm $g \in L^1$ chặn $|f_n| \le g$ | $\lim \int f_n = \int f$ | ⭐⭐⭐ |
+| **Fatou** | $f_n \ge 0$, chỉ cần bất đẳng thức | $\int \liminf f_n \le \liminf \int f_n$ | ⭐⭐ |
+| **Fatou ngược** | $f_n \le g \in L^1$ | $\int \limsup f_n \ge \limsup \int f_n$ | ⭐⭐⭐ |
+| **Tonelli** | $f \ge 0$, tích phân nhiều biến | Đổi thứ tự tự do | ⭐⭐ |
+| **Fubini** | $f \in L^1(\mu \times \nu)$ ($\int |f| < \infty$) | Đổi thứ tự tích phân | ⭐⭐⭐ |
+| **Hölder** | Tích phân $\int fg$, biết $\|f\|_p$, $\|g\|_q$ | $\|fg\|_1 \le \|f\|_p \|g\|_q$ | ⭐⭐ |
+| **Minkowski** | Norma $\|f+g\|_p$ | $\|f+g\|_p \le \|f\|_p + \|g\|_p$ | ⭐⭐ |
+| **L^p embedding** | Miền hữu hạn đo, so sánh $L^p$ vs $L^q$ | $p \le q \Rightarrow L^q \subset L^p$ | ⭐⭐ |
+
+---
+
+## 4. PHÂN TÍCH SAI LẦM (ĐIỀN SAU KHI LÀM BÀI)
+
+### Mẫu điền:
+| Bài | Sai lầm | Nguyên nhân | Cách sửa | Ngày review |
+|-----|---------|-------------|----------|-------------|
+| 1 | | | | |
+| 2 | | | | |
+| 3 | | | | |
+
+### Danh sách sai lầm điển hình cần tránh:
+- [ ] **DCT**: Quên check $g \in L^1$ (hàm chặn phải khả tích!). Ví dụ $|f_n| \le 1/x$ trên $[0,1]$ - SAI
+- [ ] **MCT**: Cần **CẢ HAI**: $f_n \ge 0$ VÀ $f_n \uparrow f$. Thiếu một trong hai là SAI.
+- [ ] **Fatou**: Chỉ áp dụng cho $f_n \ge 0$. $f_n$ đổi dấu $\to$ KHÔNG dùng được.
+- [ ] **Fubini**: Cần $f \in L^1(\mu \times \nu)$ (tức $\int |f| < \infty$). Chỉ có tích phân lặp tồn tại KHÔNG ĐỦ.
+- [ ] **Tonelli vs Fubini**: Tonelli chỉ cần $f \ge 0$ (luôn đúng). Fubini cần $|f| \in L^1$.
+- [ ] **Hölder**: Quên điều kiện $\frac{1}{p} + \frac{1}{q} = 1$. $p=2, q=3$ là SAI.
+- [ ] **$L^p$ embedding**: Trên miền hữu hạn đo: $L^q \subset L^p$ khi $p \le q$. Trên $\mathbb{R}^n$: KHÔNG có nhúng này.
+- [ ] **Gần khắp nơi (a.e.)**: Phân biệt "hội tụ điểm" vs "hội tụ gần khắp nơi". DCT cần hội tụ điểm (hoặc a.e.), MCT cần tăng a.e.
+
+---
+
+## 5. PROGRESS TRACKING (THEO DÕI TIẾN ĐỘ)
+
+| Bài | Lần 1 (Ngày) | Đúng/Sai | Lần 2 (Ngày +3) | Lần 3 (Ngày +7) | Lần 4 (Tuần sau) | Đạt chuẩn (20-25p, không tra) |
+|-----|--------------|----------|-----------------|-----------------|------------------|-------------------------------|
+| 1 | | | | | | |
+| 2 | | | | | | |
+| 3 | | | | | | |
+| 4 | | | | | | |
+| 5 | | | | | | |
+| 6 | | | | | | |
+| 7 | | | | | | |
+
+> **Tiêu chí "Đạt chuẩn"**: Làm đúng toàn bộ, không tra tài liệu, thời gian 20-25 phút, viết lời giải chặt chẽ theo mẫu OLP.
+
+---
+
+## 6. MẪU GIẢI CHUẨN CHO BÀI TOÁN OLP (COPY ĐỂ DÙNG)
+
+> **Mẫu lời giải hoàn chỉnh**:
+> **Bài**: Tính $\lim_{n\to\infty} \int_X f_n d\mu$ với $f_n(x) = \dots$
+> 
+> **Giải**:
+> 
+> **Bước 1: Xác định không gian đo và hàm**
+> Không gian đo: $(X, \mathcal{F}, \mu) = \dots$
+> Hàm $f_n(x) = \dots$, miền xác định $X = \dots$
+> 
+> **Bước 2: Tìm giới hạn điểm** $f(x) = \lim_{n\to\infty} f_n(x)$
+> Với mọi $x \in X$, $f_n(x) \to f(x) = \dots$
+> 
+> **Bước 3: Chọn định lý hội tụ phù hợp**
+> - Thử **MCT**: $f_n \ge 0$? $f_n \uparrow f$? Nếu có $\to$ dùng MCT.
+> - Thử **DCT**: Tìm $g \in L^1$ sao cho $|f_n| \le g$ $\forall n$. Nếu có $\to$ dùng DCT.
+> - Nếu không dùng được MCT/DCT $\to$ dùng **Fatou** (chỉ cho bất đẳng thức).
+> 
+> **Bước 4: Kiểm tra điều kiện định lý đã chọn**
+> (Ví dụ DCT: Chứng minh $g \in L^1$, t.е. $\int_X g d\mu < \infty$)
+> 
+> **Bước 5: Áp dụng định lý đổi limit**
+> Theo định lý \dots, ta có:
+> $$ \lim_{n\to\infty} \int_X f_n d\mu = \int_X f d\mu = \dots $$
+> 
+> **Bước 6: Tính tích phân giới hạn**
+> $\int_X f(x) d\mu = \dots$
+> 
+> **Kết luận**: $\lim_{n\to\infty} \int_X f_n d\mu = \dots$
+
+---
+
+## 7. LIÊN KẾT
+
+- **File lý thuyết**: [[Pattern-GT-Measure-Lebesgue]]
+- **MOC Giải tích**: [[../../01-MOC-Giai-Tich#5️⃣ ĐO LƯỜNG & LEBESGUE]]
+- **INDEX Patterns**: [[../INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]

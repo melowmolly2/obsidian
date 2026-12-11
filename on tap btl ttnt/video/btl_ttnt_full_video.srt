@@ -1,0 +1,551 @@
+1
+00:00:00,000 --> 00:00:01,897
+Xin chào thầy cô và các bạn.
+
+2
+00:00:01,897 --> 00:00:06,233
+Đây là video tổng quan toàn bộ bài tập lớn môn Trí Tuệ Nhân Tạo:
+
+3
+00:00:06,233 --> 00:00:11,178
+Phân tích so sánh Minimax cắt tỉa Alpha-Beta và MCTS-UCT cho Tic-Tac-Toe,
+
+4
+00:00:11,178 --> 00:00:12,466
+Gomoku và Cờ Tướng.
+
+5
+00:00:12,466 --> 00:00:17,682
+Trong dự án này, Phạm Thiên Minh phụ trách toàn bộ lõi Tic-Tac-Toe và Gomoku,
+
+6
+00:00:17,682 --> 00:00:22,492
+chứng minh toán học UCT, Rollout Heuristic, Progressive Bias, giao diện
+
+7
+00:00:22,492 --> 00:00:24,592
+Tkinter, báo cáo IEEE và slide.
+
+8
+00:00:24,592 --> 00:00:29,470
+Lục Gia Bảo phụ trách phần mở rộng Cờ Tướng 10 nhân 9, bao gồm Engine AI
+
+9
+00:00:29,470 --> 00:00:32,112
+chuyên biệt và bộ thực nghiệm Cờ Tướng.
+
+10
+00:00:32,112 --> 00:00:37,397
+Thành viên Nguyễn Khắc Trọng hiện đang nghỉ học tạm thời nên không tham gia dự
+
+11
+00:00:37,397 --> 00:00:37,600
+án.
+
+12
+00:00:38,200 --> 00:00:43,216
+Nhóm khảo sát hai họ thuật toán tìm kiếm đối kháng trên ba bài toán có độ phức
+
+13
+00:00:43,216 --> 00:00:44,052
+tạp tăng dần:
+
+14
+00:00:44,052 --> 00:00:48,553
+Tic-Tac-Toe 3 nhân 3 có không gian nhỏ để kiểm chứng hội tụ lý thuyết;
+
+15
+00:00:48,553 --> 00:00:52,475
+Gomoku 15 nhân 15 gồm 225 ô nơi tìm kiếm vét cạn bất khả thi;
+
+16
+00:00:52,475 --> 00:00:57,362
+và phần mở rộng Cờ Tướng 10 nhân 9 với hệ số phân nhánh khai cuộc b bằng 44.
+
+17
+00:00:57,362 --> 00:01:02,249
+Từ đó nhóm trả lời năm câu hỏi nghiên cứu chính về hiệu quả cắt tỉa, hằng số
+
+18
+00:01:02,249 --> 00:01:07,136
+khám phá c, ngưỡng không thua trên 3 nhân 3, lợi ích rollout heuristic, cách
+
+19
+00:01:07,136 --> 00:01:09,001
+chọn nước theo số lần thăm N;
+
+20
+00:01:09,001 --> 00:01:13,888
+cùng hai câu hỏi mở rộng về biến thể công thức UCT, Progressive Bias và hiệu
+
+21
+00:01:13,888 --> 00:01:15,110
+năng trên Cờ Tướng.
+
+22
+00:01:15,710 --> 00:01:18,893
+Đầu tiên là Minimax kết hợp cắt tỉa Alpha-Beta.
+
+23
+00:01:18,893 --> 00:01:21,601
+Minimax giả định cả hai bên chơi tối ưu:
+
+24
+00:01:21,601 --> 00:01:25,867
+lượt MAX chọn giá trị lớn nhất, lượt MIN chọn giá trị nhỏ nhất.
+
+25
+00:01:25,867 --> 00:01:31,149
+Khi mở rộng bằng Alpha-Beta, ta duy trì hai cận alpha cho MAX và beta cho MIN.
+
+26
+00:01:31,149 --> 00:01:36,363
+Ngay khi một nút nhận giá trị làm alpha lớn hơn hoặc bằng beta, nhánh còn lại
+
+27
+00:01:36,363 --> 00:01:41,645
+chắc chắn không thể thay đổi quyết định ở tầng trên nên bị cắt bỏ ngay lập tức
+
+28
+00:01:41,645 --> 00:01:44,760
+mà vẫn giữ nguyên kết quả chính xác tuyệt đối.
+
+29
+00:01:44,760 --> 00:01:49,906
+Nhờ đó, độ phức tạp giảm từ O của b mũ d xuống còn O của b mũ d trên 2, giúp
+
+30
+00:01:49,906 --> 00:01:51,870
+tăng gấp đôi độ sâu tìm kiếm.
+
+31
+00:01:52,470 --> 00:01:56,359
+Trên bàn Gomoku 15 nhân 15, xét toàn bộ 225 ô là quá lớn.
+
+32
+00:01:56,359 --> 00:02:01,682
+Nếu chỉ xét bán kính 1 quanh quân đã đánh sẽ bỏ sót các nước đe dọa cách một ô
+
+33
+00:02:01,682 --> 00:02:03,320
+như ô trống O ô trống O.
+
+34
+00:02:03,320 --> 00:02:08,642
+Nhóm dùng mặt nạ Chebyshev bán kính 2 quanh các quân hiện có, giữ đủ bẫy chiến
+
+35
+00:02:08,642 --> 00:02:12,463
+thuật mà kéo hệ số phân nhánh b xuống chỉ còn 20 đến 40.
+
+36
+00:02:12,463 --> 00:02:17,717
+Khi cắt độ sâu, hàm evaluate chấm điểm theo bốn hướng dựa trên ba nguyên tắc:
+
+37
+00:02:17,717 --> 00:02:22,972
+thang điểm tăng cấp số nhân để chuỗi 4 áp đảo các chuỗi nhỏ, chuỗi mở hai đầu
+
+38
+00:02:22,972 --> 00:02:28,226
+gấp 10 lần mở một đầu vì đối thủ không thể bịt cả hai phía, và trả 0 điểm cho
+
+39
+00:02:28,226 --> 00:02:31,160
+mọi chuỗi chết không đủ 5 ô trống để thắng.
+
+40
+00:02:31,760 --> 00:02:36,851
+Thuật toán thứ hai là Tìm kiếm Cây Monte Carlo kết hợp UCT, lặp đi lặp lại bốn
+
+41
+00:02:36,851 --> 00:02:38,678
+pha theo ngân sách vòng lặp.
+
+42
+00:02:38,678 --> 00:02:39,723
+Pha 1 Selection:
+
+43
+00:02:39,723 --> 00:02:44,748
+đi từ gốc xuống theo nút con có điểm UCT cao nhất cho tới khi gặp nút chưa mở
+
+44
+00:02:44,748 --> 00:02:45,335
+rộng hết.
+
+45
+00:02:45,335 --> 00:02:46,380
+Pha 2 Expansion:
+
+46
+00:02:46,380 --> 00:02:50,230
+tạo thêm một nút con mới từ danh sách nước hợp lệ chưa thử.
+
+47
+00:02:50,230 --> 00:02:51,340
+Pha 3 Simulation:
+
+48
+00:02:51,340 --> 00:02:56,300
+chạy mô phỏng nhanh tới trạng thái kết thúc hoặc ngưỡng cắt bước để thu phần
+
+49
+00:02:56,300 --> 00:02:58,585
+thưởng r nằm trong đoạn từ 0 đến 1.
+
+50
+00:02:58,585 --> 00:03:00,021
+Pha 4 Backpropagation:
+
+51
+00:03:00,021 --> 00:03:04,981
+cập nhật ngược N tăng thêm 1 và cộng W thêm r lên tận gốc, đồng thời đảo góc
+
+52
+00:03:04,981 --> 00:03:09,680
+nhìn r thành 1 trừ r qua mỗi tầng vì cha và con là hai đối thủ trái dấu.
+
+53
+00:03:10,280 --> 00:03:14,929
+Về cơ sở toán học, việc chọn nước tại mỗi nút trong cây là một bài toán
+
+54
+00:03:14,929 --> 00:03:16,173
+Multi-Armed Bandit.
+
+55
+00:03:16,173 --> 00:03:20,952
+Từ bất đẳng thức Hoeffding, đặt xác suất đuôi bằng N cha mũ trừ 4 — số mũ
+
+56
+00:03:20,952 --> 00:03:25,863
+nguyên nhỏ nhất bảo đảm chuỗi sai số pi bình trên 6 hội tụ — ta suy ra đúng
+
+57
+00:03:25,863 --> 00:03:30,839
+công thức UCB1 của Auer với cận tin cậy căn bậc hai của 2 ln N cha chia N i,
+
+58
+00:03:30,839 --> 00:03:33,916
+đạt hối tiếc logarit khớp cận dưới Lai Robbins.
+
+59
+00:03:33,916 --> 00:03:38,892
+Và cũng nhờ tính tập trung lượt thăm này, khi kết thúc tìm kiếm ta chọn nước
+
+60
+00:03:38,892 --> 00:03:43,803
+có số lần thăm N lớn nhất thay vì W trên N, để tránh bị lừa bởi những nhánh
+
+61
+00:03:43,803 --> 00:03:47,208
+mới thử một hai lần thắng may mắn có phương sai cao.
+
+62
+00:03:47,208 --> 00:03:52,184
+Riêng trên Cờ Tướng, nhóm phá hòa theo cặp N và W để không bỏ sót nước chiếu
+
+63
+00:03:52,184 --> 00:03:52,380
+bí.
+
+64
+00:03:52,980 --> 00:03:58,128
+Để giảm nhiễu mô phỏng trên bàn cờ lớn, nhóm cài đặt Rollout Heuristic tại chỗ
+
+65
+00:03:58,128 --> 00:04:02,946
+không clone bảng, ưu tiên thắng ngay hoặc chặn ngay trong tối đa 30 bước.
+
+66
+00:04:02,946 --> 00:04:08,094
+Đồng thời nhóm kiểm chứng bốn biến thể công thức UCT cùng cải tiến Progressive
+
+67
+00:04:08,094 --> 00:04:08,424
+Bias.
+
+68
+00:04:08,424 --> 00:04:13,374
+Khi bỏ hàm logarit hoặc bỏ cả căn và logarit, vế khám phá tăng đa thức hoặc
+
+69
+00:04:13,374 --> 00:04:18,390
+tuyến tính làm tỷ lệ thắng trên 15 nhân 15 rơi từ 52 phần trăm xuống chỉ còn
+
+70
+00:04:18,390 --> 00:04:19,248
+34 phần trăm.
+
+71
+00:04:19,248 --> 00:04:24,330
+Ngược lại, khi cộng thêm số hạng Progressive Bias H i chia N i cộng 1 với H i
+
+72
+00:04:24,330 --> 00:04:29,214
+nén qua hàm tanh từ hàm lượng giá, cây tìm kiếm được dẫn đường rất nhanh ở
+
+73
+00:04:29,214 --> 00:04:34,164
+ngân sách thấp giúp tỷ lệ thắng nhảy vọt lên 98 phần trăm tại 150 vòng lặp,
+
+74
+00:04:34,164 --> 00:04:38,520
+trong khi vẫn bảo toàn tính tối ưu tiệm cận khi N tiến ra vô cùng.
+
+75
+00:04:39,120 --> 00:04:45,005
+Mở rộng sang Cờ Tướng 10 nhân 9 trong gói src xiangqi, nhóm cài đặt đầy đủ
+
+76
+00:04:45,005 --> 00:04:51,129
+luật cung sông, cản Mã, cản Tượng, Pháo nhảy ngòi và chống hai Tướng đối mặt,
+
+77
+00:04:51,129 --> 00:04:55,026
+đã kiểm chứng khớp chuẩn perft qua 4 tầng độ sâu:
+
+78
+00:04:55,026 --> 00:04:57,491
+44, 1920, 79666 và 3290240 nút.
+
+79
+00:04:57,491 --> 00:05:03,297
+Ngoài các tác tử dùng chung qua lớp adapter XiangqiBoard, Cờ Tướng còn có
+
+80
+00:05:03,297 --> 00:05:09,341
+Engine AI chuyên biệt kết hợp Negamax, Alpha-Beta, Iterative Deepening, bảng
+
+81
+00:05:09,341 --> 00:05:15,305
+băm Zobrist 64 bit 400 nghìn mục, Quiescence Search, Check Extension và sắp
+
+82
+00:05:15,305 --> 00:05:18,248
+xếp nước đi MVV-LVA, Killer, History.
+
+83
+00:05:18,248 --> 00:05:24,213
+Với MCTS trên Cờ Tướng, điểm cắt rollout 12 bước được nén vào đoạn 0,05 đến
+
+84
+00:05:24,213 --> 00:05:28,030
+0,95 để luôn ưu tiên tuyệt đối cho chiếu bí 1,0.
+
+85
+00:05:28,630 --> 00:05:34,410
+Về thiết lập thực nghiệm, toàn bộ thí nghiệm chạy song song đa tiến trình trên
+
+86
+00:05:34,410 --> 00:05:40,042
+Python 3.14 với seed cố định và đổi lượt đi trước luân phiên X hoặc Đỏ ở ván
+
+87
+00:05:40,042 --> 00:05:45,748
+chẵn, O hoặc Đen ở ván lẻ, với quy mô 50 đến 100 ván cho mỗi cấu hình để loại
+
+88
+00:05:45,748 --> 00:05:47,971
+bỏ hoàn toàn lợi thế đi trước.
+
+89
+00:05:47,971 --> 00:05:52,047
+Kết quả đếm số nút trả lời cho RQ1 và RQ7 rất ấn tượng:
+
+90
+00:05:52,047 --> 00:05:57,752
+Alpha-Beta cắt giảm 71,8 phần trăm số nút ở độ sâu 4 trên 3 nhân 3, giảm 88,0
+
+91
+00:05:57,752 --> 00:06:03,532
+phần trăm ở độ sâu 3 trên Gomoku 15 nhân 15, và giảm 81,8 phần trăm ở độ sâu 3
+
+92
+00:06:03,532 --> 00:06:04,570
+trên Cờ Tướng.
+
+93
+00:06:04,570 --> 00:06:10,202
+Khi bật đầy đủ Engine AI chuyên biệt của Cờ Tướng, tổng số nút giảm tới 92,4
+
+94
+00:06:10,202 --> 00:06:15,611
+phần trăm xuống còn 6221 nút dù đã tính cả tìm kiếm sâu dần và Quiescence
+
+95
+00:06:15,611 --> 00:06:16,130
+Search.
+
+96
+00:06:16,730 --> 00:06:22,340
+Trên bàn Tic-Tac-Toe 3 nhân 3, khi đấu 50 ván luân phiên với Alpha-Beta tối ưu
+
+97
+00:06:22,340 --> 00:06:27,733
+độ sâu 9, MCTS vẫn thua 11 ván ở mức 100 vòng lặp nhưng đạt chính xác 0 ván
+
+98
+00:06:27,733 --> 00:06:32,552
+thua từ ngưỡng 1000 vòng lặp trở lên, kiểm chứng tới 5000 vòng lặp.
+
+99
+00:06:32,552 --> 00:06:36,363
+Khảo sát hằng số khám phá c trên 15 nhân 15 cho thấy:
+
+100
+00:06:36,363 --> 00:06:41,829
+ở ngân sách thấp 200 vòng lặp, c nhỏ bằng 0,5 hội tụ nhanh nhất đạt 100 phần
+
+101
+00:06:41,829 --> 00:06:47,439
+trăm, còn khi tăng lên 500 vòng lặp thì c bằng 1,0 và 1,4 đều đạt tuyệt đối 50
+
+102
+00:06:47,439 --> 00:06:48,733
+trên 50 ván thắng.
+
+103
+00:06:48,733 --> 00:06:54,271
+Ngoài ra, Rollout Heuristic tăng 16 phần trăm tỷ lệ thắng trên 15 nhân 15 với
+
+104
+00:06:54,271 --> 00:06:56,860
+chi phí thời gian chỉ tăng 1,52 lần.
+
+105
+00:06:57,460 --> 00:07:03,065
+Trên Cờ Tướng 10 nhân 9, sau khi sửa phá hòa N và W cùng khoảng thưởng 0,05
+
+106
+00:07:03,065 --> 00:07:08,894
+đến 0,95, MCTS đạt tỷ lệ thắng 90 đến 100 phần trăm trước đối thủ ngẫu nhiên ở
+
+107
+00:07:08,894 --> 00:07:10,388
+50 đến 200 vòng lặp.
+
+108
+00:07:10,388 --> 00:07:16,142
+Trong đối đầu trực tiếp 50 ván, Engine AI độ sâu 3 thắng tuyệt đối Alpha-Beta
+
+109
+00:07:16,142 --> 00:07:20,925
+thuần độ sâu 2 với tỷ số 50 không trong 55,7 mili giây mỗi nước.
+
+110
+00:07:20,925 --> 00:07:26,530
+Ngược lại, với hệ số phân nhánh b bằng 44, MCTS ở mức 100 vòng lặp chỉ thăm
+
+111
+00:07:26,530 --> 00:07:32,358
+được khoảng 2,3 lượt mỗi nhánh gốc nên thua Alpha-Beta 2 tầng với tỷ số 1 trên
+
+112
+00:07:32,358 --> 00:07:37,814
+49, và rollout heuristic thiếu kiểm tra ăn lại SEE cũng thua rollout ngẫu
+
+113
+00:07:37,814 --> 00:07:39,084
+nhiên 17 trên 31.
+
+114
+00:07:39,084 --> 00:07:44,689
+Kết quả này cho thấy các trò chơi cờ chiến thuật đòi hỏi tính sâu hoặc mạng
+
+115
+00:07:44,689 --> 00:07:47,080
+neural định hướng như AlphaZero.
+
+116
+00:07:47,680 --> 00:07:52,941
+Bây giờ hãy xem giao diện Tkinter thực tế chạy chế độ Gomoku 15 nhân 15 giữa
+
+117
+00:07:52,941 --> 00:07:57,233
+người chơi Human và tác tử MCTS Progressive Bias 180 vòng lặp.
+
+118
+00:07:57,233 --> 00:08:02,632
+Ở mỗi nước đi của máy, hệ thống đánh dấu nước vừa chọn trên bàn cờ và hiển thị
+
+119
+00:08:02,632 --> 00:08:07,962
+trực tiếp ở cột O Stats bên trái danh sách Top 3 nước đi tốt nhất cùng số lần
+
+120
+00:08:07,962 --> 00:08:13,362
+thăm N và tỷ lệ thắng W trên N, minh họa trực quan đúng quy tắc chọn nước theo
+
+121
+00:08:13,362 --> 00:08:13,500
+N.
+
+122
+00:08:14,100 --> 00:08:18,990
+Chuyển sang chế độ Cờ Tướng 10 nhân 9 trên cùng giao diện hợp nhất, người chơi
+
+123
+00:08:18,990 --> 00:08:23,755
+có thể đấu với Engine AI chuyên biệt, xem các chấm xanh gợi ý nước đi hợp lệ
+
+124
+00:08:23,755 --> 00:08:28,331
+tuân thủ luật cản Mã, cản Tượng, chuyển đổi nhanh giữa chữ Hán và ký hiệu
+
+125
+00:08:28,331 --> 00:08:33,158
+Latin, cũng như theo dõi độ sâu tìm kiếm, điểm thế trận và số nút duyệt ở cột
+
+126
+00:08:33,158 --> 00:08:33,785
+Đen Stats.
+
+127
+00:08:33,785 --> 00:08:38,675
+Cuối cùng, khi chạy hai bộ kiểm thử tự động trong thư mục tests, tất cả 6 test
+
+128
+00:08:38,675 --> 00:08:43,440
+Tic-Tac-Toe và 14 test Cờ Tướng bao gồm chuẩn perft đều vượt qua 20 trên 20.
+
+129
+00:08:44,040 --> 00:08:48,926
+Tổng kết lại, dự án đã hoàn thành so sánh toàn diện Minimax Alpha-Beta và
+
+130
+00:08:48,926 --> 00:08:53,946
+MCTS-UCT trên ba miền độ phức tạp, khẳng định quy luật lựa chọn thuật toán:
+
+131
+00:08:53,946 --> 00:08:58,832
+Minimax Alpha-Beta kèm bảng băm và Quiescence Search vượt trội ở cờ chiến
+
+132
+00:08:58,832 --> 00:09:03,785
+thuật sắc bén như Cờ Tướng hay 3 nhân 3, trong khi MCTS-UCT linh hoạt theo
+
+133
+00:09:03,785 --> 00:09:08,269
+thời gian trên không gian nhánh rộng và bứt phá mạnh mẽ khi kết hợp
+
+134
+00:09:08,269 --> 00:09:12,486
+Progressive Bias đạt 98 phần trăm thắng trên Gomoku 15 nhân 15.
+
+135
+00:09:12,486 --> 00:09:17,640
+Trong tương lai, hệ thống có thể mở rộng thêm tái sử dụng cây tìm kiếm, lượng
+
+136
+00:09:17,640 --> 00:09:22,726
+giá trạng thái cắt bước thay cho 0,5 trên Gomoku và tích hợp mạng neural nhẹ
+
+137
+00:09:22,726 --> 00:09:23,597
+cho Cờ Tướng.
+
+138
+00:09:23,597 --> 00:09:26,140
+Cảm ơn thầy cô và các bạn đã theo dõi.
