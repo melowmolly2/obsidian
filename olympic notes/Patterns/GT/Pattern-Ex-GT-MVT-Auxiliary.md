@@ -68,11 +68,11 @@ $$ \big(f(x_0)\big)^2 + \big(f'(x_0)\big)^2 \le 1. $$
 **Đề bài**: Cho hàm số $f(x)$ liên tục trên $[0, a]$, khả vi trên $(0, a)$ ($a > 0$) và có $f(a) = 0$. Chứng minh rằng tồn tại $c \in (0, a)$ sao cho:
 $$ f'(c) = f(c)\left(2025 - \frac{1}{c}\right). $$
 
-**Hướng dẫn**:
-1. Viết lại phương trình cần tìm: $f'(c) + \left(\frac{1}{c} - 2025\right) f(c) = 0$, nhân tử tích phân tương ứng là $\exp\left(\int \left(\frac{1}{x} - 2025\right)dx\right) = x e^{-2025x}$.
-2. Dựng hàm phụ $g(x) = x e^{-2025x} f(x)$ trên $[0, a]$.
-3. Kiểm tra điều kiện Rolle: $g \in C[0, a]$, khả vi trên $(0, a)$, $g(0) = 0$ và $g(a) = a e^{-2025a} f(a) = 0$.
-4. Theo Định lý Rolle, tồn tại $c \in (0, a)$ sao cho $g'(c) = e^{-2025c}\big[(1 - 2025c)f(c) + c f'(c)\big] = 0 \implies f'(c) = f(c)\left(2025 - \frac{1}{c}\right)$.
+> [!hint]- Hướng dẫn
+> 1. Viết lại phương trình cần tìm: $f'(c) + \left(\frac{1}{c} - 2025\right) f(c) = 0$, nhân tử tích phân tương ứng là $\exp\left(\int \left(\frac{1}{x} - 2025\right)dx\right) = x e^{-2025x}$.
+> 2. Dựng hàm phụ $g(x) = x e^{-2025x} f(x)$ trên $[0, a]$.
+> 3. Kiểm tra điều kiện Rolle: $g \in C[0, a]$, khả vi trên $(0, a)$, $g(0) = 0$ và $g(a) = a e^{-2025a} f(a) = 0$.
+> 4. Theo Định lý Rolle, tồn tại $c \in (0, a)$ sao cho $g'(c) = e^{-2025c}\big[(1 - 2025c)f(c) + c f'(c)\big] = 0 \implies f'(c) = f(c)\left(2025 - \frac{1}{c}\right)$.
 
 ---
 
@@ -81,12 +81,12 @@ $$ f'(c) = f(c)\left(2025 - \frac{1}{c}\right). $$
 $$ \ln\left(\frac{f(b) + f'(b) + \dots + f^{(n)}(b)}{f(a) + f'(a) + \dots + f^{(n)}(a)}\right) = b - a, $$
 luôn tồn tại $c \in (a, b)$ sao cho $f^{(n+1)}(c) = f(c)$.
 
-**Hướng dẫn**:
-1. Đặt $S(x) = \sum_{k=0}^n f^{(k)}(x)$. Giả thiết viết lại thành $\frac{S(b)}{S(a)} = e^{b - a} \iff e^{-b} S(b) = e^{-a} S(a)$ (với $S(a) \ne 0$).
-2. Xét hàm phụ $g(x) = e^{-x} S(x) = e^{-x} \sum_{k=0}^n f^{(k)}(x)$ trên $[a, b]$.
-3. Ta có $g(a) = g(b)$ và $g$ khả vi trên $[a, b]$ với đạo hàm rút gọn lồng nhau (telescoping):
-   $$ g'(x) = e^{-x}\big(S'(x) - S(x)\big) = e^{-x}\big(f^{(n+1)}(x) - f(x)\big). $$
-4. Theo Định lý Rolle, tồn tại $c \in (a, b)$ sao cho $g'(c) = 0 \implies f^{(n+1)}(c) = f(c)$.
+> [!hint]- Hướng dẫn
+> 1. Đặt $S(x) = \sum_{k=0}^n f^{(k)}(x)$. Giả thiết viết lại thành $\frac{S(b)}{S(a)} = e^{b - a} \iff e^{-b} S(b) = e^{-a} S(a)$ (với $S(a) \ne 0$).
+> 2. Xét hàm phụ $g(x) = e^{-x} S(x) = e^{-x} \sum_{k=0}^n f^{(k)}(x)$ trên $[a, b]$.
+> 3. Ta có $g(a) = g(b)$ và $g$ khả vi trên $[a, b]$ với đạo hàm rút gọn lồng nhau (telescoping):
+>    $$ g'(x) = e^{-x}\big(S'(x) - S(x)\big) = e^{-x}\big(f^{(n+1)}(x) - f(x)\big). $$
+> 4. Theo Định lý Rolle, tồn tại $c \in (a, b)$ sao cho $g'(c) = 0 \implies f^{(n+1)}(c) = f(c)$.
 
 ---
 
@@ -94,23 +94,23 @@ luôn tồn tại $c \in (a, b)$ sao cho $f^{(n+1)}(c) = f(c)$.
 **Đề bài**: Cho $f$ là một hàm liên tục trên $[a, b]$ và $\int_a^b f(x)\,dx = 0$. Chứng minh rằng tồn tại $c \in (a, b)$ sao cho:
 $$ \int_a^c f(x)\,dx = f(c). $$
 
-**Hướng dẫn**:
-1. Đặt $F(x) = \int_a^x f(t)\,dt$. Vì $f \in C[a, b]$ nên $F \in C^1[a, b]$ với $F'(x) = f(x)$, đồng thời $F(a) = 0$ và $F(b) = \int_a^b f(x)\,dx = 0$.
-2. Xét hàm phụ $g(x) = e^{-x} F(x)$ trên $[a, b]$. Ta có $g(a) = g(b) = 0$.
-3. Theo Định lý Rolle, tồn tại $c \in (a, b)$ sao cho $g'(c) = e^{-c}(F'(c) - F(c)) = 0 \implies f(c) = \int_a^c f(x)\,dx$.
+> [!hint]- Hướng dẫn
+> 1. Đặt $F(x) = \int_a^x f(t)\,dt$. Vì $f \in C[a, b]$ nên $F \in C^1[a, b]$ với $F'(x) = f(x)$, đồng thời $F(a) = 0$ và $F(b) = \int_a^b f(x)\,dx = 0$.
+> 2. Xét hàm phụ $g(x) = e^{-x} F(x)$ trên $[a, b]$. Ta có $g(a) = g(b) = 0$.
+> 3. Theo Định lý Rolle, tồn tại $c \in (a, b)$ sao cho $g'(c) = e^{-c}(F'(c) - F(c)) = 0 \implies f(c) = \int_a^c f(x)\,dx$.
 
 ---
 
 ### Bài 6 (GT 2026 Tuần 6 — Bài 5)
 **Đề bài**: Cho $P(x)$ là đa thức hệ số thực có bậc $2025$. Hỏi phương trình $P(x) = 2^x$ có nhiều nhất bao nhiêu nghiệm thực phân biệt? Tìm một đa thức $P(x)$ bậc $2025$ mà phương trình $P(x) = 2^x$ có số nghiệm nhiều nhất đó.
 
-**Hướng dẫn**:
-1. **Chặn trên**: Xét $h(x) = P(x) - 2^x$. Ta có $h^{(2026)}(x) = -(\ln 2)^{2026} 2^x < 0$ với mọi $x \in \mathbb{R}$ (vô nghiệm).
-   - Theo nguyên lý Rolle lặp $2026$ lần, phương trình $h(x) = 0$ có **tối đa $2026$ nghiệm thực phân biệt**.
-2. **Xây dựng đa thức $P(x)$ đạt đúng $2026$ nghiệm**:
-   - Chọn $2026$ điểm phân biệt bất kỳ $x_1 < x_2 < \dots < x_{2026}$ (chẳng hạn $x_k = k$ với $k = 1, 2, \dots, 2026$).
-   - Dựng đa thức nội suy Lagrange $P(x)$ bậc $\le 2025$ đi qua $(x_k, 2^{x_k})$ với mọi $k = 1, \dots, 2026$.
-   - Kiểm tra đúng bậc $2025$: Nếu $\deg P \le 2024$, thì $h^{(2025)}(x) = -(\ln 2)^{2025} 2^x < 0$ vô nghiệm $\implies h$ chỉ có tối đa $2025$ nghiệm, mâu thuẫn vì $h$ đã có $2026$ nghiệm! Do đó chắc chắn $\deg P = 2025$.
+> [!hint]- Hướng dẫn
+> 1. **Chặn trên**: Xét $h(x) = P(x) - 2^x$. Ta có $h^{(2026)}(x) = -(\ln 2)^{2026} 2^x < 0$ với mọi $x \in \mathbb{R}$ (vô nghiệm).
+>    - Theo nguyên lý Rolle lặp $2026$ lần, phương trình $h(x) = 0$ có **tối đa $2026$ nghiệm thực phân biệt**.
+> 2. **Xây dựng đa thức $P(x)$ đạt đúng $2026$ nghiệm**:
+>    - Chọn $2026$ điểm phân biệt bất kỳ $x_1 < x_2 < \dots < x_{2026}$ (chẳng hạn $x_k = k$ với $k = 1, 2, \dots, 2026$).
+>    - Dựng đa thức nội suy Lagrange $P(x)$ bậc $\le 2025$ đi qua $(x_k, 2^{x_k})$ với mọi $k = 1, \dots, 2026$.
+>    - Kiểm tra đúng bậc $2025$: Nếu $\deg P \le 2024$, thì $h^{(2025)}(x) = -(\ln 2)^{2025} 2^x < 0$ vô nghiệm $\implies h$ chỉ có tối đa $2025$ nghiệm, mâu thuẫn vì $h$ đã có $2026$ nghiệm! Do đó chắc chắn $\deg P = 2025$.
 
 ---
 
@@ -119,13 +119,13 @@ $$ \int_a^c f(x)\,dx = f(c). $$
 - **(a)** Có nhất thiết tồn tại $d \in (0, 1)$ sao cho $|f'(d)| \le (f(d))^2$ hay không? Hãy chứng minh hoặc đưa ra phản ví dụ.
 - **(b)** Chứng minh rằng nếu $|f'(x)| \le (f(x))^2$ với mọi $x \in (0, 1)$ thì $f \equiv 0$ trên $[0, 1]$.
 
-**Hướng dẫn**:
-1. **(a) Không nhất thiết tồn tại**: Xét $f(x) = x$ trên $[0, 1]$. Ta có $f \in C[0, 1]$, $f(0) = 0$ và $|f'(x)| = 1 > x^2 = (f(x))^2$ với mọi $x \in (0, 1)$.
-2. **(b) Phản chứng**: Giả sử tồn tại $x_0 \in (0, 1)$ sao cho $f(x_0) \ne 0$. Đặt $x_1 = \sup \{x \in [0, x_0] : f(x) = 0\}$. Do $f$ liên tục và $f(0) = 0$, ta có $0 \le x_1 < x_0$, $f(x_1) = 0$ và $f(x) \ne 0$ với mọi $x \in (x_1, x_0]$.
-   - Khi đó $\left|\left(-\frac{1}{f(t)}\right)'\right| = \frac{|f'(t)|}{(f(t))^2} \le 1$ với mọi $t \in (x_1, x_0]$.
-   - Lấy tích phân (hoặc áp dụng Lagrange) trên $[x, x_0] \subset (x_1, x_0]$:
-     $$ \left|\frac{1}{f(x)} - \frac{1}{f(x_0)}\right| \le x_0 - x \le 1 \implies \frac{1}{|f(x)|} \le \frac{1}{|f(x_0)|} + 1. $$
-   - Cho $x \to x_1^+$, vì $f(x) \to f(x_1) = 0$ nên vế trái tiến tới $+\infty$, mâu thuẫn với vế phải hữu hạn! Xem chi tiết tại [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=16|OTSV2023_Ky_yeu.pdf]].
+> [!hint]- Hướng dẫn
+> 1. **(a) Không nhất thiết tồn tại**: Xét $f(x) = x$ trên $[0, 1]$. Ta có $f \in C[0, 1]$, $f(0) = 0$ và $|f'(x)| = 1 > x^2 = (f(x))^2$ với mọi $x \in (0, 1)$.
+> 2. **(b) Phản chứng**: Giả sử tồn tại $x_0 \in (0, 1)$ sao cho $f(x_0) \ne 0$. Đặt $x_1 = \sup \{x \in [0, x_0] : f(x) = 0\}$. Do $f$ liên tục và $f(0) = 0$, ta có $0 \le x_1 < x_0$, $f(x_1) = 0$ và $f(x) \ne 0$ với mọi $x \in (x_1, x_0]$.
+>    - Khi đó $\left|\left(-\frac{1}{f(t)}\right)'\right| = \frac{|f'(t)|}{(f(t))^2} \le 1$ với mọi $t \in (x_1, x_0]$.
+>    - Lấy tích phân (hoặc áp dụng Lagrange) trên $[x, x_0] \subset (x_1, x_0]$:
+>      $$ \left|\frac{1}{f(x)} - \frac{1}{f(x_0)}\right| \le x_0 - x \le 1 \implies \frac{1}{|f(x)|} \le \frac{1}{|f(x_0)|} + 1. $$
+>    - Cho $x \to x_1^+$, vì $f(x) \to f(x_1) = 0$ nên vế trái tiến tới $+\infty$, mâu thuẫn với vế phải hữu hạn! Xem chi tiết tại [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=16|OTSV2023_Ky_yeu.pdf]].
 
 ---
 
@@ -134,12 +134,12 @@ $$ \int_a^c f(x)\,dx = f(c). $$
 - **(a)** Chứng minh rằng tồn tại một dãy số $(x_n)_{n=1}^\infty$ dần ra $+\infty$ sao cho $\lim_{n \to +\infty} f'(x_n) = 0$.
 - **(b)** Chứng minh rằng nếu $f''$ bị chặn trên $\mathbb{R}$ thì $\lim_{x \to +\infty} f'(x) = 0$.
 
-**Hướng dẫn**:
-1. **(a)**: Với mỗi $n \ge 1$, áp dụng Định lý Lagrange cho $f$ trên $[n, n+1]$: tồn tại $x_n \in (n, n+1)$ sao cho $f'(x_n) = f(n+1) - f(n)$. Khi $n \to +\infty$, $x_n \to +\infty$ và $f'(x_n) \to 0 - 0 = 0$.
-2. **(b)**: Giả sử $|f''(x)| \le M$ với mọi $x \in \mathbb{R}$. Với mỗi $x \in \mathbb{R}$ và $h > 0$, khai triển Taylor cấp 2:
-   $$ f(x + h) = f(x) + h f'(x) + \frac{h^2}{2} f''(\xi) \implies |f'(x)| \le \frac{|f(x + h) - f(x)|}{h} + \frac{M h}{2}. $$
-   - Lấy $\limsup_{x \to +\infty}$ hai vế với $h > 0$ cố định: vì $\lim_{x \to +\infty} f(x) = 0$ nên $\limsup_{x \to +\infty} |f'(x)| \le \frac{M h}{2}$.
-   - Cho $h \to 0^+$ thu ngay $\lim_{x \to +\infty} f'(x) = 0$.
+> [!hint]- Hướng dẫn
+> 1. **(a)**: Với mỗi $n \ge 1$, áp dụng Định lý Lagrange cho $f$ trên $[n, n+1]$: tồn tại $x_n \in (n, n+1)$ sao cho $f'(x_n) = f(n+1) - f(n)$. Khi $n \to +\infty$, $x_n \to +\infty$ và $f'(x_n) \to 0 - 0 = 0$.
+> 2. **(b)**: Giả sử $|f''(x)| \le M$ với mọi $x \in \mathbb{R}$. Với mỗi $x \in \mathbb{R}$ và $h > 0$, khai triển Taylor cấp 2:
+>    $$ f(x + h) = f(x) + h f'(x) + \frac{h^2}{2} f''(\xi) \implies |f'(x)| \le \frac{|f(x + h) - f(x)|}{h} + \frac{M h}{2}. $$
+>    - Lấy $\limsup_{x \to +\infty}$ hai vế với $h > 0$ cố định: vì $\lim_{x \to +\infty} f(x) = 0$ nên $\limsup_{x \to +\infty} |f'(x)| \le \frac{M h}{2}$.
+>    - Cho $h \to 0^+$ thu ngay $\lim_{x \to +\infty} f'(x) = 0$.
 
 ---
 
@@ -149,10 +149,10 @@ $$ \int_a^c f(x)\,dx = f(c). $$
 - **(b)** Tìm công thức tính $f'(x)$ theo $x$.
 - **(c)** Tính diện tích phần mặt phẳng giới hạn bởi đồ thị $y = f'(x)$, trục hoành và đường thẳng $x = 4$ (với $x \in [2, 4]$).
 
-**Hướng dẫn**:
-1. **(a)**: Viết $f(x) = \frac{(x - 1) + 1}{\sqrt{x - 1}} = \sqrt{x - 1} + \frac{1}{\sqrt{x - 1}} \ge 2$ theo AM–GM, dấu bằng tại $x = 2 \in (1, +\infty)$. Theo Định lý Fermat, $f$ đạt cực tiểu nội điểm tại $x = 2$ nên $f'(2) = 0$.
-2. **(b)**: Tính trực tiếp: $f'(x) = \frac{1}{2\sqrt{x-1}} - \frac{1}{2(x-1)^{3/2}} = \frac{x - 2}{2(x - 1)^{3/2}}$.
-3. **(c)**: Trên $[2, 4]$ ta có $f'(x) \ge 0$, nên diện tích cần tìm là $\int_2^4 f'(x)\,dx = f(4) - f(2) = \frac{4}{\sqrt{3}} - 2$.
+> [!hint]- Hướng dẫn
+> 1. **(a)**: Viết $f(x) = \frac{(x - 1) + 1}{\sqrt{x - 1}} = \sqrt{x - 1} + \frac{1}{\sqrt{x - 1}} \ge 2$ theo AM–GM, dấu bằng tại $x = 2 \in (1, +\infty)$. Theo Định lý Fermat, $f$ đạt cực tiểu nội điểm tại $x = 2$ nên $f'(2) = 0$.
+> 2. **(b)**: Tính trực tiếp: $f'(x) = \frac{1}{2\sqrt{x-1}} - \frac{1}{2(x-1)^{3/2}} = \frac{x - 2}{2(x - 1)^{3/2}}$.
+> 3. **(c)**: Trên $[2, 4]$ ta có $f'(x) \ge 0$, nên diện tích cần tìm là $\int_2^4 f'(x)\,dx = f(4) - f(2) = \frac{4}{\sqrt{3}} - 2$.
 
 ---
 
