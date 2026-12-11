@@ -26,15 +26,15 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | DS 2026 Tuần 4 | Chéo hóa cơ bản tính $A^n$ cấp 2 | ![[olympic notes/2026/pdf_sources/Đại số bài giảng tuần 4 (Hạng của ma trận - Giá trị riêng, vector riêng, chéo hóa).pdf#page=5]] | 5 | ⭐⭐ | | | 2 GTR phân biệt, tính $P D^n P^{-1}$ |
-| 2 | DS 2026 Tuần 4 | Ma trận không chéo hóa được | ![[olympic notes/2026/pdf_sources/Đại số trên lớp tuần 3 p2 (Hạng của ma trận - Giá trị riêng, vector riêng, chéo hóa).pdf#page=3]] | 3 | ⭐⭐⭐ | | | GTR bội, dùng Cayley-Hamilton / Jordan |
-| 3 | Kỷ yếu 2023 | ĐS Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=10]] | 10 | ⭐⭐⭐ | | | $A^n$ qua chia đa thức đặc trưng |
-| 4 | Kỷ yếu 2022 | ĐS Bảng A C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=15]] | 15 | ⭐⭐⭐⭐ | | | Tính ma trận mũ $e^{At}$ giải hệ PTVP |
-| 5 | Kỷ yếu 2019 | ĐS Bảng B C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=8]] | 8 | ⭐⭐⭐ | | | Lũy thừa ma trận luân hoàn Circulant |
-| 6 | Kỷ yếu 2018 | ĐS Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐⭐ | | | Ma trận lũy linh và khai triển $(I+A)^n$ |
-| 7 | `luy thua ma tran.pdf` | Bài toán 7 phương pháp so sánh | ![[olympic notes/tong hop bai giang/pdf_sources/luy thua ma tran.pdf]] | - | ⭐⭐⭐⭐ | | | Áp dụng 7 phương pháp trên 1 ma trận |
-| 8 | `BT khong gian vector.pdf` | Căn bậc hai ma trận $B^2 = A$ | ![[olympic notes/tong hop bai giang/pdf_sources/BT khong gian vector.pdf#page=10]] | 10 | ⭐⭐⭐ | | | Phương pháp nội suy Hermite |
-| 9 | `Ung Dung Caley - Hamilton.pdf` | Ma trận mũ $e^{At}$ với GTR phức | ![[olympic notes/tong hop bai giang/pdf_sources/Ung Dung Caley - Hamilton.pdf#page=5]] | 5 | ⭐⭐⭐ | | | Dao động điều hòa và ma trận quay |
+| 1 | DS 2026 Tuần 4 | Chéo hóa cơ bản tính $A^n$ cấp 2 | [[olympic notes/2026/pdf_sources/Đại số bài giảng tuần 4 (Hạng của ma trận - Giá trị riêng, vector riêng, chéo hóa).pdf#page=5|Đại số bài giảng tuần 4 (Hạng của ma trận - Giá trị riêng, vector riêng, chéo hóa).pdf]] | 5 | ⭐⭐ | | | 2 GTR phân biệt, tính $P D^n P^{-1}$ |
+| 2 | DS 2026 Tuần 4 | Ma trận không chéo hóa được | [[olympic notes/2026/pdf_sources/Đại số trên lớp tuần 3 p2 (Hạng của ma trận - Giá trị riêng, vector riêng, chéo hóa).pdf#page=3|Đại số trên lớp tuần 3 p2 (Hạng của ma trận - Giá trị riêng, vector riêng, chéo hóa).pdf]] | 3 | ⭐⭐⭐ | | | GTR bội, dùng Cayley-Hamilton / Jordan |
+| 3 | Kỷ yếu 2023 | ĐS Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=10|OTSV2023_Ky_yeu.pdf]] | 10 | ⭐⭐⭐ | | | $A^n$ qua chia đa thức đặc trưng |
+| 4 | Kỷ yếu 2022 | ĐS Bảng A C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=15|OTSV2022_Ky_yeu.pdf]] | 15 | ⭐⭐⭐⭐ | | | Tính ma trận mũ $e^{At}$ giải hệ PTVP |
+| 5 | Kỷ yếu 2019 | ĐS Bảng B C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=8|OTSV2019_Ky_yeu.pdf]] | 8 | ⭐⭐⭐ | | | Lũy thừa ma trận luân hoàn Circulant |
+| 6 | Kỷ yếu 2018 | ĐS Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=12|OTSV2018_Ky_yeu.pdf]] | 12 | ⭐⭐⭐ | | | Ma trận lũy linh và khai triển $(I+A)^n$ |
+| 7 | `luy thua ma tran.pdf` | Bài toán 7 phương pháp so sánh | [[olympic notes/tong hop bai giang/pdf_sources/luy thua ma tran.pdf|luy thua ma tran.pdf]] | - | ⭐⭐⭐⭐ | | | Áp dụng 7 phương pháp trên 1 ma trận |
+| 8 | `BT khong gian vector.pdf` | Căn bậc hai ma trận $B^2 = A$ | [[olympic notes/tong hop bai giang/pdf_sources/BT khong gian vector.pdf#page=10|BT khong gian vector.pdf]] | 10 | ⭐⭐⭐ | | | Phương pháp nội suy Hermite |
+| 9 | `Ung Dung Caley - Hamilton.pdf` | Ma trận mũ $e^{At}$ với GTR phức | [[olympic notes/tong hop bai giang/pdf_sources/Ung Dung Caley - Hamilton.pdf#page=5|Ung Dung Caley - Hamilton.pdf]] | 5 | ⭐⭐⭐ | | | Dao động điều hòa và ma trận quay |
 | 10 | Tuyển tập OLP | Dãy truy hồi vector $X_{n+1} = A X_n + B$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Quy về cấp số nhân ma trận |
 
 ---

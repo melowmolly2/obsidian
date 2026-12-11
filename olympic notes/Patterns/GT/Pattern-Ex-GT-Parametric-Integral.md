@@ -26,12 +26,12 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | GT 2026 Tuần 4 | Kỹ thuật Feynman triệt tiêu mẫu $\ln x$: $I(a) = \int_0^1 \frac{x^a - 1}{\ln x} dx$ | ![[olympic notes/2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf#page=9]] | 9 | ⭐⭐ | | | $I'(a) = \frac{1}{a + 1} \implies \ln(a + 1)$ |
+| 1 | GT 2026 Tuần 4 | Kỹ thuật Feynman triệt tiêu mẫu $\ln x$: $I(a) = \int_0^1 \frac{x^a - 1}{\ln x} dx$ | [[olympic notes/2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf#page=9|Giải tích tuần 4 (Tích phân).pdf]] | 9 | ⭐⭐ | | | $I'(a) = \frac{1}{a + 1} \implies \ln(a + 1)$ |
 | 2 | GT 2026 Tuần 5 | Tích phân Dirichlet $\int_0^\infty \frac{\sin x}{x} dx = \frac{\pi}{2}$ | *(Chưa có PDF: `Giải tích btvn tuần 5.pdf`)* | 4 | ⭐⭐⭐ | | | Nhân tử suy giảm $e^{-tx}$ |
-| 3 | Kỷ yếu 2023 | GT Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐ | | | Tích phân Poisson-Laplace $\int_0^\infty \frac{\cos(ax)}{1 + x^2} dx$ |
-| 4 | Kỷ yếu 2022 | GT Bảng B C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=26]] | 26 | ⭐⭐⭐ | | | Tích phân dao động Gauss $\int_0^\infty e^{-x^2} \cos(2ax) dx$ |
-| 5 | Kỷ yếu 2019 | GT Bảng A C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=10]] | 10 | ⭐⭐⭐ | | | Tích phân hàm lượng giác ngược $\int_0^\infty \frac{\arctan(ax)}{x(1 + x^2)} dx$ |
-| 6 | `ly thuyet tich phan (1).pdf` | Đạo hàm hàm tích phân có hai cận biến thiên Leibniz | ![[olympic notes/2026/pdf_sources/ly thuyet tich phan (1).pdf#page=15]] | 15 | ⭐⭐ | | | Nhớ hai số hạng thế cận |
+| 3 | Kỷ yếu 2023 | GT Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=18|OTSV2023_Ky_yeu.pdf]] | 18 | ⭐⭐⭐ | | | Tích phân Poisson-Laplace $\int_0^\infty \frac{\cos(ax)}{1 + x^2} dx$ |
+| 4 | Kỷ yếu 2022 | GT Bảng B C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=26|OTSV2022_Ky_yeu.pdf]] | 26 | ⭐⭐⭐ | | | Tích phân dao động Gauss $\int_0^\infty e^{-x^2} \cos(2ax) dx$ |
+| 5 | Kỷ yếu 2019 | GT Bảng A C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=10|OTSV2019_Ky_yeu.pdf]] | 10 | ⭐⭐⭐ | | | Tích phân hàm lượng giác ngược $\int_0^\infty \frac{\arctan(ax)}{x(1 + x^2)} dx$ |
+| 6 | `ly thuyet tich phan (1).pdf` | Đạo hàm hàm tích phân có hai cận biến thiên Leibniz | [[olympic notes/2026/pdf_sources/ly thuyet tich phan (1).pdf#page=15|ly thuyet tich phan (1).pdf]] | 15 | ⭐⭐ | | | Nhớ hai số hạng thế cận |
 | 7 | Tuyển chọn OLP | Tích phân bình phương Dirichlet $\int_0^\infty \frac{\sin^2 x}{x^2} dx = \frac{\pi}{2}$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | $I(t) = \int_0^\infty \frac{\sin^2(tx)}{x^2} dx$ |
 | 8 | Tuyển chọn OLP | Tích phân hiệu mũ kết hợp Frullani $\int_0^\infty \frac{1 - e^{-ax}}{x} e^{-bx} dx$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Đạo hàm theo tham số $a$ |
 | 9 | Tuyển chọn OLP | Tích phân Serret $\int_0^1 \frac{\ln(1 + x)}{1 + x^2} dx = \frac{\pi}{8} \ln 2$ | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Chèn tham số $I(a) = \int_0^1 \frac{\ln(1 + ax)}{1 + x^2} dx$ |

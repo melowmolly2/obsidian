@@ -27,11 +27,11 @@ related:
 |-----|-------|-----|----------|-------|--------|------------|----------|-------------|
 | 1 | GT 2026 Tuần 4 | Euler-Lagrange cơ bản | *(Chưa có PDF: `Giải tích trên lớp tuần 4 (Biến phân).pdf`)* | 3 | ⭐⭐ | | | $J[y]=\int (y'^2 + y^2)dx$ |
 | 2 | GT 2026 Tuần 4 | Beltrami identity | *(Chưa có PDF: `Giải tích trên lớp tuần 4 (Biến phân).pdf`)* | 5 | ⭐⭐⭐ | | | $L$ không phụ thuộc $x$ |
-| 3 | Kỷ yếu 2023 | Bảng A C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐ | | | Isoperimetric |
-| 4 | Kỷ yếu 2022 | Bảng B C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=22]] | 22 | ⭐⭐⭐ | | | Điều kiện biên tự do |
-| 5 | Kỷ yếu 2019 | Bảng A C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐⭐ | | | Brachistochrone / Geodesic |
-| 6 | `Tai Lieu Giai Tich.pdf` | Chương biến phân | ![[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=120]] | 120 | ⭐⭐ | | | Các bài E-L cơ bản |
-| 7 | `Ung Dung Caley - Hamilton.pdf` | Bài tập nâng cao | ![[olympic notes/tong hop bai giang/pdf_sources/Ung Dung Caley - Hamilton.pdf#page=30]] | 30 | ⭐⭐⭐⭐ | | | Second variation, Legendre-Jacobi |
+| 3 | Kỷ yếu 2023 | Bảng A C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=18|OTSV2023_Ky_yeu.pdf]] | 18 | ⭐⭐⭐ | | | Isoperimetric |
+| 4 | Kỷ yếu 2022 | Bảng B C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=22|OTSV2022_Ky_yeu.pdf]] | 22 | ⭐⭐⭐ | | | Điều kiện biên tự do |
+| 5 | Kỷ yếu 2019 | Bảng A C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=14|OTSV2019_Ky_yeu.pdf]] | 14 | ⭐⭐⭐⭐ | | | Brachistochrone / Geodesic |
+| 6 | `Tai Lieu Giai Tich.pdf` | Chương biến phân | [[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=120|Tai Lieu Giai Tich.pdf]] | 120 | ⭐⭐ | | | Các bài E-L cơ bản |
+| 7 | `Ung Dung Caley - Hamilton.pdf` | Bài tập nâng cao | [[olympic notes/tong hop bai giang/pdf_sources/Ung Dung Caley - Hamilton.pdf#page=30|Ung Dung Caley - Hamilton.pdf]] | 30 | ⭐⭐⭐⭐ | | | Second variation, Legendre-Jacobi |
 
 ---
 

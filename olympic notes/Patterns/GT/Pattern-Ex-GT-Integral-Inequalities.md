@@ -26,14 +26,14 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | GT 2026 Tuần 4 | Bất đẳng thức Cauchy-Schwarz & Hölder cho tích phân tích | ![[olympic notes/2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf#page=4]] | 4 | ⭐⭐ | | | Chọn số mũ liên hợp $p, q$ |
+| 1 | GT 2026 Tuần 4 | Bất đẳng thức Cauchy-Schwarz & Hölder cho tích phân tích | [[olympic notes/2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf#page=4|Giải tích tuần 4 (Tích phân).pdf]] | 4 | ⭐⭐ | | | Chọn số mũ liên hợp $p, q$ |
 | 2 | GT 2026 Tuần 5 | Bất đẳng thức Wirtinger sơ cấp $\int_0^1 |f f'| dx \le \frac{1}{2}\int_0^1 (f')^2 dx$ | *(Chưa có PDF: `Giải tích btvn tuần 5.pdf`)* | 2 | ⭐⭐⭐ | | | $f(x) = \int_0^x f'(t) dt$ |
-| 3 | `ly thuyet tich phan (1).pdf` | Cauchy-Schwarz nghịch đảo $(\int_0^1 f)(\int_0^1 1/f) \ge 1$ | ![[olympic notes/2026/pdf_sources/ly thuyet tich phan (1).pdf#page=10]] | 10 | ⭐⭐ | | | Đặt $u = \sqrt{f}, v = 1/\sqrt{f}$ |
-| 4 | Kỷ yếu 2023 | GT Bảng B C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=26]] | 26 | ⭐⭐⭐ | | | Bất đẳng thức Hardy cho trung bình tích phân |
-| 5 | Kỷ yếu 2022 | GT Bảng A C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=20]] | 20 | ⭐⭐⭐ | | | Bất đẳng thức Hilbert kép với hằng số $\pi$ |
-| 6 | Kỷ yếu 2019 | GT Bảng B C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Bất đẳng thức Chebyshev cho hàm cùng đơn điệu |
-| 7 | `Tai Lieu Giai Tich.pdf` | Bất đẳng thức Poincaré 1 chiều $\int_0^1 f^2 \le \frac{4}{\pi^2}\int_0^1 (f')^2$ | ![[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=40]] | 40 | ⭐⭐⭐ | | | Chuỗi Fourier / Wirtinger biên 1 đầu |
-| 8 | Đoàn Chí GT2 | Bất đẳng thức Minkowski cho tổng hai hàm khả tích | ![[olympic notes/sach & de thi/pdf_sources/Bai Tap Giai Tich Tap 2-Doan Chi.pdf#page=40]] | 40 | ⭐⭐⭐ | | | $\|f + g\|_p \le \|f\|_p + \|g\|_p$ |
+| 3 | `ly thuyet tich phan (1).pdf` | Cauchy-Schwarz nghịch đảo $(\int_0^1 f)(\int_0^1 1/f) \ge 1$ | [[olympic notes/2026/pdf_sources/ly thuyet tich phan (1).pdf#page=10|ly thuyet tich phan (1).pdf]] | 10 | ⭐⭐ | | | Đặt $u = \sqrt{f}, v = 1/\sqrt{f}$ |
+| 4 | Kỷ yếu 2023 | GT Bảng B C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=26|OTSV2023_Ky_yeu.pdf]] | 26 | ⭐⭐⭐ | | | Bất đẳng thức Hardy cho trung bình tích phân |
+| 5 | Kỷ yếu 2022 | GT Bảng A C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=20|OTSV2022_Ky_yeu.pdf]] | 20 | ⭐⭐⭐ | | | Bất đẳng thức Hilbert kép với hằng số $\pi$ |
+| 6 | Kỷ yếu 2019 | GT Bảng B C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=14|OTSV2019_Ky_yeu.pdf]] | 14 | ⭐⭐⭐ | | | Bất đẳng thức Chebyshev cho hàm cùng đơn điệu |
+| 7 | `Tai Lieu Giai Tich.pdf` | Bất đẳng thức Poincaré 1 chiều $\int_0^1 f^2 \le \frac{4}{\pi^2}\int_0^1 (f')^2$ | [[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=40|Tai Lieu Giai Tich.pdf]] | 40 | ⭐⭐⭐ | | | Chuỗi Fourier / Wirtinger biên 1 đầu |
+| 8 | Đoàn Chí GT2 | Bất đẳng thức Minkowski cho tổng hai hàm khả tích | [[olympic notes/sach & de thi/pdf_sources/Bai Tap Giai Tich Tap 2-Doan Chi.pdf#page=40|Bai Tap Giai Tich Tap 2-Doan Chi.pdf]] | 40 | ⭐⭐⭐ | | | $\|f + g\|_p \le \|f\|_p + \|g\|_p$ |
 | 9 | Tuyển tập OLP | Bất đẳng thức Carlson cho hàm suy giảm | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | $(\int |f|)^4 \le \pi^2 (\int f^2)(\int x^2 f^2)$ |
 | 10 | Chuyên sâu | Bất đẳng thức Hölder đảo ngược (Reverse Hölder) khi $p < 1$ | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Đổi chiều bất đẳng thức |
 

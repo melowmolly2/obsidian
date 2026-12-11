@@ -28,11 +28,11 @@ related:
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
 | 1 | GT 2026 Tuần 1 | Bán kính hội tụ với hệ số giai thừa lũy thừa $\frac{n^n}{n!}$ | *(Chưa có PDF: `Giải tích tuần 1 (PTVP).pdf`)* | 4 | ⭐⭐ | | | D'Alembert $\lim (1+1/n)^n = e$ |
 | 2 | GT 2026 Tuần 1 | Bán kính hội tụ theo tiêu chuẩn căn số Cauchy | *(Chưa có PDF: `Giải tích tuần 1 (PTVP).pdf`)* | 5 | ⭐⭐ | | | $\sqrt[n]{a_n}$ |
-| 3 | Kỷ yếu 2023 | GT Bảng A C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Khảo sát biên bằng Tiêu chuẩn Dirichlet/Abel |
-| 4 | Kỷ yếu 2022 | GT Bảng B C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=22]] | 22 | ⭐⭐⭐ | | | Khảo sát tại biên và tính tổng bằng Định lý Abel |
-| 5 | Kỷ yếu 2019 | GT Bảng A C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=10]] | 10 | ⭐⭐⭐ | | | Chuỗi khuyết số mũ $\sum a_n x^{n^2}$ |
-| 6 | Kỷ yếu 2018 | GT Bảng B C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐ | | | Tính tổng chuỗi số $\sum \frac{n}{3^n}$ |
-| 7 | `Tai Lieu Giai Tich.pdf` | Tính tổng chuỗi bằng phương trình vi phân | ![[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=10]] | 10 | ⭐⭐⭐ | | | $y' + P(x)y = Q(x)$ |
+| 3 | Kỷ yếu 2023 | GT Bảng A C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=14|OTSV2023_Ky_yeu.pdf]] | 14 | ⭐⭐⭐ | | | Khảo sát biên bằng Tiêu chuẩn Dirichlet/Abel |
+| 4 | Kỷ yếu 2022 | GT Bảng B C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=22|OTSV2022_Ky_yeu.pdf]] | 22 | ⭐⭐⭐ | | | Khảo sát tại biên và tính tổng bằng Định lý Abel |
+| 5 | Kỷ yếu 2019 | GT Bảng A C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=10|OTSV2019_Ky_yeu.pdf]] | 10 | ⭐⭐⭐ | | | Chuỗi khuyết số mũ $\sum a_n x^{n^2}$ |
+| 6 | Kỷ yếu 2018 | GT Bảng B C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=12|OTSV2018_Ky_yeu.pdf]] | 12 | ⭐⭐ | | | Tính tổng chuỗi số $\sum \frac{n}{3^n}$ |
+| 7 | `Tai Lieu Giai Tich.pdf` | Tính tổng chuỗi bằng phương trình vi phân | [[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=10|Tai Lieu Giai Tich.pdf]] | 10 | ⭐⭐⭐ | | | $y' + P(x)y = Q(x)$ |
 | 8 | Tuyển tập OLP | Tính tổng chuỗi đan dấu $\sum_{n=1}^\infty \frac{(-1)^{n-1}}{n(2n-1)}$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Tích phân hàm phân thức hữu tỉ |
 | 9 | Tuyển tập OLP | Tính đạo hàm cấp cao $f^{(100)}(0)$ qua khai triển chuỗi | Tuyển chọn OLP | - | ⭐⭐ | | | Hệ số $a_{100} = \frac{f^{(100)}(0)}{100!}$ |
 | 10 | Chuyên sâu | Tính liên tục tại biên và Định lý Tauberian | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Đảo của Định lý Abel khi $n a_n \to 0$ |

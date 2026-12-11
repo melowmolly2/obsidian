@@ -25,12 +25,12 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | `bai giang dai so - KTQD.pdf` | Hoàn thiện bình phương Gauss-Lagrange | ![[olympic notes/tong hop bai giang/pdf_sources/bai giang dai so - KTQD.pdf#page=30]] | 30 | ⭐⭐ | | | Đưa về dạng chính tắc và tính quán tính $(p,q,r)$ |
-| 2 | `bai giang dai so - KTQD.pdf` | Chéo hóa trực giao dạng toàn phương | ![[olympic notes/tong hop bai giang/pdf_sources/bai giang dai so - KTQD.pdf#page=32]] | 32 | ⭐⭐⭐ | | | Tìm ma trận trực giao $P \in O(2)$ |
-| 3 | Kỷ yếu 2023 | ĐS Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=10]] | 10 | ⭐⭐⭐ | | | Tiêu chuẩn Sylvester xét dấu dạng toàn phương |
-| 4 | Kỷ yếu 2022 | ĐS Bảng B C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐⭐ | | | Ma trận tam đối xứng $A = \text{tridiag}(2, 1, 2)$ |
-| 5 | Kỷ yếu 2019 | ĐS Bảng A C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐⭐ | | | Phân tích Cholesky $A = L L^T$ |
-| 6 | Kỷ yếu 2018 | ĐS Bảng B C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=10]] | 10 | ⭐⭐⭐ | | | Dạng toàn phương $Q(x) = \sum_{i<j} x_i x_j$ |
+| 1 | `bai giang dai so - KTQD.pdf` | Hoàn thiện bình phương Gauss-Lagrange | [[olympic notes/tong hop bai giang/pdf_sources/bai giang dai so - KTQD.pdf#page=30|bai giang dai so - KTQD.pdf]] | 30 | ⭐⭐ | | | Đưa về dạng chính tắc và tính quán tính $(p,q,r)$ |
+| 2 | `bai giang dai so - KTQD.pdf` | Chéo hóa trực giao dạng toàn phương | [[olympic notes/tong hop bai giang/pdf_sources/bai giang dai so - KTQD.pdf#page=32|bai giang dai so - KTQD.pdf]] | 32 | ⭐⭐⭐ | | | Tìm ma trận trực giao $P \in O(2)$ |
+| 3 | Kỷ yếu 2023 | ĐS Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=10|OTSV2023_Ky_yeu.pdf]] | 10 | ⭐⭐⭐ | | | Tiêu chuẩn Sylvester xét dấu dạng toàn phương |
+| 4 | Kỷ yếu 2022 | ĐS Bảng B C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=16|OTSV2022_Ky_yeu.pdf]] | 16 | ⭐⭐⭐ | | | Ma trận tam đối xứng $A = \text{tridiag}(2, 1, 2)$ |
+| 5 | Kỷ yếu 2019 | ĐS Bảng A C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=12|OTSV2019_Ky_yeu.pdf]] | 12 | ⭐⭐⭐ | | | Phân tích Cholesky $A = L L^T$ |
+| 6 | Kỷ yếu 2018 | ĐS Bảng B C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=10|OTSV2018_Ky_yeu.pdf]] | 10 | ⭐⭐⭐ | | | Dạng toàn phương $Q(x) = \sum_{i<j} x_i x_j$ |
 | 7 | DS 2026 Tuần 2 | Tìm tham số để $Q$ xác định dương | *(Chưa có PDF: `Đại trên lớp tuần 2 (Symmetric).pdf`)* | 8 | ⭐⭐ | | | Hệ bất phương trình định thức góc $\Delta_k > 0$ |
 | 8 | Tuyển tập OLP | Cực trị thương số Rayleigh trên mặt cầu | Tuyển chọn OLP | - | ⭐⭐⭐ | | | $\max_{\|x\|=1} x^T A x = \lambda_{\max}$ |
 | 9 | Tuyển tập OLP | Chéo hóa đồng thời hai dạng toàn phương | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Đưa $A \to I$ và $B \to \Lambda$ |

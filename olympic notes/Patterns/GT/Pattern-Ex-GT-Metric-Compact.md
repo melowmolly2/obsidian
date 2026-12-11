@@ -26,12 +26,12 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | `lý thuyết không gian mêtric (2).pdf` | Chứng minh tính hoàn chỉnh (Banach) của không gian $l^p$ ($1 \le p < \infty$) | ![[olympic notes/2026/pdf_sources/lý thuyết không gian mêtric (2).pdf#page=5]] | 5 | ⭐⭐ | | | Dãy Cauchy tọa độ + Fatou |
-| 2 | `lý thuyết không gian mêtric (2).pdf` | Định lý Heine-Borel trong $\mathbb{R}^n$: $K$ compac $\iff$ Đóng và Bị chặn | ![[olympic notes/2026/pdf_sources/lý thuyết không gian mêtric (2).pdf#page=8]] | 8 | ⭐⭐⭐ | | | Lưới hữu hạn $\varepsilon$-net |
+| 1 | `lý thuyết không gian mêtric (2).pdf` | Chứng minh tính hoàn chỉnh (Banach) của không gian $l^p$ ($1 \le p < \infty$) | [[olympic notes/2026/pdf_sources/lý thuyết không gian mêtric (2).pdf#page=5|lý thuyết không gian mêtric (2).pdf]] | 5 | ⭐⭐ | | | Dãy Cauchy tọa độ + Fatou |
+| 2 | `lý thuyết không gian mêtric (2).pdf` | Định lý Heine-Borel trong $\mathbb{R}^n$: $K$ compac $\iff$ Đóng và Bị chặn | [[olympic notes/2026/pdf_sources/lý thuyết không gian mêtric (2).pdf#page=8|lý thuyết không gian mêtric (2).pdf]] | 8 | ⭐⭐⭐ | | | Lưới hữu hạn $\varepsilon$-net |
 | 3 | GT 2026 Đợt 2 | Tiêu chuẩn Arzelà-Ascoli cho họ hàm có đạo hàm bị chặn $|f'(x)| \le 1$ | *(Chưa có PDF: `Giải tích trên lớp tuần 6 (Fourier).pdf`)* | 4 | ⭐⭐⭐ | | | Đồng liên tục Lipschitz |
-| 4 | Kỷ yếu 2023 | GT Bảng B C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=24]] | 24 | ⭐⭐⭐⭐ | | | Tính đầy đủ của không gian $L^p$ (Định lý Riesz-Fischer) |
-| 5 | Kỷ yếu 2019 | GT Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Định lý Phạm trù Baire & Hàm không đâu khả vi |
-| 6 | `BT khong gian vector.pdf` | Sự không hoàn chỉnh của $(C[0, 1], \|\cdot\|_1)$ | ![[olympic notes/tong hop bai giang/pdf_sources/BT khong gian vector.pdf#page=20]] | 20 | ⭐⭐⭐ | | | Dãy hàm trơn hội tụ về hàm bước nhảy |
+| 4 | Kỷ yếu 2023 | GT Bảng B C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=24|OTSV2023_Ky_yeu.pdf]] | 24 | ⭐⭐⭐⭐ | | | Tính đầy đủ của không gian $L^p$ (Định lý Riesz-Fischer) |
+| 5 | Kỷ yếu 2019 | GT Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=14|OTSV2019_Ky_yeu.pdf]] | 14 | ⭐⭐⭐ | | | Định lý Phạm trù Baire & Hàm không đâu khả vi |
+| 6 | `BT khong gian vector.pdf` | Sự không hoàn chỉnh của $(C[0, 1], \|\cdot\|_1)$ | [[olympic notes/tong hop bai giang/pdf_sources/BT khong gian vector.pdf#page=20|BT khong gian vector.pdf]] | 20 | ⭐⭐⭐ | | | Dãy hàm trơn hội tụ về hàm bước nhảy |
 | 7 | Bài toán kinh điển | Quả cầu đơn vị đóng không compac trong $l^2$ | Tuyển chọn OLP | - | ⭐⭐ | | | Hệ trực chuẩn $d(e_n, e_m) = \sqrt{2}$ |
 | 8 | Bài toán kinh điển | Định lý Cantor: Hàm liên tục trên metric compac thì liên tục đều | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Trích phủ con hữu hạn $B(p_i, \delta/2)$ |
 | 9 | Đề thi OLP Nâng cao | Ánh xạ co suy rộng Edelstein: $d(Tx, Ty) < d(x, y)$ trên không gian compac | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Cực tiểu hóa hàm khoảng cách $d(x, Tx)$ |

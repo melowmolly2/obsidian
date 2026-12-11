@@ -205,8 +205,8 @@ related: [[Tong-Hop-Dang-Bai-OLP]]
 ## 4. Bài Tập Điển Hình (Có Lời Giải)
 | STT | Nguồn | Bài | Link PDF | Trang | Ghi chú |
 |-----|-------|-----|----------|-------|---------|
-| 1 | GT 2026 Tuần 2 | Bài 1 | ![[Giải tích tuần 2.pdf#page=3]] | 3 | L'Hospital + Taylor |
-| 2 | Kỷ yếu 2022 | Đại số Bảng A Câu 2 | ![[OTSV2022_Ky_yeu.pdf#page=15]] | 15 | $A^n$ Jordan |
+| 1 | GT 2026 Tuần 2 | Bài 1 | [[Giải tích tuần 2.pdf#page=3|Giải tích tuần 2.pdf]] | 3 | L'Hospital + Taylor |
+| 2 | Kỷ yếu 2022 | Đại số Bảng A Câu 2 | [[OTSV2022_Ky_yeu.pdf#page=15|OTSV2022_Ky_yeu.pdf]] | 15 | $A^n$ Jordan |
 
 ## 5. Cạm Bẫy Thường Gặp
 - ❌ Sai lầm 1: ...

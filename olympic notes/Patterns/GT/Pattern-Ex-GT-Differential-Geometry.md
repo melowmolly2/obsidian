@@ -24,11 +24,11 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | Kỷ yếu 2023 | GT Bảng A C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=24]] | 24 | ⭐⭐⭐ | | | Tích phân đường dạng vi phân qua Định lý Stokes |
-| 2 | Kỷ yếu 2022 | GT Bảng B C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=28]] | 28 | ⭐⭐⭐ | | | Độ cong Gauss của mặt Paraboloid Elliptic |
-| 3 | Kỷ yếu 2019 | GT Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐⭐ | | | Dạng cơ bản I, II và độ cong của Mặt cực tiểu Enneper |
-| 4 | Kỷ yếu 2018 | GT Bảng B C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐⭐ | | | Ứng dụng Định lý Gauss-Bonnet cho tam giác cầu |
-| 5 | GT 2026 Tuần 4 | Diện tích và thông lượng qua mặt cầu | ![[olympic notes/2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf#page=12]] | 12 | ⭐⭐ | | | Định lý phân kỳ Gauss-Ostrogradsky |
+| 1 | Kỷ yếu 2023 | GT Bảng A C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=24|OTSV2023_Ky_yeu.pdf]] | 24 | ⭐⭐⭐ | | | Tích phân đường dạng vi phân qua Định lý Stokes |
+| 2 | Kỷ yếu 2022 | GT Bảng B C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=28|OTSV2022_Ky_yeu.pdf]] | 28 | ⭐⭐⭐ | | | Độ cong Gauss của mặt Paraboloid Elliptic |
+| 3 | Kỷ yếu 2019 | GT Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=16|OTSV2019_Ky_yeu.pdf]] | 16 | ⭐⭐⭐ | | | Dạng cơ bản I, II và độ cong của Mặt cực tiểu Enneper |
+| 4 | Kỷ yếu 2018 | GT Bảng B C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=18|OTSV2018_Ky_yeu.pdf]] | 18 | ⭐⭐⭐⭐ | | | Ứng dụng Định lý Gauss-Bonnet cho tam giác cầu |
+| 5 | GT 2026 Tuần 4 | Diện tích và thông lượng qua mặt cầu | [[olympic notes/2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf#page=12|Giải tích tuần 4 (Tích phân).pdf]] | 12 | ⭐⭐ | | | Định lý phân kỳ Gauss-Ostrogradsky |
 | 6 | Giáo trình OLP | Đường trắc địa trên mặt trụ và mặt nón | Tuyển tập OLP | - | ⭐⭐⭐ | | | Thiết lập phương trình vi phân Geodesic |
 | 7 | Tuyển tập OLP | Mặt Paraboloid Hyperbolic $z = xy$ | Tuyển tập OLP | - | ⭐⭐⭐ | | | Tính chất mặt kẻ và độ cong Gauss âm |
 | 8 | Tuyển tập OLP | Dạng thể tích trên mặt cầu $S^2$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Tích phân vi phân ngoài $\omega = x dy \wedge dz + y dz \wedge dx + z dx \wedge dy$ |

@@ -26,14 +26,14 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | GT 2026 Tuần 4 | Đổi thứ tự cho hàm mũ $\int_0^1 \int_x^1 e^{y^2} dy dx$ | ![[olympic notes/2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf#page=5]] | 5 | ⭐⭐ | | | Miền tam giác |
-| 2 | GT 2026 Tuần 4 | Tọa độ cực cho hàm Gauss trên đĩa tròn $\iint_{x^2+y^2\le 1} e^{-(x^2+y^2)} dxdy$ | ![[olympic notes/2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf#page=6]] | 6 | ⭐⭐ | | | $dx dy = r dr d\theta$ |
-| 3 | GT 2026 Tuần 4 | Biến đổi afin $u=x+y, v=x-y$ trên hình vuông | ![[olympic notes/2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf#page=7]] | 7 | ⭐⭐⭐ | | | $|J| = 1/2$ |
-| 4 | Kỷ yếu 2023 | GT Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐ | | | Tích phân suy rộng Gauss hai chiều |
-| 5 | Kỷ yếu 2022 | GT Bảng B C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=28]] | 28 | ⭐⭐⭐ | | | Biến đổi tam giác cho $\iint \frac{\sin(x+y)}{x+y} dxdy$ |
-| 6 | Kỷ yếu 2019 | GT Bảng A C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐ | | | Tích phân trên miền elip, Jacobian $ab r$ |
-| 7 | `Tai Lieu Giai Tich.pdf` | Đổi thứ tự tích phân miền parabol $\int_0^1 \int_{x^2}^x f(x, y) dy dx$ | ![[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=50]] | 50 | ⭐⭐ | | | $y \le x \le \sqrt{y}$ |
-| 8 | Đoàn Chí GT1 | Tích phân trên miền giới hạn bởi các hypebol | ![[olympic notes/sach & de thi/pdf_sources/Bai Tap Giai Tich Tap 1-Doan Chi.pdf#page=30]] | 30 | ⭐⭐⭐ | | | Đổi biến $u = xy, v = y/x$ |
+| 1 | GT 2026 Tuần 4 | Đổi thứ tự cho hàm mũ $\int_0^1 \int_x^1 e^{y^2} dy dx$ | [[olympic notes/2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf#page=5|Giải tích tuần 4 (Tích phân).pdf]] | 5 | ⭐⭐ | | | Miền tam giác |
+| 2 | GT 2026 Tuần 4 | Tọa độ cực cho hàm Gauss trên đĩa tròn $\iint_{x^2+y^2\le 1} e^{-(x^2+y^2)} dxdy$ | [[olympic notes/2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf#page=6|Giải tích tuần 4 (Tích phân).pdf]] | 6 | ⭐⭐ | | | $dx dy = r dr d\theta$ |
+| 3 | GT 2026 Tuần 4 | Biến đổi afin $u=x+y, v=x-y$ trên hình vuông | [[olympic notes/2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf#page=7|Giải tích tuần 4 (Tích phân).pdf]] | 7 | ⭐⭐⭐ | | | $|J| = 1/2$ |
+| 4 | Kỷ yếu 2023 | GT Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=18|OTSV2023_Ky_yeu.pdf]] | 18 | ⭐⭐⭐ | | | Tích phân suy rộng Gauss hai chiều |
+| 5 | Kỷ yếu 2022 | GT Bảng B C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=28|OTSV2022_Ky_yeu.pdf]] | 28 | ⭐⭐⭐ | | | Biến đổi tam giác cho $\iint \frac{\sin(x+y)}{x+y} dxdy$ |
+| 6 | Kỷ yếu 2019 | GT Bảng A C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=18|OTSV2019_Ky_yeu.pdf]] | 18 | ⭐⭐⭐ | | | Tích phân trên miền elip, Jacobian $ab r$ |
+| 7 | `Tai Lieu Giai Tich.pdf` | Đổi thứ tự tích phân miền parabol $\int_0^1 \int_{x^2}^x f(x, y) dy dx$ | [[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=50|Tai Lieu Giai Tich.pdf]] | 50 | ⭐⭐ | | | $y \le x \le \sqrt{y}$ |
+| 8 | Đoàn Chí GT1 | Tích phân trên miền giới hạn bởi các hypebol | [[olympic notes/sach & de thi/pdf_sources/Bai Tap Giai Tich Tap 1-Doan Chi.pdf#page=30|Bai Tap Giai Tich Tap 1-Doan Chi.pdf]] | 30 | ⭐⭐⭐ | | | Đổi biến $u = xy, v = y/x$ |
 | 9 | Tuyển tập OLP | Tích phân Dirichlet hàm sinc hai biến qua tham số Feynman | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | $\iint \frac{\sin(xy)}{xy} e^{-(x+y)} dxdy$ |
 | 10 | Chuyên sâu | Chứng minh hệ thức liên hệ Gamma-Beta bằng đổi biến cực | Tuyển chọn OLP | - | ⭐⭐⭐ | | | $x = uv, y = u(1-v)$ |
 

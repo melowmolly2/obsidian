@@ -26,10 +26,10 @@ related:
 |-----|-------|-----|----------|-------|--------|------------|----------|-------------|
 | 1 | DS 2026 Tuần 4 | Trường phân rã cơ bản | *(Chưa có PDF: `Đại số trên lớp tuần 4 (Lý thuyết Galois).pdf`)* | 3 | ⭐⭐ | | | $x^3-2$, $x^4-2$ |
 | 2 | DS 2026 Tuần 5 | Correspondence cơ bản | *(Chưa có PDF: `Đại số trên lớp tuần 5 (Lý thuyết Galois tiếp).pdf`)* | 4 | ⭐⭐⭐ | | | Tìm trường trung gian |
-| 3 | Kỷ yếu 2023 | Bảng A C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=20]] | 20 | ⭐⭐⭐ | | | Nhóm Galois bậc 4 |
-| 4 | Kỷ yếu 2022 | Bảng B C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=24]] | 24 | ⭐⭐⭐ | | | Trường cyclo $\mathbb{Q}(\zeta_n)$ |
+| 3 | Kỷ yếu 2023 | Bảng A C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=20|OTSV2023_Ky_yeu.pdf]] | 20 | ⭐⭐⭐ | | | Nhóm Galois bậc 4 |
+| 4 | Kỷ yếu 2022 | Bảng B C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=24|OTSV2022_Ky_yeu.pdf]] | 24 | ⭐⭐⭐ | | | Trường cyclo $\mathbb{Q}(\zeta_n)$ |
 | 5 | Kỷ yếu 2021 | Bảng A C3 | *(Chưa có PDF: `OTSV2021_Ky_yeu.pdf`)* | 18 | ⭐⭐⭐⭐ | | | Giải được bằng căn thức |
-| 6 | `tai lieu dai so.pdf` | Chương Galois | ![[olympic notes/tong hop bai giang/pdf_sources/tai lieu dai so.pdf#page=80]] | 80 | ⭐⭐ | | | Các bài tính nhóm Galois |
+| 6 | `tai lieu dai so.pdf` | Chương Galois | [[olympic notes/tong hop bai giang/pdf_sources/tai lieu dai so.pdf#page=80|tai lieu dai so.pdf]] | 80 | ⭐⭐ | | | Các bài tính nhóm Galois |
 
 ---
 

@@ -26,12 +26,12 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | GT 2026 Đợt 2 | Định lý Stolz-Cesàro cho tổng lũy thừa $\frac{\sum k^p}{n^{p+1}}$ | ![[olympic notes/2026/pdf_sources/định lý Cesaro-Stolz (1).pdf#page=2]] | 2 | ⭐⭐ | | | $b_n = n^{p+1}$ tăng ngặt |
-| 2 | GT 2026 Đợt 2 | Giới hạn Stirling yếu $\frac{\ln(n!)}{n \ln n}$ | ![[olympic notes/2026/pdf_sources/định lý Cesaro-Stolz (1).pdf#page=3]] | 3 | ⭐⭐ | | | Biến đổi sai phân $\ln(n+1)$ |
-| 3 | GT 2026 Đợt 2 | Dãy trung bình cộng số học - hình học (AGM) | ![[olympic notes/2026/pdf_sources/một số loại dãy quan trọng (1).pdf#page=1]] | 1 | ⭐⭐⭐ | | | Đơn điệu và tốc độ hội tụ |
-| 4 | Kỷ yếu 2022 | GT Bảng A C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=8]] | 8 | ⭐⭐⭐ | | | Tổng Riemann vs Stolz-Cesàro |
-| 5 | Kỷ yếu 2018 | GT Bảng B C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐⭐ | | | Dãy đệ quy $x_{n+1} = x_n + \frac{1}{x_n}$ |
-| 6 | Đoàn Chí GT2 | Giới hạn tổng căn thức $\frac{\sum_{k=1}^n \frac{1}{\sqrt{k}}}{\sqrt{n}}$ | ![[olympic notes/sach & de thi/pdf_sources/Bai Tap Giai Tich Tap 2-Doan Chi.pdf#page=20]] | 20 | ⭐⭐ | | | Trục căn thức ở mẫu |
+| 1 | GT 2026 Đợt 2 | Định lý Stolz-Cesàro cho tổng lũy thừa $\frac{\sum k^p}{n^{p+1}}$ | [[olympic notes/2026/pdf_sources/định lý Cesaro-Stolz (1).pdf#page=2|định lý Cesaro-Stolz (1).pdf]] | 2 | ⭐⭐ | | | $b_n = n^{p+1}$ tăng ngặt |
+| 2 | GT 2026 Đợt 2 | Giới hạn Stirling yếu $\frac{\ln(n!)}{n \ln n}$ | [[olympic notes/2026/pdf_sources/định lý Cesaro-Stolz (1).pdf#page=3|định lý Cesaro-Stolz (1).pdf]] | 3 | ⭐⭐ | | | Biến đổi sai phân $\ln(n+1)$ |
+| 3 | GT 2026 Đợt 2 | Dãy trung bình cộng số học - hình học (AGM) | [[olympic notes/2026/pdf_sources/một số loại dãy quan trọng (1).pdf#page=1|một số loại dãy quan trọng (1).pdf]] | 1 | ⭐⭐⭐ | | | Đơn điệu và tốc độ hội tụ |
+| 4 | Kỷ yếu 2022 | GT Bảng A C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=8|OTSV2022_Ky_yeu.pdf]] | 8 | ⭐⭐⭐ | | | Tổng Riemann vs Stolz-Cesàro |
+| 5 | Kỷ yếu 2018 | GT Bảng B C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=12|OTSV2018_Ky_yeu.pdf]] | 12 | ⭐⭐⭐ | | | Dãy đệ quy $x_{n+1} = x_n + \frac{1}{x_n}$ |
+| 6 | Đoàn Chí GT2 | Giới hạn tổng căn thức $\frac{\sum_{k=1}^n \frac{1}{\sqrt{k}}}{\sqrt{n}}$ | [[olympic notes/sach & de thi/pdf_sources/Bai Tap Giai Tich Tap 2-Doan Chi.pdf#page=20|Bai Tap Giai Tich Tap 2-Doan Chi.pdf]] | 20 | ⭐⭐ | | | Trục căn thức ở mẫu |
 | 7 | Kỷ yếu 2020 | GT Bảng A C1 | *(Chưa có PDF: `OTSV2020_Ky_yeu.pdf`)* | 6 | ⭐⭐⭐ | | | Tiệm cận của $x_{n+1} = \sin(x_n)$ |
 | 8 | Tuyển tập OLP | Tiêu chuẩn Cauchy-D'Alembert cho $\lim \sqrt[n]{(2n)!/n^{2n}}$ | Tuyển chọn OLP | - | ⭐⭐ | | | Chuyển căn số thành tỉ số |
 | 9 | Tuyển tập OLP | Dãy đệ quy $x_{n+1} = x_n - x_n^2$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Bậc tiệm cận $\lim n x_n = 1$ |

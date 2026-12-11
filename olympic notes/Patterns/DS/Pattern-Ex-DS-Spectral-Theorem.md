@@ -27,10 +27,10 @@ related:
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
 | 1 | DS 2026 Tuần 2 | Chéo hóa trực giao ma trận đối xứng | *(Chưa có PDF: `Đại trên lớp tuần 2 (Symmetric).pdf`)* | 5 | ⭐⭐ | | | Ma trận đối xứng cấp 3 có giá trị riêng bội |
 | 2 | DS 2026 Tuần 2 | Khai triển giá trị kỳ dị (SVD) | *(Chưa có PDF: `Đại trên lớp tuần 2 (Symmetric).pdf`)* | 6 | ⭐⭐⭐ | | | SVD của ma trận chữ nhật $3 \times 2$ |
-| 3 | Kỷ yếu 2023 | ĐS Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=10]] | 10 | ⭐⭐⭐ | | | Cực trị thương số Rayleigh và khoảng cách phổ |
-| 4 | Kỷ yếu 2022 | ĐS Bảng B C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐ | | | Ma trận xác định dương theo tiêu chuẩn Sylvester |
-| 5 | Kỷ yếu 2019 | ĐS Bảng A C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐⭐ | | | Chéo hóa unita ma trận chuẩn tắc phức |
-| 6 | Kỷ yếu 2018 | ĐS Bảng B C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=10]] | 10 | ⭐⭐ | | | Chéo hóa trực giao ma trận circulant đối xứng |
+| 3 | Kỷ yếu 2023 | ĐS Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=10|OTSV2023_Ky_yeu.pdf]] | 10 | ⭐⭐⭐ | | | Cực trị thương số Rayleigh và khoảng cách phổ |
+| 4 | Kỷ yếu 2022 | ĐS Bảng B C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=18|OTSV2022_Ky_yeu.pdf]] | 18 | ⭐⭐⭐ | | | Ma trận xác định dương theo tiêu chuẩn Sylvester |
+| 5 | Kỷ yếu 2019 | ĐS Bảng A C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=12|OTSV2019_Ky_yeu.pdf]] | 12 | ⭐⭐⭐ | | | Chéo hóa unita ma trận chuẩn tắc phức |
+| 6 | Kỷ yếu 2018 | ĐS Bảng B C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=10|OTSV2018_Ky_yeu.pdf]] | 10 | ⭐⭐ | | | Chéo hóa trực giao ma trận circulant đối xứng |
 | 7 | Tuyển tập OLP | SVD ma trận đối xứng cấp 2 | Tuyển chọn OLP | - | ⭐⭐ | | | Mối quan hệ giữa giá trị kỳ dị và giá trị riêng |
 | 8 | Nâng cao OLP | Giả nghịch đảo Moore-Penrose | Tuyển tập OLP | - | ⭐⭐⭐ | | | Tính $A^+ = V \Sigma^+ U^T$ và 4 hệ thức Penrose |
 | 9 | Nâng cao OLP | Chuẩn ma trận từ SVD | Tuyển tập OLP | - | ⭐⭐ | | | Chuẩn phổ $\|A\|_2 = \sigma_1$ và chuẩn Frobenius |

@@ -28,10 +28,10 @@ related:
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
 | 1 | DS 2026 Tuần 3 | Dạng chuẩn tắc Smith trên $\mathbb{Z}$ | *(Chưa có PDF: `Đại trên lớp tuần 3 (Module).pdf`)* | 5 | ⭐⭐⭐ | | | Ma trận quan hệ suy biến hạng 1 |
 | 2 | DS 2026 Tuần 3 | Cấu trúc $K[x]$-module của ma trận quay | *(Chưa có PDF: `Đại trên lớp tuần 3 (Module).pdf`)* | 6 | ⭐⭐⭐ | | | Smith form của $xI - A$ trên $\mathbb{R}[x]$ |
-| 3 | Kỷ yếu 2023 | ĐS Bảng A C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐⭐ | | | Tìm nhân tử bất biến của nhóm thương $\mathbb{Z}^4 / N$ |
-| 4 | Kỷ yếu 2022 | ĐS Bảng B C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=28]] | 28 | ⭐⭐⭐ | | | Phân tích module con xoắn và phần tự do |
-| 5 | Kỷ yếu 2019 | ĐS Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐⭐ | | | Smith form của khối Jordan $J_3(\lambda)$ trên $K[x]$ |
-| 6 | Kỷ yếu 2018 | ĐS Bảng B C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Xác định hạng tự do $r = n - \text{rank}(A)$ |
+| 3 | Kỷ yếu 2023 | ĐS Bảng A C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=16|OTSV2023_Ky_yeu.pdf]] | 16 | ⭐⭐⭐ | | | Tìm nhân tử bất biến của nhóm thương $\mathbb{Z}^4 / N$ |
+| 4 | Kỷ yếu 2022 | ĐS Bảng B C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=28|OTSV2022_Ky_yeu.pdf]] | 28 | ⭐⭐⭐ | | | Phân tích module con xoắn và phần tự do |
+| 5 | Kỷ yếu 2019 | ĐS Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=16|OTSV2019_Ky_yeu.pdf]] | 16 | ⭐⭐⭐ | | | Smith form của khối Jordan $J_3(\lambda)$ trên $K[x]$ |
+| 6 | Kỷ yếu 2018 | ĐS Bảng B C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=14|OTSV2018_Ky_yeu.pdf]] | 14 | ⭐⭐⭐ | | | Xác định hạng tự do $r = n - \text{rank}(A)$ |
 | 7 | Tuyển tập OLP | Module với 1 quan hệ trên $\mathbb{Z}^3$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | $M = \mathbb{Z}^3 / \langle(6, 10, 15)\rangle \cong \mathbb{Z}^2$ |
 | 8 | Tuyển tập OLP | Phân loại tất cả nhóm Abel cấp 72 | Tuyển chọn OLP | - | ⭐⭐ | | | 6 nhóm qua nhân tử bất biến |
 | 9 | Nâng cao OLP | Phân rã xyclic của toán tử lũy linh | Tuyển tập OLP | - | ⭐⭐⭐ | | | $K[x]$-module của ma trận lũy linh bậc $n$ |

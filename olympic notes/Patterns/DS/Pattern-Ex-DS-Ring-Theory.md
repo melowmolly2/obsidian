@@ -27,10 +27,10 @@ related:
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
 | 1 | DS 2026 Tuần 2 | Vành số nguyên Gauss $\mathbb{Z}[i]$ là PID | *(Chưa có PDF: `Đại trên lớp tuần 2 (Ring Theory).pdf`)* | 5 | ⭐⭐⭐ | | | Dùng hàm chuẩn Euclid $N(z) = a^2+b^2$ |
 | 2 | DS 2026 Tuần 2 | Phân loại toàn bộ Iđêan của $\mathbb{Z}[x]$ | *(Chưa có PDF: `Đại trên lớp tuần 2 (Ring Theory).pdf`)* | 6 | ⭐⭐⭐ | | | 4 loại iđêan nguyên tố và iđêan tối đại |
-| 3 | Kỷ yếu 2023 | ĐS Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=10]] | 10 | ⭐⭐⭐ | | | Bản địa hóa vành $\mathbb{Z}_{(2)}$ tại số nguyên tố 2 |
-| 4 | Kỷ yếu 2022 | ĐS Bảng B C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐ | | | Định lý Thặng dư Trung Hoa trên $\mathbb{Q}[x]$ |
-| 5 | Kỷ yếu 2019 | ĐS Bảng A C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐ | | | Điều kiện ACC và tính hữu hạn sinh vành Noether |
-| 6 | Kỷ yếu 2018 | ĐS Bảng B C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=10]] | 10 | ⭐⭐ | | | Trường phân thức của $\mathbb{Z}[x]/(x^2+1)$ |
+| 3 | Kỷ yếu 2023 | ĐS Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=10|OTSV2023_Ky_yeu.pdf]] | 10 | ⭐⭐⭐ | | | Bản địa hóa vành $\mathbb{Z}_{(2)}$ tại số nguyên tố 2 |
+| 4 | Kỷ yếu 2022 | ĐS Bảng B C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=18|OTSV2022_Ky_yeu.pdf]] | 18 | ⭐⭐⭐ | | | Định lý Thặng dư Trung Hoa trên $\mathbb{Q}[x]$ |
+| 5 | Kỷ yếu 2019 | ĐS Bảng A C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=18|OTSV2019_Ky_yeu.pdf]] | 18 | ⭐⭐⭐ | | | Điều kiện ACC và tính hữu hạn sinh vành Noether |
+| 6 | Kỷ yếu 2018 | ĐS Bảng B C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=10|OTSV2018_Ky_yeu.pdf]] | 10 | ⭐⭐ | | | Trường phân thức của $\mathbb{Z}[x]/(x^2+1)$ |
 | 7 | Tuyển tập OLP | Vành $\mathbb{Z}[\sqrt{-5}]$ không phải là UFD | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Hai phân tích bất khả quy khác nhau của số 6 |
 | 8 | Tuyển tập OLP | Iđêan $(2, x)$ không chính trong $\mathbb{Z}[x]$ | Tuyển chọn OLP | - | ⭐⭐ | | | Chứng minh $\mathbb{Z}[x]$ là UFD nhưng không là PID |
 | 9 | Tuyển tập OLP | Cấu trúc vành địa phương $\mathbb{Z}_{(p)}$ | Tuyển chọn OLP | - | ⭐⭐ | | | Tập các phần tử không khả nghịch là iđêan tối đại |

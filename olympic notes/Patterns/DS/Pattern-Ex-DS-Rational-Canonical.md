@@ -28,10 +28,10 @@ related:
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
 | 1 | DS 2026 Tuần 2 | Dạng chuẩn tắc Hữu tỷ ma trận cấp 3 | *(Chưa có PDF: `Đại trên lớp tuần 2 (Rational Canonical).pdf`)* | 5 | ⭐⭐⭐ | | | Khối Jordan cấp 3 chuyển sang ma trận bạn đồng hành |
 | 2 | DS 2026 Tuần 2 | Tìm nhân tử bất biến của ma trận $3 \times 3$ | *(Chưa có PDF: `Đại trên lớp tuần 2 (Rational Canonical).pdf`)* | 6 | ⭐⭐⭐ | | | Định thức con $\Delta_j(x)$ của $xI - A$ |
-| 3 | Kỷ yếu 2023 | ĐS Bảng A C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=8]] | 8 | ⭐⭐⭐ | | | Dạng chuẩn Smith trên $\mathbb{Q}[x]$ của ma trận companion |
-| 4 | Kỷ yếu 2022 | ĐS Bảng B C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Điều kiện cần và đủ tồn tại vector xyclic |
-| 5 | Kỷ yếu 2019 | ĐS Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐⭐ | | | Mối quan hệ giữa dạng chuẩn Hữu tỷ và dạng chuẩn Jordan |
-| 6 | Kỷ yếu 2018 | ĐS Bảng B C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐ | | | Đa thức tối tiểu của ma trận gồm 2 khối Jordan cấp 2 |
+| 3 | Kỷ yếu 2023 | ĐS Bảng A C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=8|OTSV2023_Ky_yeu.pdf]] | 8 | ⭐⭐⭐ | | | Dạng chuẩn Smith trên $\mathbb{Q}[x]$ của ma trận companion |
+| 4 | Kỷ yếu 2022 | ĐS Bảng B C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=14|OTSV2022_Ky_yeu.pdf]] | 14 | ⭐⭐⭐ | | | Điều kiện cần và đủ tồn tại vector xyclic |
+| 5 | Kỷ yếu 2019 | ĐS Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=16|OTSV2019_Ky_yeu.pdf]] | 16 | ⭐⭐⭐ | | | Mối quan hệ giữa dạng chuẩn Hữu tỷ và dạng chuẩn Jordan |
+| 6 | Kỷ yếu 2018 | ĐS Bảng B C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=14|OTSV2018_Ky_yeu.pdf]] | 14 | ⭐⭐ | | | Đa thức tối tiểu của ma trận gồm 2 khối Jordan cấp 2 |
 | 7 | Tuyển tập OLP | RCF của ma trận lũy linh chỉ số 3 | Tuyển chọn OLP | - | ⭐⭐ | | | Ma trận bạn đồng hành của $x^3$ |
 | 8 | Tuyển tập OLP | Xây dựng tường minh vector xyclic | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Ma trận đường chéo có giá trị riêng đôi một phân biệt |
 | 9 | Nâng cao OLP | Chuyển đổi Ước nguyên tố sang Dạng Jordan | Tuyển tập OLP | - | ⭐⭐⭐ | | | Phân tích nhân tử bất biến trên $\mathbb{C}$ |

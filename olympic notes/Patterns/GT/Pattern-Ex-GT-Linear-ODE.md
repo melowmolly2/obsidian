@@ -27,13 +27,13 @@ related:
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
 | 1 | GT 2026 Tuần 1 | PTVP tuyến tính cấp hai dao động điều hòa $y'' + 4y = 0$ | *(Chưa có PDF: `Giải tích tuần 1 (PTVP).pdf`)* | 3 | ⭐⭐ | | | Cặp nghiệm thuần nhất $\cos 2x, \sin 2x$ |
-| 2 | GT 2026 Tuần 2 | Phương pháp hệ số bất định có cộng hưởng $y'' - 3y' + 2y = e^{2x}$ | ![[olympic notes/2026/pdf_sources/Giải tích tuần 2 (Đạo hàm).pdf#page=6]] | 6 | ⭐⭐⭐ | | | Nhân thêm $x^s$ ($s = 1$) |
+| 2 | GT 2026 Tuần 2 | Phương pháp hệ số bất định có cộng hưởng $y'' - 3y' + 2y = e^{2x}$ | [[olympic notes/2026/pdf_sources/Giải tích tuần 2 (Đạo hàm).pdf#page=6|Giải tích tuần 2 (Đạo hàm).pdf]] | 6 | ⭐⭐⭐ | | | Nhân thêm $x^s$ ($s = 1$) |
 | 3 | GT 2026 Tuần 1 | Phương trình Euler-Cauchy $x^2 y'' + 3x y' + y = \frac{1}{x}$ | *(Chưa có PDF: `Giải tích tuần 1 (PTVP).pdf`)* | 5 | ⭐⭐⭐ | | | Đổi biến $x = e^t$, $x^2 y'' = z'' - z'$ |
-| 4 | Kỷ yếu 2023 | GT Bảng A C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Hệ PTVP khối Jordan, $e^{At} = e^{\lambda t}(I + Nt)$ |
-| 5 | Kỷ yếu 2022 | GT Bảng B C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=22]] | 22 | ⭐⭐⭐ | | | Biến thiên hằng số $y'' + y = \sec x$ |
-| 6 | Kỷ yếu 2019 | GT Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐⭐ | | | Ổn định nghiệm tiệm cận qua giá trị riêng âm |
-| 7 | Kỷ yếu 2018 | GT Bảng B C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Công thức Liouville-Abel cho Wronskian |
-| 8 | `Tai Lieu Giai Tich.pdf` | Cặp nghiệm cơ bản của phương trình biến thiên hệ số | ![[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=60]] | 60 | ⭐⭐⭐ | | | Tìm $y_2$ khi biết $y_1$ qua Wronskian |
+| 4 | Kỷ yếu 2023 | GT Bảng A C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=14|OTSV2023_Ky_yeu.pdf]] | 14 | ⭐⭐⭐ | | | Hệ PTVP khối Jordan, $e^{At} = e^{\lambda t}(I + Nt)$ |
+| 5 | Kỷ yếu 2022 | GT Bảng B C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=22|OTSV2022_Ky_yeu.pdf]] | 22 | ⭐⭐⭐ | | | Biến thiên hằng số $y'' + y = \sec x$ |
+| 6 | Kỷ yếu 2019 | GT Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=12|OTSV2019_Ky_yeu.pdf]] | 12 | ⭐⭐⭐ | | | Ổn định nghiệm tiệm cận qua giá trị riêng âm |
+| 7 | Kỷ yếu 2018 | GT Bảng B C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=14|OTSV2018_Ky_yeu.pdf]] | 14 | ⭐⭐⭐ | | | Công thức Liouville-Abel cho Wronskian |
+| 8 | `Tai Lieu Giai Tich.pdf` | Cặp nghiệm cơ bản của phương trình biến thiên hệ số | [[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=60|Tai Lieu Giai Tich.pdf]] | 60 | ⭐⭐⭐ | | | Tìm $y_2$ khi biết $y_1$ qua Wronskian |
 | 9 | Đề thi OLP Tuyển chọn | Hệ PTVP dao động ghép đôi $\mathbf{x}' = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}\mathbf{x}$ | Tuyển chọn OLP | - | ⭐⭐ | | | Ma trận quay trực giao $e^{At}$ |
 | 10 | Đề thi OLP Nâng cao | Khử vế phải không sơ cấp cấp ba $y''' + y' = \sec x$ qua biến thiên hằng số | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Cramer cấp 3 cho Wronskian |
 

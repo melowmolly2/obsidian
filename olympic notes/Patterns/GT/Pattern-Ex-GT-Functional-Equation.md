@@ -27,14 +27,14 @@ related:
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
 | 1 | GT 2026 Tuần 5 | Cauchy Mũ kết hợp điều kiện giới hạn $\lim_{x\to 0} f(x)/x = 0$ | *(Chưa có PDF: `Giải tích btvn tuần 5.pdf`)* | 2 | ⭐⭐⭐ | | | $f(0)\in\{0, 1\}$, nghiệm $f\equiv 0$ |
-| 2 | GT 2026 Tuần 6 | Phương trình Cauchy Logarit $f(y/x) = f(y) - f(x)$ trên $\mathbb{R}^*$ | ![[olympic notes/2026/pdf_sources/Giải tích tuần 6.pdf#page=3]] | 3 | ⭐⭐⭐ | | | Nghiệm $f(x) = c\ln\|x\|$ |
-| 3 | Kỷ yếu 2022 | GT Bảng A C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐ | | | Cauchy cộng tính liên tục tại $x_0 = 1$ |
+| 2 | GT 2026 Tuần 6 | Phương trình Cauchy Logarit $f(y/x) = f(y) - f(x)$ trên $\mathbb{R}^*$ | [[olympic notes/2026/pdf_sources/Giải tích tuần 6.pdf#page=3|Giải tích tuần 6.pdf]] | 3 | ⭐⭐⭐ | | | Nghiệm $f(x) = c\ln\|x\|$ |
+| 3 | Kỷ yếu 2022 | GT Bảng A C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=18|OTSV2022_Ky_yeu.pdf]] | 18 | ⭐⭐⭐ | | | Cauchy cộng tính liên tục tại $x_0 = 1$ |
 | 4 | Kỷ yếu 2020 | GT Bảng B C2 | *(Chưa có PDF: `OTSV2020_Ky_yeu.pdf`)* | 20 | ⭐⭐⭐ | | | $f(x)f(y) = f(x+y)$, $f\not\equiv 0 \implies f(x) = a^x$ |
-| 5 | Kỷ yếu 2018 | GT Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=10]] | 10 | ⭐⭐⭐⭐ | | | $f(x^2 + y^2) = f(x^2) + f(y^2)$ |
-| 6 | Kỷ yếu 2015 | GT Bảng A C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2015_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | $f(x+y) = f(x) + f(y) + 2xy$ |
-| 7 | `Giai Tich - Van Phu Quoc - Tap 2.pdf` | Phương trình hàm D'Alembert $f(x+y)+f(x-y)=2f(x)f(y)$ | ![[olympic notes/tong hop bai giang/pdf_sources/Giai Tich - Van Phu Quoc - Tap 2.pdf#page=80]] | 80 | ⭐⭐⭐⭐ | | | Nghiệm lượng giác & Hyperbolic |
-| 8 | `bai giang ve ham so.pdf` | Phương trình hàm Jensen $f(\frac{x+y}{2}) = \frac{f(x)+f(y)}{2}$ | ![[olympic notes/tong hop bai giang/pdf_sources/bai giang ve ham so.pdf#page=35]] | 35 | ⭐⭐ | | | Nghiệm afin $f(x) = ax + b$ |
-| 9 | Đoàn Chí GT2 | Phương trình tích phân Volterra đạo hàm đưa về PTVP | ![[olympic notes/sach & de thi/pdf_sources/Bai Tap Giai Tich Tap 2-Doan Chi.pdf#page=40]] | 40 | ⭐⭐⭐ | | | $f(x) = x + \int_0^x f(t) dt$ |
+| 5 | Kỷ yếu 2018 | GT Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=10|OTSV2018_Ky_yeu.pdf]] | 10 | ⭐⭐⭐⭐ | | | $f(x^2 + y^2) = f(x^2) + f(y^2)$ |
+| 6 | Kỷ yếu 2015 | GT Bảng A C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2015_Ky_yeu.pdf#page=14|OTSV2015_Ky_yeu.pdf]] | 14 | ⭐⭐⭐ | | | $f(x+y) = f(x) + f(y) + 2xy$ |
+| 7 | `Giai Tich - Van Phu Quoc - Tap 2.pdf` | Phương trình hàm D'Alembert $f(x+y)+f(x-y)=2f(x)f(y)$ | [[olympic notes/tong hop bai giang/pdf_sources/Giai Tich - Van Phu Quoc - Tap 2.pdf#page=80|Giai Tich - Van Phu Quoc - Tap 2.pdf]] | 80 | ⭐⭐⭐⭐ | | | Nghiệm lượng giác & Hyperbolic |
+| 8 | `bai giang ve ham so.pdf` | Phương trình hàm Jensen $f(\frac{x+y}{2}) = \frac{f(x)+f(y)}{2}$ | [[olympic notes/tong hop bai giang/pdf_sources/bai giang ve ham so.pdf#page=35|bai giang ve ham so.pdf]] | 35 | ⭐⭐ | | | Nghiệm afin $f(x) = ax + b$ |
+| 9 | Đoàn Chí GT2 | Phương trình tích phân Volterra đạo hàm đưa về PTVP | [[olympic notes/sach & de thi/pdf_sources/Bai Tap Giai Tich Tap 2-Doan Chi.pdf#page=40|Bai Tap Giai Tich Tap 2-Doan Chi.pdf]] | 40 | ⭐⭐⭐ | | | $f(x) = x + \int_0^x f(t) dt$ |
 | 10 | Tuyển tập OLP | Khử đa thức hỗn hợp bậc 3: $f(x+y) = f(x) + f(y) + x^2y + xy^2$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Đặt $g(x) = f(x) - x^3/3$ |
 
 ---

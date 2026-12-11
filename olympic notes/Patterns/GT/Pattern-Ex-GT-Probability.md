@@ -26,11 +26,11 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | Kỷ yếu 2023 | GT Bảng A C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=24]] | 24 | ⭐⭐⭐ | | | Ứng dụng CLT tính giới hạn xác suất |
-| 2 | Kỷ yếu 2022 | GT Bảng B C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=28]] | 28 | ⭐⭐⭐ | | | Martingale và Định lý dừng Doob |
-| 3 | Kỷ yếu 2019 | GT Bảng A C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐ | | | Kỳ vọng có điều kiện $E[X \mid X + Y]$ |
-| 4 | Kỷ yếu 2018 | GT Bảng B C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐ | | | Luật Số Lớn tính giới hạn tích phân đa biến |
-| 5 | `Tai Lieu Giai Tich.pdf` | Bất đẳng thức Chebyshev và luật số lớn yếu | ![[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=110]] | 110 | ⭐⭐ | | | Đánh giá xác suất độ lệch |
+| 1 | Kỷ yếu 2023 | GT Bảng A C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=24|OTSV2023_Ky_yeu.pdf]] | 24 | ⭐⭐⭐ | | | Ứng dụng CLT tính giới hạn xác suất |
+| 2 | Kỷ yếu 2022 | GT Bảng B C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=28|OTSV2022_Ky_yeu.pdf]] | 28 | ⭐⭐⭐ | | | Martingale và Định lý dừng Doob |
+| 3 | Kỷ yếu 2019 | GT Bảng A C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=18|OTSV2019_Ky_yeu.pdf]] | 18 | ⭐⭐⭐ | | | Kỳ vọng có điều kiện $E[X \mid X + Y]$ |
+| 4 | Kỷ yếu 2018 | GT Bảng B C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=14|OTSV2018_Ky_yeu.pdf]] | 14 | ⭐⭐ | | | Luật Số Lớn tính giới hạn tích phân đa biến |
+| 5 | `Tai Lieu Giai Tich.pdf` | Bất đẳng thức Chebyshev và luật số lớn yếu | [[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=110|Tai Lieu Giai Tich.pdf]] | 110 | ⭐⭐ | | | Đánh giá xác suất độ lệch |
 | 6 | Tuyển tập OLP | Giới hạn tiệm cận của giá trị cực đại $\frac{\max X_i}{\ln n} \to 1$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Phân phối cực trị Gumbel |
 | 7 | Tuyển tập OLP | Tính $\lim_{n \to \infty} e^{-n} \sum_{k=0}^n \frac{n^k}{k!} = \frac{1}{2}$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | CLT cho chuỗi Poisson |
 | 8 | Tuyển tập OLP | Quá trình ngẫu nhiên và thời gian dừng phá sản | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Bước ngẫu nhiên đối xứng |

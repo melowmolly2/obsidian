@@ -27,10 +27,10 @@ related:
 | 1 | GT 2026 Tuần 4 | MCT cơ bản | *(Chưa có PDF: `Giải tích trên lớp tuần 4 (Đo lường Lebesgue).pdf`)* | 3 | ⭐⭐ | | | $\lim \int f_n$, $f_n \uparrow$ |
 | 2 | GT 2026 Tuần 5 | DCT cơ bản | *(Chưa có PDF: `Giải tích trên lớp tuần 5 (Đo lường Lebesgue tiếp).pdf`)* | 4 | ⭐⭐⭐ | | | Tìm hàm chặn $g \in L^1$ |
 | 3 | GT 2026 Tuần 5 | Fatou lemma | *(Chưa có PDF: `Giải tích trên lớp tuần 5 (Đo lường Lebesgue tiếp).pdf`)* | 6 | ⭐⭐ | | | Bất đẳng thức $\int \liminf \le \liminf \int$ |
-| 4 | Kỷ yếu 2023 | Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐⭐ | | | DCT + Fubini |
-| 5 | Kỷ yếu 2022 | Bảng B C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=22]] | 22 | ⭐⭐⭐⭐ | | | L^p spaces, Hölder, Minkowski |
-| 6 | Kỷ yếu 2019 | Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Fubini-Tonelli đổi thứ tự tích phân |
-| 7 | `Tai Lieu Giai Tich.pdf` | Chương đo lường | ![[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=90]] | 90 | ⭐⭐ | | | Các bài tập MCT, DCT, Fatou cơ bản |
+| 4 | Kỷ yếu 2023 | Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=16|OTSV2023_Ky_yeu.pdf]] | 16 | ⭐⭐⭐ | | | DCT + Fubini |
+| 5 | Kỷ yếu 2022 | Bảng B C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=22|OTSV2022_Ky_yeu.pdf]] | 22 | ⭐⭐⭐⭐ | | | L^p spaces, Hölder, Minkowski |
+| 6 | Kỷ yếu 2019 | Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=14|OTSV2019_Ky_yeu.pdf]] | 14 | ⭐⭐⭐ | | | Fubini-Tonelli đổi thứ tự tích phân |
+| 7 | `Tai Lieu Giai Tich.pdf` | Chương đo lường | [[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=90|Tai Lieu Giai Tich.pdf]] | 90 | ⭐⭐ | | | Các bài tập MCT, DCT, Fatou cơ bản |
 
 ---
 

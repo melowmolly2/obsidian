@@ -24,14 +24,14 @@ related:
 
 | STT | Nguồn | Bài | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|-----|----------|-------|--------|------------|----------|-------------|
-| 1 | GT 2026 Đợt 2 | Bài M-test 1 | ![[olympic notes/2026/pdf_sources/lý thuyết chuỗi, dày hàm, chuổi hàm.pdf#page=5]] | 5 | ⭐⭐ | | | $\sum \frac{\sin nx}{n^2}$ |
-| 2 | GT 2026 Đợt 2 | Bài M-test 2 | ![[olympic notes/2026/pdf_sources/lý thuyết chuỗi, dày hàm, chuổi hàm.pdf#page=6]] | 6 | ⭐⭐ | | | $\sum \frac{x^n}{n^2}$ trên $[0,1]$ |
-| 3 | GT 2026 Tuần 6 | Bài limit-int | ![[olympic notes/2026/pdf_sources/Giải tích trên lớp tuần 5 (Chuỗi số, dãy hàm và chuối hàm).pdf#page=3]] | 3 | ⭐⭐⭐ | | | $\int_0^1 \frac{nx}{1+n^2x^2}dx$ |
-| 4 | Kỷ yếu 2022 | GT Bảng A C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=20]] | 20 | ⭐⭐⭐ | | | $\lim \int_0^1 f_n$, $f_n$ liên tục |
-| 5 | Kỷ yếu 2019 | GT Bảng B C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐⭐⭐ | | | $\frac{d}{dx}\sum f_n$, đổi limit-đạo hàm |
-| 6 | Kỷ yếu 2018 | GT Bảng A C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | $f_n(x)=x^n/(1+x^n)$ |
-| 7 | `Ly Thuyet Chuoi.pdf` | Chương 4 | ![[olympic notes/tong hop bai giang/pdf_sources/Ly Thuyet Chuoi.pdf#page=50]] | 50 | ⭐⭐ | | | M-test, Dirichlet, Abel test |
-| 8 | `lý thuyết chuỗi, dày hàm, chuổi hàm.pdf` | Bài tập 4.1-4.10 | ![[olympic notes/2026/pdf_sources/lý thuyết chuỗi, dày hàm, chuổi hàm.pdf]] | - | ⭐⭐ | | | Các bài M-test cơ bản |
+| 1 | GT 2026 Đợt 2 | Bài M-test 1 | [[olympic notes/2026/pdf_sources/lý thuyết chuỗi, dày hàm, chuổi hàm.pdf#page=5|lý thuyết chuỗi, dày hàm, chuổi hàm.pdf]] | 5 | ⭐⭐ | | | $\sum \frac{\sin nx}{n^2}$ |
+| 2 | GT 2026 Đợt 2 | Bài M-test 2 | [[olympic notes/2026/pdf_sources/lý thuyết chuỗi, dày hàm, chuổi hàm.pdf#page=6|lý thuyết chuỗi, dày hàm, chuổi hàm.pdf]] | 6 | ⭐⭐ | | | $\sum \frac{x^n}{n^2}$ trên $[0,1]$ |
+| 3 | GT 2026 Tuần 6 | Bài limit-int | [[olympic notes/2026/pdf_sources/Giải tích trên lớp tuần 5 (Chuỗi số, dãy hàm và chuối hàm).pdf#page=3|Giải tích trên lớp tuần 5 (Chuỗi số, dãy hàm và chuối hàm).pdf]] | 3 | ⭐⭐⭐ | | | $\int_0^1 \frac{nx}{1+n^2x^2}dx$ |
+| 4 | Kỷ yếu 2022 | GT Bảng A C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=20|OTSV2022_Ky_yeu.pdf]] | 20 | ⭐⭐⭐ | | | $\lim \int_0^1 f_n$, $f_n$ liên tục |
+| 5 | Kỷ yếu 2019 | GT Bảng B C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=16|OTSV2019_Ky_yeu.pdf]] | 16 | ⭐⭐⭐⭐ | | | $\frac{d}{dx}\sum f_n$, đổi limit-đạo hàm |
+| 6 | Kỷ yếu 2018 | GT Bảng A C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=14|OTSV2018_Ky_yeu.pdf]] | 14 | ⭐⭐⭐ | | | $f_n(x)=x^n/(1+x^n)$ |
+| 7 | `Ly Thuyet Chuoi.pdf` | Chương 4 | [[olympic notes/tong hop bai giang/pdf_sources/Ly Thuyet Chuoi.pdf#page=50|Ly Thuyet Chuoi.pdf]] | 50 | ⭐⭐ | | | M-test, Dirichlet, Abel test |
+| 8 | `lý thuyết chuỗi, dày hàm, chuổi hàm.pdf` | Bài tập 4.1-4.10 | [[olympic notes/2026/pdf_sources/lý thuyết chuỗi, dày hàm, chuổi hàm.pdf|lý thuyết chuỗi, dày hàm, chuổi hàm.pdf]] | - | ⭐⭐ | | | Các bài M-test cơ bản |
 
 ---
 

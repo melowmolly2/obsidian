@@ -26,13 +26,13 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | GT 2026 Tuần 2 | Khảo sát tính lồi qua đạo hàm cấp hai $f''(x) \ge 0$ | ![[olympic notes/2026/pdf_sources/Giải tích tuần 2 (Đạo hàm).pdf#page=4]] | 4 | ⭐⭐ | | | $f(x) = x^4 - 4x^3 + 6x^2$ |
-| 2 | GT 2026 Tuần 3 | Bài toán tối ưu góc nhìn cực đại (Viewing Angle) | ![[olympic notes/2026/pdf_sources/Giải tích tuần 3 (Đạo hàm (tiếp theo)).pdf#page=5]] | 5 | ⭐⭐⭐ | | | Cực trị hàm lượng giác $\arctan$ |
-| 3 | Kỷ yếu 2023 | GT Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐ | | | Bất đẳng thức Jensen dạng $\sum \frac{a}{b+c} \ge \frac{3}{2}$ |
-| 4 | Kỷ yếu 2022 | GT Bảng B C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=26]] | 26 | ⭐⭐⭐ | | | Điều kiện lồi của hàm lũy thừa $x^p$ |
-| 5 | Kỷ yếu 2019 | GT Bảng A C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=10]] | 10 | ⭐⭐⭐ | | | Phương pháp tiếp tuyến $e^x \ge 1 + x$ |
-| 6 | `bai giang ve ham so.pdf` | Bổ đề ba dây cung và tính liên tục hàm lồi | ![[olympic notes/tong hop bai giang/pdf_sources/bai giang ve ham so.pdf#page=40]] | 40 | ⭐⭐ | | | Dây cung $f(\lambda x + (1-\lambda)y)$ |
-| 7 | Đoàn Chí GT2 | Bất đẳng thức Jensen tích phân trên đoạn $[a, b]$ | ![[olympic notes/sach & de thi/pdf_sources/Bai Tap Giai Tich Tap 2-Doan Chi.pdf#page=25]] | 25 | ⭐⭐⭐ | | | $f(\frac{1}{b-a}\int g) \le \frac{1}{b-a}\int f(g)$ |
+| 1 | GT 2026 Tuần 2 | Khảo sát tính lồi qua đạo hàm cấp hai $f''(x) \ge 0$ | [[olympic notes/2026/pdf_sources/Giải tích tuần 2 (Đạo hàm).pdf#page=4|Giải tích tuần 2 (Đạo hàm).pdf]] | 4 | ⭐⭐ | | | $f(x) = x^4 - 4x^3 + 6x^2$ |
+| 2 | GT 2026 Tuần 3 | Bài toán tối ưu góc nhìn cực đại (Viewing Angle) | [[olympic notes/2026/pdf_sources/Giải tích tuần 3 (Đạo hàm (tiếp theo)).pdf#page=5|Giải tích tuần 3 (Đạo hàm (tiếp theo)).pdf]] | 5 | ⭐⭐⭐ | | | Cực trị hàm lượng giác $\arctan$ |
+| 3 | Kỷ yếu 2023 | GT Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=18|OTSV2023_Ky_yeu.pdf]] | 18 | ⭐⭐⭐ | | | Bất đẳng thức Jensen dạng $\sum \frac{a}{b+c} \ge \frac{3}{2}$ |
+| 4 | Kỷ yếu 2022 | GT Bảng B C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=26|OTSV2022_Ky_yeu.pdf]] | 26 | ⭐⭐⭐ | | | Điều kiện lồi của hàm lũy thừa $x^p$ |
+| 5 | Kỷ yếu 2019 | GT Bảng A C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=10|OTSV2019_Ky_yeu.pdf]] | 10 | ⭐⭐⭐ | | | Phương pháp tiếp tuyến $e^x \ge 1 + x$ |
+| 6 | `bai giang ve ham so.pdf` | Bổ đề ba dây cung và tính liên tục hàm lồi | [[olympic notes/tong hop bai giang/pdf_sources/bai giang ve ham so.pdf#page=40|bai giang ve ham so.pdf]] | 40 | ⭐⭐ | | | Dây cung $f(\lambda x + (1-\lambda)y)$ |
+| 7 | Đoàn Chí GT2 | Bất đẳng thức Jensen tích phân trên đoạn $[a, b]$ | [[olympic notes/sach & de thi/pdf_sources/Bai Tap Giai Tich Tap 2-Doan Chi.pdf#page=25|Bai Tap Giai Tich Tap 2-Doan Chi.pdf]] | 25 | ⭐⭐⭐ | | | $f(\frac{1}{b-a}\int g) \le \frac{1}{b-a}\int f(g)$ |
 | 8 | Chuyên sâu | Bất đẳng thức trội Karamata (Majorization) | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | So sánh hai bộ số có quan hệ trội |
 | 9 | Chuyên sâu | Bất đẳng thức lồi Popoviciu cho 3 biến | Tuyển chọn OLP | - | ⭐⭐⭐ | | | $f(x)+f(y)+f(z)+3f(\frac{x+y+z}{3}) \ge 2\sum f(\frac{x+y}{2})$ |
 | 10 | Chuyên sâu | Biến đổi liên hợp lồi Legendre-Fenchel & BĐT Young | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | $f^*(y) = \sup_x (xy - f(x))$ |

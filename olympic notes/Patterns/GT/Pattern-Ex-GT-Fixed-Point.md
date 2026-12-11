@@ -26,16 +26,16 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | GT 2026 Tuần 1 | Điểm bất động của hàm đối hợp liên tục $f(f(x)) = x$ | ![[olympic notes/2026/pdf_sources/Giải tích tuần 1 (Tính liên tục của hàm số).pdf#page=2]] | 2 | ⭐⭐ | | | Xét hàm $g(x) = f(x) - x$ |
-| 2 | GT 2026 Tuần 1 | Chứng minh đơn ánh liên tục trên khoảng luôn đơn điệu ngặt | ![[olympic notes/2026/pdf_sources/Giải tích tuần 1 (Tính liên tục của hàm số).pdf#page=2]] | 2 | ⭐⭐ | | | Phản chứng qua IVT |
-| 3 | GT 2026 Tuần 1 | Điểm bất động duy nhất với điều kiện giãn khoảng cách $|f(x)-f(y)| > |x-y|$ | ![[olympic notes/2026/pdf_sources/Giải tích tuần 1 (Tính liên tục của hàm số).pdf#page=3]] | 3 | ⭐⭐⭐ | | | Brouwer tồn tại, giãn duy nhất |
-| 4 | GT 2026 Tuần 1 | Phản ví dụ hàm chu kỳ 3 $f(f(f(x))) = x$ không nhất thiết đồng nhất | ![[olympic notes/2026/pdf_sources/Giải tích tuần 1 (Tính liên tục của hàm số).pdf#page=3]] | 3 | ⭐⭐⭐⭐ | | | Phân tuyến tính / phép quay $120^\circ$ |
-| 5 | GT 2026 Tuần 1 | Bất đẳng thức tích hàm $f(x)f(2x) \le 0$ và tính triệt tiêu | ![[olympic notes/2026/pdf_sources/Giải tích tuần 1 (Tính liên tục của hàm số).pdf#page=4]] | 4 | ⭐⭐⭐ | | | Lặp $x/2^k \to 0$ |
-| 6 | GT 2026 Tuần 1 (Trên lớp) | Bất đẳng thức hàm co $f(x) \le f(\sin x)$ suy ra hàm hằng | ![[olympic notes/2026/pdf_sources/Giải tích trên lớp tuần 1 (Dãy số và hàm số).pdf#page=2]] | 2 | ⭐⭐ | | | Dãy lặp $\sin^{(n)}(x) \to 0$ |
-| 7 | Kỷ yếu 2018 | GT Bảng A C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=8]] | 8 | ⭐⭐⭐ | | | Brouwer 1D cho hàm $f: [0, 1] \to [0, 1]$ |
-| 8 | Kỷ yếu 2015 | GT Bảng B C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2015_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐⭐ | | | Chứng minh không tồn tại hàm liên tục $f(f(x)) = -x$ |
-| 9 | Kỷ yếu 2022 | GT Bảng A C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐ | | | Phương trình hàm Cauchy liên tục tại một điểm |
-| 10 | `bai giang ve ham so.pdf` | Nguyên lý ánh xạ co Banach trên $\mathbb{R}$ | ![[olympic notes/tong hop bai giang/pdf_sources/bai giang ve ham so.pdf#page=15]] | 15 | ⭐⭐ | | | Tốc độ hội tụ cấp số nhân |
+| 1 | GT 2026 Tuần 1 | Điểm bất động của hàm đối hợp liên tục $f(f(x)) = x$ | [[olympic notes/2026/pdf_sources/Giải tích tuần 1 (Tính liên tục của hàm số).pdf#page=2|Giải tích tuần 1 (Tính liên tục của hàm số).pdf]] | 2 | ⭐⭐ | | | Xét hàm $g(x) = f(x) - x$ |
+| 2 | GT 2026 Tuần 1 | Chứng minh đơn ánh liên tục trên khoảng luôn đơn điệu ngặt | [[olympic notes/2026/pdf_sources/Giải tích tuần 1 (Tính liên tục của hàm số).pdf#page=2|Giải tích tuần 1 (Tính liên tục của hàm số).pdf]] | 2 | ⭐⭐ | | | Phản chứng qua IVT |
+| 3 | GT 2026 Tuần 1 | Điểm bất động duy nhất với điều kiện giãn khoảng cách $|f(x)-f(y)| > |x-y|$ | [[olympic notes/2026/pdf_sources/Giải tích tuần 1 (Tính liên tục của hàm số).pdf#page=3|Giải tích tuần 1 (Tính liên tục của hàm số).pdf]] | 3 | ⭐⭐⭐ | | | Brouwer tồn tại, giãn duy nhất |
+| 4 | GT 2026 Tuần 1 | Phản ví dụ hàm chu kỳ 3 $f(f(f(x))) = x$ không nhất thiết đồng nhất | [[olympic notes/2026/pdf_sources/Giải tích tuần 1 (Tính liên tục của hàm số).pdf#page=3|Giải tích tuần 1 (Tính liên tục của hàm số).pdf]] | 3 | ⭐⭐⭐⭐ | | | Phân tuyến tính / phép quay $120^\circ$ |
+| 5 | GT 2026 Tuần 1 | Bất đẳng thức tích hàm $f(x)f(2x) \le 0$ và tính triệt tiêu | [[olympic notes/2026/pdf_sources/Giải tích tuần 1 (Tính liên tục của hàm số).pdf#page=4|Giải tích tuần 1 (Tính liên tục của hàm số).pdf]] | 4 | ⭐⭐⭐ | | | Lặp $x/2^k \to 0$ |
+| 6 | GT 2026 Tuần 1 (Trên lớp) | Bất đẳng thức hàm co $f(x) \le f(\sin x)$ suy ra hàm hằng | [[olympic notes/2026/pdf_sources/Giải tích trên lớp tuần 1 (Dãy số và hàm số).pdf#page=2|Giải tích trên lớp tuần 1 (Dãy số và hàm số).pdf]] | 2 | ⭐⭐ | | | Dãy lặp $\sin^{(n)}(x) \to 0$ |
+| 7 | Kỷ yếu 2018 | GT Bảng A C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=8|OTSV2018_Ky_yeu.pdf]] | 8 | ⭐⭐⭐ | | | Brouwer 1D cho hàm $f: [0, 1] \to [0, 1]$ |
+| 8 | Kỷ yếu 2015 | GT Bảng B C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2015_Ky_yeu.pdf#page=12|OTSV2015_Ky_yeu.pdf]] | 12 | ⭐⭐⭐ | | | Chứng minh không tồn tại hàm liên tục $f(f(x)) = -x$ |
+| 9 | Kỷ yếu 2022 | GT Bảng A C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=18|OTSV2022_Ky_yeu.pdf]] | 18 | ⭐⭐⭐ | | | Phương trình hàm Cauchy liên tục tại một điểm |
+| 10 | `bai giang ve ham so.pdf` | Nguyên lý ánh xạ co Banach trên $\mathbb{R}$ | [[olympic notes/tong hop bai giang/pdf_sources/bai giang ve ham so.pdf#page=15|bai giang ve ham so.pdf]] | 15 | ⭐⭐ | | | Tốc độ hội tụ cấp số nhân |
 
 ---
 

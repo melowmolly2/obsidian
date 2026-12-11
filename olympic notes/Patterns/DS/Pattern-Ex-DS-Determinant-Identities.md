@@ -25,12 +25,12 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | `bai giang dai so - KTQD.pdf` | Phần bù Schur tính định thức khối | ![[olympic notes/tong hop bai giang/pdf_sources/bai giang dai so - KTQD.pdf#page=15]] | 15 | ⭐⭐ | | | Khử ma trận khối tam giác |
-| 2 | `BaiGiang_2026-DS-38-41 (1).pdf` | Định lý Cauchy-Binet cho ma trận chữ nhật | ![[olympic notes/2026/pdf_sources/BaiGiang_2026-DS-38-41 (1).pdf#page=8]] | 8 | ⭐⭐⭐ | | | Tích $A B$ với $A \in M_{2 \times 3}, B \in M_{3 \times 2}$ |
-| 3 | Kỷ yếu 2023 | ĐS Bảng A C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=6]] | 6 | ⭐⭐⭐ | | | Bổ đề Định thức Ma trận $\det(D + uv^T)$ |
-| 4 | Kỷ yếu 2022 | ĐS Bảng B C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐⭐ | | | Định thức khối giao hoán $\det(AD - BC)$ |
-| 5 | Kỷ yếu 2019 | ĐS Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=8]] | 8 | ⭐⭐⭐ | | | Định thức Cauchy $C_{ij} = \frac{1}{x_i + y_j}$ |
-| 6 | Kỷ yếu 2018 | ĐS Bảng B C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐⭐ | | | Chứng minh $\det(I_m + AB) = \det(I_n + BA)$ |
+| 1 | `bai giang dai so - KTQD.pdf` | Phần bù Schur tính định thức khối | [[olympic notes/tong hop bai giang/pdf_sources/bai giang dai so - KTQD.pdf#page=15|bai giang dai so - KTQD.pdf]] | 15 | ⭐⭐ | | | Khử ma trận khối tam giác |
+| 2 | `BaiGiang_2026-DS-38-41 (1).pdf` | Định lý Cauchy-Binet cho ma trận chữ nhật | [[olympic notes/2026/pdf_sources/BaiGiang_2026-DS-38-41 (1).pdf#page=8|BaiGiang_2026-DS-38-41 (1).pdf]] | 8 | ⭐⭐⭐ | | | Tích $A B$ với $A \in M_{2 \times 3}, B \in M_{3 \times 2}$ |
+| 3 | Kỷ yếu 2023 | ĐS Bảng A C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=6|OTSV2023_Ky_yeu.pdf]] | 6 | ⭐⭐⭐ | | | Bổ đề Định thức Ma trận $\det(D + uv^T)$ |
+| 4 | Kỷ yếu 2022 | ĐS Bảng B C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=12|OTSV2022_Ky_yeu.pdf]] | 12 | ⭐⭐⭐ | | | Định thức khối giao hoán $\det(AD - BC)$ |
+| 5 | Kỷ yếu 2019 | ĐS Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=8|OTSV2019_Ky_yeu.pdf]] | 8 | ⭐⭐⭐ | | | Định thức Cauchy $C_{ij} = \frac{1}{x_i + y_j}$ |
+| 6 | Kỷ yếu 2018 | ĐS Bảng B C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=12|OTSV2018_Ky_yeu.pdf]] | 12 | ⭐⭐⭐ | | | Chứng minh $\det(I_m + AB) = \det(I_n + BA)$ |
 | 7 | Tuyển tập OLP | Định thức ma trận ba đường chéo | Tuyển chọn OLP | - | ⭐⭐ | | | Phương trình sai phân bậc hai |
 | 8 | Tuyển tập OLP | Định thức ma trận luân hoàn Circulant | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Phân tích qua căn đơn vị $e^{2\pi i/n}$ |
 | 9 | Tuyển tập OLP | Công thức Jacobi $\det(e^A) = e^{\operatorname{tr}(A)}$ | Tuyển chọn OLP | - | ⭐⭐ | | | Dạng Jordan và hàm mũ ma trận |

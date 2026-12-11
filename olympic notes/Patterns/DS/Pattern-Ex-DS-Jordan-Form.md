@@ -26,12 +26,12 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | DS 2026 Tuần 3p2 | Tìm dạng Jordan và ma trận chuyển $P$ | ![[olympic notes/2026/pdf_sources/Đại số trên lớp tuần 3 p2 (Hạng của ma trận - Giá trị riêng, vector riêng, chéo hóa).pdf#page=5]] | 5 | ⭐⭐ | | | Ma trận $3 \times 3$ có 1 giá trị riêng bội 3 |
-| 2 | DS 2026 Tuần 3p2 | Mũ ma trận $e^{At}$ giải hệ PTVP | ![[olympic notes/2026/pdf_sources/Đại số trên lớp tuần 3 p2 (Hạng của ma trận - Giá trị riêng, vector riêng, chéo hóa).pdf#page=6]] | 6 | ⭐⭐⭐ | | | Phân tích $A = \lambda I + N$ với $N^2=0$ |
-| 3 | Kỷ yếu 2023 | ĐS Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐⭐ | | | Đa thức tối tiểu $\mu_A(x)$ và kích thước khối Jordan |
-| 4 | Kỷ yếu 2022 | ĐS Bảng B C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=20]] | 20 | ⭐⭐⭐ | | | Xác định cấu trúc Jordan từ dãy số chiều hạch |
-| 5 | Kỷ yếu 2019 | ĐS Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Tính lũy thừa $A^n$ và căn bậc hai $\sqrt{A}$ qua Jordan |
-| 6 | Kỷ yếu 2018 | ĐS Bảng B C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=11]] | 11 | ⭐⭐ | | | Dạng Jordan của ma trận lũy linh $A^3 = 0$ |
+| 1 | DS 2026 Tuần 3p2 | Tìm dạng Jordan và ma trận chuyển $P$ | [[olympic notes/2026/pdf_sources/Đại số trên lớp tuần 3 p2 (Hạng của ma trận - Giá trị riêng, vector riêng, chéo hóa).pdf#page=5|Đại số trên lớp tuần 3 p2 (Hạng của ma trận - Giá trị riêng, vector riêng, chéo hóa).pdf]] | 5 | ⭐⭐ | | | Ma trận $3 \times 3$ có 1 giá trị riêng bội 3 |
+| 2 | DS 2026 Tuần 3p2 | Mũ ma trận $e^{At}$ giải hệ PTVP | [[olympic notes/2026/pdf_sources/Đại số trên lớp tuần 3 p2 (Hạng của ma trận - Giá trị riêng, vector riêng, chéo hóa).pdf#page=6|Đại số trên lớp tuần 3 p2 (Hạng của ma trận - Giá trị riêng, vector riêng, chéo hóa).pdf]] | 6 | ⭐⭐⭐ | | | Phân tích $A = \lambda I + N$ với $N^2=0$ |
+| 3 | Kỷ yếu 2023 | ĐS Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=12|OTSV2023_Ky_yeu.pdf]] | 12 | ⭐⭐⭐ | | | Đa thức tối tiểu $\mu_A(x)$ và kích thước khối Jordan |
+| 4 | Kỷ yếu 2022 | ĐS Bảng B C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=20|OTSV2022_Ky_yeu.pdf]] | 20 | ⭐⭐⭐ | | | Xác định cấu trúc Jordan từ dãy số chiều hạch |
+| 5 | Kỷ yếu 2019 | ĐS Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=14|OTSV2019_Ky_yeu.pdf]] | 14 | ⭐⭐⭐ | | | Tính lũy thừa $A^n$ và căn bậc hai $\sqrt{A}$ qua Jordan |
+| 6 | Kỷ yếu 2018 | ĐS Bảng B C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=11|OTSV2018_Ky_yeu.pdf]] | 11 | ⭐⭐ | | | Dạng Jordan của ma trận lũy linh $A^3 = 0$ |
 | 7 | Tuyển tập OLP | Cặp ma trận không đồng dạng cấp 4 | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Cùng $\chi_A$ và $\mu_A$ nhưng khác số khối Jordan |
 | 8 | Tuyển tập OLP | Phân rã Jordan-Chevalley $A = D + N$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Tách phần chéo hóa và lũy linh giao hoán |
 | 9 | Nâng cao OLP | Không gian ma trận giao hoán với $J_n(\lambda)$ | Tuyển tập OLP | - | ⭐⭐⭐ | | | Ma trận giao hoán với khối Jordan là đa thức của nó |

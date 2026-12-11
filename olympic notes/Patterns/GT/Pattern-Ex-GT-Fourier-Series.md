@@ -28,8 +28,8 @@ related:
 | 1 | GT 2026 Tuần 6 | Hệ số Fourier cơ bản | *(Chưa có PDF: `Giải tích trên lớp tuần 6 (Fourier).pdf`)* | 2 | ⭐⭐ | | | Khai triển $f(x)=x$ và $f(x)=x^2$ |
 | 2 | GT 2026 Tuần 6 | Ứng dụng Parseval | *(Chưa có PDF: `Giải tích trên lớp tuần 6 (Fourier).pdf`)* | 3 | ⭐⭐⭐ | | | Tính $\sum \frac{1}{n^2}$ và $\sum \frac{1}{n^4}$ |
 | 3 | GT 2026 Tuần 6 | Nhân Dirichlet và tính khả tích | *(Chưa có PDF: `Giải tích trên lớp tuần 6 (Fourier).pdf`)* | 4 | ⭐⭐⭐ | | | Đánh giá $\int_0^\pi |D_n(t)| dt \to \infty$ |
-| 4 | Kỷ yếu 2023 | Hội tụ trong không gian $L^2$ | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=22]] | 22 | ⭐⭐⭐⭐ | | | Tiêu chuẩn Riesz-Fischer & xấp xỉ tốt nhất |
-| 5 | Kỷ yếu 2022 | Nhân Fejér và tổng Cesàro | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=26]] | 26 | ⭐⭐⭐ | | | Chứng minh tính dương của nhân Fejér |
+| 4 | Kỷ yếu 2023 | Hội tụ trong không gian $L^2$ | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=22|OTSV2023_Ky_yeu.pdf]] | 22 | ⭐⭐⭐⭐ | | | Tiêu chuẩn Riesz-Fischer & xấp xỉ tốt nhất |
+| 5 | Kỷ yếu 2022 | Nhân Fejér và tổng Cesàro | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=26|OTSV2022_Ky_yeu.pdf]] | 26 | ⭐⭐⭐ | | | Chứng minh tính dương của nhân Fejér |
 | 6 | Kỷ yếu 2020 | Hiện tượng Gibbs | *(Chưa có PDF: `OTSV2020_Ky_yeu.pdf`)* | 14 | ⭐⭐⭐ | | | Tính độ vọt quá đà tại điểm gián đoạn $x = 0$ |
 | 7 | Tuyển tập OLP | Khai triển hàm mũ phức | Giáo trình OLP | - | ⭐⭐ | | | Chuỗi Fourier của $e^{ax}$ và công thức $\coth$ |
 | 8 | Tuyển tập OLP | Bất đẳng thức Wirtinger | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Chứng minh $\int_0^{2\pi} |f'|^2 \ge \int_0^{2\pi} |f|^2$ qua Parseval |

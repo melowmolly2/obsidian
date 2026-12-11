@@ -28,10 +28,10 @@ related:
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
 | 1 | GT 2026 Tuần 1 | Phân thức không tồn tại giới hạn $\lim \frac{x^2 y}{x^4 + y^2}$ | *(Chưa có PDF: `Giải tích tuần 1 (PTVP).pdf`)* | 2 | ⭐⭐ | | | Thử đường $y = x^2$ |
 | 2 | GT 2026 Tuần 1 | Tọa độ cực và nguyên lý kẹp cho $\lim \frac{x^3 + y^3}{x^2 + y^2} = 0$ | *(Chưa có PDF: `Giải tích tuần 1 (PTVP).pdf`)* | 2 | ⭐⭐ | | | Chặn đều $|\cos^3\theta + \sin^3\theta| \le 2$ |
-| 3 | Kỷ yếu 2023 | GT Bảng A C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | $\lim \frac{\sin(x^2 + y^2)}{x^2 + y^2} = 1$ |
-| 4 | Kỷ yếu 2022 | GT Bảng B C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=22]] | 22 | ⭐⭐⭐ | | | $\lim \frac{x^2 y^2}{x^4 + y^4}$ (phụ thuộc đường thẳng) |
-| 5 | Kỷ yếu 2019 | GT Bảng A C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=10]] | 10 | ⭐⭐⭐ | | | Tiêu chuẩn số mũ $\lim \frac{x^a y^b}{x^c + y^d}$ |
-| 6 | Kỷ yếu 2018 | GT Bảng B C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐⭐ | | | Đánh giá AM-GM cho $\lim \frac{x^3 y}{x^4 + y^2} = 0$ |
+| 3 | Kỷ yếu 2023 | GT Bảng A C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=14|OTSV2023_Ky_yeu.pdf]] | 14 | ⭐⭐⭐ | | | $\lim \frac{\sin(x^2 + y^2)}{x^2 + y^2} = 1$ |
+| 4 | Kỷ yếu 2022 | GT Bảng B C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=22|OTSV2022_Ky_yeu.pdf]] | 22 | ⭐⭐⭐ | | | $\lim \frac{x^2 y^2}{x^4 + y^4}$ (phụ thuộc đường thẳng) |
+| 5 | Kỷ yếu 2019 | GT Bảng A C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=10|OTSV2019_Ky_yeu.pdf]] | 10 | ⭐⭐⭐ | | | Tiêu chuẩn số mũ $\lim \frac{x^a y^b}{x^c + y^d}$ |
+| 6 | Kỷ yếu 2018 | GT Bảng B C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=12|OTSV2018_Ky_yeu.pdf]] | 12 | ⭐⭐⭐ | | | Đánh giá AM-GM cho $\lim \frac{x^3 y}{x^4 + y^2} = 0$ |
 | 7 | Tuyển chọn OLP | Khử căn thức đa biến $\lim \frac{x y}{\sqrt{x^2 + y^2}} = 0$ | Tuyển chọn OLP | - | ⭐⭐ | | | Tọa độ cực $r \cos\theta\sin\theta$ |
 | 8 | Tuyển chọn OLP | Phân thức bậc 6 và bậc 4 $\lim \frac{x^2 y^2}{x^2 y^2 + (x - y)^2}$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Thử đường $y = x$ và $y = 0$ |
 | 9 | Tuyển chọn OLP | Khai triển Maclaurin tương đương $\lim \frac{\ln(1 + x^2 + y^2)}{x^2 + y^2} = 1$ | Tuyển chọn OLP | - | ⭐⭐ | | | Đặt $t = x^2 + y^2 \to 0$ |

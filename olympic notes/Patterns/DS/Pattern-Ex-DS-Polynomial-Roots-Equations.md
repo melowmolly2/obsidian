@@ -25,16 +25,16 @@ related:
 
 | STT | Nguồn | Nội dung bài toán | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |---|---|---|---|---|---|---|---|---|
-| 1 | OLP 2023 ĐS A.3 | $x^4 - 2x^3 - 1 = (x-\alpha)(x-\beta)(x-\gamma)(x-\delta)$: nghiệm phân biệt, $\alpha^3,\dots$ phân biệt, tính $\sum \alpha^3$ | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=6]] | 6 | ⭐⭐ | | | $\gcd(P, P')=1$ + Newton sums |
-| 2 | DS 2026 Tuần 4 (Bài 2) | $P, Q$ monic bậc 2026, $P(x)=Q(x)$ vô nghiệm thực $\implies P(x+1)=Q(x-1)$ có nghiệm thực | ![[olympic notes/2026/pdf_sources/Đại số tuần 4 (Đa thức).pdf#page=1]] | 1 | ⭐⭐ | | | Kiểm tra bậc lẻ của $P(x+1)-Q(x-1)$ |
-| 3 | DS 2026 Tuần 4 (Bài 4) | $P \in \mathbb{Z}[x]$, $|P(2021)| = |P(2025)| = 1 \implies P$ không có nghiệm nguyên | ![[olympic notes/2026/pdf_sources/Đại số tuần 4 (Đa thức).pdf#page=1]] | 1 | ⭐⭐ | | | Dùng $(m - 2021) \mid 1$ và $(m - 2025) \mid 1$ |
-| 4 | DS 2026 Tuần 4 (Bài 6) | Tìm mọi $P \in \mathbb{C}[x]$ thỏa $x P(x - 1) = (x - 2025) P(x)$ | ![[olympic notes/2026/pdf_sources/Đại số tuần 4 (Đa thức).pdf#page=1]] | 1 | ⭐⭐ | | | Thế $x = 0, 1, \dots, 2024$ đọc nghiệm |
-| 5 | DS 2026 Tuần 4 (Bài 7) | Tìm mọi $P, Q \in \mathbb{R}[x]$ thỏa $P(x)Q(x+1) - P(x+1)Q(x) = 1$ | ![[olympic notes/2026/pdf_sources/Đại số tuần 4 (Đa thức).pdf#page=1]] | 1 | ⭐⭐⭐⭐ | | | Thuật toán Euclid giảm bậc / nghiệm thực |
-| 6 | DS 2026 Tuần 4 (Bài 8) | Tìm mọi $n \in \mathbb{N}$ để tồn tại $P$ bậc $n$ và $Q$ sao cho $P(x^2 + x + 1) = P(x) Q(x)$ | ![[olympic notes/2026/pdf_sources/Đại số tuần 4 (Đa thức).pdf#page=1]] | 1 | ⭐⭐⭐ | | | Quỹ đạo nghiệm của $x^2 + x + 1$ ($n$ chẵn!) |
-| 7 | DS 2026 Tuần 6 (Bài 1) | $P(ax + b) + P(cx + d) = P(x) \implies P$ có ít nhất 1 nghiệm thực | ![[olympic notes/2026/pdf_sources/Đại số tuần 6 (Đa thức).pdf#page=1]] | 1 | ⭐⭐⭐ | | | Phản chứng bậc chẵn + so sánh hệ số cao nhất |
-| 8 | DS 2026 Tuần 6 (Bài 9) | $a_i > 0 \implies P(x) = x^n - a_1 x^{n-1} - \dots - a_n$ có duy nhất 1 nghiệm dương | ![[olympic notes/2026/pdf_sources/Đại số tuần 6 (Đa thức).pdf#page=1]] | 1 | ⭐⭐ | | | Chia cho $x^n$ xét đơn điệu / Descartes |
-| 9 | OLP 2013 ĐS (Đề xuất 75) | $P$ bậc $n$ toàn nghiệm thực $\implies (n - 1)(P'(x))^2 \ge n P(x) P''(x)$ | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2013_Ky_yeu.pdf#page=1]] | 1 | ⭐⭐⭐ | | | Đạo hàm logarit + Cauchy-Schwarz |
-| 10 | OLP 2022 ĐS A.3 | $P \in \mathbb{Z}[x]$ có nghiệm hữu tỉ $\alpha = \frac{2021}{2023}$ | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=20]] | 20 | ⭐⭐⭐ | | | Đồng dư $(2023x - 2021) \mid P(x)$ trong $\mathbb{Z}[x]$ |
+| 1 | OLP 2023 ĐS A.3 | $x^4 - 2x^3 - 1 = (x-\alpha)(x-\beta)(x-\gamma)(x-\delta)$: nghiệm phân biệt, $\alpha^3,\dots$ phân biệt, tính $\sum \alpha^3$ | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=6|OTSV2023_Ky_yeu.pdf]] | 6 | ⭐⭐ | | | $\gcd(P, P')=1$ + Newton sums |
+| 2 | DS 2026 Tuần 4 (Bài 2) | $P, Q$ monic bậc 2026, $P(x)=Q(x)$ vô nghiệm thực $\implies P(x+1)=Q(x-1)$ có nghiệm thực | [[olympic notes/2026/pdf_sources/Đại số tuần 4 (Đa thức).pdf#page=1|Đại số tuần 4 (Đa thức).pdf]] | 1 | ⭐⭐ | | | Kiểm tra bậc lẻ của $P(x+1)-Q(x-1)$ |
+| 3 | DS 2026 Tuần 4 (Bài 4) | $P \in \mathbb{Z}[x]$, $|P(2021)| = |P(2025)| = 1 \implies P$ không có nghiệm nguyên | [[olympic notes/2026/pdf_sources/Đại số tuần 4 (Đa thức).pdf#page=1|Đại số tuần 4 (Đa thức).pdf]] | 1 | ⭐⭐ | | | Dùng $(m - 2021) \mid 1$ và $(m - 2025) \mid 1$ |
+| 4 | DS 2026 Tuần 4 (Bài 6) | Tìm mọi $P \in \mathbb{C}[x]$ thỏa $x P(x - 1) = (x - 2025) P(x)$ | [[olympic notes/2026/pdf_sources/Đại số tuần 4 (Đa thức).pdf#page=1|Đại số tuần 4 (Đa thức).pdf]] | 1 | ⭐⭐ | | | Thế $x = 0, 1, \dots, 2024$ đọc nghiệm |
+| 5 | DS 2026 Tuần 4 (Bài 7) | Tìm mọi $P, Q \in \mathbb{R}[x]$ thỏa $P(x)Q(x+1) - P(x+1)Q(x) = 1$ | [[olympic notes/2026/pdf_sources/Đại số tuần 4 (Đa thức).pdf#page=1|Đại số tuần 4 (Đa thức).pdf]] | 1 | ⭐⭐⭐⭐ | | | Thuật toán Euclid giảm bậc / nghiệm thực |
+| 6 | DS 2026 Tuần 4 (Bài 8) | Tìm mọi $n \in \mathbb{N}$ để tồn tại $P$ bậc $n$ và $Q$ sao cho $P(x^2 + x + 1) = P(x) Q(x)$ | [[olympic notes/2026/pdf_sources/Đại số tuần 4 (Đa thức).pdf#page=1|Đại số tuần 4 (Đa thức).pdf]] | 1 | ⭐⭐⭐ | | | Quỹ đạo nghiệm của $x^2 + x + 1$ ($n$ chẵn!) |
+| 7 | DS 2026 Tuần 6 (Bài 1) | $P(ax + b) + P(cx + d) = P(x) \implies P$ có ít nhất 1 nghiệm thực | [[olympic notes/2026/pdf_sources/Đại số tuần 6 (Đa thức).pdf#page=1|Đại số tuần 6 (Đa thức).pdf]] | 1 | ⭐⭐⭐ | | | Phản chứng bậc chẵn + so sánh hệ số cao nhất |
+| 8 | DS 2026 Tuần 6 (Bài 9) | $a_i > 0 \implies P(x) = x^n - a_1 x^{n-1} - \dots - a_n$ có duy nhất 1 nghiệm dương | [[olympic notes/2026/pdf_sources/Đại số tuần 6 (Đa thức).pdf#page=1|Đại số tuần 6 (Đa thức).pdf]] | 1 | ⭐⭐ | | | Chia cho $x^n$ xét đơn điệu / Descartes |
+| 9 | OLP 2013 ĐS (Đề xuất 75) | $P$ bậc $n$ toàn nghiệm thực $\implies (n - 1)(P'(x))^2 \ge n P(x) P''(x)$ | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2013_Ky_yeu.pdf#page=1|OTSV2013_Ky_yeu.pdf]] | 1 | ⭐⭐⭐ | | | Đạo hàm logarit + Cauchy-Schwarz |
+| 10 | OLP 2022 ĐS A.3 | $P \in \mathbb{Z}[x]$ có nghiệm hữu tỉ $\alpha = \frac{2021}{2023}$ | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=20|OTSV2022_Ky_yeu.pdf]] | 20 | ⭐⭐⭐ | | | Đồng dư $(2023x - 2021) \mid P(x)$ trong $\mathbb{Z}[x]$ |
 
 ---
 

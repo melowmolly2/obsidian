@@ -28,11 +28,11 @@ related:
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
 | 1 | GT 2026 Tuần 5 | Bổ đề Fatou và dãy kim nhọn $f_n = n \mathbf{1}_{(0, 1/n)}$ | *(Chưa có PDF: `Giải tích btvn tuần 5.pdf`)* | 7 | ⭐⭐ | | | $\int \liminf \le \liminf \int$ |
 | 2 | GT 2026 Tuần 6 | Định lý Hội tụ Bị chặn Lebesgue (DCT) với hàm chặn $g(x) = 1/2$ | *(Chưa có PDF: `Giải tích trên lớp tuần 6 (Fourier).pdf`)* | 8 | ⭐⭐⭐ | | | $|f_n(x)| \le 1/2 \in L^1$ |
-| 3 | Kỷ yếu 2023 | GT Bảng A C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=22]] | 22 | ⭐⭐⭐ | | | Định lý Hội tụ Đơn điệu Beppo Levi |
-| 4 | Kỷ yếu 2022 | GT Bảng B C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=26]] | 26 | ⭐⭐⭐ | | | Định lý Egorov xấp xỉ hội tụ đều trên $X \setminus E$ |
-| 5 | Kỷ yếu 2019 | GT Bảng A C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐ | | | Định lý Lusin làm trơn hàm đo được |
-| 6 | Kỷ yếu 2018 | GT Bảng B C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐⭐ | | | Tiêu chuẩn Khả tích đều Vitali cho hội tụ $L^1$ |
-| 7 | `Tai Lieu Giai Tich.pdf` | Định lý Riesz: Trích dãy con hội tụ hầu khắp nơi từ dãy hội tụ theo độ đo | ![[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=90]] | 90 | ⭐⭐ | | | Borel-Cantelli lemma |
+| 3 | Kỷ yếu 2023 | GT Bảng A C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=22|OTSV2023_Ky_yeu.pdf]] | 22 | ⭐⭐⭐ | | | Định lý Hội tụ Đơn điệu Beppo Levi |
+| 4 | Kỷ yếu 2022 | GT Bảng B C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=26|OTSV2022_Ky_yeu.pdf]] | 26 | ⭐⭐⭐ | | | Định lý Egorov xấp xỉ hội tụ đều trên $X \setminus E$ |
+| 5 | Kỷ yếu 2019 | GT Bảng A C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=18|OTSV2019_Ky_yeu.pdf]] | 18 | ⭐⭐⭐ | | | Định lý Lusin làm trơn hàm đo được |
+| 6 | Kỷ yếu 2018 | GT Bảng B C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=18|OTSV2018_Ky_yeu.pdf]] | 18 | ⭐⭐⭐⭐ | | | Tiêu chuẩn Khả tích đều Vitali cho hội tụ $L^1$ |
+| 7 | `Tai Lieu Giai Tich.pdf` | Định lý Riesz: Trích dãy con hội tụ hầu khắp nơi từ dãy hội tụ theo độ đo | [[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=90|Tai Lieu Giai Tich.pdf]] | 90 | ⭐⭐ | | | Borel-Cantelli lemma |
 | 8 | Bài toán kinh điển | Dãy máy chữ Typewriter: Hội tụ theo độ đo nhưng phân kỳ a.e. | Tuyển chọn OLP | - | ⭐⭐⭐ | | | $f_n = \mathbf{1}_{I_n}$ dao động vô hạn |
 | 9 | Bài toán kinh điển | Thất bại của Định lý Egorov trên miền có độ đo vô hạn $\mathbb{R}$ | Tuyển chọn OLP | - | ⭐⭐ | | | Dãy khối trượt $\mathbf{1}_{[n, n+1]}$ |
 | 10 | Đề thi OLP Nâng cao | Khảo sát tính hội tụ yếu trong $L^2$: Dãy Riemann-Lebesgue $\sin(nx) \rightharpoonup 0$ | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Hội tụ yếu nhưng $\|\sin(nx)\|_2 \not\to 0$ |

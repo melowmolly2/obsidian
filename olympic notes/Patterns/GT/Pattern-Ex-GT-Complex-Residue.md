@@ -27,10 +27,10 @@ related:
 |-----|-------|---------------------|----------|-------|--------|------------|----------|-------------|
 | 1 | GT 2026 Tuần 6 | Tích phân hữu tỷ bậc 4 | *(Chưa có PDF: `Giải tích trên lớp tuần 6 (Fourier).pdf`)* | 5 | ⭐⭐ | | | $\int_{-\infty}^\infty \frac{dx}{1+x^4}$ |
 | 2 | GT 2026 Tuần 6 | Tích phân lượng giác tổng quát | *(Chưa có PDF: `Giải tích trên lớp tuần 6 (Fourier).pdf`)* | 6 | ⭐⭐⭐ | | | $\int_0^{2\pi} \frac{d\theta}{a+b\cos\theta}$ |
-| 3 | Kỷ yếu 2023 | GT Bảng B C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=24]] | 24 | ⭐⭐⭐ | | | $\int_{-\infty}^\infty \frac{\cos(ax)}{x^4+1} dx$ |
-| 4 | Kỷ yếu 2022 | GT Bảng A C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=20]] | 20 | ⭐⭐⭐⭐ | | | $\int_0^\infty \frac{x^{p-1}}{1+x^q} dx$ |
-| 5 | Kỷ yếu 2019 | GT Bảng B C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐⭐ | | | $\int_{-\infty}^\infty \frac{\sin x}{x(x^2+1)} dx$ |
-| 6 | Kỷ yếu 2018 | GT Bảng A C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=12]] | 12 | ⭐⭐⭐ | | | Contour thụt lề cho $\frac{\sin x}{x}$ |
+| 3 | Kỷ yếu 2023 | GT Bảng B C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=24|OTSV2023_Ky_yeu.pdf]] | 24 | ⭐⭐⭐ | | | $\int_{-\infty}^\infty \frac{\cos(ax)}{x^4+1} dx$ |
+| 4 | Kỷ yếu 2022 | GT Bảng A C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=20|OTSV2022_Ky_yeu.pdf]] | 20 | ⭐⭐⭐⭐ | | | $\int_0^\infty \frac{x^{p-1}}{1+x^q} dx$ |
+| 5 | Kỷ yếu 2019 | GT Bảng B C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=16|OTSV2019_Ky_yeu.pdf]] | 16 | ⭐⭐⭐ | | | $\int_{-\infty}^\infty \frac{\sin x}{x(x^2+1)} dx$ |
+| 6 | Kỷ yếu 2018 | GT Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=12|OTSV2018_Ky_yeu.pdf]] | 12 | ⭐⭐⭐ | | | Contour thụt lề cho $\frac{\sin x}{x}$ |
 | 7 | Tuyển tập OLP | Tích phân hữu tỷ có nghiệm bội | Tuyển chọn OLP | - | ⭐⭐⭐ | | | $\int_{-\infty}^\infty \frac{x^2}{(x^2+1)^2} dx$ |
 | 8 | Tuyển tập OLP | Tích phân chứa hàm Logarit | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | $\int_0^\infty \frac{\ln x}{(x^2+1)^2} dx$ |
 

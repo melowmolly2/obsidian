@@ -23,10 +23,10 @@ related:
 
 | STT | Nguồn | Bài | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|-----|----------|-------|--------|------------|----------|-------------|
-| 1 | Kỷ yếu 2023 | XSTK Bảng A C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=30]] | 30 | ⭐⭐ | | | In prob vs a.s. |
-| 2 | Kỷ yếu 2022 | XSTK Bảng B C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=28]] | 28 | ⭐⭐⭐ | | | LLN/CLT |
-| 3 | Kỷ yếu 2019 | XSTK Bảng A C1 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=20]] | 20 | ⭐⭐⭐ | | | Characteristic function |
-| 4 | Kỷ yếu 2018 | XSTK Bảng B C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=22]] | 22 | ⭐⭐⭐ | | | Martingale cơ bản |
+| 1 | Kỷ yếu 2023 | XSTK Bảng A C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=30|OTSV2023_Ky_yeu.pdf]] | 30 | ⭐⭐ | | | In prob vs a.s. |
+| 2 | Kỷ yếu 2022 | XSTK Bảng B C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=28|OTSV2022_Ky_yeu.pdf]] | 28 | ⭐⭐⭐ | | | LLN/CLT |
+| 3 | Kỷ yếu 2019 | XSTK Bảng A C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=20|OTSV2019_Ky_yeu.pdf]] | 20 | ⭐⭐⭐ | | | Characteristic function |
+| 4 | Kỷ yếu 2018 | XSTK Bảng B C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=22|OTSV2018_Ky_yeu.pdf]] | 22 | ⭐⭐⭐ | | | Martingale cơ bản |
 | 5 | `Tai Lieu XSTK.pdf` | Chương 4 | *(Chưa có PDF: `Tai Lieu XSTK.pdf`)* | 40 | ⭐⭐ | | | Tổng hợp |
 | 6 | Tự tạo | $X_n = \frac{1}{n} \sum_{i=1}^n Y_i$, $Y_i \sim Cauchy$ | | | ⭐⭐⭐ | | | Không có LLN/CLT |
 | 7 | Tự tạo | $X_n \xrightarrow{P} X$, $Y_n \xrightarrow{P} Y \Rightarrow X_n+Y_n \xrightarrow{P} X+Y$ | | | ⭐⭐ | | | Slutsky |

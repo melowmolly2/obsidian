@@ -26,11 +26,11 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | `bai giang dai so - KTQD.pdf` | Cơ sở của không gian tích tensor $V \otimes W$ | ![[olympic notes/tong hop bai giang/pdf_sources/bai giang dai so - KTQD.pdf#page=45]] | 45 | ⭐⭐ | | | Biểu diễn qua cơ sở $e_i \otimes f_j$ |
-| 2 | Kỷ yếu 2023 | ĐS Bảng A C3 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=16]] | 16 | ⭐⭐⭐ | | | Ánh xạ cảm sinh qua tính chất phổ dụng |
-| 3 | Kỷ yếu 2022 | ĐS Bảng B C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=18]] | 18 | ⭐⭐⭐ | | | Phân rã $V \otimes V = \operatorname{Sym}^2(V) \oplus \wedge^2(V)$ |
+| 1 | `bai giang dai so - KTQD.pdf` | Cơ sở của không gian tích tensor $V \otimes W$ | [[olympic notes/tong hop bai giang/pdf_sources/bai giang dai so - KTQD.pdf#page=45|bai giang dai so - KTQD.pdf]] | 45 | ⭐⭐ | | | Biểu diễn qua cơ sở $e_i \otimes f_j$ |
+| 2 | Kỷ yếu 2023 | ĐS Bảng A C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=16|OTSV2023_Ky_yeu.pdf]] | 16 | ⭐⭐⭐ | | | Ánh xạ cảm sinh qua tính chất phổ dụng |
+| 3 | Kỷ yếu 2022 | ĐS Bảng B C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=18|OTSV2022_Ky_yeu.pdf]] | 18 | ⭐⭐⭐ | | | Phân rã $V \otimes V = \operatorname{Sym}^2(V) \oplus \wedge^2(V)$ |
 | 4 | Kỷ yếu 2020 | ĐS Bảng A C2 | *(Chưa có PDF: `OTSV2020_Ky_yeu.pdf`)* | 12 | ⭐⭐⭐ | | | Xác định hạng tensor của biểu thức |
-| 5 | Kỷ yếu 2018 | ĐS Bảng B C2 | ![[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=14]] | 14 | ⭐⭐⭐ | | | Số chiều và cơ sở của $\operatorname{Sym}^2(V)$ và $\wedge^2(V)$ |
+| 5 | Kỷ yếu 2018 | ĐS Bảng B C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=14|OTSV2018_Ky_yeu.pdf]] | 14 | ⭐⭐⭐ | | | Số chiều và cơ sở của $\operatorname{Sym}^2(V)$ và $\wedge^2(V)$ |
 | 6 | Tuyển tập OLP | Điều kiện triệt tiêu $v \otimes w = 0$ | Tuyển chọn OLP | - | ⭐⭐ | | | Xây dựng dạng tuyến tính tách |
 | 7 | Tuyển tập OLP | Đẳng cấu $V^* \otimes W \cong \operatorname{Hom}(V, W)$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Ánh xạ $f \otimes w \mapsto (v \mapsto f(v)w)$ |
 | 8 | Tuyển tập OLP | Cơ sở và số chiều của tích nêm $\wedge^2(V)$ | Tuyển chọn OLP | - | ⭐⭐ | | | $\{e_i \wedge e_j \mid i < j\}$ |
