@@ -1,10 +1,10 @@
-# Bài tập tiêu biểu tuần 11
+# Bài tập tiêu biểu tuần 11 – Chương 13 & 14 (Y&F: Chương 33 & 35)
 
 > ← [[00 - Mục lục Vật lý 2]] | Lý thuyết: [[Tuần 11]] | Đề bài tập: [[Tuần 11_Bài tập trọng tâm.pdf]]
 
 Mình chọn mỗi dạng một đến hai bài, giải đầy đủ. Các bài còn lại làm tương tự.
 
-## Chương 13
+## Chương 13 (Y&F: Chương 33): Bản chất và sự truyền ánh sáng
 
 ### Bài 1: Chiết suất, vận tốc, bước sóng
 
@@ -90,7 +90,7 @@ Góc giữa hai trục: $62{,}0^\circ-25{,}0^\circ=37{,}0^\circ$ (cùng chiều 
 
 $$I=\frac{I_0}{2}\cos^2 37{,}0^\circ=\frac{20{,}0}{2}\times0{,}6378\approx 6{,}38\ \text{W/cm}^2$$
 
-## Chương 14
+## Chương 14 (Y&F: Chương 35): Giao thoa ánh sáng và sóng
 
 ### Bài 1: Hai loa cùng pha
 

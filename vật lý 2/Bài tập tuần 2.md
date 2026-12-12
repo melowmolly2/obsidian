@@ -1,10 +1,10 @@
-# Bài tập tiêu biểu tuần 2
+# Bài tập tiêu biểu tuần 2 – Chương 3 & 4 (Y&F: Chương 23 & 24)
 
 > ← [[00 - Mục lục Vật lý 2]] | Lý thuyết: [[Tuần 2]] | Đề bài tập: [[Tuần 2_Bài tập trọng tâm.pdf]]
 
 Mình chọn các bài đại diện cho từng dạng, kèm lời giải ngắn. Dùng $k=8{,}99\times10^{9}\ \text{N·m}^2/\text{C}^2$ và $\varepsilon_0=8{,}854\times10^{-12}\ \text{F/m}$.
 
-## Chương 3: Điện thế
+## Chương 3 (Y&F: Chương 23): Điện thế
 
 ### Bài 1: Công của lực điện giữa hai điện tích điểm
 
@@ -67,7 +67,7 @@ Vỏ **trong** có điện thế cao hơn.
 $$E=\frac{|\sigma|}{2\varepsilon_0},\qquad d=\frac{\Delta V}{E}=\frac{2\varepsilon_0\Delta V}{|\sigma|}=\frac{2(8{,}854\times10^{-12})(1{,}00)}{6{,}00\times10^{-9}}\approx\boxed{2{,}95\ \text{mm}}$$  
 Các mặt đẳng thế là những **mặt phẳng song song với tấm**.
 
-## Chương 4: Tụ điện
+## Chương 4 (Y&F: Chương 24): Điện dung và tụ điện
 
 ### Bài 2: Thay đổi hình học khi vẫn nối pin
 

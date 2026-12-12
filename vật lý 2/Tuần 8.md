@@ -1,4 +1,4 @@
-# Lý thuyết cần nhớ – Tuần 8 (Chương 11: Mạch điện xoay chiều)
+# Lý thuyết tuần 8 – Chương 11 (Y&F: Chương 31): Mạch điện xoay chiều
 
 > ← [[00 - Mục lục Vật lý 2]] | Bài tập mẫu: [[Bài tập tuần 8]] | Đề bài tập: [[Tuần 8_Bài tập trọng tâm.pdf]]
 

@@ -1,4 +1,4 @@
-# Lý thuyết cần nhớ: Nhiễu xạ (Chương 36, tuần 12)
+# Lý thuyết tuần 12 – Chương 15 (Y&F: Chương 36): Nhiễu xạ
 
 > ← [[00 - Mục lục Vật lý 2]] | Bài tập mẫu: [[Bài tập tuần 12]] | Đề bài tập: [[Tuần 12_Bài tập trọng tâm.pdf]]
 
@@ -58,28 +58,28 @@ Góc $\theta$ ở đây đo **so với mặt phẳng tinh thể**, không phải
 
 **Cực tiểu đầu tiên:**
 
-$$\sin\theta_1 = 1.22\,\frac{\lambda}{D}$$
+$$\sin\theta_1 = 1{,}22\,\frac{\lambda}{D}$$
 
 **Đường kính đĩa Airy** trên màn cách lỗ $R$:
 
-$$d_{Airy}=2R\tan\theta_1\approx \frac{2.44\,\lambda R}{D}$$
+$$d_{Airy}=2R\tan\theta_1\approx \frac{2{,}44\,\lambda R}{D}$$
 
 ## 6. Tiêu chuẩn Rayleigh và nhiếp ảnh (Bài 36.44)
 
 **Góc phân giải nhỏ nhất:**
 
-$$\theta_{min}=1.22\,\frac{\lambda}{D}$$
+$$\theta_{min}=1{,}22\,\frac{\lambda}{D}$$
 
 **Chi tiết nhỏ nhất phân giải được** trên vật cách ống kính $R$:
 
-$$s=R\,\theta_{min}=1.22\,\frac{\lambda R}{D}$$
+$$s=R\,\theta_{min}=1{,}22\,\frac{\lambda R}{D}$$
 
 **Khẩu độ $f/N$:**
 
 $$N=\frac{f}{D}\ \Rightarrow\ D=\frac{f}{N}$$
 
-- $f/4.00$ cho $D$ lớn, nên $s$ nhỏ (phân giải tốt).
-- $f/22.0$ cho $D$ nhỏ, nên $s$ lớn (phân giải kém hơn nhưng độ sâu trường ảnh lớn hơn).
+- $f/4{,}00$ cho $D$ lớn, nên $s$ nhỏ (phân giải tốt).
+- $f/22{,}0$ cho $D$ nhỏ, nên $s$ lớn (phân giải kém hơn nhưng độ sâu trường ảnh lớn hơn).
 
 ## 7. Lưu ý khi làm bài
 

@@ -1,10 +1,10 @@
-# Lý thuyết tuần 5 cần nhớ
+# Lý thuyết tuần 5 – Chương 7 & 8 (Y&F: Chương 27 & 28)
 
 > ← [[00 - Mục lục Vật lý 2]] | Bài tập mẫu: [[Bài tập tuần 5]] | Đề bài tập: [[Tuần 5_Bài tập trọng tâm.pdf]]
 
 Bài tập tuần này gồm Chương 7 (Từ trường và lực từ) và Chương 8 (Từ trường của phần tử dòng điện).
 
-## CHƯƠNG 7: TỪ TRƯỜNG VÀ LỰC TỪ
+## Chương 7 (Y&F: Chương 27): Từ trường và lực từ
 
 ### 7.2. Lực từ lên điện tích chuyển động
 
@@ -53,7 +53,7 @@ $$R=\frac{mv}{|q|B},\qquad \omega=\frac{|q|B}{m},\qquad T=\frac{2\pi m}{|q|B},\q
     $\phi$ là góc giữa pháp tuyến khung và $\vec B$. Thế năng: $U=-\vec\mu\cdot\vec B$.
 - **Bài 11:** (a) pháp tuyến song song $\vec B$, nên $\phi=0$ và $\tau=0$. (b) quay $30^\circ$, nên $\phi=30^\circ$ và $\tau=IAB\sin 30^\circ$. Lực tổng vẫn bằng 0.
 
-## CHƯƠNG 8: TỪ TRƯỜNG CỦA DÒNG ĐIỆN
+## Chương 8 (Y&F: Chương 28): Từ trường của dòng điện
 
 Hằng số: $\mu_0=4\pi\times10^{-7}\ \text{T·m/A}$, và $\dfrac{\mu_0}{4\pi}=10^{-7}\ \text{T·m/A}$.
 

@@ -1,4 +1,4 @@
-# Bài tập tiêu biểu – Tuần 8
+# Bài tập tiêu biểu tuần 8 – Chương 11 (Y&F: Chương 31): Mạch điện xoay chiều
 
 > ← [[00 - Mục lục Vật lý 2]] | Lý thuyết: [[Tuần 8]] | Đề bài tập: [[Tuần 8_Bài tập trọng tâm.pdf]]
 

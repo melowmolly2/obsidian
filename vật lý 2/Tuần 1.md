@@ -1,16 +1,16 @@
-# Lý thuyết cần nhớ tuần 1 (Chương 1 và 2: Điện tích, điện trường, định luật Gauss)
+# Lý thuyết tuần 1 – Chương 1 & 2 (Y&F: Chương 21 & 22)
 
 > ← [[00 - Mục lục Vật lý 2]] | Bài tập mẫu: [[Bài tập tuần 1]] | Đề bài tập: [[Tuần 1_Bài tập trọng tâm.pdf]]
 
 ## Hằng số
 
-$$k=\frac{1}{4\pi\varepsilon_0}\approx 8.99\times10^{9}\ \mathrm{N\cdot m^2/C^2},\qquad \varepsilon_0\approx 8.85\times10^{-12}\ \mathrm{C^2/(N\cdot m^2)}$$
+$$k=\frac{1}{4\pi\varepsilon_0}\approx 8{,}99\times10^{9}\ \mathrm{N\cdot m^2/C^2},\qquad \varepsilon_0\approx 8{,}85\times10^{-12}\ \mathrm{C^2/(N\cdot m^2)}$$
 
-$$e=1.6\times10^{-19}\ \mathrm{C},\quad m_e=9.11\times10^{-31}\ \mathrm{kg},\quad m_p=1.67\times10^{-27}\ \mathrm{kg},\quad N_A=6.02\times10^{23}\ \mathrm{mol^{-1}}$$
+$$e=1{,}6\times10^{-19}\ \mathrm{C},\quad m_e=9{,}11\times10^{-31}\ \mathrm{kg},\quad m_p=1{,}67\times10^{-27}\ \mathrm{kg},\quad N_A=6{,}02\times10^{23}\ \mathrm{mol^{-1}}$$
 
 ---
 
-## CHƯƠNG 1: Điện tích và điện trường
+## Chương 1 (Y&F: Chương 21): Điện tích và điện trường
 
 ### 1. Điện tích
 
@@ -77,7 +77,7 @@ $$E=\frac{1}{4\pi\varepsilon_0}\frac{2p}{x^3}$$
 
 ---
 
-## CHƯƠNG 2: Định luật Gauss
+## Chương 2 (Y&F: Chương 22): Định luật Gauss
 
 ### 1. Thông lượng điện
 
@@ -91,7 +91,7 @@ $$\Phi_E=\int \vec E\cdot d\vec A,\qquad \text{đều: }\ \Phi_E=EA\cos\phi$$
 
 $$\Phi_E=\oint \vec E\cdot d\vec A=\frac{Q_{\text{trong}}}{\varepsilon_0}$$
 
-- Chỉ điện tích **bên trong** mặt kín đóng góp vào thông lượng. Điện tích bên ngoài đóng góp $0$ vì đường sức vào rồi lại ra (bài 4 của chương 2).
+- Chỉ điện tích **bên trong** mặt kín đóng góp vào thông lượng. Điện tích bên ngoài đóng góp $0$ vì đường sức vào rồi lại ra (bài 4 của Chương 2).
 - Nhưng $\vec E$ trên mặt là điện trường của **tất cả** các điện tích.
 
 ### 3. Chọn mặt Gauss theo đối xứng
@@ -132,7 +132,7 @@ $$Q_{\text{trong}}=\int \rho(r)\,4\pi r^2\,dr$$
 
 Ví dụ $\rho=\dfrac{\alpha}{r}$ cho $Q_{\text{trong}}(r)=2\pi\alpha\,(r^2-a^2)$ (cộng thêm $q$ nếu có điện tích ở tâm). Để $E$ hằng số trong vùng $a<r<b$ thì triệt tiêu số hạng chứa $\dfrac{1}{r^2}$ bằng cách chọn $q$ phù hợp.
 
-### 7. Năng lượng và công (bài 8, 11 chương 2)
+### 7. Năng lượng và công (bài 8, 11 Chương 2)
 
 Điện trường tấm vô hạn là đều nên:
 
@@ -146,4 +146,4 @@ $$W=qE\,d,\qquad W=\Delta K=\tfrac12mv^2-\tfrac12mv_0^2$$
 2. **Vẽ hình**, chọn trục, vẽ hướng của từng lực hoặc từng $\vec E$ trước khi tính số.
 3. **Tách thành phần** khi cộng vectơ, và dùng đối xứng để loại bớt thành phần.
 4. **Gauss**: nhận dạng đối xứng, chọn mặt Gauss đi qua điểm cần tính, rồi tính $Q_{\text{trong}}$.
-5. Bài cân bằng (bài 12 chương 1): $T\cos\theta=mg$, $T\sin\theta=F_e=\dfrac{kq^2}{(2L\sin\theta)^2}$. Khi đổi $L$, giữ nguyên $q$ và giải lại phương trình cho $\theta$.
+5. Bài cân bằng (bài 12 Chương 1): $T\cos\theta=mg$, $T\sin\theta=F_e=\dfrac{kq^2}{(2L\sin\theta)^2}$. Khi đổi $L$, giữ nguyên $q$ và giải lại phương trình cho $\theta$.

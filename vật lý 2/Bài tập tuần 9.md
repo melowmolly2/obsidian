@@ -1,4 +1,4 @@
-# Bài tập tiêu biểu tuần 9 (Chương 12)
+# Bài tập tiêu biểu tuần 9 – Chương 12 (Y&F: Chương 32): Sóng điện từ
 
 > ← [[00 - Mục lục Vật lý 2]] | Lý thuyết: [[Tuần 9]] | Đề bài tập: [[Tuần 9_Bài tập trọng tâm.pdf]]
 

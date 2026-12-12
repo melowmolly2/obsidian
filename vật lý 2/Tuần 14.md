@@ -1,4 +1,4 @@
-# Lý thuyết cần nhớ tuần 14 (Chương 16 và 17)
+# Lý thuyết tuần 14 – Chương 16 & 17 (Y&F: Chương 38 & 39)
 
 > ← [[00 - Mục lục Vật lý 2]] | Bài tập mẫu: [[Bài tập tuần 14]] | Đề bài tập: [[Tuần 14_Bài tập trọng tâm.pdf]]
 
@@ -10,7 +10,7 @@ $$m_e = 9{,}11\times10^{-31}\ \text{kg},\quad m_p = 1{,}673\times10^{-27}\ \text
 
 ---
 
-## Chương 16: Photon và tính chất hạt của ánh sáng
+## Chương 16 (Y&F: Chương 38): Photon và tính chất hạt của ánh sáng
 
 **1. Photon**
 
@@ -59,7 +59,7 @@ Với khe hẹp rộng $a$ (Bài 4):
 
 ---
 
-## Chương 17: Tính chất sóng của hạt và mẫu Bohr
+## Chương 17 (Y&F: Chương 39): Tính chất sóng của hạt và mẫu Bohr
 
 **1. Bước sóng de Broglie**
 
@@ -102,7 +102,7 @@ $$\lambda_m T = 2{,}898\times10^{-3}\ \text{m·K},\qquad f = \frac{c}{\lambda_m}
 
 Nhiệt độ càng cao thì đỉnh phổ càng dịch về phía bước sóng ngắn (Bài 4).
 
-**4. Cường độ và số photon (Bài 3, chương 17)**
+**4. Cường độ và số photon (Bài 3, Chương 17)**
 
 $$I = \frac{P}{A},\qquad A = \frac{\pi d^2}{4}$$
 

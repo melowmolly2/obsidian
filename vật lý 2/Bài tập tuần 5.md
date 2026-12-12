@@ -1,10 +1,10 @@
-# Bài tập tiêu biểu tuần 5
+# Bài tập tiêu biểu tuần 5 – Chương 7 & 8 (Y&F: Chương 27 & 28)
 
 > ← [[00 - Mục lục Vật lý 2]] | Lý thuyết: [[Tuần 5]] | Đề bài tập: [[Tuần 5_Bài tập trọng tâm.pdf]]
 
 Mình chọn 7 bài đại diện cho các dạng chính của hai chương, giải chi tiết dưới đây.
 
-## CHƯƠNG 7
+## Chương 7 (Y&F: Chương 27): Từ trường và lực từ
 
 ### Bài 2 (27.7): tìm $\vec B$ từ lực từ
 
@@ -64,7 +64,7 @@ $$\vec F_{\text{tổng}}=0,\qquad \tau=\mu B\sin0=0$$
 
 $$\vec F_{\text{tổng}}=0,\qquad \tau=\mu B\sin30^\circ=(0{,}150)(1{,}50)(0{,}500)\approx0{,}113\ \text{N·m}$$
 
-## CHƯƠNG 8
+## Chương 8 (Y&F: Chương 28): Từ trường của dòng điện
 
 ### Bài 6 (28.23): hai dây song song cùng chiều ($I=4{,}00$ A, cách nhau $10{,}0$ cm)
 

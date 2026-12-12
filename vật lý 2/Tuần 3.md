@@ -1,14 +1,14 @@
-# Lý thuyết cần nhớ – Tuần 3 (Chương 25 và 26)
+# Lý thuyết tuần 3 – Chương 5 & 6 (Y&F: Chương 25 & 26)
 
 > ← [[00 - Mục lục Vật lý 2]] | Bài tập mẫu: [[Bài tập tuần 3]] | Đề bài tập: [[Tuần 3_Bài tập trọng tâm.pdf]]
 
-## Chương 25: Dòng điện, điện trở, suất điện động
+## Chương 5 (Y&F: Chương 25): Dòng điện, điện trở, suất điện động
 
 **Cường độ dòng điện và mật độ dòng**
 
 $$I=\frac{dQ}{dt},\qquad J=\frac{I}{A}=n|q|v_d\quad\Rightarrow\quad I=n|q|v_dA$$
 
-- $n$ là mật độ electron tự do (m⁻³), $|q|=e=1.60\times10^{-19}\ \text{C}$, $v_d$ là tốc độ trôi.
+- $n$ là mật độ electron tự do (m⁻³), $|q|=e=1{,}60\times10^{-19}\ \text{C}$, $v_d$ là tốc độ trôi.
 - Tiết diện dây tròn: $A=\dfrac{\pi d^2}{4}=\pi r^2$. Dây vuông cạnh $a$: $A=a^2$.
 - Thời gian electron đi hết dây dài $L$: $t=\dfrac{L}{v_d}$.
 
@@ -39,7 +39,7 @@ $$P=VI=I^2R=\frac{V^2}{R}$$
 - Nguồn phát công suất $P=\mathcal EI$, công suất hao phí trong pin là $I^2r$.
 - Bài 7 (bóng đèn): $R=\dfrac{V^2}{P}$ với $V=120\ \text{V}$ và $I=\dfrac{P}{V}$. Bóng công suất lớn hơn thì điện trở nhỏ hơn.
 
-**Tụ điện ở trạng thái dừng (Bài 8, chương 25)**
+**Tụ điện ở trạng thái dừng (Bài 8, Chương 5 (Y&F: 25))**
 
 - Khi tụ đã sạc đầy, dòng qua nhánh tụ bằng 0, tụ coi như hở mạch.
 - Hiệu điện thế trên tụ là $V_C=\dfrac{Q}{C}$, và bằng hiệu điện thế trên điện trở song song với tụ ($R_1$).
@@ -47,7 +47,7 @@ $$P=VI=I^2R=\frac{V^2}{R}$$
 
 ---
 
-## Chương 26: Mạch điện một chiều
+## Chương 6 (Y&F: Chương 26): Mạch điện một chiều
 
 **Điện trở mắc nối tiếp và song song**
 
@@ -58,7 +58,7 @@ $$P=VI=I^2R=\frac{V^2}{R}$$
 |Điện trở tương đương|$R_{eq}=R_1+R_2+\dots$|$\dfrac{1}{R_{eq}}=\dfrac{1}{R_1}+\dfrac{1}{R_2}+\dots$|
 
 - Hai điện trở song song: $R_{eq}=\dfrac{R_1R_2}{R_1+R_2}$.
-- Bài 1 (26.2): $\dfrac{1}{R_{ab}}=\dfrac{1}{X}+\dfrac{1}{15}+\dfrac{1}{5}+\dfrac{1}{10}$ với $R_{ab}=2.00\ \Omega$.
+- Bài 1 (26.2): $\dfrac{1}{R_{ab}}=\dfrac{1}{X}+\dfrac{1}{15}+\dfrac{1}{5}+\dfrac{1}{10}$ với $R_{ab}=2{,}00\ \Omega$.
 - Bài 3, 4 (26.11): $R_1\parallel R_2$, rồi nối tiếp với $R_3$. Dòng qua $R_3$ là tổng $I_1+I_2$, và $\mathcal E=I_3R_3+V_{12}$ với $V_{12}=I_2R_2=I_1R_1$.
 
 **Quy tắc Kirchhoff (cho mạch phức tạp như Bài 7, 26.25)**
@@ -79,7 +79,7 @@ $$P=VI=I^2R=\frac{V^2}{R}$$
 - Tính tổng trở $R_{tot}=R_{ab}+R_3$, dòng tổng $I=\dfrac{\mathcal E}{R_{tot}}$, rồi $V_{ab}=I\,R_{ab}$.
 - Khi đóng công tắc, điện trở tương đương toàn mạch giảm nên dòng tổng tăng, $V_{ab}$ giảm.
 
-**Dụng cụ đo lý tưởng (Bài 2 và Bài 6 chương 25)**
+**Dụng cụ đo lý tưởng (Bài 2 và Bài 6 Chương 5 (Y&F: 25))**
 
 - Ampe kế lý tưởng: $R_A=0$, mắc nối tiếp, coi như dây dẫn.
 - Vôn kế lý tưởng: $R_V=\infty$, mắc song song, không có dòng chạy qua.
@@ -96,7 +96,7 @@ Xả điện:
 
 $$q(t)=Q_0e^{-t/RC},\qquad v_C(t)=V_0e^{-t/RC},\qquad i(t)=\frac{V_0}{R}e^{-t/RC}$$
 
-- Bài 8 (26.39): tụ xả qua vôn kế, nên $R=R_V=3.40\ \text{M}\Omega$. Từ $V=V_0e^{-t/\tau}$ suy ra
+- Bài 8 (26.39): tụ xả qua vôn kế, nên $R=R_V=3{,}40\ \text{M}\Omega$. Từ $V=V_0e^{-t/\tau}$ suy ra
 
 $$\tau=\frac{t}{\ln\!\left(V_0/V\right)},\qquad C=\frac{\tau}{R}$$
 

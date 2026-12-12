@@ -1,4 +1,4 @@
-# Bài tập tiêu biểu tuần 14 (lời giải chi tiết)
+# Bài tập tiêu biểu tuần 14 – Chương 16 & 17 (Y&F: Chương 38 & 39)
 
 > ← [[00 - Mục lục Vật lý 2]] | Lý thuyết: [[Tuần 14]] | Đề bài tập: [[Tuần 14_Bài tập trọng tâm.pdf]]
 
@@ -6,7 +6,7 @@ Mình dùng $hc = 1240\ \text{eV·nm}$, $c = 3{,}00\times10^{8}\ \text{m/s}$.
 
 ---
 
-## Chương 16
+## Chương 16 (Y&F: Chương 38): Photon và tính chất hạt của ánh sáng
 
 ### Bài 1 (38.3)
 
@@ -100,7 +100,7 @@ $$1-\cos\phi = \frac{\lambda'-\lambda}{h/mc} = \frac{1{,}76}{2{,}426} = 0{,}724\
 
 ---
 
-## Chương 17
+## Chương 17 (Y&F: Chương 39): Tính chất sóng của hạt và mẫu Bohr
 
 ### Bài 1 (39.1)
 

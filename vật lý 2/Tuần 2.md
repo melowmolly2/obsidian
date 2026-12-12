@@ -1,10 +1,10 @@
-# Lý thuyết tuần 2 cần nhớ
+# Lý thuyết tuần 2 – Chương 3 & 4 (Y&F: Chương 23 & 24)
 
 > ← [[00 - Mục lục Vật lý 2]] | Bài tập mẫu: [[Bài tập tuần 2]] | Đề bài tập: [[Tuần 2_Bài tập trọng tâm.pdf]]
 
 Bài tập này gồm **Chương 3 (Điện thế)** và **Chương 4 (Điện dung, tụ điện)**. Hằng số cần dùng: $k=\dfrac{1}{4\pi\varepsilon_0}=8{,}99\times10^{9}\ \text{N·m}^2/\text{C}^2$ và $\varepsilon_0=8{,}854\times10^{-12}\ \text{F/m}$.
 
-## Chương 3: Điện thế
+## Chương 3 (Y&F: Chương 23): Điện thế
 
 ### 1. Thế năng điện và công của lực điện
 
@@ -54,7 +54,7 @@ Lưu ý khi làm bài:
 - **Bài 9:** bên trong vỏ trụ thì $E=0$, nên điện thế bằng hằng số và bằng thế trên bề mặt. Khi đó (b) cho $V=0$. Với (a), dùng công thức hiệu thế của dây dài với $r_a=6$ cm và $r_b=10$ cm.
 - **Bài 10:** tấm tích điện **âm**, nên đi ra xa thì điện thế **tăng** (tiến về $0$ từ phía âm). Kết luận này không phụ thuộc điểm chọn làm mốc, vì hiệu thế mới có ý nghĩa vật lý. Khoảng cách giữa các mặt đẳng thế là $d=\dfrac{\Delta V}{E}=\dfrac{2\varepsilon_0\Delta V}{|\sigma|}$, và đó là các mặt phẳng song song với tấm.
 
-## Chương 4: Điện dung và tụ điện
+## Chương 4 (Y&F: Chương 24): Điện dung và tụ điện
 
 ### 1. Định nghĩa
 

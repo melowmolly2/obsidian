@@ -1,8 +1,8 @@
-# Lý thuyết cần nhớ tuần 11 (Chương 13 và 14)
+# Lý thuyết tuần 11 – Chương 13 & 14 (Y&F: Chương 33 & 35)
 
 > ← [[00 - Mục lục Vật lý 2]] | Bài tập mẫu: [[Bài tập tuần 11]] | Đề bài tập: [[Tuần 11_Bài tập trọng tâm.pdf]]
 
-## Chương 13: Bản chất và sự truyền ánh sáng
+## Chương 13 (Y&F: Chương 33): Bản chất và sự truyền ánh sáng
 
 **1. Chiết suất, vận tốc và bước sóng**
 
@@ -50,7 +50,7 @@ $$\tan\theta_p=\frac{n_b}{n_a}$$
 - Ở góc Brewster, tia phản xạ **vuông góc** với tia khúc xạ: $\theta_p+\theta_b=90^\circ$.
 - Bài 10 hỏi "phân cực hoàn toàn" nên dùng **góc Brewster**, không dùng góc tới hạn.
 
-## Chương 14: Giao thoa ánh sáng và sóng
+## Chương 14 (Y&F: Chương 35): Giao thoa ánh sáng và sóng
 
 **1. Điều kiện giao thoa**
 

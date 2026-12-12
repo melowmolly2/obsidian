@@ -1,8 +1,8 @@
-# Lý thuyết tuần 6: Chương 9 (cảm ứng điện từ) và Chương 10 (độ tự cảm)
+# Lý thuyết tuần 6 – Chương 9 & 10 (Y&F: Chương 29 & 30)
 
 > ← [[00 - Mục lục Vật lý 2]] | Bài tập mẫu: [[Bài tập tuần 6]] | Đề bài tập: [[Tuần 6_Bài tập trọng tâm.pdf]]
 
-## Chương 9: Cảm ứng điện từ và phương trình Maxwell
+## Chương 9 (Y&F: Chương 29): Cảm ứng điện từ và phương trình Maxwell
 
 **1. Từ thông**
 
@@ -64,7 +64,7 @@ Dòng điện dịch giữa hai bản bằng dòng điện dẫn $i_C$ ở dây 
 
 ---
 
-## Chương 10: Độ tự cảm
+## Chương 10 (Y&F: Chương 30): Độ tự cảm
 
 **1. Hỗ cảm**
 
@@ -112,5 +112,5 @@ $$\frac{Q^2}{2C}=\frac12LI_{\max}^2$$
 ## Mẹo làm bài
 
 - Đổi đơn vị trước khi tính: cm → m, $\mu$s → s, mH → H, $\mu$F → F, cm² → m².
-- Hằng số: $\mu_0=4\pi\times10^{-7}\ \text{T·m/A}$, $\varepsilon_0=8.85\times10^{-12}\ \text{F/m}$.
+- Hằng số: $\mu_0=4\pi\times10^{-7}\ \text{T·m/A}$, $\varepsilon_0=8{,}85\times10^{-12}\ \text{F/m}$.
 - Bài về chiều dòng điện: luôn xét $\Phi_B$ tăng hay giảm trước, rồi mới áp dụng Lenz.

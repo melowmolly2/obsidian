@@ -1,4 +1,4 @@
-# Bài tập tiêu biểu Chương 1 và 2
+# Bài tập tiêu biểu tuần 1 – Chương 1 & 2 (Y&F: Chương 21 & 22)
 
 > ← [[00 - Mục lục Vật lý 2]] | Lý thuyết: [[Tuần 1]] | Đề bài tập: [[Tuần 1_Bài tập trọng tâm.pdf]]
 
@@ -6,7 +6,7 @@ Mình chọn các bài đại diện cho từng dạng, nếu nắm được nh�
 
 ---
 
-## CHƯƠNG 1: Điện tích và điện trường
+## Chương 1 (Y&F: Chương 21): Điện tích và điện trường
 
 |Bài|Dạng|Ý chính cần nhớ|
 |---|---|---|
@@ -21,17 +21,17 @@ Mình chọn các bài đại diện cho từng dạng, nếu nắm được nh�
 
 **Bài 1 (kết quả tham khảo)**
 
-a) $N=\dfrac{25}{26.982}\times6.02\times10^{23}\times13\approx7.25\times10^{24}$ electron.
+a) $N=\dfrac{25}{26{,}982}\times6.02\times10^{23}\times13\approx7.25\times10^{24}$ electron.
 
 b) Chuyển $N$ electron từ quả này sang quả kia thì hai quả mang điện $\pm Ne$:
 
-$$Ne=r\sqrt{\frac{F}{k}}\approx0.8\sqrt{\frac{10^4}{8.99\times10^9}}\approx8.4\times10^{-4}\ \mathrm{C}\ \Rightarrow\ N\approx5.3\times10^{15}\ \text{electron}$$
+$$Ne=r\sqrt{\frac{F}{k}}\approx0.8\sqrt{\frac{10^4}{8{,}99\times10^9}}\approx8.4\times10^{-4}\ \mathrm{C}\ \Rightarrow\ N\approx5.3\times10^{15}\ \text{electron}$$
 
 **Bài 4 (kết quả tham khảo)**
 
 Cả $q_1$ và $q_2$ đều hút $q_3$ (trái dấu).
 
-$$F_1=k\frac{|q_1q_3|}{0.2^2}\approx5.39\times10^{-6}\ \mathrm{N}\ (\text{hướng }+x),\qquad F_2=k\frac{|q_2q_3|}{0.3^2}\approx3.00\times10^{-6}\ \mathrm{N}\ (\text{hướng }-x)$$
+$$F_1=k\frac{|q_1q_3|}{0{,}2^2}\approx5.39\times10^{-6}\ \mathrm{N}\ (\text{hướng }+x),\qquad F_2=k\frac{|q_2q_3|}{0{,}3^2}\approx3.00\times10^{-6}\ \mathrm{N}\ (\text{hướng }-x)$$
 
 $$F=F_1-F_2\approx2.4\times10^{-6}\ \mathrm{N},\ \text{hướng }+x$$
 
@@ -45,7 +45,7 @@ $$t=\frac{2s}{v_0}\approx1.4\times10^{-8}\ \mathrm{s}$$
 
 ---
 
-## CHƯƠNG 2: Định luật Gauss
+## Chương 2 (Y&F: Chương 22): Định luật Gauss
 
 |Bài|Dạng|Ý chính cần nhớ|
 |---|---|---|
@@ -62,20 +62,20 @@ $$t=\frac{2s}{v_0}\approx1.4\times10^{-8}\ \mathrm{s}$$
 
 Chỉ tính điện tích nằm bên trong mặt cầu tâm $O$:
 
-- $r=0.5$ m: không có điện tích nào bên trong nên $\Phi=0$.
-- $r=1.5$ m: chỉ có $q_2$ ($y=1$ m) bên trong, nên
+- $r=0{,}5$ m: không có điện tích nào bên trong nên $\Phi=0$.
+- $r=1{,}5$ m: chỉ có $q_2$ ($y=1$ m) bên trong, nên
 
-$$\Phi=\frac{q_2}{\varepsilon_0}=\frac{-6\times10^{-9}}{8.85\times10^{-12}}\approx-678\ \mathrm{N\cdot m^2/C}$$
+$$\Phi=\frac{q_2}{\varepsilon_0}=\frac{-6\times10^{-9}}{8{,}85\times10^{-12}}\approx-678\ \mathrm{N\cdot m^2/C}$$
 
-- $r=2.5$ m: cả hai điện tích đều ở trong, nên
+- $r=2{,}5$ m: cả hai điện tích đều ở trong, nên
 
-$$\Phi=\frac{q_1+q_2}{\varepsilon_0}=\frac{-2\times10^{-9}}{8.85\times10^{-12}}\approx-226\ \mathrm{N\cdot m^2/C}$$
+$$\Phi=\frac{q_1+q_2}{\varepsilon_0}=\frac{-2\times10^{-9}}{8{,}85\times10^{-12}}\approx-226\ \mathrm{N\cdot m^2/C}$$
 
 **Bài 12 (kết quả tham khảo)**
 
 $\vec E$ hướng theo $z$ nên pháp tuyến của hình vuông trong mặt $Oxy$ song song với $\vec E$:
 
-$$\Phi=\int_0^{0.35}\!\!\int_0^{0.35}964\,x\,dx\,dy=964\cdot\frac{0.35^2}{2}\cdot0.35\approx20.7\ \mathrm{N\cdot m^2/C}$$
+$$\Phi=\int_0^{0{,}35}\!\!\int_0^{0{,}35}964\,x\,dx\,dy=964\cdot\frac{0{,}35^2}{2}\cdot0.35\approx20.7\ \mathrm{N\cdot m^2/C}$$
 
 **Bài 15 (hướng giải)**
 

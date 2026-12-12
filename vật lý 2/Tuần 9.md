@@ -1,4 +1,4 @@
-# Lý thuyết cần nhớ: Chương 12, sóng điện từ (Tuần 9)
+# Lý thuyết tuần 9 – Chương 12 (Y&F: Chương 32): Sóng điện từ
 
 > ← [[00 - Mục lục Vật lý 2]] | Bài tập mẫu: [[Bài tập tuần 9]] | Đề bài tập: [[Tuần 9_Bài tập trọng tâm.pdf]]
 
