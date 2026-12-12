@@ -1,5 +1,7 @@
 # Bài tập tiêu biểu tuần 2
 
+> ← [[00 - Mục lục Vật lý 2]] | Lý thuyết: [[Tuần 2]] | Đề bài tập: [[Tuần 2_Bài tập trọng tâm.pdf]]
+
 Mình chọn các bài đại diện cho từng dạng, kèm lời giải ngắn. Dùng $k=8{,}99\times10^{9}\ \text{N·m}^2/\text{C}^2$ và $\varepsilon_0=8{,}854\times10^{-12}\ \text{F/m}$.
 
 ## Chương 3: Điện thế

@@ -1,5 +1,7 @@
 # Lý thuyết tuần 2 cần nhớ
 
+> ← [[00 - Mục lục Vật lý 2]] | Bài tập mẫu: [[Bài tập tuần 2]] | Đề bài tập: [[Tuần 2_Bài tập trọng tâm.pdf]]
+
 Bài tập này gồm **Chương 3 (Điện thế)** và **Chương 4 (Điện dung, tụ điện)**. Hằng số cần dùng: $k=\dfrac{1}{4\pi\varepsilon_0}=8{,}99\times10^{9}\ \text{N·m}^2/\text{C}^2$ và $\varepsilon_0=8{,}854\times10^{-12}\ \text{F/m}$.
 
 ## Chương 3: Điện thế

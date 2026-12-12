@@ -1,5 +1,7 @@
 # Lý thuyết cần nhớ: Nhiễu xạ (Chương 36, tuần 12)
 
+> ← [[00 - Mục lục Vật lý 2]] | Bài tập mẫu: [[Bài tập tuần 12]] | Đề bài tập: [[Tuần 12_Bài tập trọng tâm.pdf]]
+
 ## 1. Nhiễu xạ qua một khe (Bài 1, 2, 3, 9)
 
 **Điều kiện cực tiểu** (vân tối), với $a$ là bề rộng khe:

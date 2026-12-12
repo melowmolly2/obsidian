@@ -1,5 +1,7 @@
 # Lý thuyết tuần 5 cần nhớ
 
+> ← [[00 - Mục lục Vật lý 2]] | Bài tập mẫu: [[Bài tập tuần 5]] | Đề bài tập: [[Tuần 5_Bài tập trọng tâm.pdf]]
+
 Bài tập tuần này gồm Chương 7 (Từ trường và lực từ) và Chương 8 (Từ trường của phần tử dòng điện).
 
 ## CHƯƠNG 7: TỪ TRƯỜNG VÀ LỰC TỪ

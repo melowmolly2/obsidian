@@ -1,5 +1,7 @@
 # Bài tập tiêu biểu tuần 5
 
+> ← [[00 - Mục lục Vật lý 2]] | Lý thuyết: [[Tuần 5]] | Đề bài tập: [[Tuần 5_Bài tập trọng tâm.pdf]]
+
 Mình chọn 7 bài đại diện cho các dạng chính của hai chương, giải chi tiết dưới đây.
 
 ## CHƯƠNG 7

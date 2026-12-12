@@ -1,5 +1,7 @@
 # Lý thuyết cần nhớ tuần 1 (Chương 1 và 2: Điện tích, điện trường, định luật Gauss)
 
+> ← [[00 - Mục lục Vật lý 2]] | Bài tập mẫu: [[Bài tập tuần 1]] | Đề bài tập: [[Tuần 1_Bài tập trọng tâm.pdf]]
+
 ## Hằng số
 
 $$k=\frac{1}{4\pi\varepsilon_0}\approx 8.99\times10^{9}\ \mathrm{N\cdot m^2/C^2},\qquad \varepsilon_0\approx 8.85\times10^{-12}\ \mathrm{C^2/(N\cdot m^2)}$$

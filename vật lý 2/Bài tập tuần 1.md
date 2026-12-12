@@ -1,5 +1,7 @@
 # Bài tập tiêu biểu Chương 1 và 2
 
+> ← [[00 - Mục lục Vật lý 2]] | Lý thuyết: [[Tuần 1]] | Đề bài tập: [[Tuần 1_Bài tập trọng tâm.pdf]]
+
 Mình chọn các bài đại diện cho từng dạng, nếu nắm được những bài này thì các bài còn lại trong đề đều làm được bằng cách tương tự.
 
 ---

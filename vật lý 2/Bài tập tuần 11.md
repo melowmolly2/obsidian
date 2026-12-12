@@ -1,5 +1,7 @@
 # Bài tập tiêu biểu tuần 11
 
+> ← [[00 - Mục lục Vật lý 2]] | Lý thuyết: [[Tuần 11]] | Đề bài tập: [[Tuần 11_Bài tập trọng tâm.pdf]]
+
 Mình chọn mỗi dạng một đến hai bài, giải đầy đủ. Các bài còn lại làm tương tự.
 
 ## Chương 13

@@ -1,5 +1,7 @@
 # Lý thuyết cần nhớ – Tuần 8 (Chương 11: Mạch điện xoay chiều)
 
+> ← [[00 - Mục lục Vật lý 2]] | Bài tập mẫu: [[Bài tập tuần 8]] | Đề bài tập: [[Tuần 8_Bài tập trọng tâm.pdf]]
+
 ## 1. Nguồn xoay chiều
 
 $$v = V\cos\omega t,\qquad i = I\cos(\omega t - \phi),\qquad \omega = 2\pi f$$

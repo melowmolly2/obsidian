@@ -1,5 +1,7 @@
 # Lý thuyết cần nhớ tuần 14 (Chương 16 và 17)
 
+> ← [[00 - Mục lục Vật lý 2]] | Bài tập mẫu: [[Bài tập tuần 14]] | Đề bài tập: [[Tuần 14_Bài tập trọng tâm.pdf]]
+
 ## Hằng số cần thuộc
 
 $$h = 6{,}626\times10^{-34}\ \text{J·s} = 4{,}136\times10^{-15}\ \text{eV·s},\qquad hc = 1240\ \text{eV·nm}$$

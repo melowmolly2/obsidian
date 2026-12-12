@@ -1,5 +1,7 @@
 # Bài tập tiêu biểu tuần 12
 
+> ← [[00 - Mục lục Vật lý 2]] | Lý thuyết: [[Tuần 12]] | Đề bài tập: [[Tuần 12_Bài tập trọng tâm.pdf]]
+
 Mỗi dạng bài dưới đây chọn một bài đại diện, kèm lời giải gọn.
 
 ## Bài 1: Nhiễu xạ một khe, tìm bước sóng

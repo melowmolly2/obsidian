@@ -1,5 +1,7 @@
 # Bài tập tiêu biểu tuần 6
 
+> ← [[00 - Mục lục Vật lý 2]] | Lý thuyết: [[Tuần 6]] | Đề bài tập: [[Tuần 6_Bài tập trọng tâm.pdf]]
+
 Mình chọn mỗi dạng một bài, giải chi tiết. Các bài còn lại làm tương tự.
 
 ---

@@ -1,5 +1,7 @@
 # Lý thuyết cần nhớ tuần 11 (Chương 13 và 14)
 
+> ← [[00 - Mục lục Vật lý 2]] | Bài tập mẫu: [[Bài tập tuần 11]] | Đề bài tập: [[Tuần 11_Bài tập trọng tâm.pdf]]
+
 ## Chương 13: Bản chất và sự truyền ánh sáng
 
 **1. Chiết suất, vận tốc và bước sóng**

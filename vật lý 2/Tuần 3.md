@@ -1,5 +1,7 @@
 # Lý thuyết cần nhớ – Tuần 3 (Chương 25 và 26)
 
+> ← [[00 - Mục lục Vật lý 2]] | Bài tập mẫu: [[Bài tập tuần 3]] | Đề bài tập: [[Tuần 3_Bài tập trọng tâm.pdf]]
+
 ## Chương 25: Dòng điện, điện trở, suất điện động
 
 **Cường độ dòng điện và mật độ dòng**

@@ -1,5 +1,7 @@
 # Bài tập tiêu biểu tuần 9 (Chương 12)
 
+> ← [[00 - Mục lục Vật lý 2]] | Lý thuyết: [[Tuần 9]] | Đề bài tập: [[Tuần 9_Bài tập trọng tâm.pdf]]
+
 Mình chọn 5 bài đại diện cho 5 dạng chính: sóng trong vật liệu (Bài 1), cường độ từ nguồn điểm (Bài 3), thông số Mặt Trời (Bài 5), sóng dừng trong lò vi sóng (Bài 8), vệ tinh và tấm thu (Bài 9). Bài 10 (sóng trong dây dẫn) đã có ở phần lý thuyết.
 
 ## Bài 1: Sóng trong vật liệu từ cách điện

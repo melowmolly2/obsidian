@@ -1,5 +1,7 @@
 # Bài tập tiêu biểu tuần 14 (lời giải chi tiết)
 
+> ← [[00 - Mục lục Vật lý 2]] | Lý thuyết: [[Tuần 14]] | Đề bài tập: [[Tuần 14_Bài tập trọng tâm.pdf]]
+
 Mình dùng $hc = 1240\ \text{eV·nm}$, $c = 3{,}00\times10^{8}\ \text{m/s}$.
 
 ---

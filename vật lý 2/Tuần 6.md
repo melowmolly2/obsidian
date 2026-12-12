@@ -1,5 +1,7 @@
 # Lý thuyết tuần 6: Chương 9 (cảm ứng điện từ) và Chương 10 (độ tự cảm)
 
+> ← [[00 - Mục lục Vật lý 2]] | Bài tập mẫu: [[Bài tập tuần 6]] | Đề bài tập: [[Tuần 6_Bài tập trọng tâm.pdf]]
+
 ## Chương 9: Cảm ứng điện từ và phương trình Maxwell
 
 **1. Từ thông**

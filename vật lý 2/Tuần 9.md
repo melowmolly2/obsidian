@@ -1,5 +1,7 @@
 # Lý thuyết cần nhớ: Chương 12, sóng điện từ (Tuần 9)
 
+> ← [[00 - Mục lục Vật lý 2]] | Bài tập mẫu: [[Bài tập tuần 9]] | Đề bài tập: [[Tuần 9_Bài tập trọng tâm.pdf]]
+
 ## 1. Tính chất cơ bản của sóng điện từ
 
 - Sóng ngang, $\vec{E} \perp \vec{B} \perp$ phương truyền, và $\vec{E}\times\vec{B}$ cùng hướng truyền sóng.

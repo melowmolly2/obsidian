@@ -1,5 +1,7 @@
 # Bài tập tiêu biểu – Tuần 8
 
+> ← [[00 - Mục lục Vật lý 2]] | Lý thuyết: [[Tuần 8]] | Đề bài tập: [[Tuần 8_Bài tập trọng tâm.pdf]]
+
 Mình chọn 6 bài đại diện cho các dạng chính: giá trị hiệu dụng, LRC tức thời, công suất, cộng hưởng, độ lệch pha và năng lượng. Các bài còn lại (2, 3, 7, 9) làm tương tự bằng công thức ở phần lý thuyết.
 
 ---

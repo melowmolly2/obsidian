@@ -1,5 +1,7 @@
 # Bài tập tiêu biểu – Tuần 3
 
+> ← [[00 - Mục lục Vật lý 2]] | Lý thuyết: [[Tuần 3]] | Đề bài tập: [[Tuần 3_Bài tập trọng tâm.pdf]]
+
 Mình chọn mỗi dạng một bài đại diện, kèm lời giải ngắn gọn. Các bài còn lại làm tương tự.
 
 ## Chương 25
