@@ -101,7 +101,7 @@ course: Vật lý đại cương 2
 
 | Chủ đề | Công thức chính | Ghi chú áp dụng |
 | :--- | :--- | :--- |
-| **Dòng điện & Điện trở** | $I = \dfrac{dQ}{dt} = n\lvert q\rvertv_d A,\quad J = \dfrac{I}{A} = \dfrac{E}{\rho},\quad R = \dfrac{\rho L}{A}$ | $\rho(T) = \rho_0\left[1 + \alpha(T - T_0)\right]$ |
+| **Dòng điện & Điện trở** | $I = \dfrac{dQ}{dt} = n\lvert q\rvert v_d A,\quad J = \dfrac{I}{A} = \dfrac{E}{\rho},\quad R = \dfrac{\rho L}{A}$ | $\rho(T) = \rho_0\left[1 + \alpha(T - T_0)\right]$ |
 | **Suất điện động & Công suất** | $I = \dfrac{\mathcal{E}}{R+r},\quad V_{ab} = \mathcal{E} - Ir\ (\text{phát}),\quad P = VI = I^2R = \dfrac{V^2}{R}$ | Khi sạc pin: $V_{ab} = \mathcal{E} + Ir$ |
 | **Quy tắc Kirchhoff** | $\sum I_{\text{vào}} = \sum I_{\text{ra}},\qquad \sum \Delta V = 0\ (\text{vòng kín})$ | Qua $R$ cùng chiều $I$: $-IR$; qua nguồn $-\to +$: $+\mathcal{E}$ |
 | **Mạch RC ($\tau = RC$)** | • Nạp điện: $q(t) = C\mathcal{E}(1 - e^{-t/\tau})$,\; $i(t) = \dfrac{\mathcal{E}}{R}e^{-t/\tau}$<br>• Xả điện: $q(t) = Q_0 e^{-t/\tau}$,\; $v_C(t) = V_0 e^{-t/\tau}$,\; $i(t) = \dfrac{V_0}{R}e^{-t/\tau}$ | Ở trạng thái dừng ($t \to \infty$), tụ đã nạp đầy coi như **hở mạch** ($I_C = 0$) |
@@ -112,7 +112,7 @@ course: Vật lý đại cương 2
 
 | Chủ đề | Công thức chính | Ghi chú áp dụng |
 | :--- | :--- | :--- |
-| **Lực từ & Chuyển động hạt** | $\vec{F} = q\,\vec{v}\times\vec{B},\quad R = \dfrac{mv}{\lvert q\rvertB},\quad T = \dfrac{2\pi m}{\lvert q\rvertB}$ | Lực từ không sinh công; bộ chọn vận tốc: $v = \dfrac{E}{B}$ |
+| **Lực từ & Chuyển động hạt** | $\vec{F} = q\,\vec{v}\times\vec{B},\quad R = \dfrac{mv}{\lvert q\rvert B},\quad T = \dfrac{2\pi m}{\lvert q\rvert B}$ | Lực từ không sinh công; bộ chọn vận tốc: $v = \dfrac{E}{B}$ |
 | **Lực từ lên dây & Khung dây** | $\vec{F} = I\,\vec{L}\times\vec{B},\quad \vec{\tau} = \vec{\mu}\times\vec{B}\ (\vec{\mu} = NI\vec{A}),\quad U = -\vec{\mu}\cdot\vec{B}$ | $\phi$ là góc giữa pháp tuyến $\hat{n}$ của khung và $\vec{B}$ |
 | **Biot–Savart & Ampère** | $d\vec{B} = \dfrac{\mu_0}{4\pi}\dfrac{I\,d\vec{l}\times\hat{r}}{r^2},\qquad \oint \vec{B}\cdot d\vec{l} = \mu_0 I_{\text{kín}}$ | Định luật Gauss từ: $\oint \vec{B}\cdot d\vec{A} = 0$ |
 | **Từ trường các dòng đối xứng** | • Dây thẳng dài vô hạn: $B = \dfrac{\mu_0 I}{2\pi r}$<br>• Lực giữa hai dây song song: $\dfrac{F}{L} = \dfrac{\mu_0 I_1 I_2}{2\pi r}$<br>• Tâm vòng dây ($N$ vòng): $B = \dfrac{\mu_0 N I}{2R}$ (cung góc $\theta$: $B = \dfrac{\mu_0 I\theta}{4\pi R}$)<br>• Solenoid dài: $B = \mu_0 n I\ (n = N/\ell)$<br>• Toroid: $B = \dfrac{\mu_0 N I}{2\pi r}$ | Hai dây dòng **cùng chiều thì hút**, ngược chiều thì đẩy |
