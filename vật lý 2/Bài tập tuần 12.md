@@ -22,7 +22,7 @@ $$\frac{\phi}{2}=\frac{\pi d\sin\theta}{\lambda}=\pi(1.352)=4.248\text{ rad}\ \R
 Pha nhiễu xạ:  
 $$\frac{\beta}{2}=\frac{\pi a\sin\theta}{\lambda}=\pi(0.9169)=2.881\text{ rad}\ \Rightarrow\ \left[\frac{\sin(\beta/2)}{\beta/2}\right]^2\approx 8.03\times10^{-3}$$
 
-$$I=I_0\cos^2\frac{\phi}{2}\left[\frac{\sin(\beta/2)}{\beta/2}\right]^2\approx 5.00\times10^{-4},(0.201)(8.03\times10^{-3})\approx 8.1\times10^{-7}\ \text{W/m}^2$$
+$$I=I_0\cos^2\frac{\phi}{2}\left[\frac{\sin(\beta/2)}{\beta/2}\right]^2\approx 5.00\times10^{-4}\,(0.201)(8.03\times10^{-3})\approx 8.1\times10^{-7}\ \text{W/m}^2$$
 
 (Máy tính để chế độ radian.)
 
@@ -30,7 +30,7 @@ $$I=I_0\cos^2\frac{\phi}{2}\left[\frac{\sin(\beta/2)}{\beta/2}\right]^2\approx 5
 
 **(a)** Bỏ qua nhiễu xạ, các cực đại tiếp theo thỏa $d\sin\theta=m\lambda$:
 
-$$\theta_m=\arcsin\frac{m\lambda}{d},\quad m=1,2,3,4$$
+$$\theta_m=\arcsin\frac{m\lambda}{d},\quad m=1\,2\,3\,4$$
 
 **(b)** Với $d=3a$:  
 $$\frac{\beta}{2}=\frac{\pi a\sin\theta}{\lambda}=\frac{\pi a m}{d}=\frac{m\pi}{3}$$
@@ -44,7 +44,7 @@ $$\frac{I_m}{I_0}=\left[\frac{\sin(m\pi/3)}{m\pi/3}\right]^2$$
 |3|$0$|
 |4|$0.0427$|
 
-**(c)** Cực đại bậc $m=3$ bị mất, vì nó trùng cực tiểu nhiễu xạ bậc 1 ($a\sin\theta=\lambda$). Tương tự mất $m=6,9,\dots$
+**(c)** Cực đại bậc $m=3$ bị mất, vì nó trùng cực tiểu nhiễu xạ bậc 1 ($a\sin\theta=\lambda$). Tương tự mất $m=6\,9,\dots$
 
 ## Bài 6: Cách tử nhiễu xạ
 
@@ -70,11 +70,11 @@ $$\lambda=2d\sin\theta=2(0.440)(0.6347)\approx0.559\text{ nm}$$
 
 Cho $\lambda=620\text{ nm}$, $D=7.4\text{ mm}$, $R=4.5\text{ m}$.
 
-$$d_{Airy}=\frac{2.44,\lambda R}{D}=\frac{2.44(620\times10^{-9})(4.5)}{7.4\times10^{-3}}\approx9.2\times10^{-4}\text{ m}\approx0.92\text{ mm}$$
+$$d_{Airy}=\frac{2.44\,\lambda R}{D}=\frac{2.44(620\times10^{-9})(4.5)}{7.4\times10^{-3}}\approx9.2\times10^{-4}\text{ m}\approx0.92\text{ mm}$$
 
 ## Bài 36.44: Nhiếp ảnh và tiêu chuẩn Rayleigh
 
-Cho $f=135\text{ mm}$, $R=11.5\text{ m}$, $\lambda=550\text{ nm}$, công thức $s=1.22,\dfrac{\lambda R}{D}$ với $D=\dfrac{f}{N}$.
+Cho $f=135\text{ mm}$, $R=11.5\text{ m}$, $\lambda=550\text{ nm}$, công thức $s=1.22\,\dfrac{\lambda R}{D}$ với $D=\dfrac{f}{N}$.
 
 **(a)** $f/4.00$: $D=33.75\text{ mm}$  
 $$s=\frac{1.22(550\times10^{-9})(11.5)}{33.75\times10^{-3}}\approx2.3\times10^{-4}\text{ m}=0.23\text{ mm}$$
@@ -102,5 +102,3 @@ $$\frac{\beta}{2}=\frac{\pi a\sin\theta}{\lambda}\approx121.2\text{ rad}$$
 $$I=I_0\left[\frac{\sin(\beta/2)}{\beta/2}\right]^2\approx8.50\left(\frac{0.978}{121.2}\right)^2\approx5.5\times10^{-4}\text{ W/m}^2$$
 
 Kết quả (c) rất nhạy với việc làm tròn góc, nên đáp số của bạn có thể lệch nhẹ tùy cách làm tròn.
-
-Bạn muốn mình giải chi tiết thêm bài nào, hoặc làm nốt Bài 2 và Bài 3 không?

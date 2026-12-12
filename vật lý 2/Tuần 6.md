@@ -46,7 +46,7 @@ $$B=\frac{\mu_0 i}{2\pi r}$$
 
 Chia khung thành dải hẹp rộng $dr$, dài $L$:
 
-$$d\Phi_B=B,L,dr ;\Rightarrow; \Phi_B=\frac{\mu_0 iL}{2\pi}\ln\frac{b}{a},\qquad \mathcal E=\frac{\mu_0 L}{2\pi}\ln\frac{b}{a},\frac{di}{dt}$$
+$$d\Phi_B=B\,L\,dr ;\Rightarrow; \Phi_B=\frac{\mu_0 iL}{2\pi}\ln\frac{b}{a},\qquad \mathcal E=\frac{\mu_0 L}{2\pi}\ln\frac{b}{a}\,\frac{di}{dt}$$
 
 **6. Dòng điện dịch và định luật Ampère–Maxwell** (Bài 6)
 
@@ -112,5 +112,3 @@ $$\frac{Q^2}{2C}=\frac12LI_{\max}^2$$
 - Đổi đơn vị trước khi tính: cm → m, $\mu$s → s, mH → H, $\mu$F → F, cm² → m².
 - Hằng số: $\mu_0=4\pi\times10^{-7}\ \text{T·m/A}$, $\varepsilon_0=8.85\times10^{-12}\ \text{F/m}$.
 - Bài về chiều dòng điện: luôn xét $\Phi_B$ tăng hay giảm trước, rồi mới áp dụng Lenz.
-
-Bạn muốn mình giải chi tiết bài nào, hoặc làm cả bộ bài tập luôn không?

@@ -14,7 +14,7 @@ $$V_{av}=\frac{2}{\pi}V=\frac{2\cdot 45{,}0}{\pi}\approx 28{,}6\ \text{V}$$
 
 ## Bài 4 (31.16): LRC nối tiếp, giá trị tức thời
 
-Cho $R=200,\Omega$, $L=0{,}900$ H, $C=6{,}00,\mu$F, $V=30{,}0$ V, $\omega=250$ rad/s.
+Cho $R=200\,\Omega$, $L=0{,}900$ H, $C=6{,}00\,\mu$F, $V=30{,}0$ V, $\omega=250$ rad/s.
 
 **Bước 1: Trở kháng và góc pha**
 
@@ -50,7 +50,7 @@ $$V=\sqrt{V_R^2+(V_L-V_C)^2}$$
 
 ## Bài 5 (31.20): Công suất
 
-Cho $L=20{,}0$ mH, $C=140$ nF, $R=350,\Omega$, $V_{rms}=120$ V, $f=1{,}25$ kHz.
+Cho $L=20{,}0$ mH, $C=140$ nF, $R=350\,\Omega$, $V_{rms}=120$ V, $f=1{,}25$ kHz.
 
 $$\omega=2\pi f\approx 7854\ \text{rad/s},\quad X_L\approx 157\ \Omega,\quad X_C=\frac{1}{\omega C}\approx 909\ \Omega$$
 
@@ -80,7 +80,7 @@ $$V=IR=3{,}00\cdot 300=900\ \text{V}$$
 
 ## Bài 8 (31.51): Biết độ lệch pha và công suất
 
-Cho $\phi=-54{,}0^\circ$ (nguồn trễ pha), $X_C=350,\Omega$, $R=180,\Omega$, $P=140$ W.
+Cho $\phi=-54{,}0^\circ$ (nguồn trễ pha), $X_C=350\,\Omega$, $R=180\,\Omega$, $P=140$ W.
 
 **(a)** Từ $\tan\phi=\dfrac{X_L-X_C}{R}$:
 
@@ -98,7 +98,7 @@ $$Z=\frac{R}{\cos\phi}=\frac{180}{\cos 54^\circ}\approx 306\ \Omega,\qquad V_{rm
 
 ## Bài 8 (31.58): Năng lượng trong L và C
 
-Cho $R=60{,}0,\Omega$, $L=0{,}800$ H, $C=3{,}00\cdot10^{-4}$ F, $V=90{,}0$ V, $\omega=120$ rad/s.
+Cho $R=60{,}0\,\Omega$, $L=0{,}800$ H, $C=3{,}00\cdot10^{-4}$ F, $V=90{,}0$ V, $\omega=120$ rad/s.
 
 $$X_L=96{,}0\ \Omega,\quad X_C=\frac{1}{\omega C}\approx 27{,}8\ \Omega$$
 
@@ -106,13 +106,13 @@ $$Z=\sqrt{60^2+(96{,}0-27{,}8)^2}\approx 90{,}9\ \Omega,\qquad I=\frac{V}{Z}\app
 
 **(a)**
 
-$$U_{L,\max}=\tfrac12LI^2=\tfrac12(0{,}800)(0{,}991)^2\approx 0{,}393\ \text{J}$$
+$$U_{L\,\max}=\tfrac12LI^2=\tfrac12(0{,}800)(0{,}991)^2\approx 0{,}393\ \text{J}$$
 
 **(b)** Khi $i$ cực đại thì $q=0$ (lệch pha $90^\circ$), nên năng lượng trong tụ điện bằng **0**.
 
 **(c)**
 
-$$U_{C,\max}=\frac{I^2}{2\omega^2C}=\frac{(0{,}991)^2}{2(120)^2(3{,}00\cdot10^{-4})}\approx 0{,}114\ \text{J}$$
+$$U_{C\,\max}=\frac{I^2}{2\omega^2C}=\frac{(0{,}991)^2}{2(120)^2(3{,}00\cdot10^{-4})}\approx 0{,}114\ \text{J}$$
 
 ---
 
@@ -122,5 +122,3 @@ $$U_{C,\max}=\frac{I^2}{2\omega^2C}=\frac{(0{,}991)^2}{2(120)^2(3{,}00\cdot10^{-
 2. Tính $X_L,\ X_C \Rightarrow Z \Rightarrow I=V/Z$.
 3. Tính $\phi$ từ $\tan\phi=\dfrac{X_L-X_C}{R}$ và xác định dấu.
 4. Chọn đúng loại giá trị: biên độ cho $v(t)$, rms cho công suất.
-
-Bạn muốn mình giải chi tiết các bài còn lại (2, 3, 7, 9) không?

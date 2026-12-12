@@ -14,9 +14,9 @@ $$B=\frac{\mu_0 i}{2\pi r}$$
 
 Từ trường hướng vào trong mặt phẳng hình vẽ ở bên phải dây (quy tắc nắm tay phải).
 
-**(b)** Dải hẹp rộng $dr$, dài $L$ có diện tích $dA=L,dr$:
+**(b)** Dải hẹp rộng $dr$, dài $L$ có diện tích $dA=L\,dr$:
 
-$$d\Phi_B=B,L,dr=\frac{\mu_0 i L}{2\pi}\frac{dr}{r}$$
+$$d\Phi_B=B\,L\,dr=\frac{\mu_0 i L}{2\pi}\frac{dr}{r}$$
 
 **(c)** Tích phân từ $r=a$ đến $r=b$:
 
@@ -24,7 +24,7 @@ $$\Phi_B=\frac{\mu_0 iL}{2\pi}\ln\frac{b}{a}$$
 
 **(d)**
 
-$$|\mathcal E|=\frac{d\Phi_B}{dt}=\frac{\mu_0 L}{2\pi}\ln\frac{b}{a},\frac{di}{dt}$$
+$$|\mathcal E|=\frac{d\Phi_B}{dt}=\frac{\mu_0 L}{2\pi}\ln\frac{b}{a}\,\frac{di}{dt}$$
 
 **(e)** Thay $a=0.120\ \text{m}$, $b=0.240\ \text{m}$, $L=0.360\ \text{m}$, $\dfrac{di}{dt}=9.60\ \text{A/s}$:
 
@@ -32,7 +32,7 @@ $$|\mathcal E|=(2\times10^{-7})(0.360)(\ln 2)(9.60)\approx 4.79\times10^{-7}\ \t
 
 ---
 
-### Bài 2 (29.23): Vòng dây tròn, $B(t)=(0.380\ \text{T/s}^3),t^3$
+### Bài 2 (29.23): Vòng dây tròn, $B(t)=(0.380\ \text{T/s}^3)\,t^3$
 
 Tìm thời điểm $B=1.33\ \text{T}$:
 
@@ -40,7 +40,7 @@ $$t^3=\frac{1.33}{0.380}=3.50\ \Rightarrow\ t^2=3.50^{2/3}\approx 2.305\ \text{s
 
 Tốc độ biến thiên của từ trường:
 
-$$\frac{dB}{dt}=3(0.380),t^2=1.14,t^2\approx 2.63\ \text{T/s}$$
+$$\frac{dB}{dt}=3(0.380)\,t^2=1.14\,t^2\approx 2.63\ \text{T/s}$$
 
 Suất điện động và dòng điện, với $A=\pi r^2=\pi(0.0250)^2=1.96\times10^{-3}\ \text{m}^2$:
 
@@ -87,7 +87,7 @@ $$E=\frac r2\left|\frac{dB}{dt}\right|$$
 
 **Bài 5:** $n=400$ vòng/m, $R=1.10\ \text{cm}$, điểm xét $r=3.50\ \text{cm}>R$ nên dùng công thức bên ngoài:
 
-$$E=\frac{R^2}{2r},\mu_0 n\frac{di}{dt}\ \Rightarrow\ \frac{di}{dt}=\frac{2rE}{\mu_0 n R^2}$$
+$$E=\frac{R^2}{2r}\,\mu_0 n\frac{di}{dt}\ \Rightarrow\ \frac{di}{dt}=\frac{2rE}{\mu_0 n R^2}$$
 
 $$\frac{di}{dt}=\frac{2(0.0350)(8.00\times10^{-6})}{(4\pi\times10^{-7})(400)(0.0110)^2}\approx 9.21\ \text{A/s}$$
 
@@ -195,7 +195,3 @@ $$\omega=\frac{1}{\sqrt{LC}}\approx 2.15\times10^{3}\ \text{rad/s},\qquad T=2\pi
 $$q(t)=Q\cos\omega t,\qquad i(t)=-\omega Q\sin\omega t$$
 
 Cả hai là hàm điều hòa chu kỳ $T$, lệch pha nhau $90^\circ$. $q$ bắt đầu từ cực đại $Q$, giảm về $0$ tại $T/4$. Lúc đó $|i|$ đạt cực đại $0.871\ \text{A}$.
-
----
-
-Bạn muốn mình làm thêm bài nào chưa có ở đây, hay tạo bộ đề tương tự để luyện tập không?

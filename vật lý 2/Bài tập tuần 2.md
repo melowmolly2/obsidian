@@ -10,7 +10,7 @@ Mình chọn các bài đại diện cho từng dạng, kèm lời giải ngắn
 
 Khoảng cách đầu $r_i=0{,}150$ m, khoảng cách cuối $r_f=\sqrt{0{,}250^2+0{,}250^2}=0{,}354$ m.
 
-$$W=kq_1q_2\left(\frac1{r_i}-\frac1{r_f}\right)=(8{,}99\times10^9)(2{,}40\times10^{-6})(-4{,}30\times10^{-6}),(6{,}667-2{,}828)$$  
+$$W=kq_1q_2\left(\frac1{r_i}-\frac1{r_f}\right)=(8{,}99\times10^9)(2{,}40\times10^{-6})(-4{,}30\times10^{-6})\,(6{,}667-2{,}828)$$  
 $$\boxed{W\approx-0{,}356\ \text{J}}$$
 
 Công âm vì $q_2$ bị hút về $q_1$ nhưng lại bị đưa ra xa hơn.
@@ -111,5 +111,3 @@ $$K=\frac{U}{U_0}=\frac{2{,}32\times10^{-5}}{1{,}85\times10^{-5}}\approx\boxed{1
 |Tụ + thay đổi hình học|C4: Bài 2, 8|$C\propto A/d$, phân biệt $Q$ hay $V$ không đổi|
 |Mạch tụ|C4: Bài 5, 6|nối tiếp cùng $Q$, song song cùng $V$|
 |Điện môi|C4: Bài 11|$C=KC_0$|
-
-Bạn muốn mình giải tiếp các bài còn lại (ví dụ Bài 4, 6, 8, 9 của Chương 3 hoặc Bài 3, 4, 9 của Chương 4) không?

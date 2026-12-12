@@ -53,13 +53,13 @@ $$\omega_0=\frac{1}{\sqrt{LC}},\qquad X_L=X_C,\quad Z=R,\quad \phi=0$$
 
 $$I_R=\frac{V}{R},\qquad V_C=V_L=\frac{V}{R}\sqrt{\frac{L}{C}}$$
 
-$$U_{C,\max}=\tfrac12 CV_C^2=\frac{LV^2}{2R^2},\qquad U_{L,\max}=\tfrac12 LI^2=\frac{LV^2}{2R^2}$$
+$$U_{C\,\max}=\tfrac12 CV_C^2=\frac{LV^2}{2R^2},\qquad U_{L\,\max}=\tfrac12 LI^2=\frac{LV^2}{2R^2}$$
 
 Tại cộng hưởng, năng lượng cực đại trong tụ và trong cuộn cảm bằng nhau.
 
 ## 6. Năng lượng trong L và C (Bài 8 – 31.58)
 
-$$U_L=\tfrac12 Li^2\ \Rightarrow\ U_{L,\max}=\tfrac12 LI^2,\qquad U_C=\frac{q^2}{2C}\ \Rightarrow\ U_{C,\max}=\frac{q_{\max}^2}{2C}=\frac{I^2}{2\omega^2C}$$
+$$U_L=\tfrac12 Li^2\ \Rightarrow\ U_{L\,\max}=\tfrac12 LI^2,\qquad U_C=\frac{q^2}{2C}\ \Rightarrow\ U_{C\,\max}=\frac{q_{\max}^2}{2C}=\frac{I^2}{2\omega^2C}$$
 
 Vì $q$ và $i$ lệch pha $90^\circ$ nên khi $i$ cực đại thì $q=0$. Do đó khi năng lượng trong cuộn cảm cực đại, năng lượng trong tụ điện bằng $0$ (câu b).
 
@@ -67,7 +67,7 @@ Vì $q$ và $i$ lệch pha $90^\circ$ nên khi $i$ cực đại thì $q=0$. Do �
 
 $$\frac{V_2}{V_1}=\frac{N_2}{N_1},\qquad \frac{I_1}{I_2}=\frac{N_2}{N_1},\qquad P_1=P_2=V_2I_2$$
 
-- (a) Tỉ số vòng dây: $\dfrac{N_2}{N_1}=\dfrac{13,000}{120}$.
+- (a) Tỉ số vòng dây: $\dfrac{N_2}{N_1}=\dfrac{13\,000}{120}$.
 - (b) $P=V_2I_2$ với $I_2 = 8{,}50$ mA.
 - (c) Định mức cầu chì: $I_1=I_2\dfrac{N_2}{N_1}$.
 
@@ -78,5 +78,3 @@ $$\frac{V_2}{V_1}=\frac{N_2}{N_1},\qquad \frac{I_1}{I_2}=\frac{N_2}{N_1},\qquad 
 3. Phân biệt tần số $f$ và tần số góc $\omega=2\pi f$.
 4. Máy tính ở chế độ radian khi tính $\sin(\omega t)$ (Bài 3, Bài 4).
 5. Xác định đúng dấu của $\phi$ ("nguồn sớm/trễ pha so với dòng điện").
-
-Mình có thể giải chi tiết từng bài nếu bạn muốn.

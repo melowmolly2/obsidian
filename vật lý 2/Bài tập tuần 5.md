@@ -8,9 +8,9 @@ Mình chọn 7 bài đại diện cho các dạng chính của hai chương, gi�
 
 Có $q=7{,}80\ \mu\text{C}$, $\vec v=v_y\hat j$ với $v_y=-3{,}80\times10^3\ \text{m/s}$.
 
-$$\vec F=q,\vec v\times\vec B=q,v_y,(\hat j\times\vec B)=q,v_y,(B_z,\hat i-B_x,\hat k)$$
+$$\vec F=q\,\vec v\times\vec B=q\,v_y\,(\hat j\times\vec B)=q\,v_y\,(B_z\,\hat i-B_x\,\hat k)$$
 
-Ở đây $q,v_y=-2{,}964\times10^{-2}\ \text{N/T}$.
+Ở đây $q\,v_y=-2{,}964\times10^{-2}\ \text{N/T}$.
 
 **(a)** So sánh từng thành phần:
 
@@ -104,5 +104,3 @@ Mình đọc hình theo hướng: $I_3$ nằm ngoài $a$, trong $d$. Bạn đố
 
 - **Chương 7:** nắm chắc $\vec F=q\vec v\times\vec B$, $R=\dfrac{mv}{|q|B}$ và $\tau=\mu B\sin\phi$.
 - **Chương 8:** dây thẳng $B=\dfrac{\mu_0I}{2\pi r}$, nguyên lý chồng chất vectơ, và dấu của dòng điện khi dùng Ampère.
-
-Bạn muốn mình giải tiếp các bài còn lại (như Bài 3, 4, 10 của Chương 7 hay Bài 1, 2, 3, 5, 10 của Chương 8) không?

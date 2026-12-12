@@ -74,7 +74,7 @@ $$P=VI=I^2R=\frac{V^2}{R}$$
 
 - Công tắc đóng nghĩa là $R_1$ song song $R_2$, nên $R_{ab}=\dfrac{R_1R_2}{R_1+R_2}$.
 - Công tắc mở thì chỉ còn $R_2$ giữa $a$ và $b$.
-- Tính tổng trở $R_{tot}=R_{ab}+R_3$, dòng tổng $I=\dfrac{\mathcal E}{R_{tot}}$, rồi $V_{ab}=I,R_{ab}$.
+- Tính tổng trở $R_{tot}=R_{ab}+R_3$, dòng tổng $I=\dfrac{\mathcal E}{R_{tot}}$, rồi $V_{ab}=I\,R_{ab}$.
 - Khi đóng công tắc, điện trở tương đương toàn mạch giảm nên dòng tổng tăng, $V_{ab}$ giảm.
 
 **Dụng cụ đo lý tưởng (Bài 2 và Bài 6 chương 25)**
@@ -96,7 +96,7 @@ $$q(t)=Q_0e^{-t/RC},\qquad v_C(t)=V_0e^{-t/RC},\qquad i(t)=\frac{V_0}{R}e^{-t/RC
 
 - Bài 8 (26.39): tụ xả qua vôn kế, nên $R=R_V=3.40\ \text{M}\Omega$. Từ $V=V_0e^{-t/\tau}$ suy ra
 
-$$\tau=\frac{t}{\ln!\left(V_0/V\right)},\qquad C=\frac{\tau}{R}$$
+$$\tau=\frac{t}{\ln\!\left(V_0/V\right)},\qquad C=\frac{\tau}{R}$$
 
 ---
 
@@ -106,5 +106,3 @@ $$\tau=\frac{t}{\ln!\left(V_0/V\right)},\qquad C=\frac{\tau}{R}$$
 2. Bài về dây dẫn: tính $A$ trước, rồi mới tính $J$, $v_d$, $E$ hay $R$.
 3. Bài mạch điện: rút gọn các nhánh nối tiếp/song song trước, và chỉ dùng Kirchhoff khi không rút gọn được.
 4. Kiểm tra lại kết quả bằng cách xem tổng công suất nguồn phát có bằng tổng công suất tiêu thụ không.
-
-Nếu bạn muốn, mình có thể giải chi tiết bài nào trong đề này.

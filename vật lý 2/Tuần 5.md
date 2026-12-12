@@ -6,7 +6,7 @@ Bài tập tuần này gồm Chương 7 (Từ trường và lực từ) và Chư
 
 ### 7.2. Lực từ lên điện tích chuyển động
 
-$$\vec F = q,\vec v\times\vec B,\qquad F=|q|,vB\sin\phi$$
+$$\vec F = q\,\vec v\times\vec B,\qquad F=|q|\,vB\sin\phi$$
 
 - $\phi$ là góc giữa $\vec v$ và $\vec B$. Lực luôn vuông góc với cả $\vec v$ và $\vec B$, nên **không sinh công**.
 - Với $q>0$, dùng quy tắc bàn tay phải. Với $q<0$, lực ngược chiều.
@@ -22,7 +22,7 @@ $$\Phi_B=\int \vec B\cdot d\vec A,\qquad \Phi_B=BA\cos\phi\ \ (\text{B đều, m
 
 - Đơn vị: $1\ \text{Wb}=1\ \text{T·m}^2$.
 - Định luật Gauss cho từ trường: $\displaystyle\oint \vec B\cdot d\vec A=0$, nên tổng thông lượng qua mặt kín bằng 0 (Bài 4d).
-- Bài 4: $\vec B\parallel +z$, nên chỉ mặt có pháp tuyến dọc theo $z$ hoặc có thành phần theo $z$ mới có thông lượng khác 0. Với mặt nghiêng, dùng $\Phi=B,A_{\perp}$, trong đó $A_\perp$ là diện tích hình chiếu lên mặt phẳng $xy$. Pháp tuyến hướng ra ngoài mặt kín.
+- Bài 4: $\vec B\parallel +z$, nên chỉ mặt có pháp tuyến dọc theo $z$ hoặc có thành phần theo $z$ mới có thông lượng khác 0. Với mặt nghiêng, dùng $\Phi=B\,A_{\perp}$, trong đó $A_\perp$ là diện tích hình chiếu lên mặt phẳng $xy$. Pháp tuyến hướng ra ngoài mặt kín.
 
 ### 7.4. Chuyển động của hạt trong từ trường đều ($\vec v\perp\vec B$)
 
@@ -44,7 +44,7 @@ $$R=\frac{mv}{|q|B},\qquad \omega=\frac{|q|B}{m},\qquad T=\frac{2\pi m}{|q|B},\q
     $$m=\frac{qB_2R}{v}$$  
     Ion bị ion hóa một lần nên $q=e$.
 - **Lực từ lên dây dẫn:**  
-    $$\vec F=I,\vec L\times\vec B,\qquad F=ILB\sin\phi,\qquad d\vec F=I,d\vec l\times\vec B$$
+    $$\vec F=I\,\vec L\times\vec B,\qquad F=ILB\sin\phi,\qquad d\vec F=I\,d\vec l\times\vec B$$
 - **Bài 10 (thanh trên giá đỡ):** thanh vẫn tiếp xúc khi $F_B\le mg$, tức $ILB\le mg$, và $I=\dfrac{V}{R}$. Từ đó tìm $V_{\max}$. Khi $R$ giảm thì $I$ tăng, lực từ vượt trọng lực, và gia tốc ban đầu là $a=\dfrac{F_B-mg}{m}$.
 - **Khung dây có dòng điện** (momen từ $\vec\mu=NI\vec A$):  
     $$\vec F_{\text{tổng}}=0\ \ (\text{B đều}),\qquad \vec\tau=\vec\mu\times\vec B,\qquad \tau=NIAB\sin\phi$$  
@@ -57,7 +57,7 @@ Hằng số: $\mu_0=4\pi\times10^{-7}\ \text{T·m/A}$, và $\dfrac{\mu_0}{4\pi}=
 
 ### 8.1. Từ trường của điện tích chuyển động ($v\ll c$)
 
-$$\vec B=\frac{\mu_0}{4\pi}\frac{q,\vec v\times\hat r}{r^2}$$
+$$\vec B=\frac{\mu_0}{4\pi}\frac{q\,\vec v\times\hat r}{r^2}$$
 
 - $\hat r$ là vectơ đơn vị từ điện tích đến điểm khảo sát.
 - Với $q<0$ thì $\vec B$ ngược chiều $\vec v\times\hat r$.
@@ -71,7 +71,7 @@ $$\vec B=\frac{\mu_0}{4\pi}\frac{q,\vec v\times\hat r}{r^2}$$
 
 $$d\vec B=\frac{\mu_0}{4\pi}\frac{Id\vec l\times\hat r}{r^2},\qquad dB=\frac{\mu_0}{4\pi}\frac{Idl\sin\theta}{r^2}$$
 
-- Bài 4: đoạn dây ngắn, nên $B\approx\dfrac{\mu_0}{4\pi}\dfrac{I,\Delta l\sin\theta}{r^2}$, với $\theta=90^\circ$ nếu $\hat r\perp d\vec l$. Cộng vectơ hai đóng góp (chúng cùng hướng hay không thì xét bằng quy tắc bàn tay phải).
+- Bài 4: đoạn dây ngắn, nên $B\approx\dfrac{\mu_0}{4\pi}\dfrac{I\,\Delta l\sin\theta}{r^2}$, với $\theta=90^\circ$ nếu $\hat r\perp d\vec l$. Cộng vectơ hai đóng góp (chúng cùng hướng hay không thì xét bằng quy tắc bàn tay phải).
 
 ### 8.3. Dây thẳng dài
 
@@ -92,19 +92,19 @@ $$\frac{F}{L}=\frac{\mu_0I_1I_2}{2\pi r}$$
 ### 8.5. Vòng dây tròn
 
 - Trên trục cách tâm $x$:  
-    $$B_x=\frac{\mu_0 I R^2}{2,(x^2+R^2)^{3/2}}$$
+    $$B_x=\frac{\mu_0 I R^2}{2\,(x^2+R^2)^{3/2}}$$
 - Tại tâm vòng: $B=\dfrac{\mu_0 I}{2R}$. Với $N$ vòng thì nhân $N$.
-- Cung tròn góc $\theta$ (rad) tại tâm: $B=\dfrac{\mu_0 I,\theta}{4\pi R}$. Nửa vòng: $B=\dfrac{\mu_0 I}{4R}$.
+- Cung tròn góc $\theta$ (rad) tại tâm: $B=\dfrac{\mu_0 I\,\theta}{4\pi R}$. Nửa vòng: $B=\dfrac{\mu_0 I}{4R}$.
 - **Gợi ý Bài 8:** đoạn dây thẳng đi qua điểm P (hoặc nằm trên đường thẳng qua P) có $d\vec l\parallel\hat r$, nên $d\vec l\times\hat r=0$ và không tạo từ trường tại P. Chỉ cần tính phần bán nguyệt.
 
 ### 8.6. Định luật Ampère
 
-$$\oint \vec B\cdot d\vec l=\mu_0,I_{\text{kín}}$$
+$$\oint \vec B\cdot d\vec l=\mu_0\,I_{\text{kín}}$$
 
 - $I_{\text{kín}}$ là tổng đại số các dòng điện xuyên qua diện tích giới hạn bởi đường kín.
 - **Quy ước dấu (Bài 9):** đi theo chiều ngược kim đồng hồ, nắm bàn tay phải thì ngón cái hướng **ra khỏi mặt giấy** (dấu chấm $\odot$). Do đó dòng **ra** là dương, dòng **vào** ($\otimes$) là âm.
 - Dòng điện nằm ngoài đường kín không đóng góp vào $I_{\text{kín}}$.
-- Chỉ cần liệt kê dòng nào nằm trong mỗi đường $a,b,c,d$, cộng với dấu thích hợp rồi nhân $\mu_0$.
+- Chỉ cần liệt kê dòng nào nằm trong mỗi đường $a, b, c, d$, cộng với dấu thích hợp rồi nhân $\mu_0$.
 
 ## Hằng số hay dùng
 
@@ -122,5 +122,3 @@ $$\oint \vec B\cdot d\vec l=\mu_0,I_{\text{kín}}$$
 2. Chú ý **dấu điện tích** (electron thì đảo chiều lực).
 3. Đổi đơn vị cẩn thận ($\mu\text{C}$, $\text{km/s}$, $\text{cm}$, $\text{nm}$, $\text{mm}$).
 4. Có nhiều nguồn thì cộng **vectơ**, không cộng độ lớn.
-
-Nếu bạn muốn, mình có thể giải chi tiết từng bài, hoặc làm mẫu một bài để bạn thử các bài còn lại.

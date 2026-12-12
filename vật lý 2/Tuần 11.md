@@ -115,6 +115,4 @@ $$\theta=\frac{\lambda}{2\Delta x}$$
 4. **Bài 10:** phân cực hoàn toàn thì dùng Brewster, không phải góc tới hạn.
 5. **Giao thoa:** phân biệt "vân sáng thứ $m$" với "vạch tối thứ $m$" (tối bắt đầu từ $m+\tfrac12$).
 6. **Màng mỏng, nêm:** luôn đếm số lần đảo pha trước khi chọn công thức tăng cường hay triệt tiêu.
-7. **Máy tính:** chuyển sang chế độ **độ** khi tính $\sin,\cos,\tan$ với góc cho bằng độ.
-
-Bạn muốn mình giải chi tiết bài nào, hoặc tổng hợp công thức thành bảng một trang để ôn thi không?
+7. **Máy tính:** chuyển sang chế độ **độ** khi tính $\sin\,\cos\,\tan$ với góc cho bằng độ.

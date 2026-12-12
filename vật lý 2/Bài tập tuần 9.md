@@ -71,5 +71,3 @@ Cách tính này đủ cho sóng truyền mở rộng, vì tấm thu rất nhỏ
 2. Tìm $I$ (từ $P/4\pi r^2$ hoặc từ đề cho).
 3. Tìm $E_{max}=\sqrt{2\mu_0cI}$, rồi $B_{max}=E_{max}/c$.
 4. Công suất qua diện tích vuông góc: $P=IA$.
-
-Nếu muốn, mình giải tiếp các bài còn lại (2, 4, 6, 7) hoặc làm chi tiết Bài 10.

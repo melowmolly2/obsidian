@@ -8,7 +8,7 @@
     $$c=\frac{1}{\sqrt{\varepsilon_0\mu_0}}\approx 3{,}00\times10^{8}\ \text{m/s},\qquad E_{max}=cB_{max}$$
 
 **Trong vật liệu** (Bài 1):  
-$$v=\frac{1}{\sqrt{\varepsilon\mu}}=\frac{c}{\sqrt{K,K_m}},\qquad E_{max}=vB_{max}$$  
+$$v=\frac{1}{\sqrt{\varepsilon\mu}}=\frac{c}{\sqrt{K\,K_m}},\qquad E_{max}=vB_{max}$$  
 trong đó $K$ là hằng số điện môi, $K_m$ là độ từ thẩm tương đối.
 
 ## 2. Sóng hình sin (Bài 1, 2)
@@ -16,7 +16,7 @@ trong đó $K$ là hằng số điện môi, $K_m$ là độ từ thẩm tương
 $$v=\lambda f,\qquad k=\frac{2\pi}{\lambda},\qquad \omega=2\pi f=vk$$
 
 Sóng truyền theo $+x$, điện trường theo $\hat{j}$, từ trường theo $\hat{k}$:  
-$$\vec{E}=E_{max}\cos(kx-\omega t),\hat{j},\qquad \vec{B}=B_{max}\cos(kx-\omega t),\hat{k}$$
+$$\vec{E}=E_{max}\cos(kx-\omega t)\,\hat{j},\qquad \vec{B}=B_{max}\cos(kx-\omega t)\,\hat{k}$$
 
 ## 3. Năng lượng và cường độ sóng (Bài 3 đến 7, 9)
 
@@ -27,10 +27,10 @@ $$u=\frac{1}{2}\varepsilon_0E^2+\frac{B^2}{2\mu_0}=\varepsilon_0E^2$$
 $$\vec{S}=\frac{1}{\mu_0}\vec{E}\times\vec{B}$$
 
 **Cường độ sóng** (giá trị trung bình theo thời gian của $S$):  
-$$I=S_{av}=\frac{E_{max}B_{max}}{2\mu_0}=\frac{E_{max}^2}{2\mu_0c}=\frac{1}{2}\varepsilon_0cE_{max}^2=\varepsilon_0 c,E_{rms}^2$$  
+$$I=S_{av}=\frac{E_{max}B_{max}}{2\mu_0}=\frac{E_{max}^2}{2\mu_0c}=\frac{1}{2}\varepsilon_0cE_{max}^2=\varepsilon_0 c\,E_{rms}^2$$  
 $$E_{rms}=\frac{E_{max}}{\sqrt2}$$
 
-Nhớ thêm $I=u_{av},c$.
+Nhớ thêm $I=u_{av}\,c$.
 
 ## 4. Công suất và năng lượng
 
@@ -38,7 +38,7 @@ Nhớ thêm $I=u_{av},c$.
     $$I=\frac{P}{4\pi r^2}\ \Rightarrow\ P=4\pi r^2 I$$
 - Công suất qua diện tích vuông góc với phương truyền (Bài 4, 6, 9c): $P=IA$
 - Năng lượng qua diện tích $A$ trong thời gian $t$ (Bài 4): $U=IAt$
-- Bài 3: chỉ $5%$ công suất là ánh sáng nhìn thấy, nên $I_{vis}=\dfrac{0{,}05,P}{4\pi R^2}$ với $R$ là bán kính bóng đèn.
+- Bài 3: chỉ $5\%$ công suất là ánh sáng nhìn thấy, nên $I_{vis}=\dfrac{0{,}05\,P}{4\pi R^2}$ với $R$ là bán kính bóng đèn.
 
 ## 5. Sóng dừng, lò vi sóng (Bài 8)
 
@@ -74,5 +74,3 @@ $$2k_C^2=\frac{\mu\omega}{\rho}\ \Rightarrow\ k_C=\sqrt{\frac{\omega\mu}{2\rho}}
 - Từ $I$, tìm $E_{max}$ bằng $E_{max}=\sqrt{2\mu_0cI}$, rồi tìm $B_{max}=E_{max}/c$.
 - Phân biệt biên độ ($E_{max}$) với giá trị hiệu dụng ($E_{rms}$) khi đề nói "hiệu dụng" (Bài 6b).
 - Bài 7 (c): mật độ năng lượng trung bình $u_{av}=\dfrac{1}{2}\varepsilon_0E_{max}^2$, bao gồm cả phần điện và phần từ.
-
-Nếu muốn, mình có thể giải chi tiết từng bài hoặc ra thêm bài tương tự để luyện.

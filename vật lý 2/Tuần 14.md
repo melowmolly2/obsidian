@@ -37,7 +37,7 @@ $$\lambda_{\min} = \frac{hc}{eV}$$
 
 **4. Tán xạ Compton**
 
-$$\Delta\lambda = \lambda' - \lambda = \frac{h}{mc},(1-\cos\phi),\qquad \frac{h}{mc} = 2{,}426\ \text{pm}$$
+$$\Delta\lambda = \lambda' - \lambda = \frac{h}{mc}\,(1-\cos\phi),\qquad \frac{h}{mc} = 2{,}426\ \text{pm}$$
 
 Bảo toàn năng lượng: $\dfrac{hc}{\lambda} = \dfrac{hc}{\lambda'} + K_e$
 
@@ -47,12 +47,12 @@ $$K_e = (\gamma-1)mc^2,\qquad \gamma = \frac{1}{\sqrt{1-v^2/c^2}}$$
 
 **5. Nguyên lý bất định Heisenberg**
 
-$$\Delta x,\Delta p_x \ge \frac{\hbar}{2},\qquad \Delta E,\Delta t \ge \frac{\hbar}{2}$$
+$$\Delta x\,\Delta p_x \ge \frac{\hbar}{2},\qquad \Delta E\,\Delta t \ge \frac{\hbar}{2}$$
 
 Với khe hẹp rộng $a$ (Bài 4):
 
 - $\Delta y \approx a$ nên $\Delta p_y \ge \dfrac{\hbar}{2a}$.
-- Góc lệch ước lượng: $\tan\theta \approx \dfrac{\Delta p_y}{p} = \dfrac{\Delta p_y,\lambda}{h}$.
+- Góc lệch ước lượng: $\tan\theta \approx \dfrac{\Delta p_y}{p} = \dfrac{\Delta p_y\,\lambda}{h}$.
 - Bề rộng vân trung tâm: $w = 2L\tan\theta$.
 
 ---
@@ -80,9 +80,9 @@ Nguyên tử bất kỳ (Bài 2, 39.29):
 
 Khoảng cách giữa các mức khi $n$ lớn:
 
-$$E_{n+1}-E_n = 13{,}6\left[\frac{1}{n^2}-\frac{1}{(n+1)^2}\right] = 13{,}6,\frac{2n+1}{n^2(n+1)^2};\xrightarrow{n\gg1};\frac{2,(13{,}6\ \text{eV})}{n^3}$$
+$$E_{n+1}-E_n = 13{,}6\left[\frac{1}{n^2}-\frac{1}{(n+1)^2}\right] = 13{,}6\,\frac{2n+1}{n^2(n+1)^2}\;\xrightarrow{n\gg1}\;\frac{2\,(13{,}6\ \text{eV})}{n^3}$$
 
-> **Lưu ý:** đề Bài 2 (39.22b) ghi giới hạn là $\dfrac{13{,}6,\text{eV}}{n^3}$, nhưng khai triển đúng cho hệ số là $2\times13{,}6$ eV $/n^3$. Có vẻ đề bị thiếu hệ số 2, nên bạn nên kiểm tra lại với đề gốc hoặc thầy cô.
+> **Lưu ý:** đề Bài 2 (39.22b) ghi giới hạn là $\dfrac{13{,}6\,\text{eV}}{n^3}$, nhưng khai triển đúng cho hệ số là $2\times13{,}6$ eV $/n^3$. Có vẻ đề bị thiếu hệ số 2, nên bạn nên kiểm tra lại với đề gốc hoặc thầy cô.
 
 Khoảng cách giữa các mức năng lượng giảm khi $n$ tăng. Khoảng cách giữa các bán kính thì ngược lại:
 
@@ -104,7 +104,7 @@ Nhiệt độ càng cao thì đỉnh phổ càng dịch về phía bước sóng
 
 $$I = \frac{P}{A},\qquad A = \frac{\pi d^2}{4}$$
 
-$$\text{Số photon/(đơn vị diện tích · xung)} = \frac{P,\tau}{E_{\text{photon}},A}$$
+$$\text{Số photon/(đơn vị diện tích · xung)} = \frac{P\,\tau}{E_{\text{photon}}\,A}$$
 
 ---
 
@@ -114,5 +114,3 @@ $$\text{Số photon/(đơn vị diện tích · xung)} = \frac{P,\tau}{E_{\text{
 - Bài quang điện thường đi theo chuỗi: $E_{\text{photon}} \to K_{\max} \to \phi$ hoặc $V_s$ $\to v$.
 - Bài Compton: tìm $\lambda_{\min}$ từ $eV$ trước, rồi mới dùng $\Delta\lambda$.
 - Bài 6 (38.36): dùng $K_e = (\gamma - 1)mc^2$ để tìm $\lambda$ từ $\lambda'$, rồi tìm $\phi$ từ công thức Compton.
-
-Bạn muốn mình giải chi tiết bài nào không?

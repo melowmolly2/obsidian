@@ -113,5 +113,3 @@ $$\tau=\frac{t}{\ln(V_0/V)}=\frac{4.00}{\ln(12.0/3.0)}=\frac{4.00}{\ln 4}\approx
 $$C=\frac{\tau}{R}=\frac{2.89}{3.40\times10^{6}}\approx 8.49\times10^{-7}\ \text{F}\approx 0.849\ \mu\text{F}$$
 
 Bài 6 (26.24) mình giải theo cách đọc hình của mình. Bạn nên đối chiếu lại với hình E26.24 trong đề, đặc biệt chiều của pin 5.00 V.
-
-Nếu bạn cần, mình có thể giải tiếp các bài còn lại, như Bài 2 (25.10), Bài 3 (25.12), Bài 6 (25.29) và Bài 7 (26.25).

@@ -15,7 +15,7 @@ $$e=1.6\times10^{-19}\ \mathrm{C},\quad m_e=9.11\times10^{-31}\ \mathrm{kg},\qua
 - Điện tích bị lượng tử hóa: $q=\pm Ne$. Điện tích được bảo toàn.
 - Số electron trong một vật có khối lượng $m$ (bài 1):
 
-$$N=\frac{m}{M},N_A,Z$$
+$$N=\frac{m}{M}\,N_A\,Z$$
 
 với $M$ là khối lượng mol và $Z$ là số hiệu nguyên tử.
 
@@ -33,7 +33,7 @@ $$\vec E=\frac{\vec F}{q_0},\qquad \vec F=q\vec E$$
 - Điện tích điểm: $E=k\dfrac{|q|}{r^2}$. Hướng ra xa nếu $q>0$, hướng vào nếu $q<0$.
 - Điện tích dương chịu lực cùng chiều $\vec E$, điện tích âm chịu lực ngược chiều $\vec E$.
 - Hệ điện tích: $\vec E=\sum \vec E_i$.
-- Phân bố liên tục: $d\vec E=k\dfrac{dq}{r^2}\hat r$, với $dq=\lambda,dl$ (dây), $\sigma,dA$ (mặt), $\rho,dV$ (khối). Dùng đối xứng để triệt tiêu các thành phần vuông góc.
+- Phân bố liên tục: $d\vec E=k\dfrac{dq}{r^2}\hat r$, với $dq=\lambda\,dl$ (dây), $\sigma\,dA$ (mặt), $\rho\,dV$ (khối). Dùng đối xứng để triệt tiêu các thành phần vuông góc.
 
 ### 4. Các kết quả điện trường cần thuộc
 
@@ -42,7 +42,7 @@ $$\vec E=\frac{\vec F}{q_0},\qquad \vec F=q\vec E$$
 |Dây thẳng dài vô hạn (cách $r$)|$E=\dfrac{\lambda}{2\pi\varepsilon_0 r}$|
 |Vòng dây bán kính $a$, điểm trên trục cách tâm $x$|$E_x=\dfrac{kQx}{(x^2+a^2)^{3/2}}$|
 |Đĩa bán kính $R$, điểm trên trục cách tâm $x$|$E=\dfrac{\sigma}{2\varepsilon_0}\left(1-\dfrac{x}{\sqrt{x^2+R^2}}\right)$|
-|Thanh dài $a$ (từ $0$ đến $a$), điểm trên trục tại $x>a$|$E=\dfrac{kQ}{x(x-a)}=\dfrac{kQ}{(a+r),r}$|
+|Thanh dài $a$ (từ $0$ đến $a$), điểm trên trục tại $x>a$|$E=\dfrac{kQ}{x(x-a)}=\dfrac{kQ}{(a+r)\,r}$|
 |Mặt phẳng vô hạn|$E=\dfrac{\sigma}{2\varepsilon_0}$|
 
 Cách làm bài đĩa (bài 7): đĩa tích điện đều thì $\sigma=\dfrac{Q}{\pi R^2}$. Khi điện tích dồn ra vành ngoài thì dùng công thức vòng dây, khi dồn vào tâm thì coi như điện tích điểm.
@@ -53,7 +53,7 @@ Kiểm tra giới hạn (bài 9, 14c): khi $x\gg a$ thì mọi vật tích đi�
 
 $$a=\frac{qE}{m}$$
 
-- Chuyển động thẳng biến đổi đều: $v^2=v_0^2+2a,s,\quad v=v_0+at,\quad s=v_0t+\tfrac12at^2$.
+- Chuyển động thẳng biến đổi đều: $v^2=v_0^2+2a\,s,\quad v=v_0+at,\quad s=v_0t+\tfrac12at^2$.
 - Hạt bay vào vuông góc với điện trường thì chuyển động giống ném ngang: theo phương ban đầu là đều, theo phương điện trường là biến đổi đều với gia tốc $a=\dfrac{qE}{m}$.
 - Proton và electron có cùng $|q|$ nhưng $m_p\gg m_e$, nên gia tốc của electron lớn hơn nhiều và hai hạt lệch ngược chiều nhau.
 - So sánh với trọng lực: $\dfrac{eE}{m g}$ thường rất lớn, nên trọng lực thường bỏ qua được.
@@ -126,15 +126,15 @@ $$E=\frac{kQr}{R^3}\ (r<R),\qquad E=\frac{kQ}{r^2}\ (r>R)$$
 
 Điện tích chứa trong mặt Gauss được tính bằng tích phân. Với điện tích khối phụ thuộc $r$:
 
-$$Q_{\text{trong}}=\int \rho(r),4\pi r^2,dr$$
+$$Q_{\text{trong}}=\int \rho(r)\,4\pi r^2\,dr$$
 
-Ví dụ $\rho=\dfrac{\alpha}{r}$ cho $Q_{\text{trong}}(r)=2\pi\alpha,(r^2-a^2)$ (cộng thêm $q$ nếu có điện tích ở tâm). Để $E$ hằng số trong vùng $a<r<b$ thì triệt tiêu số hạng chứa $\dfrac{1}{r^2}$ bằng cách chọn $q$ phù hợp.
+Ví dụ $\rho=\dfrac{\alpha}{r}$ cho $Q_{\text{trong}}(r)=2\pi\alpha\,(r^2-a^2)$ (cộng thêm $q$ nếu có điện tích ở tâm). Để $E$ hằng số trong vùng $a<r<b$ thì triệt tiêu số hạng chứa $\dfrac{1}{r^2}$ bằng cách chọn $q$ phù hợp.
 
 ### 7. Năng lượng và công (bài 8, 11 chương 2)
 
 Điện trường tấm vô hạn là đều nên:
 
-$$W=qE,d,\qquad W=\Delta K=\tfrac12mv^2-\tfrac12mv_0^2$$
+$$W=qE\,d,\qquad W=\Delta K=\tfrac12mv^2-\tfrac12mv_0^2$$
 
 ---
 
@@ -145,5 +145,3 @@ $$W=qE,d,\qquad W=\Delta K=\tfrac12mv^2-\tfrac12mv_0^2$$
 3. **Tách thành phần** khi cộng vectơ, và dùng đối xứng để loại bớt thành phần.
 4. **Gauss**: nhận dạng đối xứng, chọn mặt Gauss đi qua điểm cần tính, rồi tính $Q_{\text{trong}}$.
 5. Bài cân bằng (bài 12 chương 1): $T\cos\theta=mg$, $T\sin\theta=F_e=\dfrac{kq^2}{(2L\sin\theta)^2}$. Khi đổi $L$, giữ nguyên $q$ và giải lại phương trình cho $\theta$.
-
-Nếu cần, mình có thể giải chi tiết một nhóm bài cụ thể, ví dụ vòng dây và thanh (chương 1 bài 9, 14, 15) hoặc các bài dùng định luật Gauss (chương 2).

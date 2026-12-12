@@ -107,8 +107,8 @@ Cũng dùng cho cách thay đổi khoảng cách $d$ (Bài 8): vì $C\propto\dfr
 
 ### 6. Đánh thủng điện môi
 
-- Điện trường tối đa chịu được là $E_m$, nên hiệu thế tối đa là $V_{max}=E_m,d$ (Bài 7c).
-- Thiết kế tụ (Bài 10): từ $d=\dfrac{V_{max}}{E_m}$ và $C=\dfrac{K\varepsilon_0A}{d}$ suy ra $A_{min}=\dfrac{C,d}{K\varepsilon_0}$.
+- Điện trường tối đa chịu được là $E_m$, nên hiệu thế tối đa là $V_{max}=E_m\,d$ (Bài 7c).
+- Thiết kế tụ (Bài 10): từ $d=\dfrac{V_{max}}{E_m}$ và $C=\dfrac{K\varepsilon_0A}{d}$ suy ra $A_{min}=\dfrac{C\,d}{K\varepsilon_0}$.
 
 ### 7. Các lỗi hay gặp
 
@@ -116,5 +116,3 @@ Cũng dùng cho cách thay đổi khoảng cách $d$ (Bài 8): vì $C\propto\dfr
 - Quên dấu của $q$ khi tính điện thế và công. Hãy kiểm tra dấu kết quả bằng lập luận (công dương hay âm, điện thế cao hay thấp).
 - Nhầm khi nào $Q$ cố định và khi nào $V$ cố định.
 - Với mạch tụ, nhầm quy tắc nối tiếp và song song (ngược với điện trở).
-
-Bạn muốn mình giải chi tiết bài nào, hoặc làm bộ đáp án cho cả hai chương không?

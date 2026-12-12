@@ -14,7 +14,7 @@ Mình chọn các bài đại diện cho từng dạng, nếu nắm được nh�
 |**7, 9**|Đĩa và vòng dây tích điện|Công thức điện trường trên trục|
 |**12**|Cân bằng lực (điện và căng dây)|$T\cos\theta=mg$, $T\sin\theta=F_e$|
 |**13**|Điều kiện cân bằng của hệ điện tích|$\vec F_{\text{tổng}}=0$ cho từng điện tích|
-|**14, 15**|Thanh tích điện (tích phân)|$dE=\dfrac{k,dq}{r^2}$, dùng đối xứng|
+|**14, 15**|Thanh tích điện (tích phân)|$dE=\dfrac{k\,dq}{r^2}$, dùng đối xứng|
 |**10, 11**|Lưỡng cực điện|$p=qd$, $\tau=pE\sin\phi$|
 
 **Bài 1 (kết quả tham khảo)**
@@ -53,8 +53,8 @@ $$t=\frac{2s}{v_0}\approx1.4\times10^{-8}\ \mathrm{s}$$
 |**3, 5, 6**|Đối xứng cầu|$E=\dfrac{kQ}{r^2}$ ngoài, $E=0$ trong vật dẫn|
 |**7**|Vỏ cầu dẫn có điện tích ở tâm|Mặt trong $-q$, mặt ngoài $Q+q$|
 |**10**|Hai tấm phẳng dày|Chồng chất $\dfrac{\sigma_i}{2\varepsilon_0}$|
-|**12**|Thông lượng với $E$ không đều|$\Phi=\int E,dA$|
-|**14, 15**|Điện tích phân bố không đều|$Q_{\text{trong}}=\int\rho,dV$|
+|**12**|Thông lượng với $E$ không đều|$\Phi=\int E\,dA$|
+|**14, 15**|Điện tích phân bố không đều|$Q_{\text{trong}}=\int\rho\,dV$|
 
 **Bài 4 (kết quả tham khảo)**
 
@@ -73,7 +73,7 @@ $$\Phi=\frac{q_1+q_2}{\varepsilon_0}=\frac{-2\times10^{-9}}{8.85\times10^{-12}}\
 
 $\vec E$ hướng theo $z$ nên pháp tuyến của hình vuông trong mặt $Oxy$ song song với $\vec E$:
 
-$$\Phi=\int_0^{0.35}!!\int_0^{0.35}964,x,dx,dy=964\cdot\frac{0.35^2}{2}\cdot0.35\approx20.7\ \mathrm{N\cdot m^2/C}$$
+$$\Phi=\int_0^{0.35}\!\!\int_0^{0.35}964\,x\,dx\,dy=964\cdot\frac{0.35^2}{2}\cdot0.35\approx20.7\ \mathrm{N\cdot m^2/C}$$
 
 **Bài 15 (hướng giải)**
 
@@ -84,7 +84,3 @@ $$E\cdot4\pi r^2=\frac{q+2\pi\alpha(r^2-a^2)}{\varepsilon_0}\ \Rightarrow\ E=\fr
 Để $E$ không phụ thuộc $r$ thì số hạng đầu phải bằng $0$, tức là $q=2\pi\alpha a^2$. Khi đó:
 
 $$E=\frac{\alpha}{2\varepsilon_0}$$
-
----
-
-Nếu bạn muốn, mình có thể giải chi tiết từng bước các bài khó hơn như bài 12 chương 1 (cân bằng), bài 9 và 14 chương 1 (vòng dây và thanh), hoặc bài 10 chương 2 (hai tấm phẳng).

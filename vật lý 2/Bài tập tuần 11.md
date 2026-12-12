@@ -120,9 +120,9 @@ Vậy $\Delta y\approx 0{,}833$ mm.
 
 Khoảng cách giữa hai vân tối liền kề:
 
-$$\Delta x=\frac{1}{15{,}0}\ \text{cm}=6{,}67\times10^{-3}\ \text{m}$$
+$$\Delta x=\frac{1}{15{,}0}\ \text{cm}=6{,}67\times10^{-4}\ \text{m}$$
 
-$$\theta=\frac{\lambda}{2\Delta x}=\frac{546\times10^{-9}}{2\times6{,}67\times10^{-3}}\approx 4{,}10\times10^{-5}\ \text{rad}\approx 2{,}35\times10^{-3}\ ^\circ$$
+$$\theta=\frac{\lambda}{2\Delta x}=\frac{546\times10^{-9}}{2\times6{,}67\times10^{-4}}\approx 4{,}10\times10^{-4}\ \text{rad}\approx 2{,}35\times10^{-2}\ ^\circ$$
 
 ### Bài 5: Nêm không khí, số vân trên mỗi cm
 
@@ -148,5 +148,3 @@ $$2nt=\left(m+\tfrac12\right)\lambda$$
 Độ dày nhỏ nhất ứng với $m=0$:
 
 $$t_{\min}=\frac{\lambda}{4n}=\frac{575}{4\times1{,}501}\approx 95{,}8\ \text{nm}$$
-
-Các bài còn lại (2, 3, 4, 6 của Chương 13 và các bài nêm) giải theo đúng các mẫu trên. Bạn muốn mình giải nốt bài nào để đối chiếu đáp số không?
