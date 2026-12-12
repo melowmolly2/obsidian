@@ -20,34 +20,34 @@ course: Vật lý đại cương 2
 
 | Tuần | Nội dung trọng tâm | Ghi chú lý thuyết | Lời giải mẫu | Đề bài tập (PDF) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Tuần 1** | **C1–2:** Điện tích, định luật Coulomb, điện trường, lưỡng cực điện, định luật Gauss | [[Tuần 1]] | [[Bài tập tuần 1]] | [[Tuần 1_Bài tập trọng tâm.pdf]] |
-| **Tuần 2** | **C3–4:** Thế năng điện, điện thế, mặt đẳng thế, điện dung, tụ điện, năng lượng điện trường, điện môi | [[Tuần 2]] | [[Bài tập tuần 2]] | [[Tuần 2_Bài tập trọng tâm.pdf]]<br>[[bai tap tuan 2 vat ly 2.pdf]] |
-| **Tuần 3** | **C25–26:** Cường độ dòng điện, tốc độ trôi, định luật Ôm, suất điện động, mạch DC, quy tắc Kirchhoff, mạch RC | [[Tuần 3]] | [[Bài tập tuần 3]] | [[Tuần 3_Bài tập trọng tâm.pdf]]<br>[[bài tập tuần 3 vật lý 2.pdf]] |
-| **Tuần 5** | **C7–8:** Lực từ Lorentz, từ thông, chuyển động hạt trong từ trường, định luật Biot–Savart, định luật Ampère | [[Tuần 5]] | [[Bài tập tuần 5]] | [[Tuần 5_Bài tập trọng tâm.pdf]] |
-| **Tuần 6** | **C9–10:** Cảm ứng điện từ Faraday–Lenz, suất điện động chuyển động, điện trường cảm ứng, dòng điện dịch, hỗ cảm, tự cảm, mạch LC | [[Tuần 6]] | [[Bài tập tuần 6]] | [[Tuần 6_Bài tập trọng tâm.pdf]] |
+| **Tuần 1** | **C1–2 (Y&F: C21–22):** Điện tích, định luật Coulomb, điện trường, lưỡng cực điện, định luật Gauss | [[Tuần 1]] | [[Bài tập tuần 1]] | [[Tuần 1_Bài tập trọng tâm.pdf]] |
+| **Tuần 2** | **C3–4 (Y&F: C23–24):** Thế năng điện, điện thế, mặt đẳng thế, điện dung, tụ điện, năng lượng điện trường, điện môi | [[Tuần 2]] | [[Bài tập tuần 2]] | [[Tuần 2_Bài tập trọng tâm.pdf]]<br>[[bai tap tuan 2 vat ly 2.pdf]] |
+| **Tuần 3** | **C5–6 (Y&F: C25–26):** Cường độ dòng điện, tốc độ trôi, định luật Ôm, suất điện động, mạch DC, quy tắc Kirchhoff, mạch RC | [[Tuần 3]] | [[Bài tập tuần 3]] | [[Tuần 3_Bài tập trọng tâm.pdf]]<br>[[bài tập tuần 3 vật lý 2.pdf]] |
+| **Tuần 5** | **C7–8 (Y&F: C27–28):** Lực từ Lorentz, từ thông, chuyển động hạt trong từ trường, định luật Biot–Savart, định luật Ampère | [[Tuần 5]] | [[Bài tập tuần 5]] | [[Tuần 5_Bài tập trọng tâm.pdf]] |
+| **Tuần 6** | **C9–10 (Y&F: C29–30):** Cảm ứng điện từ Faraday–Lenz, suất điện động chuyển động, điện trường cảm ứng, dòng điện dịch, hỗ cảm, tự cảm, mạch LC | [[Tuần 6]] | [[Bài tập tuần 6]] | [[Tuần 6_Bài tập trọng tâm.pdf]] |
 
 ### Phần II: Mạch điện xoay chiều & Sóng điện từ
 * **Slide bài giảng:** [[Chương II Sóng điện từ-2024.pdf]]
 
 | Tuần | Nội dung trọng tâm | Ghi chú lý thuyết | Lời giải mẫu | Đề bài tập (PDF) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Tuần 8** | **C11:** Giá trị hiệu dụng (rms), mạch RLC nối tiếp, công suất và hệ số công suất, cộng hưởng, máy biến áp lý tưởng | [[Tuần 8]] | [[Bài tập tuần 8]] | [[Tuần 8_Bài tập trọng tâm.pdf]] |
-| **Tuần 9** | **C12:** Sóng điện từ trong chân không và vật liệu, vectơ Poynting, cường độ sóng, sóng dừng lò vi sóng, độ sâu thấm trong dây dẫn | [[Tuần 9]] | [[Bài tập tuần 9]] | [[Tuần 9_Bài tập trọng tâm.pdf]] |
+| **Tuần 8** | **C11 (Y&F: C31):** Giá trị hiệu dụng (rms), mạch RLC nối tiếp, công suất và hệ số công suất, cộng hưởng, máy biến áp lý tưởng | [[Tuần 8]] | [[Bài tập tuần 8]] | [[Tuần 8_Bài tập trọng tâm.pdf]] |
+| **Tuần 9** | **C12 (Y&F: C32):** Sóng điện từ trong chân không và vật liệu, vectơ Poynting, cường độ sóng, sóng dừng lò vi sóng, độ sâu thấm trong dây dẫn | [[Tuần 9]] | [[Bài tập tuần 9]] | [[Tuần 9_Bài tập trọng tâm.pdf]] |
 
 ### Phần III: Quang học sóng
 * **Slide bài giảng:** [[Chương III Quang học 2025 Update.pdf]]
 
 | Tuần | Nội dung trọng tâm | Ghi chú lý thuyết | Lời giải mẫu | Đề bài tập (PDF) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Tuần 11** | **C13–14:** Chiết suất, phản xạ, khúc xạ (Snell), phản xạ toàn phần, tán sắc, phân cực (Malus, Brewster), giao thoa Young, màng mỏng, nêm không khí | [[Tuần 11]] | [[Bài tập tuần 11]] | [[Tuần 11_Bài tập trọng tâm.pdf]] |
-| **Tuần 12** | **C36:** Nhiễu xạ qua một khe, giao thoa hai khe có nhiễu xạ, cách tử nhiễu xạ, định luật Bragg, đĩa Airy, tiêu chuẩn Rayleigh | [[Tuần 12]] | [[Bài tập tuần 12]] | [[Tuần 12_Bài tập trọng tâm.pdf]] |
+| **Tuần 11** | **C13–14 (Y&F: C33, 35):** Chiết suất, phản xạ, khúc xạ (Snell), phản xạ toàn phần, tán sắc, phân cực (Malus, Brewster), giao thoa Young, màng mỏng, nêm không khí | [[Tuần 11]] | [[Bài tập tuần 11]] | [[Tuần 11_Bài tập trọng tâm.pdf]] |
+| **Tuần 12** | **C15 (Y&F: C36):** Nhiễu xạ qua một khe, giao thoa hai khe có nhiễu xạ, cách tử nhiễu xạ, định luật Bragg, đĩa Airy, tiêu chuẩn Rayleigh | [[Tuần 12]] | [[Bài tập tuần 12]] | [[Tuần 12_Bài tập trọng tâm.pdf]] |
 
 ### Phần IV: Quang học lượng tử
 * **Slide bài giảng:** [[Chương IV Quang học lượng tử 2025.pdf]]
 
 | Tuần | Nội dung trọng tâm | Ghi chú lý thuyết | Lời giải mẫu | Đề bài tập (PDF) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Tuần 14** | **C16–17:** Lượng tử ánh sáng (photon), hiệu ứng quang điện, phát tia X, tán xạ Compton, nguyên lý bất định Heisenberg, sóng de Broglie, mẫu nguyên tử Bohr, bức xạ vật đen | [[Tuần 14]] | [[Bài tập tuần 14]] | [[Tuần 14_Bài tập trọng tâm.pdf]] |
+| **Tuần 14** | **C16–17 (Y&F: C38–39):** Lượng tử ánh sáng (photon), hiệu ứng quang điện, phát tia X, tán xạ Compton, nguyên lý bất định Heisenberg, sóng de Broglie, mẫu nguyên tử Bohr, bức xạ vật đen | [[Tuần 14]] | [[Bài tập tuần 14]] | [[Tuần 14_Bài tập trọng tâm.pdf]] |
 
 ---
 
