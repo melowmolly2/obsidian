@@ -50,7 +50,7 @@ $$d\sin\theta = m\lambda,\qquad d=\frac{1}{N}\ (N: \text{số vạch trên một
 
 ## 4. Nhiễu xạ tia X, định luật Bragg (Bài 7)
 
-$2d\sin\theta = m\lambda,\qquad m=1,\,2,\,3,\dots$
+$$2d\sin\theta = m\lambda,\qquad m=1,\,2,\,3,\dots$$
 
 Góc $\theta$ ở đây đo **so với mặt phẳng tinh thể**, không phải so với pháp tuyến.
 
