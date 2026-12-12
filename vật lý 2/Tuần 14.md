@@ -98,7 +98,7 @@ nên nó tăng theo $n$.
 
 $$\lambda_m T = 2{,}898\times10^{-3}\ \text{m·K},\qquad f = \frac{c}{\lambda_m}$$
 
-Định luật Stefan–Boltzmann: $I = \sigma T^4$, với $\sigma = 5{,}67\times10^{-8}\ \text{W/(m}^2\text{K}^4)$.
+Định luật Stefan–Boltzmann: $I = \sigma T^4$, với $\sigma = 5{,}67\times10^{-8}\ \text{W}/(\text{m}^2\cdot\text{K}^4)$.
 
 Nhiệt độ càng cao thì đỉnh phổ càng dịch về phía bước sóng ngắn (Bài 4).
 

@@ -36,7 +36,7 @@ $$\phi=\frac{2\pi d}{\lambda}\sin\theta,\qquad \beta=\frac{2\pi a}{\lambda}\sin\
 - **Cực tiểu nhiễu xạ:** $a\sin\theta = m'\lambda$
 - **Cực đại bị mất:** xảy ra khi hai điều kiện trùng góc, tức là  
     $$\frac{d}{a}=\frac{m}{m'}$$  
-    Với $d=3a$, các cực đại bậc $m=3\,6,\dots$ bị mất.
+    Với $d=3a$, các cực đại bậc $m=3,\,6,\dots$ bị mất.
 - Với góc nhỏ: $\sin\theta\approx \tan\theta \approx y/R$.
 - Trong Bài 4, $I_0$ là cường độ tại tâm. Tính $\phi$ và $\beta$ riêng, rồi thay vào công thức.
 
@@ -50,7 +50,7 @@ $$d\sin\theta = m\lambda,\qquad d=\frac{1}{N}\ (N: \text{số vạch trên một
 
 ## 4. Nhiễu xạ tia X, định luật Bragg (Bài 7)
 
-$$2d\sin\theta = m\lambda,\qquad m=1\,2\,3,\dots$$
+$2d\sin\theta = m\lambda,\qquad m=1,\,2,\,3,\dots$
 
 Góc $\theta$ ở đây đo **so với mặt phẳng tinh thể**, không phải so với pháp tuyến.
 

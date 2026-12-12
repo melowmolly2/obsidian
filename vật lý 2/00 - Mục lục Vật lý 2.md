@@ -128,7 +128,7 @@ course: Vật lý đại cương 2
 | :--- | :--- | :--- |
 | **Giá trị hiệu dụng (rms)** | $V_{rms} = \dfrac{V}{\sqrt{2}},\quad I_{rms} = \dfrac{I}{\sqrt{2}},\quad V_{av\ (\text{nửa chu kỳ})} = \dfrac{2}{\pi}V$ | $\omega = 2\pi f$; công suất dùng rms, $v(t)$ dùng biên độ |
 | **Mạch RLC nối tiếp** | $X_L = \omega L,\quad X_C = \dfrac{1}{\omega C},\quad Z = \sqrt{R^2 + (X_L - X_C)^2},\quad \tan\phi = \dfrac{X_L - X_C}{R}$ | $V = \sqrt{V_R^2 + (V_L - V_C)^2} \ne V_R + V_L + V_C$ |
-| **Công suất & Cộng hưởng** | $P_{av} = V_{rms}I_{rms}\cos\phi = I_{rms}^2 R,\quad \cos\phi = \dfrac{R}{Z},\quad \omega_0 = \dfrac{1}{\sqrt{LC}}$ | Cộng hưởng: $X_L = X_C$, $Z = R$, $\phi = 0$, $U_{C,\max} = U_{L,\max}$ |
+| **Công suất & Cộng hưởng** | $P_{av} = V_{rms}I_{rms}\cos\phi = I_{rms}^2 R,\quad \cos\phi = \dfrac{R}{Z},\quad \omega_0 = \dfrac{1}{\sqrt{LC}}$ | Cộng hưởng: $X_L = X_C$, $Z = R$, $\phi = 0$, $V_C = V_L = \dfrac{V}{R}\sqrt{\dfrac{L}{C}}$ (năng lượng cực đại $U_{C,\max} = U_{L,\max}$) |
 | **Máy biến áp lý tưởng** | $\dfrac{V_2}{V_1} = \dfrac{N_2}{N_1} = \dfrac{I_1}{I_2},\qquad P_1 = P_2 = V_2 I_2$ | — |
 | **Sóng điện từ & Vectơ Poynting** | $v = \dfrac{c}{\sqrt{KK_m}},\quad E_{\max} = vB_{\max},\quad \vec{S} = \dfrac{1}{\mu_0}\vec{E}\times\vec{B}$ | $\vec{E} \perp \vec{B} \perp \vec{v}$ và $\vec{E}, \vec{B}$ cùng pha |
 | **Cường độ & Mật độ năng lượng** | $I = S_{av} = \dfrac{E_{\max}B_{\max}}{2\mu_0} = \dfrac{1}{2}\varepsilon_0 c E_{\max}^2 = \varepsilon_0 c E_{rms}^2 = u_{av} c$ | Nguồn điểm đẳng hướng: $I = \dfrac{P}{4\pi r^2}$; qua diện tích $A$: $P = IA$ |
