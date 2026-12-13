@@ -91,7 +91,7 @@ flowchart LR
 |---|---|---|---|
 | **$A = LU$** | $A_{m\times n}$ khử được về $U$ không đổi hàng | $L$ tam giác dưới đơn vị, $U$ bậc thang | Giải nhiều hệ $A\mathbf{x}=\mathbf{b}_k$ nhanh |
 | **$A = QR$** | $A_{m\times n}$ có các cột ĐLTT | $Q$ cột trực chuẩn, $R$ tam giác trên ($r_{ii} > 0$) | Bình phương nhỏ nhất ổn định số học |
-| **$A = PDP^{-1}$** | $A_{n\times n}$ có đủ $n$ vector riêng ĐLTT | $P$ khả nghịch, $D$ đường chéo | Tính $A^k$, hệ động lực, giải耦 phương trình sai phân |
+| **$A = PDP^{-1}$** | $A_{n\times n}$ có đủ $n$ vector riêng ĐLTT | $P$ khả nghịch, $D$ đường chéo | Tính $A^k$, hệ động lực, giải hệ phương trình sai phân |
 | **$A = PCP^{-1}$** | $A_{2\times 2}$ thực có trị riêng phức $a \pm bi$ | $C = \begin{bmatrix} a & -b \\ b & a \end{bmatrix}$ | Quỹ đạo xoắn ốc (xoay + co giãn) |
 | **$A = PDP^T$** | $A_{n\times n}$ **đối xứng** ($A^T = A$) | $P$ trực giao ($P^{-1}=P^T$), $D$ thực | Dạng toàn phương, Trục chính, PCA |
 | **$A = U\Sigma V^T$** | **MỌI ma trận** $A_{m\times n}$ | $U, V$ trực giao, $\Sigma$ chứa $\sigma_i \ge 0$ | SVD, Giả nghịch đảo $A^+$, 4 không gian con, Nén dữ liệu |
