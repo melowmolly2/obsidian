@@ -79,7 +79,11 @@ Với mọi hằng số $a, b, c$ và biến ngẫu nhiên $X, Y$:
 | Phân phối | Ký hiệu | Hàm mật độ $f_X(x)$ | $E(X)$ | $\operatorname{Var}(X)$ |
 |---|---|---|---|---|
 | **Đều liên tục** | $\mathcal{U}(a, b)$ | $\frac{1}{b-a}$ trên $(a, b)$, ngoài bằng $0$ | $\frac{a+b}{2}$ | $\frac{(b-a)^2}{12}$ |
+| **Mũ** | $\operatorname{Exp}(\lambda)$ ($\lambda > 0$) | $\lambda e^{-\lambda x}$ với $x \ge 0$ (ngoài bằng $0$) | $\frac{1}{\lambda}$ | $\frac{1}{\lambda^2}$ |
 | **Chuẩn (Normal)** | $\mathcal{N}(\mu, \sigma^2)$ | $\frac{1}{\sigma\sqrt{2\pi}} \exp\left(-\frac{(x-\mu)^2}{2\sigma^2}\right)$ | $\mu$ | $\sigma^2$ |
+
+- **Phân phối Mũ $\operatorname{Exp}(\lambda)$**: Mô hình hóa **thời gian chờ** giữa các sự kiện Poisson (tốc độ $\lambda > 0$). Hàm phân phối tích lũy $F_X(x) = 1 - e^{-\lambda x}$ ($x \ge 0$), suy ra xác suất đuôi phải rất gọn: $P(X > x) = e^{-\lambda x}$, và độ lệch chuẩn $\operatorname{SD}(X) = \frac{1}{\lambda} = E(X)$. *(Lưu ý: `np.random.default_rng().exponential(scale)` và `scipy.stats.expon(scale=1/lambda)` dùng tham số `scale` $= \frac{1}{\lambda}$ là kỳ vọng, không phải $\lambda$!)*.
+- **Giới thiệu phân phối $\chi^2_k$ và $t_k$**: Dùng làm phân phối tham chiếu cho thống kê mẫu trong suy diễn ở Chương 5–6 ($\chi^2_k$ lệch phải trên $(0, \infty)$ là tổng bình phương $k$ biến chuẩn tắc độc lập; $t_k$ đối xứng quanh $0$ với đuôi dày hơn chuẩn tắc, hội tụ về $\mathcal{N}(0,1)$ khi $k \to \infty$).
 
 - **Chuẩn hóa (Standardization)**: Nếu $X \sim \mathcal{N}(\mu, \sigma^2)$ thì:
   $$Z = \frac{X - \mu}{\sigma} \sim \mathcal{N}(0, 1)$$

@@ -60,6 +60,12 @@ Khi so sánh 2 nhóm (như ví dụ y tá *Kristen Gilbert*: ca trực có Gilbe
 - **2 tỷ lệ ($H_0: p_1 = p_2$)**: Tính tỷ lệ gộp $\hat{p}_{\text{gộp}} = \frac{x_1 + x_2}{n_1 + n_2}$:
   $$Z = \frac{\hat{p}_1 - \hat{p}_2}{\sqrt{\hat{p}_{\text{gộp}}(1-\hat{p}_{\text{gộp}})\left(\frac{1}{n_1} + \frac{1}{n_2}\right)}} \sim \mathcal{N}(0, 1)$$
 
+### 2.3. Kiểm định $F$ so sánh hai phương sai (Tuần 11 — Phần mở rộng)
+Lấy hai mẫu độc lập cỡ $n_1, n_2$ từ **hai tổng thể chuẩn** để kiểm định $H_0: \sigma_1^2 = \sigma_2^2$:
+$$F = \frac{S_1^2}{S_2^2} \;\sim\; F_{n_1 - 1,\, n_2 - 1} \quad (\text{khi } H_0 \text{ đúng})$$
+- Với $H_A: \sigma_1^2 \neq \sigma_2^2$: bác bỏ $H_0$ khi $f < f_{1-\alpha/2,\,\nu_1,\nu_2}$ hoặc $f > f_{\alpha/2,\,\nu_1,\nu_2}$, hay $\text{p-value} = 2\min\{P(F \le f), P(F \ge f)\} \le \alpha$.
+- *(Cảnh báo: Kiểm định $F$ rất nhạy với việc vi phạm giả định phân phối chuẩn!).*
+
 ---
 
 ## 3. Kiểm định Khi-bình phương ($\chi^2$) (Tuần 11)

@@ -86,6 +86,7 @@ stats.poisson.pmf(k=4, mu=2.5)           # Pois(lambda = 2.5)
 
 stats.norm.cdf(1.96, loc=0, scale=1)     # P(Z <= 1.96)
 stats.norm.ppf(0.975, loc=0, scale=1)    # z_{0.025} ≈ 1.960
+stats.expon.sf(3, scale=1/0.5)           # P(X > 3) với Exp(lambda=0.5), scale = 1/lambda
 stats.t.ppf(0.975, df=15)                # t_{0.025, 15} ≈ 2.131
 
 # --- Khoảng tin cậy (CI) ---
@@ -103,6 +104,10 @@ stats.ttest_rel(before, after)                         # Paired t-test
 stats.binomtest(k=14, n=20, p=0.5)                     # Kiểm định nhị thức chính xác
 stats.chisquare(f_obs=[30, 45, 25], f_exp=[33.3, 33.3, 33.4])  # Chi2 độ phù hợp
 stats.chi2_contingency(contingency_table)              # Chi2 tính độc lập
+
+# Kiểm định F so sánh 2 phương sai (mẫu chuẩn độc lập)
+F_stat = s2_1 / s2_2
+p_val_F = 2 * min(stats.f.cdf(F_stat, n1 - 1, n2 - 1), stats.f.sf(F_stat, n1 - 1, n2 - 1))
 ```
 
 ---

@@ -23,6 +23,7 @@ Quay lại: [[MOC - Xác suất thống kê]] | Thực hành code: [[Cầu nối
 | **Siêu bội** | $\text{Hypergeom}(N, K, n)$ | $n\frac{K}{N}$ | $n\frac{K}{N}\left(1-\frac{K}{N}\right)\frac{N-n}{N-1}$ | Rút $n$ vật **không hoàn lại** từ tổng $N$ vật ($K$ thành công) |
 | **Poisson** | $\text{Pois}(\lambda)$ | $\lambda$ | $\lambda$ | Số sự kiện hiếm theo khoảng thời gian/không gian; xấp xỉ $\text{Binom}(n,p)$ |
 | **Đều liên tục** | $\mathcal{U}(a, b)$ | $\frac{a+b}{2}$ | $\frac{(b-a)^2}{12}$ | Xác suất trải đều trên đoạn $[a, b]$ |
+| **Mũ** | $\operatorname{Exp}(\lambda)$ | $\frac{1}{\lambda}$ | $\frac{1}{\lambda^2}$ | Thời gian chờ ($P(X > x) = e^{-\lambda x}$ với $x \ge 0$) |
 | **Chuẩn** | $\mathcal{N}(\mu, \sigma^2)$ | $\mu$ | $\sigma^2$ | Quy luật hình chuông; chuẩn hóa $Z = \frac{X-\mu}{\sigma} \sim \mathcal{N}(0,1)$ |
 
 **Giá trị tới hạn $z_{\alpha/2}$ thường gặp (2 phía)**:
