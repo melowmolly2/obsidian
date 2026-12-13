@@ -1,0 +1,111 @@
+---
+tags:
+  - AI
+  - CheatSheet
+  - Exam-Prep
+  - VNU-UET
+---
+
+# Sổ tay ôn thi — Trí tuệ nhân tạo (Cheat Sheet & Quy trình giải nhanh)
+
+> [!abstract] Mục đích sổ tay
+> Tổng hợp toàn bộ **bảng tra cứu thuật toán**, **công thức bắt buộc nhớ**, **quy trình giải các dạng bài tự luận điển hình** trong đề thi Trí tuệ nhân tạo (VNU-UET — Đinh Mạnh Tường & AIMA 4e) và **bẫy sai kinh điển**.
+
+← Quay lại [[MOC - Trí tuệ nhân tạo]]
+
+---
+
+## 1. Bảng tra cứu độ phức tạp & tính chất các thuật toán Tìm kiếm
+
+Ký hiệu: $b$ = nhân tố rẽ nhánh, $d$ = độ sâu nghiệm nông nhất, $m$ = độ sâu tối đa cây, $C^*$ = chi phí nghiệm tối ưu, $\epsilon > 0$ = chi phí bước dương nhỏ nhất.
+
+| Thuật toán | Hàm / Cấu trúc | Completeness | Optimality | Time | Space |
+|---|---|---|---|---|---|
+| **BFS** | FIFO Queue | Có$^a$ | Có (chi phí $= 1$) | $O(b^d)$ | $O(b^d)$ |
+| **UCS** | Min-Heap theo $g(n)$ | Có$^{a,b}$ | Có$^b$ | $O(b^{1+\lfloor C^*/\epsilon\rfloor})$ | $O(b^{1+\lfloor C^*/\epsilon\rfloor})$ |
+| **DFS** *(Tree / Graph)* | LIFO Stack | Không / Có$^c$ | Không | $O(b^m)$ | $O(bm)$ / $O(\|V\|)$ |
+| **DLS** | Stack + giới hạn $l$ | Nếu $l \ge d$ | Không | $O(b^l)$ | $O(bl)$ |
+| **IDS** | Lặp DLS $l=0,1,\dots$ | Có$^a$ | Có (chi phí $= 1$) | $O(b^d)$ | **$O(bd)$** |
+| **Bidirectional** | 2 BFS gặp nhau | Có$^a$ | Có (chi phí $= 1$) | $O(b^{d/2})$ | $O(b^{d/2})$ |
+| **Greedy Best-First** | $f(n) = h(n)$ | Không / Có$^c$ | Không | $O(b^m)$ | $O(b^m)$ |
+| **$A^*$** | $f(n) = g(n) + h(n)$ | Có$^{a,b}$ | **Tree:** $h$ admissible<br>**Graph:** $h$ consistent | Hàm mũ theo sai số $h$ | $O(b^d)$ |
+| **IDA\*** / **RBFS** | Cắt theo ngưỡng $f$ | Có$^{a,b}$ | Có ($h$ admissible) | Khác nhau tùy phân bố $f$ | **$O(bd)$** |
+| **Minimax** | Cây 2 người MAX/MIN | Có (cây hữu hạn) | Có (đối thủ tối ưu) | $O(b^m)$ | $O(bm)$ |
+| **Alpha–Beta** | Minimax + $(\alpha, \beta)$ | Có | Có | **Xấu:** $O(b^m)$<br>**Tốt:** **$O(b^{m/2})$** | $O(bm)$ |
+
+*$^a b$ hữu hạn; $^b$ chi phí bước $\ge \epsilon > 0$; $^c$ không gian hữu hạn.*
+
+---
+
+## 2. Công thức cốt lõi bắt buộc thuộc
+
+| Chủ đề | Công thức then chốt |
+|---|---|
+| **$A^*$ Heuristic** | **Admissible:** $0 \le h(n) \le h^*(n)$. **Consistent:** $h(n) \le c(n, a, n') + h(n')$. |
+| **Simulated Annealing** | Chấp nhận bước xấu ($\Delta E < 0$) với xác suất $P = \exp(\Delta E / T)$. |
+| **MCTS (UCB1)** | $\text{UCB1}(v_i) = \dfrac{W(v_i)}{N(v_i)} + C \sqrt{\dfrac{\ln N(v)}{N(v_i)}}$ |
+| **Độ tin cậy (MYCIN CF)** | Cùng dương: $CF_1 + CF_2 - CF_1 CF_2$; Cùng âm: $CF_1 + CF_2 + CF_1 CF_2$; Trái dấu: $\dfrac{CF_1 + CF_2}{1 - \min(\|CF_1\|, \|CF_2\|)}$. |
+| **Mạng Bayes** | $P(X_1,\dots,X_n) = \prod_i P(X_i \mid \text{Parents}(X_i))$. Trên polytree: $P(X \mid E) = \alpha P(E^- \mid X) P(X \mid E^+)$. |
+| **Quyết định & VPI** | $EU(a \mid \mathbf{e}) = \sum_{s'} P(s' \mid a, \mathbf{e}) U(s')$; $VPI(E_j) = \sum_k P(e_{jk} \mid \mathbf{e}) EU(\alpha_{e_{jk}} \mid \mathbf{e}, e_{jk}) - EU(\alpha \mid \mathbf{e}) \ge 0$. |
+| **MDP Bellman** | $U(s) = R(s) + \gamma \max_a \sum_{s'} P(s' \mid s, a) U(s')$ |
+| **Kéo theo mờ** | **Dienes–Rescher:** $\max(1-\mu_A, \mu_B)$ \| **Lukasiewicz:** $\min(1, 1-\mu_A+\mu_B)$ \| **Zadeh:** $\max(1-\mu_A, \min(\mu_A,\mu_B))$ \| **Mamdani:** $\min(\mu_A, \mu_B)$ |
+| **Modus Ponens mờ** | $\mu_{B'}(y) = \max_{x \in U} \min\big(\mu_{A'}(x), \mu_R(x, y)\big)$ |
+| **Khử mờ Trọng tâm** | $y^* = \dfrac{\sum_j v_j \mu_{B'}(v_j)}{\sum_j \mu_{B'}(v_j)}$ |
+| **Decision Tree** | $H(S) = -\sum_k p_k \log_2 p_k$, $\; IG(S, A) = H(S) - \sum_v \dfrac{\|S_v\|}{\|S\|} H(S_v)$ |
+| **Q-Learning vs SARSA** | **Q-Learning:** $Q(s,a) \leftarrow Q(s,a) + \alpha(r + \gamma \max_{a'} Q(s',a') - Q(s,a))$<br>**SARSA:** $Q(s,a) \leftarrow Q(s,a) + \alpha(r + \gamma Q(s',a') - Q(s,a))$ |
+
+---
+
+## 3. Quy trình giải nhanh 7 dạng bài tự luận kinh điển
+
+### Dạng 1: Trace thuật toán Tìm kiếm (BFS / DFS / UCS / Greedy / $A^*$ / Branch & Bound)
+1. Vẽ bảng gồm các cột: **Bước | Đỉnh đang xét (`pop`) | Đỉnh kề sinh mới | Hàng đợi `OPEN` (kèm $g, h, f$) | Tập `CLOSED`**.
+2. Kiểm tra kỹ yêu cầu đề: **Tree Search** hay **Graph Search**; thứ tự đẩy vào `OPEN` (thường theo bảng chữ cái nếu hòa).
+3. **Bẫy chết người:** Với **UCS / $A^*$**, tuyệt đối **không** dừng ngay khi vừa sinh ra nút đích đưa vào `OPEN` — chỉ dừng khi **đỉnh đích được lấy ra (`pop`) khỏi `OPEN`**!
+
+### Dạng 2: Giải CSP bằng AC-3 + Backtracking (MRV, Degree, LCV)
+1. Liệt kê miền ban đầu $D_i$ của mọi biến; đẩy mọi cung có hướng $(X_i, X_j)$ vào hàng đợi `AC-3`.
+2. Mỗi lần `Revise(Xi, Xj)` xóa bớt giá trị khỏi $D_i$, nhớ đẩy lại mọi cung $(X_k, X_i)$ với $X_k \neq X_j$.
+3. Nếu còn biến chưa đơn trị: chọn biến ít giá trị nhất (**MRV**), hòa thì xét nhiều ràng buộc nhất (**Degree**), thử giá trị ít làm hẹp miền láng giềng nhất (**LCV**), rồi chạy **Forward Checking**.
+
+### Dạng 3: Cắt tỉa Alpha–Beta ($\alpha$-$\beta$)
+1. Ghi rõ loại tầng (**MAX** / **MIN**) và khởi tạo gốc $(\alpha = -\infty, \beta = +\infty)$.
+2. Khi đi **xuống** con: truyền nguyên $(\alpha, \beta)$ hiện tại của cha xuống con.
+3. Khi con **trả giá trị $v$ lên** cha:
+   - Nếu cha là **MAX**: cập nhật $v_{\text{node}} = \max(v_{\text{node}}, v)$, rồi $\alpha \leftarrow \max(\alpha, v_{\text{node}})$. Nếu **$\alpha \ge \beta$** $\implies$ **Cắt ($\beta$-cut)** các con còn lại của nút MAX này!
+   - Nếu cha là **MIN**: cập nhật $v_{\text{node}} = \min(v_{\text{node}}, v)$, rồi $\beta \leftarrow \min(\beta, v_{\text{node}})$. Nếu **$\alpha \ge \beta$** $\implies$ **Cắt ($\alpha$-cut)** các con còn lại của nút MIN này!
+4. Gạch chéo rõ ràng trên hình những nhánh không duyệt tới và ghi nhãn `cắt α` / `cắt β`.
+
+### Dạng 4: Chuẩn hóa FOL sang CNF & Chứng minh Phân giải bác bỏ
+1. Viết KB thành tập câu FOL chuẩn; **nhớ phủ định $\neg(\text{Kết luận})$** trước khi đưa vào chuẩn hóa!
+2. Đổi $\Leftrightarrow, \Rightarrow$, đẩy $\neg$ vào sát vị từ, chuẩn hóa biến riêng từng câu.
+3. **Skolem hóa cẩn thận:** $\exists y$ không nằm trong $\forall \to$ hằng mới $c$; $\exists y$ nằm trong phạm vi $\forall x_1,\dots,x_k \to$ hàm mới $f(x_1,\dots,x_k)$.
+4. Bỏ $\forall$, phân phối $\lor$ qua $\land$, tách thành các câu tuyển độc lập và **đổi tên biến giữa các câu để không trùng tên**.
+5. Phân giải từng cặp, **ghi rõ phép thế MGU $\theta$** ở mỗi bước cho đến khi ra **$\square$ (câu rỗng)**.
+
+### Dạng 5: Suy diễn trên Mạng Bayes (D-separation & Truyền tin / Variable Elimination)
+1. Kiểm tra độc lập ($X \perp Y \mid E$): liệt kê **tất cả** đường đi vô hướng nối $X$ và $Y$; lưu ý bộ ba **V-structure ($A \to B \leftarrow C$)** chỉ **chặn** khi *cả $B$ lẫn mọi con cháu của $B$ đều KHÔNG nằm trong $E$*!
+2. Tính $P(X \mid E)$:
+   - Trên mạng nhỏ/đa kết nối: dùng tích các CPT (đã thay giá trị bằng chứng) và **loại bỏ dần biến ẩn** (Variable Elimination), chuẩn hóa $\alpha$ ở bước cuối cùng!
+   - Trên cây/polytree (ĐMT Ch 10): tách bằng chứng $E = E^+ \cup E^-$, tính hỗ trợ nguyên nhân từ gốc xuống và hỗ trợ chẩn đoán từ lá lên rồi nhân $\alpha P(E^- \mid X) P(X \mid E^+)$.
+
+### Dạng 6: Lý thuyết quyết định & MDP
+1. **Cây quyết định & VPI:** Tính $EU$ tại mỗi nhánh quyết định, chọn $\max$; để tính $VPI(E_j)$, giả định quan sát được từng giá trị $e_{jk}$, tính $EU$ tối ưu mới cho từng nhánh $e_{jk}$, lấy trung bình có trọng số $P(e_{jk})$, rồi trừ đi $EU$ ban đầu (không thông tin).
+2. **Value Iteration (MDP):** lập bảng giá trị $U_0(s), U_1(s), U_2(s), \dots$ theo từng vòng lặp; ở mỗi trạng thái $s$ tính tổng $\sum P(s' \mid s, a) U_k(s')$ cho *từng* hành động $a$, lấy $\max_a$, nhân $\gamma$ rồi cộng $R(s)$.
+
+### Dạng 7: Bài tập Logic mờ & Hệ mờ
+1. Lập **ma trận quan hệ mờ $R$** kích thước $|U| \times |V|$ theo đúng công thức đề hỏi (Mamdani / Zadeh / Lukasiewicz / Dienes–Rescher).
+2. Tính $B' = A' \circ R$: nhân dòng $A'$ với từng cột của $R$ theo quy tắc **$\max_x \min(\mu_{A'}(x), \mu_R(x, y))$**.
+3. Nếu đề yêu cầu **Khử mờ**: áp dụng **COG** ($y^* = \frac{\sum v_j \mu_{B'}(v_j)}{\sum \mu_{B'}(v_j)}$) hoặc **MOM** (trung bình các $v$ đạt $\max \mu_{B'}$).
+
+---
+
+## 4. Checklist bẫy sai kinh điển trước giờ nộp bài
+
+- [ ] **UCS / $A^*$:** Đã kiểm tra đích lúc *pop khỏi Priority Queue* chưa, hay lỡ dừng lúc vừa push vào?
+- [ ] **Alpha–Beta:** Có lỡ cập nhật $\alpha$ ở nút MIN hoặc cập nhật $\beta$ ở nút MAX không? (Nhớ: **MAX cập nhật $\alpha$, MIN cập nhật $\beta$**, cắt khi $\alpha \ge \beta$).
+- [ ] **Skolem hóa:** Nếu $\exists y$ nằm sau $\forall x$, có quên đưa biến $x$ vào đối số của hàm Skolem $f(x)$ không?
+- [ ] **FOL Phân giải:** Đã đổi tên biến rời nhau giữa hai câu tuyển trước khi hợp nhất chưa? Có vi phạm **Occur Check** ($x = f(x)$) không?
+- [ ] **Logic câu chữ:** Có viết nhầm $\forall x (P(x) \land Q(x))$ thay vì $\forall x (P(x) \Rightarrow Q(x))$ không?
+- [ ] **Mạng Bayes D-separation:** Đã kiểm tra *con cháu* của nút hội tụ V-structure có nằm trong tập bằng chứng $E$ hay không chưa?
+- [ ] **Logic mờ:** Phân biệt kỹ dấu $+$ trong ký hiệu Zadeh (liệt kê phần tử tập mờ) với phép cộng đại số!

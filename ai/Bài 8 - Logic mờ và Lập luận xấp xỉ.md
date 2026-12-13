@@ -135,9 +135,9 @@ $$
 
 ```mermaid
 flowchart LR
-    In["Đầu vào rõ x* ∈ U"] --> Fuz["1. Mờ hóa (Fuzzifier)<br/>Biến thành tập mờ A'"]
-    Fuz --> Inf["2. Bộ suy diễn mờ (Inference Engine)<br/>Kết hợp Cơ sở luật mờ (Rule Base)"]
-    Inf --> Def["3. Khử mờ (Defuzzifier)<br/>Tập mờ B' -> Giá trị rõ y* ∈ V"]
+    In["Đầu vào rõ x* ∈ U"] --> Fuz["1. Mờ hóa (Fuzzifier): Biến thành tập mờ A'"]
+    Fuz --> Inf["2. Bộ suy diễn mờ (Inference Engine): Kết hợp Cơ sở luật mờ (Rule Base)"]
+    Inf --> Def["3. Khử mờ (Defuzzifier): Tập mờ B' -> Giá trị rõ y* ∈ V"]
 ```
 
 ### 5.1. Quy trình 4 khối của hệ mờ nhiều đầu vào – một đầu ra ($n$-MISO)

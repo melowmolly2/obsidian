@@ -24,7 +24,7 @@ tags:
 
 ```mermaid
 flowchart LR
-    KB["Knowledge Base (KB)<br/>Tập các câu biểu diễn tri thức"] -->|"ASK (Suy diễn)"| Inf["Inference Engine<br/>(Độc lập miền)"]
+    KB["Knowledge Base (KB): Tập các câu biểu diễn tri thức"] -->|"ASK (Suy diễn)"| Inf["Inference Engine (Độc lập miền)"]
     Env["Tri giác mới"] -->|"TELL (Nạp tri thức)"| KB
 ```
 

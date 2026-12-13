@@ -1,0 +1,141 @@
+---
+tags:
+  - AI
+  - Machine-Learning
+  - Deep-Learning
+  - Reinforcement-Learning
+  - Q-Learning
+  - AIMA4e
+---
+
+# Bài 9 — Học máy, Học sâu & Học tăng cường (AIMA Ch 19–23)
+
+> [!abstract] Mục tiêu bài học
+> - Phân biệt **3 hình thái học máy** (*Supervised, Unsupervised, Reinforcement Learning*), đánh đổi **Bias–Variance**, **Regularization** và **Cross-Validation**.
+> - Thành thạo thuật toán **Cây quyết định (Entropy & Information Gain)**, **Hồi quy tuyến tính / Logistic**, **k-NN**, **SVM** và **Ensemble (Bagging, Random Forest, Boosting)**.
+> - Hiểu **Học thống kê (MLE, MAP, Bayesian Learning, Thuật toán EM)**.
+> - Nắm kiến trúc **Học sâu (MLP, Backpropagation, CNN, RNN/LSTM, Transformer / Self-Attention)**.
+> - Làm chủ **Học tăng cường (Passive ADP/TD, Active SARSA vs Q-Learning, Function Approximation, Policy Search & IRL)**.
+
+← Trước đó: [[Bài 8 - Logic mờ và Lập luận xấp xỉ]] | Tiếp theo → [[Bài 10 - Đạo đức, An toàn AI và Ứng dụng (NLP - Vision - Robotics)]]
+
+---
+
+## 1. Phân loại Học máy & Khung lý thuyết đánh giá (AIMA Ch 19)
+
+| Hình thái học | Dữ liệu đầu vào | Mục tiêu | Bài toán điển hình |
+|---|---|---|---|
+| **Supervised Learning** *(Có giám sát)* | Cặp $(\mathbf{x}_i, y_i)$ đã gán nhãn | Học ánh xạ $h: \mathcal{X} \to \mathcal{Y}$ khái quát hóa tốt | Phân lớp (Classification), Hồi quy (Regression) |
+| **Unsupervised Learning** *(Không giám sát)* | Chỉ có $\mathbf{x}_i$, không nhãn | Tìm cấu trúc ẩn trong dữ liệu | Phân cụm ($k$-means), Giảm chiều (PCA), Phát hiện bất thường |
+| **Reinforcement Learning** *(Học tăng cường)* | Trạng thái $s_t$, hành động $a_t$, phần thưởng $r_t$ | Học chính sách $\pi^*(s)$ tối đa hóa tổng thưởng chiết khấu | Chơi game (AlphaGo), Điều khiển robot, Xe tự hành |
+
+### Đánh đổi Bias–Variance, Overfitting & Model Selection
+- **Underfitting (High Bias):** mô hình quá đơn giản $\implies$ sai số cao trên cả tập huấn luyện lẫn tập kiểm thử.
+- **Overfitting (High Variance):** mô hình quá phức tạp, học thuộc nhiễu $\implies$ lỗi Train rất thấp nhưng lỗi Test rất cao.
+- **Kỹ thuật chống Overfitting:**
+  - **Train / Validation / Test split** và **$k$-Fold Cross-Validation** (chọn siêu tham số trên Validation, tuyệt đối không "nhìn lén" tập Test).
+  - **Regularization ($L_1$ / Lasso & $L_2$ / Ridge):** cộng phạt độ lớn trọng số vào hàm mất mát:
+    $$\text{Cost}(h) = \text{Loss}(h) + \lambda \, \Omega(\mathbf{w})$$
+    *(với $L_2$: $\lambda \|\mathbf{w}\|_2^2$ giữ trọng số nhỏ đều; $L_1$: $\lambda \|\mathbf{w}\|_1$ tạo vector thưa / chọn lọc đặc trưng).*
+
+---
+
+## 2. Các mô hình Học có giám sát kinh điển (AIMA Ch 19)
+
+### 2.1. Cây quyết định (Decision Trees — ID3 / CART)
+Xây dựng cây theo chiến lược tham lam **chia để trị**: chọn thuộc tính phân tách làm **giảm bất thuần khiết (impurity)** nhiều nhất.
+- **Entropy** đo độ hỗn loạn của tập $S$ với phân phối nhãn $\{p_k\}$:
+  $$H(S) = -\sum_{k=1}^K p_k \log_2 p_k \qquad (\text{quy ước } 0\log_2 0 = 0)$$
+- **Information Gain** khi tách tập $S$ theo thuộc tính $A$:
+  $$IG(S, A) = H(S) - \sum_{v \in \text{Values}(A)} \frac{|S_v|}{|S|} H(S_v)$$
+- **Chống Overfitting cho cây:** **$\chi^2$-Pruning / Cost-complexity pruning** (cắt tỉa cành không đóng góp ý nghĩa thống kê), giới hạn độ sâu `max_depth`.
+
+### 2.2. Mô hình tuyến tính, k-NN, SVM & Ensemble
+- **Linear Regression:** $\hat{y} = \mathbf{w}^\top \mathbf{x} + b$, tối thiểu hóa MSE $\sum (y_i - \hat{y}_i)^2$ (nghiệm giải tích Normal Equation hoặc **Gradient Descent**: $\mathbf{w} \leftarrow \mathbf{w} - \eta \nabla_{\mathbf{w}} \text{Loss}$).
+- **Logistic Regression (Phân lớp nhị phân):** $\hat{p} = \sigma(\mathbf{w}^\top \mathbf{x} + b) = \dfrac{1}{1 + e^{-(\mathbf{w}^\top \mathbf{x} + b)}}$, tối thiểu hóa **Binary Cross-Entropy**.
+- **$k$-Nearest Neighbors ($k$-NN):** học lười (*non-parametric / lazy learning*), phân lớp theo đa số $k$ điểm gần nhất (nhạy cảm với thang đo $\to$ cần chuẩn hóa đặc trưng và chịu lời nguyền số chiều *Curse of Dimensionality*).
+- **Support Vector Machine (SVM):** tìm siêu phẳng tối đa hóa **biên (margin)** $\dfrac{2}{\|\mathbf{w}\|}$ giữa các lớp; kết hợp **Kernel Trick** ($K(\mathbf{x}_i, \mathbf{x}_j) = \phi(\mathbf{x}_i)^\top \phi(\mathbf{x}_j)$, như RBF / Polynomial) để phân tách phi tuyến.
+- **Ensemble Learning (Học kết hợp):**
+  - **Bagging & Random Forest:** huấn luyện nhiều cây độc lập trên các mẫu Bootstrap + chọn ngẫu nhiên tập con đặc trưng tại mỗi nút tách $\implies$ **giảm Variance**.
+  - **Boosting (AdaBoost / Gradient Boosting / XGBoost):** huấn luyện tuần tự, mô hình sau tập trung sửa lỗi của mô hình trước $\implies$ **giảm Bias**.
+
+---
+
+## 3. Học thống kê & Mô hình xác suất (AIMA Ch 21)
+
+Từ góc nhìn dữ liệu $\mathbf{d}$, ta muốn ước lượng tham số $\theta$ hoặc dự đoán cho dữ liệu mới:
+
+| Phương pháp | Công thức / Mục tiêu | Đặc điểm |
+|---|---|---|
+| **MLE (Maximum Likelihood Estimation)** | $\hat{\theta}_{\text{MLE}} = \arg\max_\theta P(\mathbf{d} \mid \theta)$ | Dễ tính, không cần prior; dễ bị *overfit* khi dữ liệu ít (vd: tung đồng xu 3 lần đều ra sấp $\to$ gán $P(\text{ngửa})=0$) |
+| **MAP (Maximum A Posteriori)** | $\hat{\theta}_{\text{MAP}} = \arg\max_\theta P(\mathbf{d} \mid \theta)\,P(\theta)$ | Đưa tiên nghiệm $P(\theta)$ vào $\implies$ tương đương thêm **Regularization** (Gaussian prior $\leftrightarrow L_2$; Laplace prior $\leftrightarrow L_1$)! |
+| **Full Bayesian Learning** | $P(X_{\text{new}} \mid \mathbf{d}) = \int P(X_{\text{new}} \mid \theta)\, P(\theta \mid \mathbf{d})\, d\theta$ | Dự đoán trung bình trên mọi giả thuyết có trọng số hậu nghiệm $\implies$ chuẩn mực nhất, tránh overfit |
+| **Thuật toán EM (Expectation–Maximization)** | Dùng khi có **biến ẩn $Z$** (vd Gaussian Mixture Models — GMM):<br>1. **E-step:** tính kỳ vọng biến ẩn $P(Z \mid \mathbf{x}, \theta^{(t)})$<br>2. **M-step:** tối ưu $\theta^{(t+1)}$ cực đại hóa log-likelihood kỳ vọng | Hội tụ đơn điệu đến cực trị địa phương của likelihood |
+
+---
+
+## 4. Học sâu — Deep Learning (AIMA Ch 22)
+
+### 4.1. Mạng đa tầng (MLP) & Backpropagation
+- Mỗi tầng tính $\mathbf{z}^{(l)} = \mathbf{W}^{(l)} \mathbf{a}^{(l-1)} + \mathbf{b}^{(l)}$ và kích hoạt phi tuyến $\mathbf{a}^{(l)} = g(\mathbf{z}^{(l)})$.
+- **Hàm kích hoạt phổ biến:**
+  - **ReLU:** $\max(0, z)$ (giảm mạnh triệt tiêu đạo hàm *vanishing gradient*, tính nhanh).
+  - **Sigmoid / Tanh:** dễ bão hòa hai đầu.
+  - **Softmax (tầng ra đa lớp):** $\text{softmax}(z_k) = \dfrac{e^{z_k}}{\sum_j e^{z_j}}$.
+- **Lan truyền ngược (Backpropagation):** ứng dụng **Chain Rule** truyền gradient từ tầng mất mát ngược về các tầng đầu; tối ưu bằng SGD / Momentum / **Adam**; chống overfit bằng **Dropout**, **BatchNorm / LayerNorm**, **Residual Connections (ResNet)** $\mathbf{y} = F(\mathbf{x}) + \mathbf{x}$.
+
+### 4.2. Các kiến trúc chủ chốt
+- **CNN (Convolutional Neural Networks):** dùng phép tích chập cục bộ (*shared weights / filters*), Pooling $\to$ bất biến tịnh tiến, chuẩn mực cho ảnh/Video.
+- **RNN / LSTM / GRU:** giữ trạng thái ẩn $\mathbf{h}_t = f(\mathbf{h}_{t-1}, \mathbf{x}_t)$ cho dữ liệu chuỗi; LSTM dùng các cổng (*Forget, Input, Output*) giải quyết quên phụ thuộc xa.
+- **Transformer & Self-Attention:** xử lý song song toàn chuỗi bằng cơ chế chú ý tỷ lệ tích vô hướng:
+
+$$
+\text{Attention}(Q, K, V) = \text{softmax}\left(\frac{QK^\top}{\sqrt{d_k}}\right) V
+$$
+
+*(Cộng **Positional Encoding** và **Multi-Head Attention** — nền tảng của BERT, GPT và toàn bộ LLM hiện đại).*
+
+---
+
+## 5. Học tăng cường — Reinforcement Learning (AIMA Ch 23)
+
+Khác với giải MDP bằng Value/Policy Iteration ở [[Bài 7 - Tri thức không chắc chắn, Mạng Bayes và Lý thuyết quyết định]], trong **RL** tác nhân **chưa biết** mô hình chuyển $P(s' \mid s, a)$ và/hoặc hàm thưởng $R(s)$ $\implies$ phải tự tương tác môi trường để học!
+
+### 5.1. Passive RL (Đánh giá một chính sách $\pi$ cố định)
+- **ADP (Adaptive Dynamic Programming — Model-based):** học ước lượng $P(s' \mid s, a)$ và $R(s)$ từ trải nghiệm, rồi giải phương trình Bellman.
+- **TD Learning (Temporal-Difference — Model-free):** không cần học $P$, cập nhật trực tiếp $U^\pi(s)$ mỗi khi chuyển từ $s \xrightarrow{r} s'$:
+
+$$
+U^\pi(s) \leftarrow U^\pi(s) + \alpha \Big( r + \gamma U^\pi(s') - U^\pi(s) \Big)
+$$
+
+*(trong đó $\delta_t = r + \gamma U^\pi(s') - U^\pi(s)$ gọi là **TD Error**).*
+
+### 5.2. Active RL (Học chính sách tối ưu $\pi^*$) — SARSA vs Q-Learning
+
+Định nghĩa **Action-Value Function $Q(s, a)$:** tổng phần thưởng kỳ vọng nếu tại $s$ chọn $a$ rồi sau đó đi tối ưu (chỉ cần biết $Q$ là chọn được hành động $\arg\max_a Q(s, a)$ mà **không cần mô hình $P$**!).
+
+| Thuật toán | Loại | Công thức cập nhật $Q(s, a)$ | Đặc điểm |
+|---|---|---|---|
+| **Q-Learning** | **Off-policy** | $Q(s, a) \leftarrow Q(s, a) + \alpha \Big( r + \gamma \max\limits_{a'} Q(s', a') - Q(s, a) \Big)$ | Học giá trị của **chính sách tối ưu** bất chấp tác nhân đang thăm dò theo $\varepsilon$-greedy |
+| **SARSA** | **On-policy** | $Q(s, a) \leftarrow Q(s, a) + \alpha \Big( r + \gamma Q(s', a') - Q(s, a) \Big)$ | Cập nhật theo chính hành động $a'$ mà tác nhân **thực sự chọn** ở bước sau (an toàn hơn khi gần vực thẳm!) |
+
+- **Cân bằng Khám phá / Khai thác:**
+  - **$\varepsilon$-greedy:** xác suất $\varepsilon$ chọn ngẫu nhiên, $1-\varepsilon$ chọn $\arg\max_a Q(s, a)$.
+  - **Exploration function $f(u, n)$:** cộng thưởng khám phá cho cặp $(s, a)$ ít lần thử $n < N_e$.
+- **Mở rộng quy mô lớn:**
+  - **Function Approximation & Deep Q-Network (DQN):** xấp xỉ $Q_\theta(s, a)$ bằng mạng nơ-ron (kèm Experience Replay & Target Network).
+  - **Policy Search / Policy Gradient (REINFORCE / PPO):** tối ưu trực tiếp tham số $\theta$ của chính sách $\pi_\theta(a \mid s)$ theo kỳ vọng thưởng (xử lý được không gian hành động liên tục).
+  - **Inverse Reinforcement Learning (IRL):** quan sát chuyên gia hành động để *suy ngược ra hàm phần thưởng $R$* mà chuyên gia đang tối ưu!
+
+---
+
+## Liên kết & Tự kiểm tra
+
+- Trước đó: [[Bài 8 - Logic mờ và Lập luận xấp xỉ]]
+- Tiếp theo: [[Bài 10 - Đạo đức, An toàn AI và Ứng dụng (NLP - Vision - Robotics)]]
+
+### Câu hỏi tự kiểm tra nhanh
+1. Cho một nút chứa 6 mẫu dương (`+`) và 4 mẫu âm (`-`); nếu tách theo thuộc tính $A$ chia thành 2 nhánh gồm `(4+, 1-)` và `(2+, 3-)`, hãy viết biểu thức tính **Information Gain** $IG(S, A)$.
+2. Phân biệt sự khác nhau căn bản trong công thức cập nhật giữa **Q-Learning (Off-policy)** và **SARSA (On-policy)**; trong bài toán *Cliff Walking*, thuật toán nào có xu hướng đi đường an toàn cách xa mép vực?
+3. Giải thích mối liên hệ giữa **MAP Estimation** với hàm mất mát có **Regularization $L_2$**.

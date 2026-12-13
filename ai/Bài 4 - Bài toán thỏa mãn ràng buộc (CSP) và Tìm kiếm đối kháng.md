@@ -129,9 +129,9 @@ Giải pháp thay thế Minimax cho trò chơi có **nhân tố rẽ nhánh cự
 
 ```mermaid
 flowchart LR
-    S["1. Selection<br/>Dùng UCB1 chọn con từ gốc xuống nút chưa mở rộng hết"] --> E["2. Expansion<br/>Thêm 1 nút con mới chưa thử"]
-    E --> Sim["3. Simulation (Rollout)<br/>Chơi thử tới trạng thái kết thúc -> kết quả z"]
-    Sim --> B["4. Backpropagation<br/>Cập nhật N(v) += 1, W(v) += z ngược lên gốc"]
+    S["1. Selection: Dùng UCB1 chọn con từ gốc xuống nút chưa mở rộng hết"] --> E["2. Expansion: Thêm 1 nút con mới chưa thử"]
+    E --> Sim["3. Simulation (Rollout): Chơi thử tới trạng thái kết thúc -> kết quả z"]
+    Sim --> B["4. Backpropagation: Cập nhật N(v) += 1, W(v) += z ngược lên gốc"]
 ```
 
 #### Công thức chọn con UCB1 (Upper Confidence Bound for Trees — UCT)

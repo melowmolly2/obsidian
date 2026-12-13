@@ -108,10 +108,10 @@ Phân loại môi trường quyết định trực tiếp thuật toán nào có
 
 ```mermaid
 flowchart TB
-    T1["1. Simple Reflex Agent<br/>Condition -> Action (Hiện tại)"] --> T2["2. Model-based Reflex Agent<br/>Lưu Internal State + Transition/Sensor Model"]
-    T2 --> T3["3. Goal-based Agent<br/>Cần biết Goal + Search / Planning"]
-    T3 --> T4["4. Utility-based Agent<br/>Hàm Utility U(s) đánh đổi mục tiêu & rủi ro"]
-    T4 --> T5["+ Learning Agent<br/>Performance + Learning + Critic + Problem Gen"]
+    T1["1. Simple Reflex Agent: Condition -> Action (Hiện tại)"] --> T2["2. Model-based Reflex Agent: Lưu Internal State + Transition/Sensor Model"]
+    T2 --> T3["3. Goal-based Agent: Cần biết Goal + Search / Planning"]
+    T3 --> T4["4. Utility-based Agent: Hàm Utility U(s) đánh đổi mục tiêu & rủi ro"]
+    T4 --> T5["+ Learning Agent: Performance + Learning + Critic + Problem Gen"]
 ```
 
 | Loại tác nhân | Cơ chế quyết định | Ưu điểm | Hạn chế |

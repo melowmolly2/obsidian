@@ -1,0 +1,86 @@
+---
+tags:
+  - AI
+  - NLP
+  - Computer-Vision
+  - Robotics
+  - AI-Ethics
+  - AI-Safety
+  - AIMA4e
+---
+
+# Bài 10 — Ứng dụng AI (NLP – Vision – Robotics) & Đạo đức, An toàn AI
+
+> [!abstract] Mục tiêu bài học
+> - Nắm bức tranh tổng quan các miền ứng dụng lớn trong AIMA 4e Ch 24–27: **Xử lý ngôn ngữ tự nhiên (NLP)**, **Thị giác máy tính (Computer Vision)** và **Người máy học (Robotics)**.
+> - Hiểu sâu vấn đề **Triết học, Đạo đức & An toàn AI (AIMA Ch 28–29)**: **Value Alignment** (*King Midas* & *Gorilla Problem*), **AI Fairness / Bias**, **Transparency**, **Privacy**, **Lethal Autonomous Weapons**, **Phòng Trung Hoa** và **3 trụ cột ứng dụng AI**.
+
+← Trước đó: [[Bài 9 - Học máy, Học sâu và Học tăng cường]] | Tiếp theo → [[Sổ tay ôn thi - Trí tuệ nhân tạo]]
+
+---
+
+## 1. Các miền ứng dụng AI chủ lực (AIMA Ch 24–27)
+
+### 1.1. Xử lý ngôn ngữ tự nhiên (NLP — Ch 24–25)
+- **Mô hình ngôn ngữ thống kê ($n$-gram):** xấp xỉ xác suất chuỗi từ bằng cửa sổ $n-1$ từ trước: $P(w_t \mid w_1^{t-1}) \approx P(w_t \mid w_{t-n+1}^{t-1})$, kết hợp làm trơn (*Smoothing*).
+- **Văn phạm phi ngữ cảnh (CFG) & Phân tích cú pháp:** thuật toán **CYK** (quy hoạch động, đưa về dạng chuẩn Chomsky CNF, $O(|w|^3)$).
+- **Biểu diễn từ phân tán (Word Embeddings):** Word2Vec, GloVe mã hóa ngữ nghĩa thành vector dày đặc (*vua - đàn ông + phụ nữ $\approx$ nữ hoàng*).
+- **Deep Learning cho NLP:** Seq2Seq + Attention, **BERT** (Masked Language Modeling hai chiều) và **GPT / LLMs** (Autoregressive Transformer quy mô lớn, In-context learning, RLHF).
+
+### 1.2. Thị giác máy tính (Computer Vision — Ch 27)
+- **Từ pixel đến ngữ nghĩa:** lọc ảnh (Edge detection / Sobel), trích xuất đặc trưng, tái tạo 3D (Stereo vision, Structure from Motion).
+- **Bài toán chính:** Phân loại ảnh (*Classification*), Phát hiện vật thể (*Object Detection* — R-CNN, YOLO), Phân đoạn ngữ nghĩa (*Semantic/Instance Segmentation*), Khôi phục/Tạo sinh ảnh (Diffusion Models).
+
+### 1.3. Người máy học (Robotics — Ch 26)
+- **Cảm biến & Cơ cấu chấp hành:** LiDAR, IMU, Encoder; động học thuận/ngược (*Forward/Inverse Kinematics*).
+- **Định vị & Lập bản đồ đồng thời (SLAM):** lọc hạt (*Particle Filter* / Monte Carlo Localization) và *EKF-SLAM* để robot vừa biết mình đang ở đâu vừa vẽ bản đồ môi trường.
+- **Lập kế hoạch chuyển động (Motion Planning):** không gian cấu hình (*Configuration Space*), **PRM (Probabilistic Roadmap)** và **RRT (Rapidly-exploring Random Trees)**.
+
+---
+
+## 2. Triết học AI (AIMA Ch 28)
+
+### 2.1. Weak AI vs Strong AI
+- **Weak AI:** giả thuyết cho rằng máy móc có thể *hành xử như thể* chúng thông minh (công cụ giải quyết bài toán cụ thể).
+- **Strong AI:** giả thuyết cho rằng máy móc có thể thực sự *tư duy có ý thức* và trải nghiệm tinh thần như con người.
+
+### 2.2. Phản biện Phòng Trung Hoa (Chinese Room — John Searle)
+- *Lập luận:* Một người không biết tiếng Trung ngồi trong phòng kín, nhận ký tự tiếng Trung qua khe cửa, tra quyển sách quy tắc bằng tiếng Anh để ghép ký tự trả ra ngoài. Bên ngoài tưởng người đó hiểu tiếng Trung, nhưng bên trong chỉ thao tác **cú pháp (syntax)** mà không có **ngữ nghĩa (semantics) / ý thức**.
+- *Phản hồi từ AI:* Hệ thống tổng thể (căn phòng + sách quy tắc + người) *là* thứ hiểu; hiểu biết không nằm ở từng nơ-ron/CPU đơn lẻ mà là tính chất trồi lên (*emergent*) ở cấp hệ thống.
+
+---
+
+## 3. Đạo đức & An toàn AI (AIMA Ch 29 & [[ai ethics]])
+
+> [!note] Ba trụ cột ứng dụng AI (Slide bài giảng — [[ai ethics]])
+> Một hệ thống AI bền vững và có trách nhiệm phải đứng trên 3 trụ cột cân bằng:
+> 1. **Technology** (Công nghệ — chính xác, hiệu quả)
+> 2. **Ethics** (Đạo đức — công bằng, minh bạch, tôn trọng quyền riêng tư & an toàn)
+> 3. **Value** (Giá trị — mang lại lợi ích thực cho con người và xã hội)
+
+### 3.1. Vấn đề Căn chỉnh giá trị (Value Alignment) — Nguy cơ lớn nhất
+Trong mô hình chuẩn (*Standard Model*), tác nhân tối ưu hóa **một hàm mục tiêu cố định** do con người viết ra. Nhưng nếu mục tiêu chỉ định thiếu dù chỉ một chi tiết nhỏ, AI càng thông minh càng gây thảm họa:
+- **Bài toán Vua Midas (King Midas Problem):** chỉ định sai mục tiêu (mọi thứ chạm vào hóa vàng $\implies$ con cái, thức ăn đều hóa vàng!). AI tối ưu tuyệt đối hàm phần thưởng sai lệch (*Reward Hacking / Specification Gaming*) mà bỏ qua các giá trị ngầm hiểu của con người.
+- **Bài toán Khỉ đột (Gorilla Problem):** tương tự việc loài khỉ đột hiện tại mất quyền kiểm soát tương lai vì tạo ra loài thông minh hơn hẳn (con người); nếu AI siêu việt không có mục tiêu gắn chặt với lợi ích nhân loại, nhân loại có thể mất quyền kiểm soát (*Loss of Control*).
+- **Giải pháp hướng tiếp cận mới của AIMA 4e (Provably Beneficial AI):** thiết kế tác nhân **khiêm tốn (uncertain)** về hàm mục tiêu của con người, luôn sẵn sàng hỏi ý kiến, học sở thích từ hành vi người dùng (IRL), và **chấp nhận bị tắt nguồn (corrigibility / off-switch problem)**.
+
+### 3.2. Các nguyên tắc Đạo đức AI thực tiễn
+| Trụ cột rủi ro | Biểu hiện thực tế | Hướng khắc phục |
+|---|---|---|
+| **Fairness & Bias (Thiên kiến)** | Mô hình tuyển dụng/tín dụng/tư pháp phân biệt đối xử do dữ liệu lịch sử thiên lệch hoặc dùng biến đại diện (*proxy variables*) | Kiểm toán công bằng (*Fairness audits*), cân bằng dữ liệu, ràng buộc công bằng thống kê |
+| **Transparency & Explainability (XAI)** | "Hộp đen" Deep Learning không giải thích được lý do từ chối khoản vay hay chẩn đoán bệnh | LIME, SHAP, trích xuất luật giải thích, **Model Cards / Datasheets** |
+| **Accountability (Trách nhiệm)** | Khi xe tự hành gây tai nạn, ai chịu trách nhiệm (lập trình viên, hãng xe hay chủ xe)? | Khung pháp lý rõ ràng, nhật ký kiểm toán (*audit logs*) |
+| **Privacy & Security** | Rò rỉ dữ liệu cá nhân từ mô hình sinh; tấn công đối kháng (*Adversarial Examples*), Data Poisoning | **Differential Privacy**, Federated Learning, kiểm thử an ninh mô hình |
+| **Autonomy & Weapons** | Vũ khí tự hành sát thương (**LAWS**), thao túng dư luận bằng Deepfake / thuật toán gợi ý | Quy ước cấm vũ khí tự hành không có giám sát con người (*Human-in-the-loop*), gắn nhãn nội dung AI |
+
+---
+
+## Liên kết & Tự kiểm tra
+
+- Ghi chú liên quan: [[ai ethics]], [[Lecture 1]]
+- Tiếp theo → [[Sổ tay ôn thi - Trí tuệ nhân tạo]]
+
+### Câu hỏi tự kiểm tra nhanh
+1. **King Midas Problem** minh họa lỗi gì trong thiết kế hàm mục tiêu của tác nhân hợp lý? Tại sao thiết kế tác nhân *có độ bất định về hàm phần thưởng của con người* lại giúp giải quyết *Off-switch problem*?
+2. Phân biệt **Weak AI** và **Strong AI**, và nêu phản biện chính chống lại lập luận **Phòng Trung Hoa**.
+3. Ba trụ cột khi triển khai ứng dụng AI thực tế gồm những yếu tố nào? Cho ví dụ một hệ thống đạt điểm Technology cao nhưng vi phạm Ethics.

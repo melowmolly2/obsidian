@@ -102,10 +102,10 @@ Khi **chỉ quan tâm trạng thái đích** (như 8-Hậu, lập lịch, thiế
 
 ```mermaid
 flowchart LR
-    LC["Local Search"] --> HC["Hill Climbing<br/>Chỉ đi lên -> Kẹt cực trị địa phương"]
-    LC --> SA["Simulated Annealing<br/>Chấp nhận bước xấu theo xác suất e^(ΔE/T)"]
-    LC --> BS["Local Beam Search<br/>Theo dõi song song k trạng thái tốt nhất"]
-    LC --> GA["Genetic Algorithm<br/>Selection + Crossover + Mutation"]
+    LC["Local Search"] --> HC["Hill Climbing: Chỉ đi lên -> Kẹt cực trị địa phương"]
+    LC --> SA["Simulated Annealing: Chấp nhận bước xấu theo xác suất e^(ΔE/T)"]
+    LC --> BS["Local Beam Search: Theo dõi song song k trạng thái tốt nhất"]
+    LC --> GA["Genetic Algorithm: Selection + Crossover + Mutation"]
 ```
 
 ### 4.1. Leo đồi (Hill Climbing) & Các điểm kẹt

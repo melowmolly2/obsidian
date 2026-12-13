@@ -61,7 +61,7 @@ flowchart LR
     Uninf --> ST["LIFO Stack -> DFS"]
     ST --> DLS["Giới hạn độ sâu l -> DLS"]
     DLS --> IDS["Tăng dần l = 0,1,2... -> IDS"]
-    Uninf --> Bi["Hai phía s0 <-> Goal -> Bidirectional"]
+    Uninf --> Bi["Hai phía s0 ↔ Goal -> Bidirectional"]
 ```
 
 ### 2.1. Tìm kiếm theo chiều rộng (BFS — Breadth-First Search)
