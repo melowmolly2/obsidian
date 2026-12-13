@@ -29,12 +29,9 @@ Khi gọi `ai.find_best_move(pos)`:
    - **Chiếu bí & lưu TT:** nếu không có nước hợp lệ nào (`legal == 0`) → trả `-MATE + ply`. Ngược lại xác định cờ `EXACT`/`LOWER`/`UPPER`, chuẩn hóa điểm chiếu bí theo `ply` và lưu vào `self.tt[pos.hash]`.
 
 3. **Kết thúc ở gốc:**
-   - Sau mỗi tầng `depth` hoàn tất, cập nhật `best_move`. Nếu hết giờ (`self.stopped`) hoặc đã tìm thấy đường chiếu bí (`abs(best_score) >= MATE_BOUND`), vòng lặp dừng ngay và trả về `SearchResult(best_move, best_score, done_depth, nodes, seconds)`.
+   - Sau mỗi tầng `depth` hoàn tất, cập nhật `best_move` và `done_depth`. Nếu hết giờ giữa chừng (`self.stopped`), kết quả dở dang của tầng đang chạy sẽ bị bỏ qua để giữ nguyên nước tốt nhất của tầng hoàn chỉnh gần nhất (chỉ dùng `it_best` khi `done_depth == 0`, tức hết giờ ngay ở depth 1). Nếu đã tìm thấy đường chiếu bí (`abs(best_score) >= MATE_BOUND`), vòng lặp dừng ngay và trả về `SearchResult(best_move, best_score, done_depth, nodes, seconds)`.
 
 *(Chính sự kết hợp của **Move Ordering + TT + Iterative Deepening** giúp Engine AI ở depth 3 chỉ duyệt `6.221` nút — giảm **92,4%** so với Minimax thuần `81.630` nút — và thắng **50–0** trước Alpha-Beta thuần depth 2.)*
-
-Analyzed mcts.py:L1-65
-Analyzed run_xiangqi_experiment.py:L1-95
 
 Chìa khóa nằm ở **Adapter Pattern + Duck Typing**, và lớp wrapper chính là **`XiangqiBoard`** trong [src/xiangqi/board.py](file:///c:/Users/Acer/Documents/GitHub/btl-ttnt/src/xiangqi/board.py#L16-L130).
 

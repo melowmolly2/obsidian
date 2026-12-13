@@ -31,7 +31,7 @@ Mở terminal trước để gõ lệnh 1 giây là lên, demo đúng **3 màn n
    - Chọn `Đỏ = Human`, `Đen = Engine AI (Vừa)` (hoặc cho `Engine AI` đấu `Alpha-Beta d=2` vài nước đầu).
    - Click 1 quân Pháo/Mã để hiện các chấm xanh nước đi hợp lệ, đi 1 nước để thấy máy phản hồi kèm `Sâu / Thời gian / Điểm / Nodes`, thử nút **Chữ Hán** và **Đi lại**.
 3. **Demo 3 — Chạy kiểm thử tự động (`python tests/test_ttt.py` và `python tests/test_xiangqi.py`):**
-   - Cho thầy cô thấy toàn bộ **20/20 test** (kể cả `perft` 1–3) pass chỉ trong vài giây.
+   - Cho thầy cô thấy toàn bộ **22/22 test** (8 test Tic-Tac-Toe + 14 test Cờ Tướng, kể cả `perft` 1–3) pass chỉ trong vài giây.
 
 ### Chặng 3: Vấn đáp & Kiểm tra code (5–7 phút)
 - Giảng viên thường hỏi luân phiên **cả hai thành viên** (không để 1 bạn gánh hết).
@@ -57,12 +57,12 @@ Mở terminal trước để gõ lệnh 1 giây là lên, demo đúng **3 màn n
 ### Nhóm A: Minimax, Alpha-Beta & Hàm lượng giá
 
 **Câu 1: Alpha-Beta có làm thay đổi kết quả nước đi so với Minimax thuần không? Vì sao?**
-- **Trả lời:** **Không bao giờ thay đổi** (cho ra cùng một giá trị minimax ở gốc, chỉ khác khi có nhiều nước bằng điểm nhau). Alpha-Beta chỉ cắt bỏ các nhánh mà giá trị của nó chắc chắn không ảnh hưởng đến quyết định của cha vì đã thỏa mãn điều kiện $\alpha \ge \beta$ (`src/minimax/alpha_beta.py`, dòng 60 và 70). Nhóm đã kiểm chứng điều này trong `tests/test_ttt.py` (`test_minimax_equals_alphabeta_and_prunes`).
+- **Trả lời:** **Không bao giờ thay đổi** (cho ra cùng một giá trị minimax ở gốc, chỉ khác khi có nhiều nước bằng điểm nhau). Alpha-Beta chỉ cắt bỏ các nhánh mà giá trị của nó chắc chắn không ảnh hưởng đến quyết định của cha vì đã thỏa mãn điều kiện $\alpha \ge \beta$ (`src/minimax/alpha_beta.py`, dòng 62–63 và 72–73). Nhóm đã kiểm chứng điều này trong `tests/test_ttt.py` (`test_minimax_equals_alphabeta_and_prunes`).
 
 **Câu 2: Trong `alpha_beta.py`, điều kiện `alpha >= beta` ở tầng MAX khác gì tầng MIN?**
 - **Trả lời:**
-  - Ở tầng **MAX** (`is_maximizing=True`, dòng 53–62): MAX cập nhật `alpha = max(alpha, value)`. Nếu `alpha >= beta`, nghĩa là MAX đã tìm được nước tốt ít nhất bằng `alpha`, mà tầng **MIN ở phía trên** đã có lựa chọn khác ép điểm xuống $\le \beta \le \alpha$ rồi → MIN trên kia sẽ không bao giờ cho đi vào nhánh này → **cắt tỉa beta (beta cutoff)**.
-  - Ở tầng **MIN** (`is_maximizing=False`, dòng 63–72): MIN cập nhật `beta = min(beta, value)`. Nếu `alpha >= beta`, nghĩa là MIN tìm được nước ép điểm xuống $\le \beta$ thấp hơn mức `alpha` mà MAX ở trên đã nắm chắc → MAX sẽ không chọn nhánh này → **cắt tỉa alpha (alpha cutoff)**.
+  - Ở tầng **MAX** (`is_maximizing=True`, dòng 55–64): MAX cập nhật `alpha = max(alpha, value)`. Nếu `alpha >= beta`, nghĩa là MAX đã tìm được nước tốt ít nhất bằng `alpha`, mà tầng **MIN ở phía trên** đã có lựa chọn khác ép điểm xuống $\le \beta \le \alpha$ rồi → MIN trên kia sẽ không bao giờ cho đi vào nhánh này → **cắt tỉa beta (beta cutoff)**.
+  - Ở tầng **MIN** (`is_maximizing=False`, dòng 65–74): MIN cập nhật `beta = min(beta, value)`. Nếu `alpha >= beta`, nghĩa là MIN tìm được nước ép điểm xuống $\le \beta$ thấp hơn mức `alpha` mà MAX ở trên đã nắm chắc → MAX sẽ không chọn nhánh này → **cắt tỉa alpha (alpha cutoff)**.
 
 **Câu 3: Độ phức tạp thời gian của Minimax và Alpha-Beta là bao nhiêu?**
 - **Trả lời:** Minimax duyệt toàn bộ cây đến độ sâu $d$: $\mathcal{O}(b^d)$ với $b$ là hệ số phân nhánh. Alpha-Beta trong trường hợp xấu nhất (thứ tự nước tệ nhất) vẫn là $\mathcal{O}(b^d)$, nhưng nếu sắp xếp nước đi tốt nhất trước thì giảm xuống $\mathcal{O}(b^{d/2})$ — tức cùng quỹ thời gian, Alpha-Beta nhìn sâu được **gấp đôi** Minimax. Thực nghiệm: giảm `71,8%` ở `3×3` (d=4), `88,0%` ở `15×15` (d=3) và `81,8%` ở Cờ Tướng (d=3).
@@ -103,7 +103,7 @@ Mở terminal trước để gõ lệnh 1 giây là lên, demo đúng **3 màn n
   - Nút gốc `root` có `move = None` (không có nước đi nào dẫn vào nó), nên chỉ cần `root.N += 1` để làm mẫu số $N_{\text{parent}}$ cho các con ở tầng 1.
 
 **Câu 10: Tại sao nút chưa thử ($N_i = 0$) được gán điểm UCT bằng $+\infty$?**
-- **Trả lời:** Nếu chưa thử ($N_i = 0$), phép chia cho `0` trong $\frac{W_i}{N_i}$ và $\sqrt{\frac{\ln N_p}{N_i}}$ không xác định; đồng thời gán $+\infty$ (`float("inf")`, `node.py` dòng 63) ép MCTS phải thử **mỗi nước hợp lệ ít nhất 1 lần** trước khi dùng UCT so sánh, tránh bỏ sót nước hay ngay từ đầu.
+- **Trả lời:** Nếu chưa thử ($N_i = 0$), phép chia cho `0` trong $\frac{W_i}{N_i}$ và $\sqrt{\frac{\ln N_p}{N_i}}$ không xác định; đồng thời gán $+\infty$ (`float("inf")`, `node.py` dòng 63–64) ép MCTS phải thử **mỗi nước hợp lệ ít nhất 1 lần** trước khi dùng UCT so sánh, tránh bỏ sót nước hay ngay từ đầu.
 
 **Câu 11: Vì sao phần thưởng MCTS phải nằm trong $[0, 1]$ mà không dùng $\{-1, 0, +1\}$ hoặc điểm `evaluate()` thô?**
 - **Trả lời:** Công thức UCB1 bắt nguồn từ **bất đẳng thức Hoeffding** cho các biến ngẫu nhiên bị chặn trong $[0, 1]$ (`e^{-2 N_i \epsilon^2}` chỉ đúng với độ rộng đoạn $b - a = 1$). Khi phần thưởng $\in [0, 1]$, thương $\frac{W_i}{N_i}$ mang đúng nghĩa xác suất/tỷ lệ thắng kỳ vọng, cân xứng thang đo với hằng số $c$ (như $\sqrt{2}$). Nếu dùng điểm thô hàng chục nghìn của `evaluate()`, số hạng $\frac{W_i}{N_i}$ sẽ đè bẹp hoàn toàn số hạng khám phá $c\sqrt{\frac{\ln N_p}{N_i}}$.
@@ -117,7 +117,7 @@ Mở terminal trước để gõ lệnh 1 giây là lên, demo đúng **3 màn n
 **Câu 13: Tại sao khi ra quyết định cuối cùng (`get_move`) lại chọn `N` lớn nhất chứ không chọn `W/N` lớn nhất? Và vì sao có tie-break `(ch.N, ch.W)`?**
 - **Trả lời:**
   - Chọn theo `W/N` dễ dính nhiễu phương sai cao (ví dụ 1 nước yếu mới thử đúng 1 lần, ăn may thắng rollout → `W/N = 1.000`, trong khi nước mạnh nhất thử 300 lần có `W/N = 0.811`). Vì UCT dồn lượt thăm tiệm cận vào nhánh tối ưu, nút có `N` lớn nhất vừa có khoảng tin cậy hẹp nhất vừa ổn định nhất.
-  - Bổ sung tie-break `(ch.N, ch.W)` (`node.py`, dòng 100): khi nhánh nhiều (`b = 44` ở Cờ Tướng) và ngân sách thấp (`50–200` iters), nhiều nút gốc có cùng số lần thăm `N`. Phá hòa theo `W` giúp không bỏ lỡ nước thắng/chiếu bí có cùng `N`.
+  - Bổ sung tie-break `(ch.N, ch.W)` (`node.py`, dòng 98–100): khi nhánh nhiều (`b = 44` ở Cờ Tướng) và ngân sách thấp (`50–200` iters), nhiều nút gốc có cùng số lần thăm `N`. Phá hòa theo `W` giúp không bỏ lỡ nước thắng/chiếu bí có cùng `N`.
 
 **Câu 14: Giải thích kết quả thực nghiệm của $c \in \{0.5, 1.0, 1.4, 2.0\}$ và ngưỡng không thua trên `3×3`?**
 - **Trả lời:**
@@ -127,7 +127,7 @@ Mở terminal trước để gõ lệnh 1 giây là lên, demo đúng **3 màn n
 **Câu 15: Tại sao trên `3×3` đấu với Random ở `1000–5000` iterations, MCTS đạt `0` ván thua nhưng tỷ lệ thắng chỉ khoảng `81–89%` chứ không phải `100%`?**
 - **Trả lời:** Vì thực nghiệm đổi lượt đi trước luân phiên (50 ván MCTS cầm X đi trước, 50 ván Random cầm X đi trước). Tic-Tac-Toe $3\times 3$ có giá trị lý thuyết là **Hòa** — khi Random đi trước và vô tình bốc trúng chuỗi nước phòng thủ đúng (nhất là nếu MCTS không chủ động đánh bẫy khi đi sau), AI hoàn hảo nhất cũng không thể ép thắng 100%. Do đó tiêu chuẩn đánh giá đúng trên $3\times 3$ là **tỷ lệ không thua 100% (0 losses)**.
 
-**Câu 16: Thứ tự mở rộng nước đi `self.untried.pop()` trong `MCTSNode.expand()` (`src/mcts/node.py`, dòng 108) có gây thiên lệch cho thuật toán không?**
+**Câu 16: Thứ tự mở rộng nước đi `self.untried.pop()` trong `MCTSNode.expand()` (`src/mcts/node.py`, dòng 106–113) có gây thiên lệch cho thuật toán không?**
 - **Trả lời:** Vì mọi nút con chưa thăm đều nhận `UCT = +∞`, toàn bộ danh sách `untried` của nút cha sẽ lần lượt được mở rộng hết trước khi UCT so sánh bất kỳ nhánh con nào. Do đó khi `iterations > b` (số nước hợp lệ tại gốc), thứ tự `pop()` hầu như không ảnh hưởng tới phân bổ cuối cùng; nó chỉ tạo sai khác nhỏ khi ngân sách cực thấp (`iterations < b`) chưa mở rộng hết tầng 1.
 
 ---
@@ -147,7 +147,7 @@ Mở terminal trước để gõ lệnh 1 giây là lên, demo đúng **3 màn n
   - Chứng minh thực nghiệm cả căn bậc hai và $\ln$ trong UCT đều thiết yếu.
 
 **Câu 20: Progressive Bias hoạt động thế nào và có làm mất tính tối ưu tiệm cận của UCT không?**
-- **Trả lời:** Công thức (`src/mcts/node.py`, dòng 76–79):
+- **Trả lời:** Công thức (`src/mcts/node.py`, dòng 76–80):
   $$\text{UCT}_{\mathrm{PB}}(i) = \frac{W_i}{N_i} + c\sqrt{\frac{\ln N_{\text{parent}}}{N_i}} + \frac{H_i}{N_i + 1}$$
   với $H_i \in (0, 1)$ tính 1 lần từ hàm `evaluate` qua `tanh` và lưu cache.
   - Khi $N_i$ còn nhỏ, $\frac{H_i}{N_i + 1}$ định hướng cây vào các nước mạnh ngay lập tức (nâng tỷ lệ thắng `15×15` ở `150` iters từ `52,0% → 98,0% (+46,0%)`, lại chạy nhanh hơn `2.709 ms → 2.390 ms` vì thắng sớm).
@@ -168,13 +168,13 @@ Mở terminal trước để gõ lệnh 1 giây là lên, demo đúng **3 màn n
   - `Engine AI` (`AI` trong `src/xiangqi/engine.py`, bọc bởi `XiangqiEngineAgent`) là engine chuyên sâu gồm 6 tối ưu: **(1)** Negamax + `make/unmake` tại chỗ cập nhật `score` & Zobrist `hash` trong $O(1)$; **(2)** Iterative Deepening + giới hạn thời gian; **(3)** Zobrist Transposition Table 64-bit (`400k` mục); **(4)** Quiescence Search; **(5)** Move Ordering (`TT move → MVV-LVA → Killer → History`); **(6)** Check Extension. Nhờ vậy ở depth 3 chỉ duyệt `6.221` nút (giảm `92,4%` so với Minimax) và thắng `AlphaBeta d=2` **50–0**.
 
 **Câu 23: Quiescence Search là gì và dùng để giải quyết vấn đề gì?**
-- **Trả lời:** Trong cờ chiến thuật, nếu dừng đánh giá cứng tại `depth = 0` đúng lúc đang dở chuỗi đổi quân (ví dụ Xe vừa ăn Tốt nhưng nước ngay sau đối thủ sẽ ăn lại Xe), hàm lượng giá tĩnh sẽ tưởng bên mình lời 1 Tốt — đó là **hiệu ứng chân trời (horizon effect)**. Hàm `_quiesce()` (`src/xiangqi/engine.py`, dòng 391–417) ở nút lá sẽ tiếp tục tìm sâu thêm **chỉ các nước ăn quân** (sắp theo MVV-LVA, có stand-pat `beta` cutoff) cho đến khi bàn cờ "yên tĩnh" rồi mới chấm điểm.
+- **Trả lời:** Trong cờ chiến thuật, nếu dừng đánh giá cứng tại `depth = 0` đúng lúc đang dở chuỗi đổi quân (ví dụ Xe vừa ăn Tốt nhưng nước ngay sau đối thủ sẽ ăn lại Xe), hàm lượng giá tĩnh sẽ tưởng bên mình lời 1 Tốt — đó là **hiệu ứng chân trời (horizon effect)**. Hàm `_quiesce()` (`src/xiangqi/engine.py`, dòng 466–494) ở nút lá sẽ tiếp tục tìm sâu thêm **chỉ các nước ăn quân** (sắp theo MVV-LVA, có stand-pat `beta` cutoff) cho đến khi bàn cờ "yên tĩnh" rồi mới chấm điểm.
 
 **Câu 24: Zobrist Hashing hoạt động ra sao và lưu những gì trong Transposition Table?**
 - **Trả lời:** Sinh sẵn các số ngẫu nhiên 64-bit `ZOBRIST[piece][square]` và `ZOBRIST_SIDE`. Khi `make(move)`, chỉ cần **XOR** (`^`) bỏ quân ở ô cũ, XOR thêm quân ở ô mới, XOR quân bị ăn (nếu có) và XOR `ZOBRIST_SIDE` → tính lại mã băm bàn cờ trong $O(1)$, vừa dùng làm khóa tra bảng băm `self.tt` vừa phát hiện lặp thế cờ 3 lần (`self.rep`). Mỗi mục trong `tt` lưu `(depth, flag, stored_score, best_move)`.
 
 **Câu 25: Giải thích thứ tự sắp xếp nước đi (`_order`) trong `Engine AI`?**
-- **Trả lời:** `src/xiangqi/engine.py` (dòng 372–385) xếp theo 4 mức ưu tiên giảm dần:
+- **Trả lời:** `src/xiangqi/engine.py` (dòng 444–459) xếp theo 4 mức ưu tiên giảm dần:
   1. `tt_move` (`10^7`): nước tốt nhất đã biết từ bảng băm / vòng Iterative Deepening trước.
   2. Nước ăn quân theo **MVV-LVA** (`10^6 + MVV[victim]*16 - ATT[attacker]`): ưu tiên ăn quân lớn bằng quân nhỏ (vd: Tốt ăn Xe).
   3. **Killer moves** (`9×10^5`): tối đa 2 nước không ăn quân gần nhất từng gây beta-cutoff ở cùng độ sâu `ply`.
@@ -191,12 +191,12 @@ Mở terminal trước để gõ lệnh 1 giây là lên, demo đúng **3 màn n
   - Ở Cờ Tướng, việc đẩy quân tiến lên theo bảng điểm vị trí (PST) hoặc ăn quân mà **không kiểm tra ăn lại nhiều bước (SEE / Quiescence)** tạo ra thiên lệch khiến quân tiến vào ô bị bắt ngược trong rollout, trong khi rollout ngẫu nhiên không bị thiên lệch.
   - Ngoài ra với $b = 44$, `100` vòng lặp chỉ chia được trung bình `~2,3` lượt thăm cho mỗi nước ở gốc — quá nông để phát hiện đòn phối hợp 2 nước của `Alpha-Beta d=2`. Điều này khẳng định thực tế vì sao cờ vua/cờ tướng đòi hỏi Alpha-Beta sâu có Quiescence hoặc mạng neural policy/value học sâu như AlphaZero.
 
-**Câu 28: Trong Transposition Table của `engine.py` (dòng 439–485), 3 cờ `EXACT / LOWER / UPPER` có ý nghĩa gì, và sao phải cộng/trừ `ply` khi lưu `MATE_BOUND`?**
+**Câu 28: Trong Transposition Table của `engine.py` (dòng 512–569), 3 cờ `EXACT / LOWER / UPPER` có ý nghĩa gì, và sao phải cộng/trừ `ply` khi lưu `MATE_BOUND`?**
 - **Trả lời:**
   - Khi cắt tỉa Alpha-Beta, nếu `best <= alpha0` (tất cả nước đều $\le \alpha_0$, không nâng được alpha) thì giá trị thực chỉ được biết là $\le \text{best}$ → lưu cờ **`UPPER`** (cận trên). Nếu `best >= beta` (gây beta-cutoff) thì giá trị thực $\ge \text{best}$ → lưu cờ **`LOWER`** (cận dưới). Chỉ khi $\alpha_0 < \text{best} < \beta$ mới lưu **`EXACT`**.
   - Với điểm chiếu bí (`-MATE + ply`), giá trị tuyệt đối phụ thuộc khoảng cách tính từ **gốc hiện tại**. Nếu lưu thẳng vào `tt` rồi tra lại ở một nhánh có `ply` khác sẽ bị lệch số nước tới chiếu bí → phải quy đổi về *"khoảng cách tính từ nút hiện tại"* (`stored += ply` khi lưu, `e_score -= ply` khi đọc đối với điểm thắng dương, và ngược lại với điểm thua âm) để luôn ưu tiên chiếu bí **nhanh nhất** (và kéo dài ván khi sắp thua).
 
-**Câu 29: Trong `engine.py` (dòng 424–425), sao trong `_search` kiểm tra lặp thế `rep >= 2` đã trả `0`, còn ngoài bàn cờ thật (`result()`) kiểm tra `rep >= 3`?**
+**Câu 29: Trong `engine.py` (dòng 502–503), sao trong `_search` kiểm tra lặp thế `rep >= 2` đã trả `0`, còn ngoài bàn cờ thật (`result()`) kiểm tra `rep >= 3`?**
 - **Trả lời:** Luật cờ thực tế cần lặp đủ **3 lần** (`rep >= 3`) mới xử hòa, nhưng bên trong cây tìm kiếm của `AI`, chỉ cần thấy thế cờ lặp lại đến **lần thứ 2** (`rep >= 2`) đã có thể cắt nhánh và trả về `0` (hòa) ngay. Mẹo kinh điển này giúp engine đang có lợi thế tránh đi lặp vô nghĩa từ sớm, đồng thời giúp bên đang thua nhận ra khả năng cầu hòa nhanh mà tiết kiệm hàng nghìn nút duyệt.
 
 **Câu 30: Tại sao nhóm thiết kế lớp adapter `XiangqiBoard` (`src/xiangqi/board.py`) bọc `Position` thay vì viết hẳn bộ MCTS/Alpha-Beta riêng cho Cờ Tướng?**
@@ -210,12 +210,12 @@ Bảng tra nhanh vị trí nếu giảng viên bảo *"Mở code chỉ chỗ nà
 
 | Yêu cầu của giảng viên | File cần mở | Dòng & Cách trả lời / sửa |
 |---|---|---|
-| **Tắt cắt tỉa Alpha-Beta** để biến thành Minimax | [src/minimax/alpha_beta.py](file:///c:/Users/Acer/Documents/GitHub/btl-ttnt/src/minimax/alpha_beta.py#L60-L71) | Comment 4 dòng `if alpha >= beta: break` ở dòng 60–61 và 70–71 → số nút `nodes_visited` sẽ bằng đúng `MinimaxAgent`. |
+| **Tắt cắt tỉa Alpha-Beta** để biến thành Minimax | [src/minimax/alpha_beta.py](file:///c:/Users/Acer/Documents/GitHub/btl-ttnt/src/minimax/alpha_beta.py#L62-L73) | Comment 4 dòng `if alpha >= beta: break` ở dòng 62–63 và 72–73 → số nút `nodes_visited` sẽ bằng đúng `MinimaxAgent`. |
 | **Đổi MCTS từ chọn `N` sang `W/N`** | [src/mcts/node.py](file:///c:/Users/Acer/Documents/GitHub/btl-ttnt/src/mcts/node.py#L98-L100) | Trong `most_visited_child()`, sửa `key=lambda ch: (ch.N, ch.W)` thành `key=lambda ch: ch.W / ch.N if ch.N > 0 else 0`. |
-| **Đổi hằng số $c$ mặc định hoặc công thức UCT** | [src/mcts/node.py](file:///c:/Users/Acer/Documents/GitHub/btl-ttnt/src/mcts/node.py#L53-L81) | Hàm `uct_score()` chứa đầy đủ 5 nhánh `standard`, `no_sqrt`, `no_ln`, `linear`, `progressive_bias`. |
-| **Tắt Quiescence Search trong Engine AI** | [src/xiangqi/engine.py](file:///c:/Users/Acer/Documents/GitHub/btl-ttnt/src/xiangqi/engine.py#L430-L431) | Ở dòng 430–431 (`if depth <= 0: return self._quiesce(...)`), đổi thành `return pos.evaluate()`. |
-| **Đổi giới hạn bước rollout** | [src/mcts/rollout.py](file:///c:/Users/Acer/Documents/GitHub/btl-ttnt/src/mcts/rollout.py#L13) / [src/xiangqi/rollout.py](file:///c:/Users/Acer/Documents/GitHub/btl-ttnt/src/xiangqi/rollout.py#L38) | `MAX_ROLLOUT_STEPS = 30` (Tic-Tac-Toe) hoặc `max_steps = 12` (Cờ Tướng). |
-| **Vì sao giao diện không bị đơ khi AI suy nghĩ?** | [ui.py](file:///c:/Users/Acer/Documents/GitHub/btl-ttnt/ui.py#L616-L640) | Chạy AI trong `threading.Thread(daemon=True)` trên bản `board.clone()`, cập nhật UI qua `root.after(0, ...)`. Có biến `self._game_id` để nếu người dùng bấm *Ván mới* giữa chừng thì kết quả từ thread cũ sẽ bị bỏ qua (`gid != self._game_id`). |
+| **Đổi hằng số $c$ mặc định hoặc công thức UCT** | [src/mcts/node.py](file:///c:/Users/Acer/Documents/GitHub/btl-ttnt/src/mcts/node.py#L53-L80) | Hàm `uct_score()` chứa đầy đủ 5 nhánh `standard`, `no_sqrt`, `no_ln`, `linear`, `progressive_bias`. |
+| **Tắt Quiescence Search trong Engine AI** | [src/xiangqi/engine.py](file:///c:/Users/Acer/Documents/GitHub/btl-ttnt/src/xiangqi/engine.py#L509-L510) | Ở dòng 509–510 (`if depth <= 0: return self._quiesce(...)`), đổi thành `return pos.evaluate()`. |
+| **Đổi giới hạn bước rollout** | [src/mcts/rollout.py](file:///c:/Users/Acer/Documents/GitHub/btl-ttnt/src/mcts/rollout.py#L13) / [src/xiangqi/rollout.py](file:///c:/Users/Acer/Documents/GitHub/btl-ttnt/src/xiangqi/rollout.py#L43) | `MAX_ROLLOUT_STEPS = 30` (Tic-Tac-Toe) hoặc `max_steps = 12` (Cờ Tướng). |
+| **Vì sao giao diện không bị đơ khi AI suy nghĩ?** | [ui.py](file:///c:/Users/Acer/Documents/GitHub/btl-ttnt/ui.py#L662-L743) | Chạy AI trong `threading.Thread(daemon=True)` trên bản `board.clone()`, cập nhật UI qua `root.after(0, ...)`. Khi bấm *Ván mới* (`_new_game`, dòng 728–743 / 1228–1244), hệ thống tăng `self._game_id`, gọi `_stop_agent()` đặt `ai.stopped = True` cho Engine AI đang chạy dở, và tạo instance agent mới qua `_spawn_agent()` để tránh race condition. Ngoài ra `_on_ai_error()` và `_apply_ai_move()` bắt ngoại lệ/nước đi sai để mở khóa `ai_thinking = False` và ghi log `[ERROR]`/`[INVALID_MOVE]`. |
 | **Vì sao thực nghiệm dùng `ProcessPoolExecutor` thay vì `ThreadPoolExecutor`?** | `experiments/run_*.py` | Vì Python có **GIL (Global Interpreter Lock)** khóa mỗi tiến trình chỉ chạy bytecode trên 1 nhân tại một thời điểm; tác vụ tính toán CPU nặng (CPU-bound) như MCTS bắt buộc dùng đa tiến trình (`ProcessPoolExecutor`) mới tận dụng được nhiều nhân CPU. |
 
 ---

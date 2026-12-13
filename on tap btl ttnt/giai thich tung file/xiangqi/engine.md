@@ -17,7 +17,7 @@ Cài đặt đầy đủ luật Cờ Tướng (Xiangqi $10 \times 9$) bằng Pyt
 ## Thuật toán `AI` chuyên biệt
 
 - **Negamax + Alpha-Beta Pruning**: dạng rút gọn đối xứng của Minimax cho trò chơi tổng bằng không.
-- **Iterative Deepening + Time Limit**: tìm sâu dần từ `1..max_depth`, ngắt sạch khi chạm `time_limit` nhưng vẫn giữ nước tốt nhất của vòng hoàn chỉnh trước đó.
+- **Iterative Deepening + Time Limit**: tìm sâu dần từ `1..max_depth`, ngắt sạch khi chạm `time_limit` (`self.stopped = True`), loại bỏ kết quả dở dang của tầng đang chạy giữa chừng để giữ nước tốt nhất của vòng hoàn chỉnh trước đó (`done_depth`, chỉ fallback sang `it_best` khi `done_depth == 0`).
 - **Transposition Table (`self.tt`)**: tối đa `400.000` mục, lưu `(depth, flag, score, best_move)` với chuẩn hóa khoảng cách chiếu bí (`MATE_BOUND`).
 - **Quiescence Search (`_quiesce`)**: ở lá chỉ mở rộng các nước ăn quân sắp theo MVV-LVA để tránh hiệu ứng chân trời (horizon effect).
 - **Move Ordering (`_order`)**: ưu tiên `TT move` → ăn quân `MVV-LVA` → `Killer moves` → `History heuristic`.

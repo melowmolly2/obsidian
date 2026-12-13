@@ -25,7 +25,7 @@ Tài liệu này đi kèm trực tiếp với bộ 17 slide trong [slides.pdf](.
 | 13 | Kết quả 2: Không thua trên $3\times 3$ & Ảnh hưởng của $c$ | **Minh** | 50s | Từ $\ge 1000$ iters thua $0/50$; $15\times 15$ ở $200$ iters $c=0,5$ đạt $100\%$, ở $500$ iters $c=1,0/1,4$ đạt $100\%$ |
 | 14 | Kết quả 3: Rollout Heuristic & Biến thể UCT | **Minh** | 50s | Heuristic $+16,0\%$ ($15\times 15$); bỏ `ln`/tuyến tính tụt thê thảm; Progressive Bias đạt $98,0\%$ |
 | 15 | Kết quả 4: Thực nghiệm Cờ Tướng $10\times 9$ (RQ7) | **Bảo** | 55s | MCTS thắng $90$–$100\%$ Random; đối đầu Engine AI $50$–$0$, giải thích trung thực thiếu SEE |
-| 16 | Kiến trúc Hệ thống & Kịch bản Demo (`ui.py`) | **Minh** | 30s | Giới thiệu cấu trúc `src/`, `tests/` ($20/20$ pass) & mời chuyển sang Demo trực tiếp |
+| 16 | Kiến trúc Hệ thống & Kịch bản Demo (`ui.py`) | **Minh** | 30s | Giới thiệu cấu trúc `src/`, `tests/` ($22/22$ pass) & mời chuyển sang Demo trực tiếp |
 | — | **Demo trực tiếp trên màn hình (`python ui.py`)** | **Minh + Bảo** | 2–3p | Minh demo Gomoku $15\times 15$ / $3\times 3$; Bảo demo Cờ Tướng $10\times 9$ (Top-3 $N, W/N$, Engine AI) |
 | 17 | Kết luận, Hạn chế & Hướng phát triển | **Minh** | 45s | Chốt 3 đóng góp chính, so sánh khi nào chọn AB vs MCTS, 3 hạn chế, cảm ơn & mời hỏi đáp |
 
@@ -170,7 +170,7 @@ Tài liệu này đi kèm trực tiếp với bộ 17 slide trong [slides.pdf](.
 
 ### Slide 16 — Kiến trúc Hệ thống & Kịch bản Demo (`ui.py`) *(Minh — ~30s, rồi chuyển sang Demo)*
 > **Lời thoại:**  
-> "Về tổ chức mã nguồn, toàn bộ thuật toán dùng chung (`src/minimax/`, `src/mcts/`) hoạt động thống nhất trên cả bàn cờ `src/game/` và `src/xiangqi/`. Toàn bộ $20$ test đơn vị và tích hợp trong `tests/` ($6/6$ test Tic-Tac-Toe và $14/14$ test Cờ Tướng) đều chạy pass, còn bộ thực nghiệm chạy song song đa tiến trình bằng `ProcessPoolExecutor`.  
+> "Về tổ chức mã nguồn, toàn bộ thuật toán dùng chung (`src/minimax/`, `src/mcts/`) hoạt động thống nhất trên cả bàn cờ `src/game/` và `src/xiangqi/`. Toàn bộ $22$ test đơn vị và tích hợp trong `tests/` ($8/8$ test Tic-Tac-Toe và $14/14$ test Cờ Tướng) đều chạy pass, còn bộ thực nghiệm chạy song song đa tiến trình bằng `ProcessPoolExecutor`.  
 > Sau đây, em và bạn Bảo xin phép mở giao diện `python ui.py` để **Demo trực tiếp** cả hai chế độ Tic-Tac-Toe/Gomoku và Cờ Tướng."
 
 ---
@@ -190,7 +190,7 @@ Mở sẵn terminal ở thư mục gốc dự án để chạy nhanh `python ui.
    - Nhắc nhẹ hệ thống tự động ghi lại lịch sử từng nước và thông số thống kê vào thư mục `logs/`.
 
 3. **Dự phòng nếu máy chiếu lag / thầy cô muốn kiểm tra nhanh code & test:**
-   - Chạy `python tests/test_ttt.py` và `python tests/test_xiangqi.py` ngay trên terminal cho thấy $20/20$ test (gồm cả `perft`) pass trong tích tắc.
+   - Chạy `python tests/test_ttt.py` và `python tests/test_xiangqi.py` ngay trên terminal cho thấy $22/22$ test (gồm cả `perft`) pass trong tích tắc.
 
 ---
 

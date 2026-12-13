@@ -56,7 +56,7 @@ Trả về **mọi** ô trống, không lọc vùng lân cận. Dùng cho các t
 ### `make_move(row, col) → bool`
 Đặt quân của `current_player` vào ô `(row, col)`.
 
-- Kiểm tra ô chưa có quân và ván chưa kết thúc.
+- Kiểm tra biên `0 <= row < self.size and 0 <= col < self.size` trước khi truy cập mảng NumPy (tránh chỉ số âm như `-1` tự bọc vòng sang cuối mảng), kiểm tra ô chưa có quân và ván chưa kết thúc.
 - Ghi vào `board`, thêm vào `move_history`, kiểm tra thắng, đổi lượt.
 - Trả về `True` nếu hợp lệ, `False` nếu không.
 

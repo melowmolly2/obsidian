@@ -163,7 +163,7 @@ Trong `find_best_move()`, engine không nhảy thẳng vào tìm độ sâu `max
 
   
 
-1. **Kiểm soát thời gian mượt mà:** Nếu hết `time_limit`, thuật toán dừng lại và trả về nước tốt nhất của độ sâu gần nhất đã hoàn thành trọn vẹn (không bao giờ treo vô hạn). Việc kiểm tra đồng hồ `_check_time()` chỉ gọi `time.time()` mỗi **1.024 nút** bằng phép toán bit `(self.nodes & 1023) == 0` để tránh tốn chi phí lời gọi hệ thống.
+1. **Kiểm soát thời gian mượt mà:** Nếu hết `time_limit` (`self.stopped = True`), thuật toán bỏ qua kết quả dở dang của tầng đang duyệt giữa chừng và trả về nước tốt nhất của độ sâu gần nhất đã hoàn thành trọn vẹn (`done_depth`, chỉ fallback sang `it_best` nếu `done_depth == 0`). Việc kiểm tra đồng hồ `_check_time()` chỉ gọi `time.time()` mỗi **1.024 nút** bằng phép toán bit `(self.nodes & 1023) == 0` để tránh tốn chi phí lời gọi hệ thống.
     
 2. **Tăng hiệu quả cắt tỉa nhờ kết quả độ sâu trước:** Dù tốn thêm công duyệt lại các tầng nông `1, 2, ..., d-1`, chi phí này rất nhỏ so với tầng sâu nhất $b^d$. Đổi lại, nước tốt nhất `best_move` từ tầng `d-1` (cùng toàn bộ bảng TT đã lấp đầy) được đưa lên duyệt **đầu tiên** ở tầng `d`, giúp Alpha-Beta cắt nhánh sớm ngay từ nước đầu tiên nên tổng thời gian thực tế còn **nhanh hơn** tìm thẳng ở tầng `d`.
     

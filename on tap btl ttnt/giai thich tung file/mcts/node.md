@@ -62,3 +62,6 @@ Lấy một nước từ `untried` (pop), tạo board mới, tạo MCTSNode con 
 
 ### `update(result)`
 Cập nhật `N += 1` và `W += result`. Phương thức phụ — backpropagation thực tế được xử lý tập trung trong `MCTSAgent._backpropagate()`.
+
+### `__repr__() → str`
+In thông tin tóm tắt nút để debug: riêng nút gốc (`self.parent is None`) trả về `MCTSNode(root, W=..., N=...)` mà không gọi `self.uct_score()` (tránh lỗi `AttributeError` khi `parent` là `None`).
