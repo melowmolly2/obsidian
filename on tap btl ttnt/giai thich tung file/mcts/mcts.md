@@ -64,10 +64,10 @@ Chạy MCTS và trả về thống kê `{move, W, N, W/N}` của các nút con g
 
 ## So sánh với Minimax
 
-| | Minimax / Alpha-Beta | MCTS |
-|---|---|---|
-| Chiến lược | Duyệt cây hệ thống (DFS) | Lấy mẫu có hướng dẫn (UCT) |
-| Cần hàm evaluate | Bắt buộc | Không bắt buộc (rollout thay thế) |
-| Đảm bảo tối ưu | Có (nếu đủ depth) | Không (hội tụ khi iterations → ∞) |
-| Bàn lớn | Chậm (bùng nổ tổ hợp) | Tốt hơn (tập trung nhánh hứa hẹn) |
-| Điều chỉnh | `depth`, `eval_fn` | `iterations`, `c`, `rollout_fn` |
+|                  | Minimax / Alpha-Beta     | MCTS                              |
+| ---------------- | ------------------------ | --------------------------------- |
+| Chiến lược       | Duyệt cây hệ thống (DFS) | Lấy mẫu có hướng dẫn (UCT)        |
+| Cần hàm evaluate | Bắt buộc                 | Không bắt buộc (rollout thay thế) |
+| Đảm bảo tối ưu   | Có (nếu đủ depth)        | Không (hội tụ khi iterations → ∞) |
+| Bàn lớn          | Chậm (bùng nổ tổ hợp)    | Tốt hơn (tập trung nhánh hứa hẹn) |
+| Điều chỉnh       | `depth`, `eval_fn`       | `iterations`, `c`, `rollout_fn`   |

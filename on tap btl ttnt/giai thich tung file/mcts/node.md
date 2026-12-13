@@ -4,16 +4,16 @@ Mỗi nút đại diện cho một **trạng thái bàn cờ** cùng thống kê
 
 ## Thuộc tính
 
-| Thuộc tính | Kiểu | Ý nghĩa |
-|---|---|---|
-| `board` | Board | Trạng thái bàn cờ tại nút này |
-| `parent` | MCTSNode \| None | Nút cha; None nếu là gốc |
-| `move` | (row, col) \| None | Nước đi dẫn đến nút này; None nếu là gốc |
-| `children` | list[MCTSNode] | Danh sách nút con đã mở rộng |
-| `W` | float | Tổng điểm tích lũy (1=thắng, 0.5=hòa, 0=thua) |
-| `N` | int | Số lần nút này được thăm |
-| `untried` | list | Nước hợp lệ chưa có nút con tương ứng |
-| `player` | int | Người chơi **đã đánh** nước dẫn đến nút này |
+| Thuộc tính | Kiểu               | Ý nghĩa                                       |
+| ---------- | ------------------ | --------------------------------------------- |
+| `board`    | Board              | Trạng thái bàn cờ tại nút này                 |
+| `parent`   | MCTSNode \| None   | Nút cha; None nếu là gốc                      |
+| `move`     | (row, col) \| None | Nước đi dẫn đến nút này; None nếu là gốc      |
+| `children` | list[MCTSNode]     | Danh sách nút con đã mở rộng                  |
+| `W`        | float              | Tổng điểm tích lũy (1=thắng, 0.5=hòa, 0=thua) |
+| `N`        | int                | Số lần nút này được thăm                      |
+| `untried`  | list               | Nước hợp lệ chưa có nút con tương ứng         |
+| `player`   | int                | Người chơi **đã đánh** nước dẫn đến nút này   |
 
 **Lưu ý `player`**: Sau `make_move()`, board đổi lượt sang người tiếp theo, nên `player = -board.current_player`. Cần thiết để backpropagation biết W tích vào nút này là từ góc nhìn của ai.
 
