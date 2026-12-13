@@ -1,0 +1,186 @@
+---
+tags:
+  - AI
+  - Probability
+  - Bayesian-Networks
+  - Decision-Theory
+  - MDP
+  - HMM
+  - VNU-UET
+---
+
+# Bài 7 — Tri thức không chắc chắn, Mạng Bayes & Lý thuyết quyết định
+
+> [!abstract] Mục tiêu bài học
+> - Nắm chắc quy tắc xác suất, độc lập có điều kiện và cấu trúc **Mạng xác suất (Bayesian Network)** cùng quy tắc **D-separation**.
+> - Thành thạo **Suy diễn chính xác** trên Mạng Bayes: **Variable Elimination** (AIMA) và **Truyền tin nhân quả – chẩn đoán $\pi/\lambda$** trên Cây & Mạng kết nối đơn Polytree (ĐMT Ch 10).
+> - Hiểu **Suy diễn xấp xỉ** trên mạng đa kết nối: **Prior Sampling**, **Rejection Sampling**, **Likelihood Weighting** và **Gibbs Sampling (MCMC)**.
+> - Nắm các mô hình theo thời gian (**HMM**: Filtering, Prediction, Smoothing, **Viterbi**; Kalman Filter; DBN).
+> - Làm chủ **Lý thuyết quyết định** (**EU / MEU**, Cây quyết định, **Giá trị thông tin VPI**), **MDP** (**Bellman**, **Value Iteration**, **Policy Iteration**, **POMDP**) và **Lý thuyết trò chơi (Nash)**.
+
+← Trước đó: [[Bài 6 - Hệ luật suy diễn, Prolog và Tri thức cấu trúc]] | Tiếp theo → [[Bài 8 - Logic mờ và Lập luận xấp xỉ]]
+
+---
+
+## 1. Xác suất & Định lý Bayes (ĐMT Ch 10 + AIMA Ch 12)
+
+- **Tiên đề Kolmogorov:** $0 \le P(a) \le 1$; $P(\text{True}) = 1$, $P(\text{False}) = 0$; $P(a \lor b) = P(a) + P(b) - P(a \land b)$.
+- **Xác suất có điều kiện & Quy tắc tích:** $P(a \mid b) = \dfrac{P(a \land b)}{P(b)}$ (khi $P(b) > 0$) $\implies P(a \land b) = P(a \mid b) P(b)$.
+- **Quy tắc dây chuyền (Chain Rule):**
+  $$P(X_1, \dots, X_n) = \prod_{i=1}^n P(X_i \mid X_1, \dots, X_{i-1})$$
+- **Công thức Bayes:**
+  $$P(Y \mid X) = \frac{P(X \mid Y)\,P(Y)}{P(X)} = \alpha \, P(X \mid Y)\,P(Y)$$
+  *(với $\alpha = 1/P(X)$ là hằng số chuẩn hóa sao cho tổng xác suất trên mọi giá trị của $Y$ bằng $1$).*
+- **Độc lập có điều kiện ($X \perp Y \mid Z$):** $P(X, Y \mid Z) = P(X \mid Z)\,P(Y \mid Z) \iff P(X \mid Y, Z) = P(X \mid Z)$.
+
+---
+
+## 2. Mạng Bayes (Bayesian Networks) & D-Separation
+
+### 2.1. Định nghĩa & Phân phối xác suất kết hợp (Joint Distribution)
+Mạng Bayes là một **đồ thị có hướng không chu trình (DAG)**:
+- Mỗi **nút** là một biến ngẫu nhiên $X_i$.
+- Mỗi nút lưu một **Bảng xác suất có điều kiện (CPT):** $P(X_i \mid \text{Parents}(X_i))$.
+- **Tính chất Markov cục bộ:** mỗi nút độc lập có điều kiện với mọi nút không phải con cháu của nó khi đã biết tập cha $\text{Parents}(X_i)$.
+- **Phân phối kết hợp toàn cục rút gọn:**
+
+$$
+P(X_1, \dots, X_n) = \prod_{i=1}^n P\big(X_i \mid \text{Parents}(X_i)\big)
+$$
+
+*(Nhờ đó giảm số tham số từ $O(2^n)$ xuống $O(n \cdot 2^k)$ với $k$ là số cha tối đa!)*
+
+### 2.2. Quy tắc Tách hướng — D-Separation (Kiểm tra $X \perp Y \mid E$)
+Để kiểm tra hai tập biến $X, Y$ có độc lập có điều kiện khi đã biết tập bằng chứng $E$ hay không, xét **3 cấu trúc bộ ba cơ bản** dọc theo mọi đường đi vô hướng nối từ $X$ sang $Y$:
+
+| Cấu trúc bộ ba | Hình dạng đường đi | Bị **Chặn (Blocked)** khi nào? | Ý nghĩa trực giác |
+|---|---|---|---|
+| **1. Chuỗi (Causal Chain)** | $A \to B \to C$ | Khi **$B \in E$** (nút giữa được quan sát) | Biết nguyên nhân trung gian $B$ thì $A$ và $C$ độc lập |
+| **2. Rẽ nhánh (Common Cause)** | $A \leftarrow B \to C$ | Khi **$B \in E$** (cha chung được quan sát) | Biết nguyên nhân chung $B$ (vd: Mùa) thì hai hệ quả độc lập |
+| **3. Hội tụ / Va chạm (V-structure / Common Effect)** | $A \to B \leftarrow C$ | Khi **$B \notin E$ VÀ không có con cháu nào của $B$ thuộc $E$** | **Explaining Away:** Bình thường hai nguyên nhân độc lập; *nếu biết hệ quả $B$ xảy ra* thì biết $A$ đúng sẽ làm giảm xác suất $C$ (bị **thông**)! |
+
+- **Kết luận D-separation:** $X \perp Y \mid E$ nếu **mọi** đường đi vô hướng từ nút bất kỳ trong $X$ tới nút bất kỳ trong $Y$ đều bị chặn tại ít nhất một bộ ba!
+- **Markov Blanket của nút $X$:** gồm **Cha của $X$**, **Con của $X$**, và **Cha khác của các con của $X$**. Khi đã biết Markov Blanket, $X$ độc lập hoàn toàn với phần còn lại của mạng.
+
+---
+
+## 3. Suy diễn trong Mạng Bayes (Exact & Approximate Inference)
+
+### 3.1. Suy diễn chính xác (Exact Inference)
+1. **Liệt kê & Loại bỏ biến (Variable Elimination — AIMA Ch 13):**
+   Tính $P(X \mid \mathbf{e}) = \alpha \sum_{\mathbf{y}} \prod_i P(v_i \mid \text{Parents}(v_i))$. Thay vì tính tổng khổng lồ sau cùng, đẩy phép tổng các biến ẩn vào sát nhân tử chứa chúng bằng các **Factor (nhân tử)** (Sum-Out & Pointwise Product) để tái sử dụng kết quả trung gian.
+   - *Độ phức tạp:* tuyến tính trên **Polytree** (mạng kết nối đơn), nhưng **NP-hard** (hàm mũ theo *treewidth*) trên mạng đa kết nối tổng quát.
+
+2. **Thuật toán truyền tin $\pi / \lambda$ trên Cây & Polytree (Pearl — ĐMT Ch 10):**
+   Chia bằng chứng $E$ quanh biến hỏi $X$ thành 2 phần độc lập:
+   - $E^+$: bằng chứng ở phía **trên** (từ các cha $Z_i$ truyền xuống — **hỗ trợ nguyên nhân** $\pi$).
+   - $E^-$: bằng chứng ở phía **dưới** (từ các con $Y_k$ truyền lên — **hỗ trợ chẩn đoán** $\lambda$).
+
+   Khi $X$ không phải bằng chứng trên mạng kết nối đơn:
+   - **Hỗ trợ nguyên nhân cho $X$:**
+     $$P(X \mid E^+) = \sum_{z_1,\dots,z_m} P(X \mid Z_1=z_1,\dots,Z_m=z_m) \prod_{i=1}^m P(Z_i=z_i \mid E_i^+)$$
+   - **Hỗ trợ chẩn đoán cho $X$:**
+     $$P(E^- \mid X) = \prod_{k=1}^n P(E_k^- \mid X)$$
+   - **Xác suất hậu nghiệm tại $X$:**
+     $$P(X \mid E) = \alpha \, P(E^- \mid X) \, P(X \mid E^+)$$
+   - Trường hợp biên: gốc không có cha $\implies P(A \mid \emptyset) = P(A)$; lá không có con $\implies P(\emptyset \mid L) = 1$. Thuật toán chạy trong thời gian **tuyến tính theo số đỉnh** trên mạng kết nối đơn!
+
+### 3.2. Suy diễn xấp xỉ trên mạng đa kết nối (Approximate Inference — MCMC & Sampling)
+
+| Thuật toán | Cách lấy mẫu một vòng lặp | Ưu & Nhược điểm |
+|---|---|---|
+| **Prior Sampling** | Duyệt biến theo thứ tự topo; sinh $x_i \sim P(X_i \mid \text{parents}(X_i))$ | Không điều kiện hóa được theo bằng chứng $\mathbf{e}$ |
+| **Rejection Sampling** | Sinh mẫu như Prior Sampling; **vứt bỏ** mẫu không khớp $\mathbf{e}$, rồi đếm tỷ lệ $X$ | **Rất lãng phí** khi xác suất bằng chứng $P(\mathbf{e})$ nhỏ (gần $0$) |
+| **Likelihood Weighting (Trọng số khả năng — ĐMT Ch 10)** | **Cố định** các biến bằng chứng $E_j = e_j$; các biến khác lấy mẫu theo CPT; gán trọng số cho mỗi mẫu $w = \prod_{E_j \in \mathbf{e}} P(e_j \mid \text{parents}(E_j))$ | Không bao giờ vứt bỏ mẫu! Hội tụ nhanh hơn nhiều; kém dần nếu có quá nhiều bằng chứng ở lá mà cha là biến ẩn |
+| **Gibbs Sampling (MCMC)** | Cố định bằng chứng $\mathbf{e}$; lặp lại lấy mẫu ngẫu nhiên từng biến không phải bằng chứng $X_i$ theo điều kiện **Markov Blanket** của nó: $P(X_i \mid \mathbf{mb}(X_i))$ | Chuỗi Markov hội tụ về phân phối hậu nghiệm đúng $P(X \mid \mathbf{e})$ bất kể mạng phức tạp |
+
+---
+
+## 4. Mô hình xác suất theo thời gian (AIMA Ch 14)
+
+### 4.1. Mô hình Markov ẩn (HMM — Hidden Markov Model)
+Trạng thái ẩn $X_t$ chỉ phụ thuộc $X_{t-1}$ (**Giả thiết Markov bậc 1**: $P(X_t \mid X_{0:t-1}) = P(X_t \mid X_{t-1})$) và quan sát $E_t$ chỉ phụ thuộc $X_t$ (**Sensor Model**: $P(E_t \mid X_t)$).
+
+| 4 bài toán suy diễn cốt lõi | Công thức / Ý nghĩa | Thuật toán |
+|---|---|---|
+| **1. Filtering (Lọc):** $P(X_t \mid e_{1:t})$ | Ước lượng trạng thái *hiện tại* | Forward algorithm: $\mathbf{f}_{1:t} = \alpha \, \mathbf{O}_t \mathbf{T}^\top \mathbf{f}_{1:t-1}$ |
+| **2. Prediction (Dự báo):** $P(X_{t+k} \mid e_{1:t})$ | Dự đoán tương lai ($k > 0$) | Chỉ nhân tiếp ma trận chuyển trạng thái $\mathbf{T}^\top$ |
+| **3. Smoothing (Làm trơn):** $P(X_k \mid e_{1:t})$ | Ước lượng quá khứ ($0 \le k < t$) | Forward–Backward algorithm: $\alpha \, \mathbf{f}_{1:k} \odot \mathbf{b}_{k+1:t}$ |
+| **4. Most Likely Explanation:** $\arg\max_{x_{1:t}} P(x_{1:t} \mid e_{1:t})$ | Tìm **chuỗi trạng thái có xác suất cao nhất** | **Thuật toán Viterbi** (Quy hoạch động: thay $\sum$ bằng $\max$) |
+
+- **Kalman Filter:** tổng quát hóa HMM sang không gian trạng thái **liên tục** với nhiễu phân phối **Gaussian** tuyến tính.
+- **Dynamic Bayesian Network (DBN):** tổng quát hóa HMM khi trạng thái ở bước $t$ được biểu diễn *Factored* bằng nhiều biến ngẫu nhiên thay vì 1 biến đơn lẻ.
+
+---
+
+## 5. Lý thuyết quyết định (ĐMT Ch 10 + AIMA Ch 15)
+
+### 5.1. Nguyên lý Lợi ích kỳ vọng tối đa (MEU — Maximum Expected Utility)
+Tác nhân hợp lý chọn hành động $a$ tối đa hóa **Lợi ích mong đợi (Expected Utility)**:
+
+$$
+EU(a \mid \mathbf{e}) = \sum_{s'} P\big(\text{Result}(a) = s' \mid a, \mathbf{e}\big) \cdot U(s')
+$$
+
+$$
+\text{action}^* = \arg\max_{a} EU(a \mid \mathbf{e})
+$$
+
+### 5.2. Cây quyết định (Decision Tree / Decision Network)
+Gồm 3 loại nút:
+- **Nút Quyết định (Hình vuông):** chọn nhánh hành động có $EU$ **lớn nhất** ($\max$).
+- **Nút Ngẫu nhiên / Cơ hội (Hình tròn):** tính **trung bình có trọng số xác suất** các nhánh con ($\sum P \cdot V$).
+- **Nút Lá (Hình tam giác / số):** giá trị lợi ích $U(s)$ (chi phí trừ đi).
+
+### 5.3. Giá trị của thông tin hoàn hảo (VPI — Value of Perfect Information)
+Có nên bỏ tiền/thời gian thu thập thêm bằng chứng $E_j$ trước khi ra quyết định?
+
+$$
+VPI(E_j) = \left( \sum_{k} P(E_j = e_{jk} \mid \mathbf{e}) \, EU(\alpha_{e_{jk}} \mid \mathbf{e}, E_j = e_{jk}) \right) - EU(\alpha \mid \mathbf{e})
+$$
+
+- **Tính chất quan trọng:** $VPI(E_j) \ge 0$ luôn không âm! Thông tin mới *kỳ vọng* không bao giờ làm ta tệ đi (nhưng nếu chi phí mua thông tin $C > VPI(E_j)$ thì **không nên mua**).
+
+---
+
+## 6. Quyết định tuần tự — MDP, POMDP & Lý thuyết trò chơi (AIMA Ch 16–17)
+
+### 6.1. Quá trình quyết định Markov (MDP)
+Môi trường tuần tự, ngẫu nhiên, quan sát đầy đủ đặc tả bởi bộ $\langle S, A, P(s' \mid s, a), R(s, a, s'), \gamma \rangle$:
+- Hệ số chiết khấu (Discount factor) $\gamma \in [0, 1)$.
+- **Chính sách (Policy) $\pi: S \to A$:** ánh xạ mỗi trạng thái sang một hành động.
+
+#### Phương trình tối ưu Bellman
+Giá trị hữu ích (Utility) của trạng thái $s$ dưới chính sách tối ưu $\pi^*$:
+
+$$
+U(s) = \max_{a \in A(s)} \sum_{s'} P(s' \mid s, a)\big[ R(s, a, s') + \gamma U(s') \big]
+$$
+
+*(Hoặc với phần thưởng chỉ phụ thuộc trạng thái $R(s)$ trong AIMA: $U(s) = R(s) + \gamma \max_{a} \sum_{s'} P(s' \mid s, a) U(s')$).*
+Và chính sách tối ưu: $\pi^*(s) = \arg\max_{a} \sum_{s'} P(s' \mid s, a)\big[R(s,a,s') + \gamma U(s')\big]$.
+
+#### Hai thuật toán giải MDP khi đã biết mô hình $(P, R)$
+1. **Value Iteration (Lặp giá trị):** khởi tạo $U_0(s) = 0$; lặp cập nhật đồng bộ theo Bellman:
+   $$U_{i+1}(s) \leftarrow R(s) + \gamma \max_{a \in A(s)} \sum_{s'} P(s' \mid s, a) U_i(s')$$
+   Hội tụ duy nhất về $U^*$ vì toán tử Bellman là ánh xạ co (*contraction*) với hệ số $\gamma$.
+2. **Policy Iteration (Lặp chính sách):** xen kẽ 2 bước:
+   - *Policy Evaluation:* với $\pi_i$ cố định, giải hệ phương trình tuyến tính $U^{\pi_i}(s) = R(s) + \gamma \sum_{s'} P(s' \mid s, \pi_i(s)) U^{\pi_i}(s')$ (tốn $O(|S|^3)$ hoặc lặp gần đúng — Modified Policy Iteration).
+   - *Policy Improvement:* cập nhật tham lam $\pi_{i+1}(s) \leftarrow \arg\max_a \sum_{s'} P(s' \mid s, a) U^{\pi_i}(s')$. Dừng khi chính sách không đổi!
+
+### 6.2. POMDP & Multi-Armed Bandits & Game Theory
+- **POMDP (Partially Observable MDP):** trạng thái thật bị ẩn $\implies$ tác nhân duy trì **Belief State $b(s)$** (phân phối xác suất trên các trạng thái) và cập nhật $b'$ qua lọc Bayes; thực chất là MDP trên không gian liên tục các belief states.
+- **Multi-Armed Bandits & UCB1:** cân bằng thăm dò/khai thác khi chỉ có 1 trạng thái nhưng nhiều hành động chưa biết phần thưởng (nền tảng của MCTS ở [[Bài 4 - Bài toán thỏa mãn ràng buộc (CSP) và Tìm kiếm đối kháng]]).
+- **Lý thuyết trò chơi (AIMA Ch 17):** chiến lược thuần túy vs hỗn hợp, chiến lược trội (*Dominant Strategy*), **Cân bằng Nash (Nash Equilibrium)** (không người chơi nào có lợi nếu đơn phương đổi chiến lược), **Thế lưỡng nan của người tù (Prisoner's Dilemma)**, cơ chế đấu giá VCG (Vickrey–Clarke–Groves).
+
+---
+
+## Liên kết & Tự kiểm tra
+
+- Trước đó: [[Bài 6 - Hệ luật suy diễn, Prolog và Tri thức cấu trúc]]
+- Tiếp theo: [[Bài 8 - Logic mờ và Lập luận xấp xỉ]]
+
+### Câu hỏi tự kiểm tra nhanh
+1. Cho Mạng Bayes $A \to B \leftarrow C$ và $B \to D$: $A$ và $C$ có độc lập biên không? Nếu biết $D = \text{True}$ thì $A$ và $C$ còn độc lập có điều kiện không? Tại sao?
+2. So sánh **Rejection Sampling** và **Likelihood Weighting**: thuật toán nào sinh ra mẫu có trọng số bằng chứng, và nhược điểm lớn nhất của Likelihood Weighting là gì?
+3. Viết bước cập nhật **Value Iteration** cho một trạng thái $s$ và giải thích điều kiện toán học ($\gamma < 1$) giúp thuật toán luôn hội tụ.
