@@ -18,10 +18,10 @@ Tương tự Minimax, đỉnh gốc là Max. Điểm khác: khởi tạo `alpha 
 
 ### Ý nghĩa alpha, beta
 
-| Biến | Ý nghĩa |
-|---|---|
+| Biến    | Ý nghĩa                                                                  |
+| ------- | ------------------------------------------------------------------------ |
 | `alpha` | Điểm tốt nhất **Max** đảm bảo được (tính từ gốc đến đây). Khởi đầu `-∞`. |
-| `beta` | Điểm tốt nhất **Min** đảm bảo được (tính từ gốc đến đây). Khởi đầu `+∞`. |
+| `beta`  | Điểm tốt nhất **Min** đảm bảo được (tính từ gốc đến đây). Khởi đầu `+∞`. |
 
 ### Tại đỉnh Max
 
