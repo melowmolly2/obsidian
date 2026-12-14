@@ -51,7 +51,7 @@ aliases:
 ⏱ 0–10 phút   → Đọc lướt note lý thuyết, tô highlight
 ⏱ 10–25 phút  → Ghi lại 5 từ khóa + 3 định nghĩa cốt lõi
 ⏱ 25–40 phút  → Làm trắc nghiệm chương đó
-⏱ 40–45 phút  → Review sai + ghi "bẫy" vào [[Sổ bẫy thi]]
+⏱ 40–45 phút  → Review sai + ghi "bẫy" vào [[#🪤 Sổ bẫy thi]]
 ```
 
 ---

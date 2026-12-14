@@ -42,7 +42,7 @@ $$\text{Vật chất} = \text{thực tại khách quan} \xrightarrow{\text{đem 
 
 ---
 
-## 3. Ý thức
+## 2. Ý thức
 
 ### Nguồn gốc
 
@@ -70,7 +70,7 @@ $$\text{Vật chất} = \text{thực tại khách quan} \xrightarrow{\text{đem 
 
 ---
 
-## 4. Quan hệ Vật chất – Ý thức
+## 3. Quan hệ Vật chất – Ý thức
 
 | Chiều | Nội dung |
 |---|---|

@@ -101,7 +101,7 @@ $$\text{Hình thái KT–XH} = \text{LLSX} + \text{QHSX (CSHT)} + \text{KTTF}$$
 
 ---
 
-## 6. Điều kiện phát triển bỏ qua giai đoạn TBCN (VN)
+## 8. Điều kiện phát triển bỏ qua giai đoạn TBCN (VN)
 
 - Bỏ qua **sự thống trị** của các quan hệ sản xuất và kiến trúc thượng tầng TBCN
 - **Không** bỏ qua toàn bộ — vẫn kế thừa thành tựu KHKT, quản lý, văn hóa của CNTB
@@ -109,7 +109,7 @@ $$\text{Hình thái KT–XH} = \text{LLSX} + \text{QHSX (CSHT)} + \text{KTTF}$$
 
 ---
 
-## 7. Tóm tắt nhanh Chương II A
+## 9. Tóm tắt nhanh Chương III
 
 | Nội dung | Key point |
 |---|---|

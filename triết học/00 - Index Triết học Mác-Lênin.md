@@ -85,4 +85,4 @@ TRIẾT HỌC MÁC – LÊNIN
 
 > [!note] Tài liệu gốc
 > - [[Bài Tập Triết Học Mác Lênin 2024]] — bài tập + lý thuyết đầy đủ (MD)
-> - [[ai ethics]] — ứng dụng triết học vào đạo đức AI
+> - [[Bài 10 - Đạo đức, An toàn AI và Ứng dụng (NLP - Vision - Robotics)]] — ứng dụng triết học vào đạo đức & an toàn AI

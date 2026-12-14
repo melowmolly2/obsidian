@@ -2,7 +2,7 @@
 tags: [triết-học, ôn-tập, trắc-nghiệm, có-đáp-án]
 created: 2026-11-09
 updated: 2026-11-09
-source: "[[Bai_Tap_Triet_Hoc_Mac_Lenin_2024_Fixed]]"
+source: "[[Bài Tập Triết Học Mác Lênin 2024]]"
 answers_ref: "[[07 - Trắc nghiệm và Đáp án chi tiết]]"
 ---
 
@@ -145,7 +145,7 @@ d. Vật chất tồn tại dưới những dạng nào?
 > [!question]- Đáp án
 > *Đang cập nhật...*
 >
-> Tham khảo [[Bai_Tap_Triet_Hoc_Mac_Lenin_2024_Fixed]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
 
 ---
 
@@ -159,7 +159,7 @@ d. Quan điểm lý luận nhận thức.
 > [!question]- Đáp án
 > *Đang cập nhật...*
 >
-> Tham khảo [[Bai_Tap_Triet_Hoc_Mac_Lenin_2024_Fixed]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
 
 ---
 
@@ -170,7 +170,7 @@ a. Duy vật. b. Duy tâm c. Nhất nguyên. đ. Nh nguyên.
 > [!question]- Đáp án
 > *Đang cập nhật...*
 >
-> Tham khảo [[Bai_Tap_Triet_Hoc_Mac_Lenin_2024_Fixed]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
 
 ---
 
@@ -183,7 +183,7 @@ d. Thừa nhận khả năng nhận thức của con người.
 > [!question]- Đáp án
 > *Đang cập nhật...*
 >
-> Tham khảo [[Bai_Tap_Triet_Hoc_Mac_Lenin_2024_Fixed]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
 
 ---
 
@@ -196,7 +196,7 @@ c. Thừa nhận cảm giác và phức hợp các cảm giác của con ngườ
 > [!question]- Đáp án
 > *Đang cập nhật...*
 >
-> Tham khảo [[Bai_Tap_Triet_Hoc_Mac_Lenin_2024_Fixed]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
 
 ---
 
@@ -210,7 +210,7 @@ d. Chủ nghĩa duy vật chất phác, chủ nghĩa duy vật siêu hình, ch�
 > [!question]- Đáp án
 > *Đang cập nhật...*
 >
-> Tham khảo [[Bai_Tap_Triet_Hoc_Mac_Lenin_2024_Fixed]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
 
 ---
 
@@ -224,7 +224,7 @@ d. Chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật siêu hình.
 > [!question]- Đáp án
 > *Đang cập nhật...*
 >
-> Tham khảo [[Bai_Tap_Triet_Hoc_Mac_Lenin_2024_Fixed]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
 
 ---
 
@@ -237,7 +237,7 @@ d. Con người cần phải hiểu rõ về những giới hạn của nhận t
 > [!question]- Đáp án
 > *Đang cập nhật...*
 >
-> Tham khảo [[Bai_Tap_Triet_Hoc_Mac_Lenin_2024_Fixed]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
 
 ---
 
@@ -250,7 +250,7 @@ c. Phương pháp biện chứng nhận thức đối tượng ở trạng thái
 > [!question]- Đáp án
 > *Đang cập nhật...*
 >
-> Tham khảo [[Bai_Tap_Triet_Hoc_Mac_Lenin_2024_Fixed]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
 
 ---
 
@@ -263,7 +263,7 @@ c. Chủ nghĩa tư bản đã phát triển và giai cấp vô sản xuất hi�
 > [!question]- Đáp án
 > *Đang cập nhật...*
 >
-> Tham khảo [[Bai_Tap_Triet_Hoc_Mac_Lenin_2024_Fixed]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
 
 ---
 
@@ -277,7 +277,7 @@ d. Chủ nghĩa duy vật thế kỷ XVII - XVIII.
 > [!question]- Đáp án
 > *Đang cập nhật...*
 >
-> Tham khảo [[Bai_Tap_Triet_Hoc_Mac_Lenin_2024_Fixed]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
 
 ---
 
@@ -290,7 +290,7 @@ a. Các phong trào này thiếu tính tổ chức.
 > [!question]- Đáp án
 > *Đang cập nhật...*
 >
-> Tham khảo [[Bai_Tap_Triet_Hoc_Mac_Lenin_2024_Fixed]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
 
 ---
 
@@ -304,7 +304,7 @@ d. Học thuyết tiến hoá.
 > [!question]- Đáp án
 > *Đang cập nhật...*
 >
-> Tham khảo [[Bai_Tap_Triet_Hoc_Mac_Lenin_2024_Fixed]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
 
 ---
 
@@ -318,7 +318,7 @@ d. Chứng minh cho múi liên hệ gắn bó giữa triết học và khoa họ
 > [!question]- Đáp án
 > *Đang cập nhật...*
 >
-> Tham khảo [[Bai_Tap_Triet_Hoc_Mac_Lenin_2024_Fixed]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
 
 ---
 
@@ -332,7 +332,7 @@ d. Bản thảo kinh tế - triết học
 > [!question]- Đáp án
 > *Đang cập nhật...*
 >
-> Tham khảo [[Bai_Tap_Triet_Hoc_Mac_Lenin_2024_Fixed]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
 
 ---
 
@@ -345,7 +345,7 @@ d. Khái quát các thành tựu triết học trước đó
 > [!question]- Đáp án
 > *Đang cập nhật...*
 >
-> Tham khảo [[Bai_Tap_Triet_Hoc_Mac_Lenin_2024_Fixed]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
 
 ---
 
@@ -359,7 +359,7 @@ d. Chủ nghĩa duy vật siêu hình
 > [!question]- Đáp án
 > *Đang cập nhật...*
 >
-> Tham khảo [[Bai_Tap_Triet_Hoc_Mac_Lenin_2024_Fixed]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
 
 ---
 
@@ -372,7 +372,7 @@ d. Đặt nền móng cho sự ra đời của triết học phương Tây hiệ
 > [!question]- Đáp án
 > *Đang cập nhật...*
 >
-> Tham khảo [[Bai_Tap_Triet_Hoc_Mac_Lenin_2024_Fixed]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
 
 ---
 
@@ -384,7 +384,7 @@ b. Chủ nghĩa xã hội không tưởng Pháp.
 > [!question]- Đáp án
 > *Đang cập nhật...*
 >
-> Tham khảo [[Bai_Tap_Triet_Hoc_Mac_Lenin_2024_Fixed]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
 
 ---
 
@@ -397,7 +397,7 @@ d. Chức năng thế giới quan và phương pháp luận.
 > [!question]- Đáp án
 > *Đang cập nhật...*
 >
-> Tham khảo [[Bai_Tap_Triet_Hoc_Mac_Lenin_2024_Fixed]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
 
 ---
 
@@ -538,7 +538,7 @@ c. Vận động và đứng im là tương đối, phát triển là tuyệt đ
 > [!question]- Đáp án
 > *Đang cập nhật...*
 >
-> Tham khảo [[Bai_Tap_Triet_Hoc_Mac_Lenin_2024_Fixed]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
 
 ---
 
@@ -551,7 +551,7 @@ c. Con người là sinh vật duy nhất có năng lực sản xuất
 > [!question]- Đáp án
 > *Đang cập nhật...*
 >
-> Tham khảo [[Bai_Tap_Triet_Hoc_Mac_Lenin_2024_Fixed]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
 
 ---
 

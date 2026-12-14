@@ -1,3 +1,10 @@
+---
+tags:
+  - triết-học
+  - mác-lênin
+  - bài-tập
+date: 2026-11-08
+---
 # BÀI TẬP TRIẾT HỌC MÁC - LÊNIN
 
 *(Trường Đại học Khoa học Xã hội và Nhân văn - Khoa Triết học, Hà Nội - 2024)*

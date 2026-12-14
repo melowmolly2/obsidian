@@ -48,5 +48,5 @@ date: 2026-11-08
 
 > [!note] Xem thêm
 > - [[00 - Index Triết học Mác-Lênin]] — tổng quan toàn hệ thống
-> - [[Bai_Tap_Triet_Hoc_Mac_Lenin_2024_Fixed]] — bài tập + lý thuyết đầy đủ
-> - [[ai ethics]] — ứng dụng triết học vào đạo đức AI
+> - [[Bài Tập Triết Học Mác Lênin 2024]] — bài tập + lý thuyết đầy đủ
+> - [[Bài 10 - Đạo đức, An toàn AI và Ứng dụng (NLP - Vision - Robotics)]] — ứng dụng triết học vào đạo đức & an toàn AI

@@ -15,7 +15,7 @@ aliases:
 ← [[00 - Index Triết học Mác-Lênin]]
 
 > [!info] Nguồn
-> Tổng hợp từ [[Bai_Tap_Triet_Hoc_Mac_Lenin_2024_Fixed]] — 3 chương, ~115 câu trắc nghiệm.
+> Tổng hợp từ [[Bài Tập Triết Học Mác Lênin 2024]] — 3 chương, ~115 câu trắc nghiệm.
 > **Đáp án đúng in đậm** và có giải thích ngắn.
 
 ---

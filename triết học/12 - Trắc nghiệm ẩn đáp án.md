@@ -22,7 +22,7 @@ aliases:
 
 **Câu 1.** Theo quan điểm của triết học Hy Lạp cổ đại, “triết học” là gì?
 
-- ==🟢a. Yêu mến sự thông thái==
+- a. Yêu mến sự thông thái
 - b. Tình yêu cuộc sống
 - c. Yêu quý thiên nhiên
 - d. Tình yêu thần thánh
@@ -39,7 +39,7 @@ aliases:
 - a. Nguồn gốc tự nhiên và xã hội
 - b. Nguồn gốc kinh tế - xã hội
 - c. Nguồn gốc nhận thức và tự nhiên
-- ==🟢d. Nguồn gốc nhận thức và xã hội==
+- d. Nguồn gốc nhận thức và xã hội
 
 > [!success]- Đáp án
 > **d. Nguồn gốc nhận thức và xã hội**
@@ -51,7 +51,7 @@ aliases:
 **Câu 3.** Thuyết nào sau đây thừa nhận hai bản nguyên vật chất và tính thân song song tồn tại?
 
 - a. Học thuyết nhất nguyên
-- ==🟢b. Học thuyết nhị nguyên==
+- b. Học thuyết nhị nguyên
 - c. Học thuyết đa nguyên
 - d. Học thuyết hư vô
 
@@ -66,7 +66,7 @@ aliases:
 
 - a. Triết học Hy Lạp cổ đại
 - b. Triết học Trung Quốc cổ đại
-- ==🟢c. Triết học Tây Âu trung cổ==
+- c. Triết học Tây Âu trung cổ
 - d. Triết học Tây Âu cận đại
 
 > [!success]- Đáp án
@@ -79,7 +79,7 @@ aliases:
 **Câu 5.** Triết học phương Tây ra đời ở thời kỳ nào?
 
 - a. Công xã nguyên thuỷ
-- ==🟢b. Chiếm hữu nô lệ==
+- b. Chiếm hữu nô lệ
 
 > [!success]- Đáp án
 > **b. Chiếm hữu nô lệ**
@@ -92,7 +92,7 @@ aliases:
 
 - a. Xã hội phân chia thành giai cấp
 - b. Xuất hiện tầng lớp lao động trí óc
-- ==🟢c. Tư duy của con người đạt đến trình độ tư duy khái quát cao và xuất hiện tằng lớp lao động trí óc==
+- c. Tư duy của con người đạt đến trình độ tư duy khái quát cao và xuất hiện tằng lớp lao động trí óc
 - đ. Xuất hiện giai cấp tư sản
 (Nhận thức: con người đạt đến tư duy trình độ khái quát cao)
 (Tư duy: xuất hiện tằng lớp lao động trí óc)
@@ -109,7 +109,7 @@ aliases:
 
 - a. Chủ nghĩa kinh nghiệm
 - b. Chủ nghĩa duy vật biện chứng
-- ==🟢c. Chủ nghĩa kinh viện==
+- c. Chủ nghĩa kinh viện
 - d. Chủ nghĩa duy vật siêu hình
 (kinh viện học tách rời thực tiễn, chỉ chú trọng giải thích kinh thánh)
 
@@ -123,7 +123,7 @@ aliases:
 **Câu 8.** Vấn đề cơ bản của triết học là:
 
 - a. Vấn đề vật chất và ý thức
-- ==🟢b. Vấn đề mối quan hệ giữa tư duy và tồn tại==
+- b. Vấn đề mối quan hệ giữa tư duy và tồn tại
 - c. Vấn đề quan hệ giữa con người với thế giới xung quanh
 - d. Vấn đề quan hệ giữa con người với con người trong xã hội
 (cơ bản: tư duy và tồn tại, không phải chỉ vật chất-ý thức hay con người với tự nhiên)
@@ -138,7 +138,7 @@ aliases:
 **Câu 9.** Mặt thứ nhất của vấn đề cơ bản của triết học trả lời cho câu hỏi:
 
 - a. Con người có khả năng nhận thức thế giới hay không?
-- ==🟢b. Giữa vật chất và ý thức, cái nào có trước, cái nào có sau, cái nào quyết ĐỊNH cái nào?==
+- b. Giữa vật chất và ý thức, cái nào có trước, cái nào có sau, cái nào quyết ĐỊNH cái nào?
 - c. Vật chất có tồn tại vĩnh viễn hay không?
 - d. Vật chất tồn tại dưới những dạng nào?
 Mặt thứ nhất: Bản thể luận (vật chất và ý thức cái nào có trước, trường phái duy vật hay duy tâm)
@@ -151,7 +151,7 @@ Mặt thứ nhất: Bản thể luận (vật chất và ý thức cái nào có
 
 **Câu 10.** Mặt thứ hai của vấn đề cơ bản của triết học trả lời cho câu hỏi:
 
-- a. ==🟢Con người có khả năng nhận thức thế giới hay không?==
+- a. Con người có khả năng nhận thức thế giới hay không?
 - b. Giữa vật chất và ý thức thì cái nào có trước, cái nào có sau, cái nào quyết ĐỊNH cái nào?
 - c. Vật chất có tồn tại vĩnh viễn hay không?
 - d. Vật chất tồn tại dưới những dạng nào?

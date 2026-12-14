@@ -1,3 +1,11 @@
+---
+tags:
+  - triết-học
+  - mác-lênin
+  - trắc-nghiệm
+  - ôn-tập
+date: 2026-11-08
+---
 # ÔN TẬP TRIẾT HỌC MÁC - LÊNIN (Câu hỏi trắc nghiệm)
 
 > [!tip] Hướng dẫn
