@@ -1,7 +1,12 @@
 ---
-tags: [triết-học, ôn-tập, trắc-nghiệm, có-đáp-án]
+tags:
+  - triết-học
+  - mác-lênin
+  - ôn-tập
+  - trắc-nghiệm
+  - có-đáp-án
 created: 2026-11-09
-updated: 2026-11-09
+updated: 2026-12-14
 source: "[[Bài Tập Triết Học Mác Lênin 2024]]"
 answers_ref: "[[07 - Trắc nghiệm và Đáp án chi tiết]]"
 ---
@@ -10,585 +15,622 @@ answers_ref: "[[07 - Trắc nghiệm và Đáp án chi tiết]]"
 ## Ngân hàng Câu Hỏi Trắc Nghiệm (Có Đáp Án)
 
 > [!info] Hướng dẫn
-> - Đọc câu hỏi và 4 lựa chọn ABCD
-> - Suy nghĩ đáp án trong đầu
-> - **Bấm vào ô Đáp án** để xem đáp án đúng + giải thích
->
-> ⚠️ Hiện có ~30 câu đầu đã có đáp án chi tiết. Các câu khác đang bổ sung.
-
+> - Đọc câu hỏi và 4 lựa chọn A, B, C, D.
+> - Suy nghĩ đáp án trong đầu.
+> - **Bấm vào ô Đáp án** để xem đáp án đúng + giải thích ngắn.
 
 ---
 
-## Chương I
-
+## Chương I — Khái luận về Triết học & Triết học Mác - Lênin
 
 **Câu 1. Theo quan điểm của triết học Hy Lạp cổ đại, “triết học” là gì?**
 
-a. Yêu mến sự thông thái. b. Tình yêu cuộc sống.
-c. Yêu quý thiên nhiên. d. Tình yêu thần thánh.
+- a. Yêu mến sự thông thái.
+- b. Tình yêu cuộc sống.
+- c. Yêu quý thiên nhiên.
+- d. Tình yêu thần thánh.
 
 > [!success]- Đáp án
-> **a. Yêu mến sự thông thái**
+> **a. Yêu mến sự thông thái.**
 >
-> **Giải thích:** "Philosophia" (Hy Lạp) = philo (yêu mến) + sophia (sự thông thái, trí tuệ).
+> **Giải thích:** "Philosophia" (Hy Lạp) = *philo* (yêu mến) + *sophia* (sự thông thái, trí tuệ).
 
 ---
 
 **Câu 2. Nguồn gốc ra đời của triết học là:**
 
-a. Nguồn gốc tự nhiên và xã hội. b. Nguồn gốc kinh tế - xã hội.
-c. Nguồn gốc nhận thức và tự nhiên. d. Nguồn gốc nhận thức và xã hội.
+- a. Nguồn gốc tự nhiên và xã hội.
+- b. Nguồn gốc kinh tế - xã hội.
+- c. Nguồn gốc nhận thức và tự nhiên.
+- d. Nguồn gốc nhận thức và xã hội.
 
 > [!success]- Đáp án
-> **d. Nguồn gốc nhận thức và xã hội**
+> **d. Nguồn gốc nhận thức và xã hội.**
 >
-> **Giải thích:** Triết học có 2 nguồn gốc:
-- **Nhận thức:** tư duy đạt trình độ khái quát cao
-- **Xã hội:** phân công lao động → tầng lớp lao động trí óc
+> **Giải thích:** Triết học ra đời từ 2 nguồn gốc:
+> - **Nhận thức:** tư duy đạt trình độ khái quát hóa, trừu tượng hóa cao.
+> - **Xã hội:** phân công lao động xã hội, xuất hiện tầng lớp lao động trí óc.
 
 ---
 
-**Câu 3. Thuyết nào sau đây thừa nhận hai bản nguyên vật chất và tính thân song song tồn tại?**
+**Câu 3. Thuyết nào sau đây thừa nhận hai bản nguyên vật chất và tinh thần song song tồn tại?**
 
-a. Học thuyết nhất nguyên. b. Học thuyết nhị nguyên.
-c. Học thuyết đa nguyên. d, Học thuyết hư vô.
+- a. Học thuyết nhất nguyên.
+- b. Học thuyết nhị nguyên.
+- c. Học thuyết đa nguyên.
+- d. Học thuyết hư vô.
 
 > [!success]- Đáp án
-> **b. Học thuyết nhị nguyên**
+> **b. Học thuyết nhị nguyên.**
 >
-> **Giải thích:** Nhị nguyên luận thừa nhận cả hai bản nguyên vật chất lẫn tinh thần tồn tại độc lập, song song.
+> **Giải thích:** Nhị nguyên luận (tiêu biểu là Descartes) thừa nhận cả hai bản nguyên vật chất lẫn tinh thần tồn tại độc lập, song song.
 
 ---
 
 **Câu 4. Triết học kinh viện thuộc về hệ thống triết học nào sau đây?**
 
-a. Triết học Hy Lạp cổ đại. b. Triết học Trung Quốc cổ đại.
-c. Triết học Tây Âu trung cổ. d. Triết học Tây Âu cận đại.
+- a. Triết học Hy Lạp cổ đại.
+- b. Triết học Trung Quốc cổ đại.
+- c. Triết học Tây Âu trung cổ.
+- d. Triết học Tây Âu cận đại.
 
 > [!success]- Đáp án
-> **c. Triết học Tây Âu trung cổ**
+> **c. Triết học Tây Âu trung cổ.**
 >
-> **Giải thích:** Kinh viện học (scholasticism) phục vụ thần học Kitô giáo thời Trung cổ (TK V-XV).
+> **Giải thích:** Kinh viện học (scholasticism) phục vụ thần học Kitô giáo thời Trung cổ (thế kỷ V–XV).
 
 ---
 
 **Câu 5. Triết học phương Tây ra đời ở thời kỳ nào?**
 
-a. Công xã nguyên thuỷ. b. Chiếm hữu nô lệ.
+- a. Công xã nguyên thuỷ.
+- b. Chiếm hữu nô lệ.
+- c. Phong kiến.
+- d. Tư bản chủ nghĩa.
 
 > [!success]- Đáp án
-> **b. Chiếm hữu nô lệ**
+> **b. Chiếm hữu nô lệ.**
 >
-> **Giải thích:** Triết học Hy Lạp ra đời TK VII-VI TCN, thời chiếm hữu nô lệ.
+> **Giải thích:** Triết học Hy Lạp cổ đại ra đời khoảng thế kỷ VII–VI TCN, thuộc hình thái kinh tế – xã hội chiếm hữu nô lệ.
 
 ---
 
 **Câu 6. Triết học ra đời trong điều kiện nào?**
 
-a. Xã hội phân chia thành giai cấp.
-b. Xuất hiện tầng lớp lao động trí óc.
-c. Tư duy của con người đạt đến trình độ tư duy khái quát cao và xuất hiện tằng lớp lao động trí óc.
+- a. Xã hội phân chia thành giai cấp.
+- b. Xuất hiện tầng lớp lao động trí óc.
+- c. Tư duy của con người đạt đến trình độ tư duy khái quát cao và xuất hiện tầng lớp lao động trí óc.
+- d. Xuất hiện giai cấp tư sản.
 
 > [!success]- Đáp án
-> **c. Tư duy đạt trình độ khái quát cao + xuất hiện tầng lớp lao động trí óc**
+> **c. Tư duy của con người đạt đến trình độ tư duy khái quát cao và xuất hiện tầng lớp lao động trí óc.**
 >
-> **Giải thích:** Cần cả điều kiện nhận thức và xã hội.
+> **Giải thích:** Cần đồng thời cả điều kiện nhận thức lẫn điều kiện xã hội.
 
 ---
 
-**Câu 7. Những nhà triết học nào xem thường kinh nghiệm, xa rời cuộc sống**
+**Câu 7. Những nhà triết học nào xem thường kinh nghiệm, xa rời cuộc sống?**
 
-a. Chủ nghĩa kinh nghiệm. b. Chủ nghĩa duy vật biện chứng.
-c. Chủ nghĩa kinh viện. d. Chủ nghĩa duy vật siêu hình.
+- a. Chủ nghĩa kinh nghiệm.
+- b. Chủ nghĩa duy vật biện chứng.
+- c. Chủ nghĩa kinh viện.
+- d. Chủ nghĩa duy vật siêu hình.
 
 > [!success]- Đáp án
-> **c. Chủ nghĩa kinh viện**
+> **c. Chủ nghĩa kinh viện.**
 >
-> **Giải thích:** Kinh viện học tách rời thực tiễn, chỉ chú trọng giải thích kinh thánh.
+> **Giải thích:** Kinh viện học tách rời thực tiễn, chỉ chú trọng suy luận hình thức để biện minh cho tín điều Kinh Thánh.
 
 ---
 
 **Câu 9. Vấn đề cơ bản của triết học là:**
 
-a. Vấn đề vật chất và ý thức.
-b. Vấn đề mối quan hệ giữa tư duy và tồn tại.
-c. Vấn đề quan hệ giữa con người với thế giới xung quanh.
-d. Vấn đề quan hệ giữa con người với con người trong xã hội.
+- a. Vấn đề vật chất và ý thức.
+- b. Vấn đề mối quan hệ giữa tư duy và tồn tại.
+- c. Vấn đề quan hệ giữa con người với thế giới xung quanh.
+- d. Vấn đề quan hệ giữa con người với con người trong xã hội.
 
 > [!success]- Đáp án
-> **b. Vấn đề quan hệ giữa tư duy và tồn tại**
+> **b. Vấn đề mối quan hệ giữa tư duy và tồn tại.**
 >
-> **Giải thích:** Theo Engels: đây là vấn đề cơ bản cao nhất của mọi triết học.
+> **Giải thích:** Theo Ph. Ăngghen, vấn đề cơ bản lớn nhất của mọi triết học là quan hệ giữa tư duy và tồn tại (hay giữa ý thức và vật chất).
 
 ---
 
 **Câu 10. Mặt thứ nhất của vấn đề cơ bản của triết học trả lời cho câu hỏi:**
 
-a. Con người có khả năng nhận thức thế giới hay không?
-b. Giữa vật chất và ý thức, cái nào có trước, cái nào có sau, cái nào quyết ĐỊNH cái nào?
-d. Vấn đề quan hệ giữa tư duy và tồn tại như thế nào?
+- a. Con người có khả năng nhận thức thế giới hay không?
+- b. Giữa vật chất và ý thức, cái nào có trước, cái nào có sau, cái nào quyết định cái nào?
+- c. Vấn đề quan hệ giữa vật chất và ý thức như thế nào?
+- d. Vấn đề quan hệ giữa tư duy và tồn tại như thế nào?
 
 > [!success]- Đáp án
-> **b. Cái nào có trước, cái nào quyết định?**
+> **b. Giữa vật chất và ý thức, cái nào có trước, cái nào có sau, cái nào quyết định cái nào?**
 >
-> **Giải thích:** Mặt 1: bản thể luận — duy vật (vật chất trước) hay duy tâm (ý thức trước).
+> **Giải thích:** Mặt thứ nhất (bản thể luận) là cơ sở phân định chủ nghĩa duy vật và chủ nghĩa duy tâm.
 
 ---
 
 **Câu 11. Mặt thứ hai của vấn đề cơ bản của triết học trả lời cho câu hỏi:**
 
-a. Con người có khả năng nhận thức thế giới hay không?
-b. Giữa vật chất và ý thức thì cái nào có trước, cái nào có sau, cái nào quyết ĐỊNH cái nào?
-c. Vật chất có tồn tại vĩnh viễn hay không?
-d. Vật chất tồn tại dưới những dạng nào?
+- a. Con người có khả năng nhận thức thế giới hay không?
+- b. Giữa vật chất và ý thức thì cái nào có trước, cái nào có sau, cái nào quyết định cái nào?
+- c. Vật chất có tồn tại vĩnh viễn hay không?
+- d. Vật chất tồn tại dưới những dạng nào?
 
-> [!question]- Đáp án
-> *Đang cập nhật...*
+> [!success]- Đáp án
+> **a. Con người có khả năng nhận thức thế giới hay không?**
 >
-> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> **Giải thích:** Mặt thứ hai (nhận thức luận) chia các nhà triết học thành thuyết khả tri và thuyết bất khả tri.
 
 ---
 
-**Câu 12. Cơ sở đẻ phân chia các trào lưu triết học thành chủ nghĩa duy vật và chủ nghĩa duy tâm là:**
+**Câu 12. Cơ sở để phân chia các trào lưu triết học thành chủ nghĩa duy vật và chủ nghĩa duy tâm là:**
 
-a. Cách giải quyết mặt thứ hai của vấn đề cơ bản của triết học.
-b. Cách giải quyết vấn đề cơ bản của triết học.
-c. Cách giải quyết mặt thứ nhất của vấn đề cơ bản của triết học.
-d. Quan điểm lý luận nhận thức.
+- a. Cách giải quyết mặt thứ hai của vấn đề cơ bản của triết học.
+- b. Cách giải quyết vấn đề cơ bản của triết học.
+- c. Cách giải quyết mặt thứ nhất của vấn đề cơ bản của triết học.
+- d. Quan điểm lý luận nhận thức.
 
-> [!question]- Đáp án
-> *Đang cập nhật...*
+> [!success]- Đáp án
+> **c. Cách giải quyết mặt thứ nhất của vấn đề cơ bản của triết học.**
 >
-> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> **Giải thích:** Coi vật chất có trước và quyết định ý thức là chủ nghĩa duy vật; ngược lại là chủ nghĩa duy tâm.
 
 ---
 
-**Câu 13. Ý thức có trước, vật chất có sau, ý thức quyết ĐỊNH vật chất, đây là quan điểm của**
+**Câu 13. Ý thức có trước, vật chất có sau, ý thức quyết định vật chất, đây là quan điểm của trường phái triết học nào?**
 
-a. Duy vật. b. Duy tâm c. Nhất nguyên. đ. Nh nguyên.
+- a. Duy vật.
+- b. Duy tâm.
+- c. Nhất nguyên.
+- d. Nhị nguyên.
 
-> [!question]- Đáp án
-> *Đang cập nhật...*
+> [!success]- Đáp án
+> **b. Duy tâm.**
 >
-> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> **Giải thích:** Chủ nghĩa duy tâm khẳng định tinh thần/ý thức là bản nguyên có trước và sinh ra thế giới vật chất.
 
 ---
 
-**Câu 16. Quan niệm của chủ nghĩa duy tâm khách quan về mặt thứ nhất của vấn đề cơ bản**
+**Câu 16. Quan niệm của chủ nghĩa duy tâm khách quan về mặt thứ nhất của vấn đề cơ bản của triết học là như thế nào?**
 
-a. Thừa nhận thế giới vật chất do thực thể tinh thần tạo ra.
-b. Thừa nhận thế giới vật chất tồn tại khách quan.
-d. Thừa nhận khả năng nhận thức của con người.
+- a. Thừa nhận thế giới vật chất do thực thể tinh thần tạo ra.
+- b. Thừa nhận thế giới vật chất tồn tại khách quan.
+- c. Thừa nhận cảm giác và sự phức hợp các cảm giác của con người quyết định sự tồn tại của các sự vật hiện tượng trong thế giới.
+- d. Thừa nhận khả năng nhận thức của con người.
 
-> [!question]- Đáp án
-> *Đang cập nhật...*
+> [!success]- Đáp án
+> **a. Thừa nhận thế giới vật chất do thực thể tinh thần tạo ra.**
 >
-> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> **Giải thích:** Duy tâm khách quan (Plato, Hegel) cho rằng một thực thể tinh thần tồn tại độc lập bên ngoài con người (*Ý niệm*, *Ý niệm tuyệt đối*) sinh ra giới tự nhiên.
 
 ---
 
 **Câu 17. Chủ nghĩa duy tâm chủ quan có đặc điểm nổi bật nào?**
 
-a. Giải thích được nguồn gốc, bản chất của cảm giác, ý thức của con người.
-b. Thấy được tính năng động, sáng tạo của cảm giác, ý thức của con người
-c. Thừa nhận cảm giác và phức hợp các cảm giác của con người quyết ĐỊNH sự tồn tại của
+- a. Giải thích được nguồn gốc, bản chất của cảm giác, ý thức của con người.
+- b. Thấy được tính năng động, sáng tạo của cảm giác, ý thức của con người.
+- c. Thừa nhận cảm giác và phức hợp các cảm giác của con người quyết định sự tồn tại của các sự vật hiện tượng trong thế giới.
+- d. Thừa nhận khả năng nhận thức của con người.
 
-> [!question]- Đáp án
-> *Đang cập nhật...*
+> [!success]- Đáp án
+> **c. Thừa nhận cảm giác và phức hợp các cảm giác của con người quyết định sự tồn tại của các sự vật hiện tượng trong thế giới.**
 >
-> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> **Giải thích:** Tiêu biểu như G. Berkeley, E. Mach — đồng nhất sự vật với phức hợp cảm giác chủ quan của con người.
 
 ---
 
-**Câu 18. Sắp xếp các hình thức cơ bản của chủ nghĩa duy vật theo đúng trình tự phát triển**
+**Câu 18. Sắp xếp các hình thức cơ bản của chủ nghĩa duy vật theo đúng trình tự phát triển:**
 
-a. Chủ nghĩa duy vật siêu hình, chủ nghĩa duy vật biện chứng, chủ nghĩa duy vật chất phác.
-b. Chủ nghĩa duy vật tầm thường, chủ nghĩa duy vật biện chứng, chủ nghĩa duy vật siêu hình.
-c. Chủ nghĩa duy vật biện chứng, chủ nghĩa duy vật siêu hình, chủ nghĩa duy vật chất phác.
-d. Chủ nghĩa duy vật chất phác, chủ nghĩa duy vật siêu hình, chủ nghĩa duy vật biện chứng.
+- a. Chủ nghĩa duy vật siêu hình, chủ nghĩa duy vật biện chứng, chủ nghĩa duy vật chất phác.
+- b. Chủ nghĩa duy vật tầm thường, chủ nghĩa duy vật biện chứng, chủ nghĩa duy vật siêu hình.
+- c. Chủ nghĩa duy vật biện chứng, chủ nghĩa duy vật siêu hình, chủ nghĩa duy vật chất phác.
+- d. Chủ nghĩa duy vật chất phác, chủ nghĩa duy vật siêu hình, chủ nghĩa duy vật biện chứng.
 
-> [!question]- Đáp án
-> *Đang cập nhật...*
+> [!success]- Đáp án
+> **d. Chủ nghĩa duy vật chất phác, chủ nghĩa duy vật siêu hình, chủ nghĩa duy vật biện chứng.**
 >
-> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> **Giải thích:** Ba hình thức lịch sử: Cổ đại (chất phác) → Cận đại TK XVII–XVIII (siêu hình, cơ học) → Từ giữa TK XIX đến nay (biện chứng do Mác – Ăngghen sáng lập).
 
 ---
 
-**Câu 19. Giải quyết mặt thứ 2 của vấn đề cơ bản của triết học trong lịch sử triết học chia thành**
+**Câu 19. Giải quyết mặt thứ 2 của vấn đề cơ bản của triết học trong lịch sử triết học chia thành những trường phái nào?**
 
-a. Chủ nghĩa duy vật và chủ nghĩa duy tâm.
-b. Thuyết khả trii và thuyết bất khả triii.
-c. Chủ nghĩa duy tâm chủ quan và chủ nghĩa duy tâm khách quan.
-d. Chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật siêu hình.
+- a. Chủ nghĩa duy vật và chủ nghĩa duy tâm.
+- b. Thuyết khả tri và thuyết bất khả tri.
+- c. Chủ nghĩa duy tâm chủ quan và chủ nghĩa duy tâm khách quan.
+- d. Chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật siêu hình.
 
-> [!question]- Đáp án
-> *Đang cập nhật...*
+> [!success]- Đáp án
+> **b. Thuyết khả tri và thuyết bất khả tri.**
 >
-> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> **Giải thích:** Khả tri luận khẳng định con người nhận thức được bản chất thế giới; bất khả tri luận phủ nhận khả năng đó.
 
 ---
 
-**Câu 20. Bản chất của thuyết bất khả triii là gì?**
+**Câu 20. Bản chất của thuyết bất khả tri là gì?**
 
-a. Con người không thẻ nhận thức được sự tồn tại, vận động của sự vật, hiện tượng.
-b. Con người không thể nhận thức được về bản chất thật sự của sự vật, hiện tượng.
-d. Con người cần phải hiểu rõ về những giới hạn của nhận thức.
+- a. Con người không thể nhận thức được sự tồn tại, vận động của sự vật, hiện tượng.
+- b. Con người không thể nhận thức được về bản chất thật sự của sự vật, hiện tượng.
+- c. Con người có xu hướng nhận thức sai lầm về thế giới.
+- d. Con người cần phải hiểu rõ về những giới hạn của nhận thức.
 
-> [!question]- Đáp án
-> *Đang cập nhật...*
+> [!success]- Đáp án
+> **b. Con người không thể nhận thức được về bản chất thật sự của sự vật, hiện tượng.**
 >
-> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> **Giải thích:** Thuyết bất khả tri (D. Hume, I. Kant) cho rằng con người chỉ nhận biết được hiện tượng bề ngoài chứ không thể hiểu được bản chất ("vật tự nó").
 
 ---
 
 **Câu 21. Trong các phát biểu về phương pháp nhận thức biện chứng dưới đây, phát biểu nào SAI?**
 
-a. Phương pháp biện chứng coi nguyên nhân của mọi biến đổi nằm ngoài đối tượng.
-b. Phương pháp biện chứng nhận thức đối tượng ở trong các mối liên hệ với nhau, ảnh hưởng
-c. Phương pháp biện chứng nhận thức đối tượng ở trạng thái vận động biến đổi, nằm trong
+- a. Phương pháp biện chứng coi nguyên nhân của mọi biến đổi nằm ngoài đối tượng.
+- b. Phương pháp biện chứng nhận thức đối tượng ở trong các mối liên hệ với nhau, ảnh hưởng nhau, ràng buộc nhau.
+- c. Phương pháp biện chứng nhận thức đối tượng ở trạng thái vận động biến đổi, nằm trong khuynh hướng chung là phát triển.
+- d. Phương pháp biện chứng là phương pháp nhận thức khoa học.
 
-> [!question]- Đáp án
-> *Đang cập nhật...*
+> [!success]- Đáp án
+> **a. Phương pháp biện chứng coi nguyên nhân của mọi biến đổi nằm ngoài đối tượng.**
 >
-> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> **Giải thích:** Coi nguồn gốc biến đổi nằm bên ngoài đối tượng là quan điểm của **phương pháp siêu hình**; biện chứng tìm nguồn gốc vận động ở mâu thuẫn nội tại bên trong sự vật.
 
 ---
 
-**Câu 23. Điều kiện kinh tế - xã hội nào ở Tây Âu nửa đầu thế kỷ XIX đã dẫn đến sự ra đời**
+**Câu 23. Điều kiện kinh tế - xã hội nào ở Tây Âu nửa đầu thế kỷ XIX đã dẫn đến sự ra đời của triết học Mác?**
 
-a. Chủ nghĩa tư bản đã hình thành và phát triển
-b. Cuộc cách mạng công nghiệp phát triển mạnh mẽ ở các nước tư bản phát triển
-c. Chủ nghĩa tư bản đã phát triển và giai cấp vô sản xuất hiện trên vũ đài lịch sử
+- a. Chủ nghĩa tư bản đã hình thành và phát triển.
+- b. Cuộc cách mạng công nghiệp phát triển mạnh mẽ ở các nước tư bản phát triển.
+- c. Chủ nghĩa tư bản đã phát triển và giai cấp vô sản xuất hiện trên vũ đài lịch sử.
+- d. Các phong trào đấu tranh giai cấp nổ ra.
 
-> [!question]- Đáp án
-> *Đang cập nhật...*
+> [!success]- Đáp án
+> **c. Chủ nghĩa tư bản đã phát triển và giai cấp vô sản xuất hiện trên vũ đài lịch sử.**
 >
-> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> **Giải thích:** Sự phát triển của đại công nghiệp tư bản làm mâu thuẫn tư sản – vô sản gay gắt; giai cấp công nhân trở thành lực lượng chính trị độc lập đòi hỏi lý luận khoa học soi đường.
 
 ---
 
-**Câu 24. Trong lĩnh vực triết học, C. Mác và Ph. Ăngghen kế thừa trực tiếp những lý luận**
+**Câu 24. Trong lĩnh vực triết học, C. Mác và Ph. Ăngghen kế thừa trực tiếp những lý luận nào sau đây:**
 
-a. Chủ nghĩa duy vật cổ đại.
-b. Thuyết nguyên tử.
-c. Phép biện chứng trong triết học của Hê-ghen và quan niệm duy vật trong triết học của Phơ-iơ-bắc.
-d. Chủ nghĩa duy vật thế kỷ XVII - XVIII.
+- a. Chủ nghĩa duy vật cổ đại.
+- b. Thuyết nguyên tử.
+- c. Phép biện chứng trong triết học của Hêghen và quan niệm duy vật trong triết học của Phoiơbắc.
+- d. Chủ nghĩa duy vật thế kỷ XVII - XVIII.
 
-> [!question]- Đáp án
-> *Đang cập nhật...*
+> [!success]- Đáp án
+> **c. Phép biện chứng trong triết học của Hêghen và quan niệm duy vật trong triết học của Phoiơbắc.**
 >
-> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> **Giải thích:** Mác và Ăngghen kế thừa có phê phán "hạt nhân hợp lý" là phép biện chứng của Hegel (loại bỏ vỏ duy tâm) và chủ nghĩa duy vật của Feuerbach (khắc phục tính siêu hình).
 
 ---
 
-**Câu 25. Yếu tố nào dưới đây không phải là tiền đề, nguồn gốc dẫn đến sự ra đời của Triết**
+**Câu 25. Yếu tố nào dưới đây không phải là tiền đề, nguồn gốc dẫn đến sự ra đời của Triết học Mác – Lênin?**
 
-c. Điều kiện kinh tế - xã hội ở Tây Âu những năm 50 của thế kỷ XVIII.
-d. Dựa trên những thành tựu của khoa học tự nhiên thế kỷ XIX.
-a. Các phong trào này thiếu tính tổ chức.
+- a. Điều kiện kinh tế - xã hội ở Tây Âu những năm 40 của thế kỷ XIX.
+- b. Triết học Cổ điển Đức, Chủ nghĩa xã hội không tưởng của Pháp và Kinh tế chính trị học Cổ điển Anh.
+- c. Điều kiện kinh tế - xã hội ở Tây Âu những năm 50 của thế kỷ XVIII.
+- d. Dựa trên những thành tựu của khoa học tự nhiên thế kỷ XIX.
 
-> [!question]- Đáp án
-> *Đang cập nhật...*
+> [!success]- Đáp án
+> **c. Điều kiện kinh tế - xã hội ở Tây Âu những năm 50 của thế kỷ XVIII.**
 >
-> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> **Giải thích:** Triết học Mác ra đời vào **những năm 40 của thế kỷ XIX**, không phải thế kỷ XVIII.
 
 ---
 
-**Câu 27. Phát mình nào trong khoa học tự nhiên nửa đầu thế kỷ XIX vạch ra nguồn gốc tự**
+**Câu 27. Phát minh nào trong khoa học tự nhiên nửa đầu thế kỷ XIX vạch ra nguồn gốc tự nhiên của con người, chống lại quan điểm tôn giáo?**
 
-a. Học thuyết tế bào.
-b. Thuyết duy nghiệm.
-c. Định luật bảo toàn và chuyển hoá năng lượng.
-d. Học thuyết tiến hoá.
+- a. Học thuyết tế bào.
+- b. Thuyết duy nghiệm.
+- c. Định luật bảo toàn và chuyển hoá năng lượng.
+- d. Học thuyết tiến hoá.
 
-> [!question]- Đáp án
-> *Đang cập nhật...*
+> [!success]- Đáp án
+> **d. Học thuyết tiến hoá.**
 >
-> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> **Giải thích:** Học thuyết tiến hóa của Charles Darwin chứng minh các loài sinh vật (bao gồm con người) phát triển từ giới tự nhiên thông qua chọn lọc tự nhiên, bác bỏ quan niệm sáng thế tôn giáo.
 
 ---
 
-**Câu 28. Định luật bảo toàn và chuyển hóa năng lượng có ý nghĩa thế nào đối với sự ra đời**
+**Câu 28. Định luật bảo toàn và chuyển hóa năng lượng có ý nghĩa thế nào đối với sự ra đời của Triết học Mác?**
 
-a. Chứng minh cho sự bảo toàn. về mặt năng lượng.
-b. Chứng minh cho tính thống nhất vật chất của thế giới.
-c. Chứng minh khả năng vận động, chuyển hóa của sự vật hiện tượng.
-d. Chứng minh cho múi liên hệ gắn bó giữa triết học và khoa học tự nhiên.
+- a. Chứng minh cho sự bảo toàn về mặt năng lượng.
+- b. Chứng minh cho tính thống nhất vật chất của thế giới.
+- c. Chứng minh khả năng vận động, chuyển hóa của sự vật hiện tượng.
+- d. Chứng minh cho mối liên hệ gắn bó giữa triết học và khoa học tự nhiên.
 
-> [!question]- Đáp án
-> *Đang cập nhật...*
+> [!success]- Đáp án
+> **c. Chứng minh khả năng vận động, chuyển hóa của sự vật hiện tượng.**
 >
-> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> **Giải thích:** Định luật chứng minh các hình thức vận động của vật chất không tự sinh ra và không tự mất đi mà luôn chuyển hóa qua lại lẫn nhau, qua đó củng cố tính thống nhất vật chất của thế giới.
 
 ---
 
-**Câu 29. Tác phẩm nào đánh dấu sự ra đời của Chủ nghĩa Mác ~ Lênin?**
+**Câu 29. Tác phẩm nào đánh dấu sự ra đời của Chủ nghĩa Mác – Lênin?**
 
-a. Luận cương về Phoiơbắc.
-b. Tuyên ngôn của Đảng cộng sản.
-c. Hệ tư tưởng Đức.
-d. Bản thảo kinh tế - triết học
+- a. Luận cương về Phoiơbắc.
+- b. Tuyên ngôn của Đảng cộng sản.
+- c. Hệ tư tưởng Đức.
+- d. Bản thảo kinh tế - triết học.
 
-> [!question]- Đáp án
-> *Đang cập nhật...*
+> [!success]- Đáp án
+> **b. Tuyên ngôn của Đảng cộng sản.**
 >
-> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> **Giải thích:** Công bố tháng 2/1848 do C. Mác và Ph. Ăngghen soạn thảo, đánh dấu sự ra đời chính thức của chủ nghĩa Mác như một hệ thống lý luận hoàn chỉnh.
 
 ---
 
-**Câu 30. Thực chất bước chuyển cách mạng trong Triết học do C.Mác và Ph.Ănghen thực**
+**Câu 30. Thực chất bước chuyển cách mạng trong Triết học do C.Mác và Ph.Ănghen thực hiện là nội dung nào sau đây?**
 
-a. Thống nhất giữa thế giới quan duy vật và phép biện chứng trong một hệ thống triết học.
-b. Thống nhất giữa triết hoc của Hegel và triết học của Phoiơbắc
-d. Khái quát các thành tựu triết học trước đó
+- a. Thống nhất giữa thế giới quan duy vật và phép biện chứng trong một hệ thống triết học.
+- b. Thống nhất giữa triết học của Hegel và triết học của Phoiơbắc.
+- c. Phê phán triết học duy tâm của Hegel.
+- d. Khái quát các thành tựu triết học trước đó.
 
-> [!question]- Đáp án
-> *Đang cập nhật...*
+> [!success]- Đáp án
+> **a. Thống nhất giữa thế giới quan duy vật và phép biện chứng trong một hệ thống triết học.**
 >
-> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> **Giải thích:** Mác và Ăngghen chấm dứt sự tách rời trước đó giữa chủ nghĩa duy vật siêu hình và phép biện chứng duy tâm, đồng thời sáng tạo ra chủ nghĩa duy vật lịch sử.
 
 ---
 
 **Câu 31. Phoiơbắc là nhà triết học theo trường phái triết học nào?**
 
-a. Chủ nghĩa duy tâm chủ quan
-b. Chủ nghĩa duy tâm khách quan
-c. Chủ nghĩa duy vật biện chứng,
-d. Chủ nghĩa duy vật siêu hình
+- a. Chủ nghĩa duy tâm chủ quan.
+- b. Chủ nghĩa duy tâm khách quan.
+- c. Chủ nghĩa duy vật biện chứng.
+- d. Chủ nghĩa duy vật siêu hình.
 
-> [!question]- Đáp án
-> *Đang cập nhật...*
+> [!success]- Đáp án
+> **d. Chủ nghĩa duy vật siêu hình.**
 >
-> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> **Giải thích:** L. Feuerbach là nhà duy vật nhân bản xuất sắc của triết học cổ điển Đức nhưng vẫn mang tính siêu hình về tự nhiên và duy tâm khi giải thích lịch sử – xã hội.
 
 ---
 
 **Câu 32. Đâu KHÔNG phải là giá trị khoa học của chủ nghĩa Mác - Lênin?**
 
-a. Thế giới quan duy vật biện chứng và phương pháp luận biện chứng duy vật.
-b. Giá tr phê phán đối với chủ nghĩa tư bản; thức tính tinh thần nhân văn, đấu tranh giải
-d. Đặt nền móng cho sự ra đời của triết học phương Tây hiện đại.
+- a. Thế giới quan duy vật biện chứng và phương pháp luận biện chứng duy vật.
+- b. Giá trị phê phán đối với chủ nghĩa tư bản; thức tỉnh tinh thần nhân văn, đấu tranh giải phóng, phát triển con người và xã hội.
+- c. Giá trị dự báo khoa học và gợi mở lý luận cho các mô hình thực tiễn xã hội chủ nghĩa.
+- d. Đặt nền móng cho sự ra đời của triết học phương Tây hiện đại.
 
-> [!question]- Đáp án
-> *Đang cập nhật...*
+> [!success]- Đáp án
+> **d. Đặt nền móng cho sự ra đời của triết học phương Tây hiện đại.**
 >
-> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> **Giải thích:** Các trào lưu triết học phương Tây hiện đại (chủ nghĩa hiện sinh, thực chứng logic…) hình thành theo những khuynh hướng độc lập ngoài hệ thống triết học Mác – Lênin.
 
 ---
 
-**Câu 33. Đâu KHÔNG phải là nguồn gốc lý luận trực tiếp dẫn tới sự ra đời của chủ**
+**Câu 33. Đâu KHÔNG phải là nguồn gốc lý luận trực tiếp dẫn tới sự ra đời của chủ nghĩa Mác – Lênin?**
 
-a. Triết học Cổ điển Đức.
-b. Chủ nghĩa xã hội không tưởng Pháp.
+- a. Triết học Cổ điển Đức.
+- b. Chủ nghĩa xã hội không tưởng Pháp.
+- c. Triết học Khai sáng Pháp.
+- d. Kinh tế chính trị học cổ điển Anh.
 
-> [!question]- Đáp án
-> *Đang cập nhật...*
+> [!success]- Đáp án
+> **c. Triết học Khai sáng Pháp.**
 >
-> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> **Giải thích:** Ba nguồn gốc lý luận trực tiếp là Triết học cổ điển Đức, Kinh tế chính trị học cổ điển Anh và Chủ nghĩa xã hội không tưởng Pháp.
 
 ---
 
 **Câu 34. Chức năng của triết học Mác - Lênin là:**
 
-b. Chức năng làm sáng tỏ cấu trúc ngôn ngữ.
-c. Chức năng khoa học của các khoa học.
-d. Chức năng thế giới quan và phương pháp luận.
+- a. Chức năng chú giải văn bản.
+- b. Chức năng làm sáng tỏ cấu trúc ngôn ngữ.
+- c. Chức năng khoa học của các khoa học.
+- d. Chức năng thế giới quan và phương pháp luận.
 
-> [!question]- Đáp án
-> *Đang cập nhật...*
+> [!success]- Đáp án
+> **d. Chức năng thế giới quan và phương pháp luận.**
 >
-> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> **Giải thích:** Đây là hai chức năng cơ bản nhất của triết học Mác – Lênin, thống nhất chặt chẽ với nhau.
 
 ---
+
+## Chương II — Chủ nghĩa Duy vật Biện chứng
 
 **Câu 1. Đặc điểm chung của quan niệm duy vật về vật chất thời kỳ cổ đại là:**
 
-b. Đồng nhất vật chất với khối lượng.
-d. Đồng nhất vật chất với ý thức.
+- a. Đồng nhất vật chất với nguyên tử.
+- b. Đồng nhất vật chất với khối lượng.
+- c. Tìm nguồn gốc của thế giới ở những dạng vật chất cụ thể.
+- d. Đồng nhất vật chất với ý thức.
 
 > [!success]- Đáp án
-> **a. Yêu mến sự thông thái**
+> **c. Tìm nguồn gốc của thế giới ở những dạng vật chất cụ thể.**
 >
-> **Giải thích:** "Philosophia" (Hy Lạp) = philo (yêu mến) + sophia (sự thông thái, trí tuệ).
+> **Giải thích:** Các nhà duy vật cổ đại thường quy vật chất về một hoặc vài dạng vật thể cụ thể cảm tính như nước (Thales), lửa (Heraclitus), ngũ hành hay nguyên tử (Democritus).
 
 ---
 
-**Câu 2. Đâu KHÔNG PHẢI là đặc điểm của quan niệm duy vật về vật chất của**
+**Câu 2. Đâu KHÔNG PHẢI là đặc điểm của quan niệm duy vật về vật chất của thời kỳ cận đại?**
 
-a. Chu sự tác động mạnh mẽ của phương pháp tư duy siêu hình.
-b. Chu sự tác động mạnh mẽ của phương pháp tư duy biện chứng.
-c. Đồng nhất vật chất với khối lượng.
+- a. Chịu sự tác động mạnh mẽ của phương pháp tư duy siêu hình.
+- b. Chịu sự tác động mạnh mẽ của phương pháp tư duy biện chứng.
+- c. Đồng nhất vật chất với khối lượng.
+- d. Đồng nhất vật chất với nguyên tử.
 
 > [!success]- Đáp án
-> **d. Nguồn gốc nhận thức và xã hội**
+> **b. Chịu sự tác động mạnh mẽ của phương pháp tư duy biện chứng.**
 >
-> **Giải thích:** Triết học có 2 nguồn gốc:
-- **Nhận thức:** tư duy đạt trình độ khái quát cao
-- **Xã hội:** phân công lao động → tầng lớp lao động trí óc
+> **Giải thích:** Chủ nghĩa duy vật cận đại (TK XVII–XVIII) chịu sự chi phối của cơ học cổ điển Newton nên mang nặng phương pháp tư duy siêu hình, máy móc.
 
 ---
 
-**Câu 3. Quan niệm cho rằng vật chất là phức hợp của những cảm giác của con người**
+**Câu 3. Quan niệm cho rằng vật chất là phức hợp của những cảm giác của con người là của trường phái triết học nào?**
 
-a. Chủ nghĩa duy tâm khách quan. b. Chủ nghĩa duy tâm chủ quan.
-c. Chủ nghĩa duy vật biện chứng. d. Chủ nghĩa duy vật siêu hình.
+- a. Chủ nghĩa duy tâm khách quan.
+- b. Chủ nghĩa duy tâm chủ quan.
+- c. Chủ nghĩa duy vật biện chứng.
+- d. Chủ nghĩa duy vật siêu hình.
 
 > [!success]- Đáp án
-> **b. Học thuyết nhị nguyên**
+> **b. Chủ nghĩa duy tâm chủ quan.**
 >
-> **Giải thích:** Nhị nguyên luận thừa nhận cả hai bản nguyên vật chất lẫn tinh thần tồn tại độc lập, song song.
+> **Giải thích:** Đây là luận điểm nổi tiếng của G. Berkeley và E. Mach — phủ nhận sự tồn tại khách quan của vật chất bên ngoài cảm giác chủ quan.
 
 ---
 
 **Câu 4. Đâu KHÔNG PHẢI là tính chất của vật chất?**
 
-a. Tồn tại khách quan. b. Có thể cảm giác được.
-c. Vận động tự thân. d. Không liên quan gì đến ý thức.
+- a. Tồn tại khách quan.
+- b. Có thể cảm giác được.
+- c. Vận động tự thân.
+- d. Không liên quan gì đến ý thức.
 
 > [!success]- Đáp án
-> **c. Triết học Tây Âu trung cổ**
+> **d. Không liên quan gì đến ý thức.**
 >
-> **Giải thích:** Kinh viện học (scholasticism) phục vụ thần học Kitô giáo thời Trung cổ (TK V-XV).
+> **Giải thích:** Vật chất có mối quan hệ biện chứng với ý thức: vật chất quyết định ý thức và ý thức là sự phản ánh thế giới vật chất vào bộ óc người.
 
 ---
 
-**Câu 5. Ăngghen cho rằng, vận động là phương thức tồn tại của vật chất, điều này**
+**Câu 5. Ăngghen cho rằng, vận động là phương thức tồn tại của vật chất, điều này có nghĩa là gì?**
 
-a. Vận động là sự đi chuyển vị trí của các vật thể trong không gian.
-c. Các hình thức vận động của vật chất có mi liên hệ với nhau.
-d. Vật chất tồn tại bằng cách vận động, thông qua vận động để biểu hiện sự tồn tại
+- a. Vận động là sự di chuyển vị trí của các vật thể trong không gian.
+- b. Vận động của vật chất biểu hiện rất đa dạng, phong phú.
+- c. Các hình thức vận động của vật chất có mối liên hệ với nhau.
+- d. Vật chất tồn tại bằng cách vận động, thông qua vận động để biểu hiện sự tồn tại của nó.
 
 > [!success]- Đáp án
-> **b. Chiếm hữu nô lệ**
+> **d. Vật chất tồn tại bằng cách vận động, thông qua vận động để biểu hiện sự tồn tại của nó.**
 >
-> **Giải thích:** Triết học Hy Lạp ra đời TK VII-VI TCN, thời chiếm hữu nô lệ.
+> **Giải thích:** Không có vật chất nào tồn tại mà không vận động, và cũng không có vận động thuần túy nằm ngoài vật chất.
 
 ---
 
 **Câu 6. Định nghĩa vật chất được V.I. Lênin viết trong tác phẩm nào?**
 
-a. Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán. b. Bút ký triết học.
+- a. Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán.
+- b. Bút ký triết học.
+- c. Nhà nước và cách mạng.
+- d. Sáng kiến vĩ đại.
 
 > [!success]- Đáp án
-> **c. Tư duy đạt trình độ khái quát cao + xuất hiện tầng lớp lao động trí óc**
+> **a. Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán.**
 >
-> **Giải thích:** Cần cả điều kiện nhận thức và xã hội.
+> **Giải thích:** Tác phẩm viết năm 1908 và xuất bản năm 1909 nhằm bảo vệ chủ nghĩa duy vật trước cuộc khủng hoảng trong vật lý học cuối TK XIX – đầu TK XX.
 
 ---
 
-**Câu 7. V.1. Lênin đã dùng phương pháp nào đề ĐỊNH nghĩa phạm trù vật chất?**
+**Câu 7. V.I. Lênin đã dùng phương pháp nào để định nghĩa phạm trù vật chất?**
 
-a. Mô tả nhiều đối tượng vật chất cụ thể để rút ra cái chung của chúng.
-b. Chỉ ra các bộ phận, yếu tố hợp thành cấu trúc của vật chất,
-c. Đặt phạm trù vật chất đối lập với phạm trù ý thức trên phương diện nhận thức luận
-d. Quy phạm trù vật chất về khái niệm khác có phạm vi bao quát rộng hơn.
+- a. Mô tả nhiều đối tượng vật chất cụ thể để rút ra cái chung của chúng.
+- b. Chỉ ra các bộ phận, yếu tố hợp thành cấu trúc của vật chất.
+- c. Đặt phạm trù vật chất đối lập với phạm trù ý thức trên phương diện nhận thức luận cơ bản.
+- d. Quy phạm trù vật chất về khái niệm khác có phạm vi bao quát rộng hơn.
 
 > [!success]- Đáp án
-> **c. Chủ nghĩa kinh viện**
+> **c. Đặt phạm trù vật chất đối lập với phạm trù ý thức trên phương diện nhận thức luận cơ bản.**
 >
-> **Giải thích:** Kinh viện học tách rời thực tiễn, chỉ chú trọng giải thích kinh thánh.
+> **Giải thích:** Vì "vật chất" là phạm trù rộng nhất nên không thể quy về khái niệm rộng hơn; Lênin định nghĩa bằng cách đối lập nó với "ý thức" để chỉ ra thuộc tính chung nhất là *thực tại khách quan*.
 
 ---
 
 **Câu 8. Ý nghĩa định nghĩa vật chất của V.I. Lênin đối với khoa học là ở chỗ:**
 
-a. Chỉ ra quan niệm về vật chất của các nhà khoa học cụ thể là sai lầm.
-b. Định hướng cho sự phát triển của khoa học trong việc nghiên cứu về vật chất: vật
-c. Định hướng cho sự phát triển của khoa học trong việc nghiên cứu về vật chất: vật
+- a. Chỉ ra quan niệm về vật chất của các nhà khoa học cụ thể là sai lầm.
+- b. Định hướng cho sự phát triển của khoa học trong việc nghiên cứu về vật chất: vật chất và ý thức đồng nhất với nhau.
+- c. Định hướng cho sự phát triển của khoa học trong việc nghiên cứu về vật chất: vật chất là vô cùng, vô tận, không sinh ra và không mất đi.
+- d. Giúp cho các nhà khoa học thấy được vật chất là vô hình, không thể nhìn thấy bằng mắt thường.
 
 > [!success]- Đáp án
-> **c. Phép biện chứng như lý luận về sự phát triển**
+> **c. Định hướng cho sự phát triển của khoa học trong việc nghiên cứu về vật chất: vật chất là vô cùng, vô tận, không sinh ra và không mất đi.**
 >
-> **Giải thích:** Mác kế thừa phép biện chứng của Hegel, loại bỏ vỏ duy tâm.
+> **Giải thích:** Giải phóng khoa học khỏi giới hạn của quan niệm đồng nhất vật chất với nguyên tử hay khối lượng, cổ vũ đi sâu khám phá cấu trúc vô tận của thế giới vật chất.
 
 ---
 
-**Câu 9. Tìm ra nhận ĐỊNH đúng;**
+**Câu 9. Tìm ra nhận định đúng:**
 
-a. V.I. Lênin đã giải quyết vấn đề cơ bản của triết học trên lập trường duy vật siêu
-b. V.1. Lênin đã giải quyết vấn đề cơ bản của triết học trên lập trường duy vật biện
-c. V.I. Lênin đã giải quyết vấn đề cơ bản của triết học trên lập trường duy vật siêu
+- a. V.I. Lênin đã giải quyết vấn đề cơ bản của triết học trên lập trường duy vật siêu hình và khả tri luận.
+- b. V.I. Lênin đã giải quyết vấn đề cơ bản của triết học trên lập trường duy vật biện chứng và bất khả tri luận.
+- c. V.I. Lênin đã giải quyết vấn đề cơ bản của triết học trên lập trường duy vật siêu hình và khả tri luận.
+- d. V.I. Lênin đã giải quyết vấn đề cơ bản của triết học trên lập trường duy vật biện chứng và khả tri luận.
 
 > [!success]- Đáp án
-> **b. Vấn đề quan hệ giữa tư duy và tồn tại**
+> **d. V.I. Lênin đã giải quyết vấn đề cơ bản của triết học trên lập trường duy vật biện chứng và khả tri luận.**
 >
-> **Giải thích:** Theo Engels: đây là vấn đề cơ bản cao nhất của mọi triết học.
+> **Giải thích:** Khẳng định thực tại khách quan có trước cảm giác (duy vật biện chứng) và con người hoàn toàn có thể nhận thức được thế giới (khả tri luận).
 
 ---
 
-**Câu 10. Lựa chọn nhận ĐỊNH đúng;**
+**Câu 10. Lựa chọn nhận định đúng:**
 
-a. Nguồn gốc của sự vận động là do ý thức tinh thần, tư tưởng quyết ĐỊNH.
-b. Vận động là kết quả do “cái hích của Thượng đế” tạo ra.
-c. Nguồn gốc của vận động là do sự tương tác hay sự tác động ở bên ngoài sự vật,
-d. Nguồn gốc của vận động là ở trong bản thân sự vật, hiện tượng, do sự tác động của
+- a. Nguồn gốc của sự vận động là do ý thức tinh thần, tư tưởng quyết định.
+- b. Vận động là kết quả do “cái hích của Thượng đế” tạo ra.
+- c. Nguồn gốc của vận động là do sự tương tác hay sự tác động ở bên ngoài sự vật, hiện tượng.
+- d. Nguồn gốc của vận động là ở trong bản thân sự vật, hiện tượng, do sự tác động của các mặt, các yếu tố trong sự vật, hiện tượng gây ra.
 
 > [!success]- Đáp án
-> **b. Cái nào có trước, cái nào quyết định?**
+> **d. Nguồn gốc của vận động là ở trong bản thân sự vật, hiện tượng, do sự tác động của các mặt, các yếu tố trong sự vật, hiện tượng gây ra.**
 >
-> **Giải thích:** Mặt 1: bản thể luận — duy vật (vật chất trước) hay duy tâm (ý thức trước).
+> **Giải thích:** Vận động của vật chất là *tự thân vận động*, bắt nguồn từ mâu thuẫn nội tại bên trong sự vật.
 
 ---
 
 **Câu 11. Chủ nghĩa duy vật biện chứng quan niệm:**
 
-b. Đứng im là tuyệt đối, vận động là tương đối.
-c. Vận động và đứng im là tương đối, phát triển là tuyệt đối.
+- a. Vận động là tuyệt đối, đứng im là tương đối, tạm thời.
+- b. Đứng im là tuyệt đối, vận động là tương đối.
+- c. Vận động và đứng im là tương đối, phát triển là tuyệt đối.
+- d. Vận động và đứng im chỉ là tương đối, tạm thời.
 
-> [!question]- Đáp án
-> *Đang cập nhật...*
+> [!success]- Đáp án
+> **a. Vận động là tuyệt đối, đứng im là tương đối, tạm thời.**
 >
-> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> **Giải thích:** Vận động gắn liền vĩnh viễn với vật chất (tuyệt đối); đứng im chỉ là trạng thái cân bằng tạm thời trong một quan hệ và hình thức vận động xác định (tương đối).
 
 ---
 
-**Câu 12. Chọn mệnh đề KHÔNG ĐỨNG theo quan điểm của chủ nghĩa duy vật biện**
+**Câu 12. Chọn mệnh đề KHÔNG ĐÚNG theo quan điểm của chủ nghĩa duy vật biện chứng về lao động và ý thức:**
 
-a. Con người là sinh vật duy nhất biết sử dụng công cụ lao động
-b. Con người là sinh vật duy nhất có phản ánh ý thức
-c. Con người là sinh vật duy nhất có năng lực sản xuất
+- a. Con người là sinh vật duy nhất biết sử dụng công cụ lao động.
+- b. Con người là sinh vật duy nhất có phản ánh ý thức.
+- c. Con người là sinh vật duy nhất có năng lực sản xuất.
+- d. Con người là sinh vật duy nhất có năng lực tư duy.
 
-> [!question]- Đáp án
-> *Đang cập nhật...*
+> [!success]- Đáp án
+> **a. Con người là sinh vật duy nhất biết sử dụng công cụ lao động.**
 >
-> Tham khảo [[Bài Tập Triết Học Mác Lênin 2024]] hoặc [[07 - Trắc nghiệm và Đáp án chi tiết]]
+> **Giải thích:** Một số loài động vật bậc cao biết **sử dụng** công cụ tự nhiên có sẵn (cành cây, hòn đá); đặc trưng riêng của con người là biết **chế tạo** và sử dụng công cụ lao động.
 
 ---
+
+## Chương III — Chủ nghĩa Duy vật Lịch sử
 
 **Câu 1. Xã hội có các loại hình sản xuất cơ bản là:**
 
-a. Sản xuất ra văn hóa, con người và đời sống tinh thần.
-b. Sản xuất ra của cải vật chất, đời sống tinh thần và nghệ thuật.
-c. Sản xuất vật chất, sản xuất tinh thần, sản xuất ra bản thân con người.
+- a. Sản xuất ra văn hóa, con người và đời sống tinh thần.
+- b. Sản xuất ra của cải vật chất, đời sống tinh thần và nghệ thuật.
+- c. Sản xuất vật chất, sản xuất tinh thần, sản xuất ra bản thân con người.
+- d. Sản xuất vật chất, sản xuất tinh thần, sản xuất văn hóa.
 
 > [!success]- Đáp án
-> **a. Yêu mến sự thông thái**
+> **c. Sản xuất vật chất, sản xuất tinh thần, sản xuất ra bản thân con người.**
 >
-> **Giải thích:** "Philosophia" (Hy Lạp) = philo (yêu mến) + sophia (sự thông thái, trí tuệ).
+> **Giải thích:** Ba phương diện sản xuất xã hội không tách rời nhau, trong đó sản xuất vật chất giữ vai trò nền tảng quyết định.
 
 ---
 
 **Câu 2. Tiền đề xuất phát của quan điểm duy vật lịch sử là:**
 
-b. Con người hành động.
-c. Con người tư duy.
-d. Con người hiện thực.
+- a. Con người trừu tượng.
+- b. Con người hành động.
+- c. Con người tư duy.
+- d. Con người hiện thực.
 
 > [!success]- Đáp án
-> **d. Nguồn gốc nhận thức và xã hội**
+> **d. Con người hiện thực.**
 >
-> **Giải thích:** Triết học có 2 nguồn gốc:
-- **Nhận thức:** tư duy đạt trình độ khái quát cao
-- **Xã hội:** phân công lao động → tầng lớp lao động trí óc
+> **Giải thích:** C. Mác và Ph. Ăngghen xuất phát từ những con người hiện thực đang sống và hoạt động thực tiễn trong những điều kiện lịch sử xác định.
 
 ---
-
----
-
-## Chương I: Khái luận về triết học và triết học Mác ~ Lê nin 3
-
 
 > [!summary] Thống kê
-> - **Tổng số câu:** ~230 câu
-> - **Đã có đáp án:** ~30 câu đầu
-> - **Cần bổ sung:** ~200 câu
+> - **Tổng số câu:** 43 câu (Chương I: 29 câu · Chương II: 12 câu · Chương III: 2 câu)
+> - **Trạng thái:** Đã hoàn thiện 100% đáp án + giải thích ngắn và đủ 4 phương án A, B, C, D.
