@@ -36,7 +36,10 @@ Trước: [[MOC_05_Graphs]] | Tổng hợp: [[00_DSA_Master_Map]] | Tiếp theo:
 5. **[[Dynamic_Programming]]**
    * Hai điều kiện bắt buộc: **Cấu trúc con tối ưu (Optimal Substructure)** và **Bài toán con gối nhau (Overlapping Subproblems)**.
    * Hai cách tiếp cận: Top-down (Đệ quy có nhớ — Memoization) vs Bottom-up (Bảng phương án — Tabulation) và tối ưu không gian bộ nhớ.
-   * Các họ bài toán DP cốt lõi: 1D DP, Grid 2D DP, Ba lô (0/1 & Unbounded Knapsack), Dãy con tăng dài nhất (LIS $O(n^2)$ & $O(n \log n)$), Xâu con chung dài nhất (LCS), Khoảng cách chỉnh sửa (Edit Distance), Interval DP và Bitmask DP.
+   * Các họ bài toán DP cốt lõi: 1D DP, Grid 2D DP, Ba lô (0/1 & Unbounded Knapsack), Dãy con tăng dài nhất (LIS $O(n^2)$ & $O(n \log n)$), Xâu con chung dài nhất (LCS) và Bitmask DP.
+6. **[[Advanced_DP_Interval_and_Tree]]**
+   * **Interval DP**: Quy hoạch động gộp đoạn $[l, r]$ theo độ dài tăng dần (nhân chuỗi ma trận) trong $O(n^3)$.
+   * **Tree DP**: Quy hoạch động trên cây qua DFS post-order trong $O(n)$ và **Edit Distance (Levenshtein)** trong $O(n \cdot m)$.
 
 ---
 

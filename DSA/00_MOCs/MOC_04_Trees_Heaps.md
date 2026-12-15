@@ -26,15 +26,20 @@ Trước: [[MOC_03_Hashing]] | Tổng hợp: [[00_DSA_Master_Map]] | Tiếp theo
    * Vấn đề cây BST suy biến thành danh sách liên kết ($O(n)$).
    * **AVL Tree**: Hệ số cân bằng ($|h_L - h_R| \le 1$) và 4 phép xoay cân bằng (LL, RR, LR, RL).
    * **Red-Black Tree**: 5 bất biến màu sắc, lý do `std::map` / `std::set` chọn Red-Black thay vì AVL, và khái niệm B-Tree / B+ Tree trong cơ sở dữ liệu.
-3. **[[Heaps_and_Priority_Queues]]**
+3. **[[AVL_BTree_and_SkipList]]**
+   * Code cài đặt đầy đủ 4 phép xoay AVL Tree (C++), quy tắc tách nút trên B-Tree / B+ Tree và cấu trúc danh sách nhảy xác suất Skip List.
+4. **[[Heaps_and_Priority_Queues]]**
    * Biểu diễn cây nhị phân hoàn chỉnh trên mảng 1 chiều (`parent = i/2`, `left = 2i`, `right = 2i+1`).
    * Hai phép toán cốt lõi `swim` (sift-up) và `sink` (sift-down) trong $O(\log n)$, xây dựng Heap (Floyd's `heapify`) trong $O(n)$.
    * Ứng dụng: Priority Queue, Heap Sort, bài toán Top-$K$ phần tử và Tìm trung vị luồng dữ liệu (Two Heaps).
    * *Tham khảo bài giảng cũ:* [[ctdl/Heap]]
-4. **[[Trie_and_Segment_Fenwick_Trees]]**
+5. **[[Trie_and_Segment_Fenwick_Trees]]**
    * **Trie (Prefix Tree)**: Lưu trữ và tra cứu từ điển theo tiền tố trong $O(L)$, ứng dụng Bitwise Trie cho bài toán Maximum XOR.
-   * **Segment Tree**: Chia đôi đoạn $[L, R]$ để truy vấn tổng/min/max và cập nhật điểm trong $O(\log n)$, mở rộng với **Lazy Propagation** cho cập nhật đoạn.
+   * **Segment Tree**: Chia đôi đoạn $[L, R]$ để truy vấn tổng/min/max và cập nhật điểm trong $O(\log n)$.
    * **Fenwick Tree (Binary Indexed Tree — BIT)**: Cấu trúc gọn nhẹ dựa trên `lowbit` (`i & -i`) cho truy vấn tổng tiền tố trong $O(\log n)$.
+6. **[[Segment_Tree_Lazy_and_Sparse_Table]]**
+   * **Segment Tree Lazy Propagation**: Cập nhật đoạn $[L, R]$ trong $O(\log n)$.
+   * **Sparse Table (RMQ)**: Tiền xử lý $O(n \log n)$ và truy vấn Min/Max/GCD đoạn tĩnh trong $O(1)$.
 
 ---
 

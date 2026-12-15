@@ -33,6 +33,9 @@ Trước: [[MOC_04_Trees_Heaps]] | Tổng hợp: [[00_DSA_Master_Map]] | Tiếp 
 3. **[[Disjoint_Set_Union]]**
    * Cấu trúc Union-Find quản lý phân hoạch các tập hợp rời nhau.
    * Hai kỹ thuật tối ưu kinh điển: **Path Compression** (nén đường) và **Union by Rank / Size**, đưa độ phức tạp trung bình mỗi thao tác về $O(\alpha(n)) \approx O(1)$.
+4. **[[Advanced_Graphs_Tarjan_Euler]]**
+   * **Tarjan SCC & Bridges/Articulation Points**: Phân rã thành phần liên thông mạnh, tìm khớp và cầu trong $O(V + E)$.
+   * **Đồ thị hai phía (Bipartite)** và **Chu trình/Đường đi Euler** (định lý bậc đỉnh và thuật toán Hierholzer).
 
 ---
 

@@ -76,4 +76,32 @@ vector<int> zFunction(const string& s) {
     }
     return z;
 }
+
+// 3. Rabin-Karp Double Rolling Hash (So khớp xâu con [l, r] trong O(1))
+struct DoubleHash {
+    static const long long M1 = 1000000007LL, M2 = 1000000009LL;
+    static const long long B = 311;
+    vector<long long> p1, p2, h1, h2;
+
+    DoubleHash(const string& s) {
+        int n = s.size();
+        p1.assign(n + 1, 1); p2.assign(n + 1, 1);
+        h1.assign(n + 1, 0); h2.assign(n + 1, 0);
+        for (int i = 0; i < n; i++) {
+            p1[i + 1] = (p1[i] * B) % M1;
+            p2[i + 1] = (p2[i] * B) % M2;
+            h1[i + 1] = (h1[i] * B + (unsigned char)s[i]) % M1;
+            h2[i + 1] = (h2[i] * B + (unsigned char)s[i]) % M2;
+        }
+    }
+
+    // Lấy cặp mã băm của đoạn s[l..r] (0-indexed, inclusive) trong O(1)
+    pair<long long, long long> getHash(int l, int r) const {
+        long long x1 = (h1[r + 1] - h1[l] * p1[r - l + 1]) % M1;
+        long long x2 = (h2[r + 1] - h2[l] * p2[r - l + 1]) % M2;
+        if (x1 < 0) x1 += M1;
+        if (x2 < 0) x2 += M2;
+        return {x1, x2};
+    }
+};
 ```

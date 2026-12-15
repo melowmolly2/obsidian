@@ -25,6 +25,9 @@ Quay lại: [[00_DSA_Master_Map]] | Tiếp theo: [[MOC_02_Linear_Structures]]
 2. **[[Recursion_and_Bit_Manipulation]]**
    * Cấu trúc ngăn xếp lời gọi (Call Stack), điều kiện dừng (Base Case), bài toán con (Recursive Step) và khử đệ quy.
    * Các phép toán Bitwise cơ bản (`&`, `|`, `^`, `~`, `<<`, `>>`) và các thủ thuật Bitmask kinh điển (`n & (n-1)`, `n & -n`, kiểm tra lũy thừa của 2, hoán đổi không biến tạm).
+3. **[[Correctness_and_Lower_Bounds]]**
+   * Chứng minh tính đúng đắn bằng **Bất biến vòng lặp (Loop Invariant)** (Khởi tạo – Duy trì – Kết thúc).
+   * Chứng minh cận dưới $\Omega(n \log n)$ của sắp xếp so sánh bằng **Cây quyết định (Decision Tree)** và phân tích khấu hao bằng **Phương pháp Thế năng (Potential Method)**.
 
 ---
 
