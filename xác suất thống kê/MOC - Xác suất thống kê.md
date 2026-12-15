@@ -89,8 +89,9 @@ flowchart TD
 
 ---
 
-## 🧠 Sổ tay ôn thi & Thực hành Python
+## 🧠 Sổ tay ôn thi, Bài tập & Thực hành Python
 
+- **[[Bài tập tiêu biểu - Xác suất thống kê]]** — 14 bài tập tự luận tiêu biểu phủ trọn 8 chương (kèm đáp án gấp gọn để tự luyện và rà bẫy thi `UET.MAT1052`).
 - **[[Sổ tay ôn thi - Xác suất thống kê]]** — Bảng tra cứu tất cả phân phối, cây quyết định chọn kiểm định & khoảng tin cậy, giá trị tới hạn thường gặp và Top bẫy thi kinh điển.
 - **[[Cầu nối Python Thực hành (pandas - plotnine - scipy - statsmodels)]]** — Tổng hợp cú pháp chuẩn trong bài tập thực hành (`pandas`, `plotnine`, `scipy.stats`, `statsmodels`, bootstrap/permutation).
 
