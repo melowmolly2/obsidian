@@ -8,7 +8,7 @@ tags:
 
 # Định lý Ma trận Khả nghịch (IMT) & Bốn không gian con
 
-Quay lại: [[MOC - Đại số tuyến tính]] | Tra cứu nhanh: [[Sổ tay ôn thi - Công thức và Thuật toán giải nhanh]]
+Quay lại: [[MOC - Đại số tuyến tính]] | Tra cứu nhanh: [[Sổ tay ôn thi - Đại số tuyến tính]]
 
 > [!abstract] Xương sống của Đại số tuyến tính
 > Toàn bộ 7 chương trong giáo trình của David Lay hội tụ về hai bức tranh lớn nhất:

@@ -56,8 +56,6 @@
 
 ## CÂU 1: Sứ mệnh lịch sử (SMLS) giai cấp công nhân (GCCN)
 
-## CÂU 1: Sứ mệnh lịch sử (SMLS) giai cấp công nhân (GCCN)
-
 ### 1. Nội dung SMLS (3 trụ cột)
 | Lĩnh vực | Nội dung chính |
 |----------|----------------|

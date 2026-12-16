@@ -41,7 +41,7 @@ flowchart TD
     C5 -.-> IMT
     C7 -.-> IMT
 
-    C1 -.-> CHEAT["[[Sổ tay ôn thi - Công thức và Thuật toán giải nhanh]]"]
+    C1 -.-> CHEAT["[[Sổ tay ôn thi - Đại số tuyến tính]]"]
     C2 -.-> CHEAT
     C3 -.-> CHEAT
     C4 -.-> CHEAT
@@ -99,7 +99,7 @@ flowchart TD
 1. **[[Định lý Ma trận Khả nghịch (IMT) & Bốn không gian con]]**
    - Bảng tổng hợp đầy đủ các mệnh đề tương đương (a) $\leftrightarrow$ (v) xuyên suốt Chương 2–7.
    - Sơ đồ hình học 4 không gian con cơ bản của ma trận $A_{m\times n}$ và liên kết với SVD.
-2. **[[Sổ tay ôn thi - Công thức và Thuật toán giải nhanh]]**
+2. **[[Sổ tay ôn thi - Đại số tuyến tính]]**
    - Bảng tra cứu công thức bỏ túi trước giờ thi.
    - Cây quyết định chọn phương pháp giải cho từng dạng bài thi tự luận / trắc nghiệm.
    - Danh sách các bẫy mất điểm kinh điển (cột chốt của $A$ vs $U$, thứ tự nhân ma trận chuyển cơ sở, chuẩn hóa vector riêng trực giao, v.v.).
@@ -127,4 +127,4 @@ flowchart TD
 |---|---|---|---|
 | **Giai đoạn 1: Giải hệ & Ma trận** | Khử Gauss/RREF, $A^{-1}$, $LU$, Định thức, Cramer | [[Chương 0 - Số phức]], [[Chương 1 - Hệ phương trình tuyến tính và Ánh xạ tuyến tính]], [[Chương 2 - Đại số ma trận]], [[Chương 3 - Định thức]] | - [ ] Hoàn thành |
 | **Giai đoạn 2: Không gian & Trị riêng** | $\text{Nul } A$, $\text{Col } A$, Cơ sở, Rank-Nullity, Chuyển cơ sở, Chéo hóa, Markov | [[Chương 4 - Không gian vector]], [[Chương 5 - Giá trị riêng và Vector riêng]] | - [ ] Hoàn thành |
-| **Giai đoạn 3: Trực giao, SVD & Tổng ôn** | Gram–Schmidt, $QR$, Least Squares, Chéo hóa trực giao, Dạng toàn phương, SVD, IMT | [[Chương 6 - Tính trực giao và Bài toán bình phương nhỏ nhất]], [[Chương 7 - Ma trận đối xứng và Dạng toàn phương]], [[Định lý Ma trận Khả nghịch (IMT) & Bốn không gian con]], [[Sổ tay ôn thi - Công thức và Thuật toán giải nhanh]] | - [ ] Hoàn thành |
+| **Giai đoạn 3: Trực giao, SVD & Tổng ôn** | Gram–Schmidt, $QR$, Least Squares, Chéo hóa trực giao, Dạng toàn phương, SVD, IMT | [[Chương 6 - Tính trực giao và Bài toán bình phương nhỏ nhất]], [[Chương 7 - Ma trận đối xứng và Dạng toàn phương]], [[Định lý Ma trận Khả nghịch (IMT) & Bốn không gian con]], [[Sổ tay ôn thi - Đại số tuyến tính]] | - [ ] Hoàn thành |

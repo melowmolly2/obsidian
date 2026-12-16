@@ -5,7 +5,7 @@ tags:
   - exam-prep
 ---
 
-# Sổ tay ôn thi - Công thức và Thuật toán giải nhanh
+# Sổ tay ôn thi - Đại số tuyến tính (Công thức và Thuật toán giải nhanh)
 
 Quay lại: [[MOC - Đại số tuyến tính]] | Xem thêm: [[Định lý Ma trận Khả nghịch (IMT) & Bốn không gian con]]
 
