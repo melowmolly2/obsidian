@@ -1,63 +1,87 @@
 ---
-title: Sổ tay ôn thi - Nhà nước và Pháp luật đại cương
+title: Sổ tay ôn thi - Nhà nước và Pháp luật đại cương (VNU THL1057)
 tags:
-  - mon-hoc/nha-nuoc-phap-luat
-  - on-thi
+  - vnu
+  - thl1057
+  - so-tay-on-thi
   - cheat-sheet
-  - vnu/thl1057
-created: 2026-12-16
 ---
 
-[[MOC - Nhà nước và Pháp luật đại cương|← Quay lại MOC]]
+# Sổ tay ôn thi cuối kỳ — `VNU.THL1057` (Cập nhật LMS 2025–2026)
 
-# Sổ tay ôn thi — Nhà nước và Pháp luật đại cương (`VNU.THL1057`)
-
-> [!tip] Dùng tờ này khi ôn thi Trắc nghiệm & Tình huống VNU
-> Tổng hợp toàn bộ các bảng so sánh dễ nhầm, mốc độ tuổi pháp lý, sơ đồ thứ bậc VBQPPL và Top 10 bẫy thi môn `THL1057`.
+> [!tip] Dùng trước ngày thi trắc nghiệm (`60%` điểm tổng kết)
+> Trang này cô đọng toàn bộ bảng so sánh, con số bắt buộc nhớ và **10 cái bẫy kinh điển của `THL1057`**, đã cập nhật theo **Luật 64/2025/QH15**, **Luật 87/2025/QH15** và mô hình **Bộ máy nhà nước 2025** trên LMS VNU.
 
 ---
 
-## 1. Bảng đối chiếu nhanh các khái niệm dễ nhầm
+## 1. Bảng nhớ nhanh 15 loại VBQPPL Việt Nam (Luật `64` & `87/2025/QH15`)
 
-| Cặp khái niệm | Điểm phân biệt cốt lõi |
-|---|---|
-| **Tính giai cấp vs Tính xã hội** | Giai cấp: bảo vệ lợi ích giai cấp thống trị; Xã hội: giải quyết công việc chung toàn cộng đồng |
-| **Quân chủ lập hiến vs Cộng hòa đại nghị** | Quân chủ lập hiến có Vua/Quốc vương thế tập; Cộng hòa đại nghị có Tổng thống do bầu cử theo nhiệm kỳ |
-| **Nhà nước Đơn nhất vs Liên bang** | Đơn nhất: 1 hệ thống luật & cơ quan quyền lực; Liên bang: 2 hệ thống luật (liên bang + bang) |
-| **Năng lực pháp luật vs Năng lực hành vi** | NLPL có từ lúc **sinh ra** (bình đẳng); NLHV phát triển dần theo **độ tuổi + nhận thức** |
-| **Sự biến vs Hành vi pháp lý** | Sự biến **không phụ thuộc ý chí** con người (bão, chết tự nhiên); Hành vi **do ý chí con người** |
-| **Tuân thủ vs Chấp hành pháp luật** | Tuân thủ = *không làm điều cấm* (thụ động); Chấp hành = *làm điều bắt buộc* (tích cực) |
-| **Chế tài vs Áp dụng pháp luật** | Chỉ **cơ quan/người có thẩm quyền** mới được thực hiện **Áp dụng pháp luật** |
-
----
-
-## 2. Bảng mốc độ tuổi pháp lý Việt Nam (CỰC HAY RA TRẮC NGHIỆM)
-
-| Độ tuổi | Ý nghĩa pháp lý |
-|---|---|
-| **Từ khi sinh ra** | Có **Năng lực pháp luật dân sự** |
-| **Đủ $14$ – dưới $16$ tuổi** | Chịu TN **Hình sự** với tội rất nghiêm trọng & đặc biệt nghiêm trọng (Điều 12 BLHS); Chịu TN **Hành chính** với lỗi cố ý (chỉ phạt cảnh cáo) |
-| **Đủ $15$ tuổi** | Độ tuổi tối thiểu tham gia quan hệ **Lao động** thông thường; tự giao dịch dân sự trừ bất động sản/động sản đăng ký |
-| **Đủ $16$ tuổi trở lên** | Chịu TN **Hình sự** với mọi tội phạm; Chịu TN **Hành chính** với mọi vi phạm hành chính |
-| **Đủ $18$ tuổi trở lên** | Đầy đủ **Năng lực hành vi dân sự**; Quyền **bầu cử**; Tuổi kết hôn đối với **Nữ** |
-| **Đủ $20$ tuổi trở lên** | Tuổi kết hôn đối với **Nam** |
-| **Đủ $21$ tuổi trở lên** | Quyền **ứng cử** vào Quốc hội và HĐND các cấp |
+| Thứ tự | Chủ thể ban hành | Tên VBQPPL được phép ban hành | Lưu ý "KHÔNG ĐƯỢC NHẦM" |
+| :-: | :--- | :--- | :--- |
+| 1 | Quốc hội / Trưng cầu ý dân | **Hiến pháp** | Cao nhất |
+| 2 | Quốc hội | **Bộ luật, Luật, Nghị quyết** | Quốc hội KHÔNG ra Pháp lệnh / Nghị định |
+| 3 | UBTVQH (+ ĐCT UBTƯ MTTQVN / Chính phủ) | **Pháp lệnh, Nghị quyết, Nghị quyết liên tịch** | Pháp lệnh thấp hơn Luật |
+| 4 | Chủ tịch nước | **Lệnh, Quyết định** | KHÔNG ra Thông tư hay Nghị định |
+| 5 | **Chính phủ** (+ ĐCT UBTƯ MTTQVN) | **Nghị định, Nghị quyết, Nghị quyết liên tịch** | **MỚI 2025:** Chính phủ có thêm **Nghị quyết QPPL** |
+| 6 | Thủ tướng Chính phủ | **Quyết định** | Thủ tướng KHÔNG ban hành Nghị định |
+| 7 | Hội đồng Thẩm phán TANDTC | **Nghị quyết** | Hướng dẫn xét xử |
+| 8 | Chánh án TANDTC / Viện trưởng VKSNDTC / Bộ trưởng, Thủ trưởng CQ ngang Bộ / Tổng KTNN | **Thông tư** | Tổng KTNN ban hành **Thông tư** |
+| 9 | Liên tịch giữa các chức danh mục 8 | **Thông tư liên tịch** | Theo luật hiện hành |
+| 10 | HĐND **cấp tỉnh** | **Nghị quyết** | — |
+| 11 | UBND **cấp tỉnh** | **Quyết định** | — |
+| 12 | **Chủ tịch UBND cấp tỉnh** | **Quyết định** | **MỚI 2025:** Chủ tịch UBND tỉnh có quyền ra QĐ QPPL |
+| 13 | CQĐP ở ĐVHC-KT đặc biệt | Văn bản QPPL | — |
+| 14 | HĐND **cấp xã / phường / đặc khu** | **Nghị quyết** | **ĐÃ BỎ CẤP HUYỆN** |
+| 15 | UBND **cấp xã / phường / đặc khu** | **Quyết định** | **ĐÃ BỎ CẤP HUYỆN** |
 
 ---
 
-## 3. Top 10 bẫy thi `VNU.THL1057`
+## 2. Sơ đồ Bộ máy Nhà nước 2025 (Nhớ bằng 3 con số)
 
-1. **"Chính phủ là cơ quan quyền lực nhà nước cao nhất"** $\to$ **SAI!** **Quốc hội** mới là cơ quan quyền lực nhà nước cao nhất; Chính phủ là cơ quan *hành chính* cao nhất và chấp hành của Quốc hội.
-2. **"Mọi quy phạm pháp luật đều phải thể hiện đủ cả 3 bộ phận Giả định–Quy định–Chế tài trong 1 điều luật"** $\to$ **SAI!** Nhiều điều luật chỉ viết 2 bộ phận, bộ phận thứ 3 có thể hiểu ngầm hoặc nằm ở điều luật khác.
-3. **"Người có Năng lực pháp luật thì đương nhiên có Năng lực hành vi"** $\to$ **SAI!** Trẻ sơ sinh có NLPL nhưng chưa có NLHV; người bị mất NLHV vẫn có NLPL.
-4. **"Mọi hành vi trái pháp luật đều là Vi phạm pháp luật"** $\to$ **SAI!** Phải hội đủ **4 dấu hiệu** (hành vi + trái luật + **có lỗi** + chủ thể có năng lực TNPL). Ví dụ người tâm thần đập phá tài sản hoặc sự kiện bất ngờ/phòng vệ chính đáng không có lỗi $\implies$ không phải VPPL.
-5. **"Vô ý vì quá tự tin cũng giống Cố ý gián tiếp"** $\to$ **SAI!** Cố ý gián tiếp là *để mặc* hậu quả xảy ra; Vô ý quá tự tin là *tin rằng hậu quả không xảy ra* hoặc sẽ ngăn được.
-6. **"Chủ thể áp dụng pháp luật có thể là bất kỳ công dân nào"** $\to$ **SAI!** Chỉ cơ quan nhà nước, nhà chức trách hoặc chủ thể được trao quyền mới được *Áp dụng pháp luật*.
-7. **"Hiến pháp do Quốc hội thông qua theo đa số quá bán (trên 50%)"** $\to$ **SAI!** Thông qua Hiến pháp phải có ít nhất **$2/3$ tổng số đại biểu Quốc hội** tán thành!
-8. **"Công dân có quyền sở hữu tư nhân đối với đất đai"** $\to$ **SAI!** Ở Việt Nam, đất đai thuộc sở hữu toàn dân; cá nhân/tổ chức chỉ có **quyền sử dụng đất**.
-9. **"Di chúc hợp pháp có quyền tước hoàn toàn quyền thừa kế của con nhỏ"** $\to$ **SAI!** Con chưa thành niên, cha, mẹ, vợ, chồng vẫn hưởng tối thiểu **$2/3$ suất theo pháp luật** (Điều 644 BLDS 2015).
-10. **"Nhà nước pháp quyền là một kiểu Nhà nước thứ 5 tiếp nối kiểu XHCN"** $\to$ **SAI!** Nhà nước pháp quyền không phải một kiểu nhà nước riêng mà là nguyên tắc/phương thức tổ chức quyền lực nhà nước tiến bộ.
+- **Chính quyền địa phương: `2` cấp** $\implies$ `Cấp tỉnh` (`HĐND`, `UBND`) $\longrightarrow$ `Cấp xã / phường / đặc khu` (`HĐND`, `UBND`). **(Bỏ cấp huyện!)**
+- **Hệ thống Tòa án & Viện kiểm sát: `3` cấp** $\implies$ `Tối cao` $\longrightarrow$ `Cấp tỉnh` $\longrightarrow$ **`Cấp khu vực`** (cùng hệ thống quân sự).
+- **Quốc hội vs Chính phủ vs Tòa án:** Quốc hội = quyền lực cao nhất, lập hiến/lập pháp; Chính phủ = cơ quan hành chính cao nhất, thực hiện quyền hành pháp; TAND = thực hiện quyền tư pháp.
 
 ---
 
-[[Bài tập tiêu biểu - Nhà nước và Pháp luật đại cương|Chuyển sang: Bộ 10 bài tập tình huống & tự luận chuẩn VNU →]]
+## 3. So sánh cốt lõi theo cặp (Hay hỏi trắc nghiệm)
+
+### 3.1. Ý thức pháp luật (Bài 5.1)
+- **Tâm lý pháp luật** (tình cảm, cảm xúc, thái độ tự phát) vs **Tư tưởng pháp luật** (hệ thống quan điểm, học thuyết khoa học, giữ vai trò **chủ đạo**).
+- Phân loại theo **cấp độ**: Thông thường — Lý luận — Nghề nghiệp.
+- Phân loại theo **chủ thể**: Cá nhân — Nhóm xã hội — Toàn xã hội.
+
+### 3.2. Thực hiện pháp luật vs Áp dụng pháp luật (Bài 4 & 5)
+| Hình thức | Kiểu quy phạm | Hành động | Chủ thể |
+| :--- | :--- | :--- | :--- |
+| Tuân thủ | Cấm đoán | Không làm điều cấm | Mọi chủ thể |
+| Thi hành | Bắt buộc | Chủ động làm nghĩa vụ | Mọi chủ thể |
+| Sử dụng | Trao quyền | Làm hoặc không làm quyền | Mọi chủ thể |
+| **Áp dụng** | Mọi loại | Ra quyết định cá biệt | **CHỈ CQNN / người có thẩm quyền** |
+
+### 3.3. Lỗi trong Vi phạm pháp luật (Bài 5.2)
+- **Cố ý trực tiếp:** Thấy trước hậu quả + **Mong muốn** xảy ra.
+- **Cố ý gián tiếp:** Thấy trước hậu quả + **Để mặc** xảy ra.
+- **Vô ý vì quá tự tin:** Thấy trước hậu quả + **Tin sẽ tránh được**.
+- **Vô ý do cẩu thả:** **Không thấy trước** (dù phải thấy và có thể thấy).
+
+---
+
+## 4. Top 10 bẫy trắc nghiệm kinh điển của `THL1057`
+
+1. **Bẫy "Nhà nước pháp quyền là một kiểu nhà nước":** **SAI!** Theo GS.TS Nguyễn Duy Quý (Bài 1 LMS), NNPQ là **một phương thức tổ chức quyền lực nhà nước tiến bộ**, không phải một kiểu nhà nước tách rời khỏi 4 kiểu nhà nước lịch sử.
+2. **Bẫy "Tổ chức xã hội ban hành pháp luật":** **SAI!** Chỉ Nhà nước mới ban hành pháp luật bắt buộc chung; tổ chức xã hội chỉ ban hành điều lệ/quy chế nội bộ.
+3. **Bẫy "Chính quyền địa phương 3 cấp / Văn bản của cấp huyện":** **SAI theo luật 2025!** Từ năm 2025, hệ thống CQĐP chỉ còn **cấp tỉnh** và **cấp xã/đặc khu**; Tòa án & Viện kiểm sát chuyển thành `TAND/VKSND khu vực`.
+4. **Bẫy "Chính phủ chỉ ban hành Nghị định":** **SAI theo Luật 64/2025/QH15!** Chính phủ ban hành cả **Nghị định** và **Nghị quyết** là VBQPPL; **Chủ tịch UBND cấp tỉnh** cũng ban hành **Quyết định** QPPL.
+5. **Bẫy "5 nguồn pháp luật ở VN thiếu Lẽ công bằng":** **NHỚ ĐỦ 5 NGUỒN** trong slide Bài 3: Luật viết (VBQPPL), Phong tục tập quán, Án lệ (`NQ 04/2019/NQ-HĐTP`), Điều ước quốc tế, và **Lẽ công bằng**.
+6. **Bẫy "Mọi quan hệ xã hội đều là quan hệ pháp luật":** **SAI!** Mọi QHPL đều là QHXH, nhưng không ngược lại.
+7. **Bẫy "Một sự kiện pháp lý chỉ làm phát sinh 1 QHPL":** **SAI!** Một SKPL có thể làm phát sinh **một hoặc nhiều** QHPL cùng lúc.
+8. **Bẫy "Trẻ sơ sinh chưa có năng lực pháp luật":** **SAI!** Trẻ sơ sinh **đã có Năng lực pháp luật** từ khi sinh ra (nhận thừa kế, quyền được khai sinh...), chỉ **chưa có Năng lực hành vi**.
+9. **Bẫy "Gây thiệt hại = Có lỗi = Vi phạm pháp luật":** **SAI!** Nếu rơi vào **6 trường hợp loại trừ** (Sự kiện bất ngờ, Phòng vệ chính đáng, Tình thế cấp thiết, Thi hành mệnh lệnh cấp trên, Rủi ro nghiên cứu KH&CN, Không có NLTN hình sự) thì **không bị coi là có lỗi / không phải VPPL**.
+10. **Bẫy "Kỷ luật viên chức có Hạ bậc lương / Giáng chức":** **SAI!** Theo slide `05b`: Viên chức **không** có hình thức Hạ bậc lương hay Giáng chức; Công chức không giữ chức vụ LĐ/QL có **Hạ bậc lương**, còn Công chức LĐ/QL mới có **Giáng chức, Cách chức**.
+
+---
+
+## Liên kết nhanh
+- [[MOC - Nhà nước và Pháp luật đại cương]]
+- [[Bài tập tiêu biểu - Nhà nước và Pháp luật đại cương]]

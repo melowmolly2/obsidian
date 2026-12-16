@@ -1,63 +1,115 @@
 ---
-title: Chương 4 - Quy phạm pháp luật và Quan hệ pháp luật
+title: Chương 4 - Quy phạm pháp luật, Quan hệ pháp luật và Thực hiện pháp luật
 tags:
-  - mon-hoc/nha-nuoc-phap-luat
-  - quy-pham-phap-luat
-  - quan-he-phap-luat
-created: 2026-12-16
+  - vnu
+  - thl1057
+  - bai-4
+  - qppl
+  - qhpl
 ---
 
-[[Chương 3 - Nguồn gốc, Bản chất, Thuộc tính và Hệ thống Pháp luật|← Chương trước]] | [[MOC - Nhà nước và Pháp luật đại cương|MOC]]
+# Bài 4 (Chương 4): Quy phạm pháp luật, Quan hệ pháp luật & Thực hiện pháp luật
 
-# Chương 4 — Quy phạm pháp luật & Quan hệ pháp luật
-
-> [!abstract] Trọng tâm (Trọng điểm thi phân tích tình huống `THL1057`)
-> Phân tách chính xác **3 bộ phận của Quy phạm pháp luật** (*Giả định, Quy định, Chế tài*), hiểu 3 yếu tố cấu thành **Quan hệ pháp luật** (*Chủ thể, Nội dung, Khách thể*), phân biệt **Năng lực pháp luật** với **Năng lực hành vi**, và nhận diện **Sự kiện pháp lý**.
+> [!abstract] Trọng tâm theo LMS VNU (`Bài 4`)
+> Nắm chắc **7 đặc điểm**, **cấu trúc 3 bộ phận** và **2 cách phân loại QPPL** (nội dung/thủ tục; điều chỉnh/bảo vệ/chuyên môn); **6 đặc điểm của Quan hệ pháp luật**, quan hệ giữa **QHPL và QHXH**, quy tắc **`01 Sự kiện pháp lý = 01 hoặc nhiều QHPL`**, và **4 hình thức Thực hiện pháp luật**.
 
 ---
 
 ## 1. Quy phạm pháp luật (QPPL)
 
-### 1.1. Khái niệm & Đặc điểm
-**QPPL** là quy tắc xử sự chung do Nhà nước đặt ra hoặc thừa nhận và bảo đảm thực hiện để điều chỉnh quan hệ xã hội theo định hướng nhất định.
+### 1.1. Khái niệm & Bảy (7) Đặc điểm của QPPL
+- **Quy phạm pháp luật** là quy tắc xử sự chung do Nhà nước đặt ra hoặc thừa nhận và bảo đảm thực hiện để điều chỉnh quan hệ xã hội theo định hướng nhất định.
+- **7 đặc điểm cơ bản trong slide LMS:**
+  1. Là **quy tắc xử sự chung** (không áp dụng cho một cá nhân cụ thể đơn lẻ mà cho mọi người rơi vào hoàn cảnh quy định).
+  2. Có tính **bắt buộc chung** đối với đối tượng điều chỉnh.
+  3. Được **áp dụng nhiều lần** trong thực tế cuộc sống (cho đến khi bị sửa đổi, bãi bỏ hoặc hết hiệu lực).
+  4. Do **cơ quan nhà nước hoặc cá nhân có thẩm quyền** ban hành/thừa nhận theo đúng trình tự, thủ tục.
+  5. Được **bảo đảm thực hiện bằng quyền lực nhà nước** (bao gồm biện pháp cưỡng chế).
+  6. Chứa đựng **ý chí của Nhà nước** và phản ánh quy luật khách quan.
+  7. Có **cơ cấu lô-gíc chặt chẽ** (Giả định – Quy định – Chế tài).
 
 ### 1.2. Cấu trúc 3 bộ phận của Quy phạm pháp luật
-| Bộ phận | Trả lời câu hỏi nào? | Ý nghĩa & Lưu ý khi phân tích điều luật |
-|---|---|---|
-| **1. Giả định** | **Ai? Trong điều kiện, hoàn cảnh, thời gian, địa điểm nào?** | Xác định phạm vi tác động của quy phạm (chủ thể + hoàn cảnh) |
-| **2. Quy định** | **Phải làm gì? Được làm gì? Không được làm gì? Làm như thế nào?** | Là **phần lõi** nêu quy tắc xử sự (dạng *dứt khoát*, *tùy nghi*, hoặc *cho phép*) |
-| **3. Chế tài** | **Nếu không làm đúng thì phải gánh chịu hậu quả bất lợi gì?** | Thể hiện biện pháp cưỡng chế của Nhà nước (*hình sự, hành chính, dân sự, kỷ luật*) |
 
-> [!tip] Lưu ý cực quan trọng khi làm bài thi tách 3 bộ phận QPPL
-> - Một **điều luật** trong văn bản **không nhất thiết** lúc nào cũng hiện diện đủ cả 3 bộ phận trên cùng một câu chữ (có thể chỉ có *Giả định + Quy định*, hoặc *Giả định + Chế tài* ẩn phần Quy định!).
-> - Ví dụ: *"Người nào cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác mà tỷ lệ tổn thương cơ thể từ 11% đến 30%... thì bị phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 06 tháng đến 03 năm."*
->   - **Giả định:** *"Người nào cố ý gây thương tích hoặc gây tổn hại cho sức khỏe của người khác mà tỷ lệ tổn thương cơ thể từ 11% đến 30%..."*
->   - **Chế tài:** *"...thì bị phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 06 tháng đến 03 năm."*
->   - **Quy định (ngầm định):** Không được xâm phạm sức khỏe, thân thể của người khác.
+```mermaid
+flowchart LR
+  GD["1. Giả định (Ai? Trong hoàn cảnh nào?)"]
+  QD["2. Quy định (Làm gì? Không được làm gì? Được làm gì?)"]
+  CT["3. Chế tài (Hậu quả pháp lý bất lợi nếu vi phạm?)"]
+
+  GD --> QD --> CT
+```
+
+| Bộ phận | Câu hỏi nhận diện | Ví dụ minh họa thực tế |
+| :--- | :--- | :--- |
+| **Giả định** | *Chủ thể nào? Thời gian, địa điểm, hoàn cảnh, điều kiện nào?* | *"Người nào dùng vũ lực, đe dọa dùng vũ lực ngay tức khắc..."* (Điều 168 BLHS) |
+| **Quy định** | *Phải làm gì? Không được làm gì? Được làm gì? Làm như thế nào?* | *(Ngầm định lệnh cấm: Không được cướp tài sản của người khác)* / *"Công dân có quyền tự do kinh doanh..."* |
+| **Chế tài** | *Hậu quả pháp lý bất lợi nào áp dụng khi không thực hiện đúng phần Quy định?* | *"...thì bị phạt tù từ 03 năm đến 10 năm."* |
+
+> [!tip] Lưu ý quan trọng khi xác định cấu trúc QPPL trong một điều luật
+> - Một điều luật **không nhất thiết phải có đầy đủ cả 3 bộ phận** hiển thị nguyên văn trên cùng một câu (có thể ẩn phần Quy định trong Luật Hình sự, hoặc phần Chế tài nằm ở điều luật/văn bản khác).
+> - Một điều luật có thể chứa **nhiều QPPL**, ngược lại một QPPL có thể tách nằm ở nhiều điều luật khác nhau.
+
+### 1.3. Hai (2) cách phân loại QPPL quan trọng trên LMS
+1. **Theo tính chất nội dung vs trình tự thực hiện:**
+   - **Quy phạm nội dung (vật chất):** Xác định quyền, nghĩa vụ, trách nhiệm pháp lý của chủ thể (VD: Bộ luật Dân sự, Bộ luật Hình sự).
+   - **Quy phạm thủ tục (hình thức / tố tụng):** Quy định trình tự, thủ tục để thực hiện quy phạm nội dung (VD: Bộ luật Tố tụng dân sự, Bộ luật Tố tụng hình sự).
+2. **Theo vai trò trong cơ chế điều chỉnh:**
+   - **Quy phạm điều chỉnh:** Quy định quyền và nghĩa vụ thông thường của các bên.
+   - **Quy phạm bảo vệ:** Quy định các biện pháp cưỡng chế, trách nhiệm pháp lý khi có vi phạm.
+   - **Quy phạm chuyên môn:** Định nghĩa khái niệm pháp lý, nguyên tắc chung, hiệu lực văn bản.
 
 ---
 
 ## 2. Quan hệ pháp luật (QHPL)
 
-**QHPL** là quan hệ xã hội được các quy phạm pháp luật điều chỉnh, trong đó các bên tham gia có **quyền và nghĩa vụ pháp lý** nhất định và được Nhà nước bảo đảm thực hiện.
+### 2.1. Khái niệm & Quan hệ với Quan hệ xã hội (QHXH)
+- **Quan hệ pháp luật** là quan hệ xã hội được các quy phạm pháp luật điều chỉnh, trong đó các bên tham gia có quyền và nghĩa vụ pháp lý nhất định được Nhà nước bảo đảm thực hiện.
+- **Mối quan hệ bao hàm (bẫy trắc nghiệm):** **Mọi QHPL đều là QHXH, nhưng KHÔNG phải mọi QHXH đều là QHPL** (tình bạn, tình yêu nam nữ chưa đăng ký kết hôn, quan hệ đồng nghiệp thuần túy... chỉ là QHXH, không phải QHPL).
 
-### 2.1. Ba yếu tố cấu thành Quan hệ pháp luật
-1. **Chủ thể của QHPL:** Cá nhân (công dân, người nước ngoài, người không quốc tịch) hoặc Tổ chức (có/không có tư cách pháp nhân) và Nhà nước (chủ thể đặc biệt), phải có **Năng lực chủ thể**.
-   - **Năng lực chủ thể = Năng lực pháp luật + Năng lực hành vi:**
-     | Thành phần | Định nghĩa | Thời điểm phát sinh & chấm dứt (đối với Cá nhân) |
-     |---|---|---|
-     | **Năng lực pháp luật (NLPL)** | Khả năng hưởng quyền và gánh nghĩa vụ do pháp luật quy định | Có từ khi **sinh ra** (thậm chí thai nhi được bảo lưu quyền thừa kế nếu sinh ra còn sống) và mất khi **chết**; mọi công dân bình đẳng về NLPL |
-     | **Năng lực hành vi (NLHV)** | Khả năng tự mình bằng hành vi của mình xác lập và thực hiện quyền, nghĩa vụ | Xuất hiện muộn hơn, phát triển dần theo **độ tuổi** và **khả năng nhận thức, làm chủ hành vi** (có thể bị hạn chế hoặc mất do bệnh tâm thần...) |
-   - **Tổ chức có tư cách Pháp nhân** cần đủ 4 điều kiện (Điều 74 Bộ luật Dân sự 2015): (1) Được thành lập hợp pháp; (2) Có cơ cấu tổ chức chặt chẽ; (3) Có tài sản độc lập và tự chịu trách nhiệm bằng tài sản đó; (4) Nhân danh mình tham gia quan hệ pháp luật một cách độc lập. *(Năng lực chủ thể của Pháp nhân phát sinh **đồng thời** từ lúc được thành lập hợp pháp và chấm dứt khi giải thể/phá sản).*
-2. **Nội dung của QHPL:** Gồm **Quyền chủ thể** (cách xử sự mà pháp luật *cho phép* thực hiện để bảo vệ lợi ích) và **Nghĩa vụ pháp lý** (cách xử sự *bắt buộc* phải thực hiện nếu không sẽ gánh hậu quả pháp lý).
-3. **Khách thể của QHPL:** Những **lợi ích vật chất, tinh thần hoặc hành vi** mà các chủ thể hướng tới khi tham gia quan hệ pháp luật (vd ngôi nhà trong hợp đồng mua bán, tính mạng/sức khỏe trong quan hệ hình sự, dịch vụ vận chuyển).
+### 2.2. Sáu (6) Đặc điểm của Quan hệ pháp luật
+1. Là một dạng **quan hệ tư tưởng – ý chí** (phát sinh trên nền tảng ý chí của Nhà nước và thường có sự tham gia ý chí của các chủ thể).
+2. Xuất hiện trên **cơ sở quy phạm pháp luật**.
+3. Nội dung bao gồm **quyền và nghĩa vụ pháp lý** tương ứng của các bên.
+4. Được **bảo đảm thực hiện bằng Nhà nước** (kể cả cưỡng chế).
+5. Mang tính **cá biệt, xác định** (luôn gắn với những chủ thể, thời gian, đối tượng cụ thể).
+6. **Phát sinh, thay đổi, chấm dứt** thông qua **Sự kiện pháp lý**.
 
-### 2.2. Sự kiện pháp lý (làm phát sinh, thay đổi hoặc chấm dứt QHPL)
-- **Sự biến pháp lý:** Sự kiện xảy ra **không phụ thuộc vào ý chí con người** nhưng pháp luật gắn hậu quả pháp lý với nó (vd: thiên tai làm hủy hoại tài sản thế chấp, cái chết tự nhiên làm mở thừa kế).
-- **Hành vi pháp lý:** Sự kiện xảy ra **phụ thuộc vào ý chí con người**, chia thành:
-  - *Hành vi hợp pháp* (ký kết hợp đồng, đăng ký kết hôn, lập di chúc).
-  - *Hành vi bất hợp pháp / trái pháp luật* (trộm cắp, vượt đèn đỏ, vi phạm hợp đồng).
+### 2.3. Ba (3) Thành phần cấu thành Quan hệ pháp luật
+
+1. **Chủ thể QHPL:** Cá nhân, tổ chức đáp ứng đủ **Năng lực chủ thể** = **Năng lực pháp luật (NLPL)** + **Năng lực hành vi (NLHV)**:
+   - **NLPL:** Khả năng *có quyền và nghĩa vụ pháp lý* (cá nhân: có từ khi sinh ra, chấm dứt khi chết; pháp nhân: từ khi thành lập hợp pháp đến khi chấm dứt).
+   - **NLHV:** Khả năng *bằng hành vi của mình* xác lập, thực hiện quyền và nghĩa vụ pháp lý (gắn với độ tuổi và tình trạng nhận thức/điều khiển hành vi).
+   - *Phân biệt:* Đứa trẻ sơ sinh **có NLPL đầy đủ** (có thể thừa kế tài sản) nhưng **chưa có NLHV** (phải thông qua người đại diện theo pháp luật).
+2. **Nội dung QHPL:** Tổng thể **Quyền chủ thể** (khả năng xử sự được phép, yêu cầu bên kia thực hiện hoặc yêu cầu Nhà nước bảo vệ) và **Nghĩa vụ pháp lý** (cách xử sự bắt buộc phải thực hiện, nếu không sẽ gánh chịu bất lợi).
+3. **Khách thể QHPL:** Cái mà các bên tham gia QHPL hướng tới (lợi ích vật chất, lợi ích phi vật chất/nhân thân, hành vi dịch vụ...).
+
+### 2.4. Sự kiện pháp lý & Quy tắc `01 SKPL = 01 hoặc nhiều QHPL`
+- **Sự kiện pháp lý (SKPL):** Những sự kiện thực tế xảy ra phù hợp với điều kiện dự liệu trong phần Giả định của QPPL, làm **phát sinh, thay đổi hoặc chấm dứt** QHPL.
+- **Phân loại theo dấu hiệu ý chí:**
+  - **Sự biến pháp lý:** Không phụ thuộc vào ý chí con người (*thiên tai, bão lũ, cái chết tự nhiên, hết thời hiệu*).
+  - **Hành vi pháp lý:** Phụ thuộc ý chí con người, gồm **hành vi hợp pháp** (ký hợp đồng, đăng ký kết hôn) và **hành vi bất hợp pháp** (trộm cắp, vượt đèn đỏ).
+
+> [!example] Tình huống phân biệt từ Slide VNU (`Bài 4` Slide 29)
+> - **Tình huống 1:** *Con chó của anh A chạy ra phố cắn ông Quân bị thương.* $\implies$ **Có phải SKPL không? CÓ!** Hành vi thả rông / thiếu kiểm soát vật nuôi gây thiệt hại làm phát sinh **QHPL bồi thường thiệt hại ngoài hợp đồng** (và có thể cả **QHPL xử phạt vi phạm hành chính** giữa cơ quan có thẩm quyền và anh A).
+> - **Tình huống 2:** *Hai con chó hoang cắn nhau trong rừng sâu không thuộc sở hữu/quản lý của ai.* $\implies$ **KHÔNG phải SKPL**, vì không liên quan đến quyền, nghĩa vụ hay trách nhiệm của bất kỳ chủ thể pháp luật nào.
+> - **Quy tắc nhớ nhanh:** **Một (01) sự kiện pháp lý có thể làm phát sinh MỘT hoặc NHIỀU quan hệ pháp luật cùng lúc!** (VD: một vụ tai nạn giao thông làm phát sinh QHPL hành chính/hình sự với Nhà nước + QHPL dân sự bồi thường thiệt hại với nạn nhân + QHPL bảo hiểm...).
 
 ---
 
-[[Chương 5 - Thực hiện pháp luật, Vi phạm pháp luật và Trách nhiệm pháp lý|Tiếp theo: Chương 5 - Thực hiện pháp luật, Vi phạm pháp luật & Trách nhiệm pháp lý →]]
+## 3. Khái quát Thực hiện pháp luật (Tiếp nối sang Bài 5)
+
+**Thực hiện pháp luật** là quá trình hoạt động có mục đích làm cho các quy định của pháp luật đi vào cuộc sống, trở thành hành vi thực tế hợp pháp của các chủ thể.
+
+| Hình thức | Tính chất quy phạm | Hành vi của chủ thể | Chủ thể thực hiện |
+| :--- | :--- | :--- | :--- |
+| **1. Tuân thủ pháp luật** | Quy phạm **cấm đoán** | **Không làm** điều pháp luật cấm (thụ động) | Mọi cá nhân, tổ chức |
+| **2. Thi hành (chấp hành) pháp luật** | Quy phạm **bắt buộc** | **Chủ động làm** điều pháp luật buộc phải làm (nộp thuế, đội mũ bảo hiểm, NVQS) | Mọi cá nhân, tổ chức |
+| **3. Sử dụng (vận dụng) pháp luật** | Quy phạm **trao quyền** | **Có quyền làm hoặc không làm** tùy ý chí (khiếu nại, kết hôn, khởi kiện, lập di chúc) | Mọi cá nhân, tổ chức |
+| **4. Áp dụng pháp luật** | Mọi loại QPPL | **Ra quyết định cá biệt** để tổ chức cho chủ thể khác thực hiện hoặc xử lý vi phạm | **CHỈ cơ quan nhà nước / người có thẩm quyền** |
+
+---
+
+## Liên kết ôn tập
+- Bài trước: [[Chương 3 - Nguồn gốc, Bản chất, Thuộc tính và Hệ thống Pháp luật]]
+- Bài tiếp theo: [[Chương 5 - Thực hiện pháp luật, Vi phạm pháp luật và Trách nhiệm pháp lý]]
+- Luyện tập: [[Bài tập tiêu biểu - Nhà nước và Pháp luật đại cương]]

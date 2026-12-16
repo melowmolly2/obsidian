@@ -1,95 +1,131 @@
 ---
-title: Chương 2 - Kiểu, Hình thức Nhà nước và Bộ máy Nhà nước CHXHCN Việt Nam
+title: Chương 2 - Bộ máy (Cập nhật 2025), Chức năng và Hình thức Nhà nước
 tags:
-  - mon-hoc/nha-nuoc-phap-luat
+  - vnu
+  - thl1057
+  - bai-2
+  - bo-may-nha-nuoc-2025
   - hinh-thuc-nha-nuoc
-  - bo-may-nha-nuoc-viet-nam
-created: 2026-12-16
 ---
 
-[[Chương 1 - Nguồn gốc, Bản chất, Đặc trưng và Chức năng của Nhà nước|← Chương trước]] | [[MOC - Nhà nước và Pháp luật đại cương|MOC]]
+# Bài 2 (Chương 2): Bộ máy Nhà nước (Cập nhật 2025), Chức năng và Hình thức Nhà nước
 
-# Chương 2 — Kiểu, Hình thức Nhà nước & Bộ máy Nhà nước CHXHCN Việt Nam
-
-> [!abstract] Trọng tâm
-> Phân biệt 4 **kiểu Nhà nước** trong lịch sử, phân tích chuẩn xác **3 yếu tố của Hình thức Nhà nước** (*Chính thể – Cấu trúc – Chế độ chính trị*), khái niệm **Nhà nước pháp quyền** và sơ đồ tổ chức **Bộ máy Nhà nước CHXHCN Việt Nam** theo Hiến pháp 2013.
-
----
-
-## 1. Kiểu Nhà nước
-
-- **Kiểu Nhà nước** là tổng thể những dấu hiệu cơ bản, đặc thù của một nhóm nhà nước phản ánh bản chất giai cấp và điều kiện tồn tại trong một **hình thái kinh tế – xã hội** nhất định.
-- **4 kiểu Nhà nước trong lịch sử:**
-  1. Nhà nước **Chủ nô**
-  2. Nhà nước **Phong kiến**
-  3. Nhà nước **Tư sản**
-  4. Nhà nước **Xã hội chủ nghĩa (XHCN)** *(kiểu nhà nước kiểu mới, bản chất của nhân dân lao động, mang tính xã hội rộng lớn và hướng tới tự tiêu vong khi xã hội không còn giai cấp)*.
+> [!warning] CẬP NHẬT TRỌNG TÂM NĂM 2025 (THEO SLIDE VNU LMS)
+> Khác với các giáo trình cũ trước năm 2025, **Bộ máy Nhà nước CHXHCN Việt Nam hiện nay** theo slide cập nhật 2025 của Trường Đại học Luật – ĐHQGHN đã chuyển sang:
+> 1. **Chính quyền địa phương 2 cấp (BỎ CẤP HUYỆN):** chỉ còn **Cấp tỉnh** (`HĐND tỉnh`, `UBND tỉnh`) và **Cấp xã / đặc khu** (`HĐND xã`, `UBND xã`).
+> 2. **Tòa án nhân dân và Viện kiểm sát nhân dân tổ chức 3 cấp mới:** Tối cao $\to$ Cấp tỉnh $\to$ **Cấp khu vực** (`TAND khu vực`, `VKSND khu vực`, thay thế TAND/VKSND cấp huyện trước đây).
 
 ---
 
-## 2. Hình thức Nhà nước (3 yếu tố cấu thành)
+## 1. Bộ máy Nhà nước CHXHCN Việt Nam hiện nay (Cập nhật 2025)
 
-> [!important] Câu hỏi trắc nghiệm kinh điển của VNU
-> Hình thức Nhà nước được tạo thành từ **3 yếu tố**: (1) Hình thức chính thể, (2) Hình thức cấu trúc nhà nước, và (3) Chế độ chính trị.
+**Bộ máy nhà nước** là hệ thống các cơ quan nhà nước từ Trung ương xuống địa phương được tổ chức và hoạt động theo những nguyên tắc chung thống nhất, tạo thành cơ chế đồng bộ thực hiện các chức năng, nhiệm vụ của Nhà nước.
 
-### 2.1. Hình thức chính thể (cách tổ chức, trình tự lập ra các cơ quan quyền lực tối cao)
-- **Chính thể Quân chủ:** Quyền lực tối cao tập trung toàn bộ hoặc một phần trong tay **người đứng đầu (Vua / Quốc vương)** và thường chuyển giao theo nguyên tắc **thế tập (cha truyền con nối)**:
-  - *Quân chủ tuyệt đối (chuyên chế):* Vua nắm trọn quyền lập pháp, hành pháp, tư pháp (vd các quốc gia phong kiến, Brunei, Ả Rập Xê Út).
-  - *Quân chủ hạn chế (lập hiến):* Quyền lực của Vua bị giới hạn bởi Hiến pháp và Nghị viện; Vua chủ yếu mang tính biểu tượng ("trị vì nhưng không cai trị", vd Anh, Nhật Bản, Thái Lan).
-- **Chính thể Cộng hòa:** Quyền lực tối cao thuộc về cơ quan được **bầu ra** trong một **nhiệm kỳ** nhất định:
-  - *Cộng hòa Tổng thống:* Tổng thống vừa là Nguyên thủ quốc gia vừa là người đứng đầu Chính phủ (Hành pháp), do dân bầu (gián tiếp/trực tiếp), độc lập tương đối với Nghị viện, không có Thủ tướng (vd Mỹ).
-  - *Cộng hòa Đại nghị:* Nghị viện giữ vai trò trung tâm, Chính phủ (do Thủ tướng đứng đầu) được lập từ đảng chiếm đa số trong Nghị viện và chịu trách nhiệm trước Nghị viện; Tổng thống chủ yếu mang tính lễ nghi (vd Đức, Ý, Ấn Độ).
-  - *Cộng hòa Hỗn hợp (Lưỡng tính):* Kết hợp yếu tố Tổng thống (Tổng thống do dân bầu có thực quyền) và Đại nghị (có Thủ tướng đứng đầu Chính phủ chịu trách nhiệm trước Nghị viện, vd Pháp, Nga).
-  - *Cộng hòa XHCN (Cộng hòa dân chủ nhân dân):* Toàn bộ quyền lực thuộc về nhân dân thông qua cơ quan đại diện cao nhất do nhân dân bầu ra (Quốc hội).
-
-### 2.2. Hình thức cấu trúc nhà nước (tổ chức theo lãnh thổ & quan hệ Trung ương – Địa phương)
-- **Nhà nước Đơn nhất:** Có **một chủ quyền duy nhất**, một hệ thống Hiến pháp và pháp luật thống nhất, một hệ thống cơ quan nhà nước từ Trung ương xuống Địa phương (vd Việt Nam, Pháp, Nhật Bản).
-- **Nhà nước Liên bang:** Được hợp thành từ nhiều **bang (nước thành viên)**; có 2 hệ thống cơ quan quyền lực nhà nước và 2 hệ thống pháp luật (liên bang và từng bang), nhưng chỉ có 1 chủ quyền chung về đối ngoại (vd Hoa Kỳ, Đức, Ấn Độ, Nga).
-
-### 2.3. Chế độ chính trị (phương pháp thực hiện quyền lực nhà nước)
-- **Chế độ Dân chủ:** Nhân dân tham gia trực tiếp hoặc gián tiếp vào quản lý nhà nước, thừa nhận quyền tự do công dân (dân chủ trực tiếp & dân chủ đại diện).
-- **Chế độ Phản dân chủ (Độc tài / Phát xít / Chuyên chế):** Quyền lực tập trung tuyệt đối vào một cá nhân hoặc nhóm nhỏ, hạn chế/triệt tiêu tự do dân chủ, dùng bạo lực đàn áp là chủ yếu.
-
----
-
-## 3. Nhà nước pháp quyền & Quyền con người
-
-- **Nhà nước pháp quyền:** Không phải một *kiểu* nhà nước riêng biệt mà là phương thức tổ chức quyền lực nhà nước tiến bộ, với các đặc trưng:
-  - Thượng tôn Hiến pháp và pháp luật (Nhà nước cũng bị ràng buộc bởi pháp luật).
-  - Công nhận, tôn trọng, bảo vệ và bảo đảm **Quyền con người, quyền công dân**.
-  - Quyền lực nhà nước được phân công, phối hợp và kiểm soát chặt chẽ giữa lập pháp – hành pháp – tư pháp.
-  - Tính độc lập của Tòa án trong xét xử.
-
----
-
-## 4. Bộ máy Nhà nước CHXHCN Việt Nam (theo Hiến pháp 2013)
-
-- **Nguyên tắc tổ chức cốt lõi:** Quyền lực nhà nước là **thống nhất**, có sự **phân công, phối hợp, kiểm soát** giữa các cơ quan nhà nước trong việc thực hiện các quyền **lập pháp, hành pháp, tư pháp**; nguyên tắc tập trung dân chủ; Đảng Cộng sản Việt Nam lãnh đạo Nhà nước và xã hội (Điều 4 Hiến pháp 2013).
+### 1.1. Sơ đồ tổ chức mới từ năm 2025 (2 cấp CQĐP & 3 cấp TA/VKS)
 
 ```mermaid
-flowchart TB
-    ND["Nhân dân (Chủ thể tối cao của quyền lực)"] --> QH["Quốc hội (Lập pháp & Giám sát tối cao)"]
-    ND --> HDND["HĐND các cấp (Quyền lực nhà nước ở địa phương)"]
+flowchart TD
+  QH["Quốc hội (Lập hiến, Lập pháp, Giám sát tối cao)"]
+  UBTV["Ủy ban Thường vụ Quốc hội"]
+  CTN["Chủ tịch nước (Nguyên thủ quốc gia)"]
+  CP["Chính phủ (Hành pháp & Hành chính cao nhất)"]
+  TANDTC["TAND Tối cao (Xét xử cao nhất)"]
+  VKSNDTC["VKSND Tối cao (Công tố & Kiểm sát tư pháp)"]
+  KTNN["Kiểm toán Nhà nước"]
 
-    QH --> CTN["Chủ tịch nước (Nguyên thủ quốc gia)"]
-    QH --> CP["Chính phủ (Hành pháp & Hành chính cao nhất)"]
-    QH --> TAND["TAND Tối cao (Xét xử / Tư pháp)"]
-    QH --> VKS["VKSND Tối cao (Thực hành quyền công tố & Kiểm sát)"]
-    QH --> KTNN["Kiểm toán Nhà nước & Hội đồng Bầu cử Quốc gia"]
+  TAND_T["TAND cấp Tỉnh"]
+  VKSND_T["VKSND cấp Tỉnh"]
+  TAND_KV["TAND Khu vực (thay cấp huyện)"]
+  VKSND_KV["VKSND Khu vực (thay cấp huyện)"]
 
-    CP --> UBND["UBND các cấp (Chấp hành của HĐND, Hành chính địa phương)"]
-    HDND --> UBND
+  HDND_T["HĐND cấp Tỉnh (Cấp 1 ĐP)"]
+  UBND_T["UBND cấp Tỉnh (Cấp 1 ĐP)"]
+  HDND_X["HĐND cấp Xã / Đặc khu (Cấp 2 ĐP)"]
+  UBND_X["UBND cấp Xã / Đặc khu (Cấp 2 ĐP)"]
+
+  QH --> UBTV
+  QH --> CTN
+  QH --> CP
+  QH --> TANDTC
+  QH --> VKSNDTC
+  QH --> KTNN
+
+  TANDTC --> TAND_T --> TAND_KV
+  VKSNDTC --> VKSND_T --> VKSND_KV
+
+  QH -. "Giám sát & chỉ đạo" .- HDND_T
+  CP --> UBND_T
+  HDND_T --> UBND_T
+  HDND_T --> HDND_X
+  UBND_T --> UBND_X
+  HDND_X --> UBND_X
 ```
 
-| Cơ quan | Vị trí hiến định & Chức năng chính |
-|---|---|
-| **Quốc hội** | Cơ quan **đại biểu cao nhất** của Nhân dân, cơ quan **quyền lực nhà nước cao nhất**; thực hiện quyền **lập hiến, lập pháp**, quyết định vấn đề quan trọng của đất nước và **giám sát tối cao** |
-| **Chủ tịch nước** | **Nguyên thủ quốc gia**, thay mặt nước CHXHCN Việt Nam về đối nội và đối ngoại; thống lĩnh lực lượng vũ trang nhân dân |
-| **Chính phủ** | Cơ quan **hành chính nhà nước cao nhất**, thực hiện **quyền hành pháp**, là cơ quan **chấp hành của Quốc hội** (Thủ tướng do Quốc hội bầu trong số đại biểu Quốc hội) |
-| **Tòa án nhân dân (TAND)** | Cơ quan **xét xử**, thực hiện **quyền tư pháp** (bảo vệ công lý, quyền con người, quyền công dân) |
-| **Viện kiểm sát nhân dân (VKSND)** | Thực hành **quyền công tố** và **kiểm sát hoạt động tư pháp** |
-| **HĐND & UBND các cấp** | **HĐND** là cơ quan quyền lực nhà nước ở địa phương (do dân địa phương bầu); **UBND** do HĐND cùng cấp bầu, là cơ quan chấp hành của HĐND và cơ quan hành chính ở địa phương |
+### 1.2. Vị trí, vai trò 4 nhánh cơ quan chủ chốt ở Trung ương
+1. **Quốc hội:** Cơ quan đại biểu cao nhất của Nhân dân, **cơ quan quyền lực nhà nước cao nhất**; thực hiện quyền lập hiến, lập pháp, quyết định các vấn đề quan trọng của đất nước và giám sát tối cao.
+2. **Chủ tịch nước:** Người đứng đầu Nhà nước (**nguyên thủ quốc gia**), thay mặt nước CHXHCN Việt Nam về đối nội và đối ngoại.
+3. **Chính phủ:** Cơ quan hành chính nhà nước cao nhất, **thực hiện quyền hành pháp**, là cơ quan chấp hành của Quốc hội.
+4. **Tòa án nhân dân & Viện kiểm sát nhân dân:**
+   - **TAND** là cơ quan xét xử, **thực hiện quyền tư pháp** (gồm TAND Tối cao $\to$ TAND cấp tỉnh $\to$ **TAND khu vực**, cùng Tòa án quân sự).
+   - **VKSND** thực hành quyền công tố và kiểm sát hoạt động tư pháp (gồm VKSND Tối cao $\to$ VKSND cấp tỉnh $\to$ **VKSND khu vực**, cùng VKS quân sự).
+
+### 1.3. Năm (5) Nguyên tắc tổ chức và hoạt động (Hiến pháp 2013)
+1. **Quyền lực nhà nước thuộc về Nhân dân** (tất cả quyền lực bắt nguồn từ Nhân dân).
+2. **Đảng Cộng sản Việt Nam lãnh đạo** Nhà nước và xã hội (Điều 4 Hiến pháp 2013).
+3. **Tập trung dân chủ** (kết hợp chỉ đạo tập trung thống nhất từ Trung ương với phát huy sáng kiến, tự chủ của địa phương; thiểu số phục tùng đa số, cấp dưới phục tùng cấp trên).
+4. **Phân công, phối hợp và kiểm soát** quyền lực giữa các cơ quan lập pháp, hành pháp, tư pháp trên nền tảng quyền lực nhà nước thống nhất.
+5. **Pháp chế xã hội chủ nghĩa** (tổ chức và hoạt động theo đúng Hiến pháp và pháp luật).
 
 ---
 
-[[Chương 3 - Nguồn gốc, Bản chất, Thuộc tính và Hệ thống Pháp luật|Tiếp theo: Chương 3 - Nguồn gốc, Bản chất, Thuộc tính & Hệ thống Pháp luật →]]
+## 2. Chức năng của Nhà nước
+
+- **Khái niệm:** Là những phương hướng, phương diện hoạt động cơ bản của Nhà nước, thể hiện bản chất nhà nước và nhằm thực hiện những mục tiêu, nhiệm vụ đặt ra cho nhà nước trong từng giai đoạn phát triển.
+- **Phân loại kinh điển:** Chức năng **đối nội** (quản lý kinh tế, xã hội, trật tự bên trong) và chức năng **đối ngoại** (bảo vệ Tổ quốc, hợp tác quốc tế, ngoại giao).
+
+### Năm (5) Chức năng chủ yếu của Nhà nước CHXHCN Việt Nam hiện nay (Slide VNU)
+1. **Chức năng kinh tế:** Định hướng phát triển kinh tế thị trường định hướng XHCN, hoàn thiện thể chế, quản lý vĩ mô, bảo vệ quyền tự do kinh doanh.
+2. **Chức năng xã hội:** Phát triển giáo dục, y tế, khoa học – công nghệ, văn hóa, bảo đảm an sinh xã hội và bảo vệ môi trường.
+3. **Chức năng bảo vệ quyền con người, quyền và lợi ích hợp pháp của công dân:** Ghi nhận, tôn trọng, bảo vệ và bảo đảm thực thi các quyền hiến định.
+4. **Chức năng chính trị:** Tổ chức thực hiện quyền làm chủ của nhân dân, giữ vững ổn định chính trị và vai trò lãnh đạo của Đảng.
+5. **Chức năng bảo đảm quốc phòng, an ninh và mở rộng quan hệ đối ngoại:** Giữ vững độc lập, chủ quyền, toàn vẹn lãnh thổ; chủ động hội nhập quốc tế sâu rộng.
+
+---
+
+## 3. Hình thức Nhà nước & Kiểu Nhà nước
+
+### 3.1. Kiểu Nhà nước (theo Học thuyết hình thái kinh tế - xã hội)
+Bốn kiểu nhà nước kế tiếp nhau trong lịch sử dựa trên cơ sở kinh tế và bản chất giai cấp:
+1. **Nhà nước chủ nô** (sở hữu tư nhân của chủ nô đối với tư liệu sản xuất và nô lệ).
+2. **Nhà nước phong kiến** (sở hữu của địa chủ/quý tộc đối với ruộng đất).
+3. **Nhà nước tư sản** (sở hữu tư nhân tư bản chủ nghĩa về tư liệu sản xuất).
+4. **Nhà nước xã hội chủ nghĩa** (kiểu nhà nước cuối cùng trong lịch sử, nền tảng công hữu các tư liệu sản xuất chủ yếu, quyền lực thuộc về nhân dân).
+
+### 3.2. Hình thức Nhà nước — Hai (2) thành tố chính (và yếu tố bổ trợ)
+
+Theo tài liệu bài giảng LMS VNU (`02b_bai2_hinh_thuc.txt`), **Hình thức nhà nước** trả lời câu hỏi *"quyền lực nhà nước được tổ chức và thực hiện như thế nào?"*, gồm **2 yếu tố cấu trúc cốt lõi** (cùng **chế độ chính trị** là phương pháp thực hiện quyền lực):
+
+#### A. Hình thức chính thể (Cách thức tổ chức cơ quan quyền lực tối cao ở Trung ương)
+
+| Chính thể | Đặc điểm nhận diện | Phân loại chi tiết | Ví dụ tiêu biểu |
+| :--- | :--- | :--- | :--- |
+| **Quân chủ** | Nguyên thủ (Vua/Hoàng đế) nắm giữ ngôi vị chủ yếu theo **thế tập** (cha truyền con nối), suốt đời. | - **Quân chủ tuyệt đối:** Vua nắm toàn quyền lập pháp, hành pháp, tư pháp.<br>- **Quân chủ hạn chế (lập hiến):** Quyền vua bị Hiến pháp giới hạn, chia thành **Nhị nguyên** (Vua còn thực quyền hành pháp) và **Đại nghị** (Vua chỉ mang tính biểu tượng, Nghị viện & Chính phủ cầm quyền). | - Tuyệt đối: Ả Rập Xê Út, Brunei.<br>- Đại nghị: Anh, Nhật Bản, Thái Lan.<br>- Nhị nguyên: Ma-rốc, Jordan (mức độ). |
+| **Cộng hòa** | Cơ quan quyền lực tối cao do **bầu cử** trong nhiệm kỳ nhất định. | - **Cộng hòa quý tộc** vs **Cộng hòa dân chủ**.<br>- Trong CH dân chủ hiện đại chia 3 biến thể:<br>  1. **CH Đại nghị:** Nghị viện thành lập Chính phủ; Tổng thống ít thực quyền (Đức, Ý).<br>  2. **CH Tổng thống:** Hành pháp – Lập pháp tách bạch; Tổng thống vừa là nguyên thủ vừa đứng đầu Chính phủ (Mỹ).<br>  3. **CH Hỗn hợp (Lưỡng tính):** Kết hợp cả hai; Tổng thống do dân bầu có thực quyền lớn nhưng vẫn có Thủ tướng chịu trách nhiệm trước Nghị viện (Pháp, Nga). | Đức, Mỹ, Pháp, Nga, Việt Nam (CH XHCN). |
+
+#### B. Hình thức cấu trúc nhà nước (Cách thức phân chia lãnh thổ & quan hệ Trung ương - Địa phương)
+1. **Nhà nước đơn nhất:** Có một chủ quyền duy nhất, một Hiến pháp, một hệ thống pháp luật thống nhất và một hệ thống cơ quan nhà nước thống nhất từ trung ương xuống địa phương (Việt Nam, Pháp, Nhật Bản).
+2. **Nhà nước liên bang:** Do hai hay nhiều bang (quốc gia thành viên) hợp thành; có 2 hệ thống cơ quan nhà nước (liên bang và từng bang), 2 hệ thống pháp luật và hiến pháp (Mỹ, Đức, Nga, Ấn Độ).
+
+> [!tip] Phân biệt bẫy thi kinh điển: "Nhà nước liên minh" vs "Liên minh các nhà nước"
+> - **Nhà nước liên minh (Confederation):** Sự liên kết tạm thời giữa một số quốc gia độc lập nhằm mục đích chung nhất định (quân sự, kinh tế...) mà mỗi thành viên vẫn giữ chủ quyền hoàn toàn — thường có xu hướng tan rã hoặc chuyển thành liên bang (VD lịch sử: Mỹ 1777–1787, Thụy Sĩ trước 1848).
+> - **Liên minh các nhà nước / Tổ chức liên chính phủ quốc tế:** KHÔNG phải một nhà nước mà là **tổ chức quốc tế** dựa trên điều ước giữa các quốc gia có chủ quyền, như **LHQ (UN), Liên minh châu Âu (EU), ASEAN**. Đừng nhầm EU hay ASEAN là một "nhà nước liên bang" hay "nhà nước liên minh"!
+
+#### C. Chế độ chính trị
+- Là tổng thể các **phương pháp, thủ đoạn** mà nhà nước sử dụng để thực hiện quyền lực nhà nước: **Phương pháp dân chủ** (bầu cử tự do, đối thoại, thuyết phục, công khai minh bạch) và **Phương pháp phản dân chủ** (độc tài, phát xít, quân phiệt, đàn áp bạo lực).
+
+---
+
+## Liên kết ôn tập
+- Bài trước: [[Chương 1 - Nguồn gốc, Bản chất, Đặc trưng và Chức năng của Nhà nước]]
+- Bài tiếp theo: [[Chương 3 - Nguồn gốc, Bản chất, Thuộc tính và Hệ thống Pháp luật]]
+- Luyện tập: [[Bài tập tiêu biểu - Nhà nước và Pháp luật đại cương]]
