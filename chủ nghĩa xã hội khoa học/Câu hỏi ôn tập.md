@@ -1,5 +1,6 @@
 # CÂU HỎI ÔN TẬP
 
+- **Bản đồ môn học:** [[MOC - Chủ nghĩa xã hội khoa học]]
 - **Môn học:** Chủ nghĩa xã hội khoa học
 - **Số tín chỉ:** 2
 - **Đối tượng:** Sinh viên ĐHQGHN

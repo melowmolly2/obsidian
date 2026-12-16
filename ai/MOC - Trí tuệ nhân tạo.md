@@ -64,6 +64,7 @@ flowchart TD
 | [[Bài 9 - Học máy, Học sâu và Học tăng cường]] | Học có giám sát (Decision Tree, Entropy/IG, Overfitting/CV, Linear/Logistic, kNN, SVM, Boosting/Random Forest), Học thống kê (MLE, MAP, Bayesian, EM), Deep Learning (MLP, Backprop, CNN, RNN/LSTM, Transformer/Attention), Reinforcement Learning (Passive ADP/TD, Active SARSA/Q-Learning, Function Approx, Policy Gradient, IRL) | AIMA Ch 19–23 |
 | [[Bài 10 - Đạo đức, An toàn AI và Ứng dụng (NLP - Vision - Robotics)]] | NLP (n-gram, CFG/CYK, Embeddings, Seq2Seq, LLM/BERT), Computer Vision, Robotics; Đạo đức & An toàn AI (Value Alignment, Gorilla & King Midas problems, Bias, Transparency, Privacy, Lethal Autonomous Weapons) | ĐMT Nhập môn + AIMA Ch 24–29 |
 | [[Sổ tay ôn thi - Trí tuệ nhân tạo]] | Bảng tra cứu độ phức tạp & tính chất thuật toán, Công thức cốt lõi, Quy trình giải từng dạng tự luận thi VNU-UET và bẫy sai kinh điển | Toàn môn |
+| [[Bài tập tiêu biểu - Trí tuệ nhân tạo]] | Bộ **12 bài tập tự luận tiêu biểu** kèm lời giải từng bước (PEAS, BFS/UCS/$A^*$, SA/GA, AC-3, Alpha–Beta, Phân giải Mệnh đề & FOL, MYCIN CF, Mạng Bayes, VPI/MDP, Logic mờ) | Toàn môn |
 
 ---
 

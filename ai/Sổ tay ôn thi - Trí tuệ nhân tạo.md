@@ -11,7 +11,7 @@ tags:
 > [!abstract] Mục đích sổ tay
 > Tổng hợp toàn bộ **bảng tra cứu thuật toán**, **công thức bắt buộc nhớ**, **quy trình giải các dạng bài tự luận điển hình** trong đề thi Trí tuệ nhân tạo (VNU-UET — Đinh Mạnh Tường & AIMA 4e) và **bẫy sai kinh điển**.
 
-← Quay lại [[MOC - Trí tuệ nhân tạo]]
+← Quay lại [[MOC - Trí tuệ nhân tạo]] | Luyện tập: [[Bài tập tiêu biểu - Trí tuệ nhân tạo]]
 
 ---
 
