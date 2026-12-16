@@ -29,6 +29,16 @@ tags:
 | **Unsupervised Learning** *(Không giám sát)* | Chỉ có $\mathbf{x}_i$, không nhãn | Tìm cấu trúc ẩn trong dữ liệu | Phân cụm ($k$-means), Giảm chiều (PCA), Phát hiện bất thường |
 | **Reinforcement Learning** *(Học tăng cường)* | Trạng thái $s_t$, hành động $a_t$, phần thưởng $r_t$ | Học chính sách $\pi^*(s)$ tối đa hóa tổng thưởng chiết khấu | Chơi game (AlphaGo), Điều khiển robot, Xe tự hành |
 
+### 1.1. Định nghĩa chuẩn & Khung rủi ro thống kê (UET `2026_Slides7_ML_basic.pdf`)
+- **Định nghĩa Tom Mitchell (1997):** Một chương trình học từ **kinh nghiệm $E$** đối với **lớp tác vụ $T$** và **thước đo hiệu năng $P$**, nếu hiệu năng tại $T$ (đo bằng $P$) tăng lên theo $E$.
+- **Expected Risk vs Empirical Risk Minimization (ERM):**
+  - Mục tiêu lý tưởng là cực tiểu hóa **lỗi tổng quát hóa (Expected Risk)** trên phân phối thực chưa biết $p(x, y)$.
+  - Do không tính trực tiếp được $p(x, y)$, pha huấn luyện dùng **ERM**: cực tiểu hóa mất mát trung bình trên tập dữ liệu hữu hạn, chọn hàm $f \in \mathcal{F}$ (trong đó độ giàu biểu diễn của $\mathcal{F}$ gọi là **Capacity**).
+- **4 tính chất toán học của MLE:** *Tính nhất quán (Consistency)*, *Tính chuẩn tiệm cận*, *Tính hiệu quả*, và **Tính bất biến (Invariance)** — chính tính bất biến giúp Deep Learning xếp chồng hàng trăm lớp phi tuyến mà mục tiêu MLE vẫn giữ nguyên ý nghĩa như một phép tái tham số hóa phân phối đầu ra.
+- **Double Descent & No Free Lunch:**
+  - Học máy cổ điển tuân theo đường cong đánh đổi **Bias–Variance** hình chữ U; còn **Deep Learning** thể hiện đường cong **Double Descent** (khi qua ngưỡng quá tham số hóa *over-parameterization*, sai số test lại giảm bền vững!).
+  - **Định lý No Free Lunch:** Không tồn tại một thuật toán học máy đơn lẻ nào vượt trội mọi thuật toán khác trên tất cả mọi bài toán.
+
 ### Đánh đổi Bias–Variance, Overfitting & Model Selection
 - **Underfitting (High Bias):** mô hình quá đơn giản $\implies$ sai số cao trên cả tập huấn luyện lẫn tập kiểm thử.
 - **Overfitting (High Variance):** mô hình quá phức tạp, học thuộc nhiễu $\implies$ lỗi Train rất thấp nhưng lỗi Test rất cao.

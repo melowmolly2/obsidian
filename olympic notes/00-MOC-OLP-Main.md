@@ -29,7 +29,7 @@ related:
 | `tong hop bai giang/` | Slide lý thuyết các chuyên đề | [[olympic notes/tong hop bai giang/README\|Tổng hợp bài giảng]] | **Lý thuyết nền tảng** |
 | `sach & de thi/` | Sách bài tập + đề thi 1993-2011 | [[sach-de-thi]] | **Luyện tập sâu thực chiến** |
 | `ky yeu + de chinh thuc/` | Kỷ yếu + đề chính thức 2009-2023 | [[ky-yeu-olp]] | **Chuẩn đề thi thực tế** |
-| `2026/` | Khóa học năm 2026 (3 đợt) | [[olp-2026-lectures]] | **Lộ trình học hướng dẫn** |
+| `2026/` | Khóa học năm 2026 (3 đợt) + Cập nhật Portal 2026–2027 | [[olp-2026-lectures]] · [[olp-2026-2027-portal-updates]] | **Lộ trình học & Đề mới 2026–2027** |
 | `Patterns/` | 55 bộ Pattern (35 cốt lõi OLP SV + 20 nâng cao) | [[INDEX-Patterns]] | **Hệ thống dạng bài & kỹ thuật** |
 
 ---

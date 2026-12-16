@@ -73,6 +73,19 @@ Trong mô hình chuẩn (*Standard Model*), tác nhân tối ưu hóa **một h�
 | **Privacy & Security** | Rò rỉ dữ liệu cá nhân từ mô hình sinh; tấn công đối kháng (*Adversarial Examples*), Data Poisoning | **Differential Privacy**, Federated Learning, kiểm thử an ninh mô hình |
 | **Autonomy & Weapons** | Vũ khí tự hành sát thương (**LAWS**), thao túng dư luận bằng Deepfake / thuật toán gợi ý | Quy ước cấm vũ khí tự hành không có giám sát con người (*Human-in-the-loop*), gắn nhãn nội dung AI |
 
+### 3.3. Cập nhật theo bài giảng Đạo đức AI UET 2026 (TS. Nguyễn Văn Vinh — `Enthics AI 2026_ver3.pdf`)
+- **Nguyên tắc sử dụng AI an toàn theo tiêu chuẩn 3C:** **Clarity** (rõ ràng) — **Control** (kiểm soát) — **Critical thinking** (tư duy phản biện); dùng AI có hiểu biết (tiết kiệm điện/nước/chi phí tính toán) và coi AI là công cụ hỗ trợ, không quyết định thay con người.
+- **Khung pháp lý Việt Nam mới nhất (2024–2026):**
+  - **Luật Dữ liệu** (ban hành `30/11/2024`, hiệu lực `01/07/2025`).
+  - **Luật Bảo vệ dữ liệu cá nhân** (ban hành `26/06/2025`, hiệu lực `01/01/2026`).
+  - **Luật Trí tuệ nhân tạo** (ban hành `10/12/2025`, hiệu lực `01/03/2026`).
+- **3 đặc tính AAI của AI Agents:** **Autonomy** (tự trị $\to$ *Responsible AI*), **Adaptability** (thích nghi $\to$ *Secure AI*), **Interaction** (tương tác $\to$ *Well-being AI*).
+- **AI Ethics vs Responsible AI & Nguyên lý ART:**
+  - **AI Ethics:** Chuẩn mực giá trị (*"Cái gì đúng/sai?"* — Code of Ethics). **Responsible AI:** Thực thi kỹ thuật & quản trị vòng đời SDLC/MLOps (*"Đo lường, kiểm thử, vận hành an toàn thế nào?"* — XAI, Bias Testing, Audit).
+  - Tiếp cận **RRI** (*Responsible Research and Innovation*) gắn với **Responsible by Design** theo bộ **Nguyên lý ART**: **A**ccountability (giải trình) — **R**esponsibility (trách nhiệm đạo đức & pháp lý) — **T**ransparency (minh bạch & khả năng giải thích).
+- **4 lớp quản trị tồn tại song song:** (1) Nguyên tắc đạo đức tự nguyện (*OECD AI Principles 05/2024, UNESCO 2021*) $\to$ (2) Khung rủi ro vận hành (*NIST AI RMF 1.0*) $\to$ (3) Tiêu chuẩn chứng nhận (*ISO/IEC 42001:2023*) $\to$ (4) Luật bắt buộc (*EU AI Act, Luật AI Việt Nam*).
+- **Vận hành & Căn chỉnh mới:** Theo dõi hiện tượng **AI Model Drift** (dữ liệu thực tế trôi lệch làm suy giảm chất lượng mô hình) và kỹ thuật **Constitutional AI (CAI)** (huấn luyện LLM tự kiểm duyệt dựa trên bộ nguyên tắc "hiến pháp" thay vì phụ thuộc hoàn toàn nhãn thủ công).
+
 ---
 
 ## Liên kết & Tự kiểm tra
