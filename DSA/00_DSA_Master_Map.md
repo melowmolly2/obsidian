@@ -11,6 +11,7 @@ course: Cấu trúc dữ liệu & Giải thuật (Data Structures & Algorithms)
 
 > [!abstract] Tổng quan hệ thống ghi chú DSA
 > Hệ thống này tổ chức toàn bộ kiến thức **Cấu trúc dữ liệu & Giải thuật (DSA)** theo kiến trúc **MOC (Map of Content) + Atomic Notes**, bao phủ trọn vẹn giáo trình đại học và kỹ năng phỏng vấn kỹ thuật (LeetCode / CSES / Olympic).
+> - **Lộ trình học theo ngày/tuần:** [[Lộ trình ôn tập 14 tuần - DSA]]
 > - **Tra cứu nhanh trước kỳ thi:** [[Sổ tay ôn thi - DSA]]
 > - **Templates tạo note mới:** [[Tpl_Concept_Note]] | [[Tpl_Problem_Note]]
 > - **Ghi chú bài giảng cũ tham khảo:** [[ctdl/Sorting]] | [[ctdl/Binary Search Tree]] | [[ctdl/Heap]] | [[ctdl/KMP]]
