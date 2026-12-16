@@ -91,13 +91,15 @@ Một **tích trong** $\langle \mathbf{u}, \mathbf{v} \rangle$ trên không gian
 
 ### 5.1. Thuật toán trực giao hóa Gram–Schmidt (Định lý 15)
 Cho cơ sở bất kỳ $\{\mathbf{x}_1, \mathbf{x}_2, \dots, \mathbf{x}_p\}$ của không gian con $W$. Xây dựng cơ sở **trực giao** $\{\mathbf{v}_1, \dots, \mathbf{v}_p\}$ lần lượt như sau:
-$$\begin{aligned}
+$$
+\begin{aligned}
 \mathbf{v}_1 &= \mathbf{x}_1 \\
 \mathbf{v}_2 &= \mathbf{x}_2 - \frac{\mathbf{x}_2 \cdot \mathbf{v}_1}{\mathbf{v}_1 \cdot \mathbf{v}_1}\mathbf{v}_1 \\
 \mathbf{v}_3 &= \mathbf{x}_3 - \frac{\mathbf{x}_3 \cdot \mathbf{v}_1}{\mathbf{v}_1 \cdot \mathbf{v}_1}\mathbf{v}_1 - \frac{\mathbf{x}_3 \cdot \mathbf{v}_2}{\mathbf{v}_2 \cdot \mathbf{v}_2}\mathbf{v}_2 \\
 &\;\;\vdots \\
 \mathbf{v}_k &= \mathbf{x}_k - \sum_{j=1}^{k-1} \frac{\mathbf{x}_k \cdot \mathbf{v}_j}{\mathbf{v}_j \cdot \mathbf{v}_j}\mathbf{v}_j
-\end{aligned}$$
+\end{aligned}
+$$
 - Muốn có **cơ sở trực chuẩn** $\{\mathbf{u}_1, \dots, \mathbf{u}_p\}$: chuẩn hóa ở bước cuối $\mathbf{u}_k = \frac{\mathbf{v}_k}{\|\mathbf{v}_k\|}$ (hoặc chuẩn hóa ngay từng bước!).
 
 > [!tip] Mẹo tính tay nhanh khi Gram–Schmidt

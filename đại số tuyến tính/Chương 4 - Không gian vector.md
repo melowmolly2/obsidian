@@ -9,7 +9,7 @@ tags:
 
 # Chương 4 - Không gian vector (Vector Spaces)
 
-Quay lại: [[MOC - Đại số tuyến tính]] | Trước: [[Chương 3 - Định thức]] | Tiếp theo: [[Chương 5 - Giá trị riêng và Vector riêng]] | Slide gốc: [[BÃ i giáº£ng mÃ´n Äáº¡i sá» tuyáº¿n tÃ­nh chÆ°Æ¡ng 4-full.pdf|Bài giảng môn Đại số tuyến tính chương 4-full.pdf]]
+Quay lại: [[MOC - Đại số tuyến tính]] | Trước: [[Chương 3 - Định thức]] | Tiếp theo: [[Chương 5 - Giá trị riêng và Vector riêng]] | Slide gốc: [[Bài giảng môn Đại số tuyến tính chương 4-full.pdf]]
 
 > [!abstract] Mục tiêu chương 4
 > Mở rộng khái niệm vector từ $\mathbb{R}^n$ sang không gian trừu tượng ($\mathbb{P}_n, C[a,b], \mathbb{S}$); làm chủ bộ ba không gian **$\text{Nul } A$, $\text{Col } A$, $\text{Row } A$**, khái niệm **Cơ sở (Basis)**, **Số chiều (Dimension)**, **Định lý Hạng – Số khuyết**, **Chuyển cơ sở** và ứng dụng **Xử lý tín hiệu số (DSP)**.

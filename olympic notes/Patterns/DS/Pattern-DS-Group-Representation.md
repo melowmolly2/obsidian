@@ -143,7 +143,7 @@ graph TD
     D --> E[Sử dụng tổng bình phương bậc: sum d_i^2 = |G| để tìm bậc các biểu diễn còn lại]
     E --> F[Tìm biểu diễn hình học hoặc cảm sinh từ nhóm con: Ind_H^G]
     F --> G[Sử dụng hệ thức trực giao hàng/cột để giải các giá trị còn lại của bảng]
-    G --> H[Kiểm tra lại: <chi_i, chi_j> = delta_ij và chuẩn hóa chi_i 1 = d_i]
+    G --> H["Kiểm tra lại: ⟨chi_i, chi_j⟩ = delta_ij và chuẩn hóa chi_i(1) = d_i"]
 ```
 
 ---

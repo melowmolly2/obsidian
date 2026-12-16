@@ -111,11 +111,11 @@ related:
 
 | Chuyên đề liên quan | Mối liên hệ | Note liên kết |
 |---------------------|-------------|---------------|
-| **Hàm số & Liên tục** | $\lim_{x\to x_0} f(x)$ dùng định nghĩa dãy (Heine) | [[Theory-Ham-So-Lien-Tuc]] |
-| **Đạo hàm** | $\lim_{h\to 0} \frac{f(x+h)-f(x)}{h}$ - bản chất là limit | [[Theory-Dao-Ham]] |
-| **Tích phân** | Tích phân Riemann = limit tổng Riemann | [[Theory-Tich-Phan]] |
-| **Chuỗi số** | $\sum a_n$ hội tụ $\iff$ dãy tổng phần $S_n$ hội tụ | [[Theory-Chuoi-So]] |
-| **Không gian metric** | Giới hạn tổng quát hóa trong metric space | [[Theory-Khong-Gian-Metric]] |
+| **Hàm số & Liên tục** | $\lim_{x\to x_0} f(x)$ dùng định nghĩa dãy (Heine) | [[01-MOC-Giai-Tich]] *(Hàm số liên tục)* |
+| **Đạo hàm** | $\lim_{h\to 0} \frac{f(x+h)-f(x)}{h}$ - bản chất là limit | [[01-MOC-Giai-Tich]] *(Đạo hàm)* |
+| **Tích phân** | Tích phân Riemann = limit tổng Riemann | [[01-MOC-Giai-Tich]] *(Tích phân)* |
+| **Chuỗi số** | $\sum a_n$ hội tụ $\iff$ dãy tổng phần $S_n$ hội tụ | [[01-MOC-Giai-Tich]] *(Chuỗi số)* |
+| **Không gian metric** | Giới hạn tổng quát hóa trong metric space | [[01-MOC-Giai-Tich]] *(Không gian metric)* |
 
 ---
 

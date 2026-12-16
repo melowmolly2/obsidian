@@ -136,9 +136,9 @@ Gặp LIMIT DÃY SỐ
 
 | Chuyên đề khác | Công thức/Định lý liên quan | Note cheatsheet |
 |----------------|----------------------------|-----------------|
-| Hàm số & Liên tục | $\lim_{x\to x_0} f(x)$ dùng Heine | [[Cheatsheet-Ham-So]] |
-| Đạo hàm | $\lim_{h\to 0} \frac{f(x+h)-f(x)}{h}$ | [[Cheatsheet-Dao-Ham]] |
-| Chuỗi số | $\sum a_n$ hội tụ $\iff S_n$ hội tụ | [[Cheatsheet-Chuoi-So]] |
+| Hàm số & Liên tục | $\lim_{x\to x_0} f(x)$ dùng Heine | **[[01-MOC-Giai-Tich]]** *(Chuyên đề Hàm số — chưa tách riêng)* |
+| Đạo hàm | $\lim_{h\to 0} \frac{f(x+h)-f(x)}{h}$ | **[[01-MOC-Giai-Tich]]** *(Chuyên đề Đạo hàm — chưa tách riêng)* |
+| Chuỗi số | $\sum a_n$ hội tụ $\iff S_n$ hội tụ | **[[01-MOC-Giai-Tich]]** *(Chuyên đề Chuỗi số — chưa tách riêng)* |
 
 ---
 

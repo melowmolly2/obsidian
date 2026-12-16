@@ -743,20 +743,20 @@ Quá trình nhà tư bản tiêu dùng hàng hóa sức lao động và tư li�
 *  Ví dụ về quá trình sản xuất giá trị thặng dư
 Để sản xuất sợi, chủ tư bản cần phải mua tư liệu sản xuất và thuê lao động. Giả định:
 Nhà tư bản ứng ra số tiền:
-Mua 10kg bông = 10$;
-Hao mòn máy móc để chuyển 10kg bông sang dạng sợi = 2$;
-Thuê lao động trong một ngày lao động = 3$
-Giả sử kéo 10kg bông thành sợi mất 6 giờ và mỗi giờ công nhân tạo ra được một giá trị 0,5$ (0,5$ x 6 = 3$).
+Mua 10kg bông = 10\$;
+Hao mòn máy móc để chuyển 10kg bông sang dạng sợi = 2\$;
+Thuê lao động trong một ngày lao động = 3\$
+Giả sử kéo 10kg bông thành sợi mất 6 giờ và mỗi giờ công nhân tạo ra được một giá trị 0,5\$ (0,5\$ x 6 = 3\$).
 Vậy giá trị của 1 kg sợi là:
-Giá trị của 10 kg bông chuyển vào : 10$
-Giá trị của máy móc chuyển vào :      2$
-Giá trị mới do công nhân tạo ra :        3$
-Tổng cộng :        15$
-Nếu quá trình lao động chỉ dừng lại ở đó (công nhân làm việc 6 giờ) thì không có giá trị thặng dư. Nhưng trên thực tế quá trình lao động luôn kéo dài hơn 6 giờ vì tiền lương nhà tư bản thuê công nhân là một ngày chứ không phải là 6 giờ. Nếu ngày lao động là 12 giờ, thì tương tự như 6 giờ LĐ đầu tiên, người LĐ cũng tạo ra 10kg bông với tổng giá trị là 15$, với kết cấu giá trị cũng như vậy. Tổng hợp cả ngày lao động, một công nhân sản xuất 20kg sợi có kết cấu giá trị như sau:
-GT của 20 kg bông   = 20$
-GT của máy móc (hao mòn)      = 4$
-GT mới do công nhân tạo ra      = 6$ (3$ giá trị SLĐ và 3$ giá trị thặng dư)
-Tổng cộng    = 30$
+Giá trị của 10 kg bông chuyển vào : 10\$
+Giá trị của máy móc chuyển vào :      2\$
+Giá trị mới do công nhân tạo ra :        3\$
+Tổng cộng :        15\$
+Nếu quá trình lao động chỉ dừng lại ở đó (công nhân làm việc 6 giờ) thì không có giá trị thặng dư. Nhưng trên thực tế quá trình lao động luôn kéo dài hơn 6 giờ vì tiền lương nhà tư bản thuê công nhân là một ngày chứ không phải là 6 giờ. Nếu ngày lao động là 12 giờ, thì tương tự như 6 giờ LĐ đầu tiên, người LĐ cũng tạo ra 10kg bông với tổng giá trị là 15\$, với kết cấu giá trị cũng như vậy. Tổng hợp cả ngày lao động, một công nhân sản xuất 20kg sợi có kết cấu giá trị như sau:
+GT của 20 kg bông   = 20\$
+GT của máy móc (hao mòn)      = 4\$
+GT mới do công nhân tạo ra      = 6\$ (3\$ giá trị SLĐ và 3\$ giá trị thặng dư)
+Tổng cộng    = 30\$
 * Một số kết luận:
 - Giá trị thặng dư là một bộ phận của giá trị mới dôi ra ngoài giá trị sức lao động do người công nhân tạo ra và bị nhà tư bản chiếm không (là kết quả lao động không công của công nhân cho nhà tư bản). Ký hiệu là: m
 - Ngày lao động của công nhân chia thành hai phần:

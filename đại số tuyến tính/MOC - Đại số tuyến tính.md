@@ -72,7 +72,7 @@ flowchart TD
    - Ma trận phụ hợp $\text{adj}(A)$, quy tắc Cramer, diện tích hình bình hành / thể tích hình hộp & độ phóng đại thể tích $|\det A|$.
 
 ### Phần 2: Không gian trừu tượng & Phổ của ma trận
-5. **[[Chương 4 - Không gian vector]]** — Slide gốc: [[BÃ i giáº£ng mÃ´n Äáº¡i sá» tuyáº¿n tÃ­nh chÆ°Æ¡ng 4-full.pdf|Bài giảng môn Đại số tuyến tính chương 4-full.pdf]]
+5. **[[Chương 4 - Không gian vector]]** — Slide gốc: [[Bài giảng môn Đại số tuyến tính chương 4-full.pdf]]
    - Không gian vector (10 tiên đề), không gian con (3 điều kiện), không gian hạch $\text{Nul } A$, không gian cột $\text{Col } A$, không gian dòng $\text{Row } A$.
    - Tập độc lập tuyến tính, cơ sở, định lý tập sinh, hệ tọa độ $[\mathbf{x}]_{\mathcal{B}}$, ánh xạ tọa độ (đẳng cấu $V \cong \mathbb{R}^n$).
    - Số chiều $\dim V$, Định lý Hạng – Số khuyết ($\text{rank}(A)+\text{nullity}(A)=n$), ma trận chuyển cơ sở $\underset{\mathcal{C}\leftarrow\mathcal{B}}{P}$, ứng dụng Xử lý tín hiệu số (DSP / LTI).
@@ -114,7 +114,7 @@ flowchart TD
   - [[LA-chapter1-updated140925_1.pdf]]
   - [[LAchapter2-2025-updated.pdf]]
   - [[LAchapter3-2025.pdf]]
-  - [[BÃ i giáº£ng mÃ´n Äáº¡i sá» tuyáº¿n tÃ­nh chÆ°Æ¡ng 4-full.pdf|Bài giảng môn Đại số tuyến tính chương 4-full.pdf]]
+  - [[Bài giảng môn Đại số tuyến tính chương 4-full.pdf]]
   - [[LAchapter5-2025-1_1.pdf]]
   - [[LAchapter6-2025-full-1.pdf]]
   - [[LA-chapter7-full_1.pdf]]
