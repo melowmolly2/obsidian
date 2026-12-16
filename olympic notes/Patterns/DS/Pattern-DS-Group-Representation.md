@@ -292,5 +292,5 @@ graph TD
 - **File bài tập tương ứng**: [[Pattern-Ex-DS-Group-Representation]]
 - **Chuyên đề Tích Tensor**: [[Pattern-DS-Tensor-Product]]
 - **Chuyên đề Lý thuyết Module**: [[Pattern-DS-Module-Theory]]
-- **MOC Đại số**: [[02-MOC-Dai-So#3️⃣ BIỂU DIỄN NHÓM]]
-- **INDEX Master**: [[INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]
+- **MOC Đại số**: [[02-MOC-Dai-So#🔵 Nhóm 2: Chuyên đề nâng cao / Cao học / Quốc tế (6 Patterns)]]
+- **INDEX Master**: [[INDEX-Patterns#🧩 Đại Số Trừu Tượng & Tuyến Tính Cao Cấp (6 Patterns)]]

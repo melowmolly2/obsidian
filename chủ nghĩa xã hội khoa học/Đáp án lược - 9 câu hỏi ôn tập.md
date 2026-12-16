@@ -24,7 +24,7 @@
 - **Câu 8:** **4 nguyên tắc** (Tự do TN, Khắc phục gắn cải tạo, Phân biệt chính trị/tư tưởng, Lịch sử - cụ thể), **5 đặc điểm TN VN**, "Cốt lõi = vận động quần chúng"
 - **Câu 9:** **4 cơ sở** (KT-XH, CT-XH, VH, Hôn nhân tiến bộ), **3 nội dung hôn nhân**, **3 nhóm biến đổi** (Quy mô, Chức năng, Quan hệ)
 
-### 3. Cạm bẫy thường gặp (TRỪ ĐIỂM NẾU MẤC)
+### 3. Cạm bẫy thường gặp (TRỪ ĐIỂM NẾU MẮC)
 - ❌ Giải thích SMLS GCCN là "vì nghèo khổ nhất" → **0 điểm phần đó**
 - ❌ Nhầm lẫn "Công hữu" với "Quan hệ sản xuất tiến bộ phù hợp" (Câu 4)
 - ❌ Viết "Nhà nước pháp quyền" mà không nhắc "Dưới sự lãnh đạo của Đảng" (Câu 5)
@@ -150,7 +150,7 @@
 |-------------|----------|
 | **Chính trị** | Bản chất GCCN, nhân dân rộng rãi, dân tộc sâu sắc; **lãnh đạo duy nhất của ĐCS** (tính nhất nguyên) - điều kiện tiên quyết; nhân dân bầu cử, ứng cử, quản lý nhà nước |
 | **Kinh tế** | Dựa trên **công hữu TLPTS chủ yếu**; phân phối theo lao động & hiệu quả; giải phóng sức lao động, không còn bóc lột TBCN thống trị |
-| **Tư tưởng - VH - XH** | Hệ tư tưởng Mác - Lênin nền tảng chủ đạo; kế thừa giá trị tốt đẹp; hòa hòa lợi ích cá nhân - tập thể - xã hội |
+| **Tư tưởng - VH - XH** | Hệ tư tưởng Mác - Lênin nền tảng chủ đạo; kế thừa giá trị tốt đẹp; hài hòa lợi ích cá nhân - tập thể - xã hội |
 
 ### 2. 6 đặc điểm Nhà nước pháp quyền XHCN VN (Cương lĩnh 2011, Hiến pháp 2013)
 1. **Của nhân dân, do nhân dân, vì nhân dân** (nền tảng: liên minh công - nông - trí thức)
@@ -223,7 +223,7 @@
 - Thực hiện **đại đoàn kết dân tộc**: đoàn kết đồng bào các TN & không TN vì mục tiêu "dân giàu, nước mạnh, dân chủ, công bằng, văn minh"
 - **Nội dung cốt lõi = công tác vận động quần chúng:** Chăm lo KTXH, nâng cao đời sống vùng đồng bào có đạo; khơi dậy yêu nước, trách nhiệm công dân
 - Công tác TN = trách nhiệm **toàn hệ thống chính trị** dưới lãnh đạo ĐCSVN
-- **Bảo đảm tự do sinh hoạt TN hợp pháp:** Phải tuân thủ Hiến pháp, pháp luật; nghiêm cấm lợi dụng TN mê tín dị đoán, chia rẽ đoàn kết, xâm phạm ATXH
+- **Bảo đảm tự do sinh hoạt TN hợp pháp:** Phải tuân thủ Hiến pháp, pháp luật; nghiêm cấm lợi dụng TN mê tín dị đoan, chia rẽ đoàn kết, xâm phạm ATXH
 
 ---
 
@@ -241,7 +241,7 @@
 | Khía cạnh | Biến đổi |
 |-----------|----------|
 | **Quy mô & kết cấu** | GD truyền thống (3-4 thế hệ) tan rã → **GD hạt nhân nhỏ (2 thế hệ: cha mẹ - con)**<br>+ Tích cực: tự do cá nhân, bình đẳng, ít mâu thuẫn<br>- Thách thức: liên kết không gian & tình cảm lỏng lẻo; chăm sóc người cao tuổi khó khăn |
-| **Chức năng** | - **Tái sản xuất:** Sinh đẻ chủ động, có kế hoạch (2 con thích ứng già hóa) thay vì tự nhiên, đông con, trọng nam<br>- **Kinh tế - Tiêu dùng:** Tự cung tự cấp → kinh tế hàng hóa, kết nối thị trường; GD thành đơn vị tiêu dùng dịch vụ xã hội quan trọng<br>- **Giáo dục (xã hội hóa):** Đầu tư tri thức, kỹ năng hội nhập; nhưng vai trò GD đạo đức nguy cơ suy giảm do áp lực công việc & công nghệ số<br>- **Tâm sinh lý - Tình cảm:** Nhịp sống gấp gấp → nguy cơ ly hôn tăng, rạn nứt tình cảm, trẻ thiếu vắng chăm sóc |
+| **Chức năng** | - **Tái sản xuất:** Sinh đẻ chủ động, có kế hoạch (2 con thích ứng già hóa) thay vì tự nhiên, đông con, trọng nam<br>- **Kinh tế - Tiêu dùng:** Tự cung tự cấp → kinh tế hàng hóa, kết nối thị trường; GD thành đơn vị tiêu dùng dịch vụ xã hội quan trọng<br>- **Giáo dục (xã hội hóa):** Đầu tư tri thức, kỹ năng hội nhập; nhưng vai trò GD đạo đức nguy cơ suy giảm do áp lực công việc & công nghệ số<br>- **Tâm sinh lý - Tình cảm:** Nhịp sống gấp gáp → nguy cơ ly hôn tăng, rạn nứt tình cảm, trẻ thiếu vắng chăm sóc |
 | **Quan hệ GD** | Vợ chồng bình đẳng hơn; đa dạng người chủ GD (chồng, vợ, hoặc cả hai chia sẻ)<br>Hiện tượng mới: GD đơn thân, độc thân, sống chung không kết hôn, bạo lực GD → cần chính sách xã hội kịp thời |
 
 ---

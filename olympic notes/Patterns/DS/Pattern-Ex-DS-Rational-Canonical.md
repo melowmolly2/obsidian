@@ -249,5 +249,5 @@ related:
 - **File lý thuyết**: [[Pattern-DS-Rational-Canonical]]
 - **Chuyên đề Dạng chuẩn Jordan**: [[Pattern-DS-Jordan-Form]]
 - **Chuyên đề Lý thuyết Module**: [[Pattern-DS-Module-Theory]]
-- **MOC Đại số**: [[02-MOC-Dai-So#1️⃣ MA TRẬN & GIÁ TRỊ RIÊNG]]
-- **INDEX Master**: [[INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]
+- **MOC Đại số**: [[02-MOC-Dai-So#1️⃣ HỆ PHƯƠNG TRÌNH TUYẾN TÍNH & MA TRẬN (Cơ bản - Bắt buộc)]]
+- **INDEX Master**: [[INDEX-Patterns#🧩 Đại Số Trừu Tượng & Tuyến Tính Cao Cấp (6 Patterns)]]

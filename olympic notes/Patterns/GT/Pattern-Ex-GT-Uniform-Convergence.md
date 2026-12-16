@@ -167,5 +167,5 @@ related:
 ## 7. LIÊN KẾT
 
 - **File lý thuyết**: [[Pattern-GT-Uniform-Convergence]]
-- **MOC Giải tích**: [[01-MOC-Giai-Tich#6️⃣ CHUỖI HÀM & HỘI TỤ]]
-- **INDEX Patterns**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#4️⃣ CHUỖI SỐ & CHUỖI HÀM (Chuyên sâu - Tách biệt)]]
+- **INDEX Patterns**: [[INDEX-Patterns#📈 Giải Tích — Cốt Lõi OLP (22 Patterns)]]

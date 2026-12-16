@@ -270,5 +270,5 @@ $$ \operatorname{rank}(A + B) = \operatorname{rank}(A) + \operatorname{rank}(B) 
 - **File lý thuyết**: [[Pattern-DS-Rank-Inequalities]]
 - **Chuyên đề Định thức**: [[Pattern-DS-Determinant-Identities]]
 - **Chuyên đề Dạng Jordan**: [[Pattern-DS-Jordan-Form]]
-- **MOC Đại số**: [[02-MOC-Dai-So#1️⃣ HỆ PHƯƠNG TRÌNH TUYẾN TÍNH & MA TRẬN]]
-- **INDEX Master**: [[INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]
+- **MOC Đại số**: [[02-MOC-Dai-So#1️⃣ HỆ PHƯƠNG TRÌNH TUYẾN TÍNH & MA TRẬN (Cơ bản - Bắt buộc)]]
+- **INDEX Master**: [[INDEX-Patterns#🔢 Đại Số — Cốt Lõi OLP (13 Patterns)]]

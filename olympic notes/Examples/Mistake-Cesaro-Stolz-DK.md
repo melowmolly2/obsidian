@@ -7,7 +7,7 @@ tags:
   - OLP/day-so-gioi-han
   - OLP/sai-lam/ly-thuyet
 related:
-  - "[[01-MOC-Giai-Tich#1️⃣ DÃY SỐ & HÀM SỐ]]"
+  - "[[01-MOC-Giai-Tich#1️⃣ DÃY SỐ & HÀM SỐ (Cơ bản - Bắt buộc)]]"
   - "[[Theory-Day-So-Gioi-Han]]"
   - "[[03-MOC-De-Thi-Ky-Yeu]]"
 ---
@@ -60,7 +60,7 @@ related:
 
 ### Ngay lập tức (Hôm nay)
 - [x] Làm lại bài này **không nhìn đáp án** → Dùng kẹp: $|x_n| \le 1/n \to 0$
-- [x] Đọc lại định lý Cesàro-Stolz chính xác: [[Theory-Day-So-Gioi-Han#2️⃣ ĐỊNH LÝ QUAN TRỌNG]]
+- [x] Đọc lại định lý Cesàro-Stolz chính xác: [[Theory-Day-So-Gioi-Han#2️⃣ ĐỊNH LÝ QUAN TRỌNG (Phải thuộc lòng + Hiểu điều kiện)]]
 - [x] Viết ra công thức/quy tắc cần nhớ: **Cesàro-Stolch: Chỉ dùng khi limit $\frac{\Delta a_n}{\Delta b_n}$ TỒN TẠI**
 
 ### Trong tuần này
@@ -86,7 +86,7 @@ related:
 
 ## 🔗 LIÊN KẾT CHÉO
 
-- **Chuyên đề**: [[01-MOC-Giai-Tich#1️⃣ DÃY SỐ & HÀM SỐ]]
+- **Chuyên đề**: [[01-MOC-Giai-Tich#1️⃣ DÃY SỐ & HÀM SỐ (Cơ bản - Bắt buộc)]]
 - **Bài tập gốc**: ![[olympic notes/2026/pdf_sources/định lý Cesaro-Stolz (1).pdf#page=4]]
 - **Note lý thuyết liên quan**: [[Theory-Day-So-Gioi-Han]]
 - **Lần trước gặp lỗi tương tự**: (Chưa có - lần đầu)

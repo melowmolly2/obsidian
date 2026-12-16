@@ -257,5 +257,5 @@ related:
 - **File lý thuyết**: [[Pattern-GT-Multivariable-Limit]]
 - **Chuyên đề Khai triển Taylor**: [[Pattern-GT-Taylor-Remainder]]
 - **Chuyên đề Tích phân Kép**: [[Pattern-GT-Double-Integral-Change-Order]]
-- **MOC Giải tích**: [[01-MOC-Giai-Tich#1️⃣ DÃY SỐ & HÀM SỐ]]
-- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#1️⃣ DÃY SỐ & HÀM SỐ (Cơ bản - Bắt buộc)]]
+- **INDEX Master**: [[INDEX-Patterns#📈 Giải Tích — Cốt Lõi OLP (22 Patterns)]]

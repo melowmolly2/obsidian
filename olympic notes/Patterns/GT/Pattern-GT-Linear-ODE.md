@@ -310,5 +310,5 @@ graph TD
 - **File bài tập tương ứng**: [[Pattern-Ex-GT-Linear-ODE]]
 - **Chuyên đề Bất đẳng thức vi phân**: [[Pattern-GT-Differential-Inequality]]
 - **Chuyên đề Khai triển Taylor**: [[Pattern-GT-Taylor-Remainder]]
-- **MOC Giải tích**: [[01-MOC-Giai-Tich#1️⃣ PTVP]]
-- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#🟢 Nhóm 1: Trọng tâm OLP Toán SV Việt Nam (22 Patterns)]]
+- **INDEX Master**: [[INDEX-Patterns#📈 Giải Tích — Cốt Lõi OLP (22 Patterns)]]

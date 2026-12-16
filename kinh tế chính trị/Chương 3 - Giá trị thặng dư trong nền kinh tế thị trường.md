@@ -61,14 +61,14 @@ Hàng hóa Sức lao động ──────┤
 #### 3. Sự sản xuất giá trị thặng dư
 - Quá trình sản xuất tư bản chủ nghĩa là sự thống nhất giữa **quá trình tạo ra giá trị sử dụng** và **quá trình làm tăng giá trị** (sản xuất giá trị thặng dư).
 - **Ví dụ kinh điển**:
-  - Nhà tư bản thuê công nhân kéo sợi trong 1 ngày 12 giờ với tiền công $3\$$/ngày.
-  - Cứ mỗi 6 giờ, người công nhân dùng $10\text{ kg}$ bông ($10\$$) và hao mòn máy móc ($2\$$), lao động của công nhân tạo ra giá trị mới $3\$$.
-  - Trong 6 giờ đầu: $10\$ \text{ bông} + 2\$ \text{ hao mòn} + 3\$ \text{ giá trị mới} = 15\$$ (vừa đủ bù đắp chi phí $10 + 2 + 3 = 15\$$, chưa có $m$).
-  - Trong 6 giờ sau: Người công nhân tiếp tục làm việc, tạo thêm $10\$ \text{ bông} + 2\$ \text{ hao mòn} + 3\$ \text{ giá trị mới} = 15\$$.
+  - Nhà tư bản thuê công nhân kéo sợi trong 1 ngày 12 giờ với tiền công $3\text{ USD}$/ngày.
+  - Cứ mỗi 6 giờ, người công nhân dùng $10\text{ kg}$ bông ($10\text{ USD}$) và hao mòn máy móc ($2\text{ USD}$), lao động của công nhân tạo ra giá trị mới $3\text{ USD}$.
+  - Trong 6 giờ đầu: $10\text{ USD bông} + 2\text{ USD hao mòn} + 3\text{ USD giá trị mới} = 15\text{ USD}$ (vừa đủ bù đắp chi phí $10 + 2 + 3 = 15\text{ USD}$, chưa có $m$).
+  - Trong 6 giờ sau: Người công nhân tiếp tục làm việc, tạo thêm $10\text{ USD bông} + 2\text{ USD hao mòn} + 3\text{ USD giá trị mới} = 15\text{ USD}$.
   - Tổng cộng 12 giờ:
-    - Tổng chi phí tư bản bỏ ra: $20\$ \text{ bông} + 4\$ \text{ máy móc} + 3\$ \text{ tiền lương} = 27\$$.
-    - Tổng giá trị sản phẩm sợi thu được: $20\$ + 4\$ + 6\$ = 30\$$.
-    - Giá trị thặng dư thu được: $m = 30\$ - 27\$ = 3\$$.
+    - Tổng chi phí tư bản bỏ ra: $20\text{ USD bông} + 4\text{ USD máy móc} + 3\text{ USD tiền lương} = 27\text{ USD}$.
+    - Tổng giá trị sản phẩm sợi thu được: $20\text{ USD} + 4\text{ USD} + 6\text{ USD} = 30\text{ USD}$.
+    - Giá trị thặng dư thu được: $m = 30\text{ USD} - 27\text{ USD} = 3\text{ USD}$.
 
 > [!important] Kết luận cốt lõi
 > - **Ngày lao động** của công nhân gồm 2 phần:

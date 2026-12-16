@@ -274,5 +274,5 @@ graph TD
 - **Chuyên đề Đổi thứ tự tích phân**: [[Pattern-GT-Double-Integral-Change-Order]]
 - **Chuyên đề Tích phân Suy rộng**: [[Pattern-GT-Improper-Integral]]
 - **Chuyên đề Tích phân Tham số**: [[Pattern-GT-Parametric-Integral]]
-- **MOC Giải tích**: [[01-MOC-Giai-Tich#3️⃣ TÍCH PHÂN]]
-- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#3️⃣ TÍCH PHÂN (Nâng cao - Quan trọng)]]
+- **INDEX Master**: [[INDEX-Patterns#📈 Giải Tích — Cốt Lõi OLP (22 Patterns)]]

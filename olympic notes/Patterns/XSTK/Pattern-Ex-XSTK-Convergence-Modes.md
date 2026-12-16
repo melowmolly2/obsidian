@@ -209,4 +209,4 @@ related:
 
 - **File lý thuyết**: [[Pattern-XSTK-Convergence-Modes]]
 - **MOC**: [[Pattern-GT-Probability]]
-- **Kỷ yếu pattern**: [[ky-yeu-olp#XSTK / Hội tụ / LLN / CLT / Hàm đặc trưng]]
+- **Kỷ yếu pattern**: [[ky-yeu-olp#🎯 Bài Toán Điển Hình Theo Năm (Sampling)|Kỷ yếu OLP (XSTK / Hội tụ)]]

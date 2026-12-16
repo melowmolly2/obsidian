@@ -303,5 +303,5 @@ graph TD
 - **Chuyên đề Không gian Metric & Tính Compact**: [[Pattern-GT-Metric-Compact]]
 - **Chuyên đề Giải tích Hàm**: [[Pattern-GT-Functional-Analysis]]
 - **Chuyên đề Điểm Bất Động**: [[Pattern-GT-Fixed-Point]]
-- **MOC Giải tích**: [[01-MOC-Giai-Tich#1️⃣ TÔ-PÔ & KHÔNG GIAN METRIC]]
-- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#5️⃣ KHÔNG GIAN METRIC & COMPAC (Chuyên sâu - Khó)]]
+- **INDEX Master**: [[INDEX-Patterns#🔬 Giải Tích Nâng Cao & Giải Tích Thực/Phức (13 Patterns)]]

@@ -301,5 +301,5 @@ $$ I = \int_0^\infty \int_0^\infty \frac{\sin(xy)}{xy} e^{-(x+y)} dx dy $$
 - **File lý thuyết**: [[Pattern-GT-Double-Integral-Change-Order]]
 - **Chuyên đề Đổi biến tích phân**: [[Pattern-GT-Change-Variables]]
 - **Chuyên đề Tích phân Suy rộng**: [[Pattern-GT-Improper-Integral]]
-- **MOC Giải tích**: [[01-MOC-Giai-Tich#3️⃣ TÍCH PHÂN]]
-- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#3️⃣ TÍCH PHÂN (Nâng cao - Quan trọng)]]
+- **INDEX Master**: [[INDEX-Patterns#📈 Giải Tích — Cốt Lõi OLP (22 Patterns)]]

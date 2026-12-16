@@ -34,7 +34,7 @@ related:
 | 7 | Tuyển tập OLP | Vành $\mathbb{Z}[\sqrt{-5}]$ không phải là UFD | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Hai phân tích bất khả quy khác nhau của số 6 |
 | 8 | Tuyển tập OLP | Iđêan $(2, x)$ không chính trong $\mathbb{Z}[x]$ | Tuyển chọn OLP | - | ⭐⭐ | | | Chứng minh $\mathbb{Z}[x]$ là UFD nhưng không là PID |
 | 9 | Tuyển tập OLP | Cấu trúc vành địa phương $\mathbb{Z}_{(p)}$ | Tuyển chọn OLP | - | ⭐⭐ | | | Tập các phần tử không khả nghịch là iđêan tối đại |
-| 10 | Nâng cao OLP | Định lý Cơ sở Hilbert cho vành chuỗi lũy thừa | Tuyển tập OLP | - | ⭐⭐⭐⭐ | | | Mở rộng tính chất Noether cho $R[[x]]$ |
+| 10 | Nâng cao OLP | Định lý Cơ sở Hilbert cho vành chuỗi lũy thừa | Tuyển tập OLP | - | ⭐⭐⭐⭐ | | | Mở rộng tính chất Noether cho $R[\![x]\!]$ |
 
 ---
 
@@ -219,5 +219,5 @@ related:
 
 - **File lý thuyết**: [[Pattern-DS-Ring-Theory]]
 - **Chuyên đề Module**: [[Pattern-DS-Module-Theory]]
-- **MOC Đại số**: [[02-MOC-Dai-So#2️⃣ VÀNH & MODULE]]
-- **INDEX Master**: [[INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]
+- **MOC Đại số**: [[02-MOC-Dai-So#🔵 Nhóm 2: Chuyên đề nâng cao / Cao học / Quốc tế (6 Patterns)]]
+- **INDEX Master**: [[INDEX-Patterns#🧩 Đại Số Trừu Tượng & Tuyến Tính Cao Cấp (6 Patterns)]]

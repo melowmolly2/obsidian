@@ -10,8 +10,8 @@ tags:
   - OLP/cayley-hamilton
   - OLP/gia-tri-rieng
 related:
-  - "[[02-MOC-Dai-So#1️⃣ HỆ PHƯƠNG TRÌNH TUYẾN TÍNH & MA TRẬN]]"
-  - "[[02-MOC-Dai-So#2️⃣ KHÔNG GIAN VECTOR & BIẾN ĐỔI TUYẾN TÍNH]]"
+  - "[[02-MOC-Dai-So#1️⃣ HỆ PHƯƠNG TRÌNH TUYẾN TÍNH & MA TRẬN (Cơ bản - Bắt buộc)]]"
+  - "[[02-MOC-Dai-So#2️⃣ KHÔNG GIAN VECTOR & BIẾN ĐỔI TUYẾN TÍNH (Nâng cao - Cốt lõi)]]"
   - "[[tai lieu dai so]]"
   - "[[bai giang ve ma tran]]"
   - "[[Ung Dung Caley - Hamilton]]"
@@ -285,8 +285,8 @@ $A^2 = I \Rightarrow A^{2k} = I, A^{2k+1} = A$
 
 | MOC / Note | Nội dung liên quan |
 |------------|-------------------|
-| [[02-MOC-Dai-So#1️⃣ HỆ PHƯƠNG TRÌNH TUYẾN TÍNH & MA TRẬN]] | Ma trận, Nghịch đảo, Định thức, Hạng |
-| [[02-MOC-Dai-So#2️⃣ KHÔNG GIAN VECTOR & BIẾN ĐỔI TUYẾN TÍNH]] | Trị riêng, Chéo hóa, Jordan |
+| [[02-MOC-Dai-So#1️⃣ HỆ PHƯƠNG TRÌNH TUYẾN TÍNH & MA TRẬN (Cơ bản - Bắt buộc)]] | Ma trận, Nghịch đảo, Định thức, Hạng |
+| [[02-MOC-Dai-So#2️⃣ KHÔNG GIAN VECTOR & BIẾN ĐỔI TUYẾN TÍNH (Nâng cao - Cốt lõi)]] | Trị riêng, Chéo hóa, Jordan |
 | [[tai lieu dai so]] | Ma trận lũy linh, Giá trị riêng, Bài tập |
 | [[bai giang ve ma tran]] | Bài giảng ma trận (Cayley-Hamilton cấp 2) |
 | [[Ung Dung Caley - Hamilton]] | Cayley-Hamilton cấp 2 chi tiết |

@@ -284,5 +284,5 @@ graph TD
 - **Chuyên đề Topo đại cương**: [[Pattern-GT-Topology]]
 - **Chuyên đề Giải tích hàm**: [[Pattern-GT-Functional-Analysis]]
 - **Chuyên đề Điểm bất động**: [[Pattern-GT-Fixed-Point]]
-- **MOC Giải tích**: [[01-MOC-Giai-Tich#4️⃣ KHÔNG GIAN METRIC]]
-- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#5️⃣ KHÔNG GIAN METRIC & COMPAC (Chuyên sâu - Khó)]]
+- **INDEX Master**: [[INDEX-Patterns#📈 Giải Tích — Cốt Lõi OLP (22 Patterns)]]

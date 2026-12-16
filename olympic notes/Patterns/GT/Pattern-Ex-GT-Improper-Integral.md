@@ -287,5 +287,5 @@ $$ I = \int_0^{+\infty} \frac{dx}{(1 + x^2)(1 + x^\alpha)} $$
 - **File lý thuyết**: [[Pattern-GT-Improper-Integral]]
 - **Chuyên đề Tích phân Phụ thuộc Tham số**: [[Pattern-GT-Parametric-Integral]]
 - **Chuyên đề Tích phân Kép**: [[Pattern-GT-Double-Integral-Change-Order]]
-- **MOC Giải tích**: [[01-MOC-Giai-Tich#3️⃣ TÍCH PHÂN]]
-- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#3️⃣ TÍCH PHÂN (Nâng cao - Quan trọng)]]
+- **INDEX Master**: [[INDEX-Patterns#📈 Giải Tích — Cốt Lõi OLP (22 Patterns)]]

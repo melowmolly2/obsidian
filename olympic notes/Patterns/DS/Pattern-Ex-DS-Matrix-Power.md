@@ -244,5 +244,5 @@ related:
 - **File lý thuyết**: [[Pattern-DS-Matrix-Power]]
 - **Chuyên đề Dạng chuẩn Jordan**: [[Pattern-DS-Jordan-Form]]
 - **Chuyên đề Định lý Phổ**: [[Pattern-DS-Spectral-Theorem]]
-- **MOC Đại số**: [[02-MOC-Dai-So#1️⃣ MA TRẬN & GIÁ TRỊ RIÊNG]]
-- **INDEX Master**: [[INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]
+- **MOC Đại số**: [[02-MOC-Dai-So#1️⃣ HỆ PHƯƠNG TRÌNH TUYẾN TÍNH & MA TRẬN (Cơ bản - Bắt buộc)]]
+- **INDEX Master**: [[INDEX-Patterns#🔢 Đại Số — Cốt Lõi OLP (13 Patterns)]]

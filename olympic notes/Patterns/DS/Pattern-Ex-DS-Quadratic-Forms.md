@@ -253,5 +253,5 @@ Tìm ma trận khả nghịch $C \in GL_2(\mathbb{R})$ làm chéo hóa đồng t
 - **File lý thuyết**: [[Pattern-DS-Quadratic-Forms]]
 - **Chuyên đề Định lý Phổ**: [[Pattern-DS-Spectral-Theorem]]
 - **Chuyên đề Bất đẳng thức Ma trận**: [[Pattern-DS-Rank-Inequalities]]
-- **MOC Đại số**: [[02-MOC-Dai-So#2️⃣ KHÔNG GIAN VECTOR & BIẾN ĐỔI TUYẾN TÍNH]]
-- **INDEX Master**: [[INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]
+- **MOC Đại số**: [[02-MOC-Dai-So#2️⃣ KHÔNG GIAN VECTOR & BIẾN ĐỔI TUYẾN TÍNH (Nâng cao - Cốt lõi)]]
+- **INDEX Master**: [[INDEX-Patterns#🔢 Đại Số — Cốt Lõi OLP (13 Patterns)]]

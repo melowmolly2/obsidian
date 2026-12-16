@@ -9,7 +9,7 @@ tags:
   - OLP/chuoi
   - OLP/bai-tap
 related:
-  - "[[01-MOC-Giai-Tich#2️⃣ GIỚI HẠN, LIÊN TỤC]]"
+  - "[[01-MOC-Giai-Tich#1️⃣ DÃY SỐ & HÀM SỐ (Cơ bản - Bắt buộc)]]"
   - "[[Ly Thuyet Chuoi]]"
   - "[[Tai Lieu Giai Tich]]"
   - "[[Theory-Day-So-Gioi-Han]]"
@@ -230,7 +230,7 @@ author: Collection compiled March 28, 2011
 
 | MOC / Note | Nội dung liên quan |
 |------------|-------------------|
-| [[01-MOC-Giai-Tich#2️⃣ GIỚI HẠN, LIÊN TỤC]] | MOC Giải tích - Phần giới hạn |
+| [[01-MOC-Giai-Tich#1️⃣ DÃY SỐ & HÀM SỐ (Cơ bản - Bắt buộc)]] | MOC Giải tích - Phần giới hạn |
 | [[Ly Thuyet Chuoi]] | Chuỗi số, hàm, lũy thừa |
 | [[Tai Lieu Giai Tich]] | Lý thuyết Giải tích 3 chương |
 | [[Theory-Day-So-Gioi-Han]] | Kỹ thuật giới hạn dãy/số |

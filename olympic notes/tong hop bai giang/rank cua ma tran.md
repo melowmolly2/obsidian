@@ -7,7 +7,7 @@ tags:
   - OLP/ma-tran
   - OLP/hang-ma-tran
 related:
-  - "[[02-MOC-Dai-So#1️⃣ HỆ PHƯƠNG TRÌNH TUYẾN TÍNH & MA TRẬN]]"
+  - "[[02-MOC-Dai-So#1️⃣ HỆ PHƯƠNG TRÌNH TUYẾN TÍNH & MA TRẬN (Cơ bản - Bắt buộc)]]"
   - "[[tai lieu dai so]]"
 source: olympic notes/tong hop bai giang/rank cua ma tran.pdf
 author: TS. Hoàng Việt Long - ĐH Giao thông Vận tải
@@ -296,7 +296,7 @@ Tính $CAB$ và CMR $(BCA)^2 = BCA$.
 
 | MOC / Note | Nội dung liên quan |
 |------------|-------------------|
-| [[02-MOC-Dai-So#1️⃣ HỆ PHƯƠNG TRÌNH TUYẾN TÍNH & MA TRẬN]] | Hạng, Kernel, Image, Định thức |
+| [[02-MOC-Dai-So#1️⃣ HỆ PHƯƠNG TRÌNH TUYẾN TÍNH & MA TRẬN (Cơ bản - Bắt buộc)]] | Hạng, Kernel, Image, Định thức |
 | [[tai lieu dai so]] | Ma trận lũy linh, Giá trị riêng, Cayley-Hamilton |
 | [[Ung Dung Caley - Hamilton]] | Tính $A^n$ cho ma trận cấp 2 |
 | [[Formula-Cheatsheet-Template]] | Mẫu cheatsheet hạng ma trận |

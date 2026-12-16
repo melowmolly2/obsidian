@@ -260,5 +260,5 @@ Xác định số lượng và kích thước các khối Jordan của $A$.
 - **File lý thuyết**: [[Pattern-DS-Jordan-Form]]
 - **Chuyên đề Dạng chuẩn Hữu tỷ**: [[Pattern-DS-Rational-Canonical]]
 - **Chuyên đề Định lý Phổ**: [[Pattern-DS-Spectral-Theorem]]
-- **MOC Đại số**: [[02-MOC-Dai-So#1️⃣ MA TRẬN & GIÁ TRỊ RIÊNG]]
-- **INDEX Master**: [[INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]
+- **MOC Đại số**: [[02-MOC-Dai-So#1️⃣ HỆ PHƯƠNG TRÌNH TUYẾN TÍNH & MA TRẬN (Cơ bản - Bắt buộc)]]
+- **INDEX Master**: [[INDEX-Patterns#🔢 Đại Số — Cốt Lõi OLP (13 Patterns)]]

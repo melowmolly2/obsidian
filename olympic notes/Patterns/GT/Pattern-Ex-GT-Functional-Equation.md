@@ -300,5 +300,5 @@ $$ f(x + y) = f(x) + f(y) + x^2y + xy^2 \quad (\forall x, y \in \mathbb{R}) $$
 - **File lý thuyết**: [[Pattern-GT-Functional-Equation]]
 - **Chuyên đề Điểm bất động**: [[Pattern-GT-Fixed-Point]]
 - **Chuyên đề Khai triển Taylor**: [[Pattern-GT-Taylor-Remainder]]
-- **MOC Giải tích**: [[01-MOC-Giai-Tich#1️⃣ DÃY SỐ & HÀM SỐ]]
-- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#1️⃣ DÃY SỐ & HÀM SỐ (Cơ bản - Bắt buộc)]]
+- **INDEX Master**: [[INDEX-Patterns#📈 Giải Tích — Cốt Lõi OLP (22 Patterns)]]

@@ -210,8 +210,8 @@ với $P = \frac{\partial^2 L}{\partial y'^2}$, $Q = \frac{\partial^2 L}{\partia
 ## 7. LIÊN KẾT
 
 - **File bài tập**: [[Pattern-Ex-GT-Calculus-Variations]]
-- **MOC Giải tích**: [[01-MOC-Giai-Tich#7️⃣ BIẾN PHÂN & PTVP]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#🔵 Nhóm 2: Chuyên đề nâng cao / Cao học / Quốc tế (13 Patterns)]]
 - **Kỷ yếu liên quan**: 
-  - [[ky-yeu-olp#GT 2023 Bảng A C3]] - Euler-Lagrange
-  - [[ky-yeu-olp#GT 2022 Bảng B C2]] - Isoperimetric
-  - [[ky-yeu-olp#GT 2026 Tuần 4]] - Biến phân cơ bản
+  - [[ky-yeu-olp#OLP 2023 (Lần 29)|GT 2023 Bảng A C3]] - Euler-Lagrange
+  - [[ky-yeu-olp#OLP 2022 (Lần 28)|GT 2022 Bảng B C2]] - Isoperimetric
+  - [[olp-2026-lectures#📐 Giải Tích - Tuần 4: Tích Phân|GT 2026 Tuần 4]] - Biến phân cơ bản

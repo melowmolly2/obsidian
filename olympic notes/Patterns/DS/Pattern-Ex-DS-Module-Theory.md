@@ -270,5 +270,5 @@ $$ v_1 = (2, 0, 0, 0), \quad v_2 = (0, 2, 0, 0), \quad v_3 = (0, 0, 4, 0), \quad
 - **File lý thuyết vành**: [[Pattern-DS-Ring-Theory]]
 - **Chuyên đề Dạng chuẩn Jordan**: [[Pattern-DS-Jordan-Form]]
 - **Chuyên đề Dạng chuẩn Hữu tỷ**: [[Pattern-DS-Rational-Canonical]]
-- **MOC Đại số**: [[02-MOC-Dai-So#2️⃣ VÀNH & MODULE]]
-- **INDEX Master**: [[INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]
+- **MOC Đại số**: [[02-MOC-Dai-So#🔵 Nhóm 2: Chuyên đề nâng cao / Cao học / Quốc tế (6 Patterns)]]
+- **INDEX Master**: [[INDEX-Patterns#🧩 Đại Số Trừu Tượng & Tuyến Tính Cao Cấp (6 Patterns)]]

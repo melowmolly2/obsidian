@@ -247,5 +247,5 @@ related:
 ## 7. LIÊN KẾT
 
 - **File lý thuyết**: [[Pattern-DS-Galois-Theory]]
-- **MOC Đại số**: [[02-MOC-Dai-So#4️⃣ LÝ THUYẾT GALOIS]]
-- **INDEX Patterns**: [[INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]
+- **MOC Đại số**: [[02-MOC-Dai-So#🔵 Nhóm 2: Chuyên đề nâng cao / Cao học / Quốc tế (6 Patterns)]]
+- **INDEX Patterns**: [[INDEX-Patterns#🧩 Đại Số Trừu Tượng & Tuyến Tính Cao Cấp (6 Patterns)]]

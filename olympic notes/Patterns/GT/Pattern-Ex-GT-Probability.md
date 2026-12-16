@@ -250,5 +250,5 @@ $$ \tau = \inf\{n \ge 0 \mid S_n = a \text{ hoặc } S_n = -b\} $$
 - **File lý thuyết**: [[Pattern-GT-Probability]]
 - **Chuyên đề Độ đo & Lebesgue**: [[Pattern-GT-Measure-Lebesgue]]
 - **Chuyên đề Hội tụ trong Độ đo**: [[Pattern-GT-Measure-Convergence]]
-- **MOC Giải tích**: [[01-MOC-Giai-Tich#4️⃣ GIẢI TÍCH NÂNG CAO]]
-- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#🔵 Nhóm 2: Chuyên đề nâng cao / Cao học / Quốc tế (13 Patterns)]]
+- **INDEX Master**: [[INDEX-Patterns#🔬 Giải Tích Nâng Cao & Giải Tích Thực/Phức (13 Patterns)]]

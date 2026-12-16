@@ -268,5 +268,5 @@ graph TD
 - **Giải tích phức (tích phân, thặng dư)**: [[Pattern-GT-Complex-Analysis]], [[Pattern-GT-Complex-Residue]]
 - **Bất đẳng thức đa thức**: [[Pattern-DS-Polynomial-Inequalities]]
 - **Lý thuyết số (căn nguyên thủy, đồng dư)**: [[Pattern-DS-Number-Theory]]
-- **MOC Đại số**: [[02-MOC-Dai-So#1️⃣ SỐ PHỨC & ĐA THỨC]]
-- **INDEX Master**: [[INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]
+- **MOC Đại số**: [[02-MOC-Dai-So#3️⃣ ĐA THỨC & TỔ HỢP (Chuyên sâu - Thường xuất hiện)]]
+- **INDEX Master**: [[INDEX-Patterns#🔢 Đại Số — Cốt Lõi OLP (13 Patterns)]]

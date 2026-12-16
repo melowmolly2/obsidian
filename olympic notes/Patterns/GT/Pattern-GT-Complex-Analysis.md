@@ -242,5 +242,5 @@ với $c_n = \frac{1}{2\pi i} \oint_\gamma \frac{f(w)}{(w - z_0)^{n+1}} \, dw$.
 
 - **File bài tập tương ứng**: [[Pattern-Ex-GT-Complex-Analysis]]
 - **File chuyên đề thặng dư**: [[Pattern-GT-Complex-Residue]]
-- **MOC Giải tích**: [[01-MOC-Giai-Tich#5️⃣ PHỨC BIẾN]]
-- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#🔵 Nhóm 2: Chuyên đề nâng cao / Cao học / Quốc tế (13 Patterns)]]
+- **INDEX Master**: [[INDEX-Patterns#🔬 Giải Tích Nâng Cao & Giải Tích Thực/Phức (13 Patterns)]]

@@ -19,10 +19,10 @@ MÁC- LÊNIN
 ### MỤC LỤC
 
 
-## Tuần
+## Tuần 1
 
 
-# CHƯƠNG
+# CHƯƠNG 1
 
 ĐỐI TƯỢNG, PHƯƠNG PHÁP NGHIÊN CỨU VÀ CHỨC NĂNG CỦA KINH TẾ CHÍNH TRỊ MÁC – LÊNIN10
 THÔNG TIN MỞ ĐẦU10
@@ -45,10 +45,10 @@ THUẬT NGỮ14
 CÂU HỎI ÔN TẬP15
 GỢI Ý ĐÁP ÁN15
 
-## Tuần
+## Tuần 2
 
 
-# CHƯƠNG
+# CHƯƠNG 2
 
 HÀNG HÓA, THỊ TRƯỜNG VÀ VAI TRÒ CỦA CÁC CHỦ THỂ    THAM GIA THỊ TRƯỜNG17
 Hướng dẫn học17
@@ -117,10 +117,10 @@ THUẬT NGỮ26
 CÂU HỎI ÔN TẬP26
 ĐÁP ÁN26
 
-## Tuần
+## Tuần 3
 
 
-# CHƯƠNG
+# CHƯƠNG 3 (Phần I)
 
 GIÁ TRỊ THẶNG DƯ TRONG NỀN KINH TẾ THỊ TRƯỜNG – PHẦN I27
 THÔNG TIN MỞ ĐẦU27
@@ -143,10 +143,10 @@ Tình huống dẫn nhập27
 3.1.3.1. Sản xuất giá trị thặng dư tuyệt đối34
 3.1.3.2. Sản xuất giá trị thặng dư tương đối34
 
-## Tuần
+## Tuần 4
 
 
-# CHƯƠNG
+# CHƯƠNG 3 (Phần II)
 
 GIÁ TRỊ THẶNG DƯ TRONG NỀN KINH TẾ THỊ TRƯỜNG – PHẦN II37
 3.2. TÍCH LŨY TƯ BẢN37
@@ -171,10 +171,10 @@ TÓM LƯỢC CUỐI BÀI41
 THUẬT NGỮ41
 CÂU HỎI ÔN TẬP41
 
-## Tuần
+## Tuần 5
 
 
-# CHƯƠNG
+# CHƯƠNG 4
 
 CẠNH TRANH VÀ ĐỘC QUYỀN TRONG NỀN KINH TẾ THỊ TRƯỜNG43
 THÔNG TIN MỞ ĐẦU43
@@ -214,10 +214,10 @@ TÓM LƯỢC CUỐI BÀI50
 CÂU HỎI ÔN TẬP51
 GỢI Ý TRẢ LỜI51
 
-## Tuần
+## Tuần 6
 
 
-# CHƯƠNG
+# CHƯƠNG 5
 
 KINH TẾ THỊ TRƯỜNG ĐỊNH HƯỚNG XÃ HỘI CHỦ NGHĨA VÀ CÁC QUAN HỆ LỢI ÍCH KINH TẾ Ở VIỆT NAM53
 Hướng dẫn học53
@@ -251,10 +251,10 @@ THUẬT NGỮ59
 CÂU HỎI ÔN TẬP59
 ĐÁP ÁN59
 
-## Tuần
+## Tuần 7
 
 
-# CHƯƠNG
+# CHƯƠNG 6
 
 CÔNG NGHIỆP HÓA, HIỆN ĐẠI HÓA VÀ HỘI NHẬP KINH TẾ QUỐC TẾ CỦA VIỆT NAM60
 THÔNG TIN MỞ ĐẦU60
@@ -291,10 +291,10 @@ THUẬT NGỮ70
 CÂU HỎI ÔN TẬP70
 ĐÁP ÁN70
 
-## Tuần
+## Tuần 1
 
 
-# CHƯƠNG
+# CHƯƠNG 1
 
 ĐỐI TƯỢNG, PHƯƠNG PHÁP NGHIÊN CỨU VÀ CHỨC NĂNG CỦA KINH TẾ CHÍNH TRỊ MÁC – LÊNIN
 
@@ -405,10 +405,10 @@ Câu 2: Tham khảo mục 1.2.1. Đối tượng nghiên cứu của kinh tế c
 Câu 3: Tham khảo mục 1.3. Chức năng của kinh tế chính trị Mác - Lênin
 Câu 4: Tham khảo mục 1.2.3. Phương pháp nghiên cứu của Kinh tế chính trị Mác – Lênin
 
-## Tuần
+## Tuần 2
 
 
-# CHƯƠNG
+# CHƯƠNG 2
 
 HÀNG HÓA, THỊ TRƯỜNG VÀ VAI TRÒ CỦA CÁC CHỦ THỂ    THAM GIA THỊ TRƯỜNG
 
@@ -644,10 +644,10 @@ Xem lại phần 2.1.2.4
 Xem lại phần 2.1.3
 Xem lại phần 2.2.2
 
-## Tuần
+## Tuần 3
 
 
-# CHƯƠNG
+# CHƯƠNG 3 (Phần I)
 
 GIÁ TRỊ THẶNG DƯ TRONG NỀN KINH TẾ THỊ TRƯỜNG – PHẦN 1
 
@@ -918,10 +918,10 @@ Câu 3: Tham khảo phần 3.1.1.5. Tiền công
 Câu 4: Tham khảo phần 3.1.1.6. Tuần hoàn và chu chuyển của tư bản
 Câu 5: Tham khảo phần 3.1.3. Các phương pháp sản xuất giá trị thặng dư (Sản xuất giá trị thặng dư tuyệt đối và sản xuất giá trị thặng dư tương đối).
 
-## Tuần
+## Tuần 4
 
 
-# CHƯƠNG
+# CHƯƠNG 3 (Phần II)
 
 GIÁ TRỊ THẶNG DƯ TRONG NỀN KINH TẾ THỊ TRƯỜNG – PHẦN II
 3.2. TÍCH LŨY TƯ BẢN
@@ -1049,10 +1049,10 @@ Câu 3: Tham khảo phần 3.3.1.5. Lợi nhuận thương nghiệp
 Câu 4: Tham khảo phần 3.3.2. Lợi tức
 Câu 5: Tham khảo phần 3.3.3. Địa tô tư bản chủ nghĩa
 
-## Tuần
+## Tuần 5
 
 
-# CHƯƠNG
+# CHƯƠNG 4
 
 CẠNH TRANH VÀ ĐỘC QUYỀN TRONG NỀN KINH TẾ THỊ TRƯỜNG
 
@@ -1247,10 +1247,10 @@ Biểu hiện mới của độc quyền nhà nước: tham khảo mục 4.3.2. 
 Câu 5
 Vai trò và giới hạn lịch sử của chủ nghĩa tư bản: tham khảo mục 4.3.3. Vai trò lịch sử và giới hạn của chủ nghĩa tư bản
 
-## Tuần
+## Tuần 6
 
 
-# CHƯƠNG
+# CHƯƠNG 5
 
 KINH TẾ THỊ TRƯỜNG ĐỊNH HƯỚNG XÃ HỘI CHỦ NGHĨA
 VÀ CÁC QUAN HỆ LỢI ÍCH KINH TẾ Ở VIỆT NAM
@@ -1423,10 +1423,10 @@ Câu 3: Xem lại phần 5.1.3 về đặc trưng về gắn tăng trưởng kin
 Câu 4: Xem lại phần 5.3.1
 Câu 5: Xem lại phần 5.2.2
 
-## Tuần
+## Tuần 7
 
 
-# CHƯƠNG
+# CHƯƠNG 6
 
 CÔNG NGHIỆP HÓA, HIỆN ĐẠI HÓA VÀ HỘI NHẬP KINH TẾ QUỐC TẾ CỦA VIỆT NAM
 

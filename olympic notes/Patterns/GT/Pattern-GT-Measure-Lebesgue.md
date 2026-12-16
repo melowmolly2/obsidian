@@ -259,9 +259,9 @@ related:
 ## 7. LIÊN KẾT
 
 - **File bài tập**: [[Pattern-Ex-GT-Measure-Lebesgue]]
-- **MOC Giải tích**: [[01-MOC-Giai-Tich#5️⃣ ĐO LƯỜNG & LEBESGUE]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#🔵 Nhóm 2: Chuyên đề nâng cao / Cao học / Quốc tế (13 Patterns)]]
 - **Kỷ yếu liên quan**: 
-  - [[ky-yeu-olp#GT 2023 Bảng A C2]] - MCT, DCT, Fatou
-  - [[ky-yeu-olp#GT 2022 Bảng B C3]] - Fubini, L^p
-  - [[ky-yeu-olp#GT 2026 Tuần 4-5]] - Đo lường Lebesgue cơ bản
-- **INDEX Patterns**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+  - [[ky-yeu-olp#OLP 2023 (Lần 29)|GT 2023 Bảng A C2]] - MCT, DCT, Fatou
+  - [[ky-yeu-olp#OLP 2022 (Lần 28)|GT 2022 Bảng B C3]] - Fubini, L^p
+  - [[olp-2026-lectures#📐 Giải Tích - Tuần 4: Tích Phân|GT 2026 Tuần 4-5]] - Đo lường Lebesgue cơ bản
+- **INDEX Patterns**: [[INDEX-Patterns#🔬 Giải Tích Nâng Cao & Giải Tích Thực/Phức (13 Patterns)]]

@@ -249,5 +249,5 @@ graph TD
 
 - **File bài tập tương ứng**: [[Pattern-Ex-DS-Ring-Theory]]
 - **Chuyên đề Module**: [[Pattern-DS-Module-Theory]]
-- **MOC Đại số**: [[02-MOC-Dai-So#2️⃣ VÀNH & MODULE]]
-- **INDEX Master**: [[INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]
+- **MOC Đại số**: [[02-MOC-Dai-So#🔵 Nhóm 2: Chuyên đề nâng cao / Cao học / Quốc tế (6 Patterns)]]
+- **INDEX Master**: [[INDEX-Patterns#🧩 Đại Số Trừu Tượng & Tuyến Tính Cao Cấp (6 Patterns)]]

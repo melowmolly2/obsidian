@@ -133,4 +133,4 @@ $(X_n, \mathcal{F}_n)$ martingale $\Leftrightarrow$ $E[|X_n|] < \infty$, $E[X_{n
 - **File bài tập**: [[Pattern-Ex-XSTK-Convergence-Modes]]
 - **MOC**: [[Pattern-GT-Probability]]
 - **Nguồn gốc**: *(Chưa có PDF: `Tai Lieu XSTK.pdf`)*
-- **Kỷ yếu**: [[ky-yeu-olp#XSTK / Hội tụ / LLN / CLT / Hàm đặc trưng]]
+- **Kỷ yếu**: [[ky-yeu-olp#🎯 Bài Toán Điển Hình Theo Năm (Sampling)|Kỷ yếu OLP (XSTK / Hội tụ)]]

@@ -184,5 +184,5 @@ $$ \begin{cases} \Delta u = 0 & (r < 2, 0 \le \theta < 2\pi) \\ u(2, \theta) = 3
 ## 7. LIÊN KẾT
 
 - **File lý thuyết**: [[Pattern-GT-PDE-Basics]]
-- **MOC Giải tích**: [[01-MOC-Giai-Tich#7️⃣ BIẾN PHÂN & PTVP]]
-- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#🔵 Nhóm 2: Chuyên đề nâng cao / Cao học / Quốc tế (13 Patterns)]]
+- **INDEX Master**: [[INDEX-Patterns#🔬 Giải Tích Nâng Cao & Giải Tích Thực/Phức (13 Patterns)]]

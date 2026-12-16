@@ -275,5 +275,5 @@ graph TD
 - **File bài tập tương ứng**: [[Pattern-Ex-GT-Measure-Convergence]]
 - **Chuyên đề Độ đo & Tích phân Lebesgue**: [[Pattern-GT-Measure-Lebesgue]]
 - **Chuyên đề Hội tụ đều**: [[Pattern-GT-Uniform-Convergence]]
-- **MOC Giải tích**: [[01-MOC-Giai-Tich#4️⃣ ĐỘ ĐO & TÍCH PHÂN LEBESGUE]]
-- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#🔵 Nhóm 2: Chuyên đề nâng cao / Cao học / Quốc tế (13 Patterns)]]
+- **INDEX Master**: [[INDEX-Patterns#🔬 Giải Tích Nâng Cao & Giải Tích Thực/Phức (13 Patterns)]]

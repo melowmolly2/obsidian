@@ -316,5 +316,5 @@ graph TD
 - **File bài tập tương ứng**: [[Pattern-Ex-DS-Polynomial-Inequalities]]
 - **Chuyên đề Dạng toàn phương**: [[Pattern-DS-Quadratic-Forms]]
 - **Chuyên đề Hội tụ đều**: [[Pattern-GT-Uniform-Convergence]]
-- **MOC Đại số**: [[02-MOC-Dai-So#3️⃣ ĐA THỨC & TỔ HỢP]]
-- **INDEX Master**: [[INDEX-Patterns#🎯 ĐẠI SỐ (DS) - 14 Patterns]]
+- **MOC Đại số**: [[02-MOC-Dai-So#3️⃣ ĐA THỨC & TỔ HỢP (Chuyên sâu - Thường xuất hiện)]]
+- **INDEX Master**: [[INDEX-Patterns#🔢 Đại Số — Cốt Lõi OLP (13 Patterns)]]

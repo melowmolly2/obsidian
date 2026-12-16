@@ -225,16 +225,16 @@ related: [[Tong-Hop-Dang-Bai-OLP]]
 ## 🔗 LIÊN KẾT NHANH THEO CHUYÊN ĐỀ
 
 ### Giải Tích
-- **Dãy số & Giới hạn**: [[01-MOC-Giai-Tich#1️⃣ DÃY SỐ & HÀM SỐ]] | [[olp-2026-lectures#📐 Giải Tích - Tuần 1]] | [[A collection of limits]]
-- **Đạo hàm & Vi phân**: [[01-MOC-Giai-Tich#2️⃣ ĐẠO HÀM & VI PHÂN]] | [[olp-2026-lectures#📐 Giải Tích - Tuần 2-3]] | [[bai giang ve ham so]]
-- **Tích phân**: [[01-MOC-Giai-Tich#3️⃣ TÍCH PHÂN]] | [[olp-2026-lectures#📐 Giải Tích - Tuần 4-5]] | [[Tai Lieu Giai Tich]]
-- **Chuỗi & Không gian Metric**: [[01-MOC-Giai-Tich#4️⃣ CHUỖI SỐ & CHUỖI HÀM]] | [[01-MOC-Giai-Tich#5️⃣ KHÔNG GIAN METRIC]] | [[olp-2026-lectures#📐 Giải Tích - Đợt 2]]
+- **Dãy số & Giới hạn**: [[01-MOC-Giai-Tich#1️⃣ DÃY SỐ & HÀM SỐ (Cơ bản - Bắt buộc)]] | [[olp-2026-lectures#📐 Giải Tích - Tuần 1: Tính Liên Tục]] | [[A collection of limits]]
+- **Đạo hàm & Vi phân**: [[01-MOC-Giai-Tich#2️⃣ ĐẠO HÀM & VI PHÂN (Nâng cao - Quan trọng)]] | [[olp-2026-lectures#📐 Giải Tích - Tuần 2: Đạo Hàm]] | [[bai giang ve ham so]]
+- **Tích phân**: [[01-MOC-Giai-Tich#3️⃣ TÍCH PHÂN (Nâng cao - Quan trọng)]] | [[olp-2026-lectures#📐 Giải Tích - Tuần 4: Tích Phân]] | [[Tai Lieu Giai Tich]]
+- **Chuỗi & Không gian Metric**: [[01-MOC-Giai-Tich#4️⃣ CHUỖI SỐ & CHUỖI HÀM (Chuyên sâu - Tách biệt)]] | [[01-MOC-Giai-Tich#5️⃣ KHÔNG GIAN METRIC & COMPAC (Chuyên sâu - Khó)]] | [[olp-2026-lectures#📐 Giải Tích - Đợt 2: Chuỗi & Cesàro-Stolz]]
 
 ### Đại Số
-- **Ma trận & Hệ PT**: [[02-MOC-Dai-So#1️⃣ HỆ PHƯƠNG TRÌNH TUYẾN TÍNH & MA TRẬN]] | [[olp-2026-lectures#📐 Đại Số - Tuần 1-2]]
-- **Không gian Vector & GT/VT riêng**: [[02-MOC-Dai-So#2️⃣ KHÔNG GIAN VECTOR & BIẾN ĐỔI TUYẾN TÍNH]] | [[olp-2026-lectures#📐 Đại Số - Tuần 3-5]]
-- **Đa thức & Tổ hợp**: [[02-MOC-Dai-So#3️⃣ ĐA THỨC & TỔ HỢP]] | [[olp-2026-lectures#📐 Đại Số - Đa Thức & Tổ Hợp]]
-- **Nâng cao (Jordan, SVD, Matrix functions)**: [[02-MOC-Dai-So#4️⃣ NÂNG CAO & CHUYÊN SÂU]] | [[BT khong gian vector]] | [[Ung Dung Caley - Hamilton]]
+- **Ma trận & Hệ PT**: [[02-MOC-Dai-So#1️⃣ HỆ PHƯƠNG TRÌNH TUYẾN TÍNH & MA TRẬN (Cơ bản - Bắt buộc)]] | [[olp-2026-lectures#📐 Đại Số - Tuần 1: Ma Trận & Định Thức]]
+- **Không gian Vector & GT/VT riêng**: [[02-MOC-Dai-So#2️⃣ KHÔNG GIAN VECTOR & BIẾN ĐỔI TUYẾN TÍNH (Nâng cao - Cốt lõi)]] | [[olp-2026-lectures#Đại Số (Tuần 1-7)]]
+- **Đa thức & Tổ hợp**: [[02-MOC-Dai-So#3️⃣ ĐA THỨC & TỔ HỢP (Chuyên sâu - Thường xuất hiện)]] | [[olp-2026-lectures#📐 Đại Số - Đa Thức & Tổ Hợp]]
+- **Nâng cao (Jordan, SVD, Matrix functions)**: [[02-MOC-Dai-So#4️⃣ NÂNG CAO & CHUYÊN SÂU (Vòng 2, 3 - Khó)]] | [[BT khong gian vector]] | [[Ung Dung Caley - Hamilton]]
 
 ### Kỷ Yếu & Sách Tham Khảo
 - **Index Kỷ Yếu**: [[ky-yeu-olp]] (cheatsheet pattern trong này)

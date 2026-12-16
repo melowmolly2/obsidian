@@ -288,5 +288,5 @@ graph TD
 - **File bài tập tương ứng**: [[Pattern-Ex-GT-Fixed-Point]]
 - **Chuyên đề Phương trình hàm**: [[Pattern-GT-Functional-Equation]]
 - **Chuyên đề Không gian Metric & Compact**: [[Pattern-GT-Metric-Compact]]
-- **MOC Giải tích**: [[01-MOC-Giai-Tich#1️⃣ DÃY SỐ & HÀM SỐ]]
-- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#1️⃣ DÃY SỐ & HÀM SỐ (Cơ bản - Bắt buộc)]]
+- **INDEX Master**: [[INDEX-Patterns#📈 Giải Tích — Cốt Lõi OLP (22 Patterns)]]

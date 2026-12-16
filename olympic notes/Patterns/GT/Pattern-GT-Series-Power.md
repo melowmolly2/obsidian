@@ -279,5 +279,5 @@ graph TD
 - **Chuyên đề Hội tụ Chuỗi số**: [[Pattern-GT-Series-Convergence]]
 - **Chuyên đề Khai triển Taylor**: [[Pattern-GT-Taylor-Remainder]]
 - **Chuyên đề Hội tụ đều**: [[Pattern-GT-Uniform-Convergence]]
-- **MOC Giải tích**: [[01-MOC-Giai-Tich#2️⃣ CHUỖI SỐ & CHUỖI HÀM]]
-- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#4️⃣ CHUỖI SỐ & CHUỖI HÀM (Chuyên sâu - Tách biệt)]]
+- **INDEX Master**: [[INDEX-Patterns#📈 Giải Tích — Cốt Lõi OLP (22 Patterns)]]

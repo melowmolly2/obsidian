@@ -321,5 +321,5 @@ $$ M_1^2 \le 4 M_0 M_2 $$
 - **Chuyên đề Khai triển Tiệm cận**: [[Pattern-GT-Asymptotic-Expansion]]
 - **Chuyên đề Giới hạn Nhiều biến**: [[Pattern-GT-Multivariable-Limit]]
 - **Chuyên đề Bất đẳng thức Tích phân**: [[Pattern-GT-Integral-Inequalities]]
-- **MOC Giải tích**: [[01-MOC-Giai-Tich#1️⃣ ĐẠO HÀM & VI PHÂN]]
-- **INDEX Master**: [[INDEX-Patterns#🎯 GIẢI TÍCH (GT) - 31 Patterns]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#2️⃣ ĐẠO HÀM & VI PHÂN (Nâng cao - Quan trọng)]]
+- **INDEX Master**: [[INDEX-Patterns#📈 Giải Tích — Cốt Lõi OLP (22 Patterns)]]

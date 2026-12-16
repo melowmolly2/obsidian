@@ -168,11 +168,11 @@ Dãy $(f_n)$ hội tụ đều trên $E$ $\Leftrightarrow$ $\forall \epsilon > 0
 ## 6. LIÊN KẾT VÀ TÀI LIỆU THAM KHẢO
 
 - **File bài tập**: [[Pattern-Ex-GT-Uniform-Convergence]]
-- **MOC Giải tích**: [[01-MOC-Giai-Tich#6️⃣ CHUỖI HÀM & HỘI TỤ]]
+- **MOC Giải tích**: [[01-MOC-Giai-Tich#4️⃣ CHUỖI SỐ & CHUỖI HÀM (Chuyên sâu - Tách biệt)]]
 - **Kỷ yếu liên quan**: 
-  - [[ky-yeu-olp#GT 2022 Bảng A C3]] - Đổi limit tích phân
-  - [[ky-yeu-olp#GT 2019 Bảng B C2]] - Đổi limit đạo hàm
-  - [[ky-yeu-olp#GT 2018 Bảng A C3]] - $f_n(x)=x^n/(1+x^n)$
+  - [[ky-yeu-olp#OLP 2022 (Lần 28)|GT 2022 Bảng A C3]] - Đổi limit tích phân
+  - [[ky-yeu-olp#OLP 2019 (Lần 27)|GT 2019 Bảng B C2]] - Đổi limit đạo hàm
+  - [[ky-yeu-olp#OLP 2018 (Lần 26)|GT 2018 Bảng A C3]] - $f_n(x)=x^n/(1+x^n)$
 - **Giảng đường 2026**: ![[olympic notes/2026/pdf_sources/Giải tích trên lớp tuần 5 (Chuỗi số, dãy hàm và chuối hàm).pdf]]
 
 ---

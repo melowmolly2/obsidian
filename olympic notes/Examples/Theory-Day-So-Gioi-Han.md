@@ -6,8 +6,8 @@ tags:
   - OLP/giai-tich
   - OLP/day-so-gioi-han
 related:
-  - "[[01-MOC-Giai-Tich#1️⃣ DÃY SỐ & HÀM SỐ]]"
-  - "[[04-MOC-Khoa-2026#🟢 GIAI ĐOẠN 1: TRƯỚC ĐỢT 1]]"
+  - "[[01-MOC-Giai-Tich#1️⃣ DÃY SỐ & HÀM SỐ (Cơ bản - Bắt buộc)]]"
+  - "[[04-MOC-Khoa-2026#GIAI ĐOẠN 1: TRƯỚC ĐỢT 1 (Cơ bản - 12 tuần)]]"
 ---
 
 # 🎯 Dãy số & Giới hạn
