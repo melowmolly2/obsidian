@@ -70,7 +70,23 @@ $$2k_C^2=\frac{\mu\omega}{\rho}\ \Rightarrow\ k_C=\sqrt{\frac{\omega\mu}{2\rho}}
     $$\delta=\sqrt{\frac{2(1{,}72\times10^{-8})}{(2\pi\times10^{6})(4\pi\times10^{-7})}}\approx 6{,}6\times10^{-5}\ \text{m}\approx 0{,}066\ \text{mm}$$  
     Khoảng này rất nhỏ nên sóng gần như không xuyên qua được kim loại mà bị phản xạ ở bề mặt.
 
-## 7. Mẹo làm bài
+## 7. Áp suất bức xạ, Thí nghiệm Hertz & Thang sóng điện từ *(Theo Slide Chương II)*
+
+**Áp suất bức xạ & Lực tác dụng (Ch2 p.36–37):**
+Sóng điện từ mang động lượng $p = \dfrac{U}{c}$, nên khi chiếu vuông góc lên diện tích $A$ với cường độ $I$:
+- **Bề mặt hấp thụ hoàn toàn:**
+  $$F = \frac{I A}{c},\qquad p_{\text{rad}} = \frac{I}{c}$$
+- **Bề mặt phản xạ hoàn toàn:**
+  $$F = \frac{2 I A}{c},\qquad p_{\text{rad}} = \frac{2I}{c}$$
+
+**Sự phát sóng & Thí nghiệm Hertz (Ch2 p.17–32):**
+- Thí nghiệm Hertz dùng hai thanh kim loại nối cuộn tự cảm và nguồn xoay chiều cao tần tạo phóng điện giữa hai quả cầu $A, B$, chứng minh trường điện từ biến thiên lan truyền trong không gian.
+- **Lưỡng cực dao động (Anten):** hai điện cực cách nhau $l \ll \lambda$ phát sóng có cường độ cực đại theo phương vuông góc với trục lưỡng cực ($\theta = \pi/2$) và bằng $0$ dọc theo trục lưỡng cực ($\theta = 0$).
+
+**Thang sóng điện từ (tăng dần tần số $f$, giảm dần bước sóng $\lambda$):**
+$$\text{Sóng vô tuyến} \to \text{Vi ba} \to \text{Hồng ngoại (IR)} \to \text{Ánh sáng nhìn thấy (}380\text{–}760\text{ nm)} \to \text{Tử ngoại (UV)} \to \text{Tia X} \to \text{Tia }\gamma$$
+
+## 8. Mẹo làm bài
 
 - Đổi đơn vị trước: $\mu\text{T}=10^{-6}$ T, nm $=10^{-9}$ m, $1{,}4\ \text{kW/m}^2=1400\ \text{W/m}^2$.
 - Từ $I$, tìm $E_{max}$ bằng $E_{max}=\sqrt{2\mu_0cI}$, rồi tìm $B_{max}=E_{max}/c$.

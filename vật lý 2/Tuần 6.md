@@ -107,6 +107,24 @@ $$\frac{Q^2}{2C}=\frac12LI_{\max}^2$$
 - Tụ xả hết **lần đầu** tại $t=\dfrac T4$, **lần thứ hai** tại $t=\dfrac{3T}{4}$.
 - Đồ thị: $q$ có dạng cosin, $i$ có dạng sin (lệch pha $90^\circ$ so với $q$), cả hai đều dao động điều hòa với chu kỳ $T$.
 
+**5. Mạch RL (Bổ sung theo Y&F Chương 30)**
+
+Hằng số thời gian của mạch RL: $\tau = \dfrac{L}{R}$ (thời gian dòng điện biến thiên được $1 - e^{-1} \approx 63{,}2\%$ chênh lệch).
+- **Khi đóng nguồn suất điện động $\mathcal{E}$ (dòng tăng):**
+  $$i(t) = \frac{\mathcal{E}}{R}\left(1 - e^{-t/\tau}\right)$$
+- **Khi ngắt nguồn (xả năng lượng từ trường qua $R$, dòng giảm từ $I_0$):**
+  $$i(t) = I_0 e^{-t/\tau}$$
+*(Lưu ý: ngay khi đóng khóa lúc $t = 0^+$, cuộn cảm chống lại sự tăng dòng đột ngột nên $i(0^+) = 0$; ở trạng thái dừng $t \to \infty$, cuộn cảm lý tưởng coi như **dây nối tắt**).*
+
+**6. Hệ 4 Phương trình Maxwell (Tổng kết Phần I — Dạng tích phân trong chân không)**
+
+| Định luật | Phương trình Maxwell | Ý nghĩa vật lý |
+|---|---|---|
+| **1. Gauss cho điện trường** | $\oint \vec{E}\cdot d\vec{A} = \dfrac{Q_{\text{trong}}}{\varepsilon_0}$ | Điện tích là nguồn gốc của điện trường tĩnh |
+| **2. Gauss cho từ trường** | $\oint \vec{B}\cdot d\vec{A} = 0$ | Không tồn tại đơn cực từ; đường sức từ luôn khép kín |
+| **3. Faraday** | $\oint \vec{E}\cdot d\vec{l} = -\dfrac{d\Phi_B}{dt}$ | Từ trường biến thiên sinh ra điện trường xoáy |
+| **4. Ampère–Maxwell** | $\oint \vec{B}\cdot d\vec{l} = \mu_0\left(i_C + \varepsilon_0\dfrac{d\Phi_E}{dt}\right)_{\text{enc}}$ | Dòng điện hoặc điện trường biến thiên sinh ra từ trường |
+
 ---
 
 ## Mẹo làm bài

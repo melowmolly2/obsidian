@@ -81,7 +81,26 @@ $$N=\frac{f}{D}\ \Rightarrow\ D=\frac{f}{N}$$
 - $f/4{,}00$ cho $D$ lớn, nên $s$ nhỏ (phân giải tốt).
 - $f/22{,}0$ cho $D$ nhỏ, nên $s$ lớn (phân giải kém hơn nhưng độ sâu trường ảnh lớn hơn).
 
-## 7. Lưu ý khi làm bài
+## 7. Nhiễu xạ Fresnel (Đới cầu Fresnel) & So sánh Giao thoa – Nhiễu xạ *(Theo Slide Chương III)*
+
+**Đới cầu Fresnel (Nhiễu xạ sóng cầu qua lỗ tròn & đĩa tròn, Ch3 p.36–41):**
+Chia mặt sóng thành các đới cầu sao cho hai đới kề nhau lệch pha $\pi$ (quang lộ chênh $\lambda/2$), nên biên độ tổng hợp tại điểm quan sát $M$:
+$$a_M = a_1 - a_2 + a_3 - a_4 + \dots \pm a_n$$
+- **Lỗ tròn chứa $n$ đới Fresnel:**
+  - $n$ **lẻ**: tâm $M$ là điểm **sáng** (sáng nhất khi $n = 1$: $I_M \approx 4I_0$).
+  - $n$ **chẵn**: tâm $M$ là điểm **tối** (tối nhất khi $n = 2$).
+  - Lỗ quá lớn ($n \to \infty$): $a_M \approx \dfrac{a_1}{2} \implies I_M \approx \dfrac{I_1}{4}$ (như truyền thẳng không vật cản).
+- **Đĩa tròn chắn $k$ đới đầu tiên:** tâm bóng tối hình học $M$ **luôn sáng** (đốm sáng Poisson/Arago) với biên độ $a_M \approx \dfrac{a_{k+1}}{2}$.
+
+**So sánh nhanh Giao thoa vs Nhiễu xạ (Ch3 p.51):**
+- **Giao thoa:** 2+ nguồn kết hợp; bề rộng và khoảng vân sáng **đều nhau**, cường độ các vân **như nhau**, tương phản cao.
+- **Nhiễu xạ:** chồng chất sóng thứ cấp từ mặt sóng bị chắn; vân trung tâm rộng gấp đôi vân phụ, cường độ giảm nhanh ra biên.
+
+**Công thức dụng cụ quang học bổ trợ (Kính hiển vi & Kính thiên văn — Y&F C34):**
+- **Kính hiển vi (ngắm chừng ở vô cực):** $M = m_1 M_2 \approx -\dfrac{L}{f_1}\cdot\dfrac{25\text{ cm}}{f_2}$ *(trong đó $L$ là độ dài quang học giữa tiêu điểm ảnh vật kính và tiêu điểm vật thị kính)*.
+- **Kính thiên văn khúc xạ (ngắm chừng ở vô cực):** độ bội giác góc $M = -\dfrac{f_{\text{vật kính}}}{f_{\text{thị kính}}}$ và chiều dài ống kính $d = f_1 + f_2$.
+
+## 8. Lưu ý khi làm bài
 
 - Đổi đơn vị về mét: nm = $10^{-9}$ m, mm = $10^{-3}$ m.
 - Chỉ dùng xấp xỉ $\sin\theta\approx\tan\theta\approx\theta$ khi góc nhỏ. Với góc lớn (như $45^\circ$, $90^\circ$), dùng $\sin\theta$ trực tiếp.

@@ -118,7 +118,8 @@ course: Vật lý đại cương 2
 | **Từ trường các dòng đối xứng** | • Dây thẳng dài vô hạn: $B = \dfrac{\mu_0 I}{2\pi r}$<br>• Lực giữa hai dây song song: $\dfrac{F}{L} = \dfrac{\mu_0 I_1 I_2}{2\pi r}$<br>• Tâm vòng dây ($N$ vòng): $B = \dfrac{\mu_0 N I}{2R}$ (cung góc $\theta$: $B = \dfrac{\mu_0 I\theta}{4\pi R}$)<br>• Solenoid dài: $B = \mu_0 n I\ (n = N/\ell)$<br>• Toroid: $B = \dfrac{\mu_0 N I}{2\pi r}$ | Hai dây dòng **cùng chiều thì hút**, ngược chiều thì đẩy |
 | **Faraday – Lenz & Điện trường cảm ứng** | $\mathcal{E} = -N\dfrac{d\Phi_B}{dt},\quad \mathcal{E}_{\text{động}} = vBL,\quad \oint \vec{E}\cdot d\vec{l} = -\dfrac{d\Phi_B}{dt}$ | Quanh solenoid: $E = \dfrac{r}{2}\left\lvert \dfrac{dB}{dt}\right\rvert\ (r < R)$;\; $E = \dfrac{R^2}{2r}\left\lvert \dfrac{dB}{dt}\right\rvert\ (r > R)$ |
 | **Dòng điện dịch & Ampère–Maxwell** | $i_D = \varepsilon_0 \dfrac{d\Phi_E}{dt} = \varepsilon_0 A\dfrac{dE}{dt},\qquad \oint \vec{B}\cdot d\vec{l} = \mu_0(i_C + i_D)_{\text{enc}}$ | Trong tụ phẳng khi nạp/xả: $i_D = i_C$ |
-| **Hỗ cảm, Tự cảm & Mạch LC** | $M = \dfrac{N_2\Phi_{B2}}{i_1},\quad L = \dfrac{N\Phi_B}{i},\quad \mathcal{E} = -L\dfrac{di}{dt},\quad U = \dfrac{1}{2}Li^2,\quad u = \dfrac{B^2}{2\mu_0}$ | Mạch LC: $\omega = \dfrac{1}{\sqrt{LC}}$,\; $T = 2\pi\sqrt{LC}$,\; $I_{\max} = V\sqrt{\dfrac{C}{L}}$ |
+| **Hỗ cảm, Tự cảm, LC & RL** | $M = \dfrac{N_2\Phi_{B2}}{i_1}$,\; $L = \dfrac{N\Phi_B}{i}$,\; $\mathcal{E} = -L\dfrac{di}{dt}$,\; $U = \dfrac{1}{2}Li^2$,\; $u = \dfrac{B^2}{2\mu_0}$ | • **Mạch LC:** $\omega = \dfrac{1}{\sqrt{LC}}$,\; $T = 2\pi\sqrt{LC}$,\; $I_{\max} = V\sqrt{\dfrac{C}{L}}$<br>• **Mạch RL ($\tau = L/R$):** $i_{\text{tăng}} = \dfrac{\mathcal{E}}{R}(1-e^{-t/\tau})$,\; $i_{\text{giảm}} = I_0 e^{-t/\tau}$ |
+| **4 Phương trình Maxwell** | $\oint\vec{E}\cdot d\vec{A}=\dfrac{Q}{\varepsilon_0}$,\; $\oint\vec{B}\cdot d\vec{A}=0$,\; $\oint\vec{E}\cdot d\vec{l}=-\dfrac{d\Phi_B}{dt}$,\; $\oint\vec{B}\cdot d\vec{l}=\mu_0(i_C+i_D)$ | Hợp nhất toàn bộ Điện học, Từ học và giải thích bản chất Sóng điện từ |
 
 ---
 
@@ -131,7 +132,7 @@ course: Vật lý đại cương 2
 | **Công suất & Cộng hưởng** | $P_{av} = V_{rms}I_{rms}\cos\phi = I_{rms}^2 R,\quad \cos\phi = \dfrac{R}{Z},\quad \omega_0 = \dfrac{1}{\sqrt{LC}}$ | Cộng hưởng: $X_L = X_C$, $Z = R$, $\phi = 0$, $V_C = V_L = \dfrac{V}{R}\sqrt{\dfrac{L}{C}}$ (năng lượng cực đại $U_{C,\max} = U_{L,\max}$) |
 | **Máy biến áp lý tưởng** | $\dfrac{V_2}{V_1} = \dfrac{N_2}{N_1} = \dfrac{I_1}{I_2},\qquad P_1 = P_2 = V_2 I_2$ | — |
 | **Sóng điện từ & Vectơ Poynting** | $v = \dfrac{c}{\sqrt{KK_m}},\quad E_{\max} = vB_{\max},\quad \vec{S} = \dfrac{1}{\mu_0}\vec{E}\times\vec{B}$ | $\vec{E} \perp \vec{B} \perp \vec{v}$ và $\vec{E}, \vec{B}$ cùng pha |
-| **Cường độ & Mật độ năng lượng** | $I = S_{av} = \dfrac{E_{\max}B_{\max}}{2\mu_0} = \dfrac{1}{2}\varepsilon_0 c E_{\max}^2 = \varepsilon_0 c E_{rms}^2 = u_{av} c$ | Nguồn điểm đẳng hướng: $I = \dfrac{P}{4\pi r^2}$; qua diện tích $A$: $P = IA$ |
+| **Cường độ & Áp suất bức xạ** | $I = S_{av} = \dfrac{E_{\max}B_{\max}}{2\mu_0} = \dfrac{1}{2}\varepsilon_0 c E_{\max}^2 = \varepsilon_0 c E_{rms}^2 = u_{av} c$ | Nguồn điểm: $I = \dfrac{P}{4\pi r^2}$ \| Hấp thụ hoàn toàn: $p_{\text{rad}} = \dfrac{I}{c}$, $F = \dfrac{IA}{c}$ \| Phản xạ hoàn toàn: $p_{\text{rad}} = \dfrac{2I}{c}$, $F = \dfrac{2IA}{c}$ |
 | **Sóng dừng & Độ sâu thấm** | $L = n\dfrac{\lambda}{2}\ (n\text{ bụng}),\qquad \delta = \dfrac{1}{k_C} = \sqrt{\dfrac{2\rho}{\omega\mu}}$ | $\delta$ là độ sâu biên độ $E$ giảm còn $1/e$ trong kim loại |
 
 ---
