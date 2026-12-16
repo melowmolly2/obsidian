@@ -56,7 +56,7 @@
 - Cộng hai phương trình ta được $98 = 150a \Rightarrow a \approx 0,653 \text{ m/s}^2$. Thay $a$ vào phương trình 2 ta tính được lực căng $T = 50 \times 0,653 + 392 \approx 425 \text{ N}$.
 
 
-Dưới đây là một số dạng bài tập trọng tâm tiêu biểu của Tuần 3 về Công và Năng lượng:
+### Tuần 3 — Công và Năng lượng (Các dạng trọng tâm)
 
 - **Dạng 1: Tính công bằng tích vô hướng.** Cho biểu thức véctơ của lực $\vec{F}$ và độ dịch chuyển $\vec{s}$ (ví dụ: $\vec{F} = 30\hat{i} - 40\hat{j}$ và $\vec{s} = -9,0\hat{i} - 3,0\hat{j}$), yêu cầu tính công do lực thực hiện.
 - **Dạng 2: Tính công của từng lực trên hệ vật.** Cho một hệ vật chuyển động trên mặt phẳng (có ma sát hoặc vắt qua ròng rọc). Yêu cầu tính công của lực căng dây, trọng lực, lực ma sát, lực pháp tuyến và tổng công thực hiện lên vật.
@@ -180,7 +180,7 @@ Dưới đây là một số dạng bài tập trọng tâm tiêu biểu của T
 - **Dạng 3: Động lực học quỹ đạo của vệ tinh (Bài 13.23):** Hai vệ tinh chuyển động tròn quanh một hành tinh. Vệ tinh thứ nhất ($68,0\text{ kg}$) ở quỹ đạo bán kính $7,00 \times 10^7\text{ m}$ có tốc độ $4800\text{ m/s}$. Yêu cầu tính tốc độ quỹ đạo của vệ tinh thứ hai ($84,0\text{ kg}$) nằm ở quỹ đạo bán kính $3,00 \times 10^7\text{ m}$.
 - **Dạng 4: Phân bố khối lượng hình cầu (Bài 13.32):** Một vỏ cầu đồng chất có khối lượng $1000\text{ kg}$ và bán kính $5,00\text{ m}$. Bài toán yêu cầu tính lực hấp dẫn do vỏ cầu tác dụng lên một vật điểm $2,00\text{ kg}$ đặt tại các khoảng cách khác nhau tính từ tâm (ví dụ: $5,01\text{ m}$ - ngoài vỏ cầu, và $4,99\text{ m}$ - trong vỏ cầu).
 
-Dưới đây là lời giải chi tiết cho 4 dạng bài tập tiêu biểu của Tuần 8 về Lực hấp dẫn:
+### Lời giải chi tiết — Tuần 8 (Lực hấp dẫn)
 
 **1. Bài 13.5: Lực hấp dẫn trong hệ vật**
 

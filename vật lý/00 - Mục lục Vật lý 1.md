@@ -18,7 +18,7 @@ course: Vật lý đại cương 1 (UET.PHY1095)
 
 | Tuần | Chương / Chủ đề (theo Phân bổ UET) | Ghi chú lý thuyết | Công thức & Bài tập |
 | :---: | :--- | :--- | :--- |
-| **Tuần 1** | **C1–3:** Vectơ, Chuyển động thẳng & Chuyển động ném | [[Bài 1 - Động học]] | [[Công thức cần nhớ]] · [[Bài tập]] |
+| **Tuần 1** | **C1–3:** Sai số phép đo, Vectơ, Chuyển động thẳng, Chuyển động ném, Tròn đều & Vận tốc tương đối | [[Bài 1 - Động học]] | [[Công thức cần nhớ]] · [[Bài tập]] |
 | **Tuần 2** | **C4–5:** Các định luật Newton, Lực ma sát, Chuyển động tròn | [[Bài 2 - Động lực học]] | [[Công thức cần nhớ]] · [[Bài tập]] |
 | **Tuần 3** | **C6–8:** Công, Động năng, Thế năng, Bảo toàn cơ năng & Động lượng | [[Tuần 3 - Công và năng lượng]] | [[Công thức cần nhớ]] · [[Bài tập]] |
 | **Tuần 4** | *Tuần bài tập: Chữa bài tập Chương 1 đến 8* | — | [[Bài tập]] |
