@@ -8,7 +8,7 @@ tags:
 # Bài tập tiêu biểu — Giải tích 1 (`MAT1041`)
 
 > [!abstract] Hướng dẫn tự luyện
-> Bộ **10 bài tập tiêu biểu** phủ trọn 4 chương [[MOC - Giải tích 1]]. Tự giải ra giấy trước khi bấm mở **`> Đáp án & Hướng dẫn giải chi tiết`**.
+> Bộ **12 bài tập tiêu biểu** phủ trọn 5 chương [[MOC - Giải tích 1]] (bao gồm PTVP, Euler, Đường cong tham số & Tọa độ cực). Tự giải ra giấy trước khi bấm mở **`> Đáp án & Hướng dẫn giải chi tiết`**.
 
 ← Quay lại [[MOC - Giải tích 1]] | Tra công thức nhanh: [[Sổ tay ôn thi - Giải tích 1]]
 
@@ -144,3 +144,31 @@ $$\sum_{n=1}^\infty \frac{(x + 1)^n}{n \cdot 2^n}$$
 >   - Tại $x = 1$: $X = 2 \implies \sum_{n=1}^\infty \frac{2^n}{n\cdot 2^n} = \sum \frac{1}{n}$ (chuỗi điều hòa $\implies$ **Phân kỳ**).
 >   - Tại $x = -3$: $X = -2 \implies \sum_{n=1}^\infty \frac{(-1)^n}{n}$ (chuỗi đan dấu thỏa Leibniz $\implies$ **Hội tụ**).
 > - **Kết luận miền hội tụ:** **$[-3, 1)$**.
+
+---
+
+### Bài 11 (Chương 5 — Phương trình vi phân tách biến & Phương pháp Euler)
+1. Giải bài toán giá trị ban đầu: $\dfrac{dy}{dx} = \dfrac{x^2}{y^2}, \quad y(0) = 2$.
+2. Cho bài toán $y' = x + y, \; y(0) = 1$. Dùng **phương pháp Euler** với bước nhảy $h = 0{,}5$ để xấp xỉ $y(1)$.
+
+> [!success]- Đáp án & Hướng dẫn giải chi tiết — Bài 11
+> 1. Tách biến: $y^2\,dy = x^2\,dx \implies \int y^2\,dy = \int x^2\,dx \implies \frac{1}{3}y^3 = \frac{1}{3}x^3 + C \implies y = \sqrt[3]{x^3 + K}$.
+>    Thay $y(0) = 2$: $\sqrt[3]{0 + K} = 2 \implies K = 8$. Vậy $y = \sqrt[3]{x^3 + 8}$.
+> 2. Với $F(x, y) = x + y$, $x_0 = 0, y_0 = 1, h = 0{,}5$:
+>    - Bước 1 ($x_1 = 0{,}5$): $y_1 = 1 + 0{,}5(0 + 1) = 1{,}5$.
+>    - Bước 2 ($x_2 = 1{,}0$): $y_2 = 1{,}5 + 0{,}5(0{,}5 + 1{,}5) = 2{,}5$.
+>    Vậy $y(1) \approx 2{,}5$.
+
+---
+
+### Bài 12 (Chương 5 — Đường cong tham số & Diện tích Tọa độ cực)
+1. Cho đường cong tham số $x = t^2, \; y = t^3 - 3t$. Tìm tọa độ các điểm có **tiếp tuyến ngang**, **tiếp tuyến đứng**, và kiểm tra độ dốc hai tiếp tuyến tại điểm $(3, 0)$.
+2. Tính diện tích một cánh của đường cong hoa hồng 4 cánh $r = \cos(2\theta)$.
+
+> [!success]- Đáp án & Hướng dẫn giải chi tiết — Bài 12
+> 1. Ta có $\frac{dx}{dt} = 2t$, $\frac{dy}{dt} = 3t^2 - 3 = 3(t^2 - 1)$:
+>    - Tiếp tuyến ngang ($\frac{dy}{dt} = 0, \frac{dx}{dt} \ne 0$): $t = \pm 1 \implies$ tại $(1, -2)$ và $(1, 2)$.
+>    - Tiếp tuyến đứng ($\frac{dx}{dt} = 0, \frac{dy}{dt} \ne 0$): $t = 0 \implies$ tại $(0, 0)$.
+>    - Tại $(3, 0)$: $t^2 = 3 \implies t = \pm\sqrt{3}$ (đều cho $y = 0$). Độ dốc $\frac{dy}{dx} = \frac{3(t^2 - 1)}{2t} = \frac{3(3-1)}{\pm 2\sqrt{3}} = \pm\sqrt{3}$ (có đúng 2 tiếp tuyến khác nhau cắt tại $(3,0)$).
+> 2. Một cánh ứng với $-\frac{\pi}{4} \le \theta \le \frac{\pi}{4}$:
+>    $$A = \int_{-\pi/4}^{\pi/4} \frac{1}{2}\cos^2(2\theta)\,d\theta = \frac{1}{2}\int_{-\pi/4}^{\pi/4} \frac{1 + \cos(4\theta)}{2}\,d\theta = \frac{1}{4}\left[\theta + \frac{\sin 4\theta}{4}\right]_{-\pi/4}^{\pi/4} = \frac{\pi}{8}$$

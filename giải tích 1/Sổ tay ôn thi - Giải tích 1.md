@@ -37,8 +37,10 @@ tags:
   - $\int \frac{dx}{\sqrt{a^2 - x^2}} = \arcsin\frac{x}{a} + C$ ($a > 0$)
   - $\int \frac{dx}{\sqrt{x^2 + k}} = \ln\left|x + \sqrt{x^2 + k}\right| + C$
 - **Thể tích & Độ dài cung:**
-  - Quanh $Ox$: $V_x = \pi \int_a^b y^2\,dx$ \| Quanh $Oy$ (vỏ trụ): $V_y = 2\pi \int_a^b x |y|\,dx$.
-  - Độ dài cung: $L = \int_a^b \sqrt{1 + (y')^2}\,dx$.
+- **Quanh $Ox$:** $V_x = \pi \int_a^b y^2\,dx$ | **Quanh $Oy$ (vỏ trụ):** $V_y = 2\pi \int_a^b x |y|\,dx$.
+  - **Độ dài cung:** $L = \int_a^b \sqrt{1 + (y')^2}\,dx$ (Cartesian) \| $\int_a^b \sqrt{(x')^2 + (y')^2}\,dt$ (Tham số) \| $\int_a^b \sqrt{r^2 + (r')^2}\,d\theta$ (Cực).
+  - **Diện tích tọa độ cực:** $A = \frac{1}{2}\int_a^b [f(\theta)]^2\,d\theta$ \| **Đạo hàm tham số:** $\frac{dy}{dx} = \frac{dy/dt}{dx/dt}$, $\frac{d^2y}{dx^2} = \frac{\frac{d}{dt}(dy/dx)}{dx/dt}$.
+  - **PTVP Euler & Tách biến:** $y_n = y_{n-1} + hF(x_{n-1}, y_{n-1})$; Tách biến $\int \frac{dy}{f(y)} = \int g(x)\,dx$; Logistic $P(t) = \frac{M}{1 + Ae^{-kt}}$.
 
 ---
 
