@@ -90,6 +90,9 @@ flowchart TD
 * **Đồ thị & Topological Sort:** [[Prob_03_Graph_TopoSort_Course_Schedule]] *(LeetCode 207 / CSES 1679)*
 * **Quy hoạch động (Knapsack DP):** [[Prob_04_DP_Coin_Change]] *(LeetCode 322 / CSES 1634)*
 * **Xử lý chuỗi nâng cao (KMP):** [[Prob_05_String_KMP_Happy_Prefix]] *(LeetCode 1392 / CSES 1753)*
+* **Binary Search on Answer:** [[Prob_06_Binary_Search_On_Answer]] *(LeetCode 875 / CSES 1620)*
+* **Đồ thị Dijkstra & Kruskal MST:** [[Prob_07_Graph_Dijkstra_and_MST]] *(CSES 1671 & CSES 1675)*
+* **Quay lui & Cắt tỉa (Backtracking):** [[Prob_08_Backtracking_N_Queens]] *(LeetCode 51 / CSES 1624)*
 
 ### Bảng Dataview tự động lọc bài cần ôn (`status: need_review`)
 
