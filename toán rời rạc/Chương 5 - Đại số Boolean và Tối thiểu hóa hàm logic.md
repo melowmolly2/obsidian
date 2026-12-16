@@ -14,7 +14,7 @@ tags:
 > - Thành thạo rút gọn hàm Boolean bằng **Bìa Karnaugh (K-map 2–4 biến)** và nắm tư tưởng **Quine–McCluskey**.
 > - Nhận biết các cổng logic cơ bản (`AND, OR, NOT, NAND, NOR, XOR`) và tính **Đầy đủ hàm (Functional Completeness)**.
 
-← Trước đó: [[Chương 4 - Lý thuyết Đồ thị và Cây]] | Tiếp theo → [[Sổ tay ôn thi - Toán rời rạc]]
+← Trước đó: [[Chương 4 - Lý thuyết Đồ thị và Cây]] | Tiếp theo → [[Chương 6 - Văn phạm, Automat hữu hạn, Tập chính quy và Máy Turing]]
 
 ---
 
@@ -56,12 +56,20 @@ Trên tập $\mathbb{B} = \{0, 1\}$ với phép cộng logic $+ \; (\text{OR})$,
 
 ---
 
-## 4. Cổng logic & Tập đầy đủ hàm
+## 4. Cổng logic, Tập đầy đủ hàm & Thiết kế mạch số (`UET.MAT1057`)
 
 - **Tập đầy đủ hàm (Functionally Complete):** tập cổng đủ để biểu diễn mọi hàm Boolean bất kỳ:
   - `{AND, OR, NOT}` đầy đủ; `{AND, NOT}` và `{OR, NOT}` đều đầy đủ (nhờ De Morgan).
   - **`{NAND}` đứng một mình cũng đầy đủ**! (`NOT(x) = x NAND x`, `AND = NOT(NAND)`).
   - **`{NOR}` đứng một mình cũng đầy đủ**!
+- **Các mạch logic tổ hợp kinh điển hay ra thi:**
+  - *Mạch biểu quyết đa số 3 người ($x, y, z$):* $F(x, y, z) = xy + yz + zx$.
+  - *Bộ bán cộng (Half Adder — cộng 2 bit $x, y$ không có nhớ vào):*
+    - Bit tổng (Sum): $S = x \oplus y = x\bar{y} + \bar{x}y$.
+    - Bit nhớ ra (Carry): $C = x \cdot y$.
+  - *Bộ cộng toàn phần (Full Adder — cộng $x, y$ và nhớ vào $c_i$):*
+    - $S = x \oplus y \oplus c_i$;
+    - $c_{i+1} = xy + x c_i + y c_i = xy + c_i (x \oplus y)$.
 
 ---
 

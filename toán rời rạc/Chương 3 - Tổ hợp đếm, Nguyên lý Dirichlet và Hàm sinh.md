@@ -33,7 +33,9 @@ tags:
 > Tìm số nghiệm nguyên của $x_1 + x_2 + \dots + x_n = k$ với $x_i \ge c_i$: đặt $y_i = x_i - c_i \ge 0$, đưa về $\sum y_i = k - \sum c_i$ rồi áp dụng ngay $\binom{n + (k - \sum c_i) - 1}{k - \sum c_i}$!
 
 - **Hoán vị lặp (Multinomial):** số cách xếp $n$ vật gồm $n_1$ vật loại $1$, ..., $n_m$ vật loại $m$ là $\dfrac{n!}{n_1! \, n_2! \dots n_m!}$.
-- **Nhị thức Newton & Tam giác Pascal:** $(x + y)^n = \sum_{k=0}^n \binom{n}{k} x^{n-k} y^k$; $\;\binom{n}{k} = \binom{n-1}{k-1} + \binom{n-1}{k}$.
+- **Nhị thức Newton, Tam giác Pascal & Đồng nhất thức Vandermonde:**
+  - $(x + y)^n = \sum_{k=0}^n \binom{n}{k} x^{n-k} y^k$; $\;\binom{n}{k} = \binom{n-1}{k-1} + \binom{n-1}{k}$.
+  - **Vandermonde:** $\displaystyle \binom{m + n}{r} = \sum_{k=0}^r \binom{m}{r - k} \binom{n}{k}$ (rất hay xuất hiện trong đề thi chứng minh đẳng thức tổ hợp bằng phương pháp đếm hai cách!).
 
 ---
 
@@ -64,10 +66,16 @@ Xét phương trình thuần nhất bậc $k$: $a_n = c_1 a_{n-1} + c_2 a_{n-2} 
    - Nghiệm bội $m$ bằng $r \implies (\alpha_0 + \alpha_1 n + \dots + \alpha_{m-1} n^{m-1}) r^n$.
 3. Nếu **không thuần nhất** ($a_n = c_1 a_{n-1} + \dots + F(n)$): tìm thêm $1$ **nghiệm riêng $a_n^{(p)}$** cùng dạng với $F(n)$ (nếu $F(n) = P_d(n) s^n$ và $s$ là nghiệm bội $m$ của PT đặc trưng, thử $a_n^{(p)} = n^m Q_d(n) s^n$!), rồi cộng $a_n = a_n^{(h)} + a_n^{(p)}$ và thay điều kiện ban đầu tìm hằng số $\alpha$.
 
-### 3.2. Hàm sinh thường (Ordinary Generating Function)
-Gắn dãy $(a_0, a_1, a_2, \dots)$ vào chuỗi lũy thừa hình thức $G(x) = \sum_{n=0}^\infty a_n x^n$:
-- $\dfrac{1}{1 - ax} = \sum_{n=0}^\infty a^n x^n$
-- $\dfrac{1}{(1 - x)^k} = \sum_{n=0}^\infty \binom{n + k - 1}{n} x^n$ *(cực kỳ mạnh cho bài toán chia kẹo có điều kiện chặn trên/dưới hoặc tính chẵn/lẻ!)*
+### 3.2. Hàm sinh thường & Các bài toán truy hồi kinh điển
+- **Các mô hình truy hồi chuẩn UET:**
+  - *Bài toán nuôi thỏ (Fibonacci):* $F_n = F_{n-1} + F_{n-2}$ ($F_1 = F_2 = 1$).
+  - *Tháp Hà Nội:* $H_n = 2 H_{n-1} + 1, H_1 = 1 \implies H_n = 2^n - 1$.
+  - *Xâu nhị phân độ dài $n$ không có hai số `0` liên tiếp:* $a_n = a_{n-1} + a_{n-2}$ ($a_1 = 2, a_2 = 3$).
+  - *Chia để trị (Divide & Conquer):* $f(n) = a f(n/b) + g(n)$ $\implies$ Định lý Thợ (Master Theorem).
+- **Hàm sinh (Generating Function):** gắn dãy $(a_0, a_1, a_2, \dots)$ vào chuỗi lũy thừa hình thức $G(x) = \sum_{n=0}^\infty a_n x^n$:
+  - $\dfrac{1}{1 - ax} = \sum_{n=0}^\infty a^n x^n$
+  - $\dfrac{1}{(1 - x)^k} = \sum_{n=0}^\infty \binom{n + k - 1}{n} x^n$
+  - *Hệ số nhị thức mở rộng:* $\binom{u}{k} = \dfrac{u(u-1)\dots(u-k+1)}{k!}$ ($u \in \mathbb{R}$), suy ra $(1 + x)^u = \sum_{k=0}^\infty \binom{u}{k} x^k$ và $(1 - x)^{-n} = \sum_{k=0}^\infty \binom{n+k-1}{k} x^k$ (giải nhanh bài toán đếm nghiệm nguyên có chặn trên/dưới hoặc đổi tiền xu!).
 
 ---
 

@@ -5,10 +5,10 @@ tags:
   - exercises
 ---
 
-# Bài tập tiêu biểu — Toán rời rạc (`MAT1101`)
+# Bài tập tiêu biểu — Toán học rời rạc (`UET.MAT1057`)
 
 > [!abstract] Hướng dẫn tự luyện
-> Bộ **10 bài tập tự luận tiêu biểu** bao phủ 5 chương [[MOC - Toán rời rạc]]. Giải ra giấy trước khi bấm mở **`> Đáp án & Hướng dẫn giải chi tiết`**.
+> Bộ **12 bài tập tự luận tiêu biểu** bao phủ trọn 6 chương [[MOC - Toán rời rạc]] theo đề cương `UET.MAT1057` (từ Logic, Số học – RSA, Đếm, Đồ thị – Cây, K-map đến Văn phạm BNF, DFA/Regex & Máy Turing). Giải ra giấy trước khi bấm mở **`> Đáp án & Hướng dẫn giải chi tiết`**.
 
 ← Quay lại [[MOC - Toán rời rạc]] | Tra cứu nhanh: [[Sổ tay ôn thi - Toán rời rạc]]
 
@@ -155,3 +155,41 @@ Rút gọn hàm 4 biến $f(w, x, y, z) = \sum m(1, 3, 7, 11, 15) + \sum d(0, 2,
 > - Hàng `wx = 00` có $m_1 = 1, m_3 = 1$ cùng $d_0, d_2$ ở hai đầu $\implies$ gộp cả hàng `wx = 00` thành 4 ô cho **$\bar{w}\bar{x}$**!
 >   *(Hoặc gộp khối vuông 4 ô $\{d_0, m_1, d_2, m_3\}$ cũng là $\bar{w}\bar{x}$, không cần dùng tới $d_5$ — hoặc gộp $\{m_1, m_3, d_5, m_7\}$ được $\bar{w}z$, tổng cộng vẫn phủ đủ $\{1,3,7,11,15\}$ với chỉ 2 số hạng!)*.
 > Vậy dạng tối tiểu ngắn nhất: **$f = yz + \bar{w}\bar{x}$** (hoặc $yz + \bar{w}z$).
+
+---
+
+### Bài 11 (Chương 2 & 6 — Mật mã RSA, Văn phạm BNF & Biểu thức chính quy)
+1. **RSA:** Chọn $p = 5, q = 11$ và số mũ công khai $e = 3$. Tính $n, \varphi(n)$, khóa bí mật $d$, rồi mã hóa thông điệp $M = 4$ và kiểm chứng giải mã lại $M$.
+2. **Văn phạm & Regex:** Viết dạng **Backus–Naur (BNF)** và **Biểu thức chính quy (Regex)** mô tả tập các xâu nhị phân **bắt đầu bằng `0` và kết thúc bằng `1`**.
+
+> [!success]- Đáp án & Hướng dẫn giải chi tiết — Bài 11
+> 1. - $n = 5 \times 11 = 55$; $\;\varphi(n) = (5-1)(11-1) = 40$.
+>    - Tìm $d = 3^{-1} \bmod 40$: $40 = 13 \times 3 + 1 \implies 1 = 40 - 13 \times 3 \implies d \equiv -13 \equiv \mathbf{27} \pmod{40}$ (kiểm tra: $3 \times 27 = 81 \equiv 1 \pmod{40}$).
+>    - **Mã hóa $M = 4$:** $C = 4^3 \bmod 55 = 64 \bmod 55 = \mathbf{9}$.
+>    - **Giải mã $C = 9$:** Tính $9^{27} \bmod 55$ bằng lũy thừa nhanh ($27 = 16 + 8 + 2 + 1$):
+>      - $9^1 \equiv 9$; $\;9^2 = 81 \equiv 26$; $\;9^4 \equiv 26^2 = 676 \equiv 16$; $\;9^8 \equiv 16^2 = 256 \equiv 36$; $\;9^{16} \equiv 36^2 \equiv (-19)^2 = 361 \equiv 31 \pmod{55}$.
+>      - $9^{27} \equiv 31 \times 36 \times 26 \times 9 \pmod{55}$: $31 \times 36 = 1116 \equiv 16$; $16 \times 26 = 416 \equiv 31$; $31 \times 9 = 279 \equiv \mathbf{4} \pmod{55}$ (khớp $M = 4$!).
+> 2. - **Biểu thức chính quy:** `0 (0 ∪ 1)* 1`.
+>    - **Dạng BNF:**
+>      `<S> ::= 0<M>1`
+>      `<M> ::= λ | 0<M> | 1<M>` *(hoặc `<M> ::= 0 | 1 | 0<M> | 1<M>` kèm `<S> ::= 01 | 0<M>1` nếu không dùng xâu rỗng $\lambda$)*.
+
+---
+
+### Bài 12 (Chương 6 — Thiết kế DFA & Trace Máy Turing)
+1. Thiết kế một **Automat hữu hạn tất định (DFA)** trên bảng chữ cái $I = \{0, 1\}$ nhận dạng ngôn ngữ $L = \{ w \in \{0,1\}^* \mid w \text{ kết thúc bằng } 01 \}$.
+2. Cho Máy Turing $T$ gồm các bộ năm: $(s_0, 0, s_0, 0, R)$, $(s_0, 1, s_1, 1, R)$, $(s_0, B, s_3, B, R)$, $(s_1, 0, s_0, 0, R)$, $(s_1, 1, s_2, 0, L)$, $(s_1, B, s_3, B, R)$, $(s_2, 1, s_3, 0, R)$.
+   Chạy máy $T$ với băng đầu vào `... B 0 1 1 0 B ...` (đầu đọc ban đầu ở ký tự `0` đầu tiên, trạng thái $s_0$). Xâu cuối cùng trên băng từ khi máy dừng là gì?
+
+> [!success]- Đáp án & Hướng dẫn giải chi tiết — Bài 12
+> 1. Gồm 3 trạng thái: $S = \{s_0, s_1, s_2\}$, đầu $s_0$, kết thúc $F = \{s_2\}$:
+>    - $s_0$ *(chưa khớp đuôi `0`)*: đọc `1` $\to s_0$; đọc `0` $\to s_1$.
+>    - $s_1$ *(vừa đọc `0` ở cuối)*: đọc `0` $\to s_1$ (vẫn giữ đuôi `0`); đọc `1` $\to s_2$ (khớp `01`!).
+>    - $s_2$ *(vừa khớp `01` — trạng thái kết thúc)*: đọc `0` $\to s_1$; đọc `1` $\to s_0$.
+> 2. **Truy vết Máy Turing $T$** (dấu `[...]` chỉ vị trí đầu đọc):
+>    - Khởi đầu ($s_0$): `[0] 1 1 0 B` $\xrightarrow{(s_0,0,s_0,0,R)}$ giữ `0`, sang phải ở $s_0$: `0 [1] 1 0 B`
+>    - Ở $(s_0, 1) \xrightarrow{(s_0,1,s_1,1,R)}$ giữ `1`, sang phải ở $s_1$: `0 1 [1] 0 B`
+>    - Ở $(s_1, 1) \xrightarrow{(s_1,1,s_2,0,L)}$ ghi **`0`** thay cho `1`, lùi trái về vị trí `1` ở $s_2$: `0 [1] 0 0 B`
+>    - Ở $(s_2, 1) \xrightarrow{(s_2,1,s_3,0,R)}$ ghi **`0`** thay cho `1`, sang phải ở $s_3$: `0 0 [0] 0 B`
+>    - Ở $(s_3, 0)$: không có luật chuyển nào xuất phát từ $s_3$ $\implies$ **Máy DỪNG**!
+>    Vậy xâu kết quả còn lại trên băng từ là **`0000`** *(máy đã tìm cặp `11` đầu tiên và đổi cả hai thành `00`)*.

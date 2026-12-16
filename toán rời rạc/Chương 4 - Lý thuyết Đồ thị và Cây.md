@@ -26,7 +26,9 @@ tags:
   - Có hướng: $\sum \deg^-(u) = \sum \deg^+(u) = |E|$.
 - **Đồ thị hai phía (Bipartite Graph):** tập đỉnh chia được thành $V_1 \sqcup V_2$ sao cho mọi cạnh chỉ nối từ $V_1$ sang $V_2$.
   - *Định lý đặc trưng:* Đồ thị là hai phía $\iff$ **KHÔNG chứa chu trình độ dài LẺ**.
-- **Đẳng cấu đồ thị (Graph Isomorphism):** cùng số đỉnh, cùng số cạnh, cùng dãy bậc đỉnh và bảo toàn quan hệ kề qua một song ánh.
+- **Đẳng cấu đồ thị (Graph Isomorphism):** cùng số đỉnh, cùng số cạnh, cùng dãy bậc đỉnh, cùng số chu trình độ dài $k$ và bảo toàn quan hệ kề qua một song ánh.
+- **Đếm đường đi bằng Ma trận kề $A$:** phần tử hàng $i$, cột $j$ của ma trận lũy thừa **$A^k$** chính là **số đường đi có độ dài đúng bằng $k$** từ đỉnh $i$ tới đỉnh $j$.
+- **Đỉnh khớp (Cut vertex / Articulation point) & Cầu (Bridge / Cut edge):** đỉnh (hoặc cạnh) mà khi xóa đi sẽ làm **tăng số thành phần liên thông** của đồ thị. Đồ thị có hướng chia thành **Liên thông mạnh** (mọi cặp $u, v$ đi tới được nhau) và **Liên thông yếu** (đồ thị vô hướng nền liên thông).
 
 ---
 
@@ -68,11 +70,19 @@ Gán màu cho mỗi đỉnh sao cho hai đỉnh kề nhau luôn khác màu; số
 4. Giữa hai đỉnh bất kỳ tồn tại **duy nhất 1 đường đi đơn**.
 - *Cây $m$-phân đầy đủ* có $n$ đỉnh, $i$ đỉnh trong, $l$ lá: $n = mi + 1$ và $l = (m-1)i + 1$.
 
-### 4.2. Thuật toán Cây khung nhỏ nhất (MST), Dijkstra, Huffman & Luồng cực đại
+### 4.2. Duyệt cây, Biểu thức Ba Lan, Cây quyết định & Thuật toán tối ưu
+- **Duyệt cây có gốc & Ký pháp Ba Lan:**
+  - *Tiền tự (Preorder: Gốc $\to$ Trái $\to$ Phải)* cho **Ký pháp tiền tố (Polish / Prefix)**;
+  - *Trung tự (Inorder: Trái $\to$ Gốc $\to$ Phải)* cho **Biểu thức trung tố (Infix)** (cần ngoặc);
+  - *Hậu tự (Postorder: Trái $\to$ Phải $\to$ Gốc)* cho **Ký pháp Ba Lan ngược (RPN / Postfix)** — tính nhanh giá trị biểu thức bằng **Stack**!
+- **Cây quyết định (Decision Tree):** cây $m$-phân có $l$ lá mô tả mọi nhánh so sánh $\implies$ chiều cao tối thiểu $h \ge \lceil \log_m l \rceil$. Áp dụng cho thuật toán sắp xếp dựa trên so sánh $n$ phần tử ($l = n! \implies h \ge \lceil \log_2(n!) \rceil = \Omega(n \log n)$).
+- **Cây trong thuật toán quay lui & Cây trò chơi:** duyệt DFS có cắt tỉa (như bài toán **$n$-con hậu**) và cây trò chơi (Minimax).
 - **Kruskal ($O(E \log E)$):** sắp xếp cạnh tăng dần, lần lượt chọn cạnh nhỏ nhất không tạo chu trình (kiểm tra bằng DSU).
 - **Prim ($O(E \log V)$):** xuất phát từ 1 đỉnh gốc, mỗi bước nối thêm cạnh nhỏ nhất nối cây hiện tại với 1 đỉnh ngoài cây.
 - **Mã tiền tố Huffman (Huffman Coding):** cây nhị phân tối ưu nén dữ liệu; mỗi bước gộp **2 nút có tần suất nhỏ nhất** làm con của một nút mới (chiều dài mã trung bình nhỏ nhất).
-- **Đường đi ngắn nhất Dijkstra:** tham lam cho đồ thị trọng số **không âm**.
+- **Đường đi ngắn nhất:**
+  - **Dijkstra ($O((V+E)\log V)$):** từ một đỉnh nguồn tới mọi đỉnh khi trọng số **không âm**.
+  - **Floyd–Warshall ($O(V^3)$):** tìm đường đi ngắn nhất giữa **mọi cặp đỉnh** $(i, j)$ qua đỉnh trung gian $k$: $d[i][j] = \min(d[i][j],\; d[i][k] + d[k][j])$.
 - **Luồng cực đại (Ford–Fulkerson & Định lý Max-Flow Min-Cut):** Giá trị luồng cực đại từ nguồn $s$ đến đích $t$ **luôn bằng dung lượng lát cắt hẹp nhất (Minimum Cut)** ngăn cách $s$ và $t$!
 
 ---
