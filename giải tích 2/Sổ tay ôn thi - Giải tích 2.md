@@ -1,4 +1,4 @@
-# Sổ tay ôn thi - Công thức và Thuật toán giải nhanh
+# Sổ tay ôn thi - Giải tích 2 (Công thức và Thuật toán giải nhanh)
 
 Quay lại: [[MOC - Giải tích 2]]
 

@@ -16,7 +16,7 @@ flowchart TD
     C4 --> C5
     C1 --> C6["[[Chương 6 - Phương trình vi phân cấp 2]]\n(PT thuần nhất/không thuần nhất hệ số hằng, Dao động, Nghiệm chuỗi)"]
     
-    C1 -.-> CHEAT["[[Sổ tay ôn thi - Công thức và Thuật toán giải nhanh]]"]
+    C1 -.-> CHEAT["[[Sổ tay ôn thi - Giải tích 2]]"]
     C2 -.-> CHEAT
     C3 -.-> CHEAT
     C4 -.-> CHEAT
@@ -70,7 +70,7 @@ flowchart TD
    - Ứng dụng dao động cơ học (điều hòa, tắt dần, cưỡng bức, cộng hưởng) và mạch RLC.
    - Phương pháp tìm nghiệm dạng chuỗi lũy thừa $\sum_{n=0}^\infty c_n x^n$.
 
-7. [[Sổ tay ôn thi - Công thức và Thuật toán giải nhanh]]
+7. [[Sổ tay ôn thi - Giải tích 2]]
    - Bảng tra cứu công thức bỏ túi trước giờ thi.
    - Ma trận phân loại đề thi & bẫy trắc nghiệm/tự luận.
    - Thuật toán giải nhanh cho từng dạng bài trọng tâm.
@@ -83,4 +83,4 @@ flowchart TD
 |---|---|---|
 | **Tuần 1: Nền tảng** | Véc-tơ không gian, vi phân nhiều biến, cực trị tự do & Lagrange | [[Chương 1 - Véc-tơ và Hình học không gian]], [[Chương 2 - Hàm véc-tơ và Chuyển động không gian]], [[Chương 3 - Phép tính vi phân hàm nhiều biến]] |
 | **Tuần 2: Tích phân bội & Trường** | Kỹ năng chia miền tích phân 2/3 lớp, tọa độ cầu/trụ, tích phân đường/mặt | [[Chương 4 - Tích phân bội (Nhiều lớp)]], [[Chương 5 - Giải tích véc-tơ và Các định lý tích phân lớn]] |
-| **Tuần 3: Đỉnh cao & Về đích** | Master bộ 3 định lý Green-Stokes-Gauss, giải PTVP cấp 2, luyện đề | [[Chương 6 - Phương trình vi phân cấp 2]], [[Sổ tay ôn thi - Công thức và Thuật toán giải nhanh]] |
+| **Tuần 3: Đỉnh cao & Về đích** | Master bộ 3 định lý Green-Stokes-Gauss, giải PTVP cấp 2, luyện đề | [[Chương 6 - Phương trình vi phân cấp 2]], [[Sổ tay ôn thi - Giải tích 2]] |
