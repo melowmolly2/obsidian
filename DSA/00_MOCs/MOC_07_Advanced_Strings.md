@@ -20,7 +20,7 @@ Trước: [[MOC_06_Algorithm_Paradigms]] | Tổng hợp: [[00_DSA_Master_Map]]
    * **KMP (Knuth-Morris-Pratt)**: Mảng tiền tố dài nhất trùng hậu tố (`LPS` / `Prefix Function` $\pi$), ứng dụng tìm chu kỳ nhỏ nhất của chuỗi.
    * **Z-Algorithm**: Mảng $Z[i]$ lưu độ dài tiền tố chung dài nhất giữa chuỗi $S$ và hậu tố bắt đầu tại $i$ trong $O(n)$.
    * **Rabin-Karp (Rolling Hash)**: Băm đa thức trượt trên cửa sổ độ dài $m$ để so sánh chuỗi trong $O(1)$ (dùng Double Modulo để triệt tiêu xung đột).
-   * *Tham khảo bài giảng cũ:* [[ctdl/KMP]]
+   * *Thực hành khớp mẫu KMP:* [[Prob_05_String_KMP_Happy_Prefix]]
 
 ---
 

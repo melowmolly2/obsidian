@@ -86,7 +86,7 @@ flowchart LR
 * [ ] **Ngày 2:** Luyện 2 khuôn mẫu dùng Heap: tìm Top-$K$ phần tử lớn nhất và tìm trung vị luồng dữ liệu bằng Two Heaps ([[Heaps_and_Priority_Queues]]).
 * [ ] **Ngày 3:** Ôn tập phần **Trie** trong [[Trie_and_Segment_Fenwick_Trees]], tự cài đặt `insert`, `search` và `startsWith` cho từ điển chuỗi.
 * [ ] **Ngày 4:** Mở rộng sang **Bitwise Trie** để giải bài toán tìm cặp phần tử có phép XOR lớn nhất trong mảng ($O(n \log(\max A))$).
-* [ ] **Ngày 5 (Tổng kết):** Ôn lại bài giảng cũ [[ctdl/Heap]] và đối chiếu với cài đặt chuẩn.
+* [ ] **Ngày 5 (Tổng kết):** Ôn lại toàn bộ [[Heaps_and_Priority_Queues]] và tự kiểm tra độ phức tạp `Build-Heap` $O(n)$.
 
 ### Tuần 7 — Fenwick Tree (BIT), Segment Tree (Lazy) & Sparse Table
 * **Chương:** [[MOC_04_Trees_Heaps]]
@@ -130,7 +130,7 @@ flowchart LR
 
 ### Tuần 11 — Sorting, Binary Search on Answer, Two Pointers & Sliding Window
 * **Chương:** [[MOC_06_Algorithm_Paradigms]]
-* [ ] **Ngày 1:** Ôn tập [[Sorting_Algorithms]], tự cài đặt lại **Merge Sort** (ổn định) và **Quick Sort** (Pivot ngẫu nhiên); so sánh với bài giảng cũ [[ctdl/Sorting]].
+* [ ] **Ngày 1:** Ôn tập [[Sorting_Algorithms]], tự cài đặt lại **Merge Sort** (ổn định) và **Quick Sort** (Pivot ngẫu nhiên).
 * [ ] **Ngày 2:** Ôn tập [[Binary_Search_Two_Pointers_Sliding_Window]], nắm vững hai khuôn mẫu tìm biên trái/phải không bao giờ lặp vô hạn.
 * [ ] **Ngày 3:** Luyện chuyên sâu **Binary Search on Answer** qua bài tập [[Prob_06_Binary_Search_On_Answer]] (*LeetCode 875 / CSES 1620*).
 * [ ] **Ngày 4:** Luyện 3 bài **Two Pointers** & **Sliding Window** (3Sum, Container With Most Water, Subarray Sum Equals K).
@@ -154,7 +154,7 @@ flowchart LR
 
 ### Tuần 14 — Xử lý chuỗi nâng cao & Tổng ôn toàn bộ môn học
 * **Chương:** [[MOC_07_Advanced_Strings]] | [[Sổ tay ôn thi - DSA]]
-* [ ] **Ngày 1:** Ôn tập [[String_Matching_Algorithms]] và bài giảng cũ [[ctdl/KMP]]; tự tính tay mảng $\pi$ (Prefix Function) cho 5 chuỗi mẫu.
+* [ ] **Ngày 1:** Ôn tập [[String_Matching_Algorithms]]; tự tính tay mảng $\pi$ (Prefix Function) cho 5 chuỗi mẫu.
 * [ ] **Ngày 2:** Tự cài đặt **KMP** và **Z-Algorithm**; giải hoàn chỉnh bài tập [[Prob_05_String_KMP_Happy_Prefix]] (*LeetCode 1392 / CSES 1753*).
 * [ ] **Ngày 3:** Tự cài đặt **Double Rolling Hash** (`MOD1 = 10^9+7`, `MOD2 = 10^9+9`) để so sánh hai xâu con bất kỳ trong $O(1)$.
 * [ ] **Ngày 4:** **Tổng ôn đề thi thử #1:** Giải lại ngẫu nhiên 4 bài trong `04_Problem_Bank/` dưới áp lực thời gian 90 phút không mở tài liệu.

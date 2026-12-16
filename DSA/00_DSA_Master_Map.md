@@ -14,7 +14,7 @@ course: Cấu trúc dữ liệu & Giải thuật (Data Structures & Algorithms)
 > - **Lộ trình học theo ngày/tuần:** [[Lộ trình ôn tập 14 tuần - DSA]]
 > - **Tra cứu nhanh trước kỳ thi:** [[Sổ tay ôn thi - DSA]]
 > - **Templates tạo note mới:** [[Tpl_Concept_Note]] | [[Tpl_Problem_Note]]
-> - **Ghi chú bài giảng cũ tham khảo:** [[ctdl/Sorting]] | [[ctdl/Binary Search Tree]] | [[ctdl/Heap]] | [[ctdl/KMP]]
+> - **Các ghi chú chuyên sâu thay thế bài giảng cũ:** [[Sorting_Algorithms]] | [[Binary_Trees_and_BST]] | [[Heaps_and_Priority_Queues]] | [[String_Matching_Algorithms]]
 
 ---
 
