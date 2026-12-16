@@ -13,7 +13,7 @@ tags:
   - rolling-hash
 ---
 
-# So khớp chuỗi tối ưu: KMP, Z-Algorithm & Rolling Hash
+# So khớp chuỗi tối ưu: KMP, Z-Algorithm & Rolling Hash (Double Mod)
 
 Quay lại: [[MOC_07_Advanced_Strings]]
 
@@ -28,15 +28,25 @@ Quay lại: [[MOC_07_Advanced_Strings]]
 | :--- | :--- | :---: | :--- |
 | **KMP (Prefix Function)** | Mảng $\pi[i]$ lưu độ dài tiền tố thực sự dài nhất trùng với hậu tố của $S[0 \dots i]$. | $O(n + m)$ | Xử lý luồng ký tự trực tuyến (streaming), tìm chu kỳ xâu: $n - \pi[n-1]$. |
 | **Z-Algorithm** | Mảng $Z[i]$ lưu độ dài tiền tố chung dài nhất giữa $S$ và $S[i \dots n-1]$. | $O(n + m)$ | Code cực ngắn, dễ suy luận cho các bài ghép tiền tố–hậu tố. |
-| **Rabin-Karp (Rolling Hash)** | Biểu diễn xâu như số hệ cơ số $B$ modulo $M$, trượt cửa sổ trong $O(1)$. | $O(n + m)$ | So sánh 2 xâu con bất kỳ trong $O(1)$, kết hợp Binary Search tìm LCP. |
+| **Rabin-Karp (Rolling Hash)** | Biểu diễn xâu như số hệ cơ số $B$ modulo $M$, lấy mã băm đoạn $[L, R]$ trong $O(1)$. | $O(n + m)$ | So sánh 2 xâu con bất kỳ trong $O(1)$, kết hợp Binary Search tìm LCP / Palindrome. |
 
 ---
 
-## 2. Code mẫu chuẩn C++ (Prefix Function KMP & Z-Function)
+## 2. Công thức Rolling Hash (Double Modulo chống va chạm)
+
+Biểu diễn xâu $S[0 \dots n-1]$ dưới dạng đa thức modulo $M$ (dùng 2 số nguyên tố lớn $M_1 = 10^9 + 7$, $M_2 = 10^9 + 9$ và cơ số ngẫu nhiên $B \approx 311$):
+$$H[i + 1] = (H[i] \cdot B + S[i]) \bmod M$$
+Mã băm của đoạn con $S[l \dots r]$ (0-indexed) được tính trong **$O(1)$**:
+$$\text{hash}(l, r) = \big(H[r + 1] - H[l] \cdot B^{r - l + 1}\big) \bmod M$$
+
+---
+
+## 3. Code mẫu chuẩn C++ (KMP, Z-Function & Double Rolling Hash)
 
 ```cpp
 #include <vector>
 #include <string>
+#include <algorithm>
 using namespace std;
 
 // 1. Hàm tiền tố KMP (Prefix Function)
@@ -59,7 +69,7 @@ vector<int> kmpSearch(const string& text, const string& pattern) {
     vector<int> positions;
     int m = pattern.size();
     for (int i = m + 1; i < (int)combined.size(); i++) {
-        if (pi[i] == m) positions.push_back(i - 2 * m); // Chỉ số bắt đầu trong text (0-indexed)
+        if (pi[i] == m) positions.push_back(i - 2 * m);
     }
     return positions;
 }
@@ -77,31 +87,30 @@ vector<int> zFunction(const string& s) {
     return z;
 }
 
-// 3. Rabin-Karp Double Rolling Hash (So khớp xâu con [l, r] trong O(1))
+// 3. Double Rolling Hash: Truy vấn hash đoạn [l, r] (0-indexed) trong O(1)
 struct DoubleHash {
-    static const long long M1 = 1000000007LL, M2 = 1000000009LL;
-    static const long long B = 311;
-    vector<long long> p1, p2, h1, h2;
+    static const long long MOD1 = 1000000007LL, MOD2 = 1000000009LL;
+    static const long long BASE = 311LL;
+    vector<long long> h1, h2, p1, p2;
 
     DoubleHash(const string& s) {
         int n = s.size();
-        p1.assign(n + 1, 1); p2.assign(n + 1, 1);
         h1.assign(n + 1, 0); h2.assign(n + 1, 0);
+        p1.assign(n + 1, 1); p2.assign(n + 1, 1);
         for (int i = 0; i < n; i++) {
-            p1[i + 1] = (p1[i] * B) % M1;
-            p2[i + 1] = (p2[i] * B) % M2;
-            h1[i + 1] = (h1[i] * B + (unsigned char)s[i]) % M1;
-            h2[i + 1] = (h2[i] * B + (unsigned char)s[i]) % M2;
+            h1[i + 1] = (h1[i] * BASE + s[i]) % MOD1;
+            h2[i + 1] = (h2[i] * BASE + s[i]) % MOD2;
+            p1[i + 1] = (p1[i] * BASE) % MOD1;
+            p2[i + 1] = (p2[i] * BASE) % MOD2;
         }
     }
 
-    // Lấy cặp mã băm của đoạn s[l..r] (0-indexed, inclusive) trong O(1)
-    pair<long long, long long> getHash(int l, int r) const {
-        long long x1 = (h1[r + 1] - h1[l] * p1[r - l + 1]) % M1;
-        long long x2 = (h2[r + 1] - h2[l] * p2[r - l + 1]) % M2;
-        if (x1 < 0) x1 += M1;
-        if (x2 < 0) x2 += M2;
-        return {x1, x2};
+    pair<long long, long long> get(int l, int r) const {
+        long long res1 = (h1[r + 1] - h1[l] * p1[r - l + 1]) % MOD1;
+        long long res2 = (h2[r + 1] - h2[l] * p2[r - l + 1]) % MOD2;
+        if (res1 < 0) res1 += MOD1;
+        if (res2 < 0) res2 += MOD2;
+        return {res1, res2};
     }
 };
 ```

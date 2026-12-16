@@ -33,6 +33,22 @@ Trước: [[Arrays_and_Strings]] | Quay lại: [[MOC_02_Linear_Structures]] | Ti
 
 ## 2. Ba kỹ thuật xử lý Linked List kinh điển
 
+```mermaid
+flowchart LR
+    subgraph Reverse["1. Đảo chiều tại chỗ (In-place Reversal)"]
+        direction LR
+        P["prev = NULL"]
+        N1["1"] --> N2["2"] --> N3["3"] --> NU["NULL"]
+        N1 -. "curr->next = prev" .-> P
+    end
+
+    subgraph Floyd["2. Floyd's Cycle Detection (Rùa & Thỏ)"]
+        direction LR
+        A["1"] --> B["2"] --> C["3 (Start Cycle)"] --> D["4"] --> E["5"]
+        E -- "chu trình" --> C
+    end
+```
+
 1. **Dummy Head (Nút giả Sentinel):** Tạo một nút `dummy` trỏ vào `head` (`dummy->next = head`). Mọi thao tác xóa hoặc chèn ở đầu danh sách đều quy về thao tác sau một nút bình thường, loại bỏ hoàn toàn câu lệnh `if (head == nullptr)`.
 2. **Fast & Slow Pointers (Rùa và Thỏ):**
    * *Tìm điểm giữa danh sách:* `slow` đi 1 bước, `fast` đi 2 bước; khi `fast` tới cuối thì `slow` ở chính giữa.

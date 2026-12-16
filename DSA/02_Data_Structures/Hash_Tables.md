@@ -32,6 +32,18 @@ Quay lại: [[MOC_03_Hashing]]
 
 ## 2. Hai chiến lược xử lý đụng độ (Collision Resolution)
 
+```mermaid
+flowchart LR
+    subgraph Chaining["1. Separate Chaining (Dây chuyền)"]
+        B0["Bucket 0"] --> N0["k1"] --> N1["k4 (trùng h=0)"]
+        B1["Bucket 1"] --> N2["k2"]
+    end
+
+    subgraph OpenAddr["2. Open Addressing (Địa chỉ mở)"]
+        S0["[0] k1"] --- S1["[1] k4 (dò sang ô kế)"] --- S2["[2] TOMBSTONE (đã xóa)"] --- S3["[3] k2"]
+    end
+```
+
 Khi hai khóa khác nhau $k_1 \neq k_2$ cho cùng chỉ số $h(k_1) = h(k_2)$:
 
 | Tiêu chí | Separate Chaining (Dây chuyền) | Open Addressing (Địa chỉ mở) |

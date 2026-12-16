@@ -20,9 +20,23 @@ Trước: [[Balanced_Trees_AVL_RedBlack]] | Quay lại: [[MOC_04_Trees_Heaps]] |
 
 ---
 
-## 1. Ánh xạ chỉ số trên mảng (0-indexed)
+## 1. Ánh xạ chỉ số trên mảng (0-indexed) & Cơ chế Swim / Sink
 
-Với nút ở chỉ số $i$:
+```mermaid
+flowchart TD
+    subgraph Tree["Biểu diễn logic: Max-Heap (Cây nhị phân hoàn chỉnh)"]
+        N0["[0] 90"] --> N1["[1] 75"]
+        N0 --> N2["[2] 80"]
+        N1 --> N3["[3] 40"]
+        N1 --> N4["[4] 60"]
+        N2 --> N5["[5] 50"]
+        N2 --> N6["[6] 30"]
+        N6 -. "swim (đẩy lên khi thêm mới)" .-> N2
+        N0 -. "sink (đẩy xuống khi pop đỉnh)" .-> N2
+    end
+```
+
+Với nút ở chỉ số $i$ trên mảng `heap[]`:
 * **Nút cha (Parent):** $\lfloor (i - 1) / 2 \rfloor$
 * **Con trái (Left Child):** $2i + 1$
 * **Con phải (Right Child):** $2i + 2$
@@ -32,7 +46,7 @@ Với nút ở chỉ số $i$:
 | Lấy cực trị (`top` / `peek`) | $O(1)$ | Trả về `heap[0]` |
 | Thêm phần tử (`push`) | $O(\log n)$ | Đưa vào cuối mảng rồi đẩy lên (`swim` / `sift-up`) |
 | Xóa cực trị (`pop`) | $O(\log n)$ | Đưa phần tử cuối lên đỉnh `heap[0]`, giảm size rồi đẩy xuống (`sink` / `sift-down`) |
-| Xây dựng Heap từ mảng (`heapify`) | **$O(n)$** | Chạy `sink` từ nút không phải lá cuối cùng ($\lfloor n/2 \rfloor - 1$) ngược về `0` |
+| Xây dựng Heap từ mảng (`heapify`) | **$O(n)$** | Chạy `sink` từ nút không phải lá cuối cùng ($\lfloor n/2 \\rfloor - 1$) ngược về `0` |
 
 ---
 
