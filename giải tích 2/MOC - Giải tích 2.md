@@ -75,6 +75,9 @@ flowchart TD
    - Ma trận phân loại đề thi & bẫy trắc nghiệm/tự luận.
    - Thuật toán giải nhanh cho từng dạng bài trọng tâm.
 
+8. [[Bài tập tiêu biểu - Giải tích 2]]
+   - Bộ **12 bài tập tự luận có lời giải chi tiết** phủ trọn 6 chương (Hình học 3D, Khung Frenet & Độ cong, Gradient & Cực trị Hessian/Lagrange, Tích phân bội cực/trụ/cầu, Green – Stokes – Gauss và PTVP cấp 2).
+
 ---
 
 ## 🎯 Chiến lược ôn thi điểm cao (A / A+)

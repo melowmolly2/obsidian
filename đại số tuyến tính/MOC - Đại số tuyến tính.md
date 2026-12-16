@@ -103,6 +103,8 @@ flowchart TD
    - Bảng tra cứu công thức bỏ túi trước giờ thi.
    - Cây quyết định chọn phương pháp giải cho từng dạng bài thi tự luận / trắc nghiệm.
    - Danh sách các bẫy mất điểm kinh điển (cột chốt của $A$ vs $U$, thứ tự nhân ma trận chuyển cơ sở, chuẩn hóa vector riêng trực giao, v.v.).
+3. **[[Bài tập tiêu biểu - Đại số tuyến tính]]**
+   - Bộ **12 bài tập tự luận có lời giải chi tiết** phủ trọn 8 chương (Số phức, RREF tham số, Ánh xạ tuyến tính, $LU$, Định thức cấp 4, 4 không gian con, Chuyển cơ sở, Chéo hóa, Markov, Gram–Schmidt & $QR$, Least Squares, Dạng toàn phương & SVD).
 
 ---
 

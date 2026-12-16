@@ -7,7 +7,7 @@ tags:
 
 # Sổ tay ôn thi - Đại số tuyến tính (Công thức và Thuật toán giải nhanh)
 
-Quay lại: [[MOC - Đại số tuyến tính]] | Xem thêm: [[Định lý Ma trận Khả nghịch (IMT) & Bốn không gian con]]
+Quay lại: [[MOC - Đại số tuyến tính]] | Luyện tập: [[Bài tập tiêu biểu - Đại số tuyến tính]] | Xem thêm: [[Định lý Ma trận Khả nghịch (IMT) & Bốn không gian con]]
 
 > [!abstract] Mục đích tài liệu
 > Sổ tay tra cứu thần tốc trước giờ thi môn **Đại số tuyến tính**: tổng hợp công thức cốt lõi theo từng chương, cây quyết định chọn thuật toán giải bài tập tự luận/trắc nghiệm và danh sách bẫy thi kinh điển.

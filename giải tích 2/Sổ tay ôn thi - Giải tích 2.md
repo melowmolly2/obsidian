@@ -1,6 +1,6 @@
 # Sổ tay ôn thi - Giải tích 2 (Công thức và Thuật toán giải nhanh)
 
-Quay lại: [[MOC - Giải tích 2]]
+Quay lại: [[MOC - Giải tích 2]] | Luyện tập: [[Bài tập tiêu biểu - Giải tích 2]]
 
 > [!abstract] Mục đích tài liệu
 > Sổ tay tra cứu thần tốc trước giờ thi môn **Giải tích 2**: tóm gọn toàn bộ công thức tính nhanh, thuật toán chọn công cụ giải quyết bài toán và danh sách bẫy thi dễ mất điểm nhất.
