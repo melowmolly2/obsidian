@@ -86,6 +86,14 @@ Trong mô hình chuẩn (*Standard Model*), tác nhân tối ưu hóa **một h�
 - **4 lớp quản trị tồn tại song song:** (1) Nguyên tắc đạo đức tự nguyện (*OECD AI Principles 05/2024, UNESCO 2021*) $\to$ (2) Khung rủi ro vận hành (*NIST AI RMF 1.0*) $\to$ (3) Tiêu chuẩn chứng nhận (*ISO/IEC 42001:2023*) $\to$ (4) Luật bắt buộc (*EU AI Act, Luật AI Việt Nam*).
 - **Vận hành & Căn chỉnh mới:** Theo dõi hiện tượng **AI Model Drift** (dữ liệu thực tế trôi lệch làm suy giảm chất lượng mô hình) và kỹ thuật **Constitutional AI (CAI)** (huấn luyện LLM tự kiểm duyệt dựa trên bộ nguyên tắc "hiến pháp" thay vì phụ thuộc hoàn toàn nhãn thủ công).
 
+### 3.4. Đạo đức AI cho Chatbot LLM & Tư vấn (Ví dụ: Chatbot tuyển sinh đại học)
+Với hệ thống hỏi đáp dùng mô hình ngôn ngữ lớn (LLM) trong bối cảnh nhạy cảm như tuyển sinh/giáo dục, cần phân tích sát **5 khía cạnh cốt lõi**:
+1. **Quyền riêng tư & Bảo mật dữ liệu:** Người dùng thường cung cấp dữ liệu nhạy cảm (họ tên, SĐT, CCCD, bảng điểm, diện ưu tiên). Cần xin đồng ý rõ ràng, mã hóa/ẩn danh hóa, giới hạn thời gian lưu trữ và **không** tự động tái huấn luyện mô hình bên thứ ba từ dữ liệu người dùng.
+2. **Độ tin cậy, Chính xác & Ngăn ngừa "ảo giác" (*Hallucination*):** LLM có thể bịa đặt hoặc trả lời bằng dữ liệu cũ (mã ngành, chỉ tiêu, tổ hợp, hạn nộp hồ sơ), khiến thí sinh lỡ cơ hội trúng tuyển. **Hướng khắc phục:** dùng **RAG (Retrieval-Augmented Generation)** truy xuất từ đề án/quy chế chính thức đã kiểm duyệt, cập nhật định kỳ, thiết lập ngưỡng từ chối trả lời khi độ tin cậy thấp và nhắc đối chiếu thông báo gốc.
+3. **Tính công bằng & Không thiên vị:** Dễ phát sinh định kiến giới (gợi ý ít ngành kỹ thuật hơn cho thí sinh nữ), bất bình đẳng ngôn ngữ/phương ngữ vùng miền, hoặc thiên lệch quảng bá chương trình học phí cao hơn chương trình chuẩn và chính sách ưu tiên. **Hướng khắc phục:** làm sạch dữ liệu và kiểm thử công bằng trên nhiều nhóm người dùng.
+4. **Tính minh bạch & Khả năng giải thích:** Không được giả danh cán bộ tư vấn hoặc hoạt động kiểu "hộp đen" khẳng định chắc chắn "đỗ/trượt". Phải công bố rõ đây là trợ lý AI tự động và **trích dẫn nguồn tài liệu chính thức** cho từng quy định, mốc điểm hay gợi ý.
+5. **Trách nhiệm giải trình & Giám sát con người (*Human-in-the-loop*):** Xác định rõ đơn vị chủ quản chịu trách nhiệm (nhà trường), lưu nhật ký kiểm toán (*audit logs*) để xử lý khiếu nại, và luôn có kênh **chuyển tiếp sang cán bộ tư vấn thật** cho các trường hợp ngoại lệ, phức tạp hoặc nhạy cảm.
+
 ---
 
 ## Liên kết & Tự kiểm tra

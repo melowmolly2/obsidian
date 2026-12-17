@@ -47,7 +47,11 @@ Ký hiệu: $b$ = nhân tố rẽ nhánh, $d$ = độ sâu nghiệm nông nhất
 | **Độ tin cậy (MYCIN CF)** | Cùng dương: $CF_1 + CF_2 - CF_1 CF_2$; Cùng âm: $CF_1 + CF_2 + CF_1 CF_2$; Trái dấu: $\dfrac{CF_1 + CF_2}{1 - \min(\|CF_1\|, \|CF_2\|)}$. |
 | **Mạng Bayes** | $P(X_1,\dots,X_n) = \prod_i P(X_i \mid \text{Parents}(X_i))$. Trên polytree: $P(X \mid E) = \alpha P(E^- \mid X) P(X \mid E^+)$. |
 | **Quyết định & VPI** | $EU(a \mid \mathbf{e}) = \sum_{s'} P(s' \mid a, \mathbf{e}) U(s')$; $VPI(E_j) = \sum_k P(e_{jk} \mid \mathbf{e}) EU(\alpha_{e_{jk}} \mid \mathbf{e}, e_{jk}) - EU(\alpha \mid \mathbf{e}) \ge 0$. |
-| **MDP Bellman** | $U(s) = R(s) + \gamma \max_a \sum_{s'} P(s' \mid s, a) U(s')$ |
+| **MDP Bellman** | **Kỳ vọng:** $V^\pi(s) = \sum_a \pi(a \mid s) \sum_{s'} P(s' \mid s, a)\big[R(s,a,s') + \gamma V^\pi(s')\big]$; $\|V^\pi(s)\| \le \dfrac{R_{\max}}{1-\gamma}$<br>**Tối ưu:** $U(s) = R(s) + \gamma \max_a \sum_{s'} P(s' \mid s, a) U(s')$ |
+| **Mạng tuyến tính ($f(x)=kx$)** | $a^{(L)} = W_{\text{eff}} x + b_{\text{eff}}$ với $W_{\text{eff}} = k^L W^{(L)}\cdots W^{(1)}$; $\operatorname{rank}(W_{\text{eff}}) \le \min_l \dim(a^{(l)})$ |
+| **Reverse-mode AD** | $\mathcal{L}:\mathbb{R}^n \to \mathbb{R}^m$ ($n \gg m = 1$): **$O(m) = O(1)$** lượt (1 xuôi + 1 ngược), tính VJP $\mathbf{v}^\top J$; *Forward-mode:* $O(n)$ |
+| **MAP & $L_2$ (Ridge)** | Gaussian prior $\mathbf{w} \sim \mathcal{N}(\mathbf{0}, \tau^2 I)$, nhiễu $\sigma^2 \implies \lambda_{\text{SSE}} = \sigma^2/\tau^2$ ($\lambda_{\text{MSE}} = \sigma^2/(N\tau^2)$) |
+| **Đạo đức AI (UET 2026)** | **3C:** Clarity–Control–Critical \| **AAI:** Autonomy–Adaptability–Interaction \| **ART:** Accountability–Responsibility–Transparency |
 | **Kéo theo mờ** | **Dienes–Rescher:** $\max(1-\mu_A, \mu_B)$ \| **Lukasiewicz:** $\min(1, 1-\mu_A+\mu_B)$ \| **Zadeh:** $\max(1-\mu_A, \min(\mu_A,\mu_B))$ \| **Mamdani:** $\min(\mu_A, \mu_B)$ |
 | **Modus Ponens mờ** | $\mu_{B'}(y) = \max_{x \in U} \min\big(\mu_{A'}(x), \mu_R(x, y)\big)$ |
 | **Khử mờ Trọng tâm** | $y^* = \dfrac{\sum_j v_j \mu_{B'}(v_j)}{\sum_j \mu_{B'}(v_j)}$ |

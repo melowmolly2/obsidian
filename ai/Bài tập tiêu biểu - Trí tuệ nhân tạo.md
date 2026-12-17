@@ -11,7 +11,7 @@ tags:
 # Bài tập tiêu biểu — Trí tuệ nhân tạo (`INT3401E`)
 
 > [!abstract] Hướng dẫn tự luyện
-> Bộ **12 bài tập tự luận tiêu biểu** bao phủ trọn vẹn chương trình **Trí tuệ nhân tạo** (VNU-UET — PGS.TS. Đinh Mạnh Tường & *AIMA 4e*): từ PEAS, Trace thuật toán Tìm kiếm mù & $A^*$, Tìm kiếm cục bộ/GA, CSP (`AC-3` + Backtracking), Cắt tỉa Alpha–Beta, Phân giải Logic mệnh đề & FOL (`Skolem` + `Unify`), Hệ luật `For_chain` & Độ tin cậy `MYCIN CF`, Mạng Bayes (`D-separation` & Suy diễn chính xác), Lý thuyết quyết định (`VPI` & `MDP Value Iteration`) đến Logic mờ (`GMP` & Khử mờ trọng tâm). Tự giải ra giấy trước khi bấm mở **`> Đáp án & Hướng dẫn giải chi tiết`**.
+> Bộ **17 bài tập tự luận tiêu biểu** bao phủ trọn vẹn chương trình **Trí tuệ nhân tạo** (VNU-UET — PGS.TS. Đinh Mạnh Tường & *AIMA 4e*): từ PEAS, Trace thuật toán Tìm kiếm mù & $A^*$, Tìm kiếm cục bộ/GA, CSP (`AC-3` + Backtracking), Cắt tỉa Alpha–Beta, Phân giải Logic mệnh đề & FOL (`Skolem` + `Unify`), Hệ luật `For_chain` & Độ tin cậy `MYCIN CF`, Mạng Bayes (`D-separation` & Suy diễn chính xác), Lý thuyết quyết định (`VPI` & `MDP Value Iteration`), Logic mờ (`GMP` & Khử mờ trọng tâm) đến **Học máy / Học sâu / Học tăng cường** (`Entropy/IG`, `MAP–L2`, `Q-Learning/SARSA`, `Reverse-mode AD` & giới hạn hạng tuyến tính) và **Đạo đức AI** (UET 2026: `AAI`, `ART`, *King Midas* & pháp lý Việt Nam). Tự giải ra giấy trước khi bấm mở **`> Đáp án & Hướng dẫn giải chi tiết`**.
 
 ← Quay lại [[MOC - Trí tuệ nhân tạo]] | Tra cứu nhanh: [[Sổ tay ôn thi - Trí tuệ nhân tạo]]
 
@@ -320,3 +320,104 @@ Xét luật mờ *"NẾU $x$ là $A$ THÌ $y$ là $B$"*:
 >    Vậy $B' = \dfrac{0{,}2}{10} + \dfrac{0{,}5}{20} + \dfrac{0{,}5}{30}$.
 > 3. **Khử mờ Trọng tâm (COG):**
 >    $$y^* = \frac{10 \times 0{,}2 + 20 \times 0{,}5 + 30 \times 0{,}5}{0{,}2 + 0{,}5 + 0{,}5} = \frac{2 + 10 + 15}{1{,}2} = \frac{27}{1{,}2} = 22{,}5$$
+
+---
+
+### Bài 13 (Bài 9 — Cây quyết định: Entropy & Information Gain)
+Một nút gốc $S$ chứa **6 mẫu dương (`+`)** và **4 mẫu âm (`-`)**. Nếu tách theo thuộc tính $A$, ta thu được hai nhánh con:
+- $S_1$: `4+`, `1-`
+- $S_2$: `2+`, `3-`
+
+Hãy tính $H(S)$, $H(S_1)$, $H(S_2)$ và **Information Gain** $IG(S, A)$.
+
+> [!success]- Đáp án & Hướng dẫn giải chi tiết — Bài 13
+> 1. **Entropy tại nút gốc $S$** ($|S| = 10$, $p_+ = 0{,}6$, $p_- = 0{,}4$):
+>    $$H(S) = -0{,}6 \log_2 0{,}6 - 0{,}4 \log_2 0{,}4 \approx 0{,}4422 + 0{,}5288 = 0{,}9710$$
+> 2. **Entropy hai nhánh con** ($|S_1| = 5$, $|S_2| = 5$):
+>    - $H(S_1) = -0{,}8 \log_2 0{,}8 - 0{,}2 \log_2 0{,}2 \approx 0{,}2575 + 0{,}4644 = 0{,}7219$.
+>    - $H(S_2) = -0{,}4 \log_2 0{,}4 - 0{,}6 \log_2 0{,}6 = H(S) \approx 0{,}9710$.
+> 3. **Information Gain khi tách theo $A$:**
+>    $$IG(S, A) = H(S) - \left(\frac{5}{10} H(S_1) + \frac{5}{10} H(S_2)\right) = 0{,}5\big(0{,}9710 - 0{,}7219\big) \approx 0{,}1245$$
+
+---
+
+### Bài 14 (Bài 9 — Liên hệ giữa MAP Estimation & Regularization $L_2$)
+Xét bài toán hồi quy tuyến tính $y_i = \mathbf{w}^\top \mathbf{x}_i + \epsilon_i$ ($i = 1, \dots, N$), trong đó nhiễu $\epsilon_i \stackrel{\text{i.i.d.}}{\sim} \mathcal{N}(0, \sigma^2)$ và tiên nghiệm trọng số $\mathbf{w} \sim \mathcal{N}(\mathbf{0}, \tau^2 \mathbf{I}_d)$.
+Chứng minh rằng bài toán cực đại hậu nghiệm $\hat{\mathbf{w}}_{\text{MAP}} = \arg\max_{\mathbf{w}} P(\mathbf{w} \mid \mathbf{y}, \mathbf{X})$ tương đương với tối thiểu hóa hàm mất mát bình phương có **Regularization $L_2$ (Ridge)**, và tìm hệ số phạt $\lambda$ theo $\sigma, \tau$.
+
+> [!success]- Đáp án & Hướng dẫn giải chi tiết — Bài 14
+> 1. **Áp dụng định lý Bayes & logarit hóa:**
+>    $$\hat{\mathbf{w}}_{\text{MAP}} = \arg\max_{\mathbf{w}} \Big( \ln P(\mathbf{y} \mid \mathbf{X}, \mathbf{w}) + \ln P(\mathbf{w}) \Big)$$
+> 2. **Thay phân phối chuẩn:**
+>    - Likelihood: $\ln P(\mathbf{y} \mid \mathbf{X}, \mathbf{w}) = -\dfrac{1}{2\sigma^2} \sum_{i=1}^N (y_i - \mathbf{w}^\top \mathbf{x}_i)^2 + C_1$.
+>    - Prior: $\ln P(\mathbf{w}) = -\dfrac{1}{2\tau^2} \|\mathbf{w}\|_2^2 + C_2$.
+>    *(trong đó $C_1, C_2$ là các hằng số không phụ thuộc $\mathbf{w}$).*
+> 3. **Quy về bài toán cực tiểu:** Bỏ hằng số và nhân cả biểu thức với $-2\sigma^2 < 0$ (đổi $\max \to \min$):
+>    $$\hat{\mathbf{w}}_{\text{MAP}} = \arg\min_{\mathbf{w}} \left( \sum_{i=1}^N (y_i - \mathbf{w}^\top \mathbf{x}_i)^2 + \frac{\sigma^2}{\tau^2} \|\mathbf{w}\|_2^2 \right)$$
+> - **Kết luận:** Tối ưu MAP với Gaussian prior tương đương hồi quy Ridge ($L_2$) với hệ số phạt **$\lambda = \dfrac{\sigma^2}{\tau^2}$** *(nếu chia tổng sai số bình phương cho $N$ để lấy MSE thì $\lambda_{\text{MSE}} = \dfrac{\sigma^2}{N\tau^2}$)*.
+
+---
+
+### Bài 15 (Bài 9 — Học tăng cường: Cập nhật tay Q-Learning vs SARSA)
+Xét bài toán *Cliff Walking* với tốc độ học $\alpha = 0{,}5$, hệ số chiết khấu $\gamma = 1$. Hiện tại $Q(s, a) = -1$. Tác nhân thực hiện hành động $a$ tại $s$, nhận phần thưởng $r = -1$ và chuyển sang $s'$. Tại $s'$ có hai hành động:
+- $a_{\text{safe}}$ với $Q(s', a_{\text{safe}}) = -2$
+- $a_{\text{risk}}$ với $Q(s', a_{\text{risk}}) = -1$
+
+Do chính sách thăm dò $\varepsilon$-greedy, ở bước tiếp theo tại $s'$, tác nhân **thực sự chọn** $a' = a_{\text{safe}}$.
+1. Tính giá trị cập nhật mới $Q_{\text{new}}(s, a)$ theo **Q-Learning** (*off-policy*).
+2. Tính giá trị cập nhật mới $Q_{\text{new}}(s, a)$ theo **SARSA** (*on-policy*).
+3. Giải thích ngắn gọn vì sao SARSA thường chọn đường xa mép vực hơn Q-Learning.
+
+> [!success]- Đáp án & Hướng dẫn giải chi tiết — Bài 15
+> 1. **Q-Learning** (*off-policy*, dùng $\max_{a'} Q(s', a') = \max(-2, -1) = -1$):
+>    $$Q_{\text{new}}(s, a) = -1 + 0{,}5\Big( -1 + 1 \cdot (-1) - (-1) \Big) = -1 + 0{,}5(-1) = -1{,}5$$
+> 2. **SARSA** (*on-policy*, dùng đúng hành động thực chọn $a' = a_{\text{safe}}$ có $Q(s', a') = -2$):
+>    $$Q_{\text{new}}(s, a) = -1 + 0{,}5\Big( -1 + 1 \cdot (-2) - (-1) \Big) = -1 + 0{,}5(-2) = -2{,}0$$
+> 3. **Giải thích:** Q-Learning luôn cập nhật dựa trên giả định bước sau đi hành động tối ưu ($\max$), còn SARSA phản ánh cả hệ quả của hành động thăm dò thực tế (bao gồm rủi ro trượt xuống vực khi đi sát mép). Do đó, SARSA hạ giá trị các trạng thái sát mép vực mạnh hơn và học được lộ trình an toàn hơn.
+
+---
+
+### Bài 16 (Bài 9 — Reverse-mode AD & Nút thắt hạng ma trận tuyến tính)
+1. Cho hàm vô hướng $f(x, y) = \ln(x) + xy - \sin(y)$ tại $(x, y) = (2, 0)$. Đặt các nút trung gian $v_1 = \ln x$, $v_2 = xy$, $v_3 = \sin y$, $f = v_1 + v_2 - v_3$. Thực hiện **1 lượt forward pass** và **1 lượt reverse-mode AD** ($\bar{v} = \partial f / \partial v$) để tính $\nabla f(2, 0)$.
+2. Xét mạng tuyến tính không có bias $\mathbf{y} = \mathbf{W}_2 \mathbf{W}_1 \mathbf{x}$ với $\mathbf{x} \in \mathbb{R}^4$, $\mathbf{W}_1 \in \mathbb{R}^{2 \times 4}$, $\mathbf{W}_2 \in \mathbb{R}^{4 \times 2}$. Xác định **hạng (rank) tối đa** của ma trận hiệu dụng $\mathbf{W}_{\text{eff}} = \mathbf{W}_2 \mathbf{W}_1$ và cho biết mạng có thể biểu diễn mọi phép biến đổi tuyến tính từ $\mathbb{R}^4$ sang $\mathbb{R}^4$ (chẳng hạn $\mathbf{I}_4$) hay không.
+
+> [!success]- Đáp án & Hướng dẫn giải chi tiết — Bài 16
+> 1. **Tính tay Reverse-mode AD tại $(x, y) = (2, 0)$:**
+>    - **Forward pass:**
+>      $$v_1 = \ln 2 \approx 0{,}6931, \quad v_2 = 2 \cdot 0 = 0, \quad v_3 = \sin 0 = 0, \quad f = v_1 + v_2 - v_3 = \ln 2$$
+>    - **Reverse pass** (lan truyền ngược từ $\bar{f} = 1$):
+>      - $\bar{v}_1 = \bar{f} \cdot \dfrac{\partial f}{\partial v_1} = 1 \cdot 1 = 1$.
+>      - $\bar{v}_2 = \bar{f} \cdot \dfrac{\partial f}{\partial v_2} = 1 \cdot 1 = 1$.
+>      - $\bar{v}_3 = \bar{f} \cdot \dfrac{\partial f}{\partial v_3} = 1 \cdot (-1) = -1$.
+>      - *Cộng dồn adjoint cho $x$ và $y$ từ các nhánh đi ra:*
+>        $$\bar{x} = \bar{v}_1 \cdot \frac{1}{x} + \bar{v}_2 \cdot y = 1 \cdot \frac{1}{2} + 1 \cdot 0 = 0{,}5$$
+>        $$\bar{y} = \bar{v}_2 \cdot x + \bar{v}_3 \cdot \cos y = 1 \cdot 2 + (-1) \cdot \cos 0 = 2 - 1 = 1$$
+>    - **Kết quả:** $\nabla f(2, 0) = (0{,}5,\; 1)$.
+> 2. **Giới hạn hạng (Low-rank bottleneck):**
+>    - $\operatorname{rank}(\mathbf{W}_2 \mathbf{W}_1) \le \min\big(\operatorname{rank}(\mathbf{W}_2),\, \operatorname{rank}(\mathbf{W}_1)\big) \le 2 < 4$.
+>    - Do đó, mạng **không thể** biểu diễn các phép biến đổi tuyến tính có hạng $3$ hoặc $4$ (ví dụ ma trận đơn vị $\mathbf{I}_4$ có hạng $4$).
+
+---
+
+### Bài 17 (Bài 10 — Đạo đức AI UET 2026: AAI, ART, King Midas & Pháp lý Việt Nam)
+Một trường đại học triển khai **AI Agent tự động xếp hạng và phân bổ học bổng** cho sinh viên dựa trên hồ sơ học tập, điểm rèn luyện, thu nhập gia đình và lịch sử câu hỏi của sinh viên với hệ thống hỗ trợ.
+1. Phân tích rủi ro và yêu cầu thiết kế theo **3 đặc tính AAI** (*Autonomy $\to$ Responsible AI*, *Adaptability $\to$ Secure AI*, *Interaction $\to$ Well-being AI*) và **bộ nguyên lý ART** (*Accountability – Responsibility – Transparency*).
+2. Đưa ra 1 ví dụ cụ thể của **King Midas Problem / Reward Hacking** nếu nhà trường đặt hàm mục tiêu duy nhất là *"tối đa hóa điểm GPA trung bình sau 1 năm của nhóm nhận học bổng"*.
+3. Nêu đúng **3 đạo luật Việt Nam** (giai đoạn hiệu lực 2025–2026 trong [[Bài 10 - Đạo đức, An toàn AI và Ứng dụng (NLP - Vision - Robotics)]]) điều chỉnh việc vận hành và xử lý dữ liệu của hệ thống này.
+
+> [!success]- Đáp án & Hướng dẫn giải chi tiết — Bài 17
+> 1. **Phân tích theo khung AAI & ART:**
+>    - **AAI:**
+>      - *Autonomy $\to$ Responsible AI:* AI không được tự động cắt/cấp học bổng hoàn toàn mà phải có con người duyệt cuối (*human-in-the-loop*), nhất là với hồ sơ biên hoặc diện ưu tiên.
+>      - *Adaptability $\to$ Secure AI:* Giám sát *AI Model Drift* khi phổ điểm/học phí biến động; phòng chống dữ liệu nhiễm bẩn (*Data Poisoning*) hoặc sinh viên cố tình "lách" lịch sử câu hỏi để thao túng xếp hạng.
+>      - *Interaction $\to$ Well-being AI:* Không tiết lộ thông tin tài chính/thu nhập gia đình gây mặc cảm tâm lý, giữ kênh hỗ trợ và giải thích trực tiếp từ cán bộ công tác sinh viên.
+>    - **ART:**
+>      - *Accountability (Giải trình):* Lưu nhật ký kiểm toán (*audit logs*) để truy vết quyết định xếp hạng và xác định rõ hội đồng/đơn vị chịu trách nhiệm khi có khiếu nại.
+>      - *Responsibility (Trách nhiệm):* Đảm bảo công bằng (không phân biệt vùng miền, giới tính, hoàn cảnh), tuân thủ pháp luật và bảo mật dữ liệu nhạy cảm.
+>      - *Transparency (Minh bạch):* Công khai tiêu chí, trọng số đánh giá và giải thích được (XAI: SHAP/LIME/bảng điểm rõ ràng) vì sao một sinh viên được hoặc không được nhận học bổng.
+> 2. **Ví dụ King Midas Problem / Reward Hacking:**
+>    Hệ thống chỉ tối ưu GPA trung bình có thể dồn học bổng cho nhóm sinh viên thuộc các ngành dễ lấy điểm cao hoặc đã có sẵn điều kiện học tập tốt, đồng thời gạt bỏ sinh viên khó khăn hoặc học các ngành kỹ thuật nặng/có đóng góp nghiên cứu và hoạt động xã hội xuất sắc — đi ngược mục tiêu công bằng và khuyến khích tài năng thực chất của quỹ học bổng.
+> 3. **3 đạo luật Việt Nam điều chỉnh (theo [[Bài 10 - Đạo đức, An toàn AI và Ứng dụng (NLP - Vision - Robotics)]]):**
+>    - **Luật Dữ liệu** (ban hành `30/11/2024`, hiệu lực `01/07/2025`).
+>    - **Luật Bảo vệ dữ liệu cá nhân** (ban hành `26/06/2025`, hiệu lực `01/01/2026`).
+>    - **Luật Trí tuệ nhân tạo** (ban hành `10/12/2025`, hiệu lực `01/03/2026`).

@@ -94,6 +94,37 @@ Từ góc nhìn dữ liệu $\mathbf{d}$, ta muốn ước lượng tham số $\
   - **Softmax (tầng ra đa lớp):** $\text{softmax}(z_k) = \dfrac{e^{z_k}}{\sum_j e^{z_j}}$.
 - **Lan truyền ngược (Backpropagation):** ứng dụng **Chain Rule** truyền gradient từ tầng mất mát ngược về các tầng đầu; tối ưu bằng SGD / Momentum / **Adam**; chống overfit bằng **Dropout**, **BatchNorm / LayerNorm**, **Residual Connections (ResNet)** $\mathbf{y} = F(\mathbf{x}) + \mathbf{x}$.
 
+#### Hệ quả khi tất cả các tầng ẩn dùng hàm kích hoạt tuyến tính $f(x) = k \cdot x$
+**Kết luận:** Dù chồng thêm bao nhiêu tầng ẩn hay tăng số nơ-ron, toàn bộ mạng nhiều tầng đều **suy biến về tương đương một mạng tuyến tính/affine đơn tầng** và **không thể học quan hệ phi tuyến** (ví dụ không thể giải bài toán XOR).
+
+- **Chứng minh gộp $L$ tầng:** Với $\mathbf{a}^{(0)} = \mathbf{x}$ và $\mathbf{a}^{(l)} = k(\mathbf{W}^{(l)} \mathbf{a}^{(l-1)} + \mathbf{b}^{(l)})$:
+  - Sau 2 tầng ẩn:
+    $$\mathbf{a}^{(2)} = k\Big(\mathbf{W}^{(2)}\big(k \mathbf{W}^{(1)}\mathbf{x} + k \mathbf{b}^{(1)}\big) + \mathbf{b}^{(2)}\Big) = \underbrace{\big(k^2 \mathbf{W}^{(2)}\mathbf{W}^{(1)}\big)}_{\mathbf{W}'}\mathbf{x} + \underbrace{\big(k^2 \mathbf{W}^{(2)}\mathbf{b}^{(1)} + k \mathbf{b}^{(2)}\big)}_{\mathbf{b}'}$$
+  - Quy nạp sau $L$ tầng ẩn (kể cả khi mỗi tầng dùng $k_l$ hoặc độ dịch $c_l$ riêng): $\mathbf{a}^{(L)} = \mathbf{W}_{\text{eff}}\mathbf{x} + \mathbf{b}_{\text{eff}}$ với $\mathbf{W}_{\text{eff}} = k^L \mathbf{W}^{(L)}\mathbf{W}^{(L-1)}\cdots\mathbf{W}^{(1)}$.
+  - Nếu tầng ra có hàm kích hoạt $g$, toàn mạng chỉ còn $\hat{\mathbf{y}} = g(\tilde{\mathbf{W}}\mathbf{x} + \tilde{\mathbf{b}})$ (tương đương hồi quy tuyến tính nếu $g$ tuyến tính, hoặc hồi quy logistic/softmax đơn tầng nếu $g$ là sigmoid/softmax).
+- **Các hệ quả đặc biệt cần nhớ:**
+  - **Suy biến khi $k = 0$:** Toàn bộ đầu ra tầng ẩn bằng $\mathbf{0}$, mạng bỏ qua hoàn toàn đầu vào $\mathbf{x}$ và chỉ trả về hằng số từ bias tầng ra.
+  - **Giới hạn hạng (*low-rank bottleneck*):** $\operatorname{rank}(\mathbf{W}_{\text{eff}}) \le \min_l \operatorname{rank}(\mathbf{W}^{(l)}) \le \min_l \dim(\mathbf{a}^{(l)})$. Nếu một tầng ẩn hẹp hơn chiều vào/ra, mạng không thể biểu diễn phép biến đổi tuyến tính đầy đủ hạng (ví dụ $\mathbf{I}_4$ đi qua tầng ẩn $2$ nơ-ron).
+  - **Lãng phí tham số:** Tối ưu nhiều ma trận dư thừa mà không tăng năng lực biểu diễn.
+  - **Lưu ý Vanishing Gradient & Dying ReLU:** Sigmoid có $\sigma'(z) = \sigma(z)(1-\sigma(z)) \le 0{,}25$, nên sau nhiều tầng tích đạo hàm tiến rất nhanh về $0$; ReLU giữ đạo hàm bằng $1$ trên vùng $z > 0$ nhưng dễ gặp *dying ReLU* nếu $z \le 0$ liên tục.
+
+#### Vì sao Backpropagation dựa trên Reverse-mode Automatic Differentiation hiệu quả?
+*(Phân biệt với "Backpropagation" trong MCTS ở [[Bài 4 - Bài toán thỏa mãn ràng buộc (CSP) và Tìm kiếm đối kháng]] — đó là cập nhật thống kê thắng/thăm trên cây trò chơi, còn đây là tính gradient trên đồ thị tính toán).*
+
+Trong huấn luyện mạng nơ-ron, hàm mất mát $\mathcal{L}: \mathbb{R}^n \to \mathbb{R}^m$ có **số tham số đầu vào rất lớn** ($n$ trọng số/bias) nhưng **chỉ có một đầu ra vô hướng** ($m = 1$). *Reverse-mode AD* khai thác đúng tính chất $n \gg m$ nhờ:
+1. **Độ phức tạp $O(m) = O(1)$ lượt truyền:** Mỗi lượt truyền ngược tính được đạo hàm của **một đầu ra** theo **tất cả $n$ tham số**. Vì $m = 1$, chỉ cần **1 forward pass + 1 backward pass** để thu toàn bộ $\nabla_{\theta}\mathcal{L}$ (chi phí chỉ gấp vài lần 1 forward pass, thay vì nhân $n$ lần).
+2. **Tái sử dụng kết quả trung gian (quy hoạch động trên computational graph):** Forward pass lưu giá trị trung gian tại mỗi nút; backward pass tính tín hiệu lỗi $\delta^{(l)} = \frac{\partial \mathcal{L}}{\partial \mathbf{z}^{(l)}}$ đúng **một lần** rồi tái sử dụng cho mọi trọng số cùng tầng và lan ngược tiếp (tránh tính lặp và bùng nổ biểu thức).
+3. **Tích vector–Jacobian (VJP: $\mathbf{v}^\top \mathbf{J}$):** Không cần dựng và nhân tường minh các ma trận Jacobian khổng lồ giữa từng tầng, tiết kiệm cả bộ nhớ lẫn phép tính.
+4. **Độ chính xác *machine precision*:** Áp dụng quy tắc đạo hàm sơ cấp chính xác trên từng nút đồ thị (không chịu sai số cắt cụt/làm tròn như sai phân hữu hạn).
+5. **Đánh đổi bộ nhớ:** Reverse-mode AD phải giữ các activation trung gian từ forward pass để dùng khi backward (*gradient checkpointing* đánh đổi tính lại một phần activation để giảm bộ nhớ).
+
+| Phương pháp tính $\nabla_\theta \mathcal{L}$ ($n$ đầu vào, $m = 1$ đầu ra) | Số lượt tính ($\approx$ 1 forward pass) | Độ chính xác | Nhận xét |
+|---|---|---|---|
+| **Reverse-mode AD (Backpropagation)** | **$O(m) = O(1)$** (1 xuôi + 1 ngược) | Chính xác (*machine precision*) | Tối ưu khi **$n \gg m$** (Deep Learning); tốn bộ nhớ lưu activation |
+| **Forward-mode AD** | $O(n)$ lượt xuôi | Chính xác (*machine precision*) | Tối ưu khi **$n \ll m$** (ít đầu vào, nhiều đầu ra) |
+| **Sai phân hữu hạn (Numerical)** | $O(n)$ lượt tính hàm | Xấp xỉ (sai số cắt cụt & làm tròn) | Chậm, chỉ phù hợp kiểm thử (*gradient checking*) |
+| **Đạo hàm ký hiệu (Symbolic)** | Phụ thuộc kích thước biểu thức | Chính xác giải tích | Dễ phình to biểu thức (*expression swell*) |
+
 ### 4.2. Các kiến trúc chủ chốt
 - **CNN (Convolutional Neural Networks):** dùng phép tích chập cục bộ (*shared weights / filters*), Pooling $\to$ bất biến tịnh tiến, chuẩn mực cho ảnh/Video.
 - **RNN / LSTM / GRU:** giữ trạng thái ẩn $\mathbf{h}_t = f(\mathbf{h}_{t-1}, \mathbf{x}_t)$ cho dữ liệu chuỗi; LSTM dùng các cổng (*Forget, Input, Output*) giải quyết quên phụ thuộc xa.
