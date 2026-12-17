@@ -66,7 +66,7 @@ tags:
 
 ### 3.2. Các phép toán dẫn xuất & mở rộng quan trọng
 - **Giao ($R \cap S$):** $R \cap S \equiv R - (R - S)$.
-- **Kết nối Theta ($R \bowtie_\theta S$):** $\sigma_\theta(R \times S)$ *(chỉ nối nếu điều kiện $\theta$ đúng)*. Khi $\theta$ toàn dấu `=` gọi là **Equi-join**.
+- **Kết nối Theta ($R \bowtie_\theta S$):** $\sigma_\theta(R \times S)$ *(chỉ nối nếu điều kiện $\theta$ đúng)*. Khi $\theta$ toàn dấu $\texttt{=}$ gọi là **Equi-join**.
 - **Kết nối tự nhiên ($R \bowtie S$ — Natural Join):** tự động ghép bằng nhau trên **tất cả các thuộc tính trùng tên** giữa $R$ và $S$, rồi **bỏ bớt cột trùng**. *(Cẩn thận: nếu hai bảng có cột trùng tên không liên quan như `Ten`, Natural Join sẽ nối nhầm theo `Ten`!)*.
 - **Kết nối ngoài (Outer Joins):** giữ lại các dòng không khớp ở bảng trái ($\text{⟕}$ Left), bảng phải ($\text{⟖}$ Right), hoặc cả hai ($\text{⟗}$ Full), điền `NULL` vào các cột thiếu.
 

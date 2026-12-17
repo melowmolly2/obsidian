@@ -69,10 +69,10 @@ created: 2026-12-16
 ## 4. Toán tử & Thứ tự ưu tiên
 
 - **Số học:** `+`, `-`, `*`, `/` (luôn trả về `float`), `//` (chia nguyên làm tròn xuống $-\infty$: `-7 // 2 == -4`), `%` (chia dư cùng dấu số chia: `-7 % 2 == 1`), `**` (lũy thừa, kết hợp từ **phải sang trái**: `2 ** 3 ** 2 == 2 ** 9 == 512`).
-- **So sánh:** `==`, `!=`, `<`, `<=`, `>`, `>=` (Python cho phép so sánh xâu chuỗi: `1 <= x <= 10`).
+- **So sánh:** $\texttt{==}$, `!=`, `<`, `<=`, `>`, `>=` (Python cho phép so sánh xâu chuỗi: `1 <= x <= 10`).
 - **Logic:** `not` $\to$ `and` $\to$ `or` (đánh giá **đoản mạch / short-circuit**).
 
-> [!warning] Bẫy so sánh với `=` vs `==` và sai số `float`
+> [!warning] Bẫy so sánh với $\texttt{=}$ vs $\texttt{==}$ và sai số `float`
 > Không được dùng `0.1 + 0.2 == 0.3` để kiểm tra bằng nhau trên số thực; khi cần so sánh chính xác, dùng `abs(a - b) < 1e-9` hoặc `math.isclose(a, b)`.
 
 ---

@@ -58,7 +58,7 @@ Một quan hệ $R$ trên tập $A$ là một tập con $R \subseteq A \times A$
 | **Phản đối xứng (Antisymmetric)** | $(a, b) \in R \land (b, a) \in R \implies a = b$ | Với $i \neq j$, nếu $m_{ij} = 1$ thì $m_{ji} = 0$ *(chú ý: vẫn được phép có vòng khuyên trên đường chéo!)* |
 | **Bắc cầu (Transitive)** | $(a, b) \in R \land (b, c) \in R \implies (a, c) \in R$ | $(M_R \odot M_R) \le M_R$ (mọi ô $1$ trong $M_R^{[2]}$ đều có $1$ ở $M_R$) |
 
-*(Lưu ý: "Đối xứng" và "Phản đối xứng" **KHÔNG** đối lập nhau — quan hệ rỗng hoặc quan hệ bằng `=` vừa đối xứng vừa phản đối xứng!)*.
+*(Lưu ý: "Đối xứng" và "Phản đối xứng" **KHÔNG** đối lập nhau — quan hệ rỗng hoặc quan hệ bằng $\texttt{=}$ vừa đối xứng vừa phản đối xứng!)*.
 
 - **Bao đóng quan hệ:**
   - Bao đóng phản xạ: $R \cup \Delta$ (thêm tất cả $(a, a)$).

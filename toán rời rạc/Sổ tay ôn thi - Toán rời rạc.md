@@ -56,7 +56,7 @@ tags:
 
 ## 4. Top 10 bẫy thi Toán học rời rạc (`UET.MAT1057`)
 
-1. **Nhầm `Đối xứng` và `Phản đối xứng` là phủ định của nhau:** quan hệ `=` vừa đối xứng vừa phản đối xứng!
+1. **Nhầm `Đối xứng` và `Phản đối xứng` là phủ định của nhau:** quan hệ $\texttt{=}$ vừa đối xứng vừa phản đối xứng!
 2. **Đổi sai thứ tự lượng tử:** $\forall x \exists y$ không tương đương $\exists y \forall x$.
 3. **Nhầm $n$ và $k$ trong Chia kẹo Euler:** số nghiệm không âm của $x_1 + \dots + x_n = k$ là $\binom{n + k - 1}{k}$, cẩn thận khi đề yêu cầu $x_i \ge 1$!
 4. **Quên điều kiện liên thông khi xét Đồ thị Euler:** phải có đúng 1 thành phần liên thông chứa cạnh!

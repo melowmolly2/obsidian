@@ -48,7 +48,7 @@ Với mối kết hợp nhị phân giữa $A$ và $B$:
 - **1 : 1 (Một–Một):** một thực thể $A$ liên kết tối đa 1 thực thể $B$ và ngược lại (vd: `NhanVien` — `QuanLy` — `PhongBan`).
 - **1 : N (Một–Nhiều):** một $A$ liên kết nhiều $B$, nhưng một $B$ chỉ thuộc về tối đa một $A$ (vd: `Khoa` $1$ — $N$ `SinhVien`).
 - **M : N (Nhiều–Nhiều):** một $A$ liên kết nhiều $B$ và ngược lại (vd: `SinhVien` $M$ — $N$ `MonHoc`, kèm thuộc tính mối kết hợp `Diem`).
-- **Tham gia Toàn phần (Total / Mandatory — nét đôi `==` hoặc `(1, ...)`):** *mọi* thực thể trong $A$ bắt buộc phải tham gia ít nhất 1 liên kết (vd: mọi `DonHang` đều phải thuộc về 1 `KhachHang`).
+- **Tham gia Toàn phần (Total / Mandatory — nét đôi $\texttt{==}$ hoặc `(1, ...)`):** *mọi* thực thể trong $A$ bắt buộc phải tham gia ít nhất 1 liên kết (vd: mọi `DonHang` đều phải thuộc về 1 `KhachHang`).
 - **Tham gia Bộ phận (Partial / Optional — nét đơn `---` hoặc `(0, ...)`):** thực thể có thể tồn tại mà không tham gia liên kết (vd: một `NhanVien` có thể chưa làm trưởng phòng nào).
 
 ```mermaid

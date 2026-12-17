@@ -21,7 +21,7 @@ Quay lại: [[MOC - Xác suất thống kê]] | Trước: [[Chương 5 - Phân p
 
 ### 1.1. Quy trình 4 bước chuẩn
 1. **Đặt giả thuyết**:
-   - **Giả thuyết không ($H_0$)**: trạng thái mặc định / "không có khác biệt" / "chỉ do ngẫu nhiên" (luôn chứa dấu `$=$`).
+   - **Giả thuyết không ($H_0$)**: trạng thái mặc định / "không có khác biệt" / "chỉ do ngẫu nhiên" (luôn chứa dấu $=$).
    - **Giả thuyết đối ($H_A$)**: điều cần tìm bằng chứng ủng hộ (hai phía $\neq$, hoặc một phía $>$, $<$ — phải chọn **trước khi nhìn dữ liệu**!).
 2. **Chọn mức ý nghĩa $\alpha$** (thường $0.05$ hoặc $0.01$) và **thống kê kiểm định $T$**.
 3. **Tính p-value**: xác suất quan sát được giá trị thống kê **cực đoan bằng hoặc hơn** kết quả mẫu thu được, **DƯỚI GIẢ ĐỊNH $H_0$ ĐÚNG**.

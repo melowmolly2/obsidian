@@ -78,7 +78,7 @@ $$\sum_{i=L}^{R} a[i] = P[R] - P[L - 1]$$
 
 ### 4.1. C-string (`char[]`) vs `std::string` (C++) vs `str` (Python)
 - **C-string (`char s[100]`)**: Kết thúc bằng ký tự rỗng `'\0'` (mã ASCII $0$). Muốn chứa xâu độ dài $k$ phải cấp ít nhất $k + 1$ ô. Luôn tiềm ẩn lỗi tràn bộ đệm (Buffer Overflow).
-- **`std::string` (C++)**: Tự quản lý độ dài, `s.size()` mất $O(1)$, cho phép `+`, `==`, `<` trực tiếp.
+- **`std::string` (C++)**: Tự quản lý độ dài, `s.size()` mất $O(1)$, cho phép `+`, $\texttt{==}$, `<` trực tiếp.
 - **Python `str`**: **Bất biến (Immutable)**! Không thể viết `s[0] = 'A'`. Nối chuỗi bằng `+` trong vòng lặp nhiều lần sẽ tạo bản sao mới liên tục tốn $O(N^2)$ $\Rightarrow$ nên gom vào `list` rồi dùng `"".join(parts)` để đạt $O(N)$.
 
 ### 4.2. Bảng mã ASCII cần thuộc lòng

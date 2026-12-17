@@ -2355,7 +2355,7 @@ from src.xiangqi.engine import BLACK, RED, AI, Position, move_to_str
 ```
 - `RED` được dùng ở dòng 41 và dòng 65 (`self.pos.side == RED`).
 - `move_to_str` được re-export trong `__all__` ở dòng 174.
-- Riêng **`BLACK`** **không được dùng ở bất kỳ chỗ nào** trong file và cũng không nằm trong `__all__` (vì mọi nơi chỉ cần so sánh `== RED` rồi `else`).
+- Riêng **`BLACK`** **không được dùng ở bất kỳ chỗ nào** trong file và cũng không nằm trong `__all__` (vì mọi nơi chỉ cần so sánh $\texttt{== RED}$ rồi `else`).
 
 Nó không gây lỗi chạy, chỉ là 1 import thừa — bạn có muốn mình bỏ `BLACK` khỏi dòng 10 luôn cho gọn không?
 

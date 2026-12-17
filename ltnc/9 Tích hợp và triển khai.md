@@ -155,7 +155,7 @@ Bộ quy tắc phổ biến: **Sun Checks**, **Google Checks**
 ```
 
 ### Công cụ khác (Optional)
-- **SpotBugs**: tìm lỗi logic (so sánh String bằng `==`, quên đóng Stream)
+- **SpotBugs**: tìm lỗi logic (so sánh String bằng $\texttt{==}$, quên đóng Stream)
 - **PMD**: tìm code thừa, code chết
 - **SonarQube**: dashboard tổng hợp tất cả chỉ số chất lượng
 

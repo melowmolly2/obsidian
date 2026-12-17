@@ -72,7 +72,7 @@ tags:
 ### 4.1. Chi phí I/O các thuật toán Join ($R$ có $M$ trang, $S$ có $N$ trang, $B$ buffer)
 - **Block Nested-Loop (BNLJ):** $M + \left\lceil \dfrac{M}{B-2} \right\rceil N$ *(đưa bảng nhỏ hơn làm bảng ngoài $R$!)*.
 - **Sort-Merge Join:** $\text{Sort}(R) + \text{Sort}(S) + (M + N)$ *(nếu đã sort sẵn chỉ còn $M + N$)*.
-- **Grace Hash Join:** **$3(M + N)$** *(chỉ dùng cho Equi-Join `=`)*.
+- **Grace Hash Join:** **$3(M + N)$** *(chỉ dùng cho Equi-Join $\texttt{=}$)*.
 
 ### 4.2. Bốn mức cô lập SQL vs Bất thường đồng thời
 | Mức cô lập | Dirty Read | Non-repeatable Read | Phantom Read |
@@ -95,7 +95,7 @@ tags:
 ## 5. Top 10 bẫy thi CSDL hay mất điểm nhất
 
 1. **Quên bỏ thuộc tính trùng & tách Phức hợp khi chuyển ER:** đưa nhầm nguyên thuộc tính phức hợp hay đa trị vào cùng 1 bảng thay vì tách lá / tách bảng riêng.
-2. **So sánh với `NULL` bằng `=` hoặc `<>`:** luôn ra `UNKNOWN`; bắt buộc dùng `IS NULL` / `IS NOT NULL` — và cực kỳ cẩn thận với `NOT IN` khi subquery có chứa `NULL`!
+2. **So sánh với `NULL` bằng $\texttt{=}$ hoặc `<>`:** luôn ra `UNKNOWN`; bắt buộc dùng `IS NULL` / `IS NOT NULL` — và cực kỳ cẩn thận với `NOT IN` khi subquery có chứa `NULL`!
 3. **Dùng hàm tổng hợp (`COUNT`, `SUM`) hoặc Alias ở `SELECT` trong `WHERE`:** vi phạm thứ tự thực thi SQL (phải đưa điều kiện nhóm sang `HAVING`).
 4. **Chỉ tìm 1 khóa dự tuyển khi kiểm tra 2NF/3NF:** phải tìm **TẤT CẢ** các khóa dự tuyển trước khi kết luận đâu là thuộc tính khóa (prime)!
 5. **Làm sai thứ tự 3 bước tìm Phủ tối thiểu $F_c$:** bỏ FD dư *trước* khi bỏ thuộc tính dư vế trái có thể cho kết quả chưa tối giản.

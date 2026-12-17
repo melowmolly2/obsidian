@@ -166,7 +166,7 @@ Không gian tìm kiếm các cặp câu để phân giải bùng nổ tổ hợp
 2. **Set of Support (Tập hỗ trợ):** bắt đầu tập hỗ trợ gồm $\neg \alpha$ (và các giả thiết cụ thể của bài toán); mọi bước phân giải phải có **ít nhất 1 câu cha thuộc tập hỗ trợ**, câu mới sinh ra lại đưa vào tập hỗ trợ (vẫn bảo toàn tính đầy đủ bác bỏ!).
 3. **Input Resolution:** ít nhất 1 câu cha phải là câu gốc trong $KB \cup \{\neg \alpha\}$. (Đầy đủ cho *Horn clauses*, nhưng *không* đầy đủ cho FOL tổng quát).
 4. **Subsumption (Bao hàm):** xóa bỏ câu dư thừa tổng quát hơn câu đã có (vd có $P(x)$ thì xóa $P(A)$ và xóa $P(x) \lor Q(y)$).
-5. **Xử lý vị từ bằng `=` (Equality):** dùng **Demodulation** (thế một chiều) hoặc **Paramodulation** (thế hai chiều kèm hợp nhất) để suy diễn với đẳng thức mà không cần nạp quá nhiều tiên đề bắc cầu/đối xứng/thay thế.
+5. **Xử lý vị từ bằng $\texttt{=}$ (Equality):** dùng **Demodulation** (thế một chiều) hoặc **Paramodulation** (thế hai chiều kèm hợp nhất) để suy diễn với đẳng thức mà không cần nạp quá nhiều tiên đề bắc cầu/đối xứng/thay thế.
 
 ---
 

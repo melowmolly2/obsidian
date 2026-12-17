@@ -95,7 +95,7 @@ long long binPow(long long a, long long b, long long mod) {
 
 ## 3. Top 10 lỗi sai kinh điển khi làm bài thi
 
-1. **Dùng `=` thay cho `==`** trong điều kiện `if (x = 5)` $\rightarrow$ luôn đúng (trừ `= 0`) và làm biến đổi `x`.
+1. **Dùng $\texttt{=}$ thay cho $\texttt{==}$** trong điều kiện `if (x = 5)` $\rightarrow$ luôn đúng (trừ `x = 0`) và làm biến đổi `x`.
 2. **Dư dấu `;` sau `for` hoặc `if`**: `for (int i = 0; i < n; ++i); { ... }` $\rightarrow$ khối `{ ... }` chỉ chạy đúng $1$ lần sau khi vòng lặp kết thúc!
 3. **Không khởi tạo giá trị ban đầu** cho biến tích lũy `sum = 0`, `prod = 1`, `maxVal = a[0]` $\rightarrow$ chứa giá trị rác trong Stack.
 4. **Tràn số `int` trung gian**: `long long res = a * b;` khi `a, b` đều là `int` ($10^5 \times 10^5 = 10^{10} > 2.14 \times 10^9$).
@@ -104,7 +104,7 @@ long long binPow(long long a, long long b, long long mod) {
 7. **Truy cập `a[i + 1]` hoặc `a[i - 1]`** mà không kiểm tra biên `i < n - 1` / `i > 0` $\rightarrow$ Out of Bounds.
 8. **Trôi `getline`** sau `cin >> n;` do còn sót ký tự `'\n'` trong buffer.
 9. **Đặt `maxVal = 0`** khi tìm giá trị lớn nhất của mảng chứa **toàn số âm** $\rightarrow$ luôn in ra `0`! Phải khởi tạo `maxVal = a[0]`.
-10. **So sánh hai số thực bằng `==`** thay vì kiểm tra `fabs(a - b) < 1e-9`.
+10. **So sánh hai số thực bằng $\texttt{==}$** thay vì kiểm tra `fabs(a - b) < 1e-9`.
 
 ---
 

@@ -35,7 +35,7 @@ Một thuật toán chuẩn phải thỏa mãn 5 tính chất:
 > [!warning] Tại sao miền số âm rộng hơn số dương $1$ đơn vị?
 > Với $8$ bit có dấu, số dương lớn nhất là `0111 1111` ($+127$), còn số âm nhỏ nhất là `1000 0000` ($-128$). Chỉ có duy nhất một biểu diễn cho số `0` (`0000 0000`), giúp phần cứng dùng cùng một mạch cộng cho cả số âm và dương.
 
-### 1.3. Số thực dấu phẩy động (IEEE 754) & Bẫy so sánh bằng `==`
+### 1.3. Số thực dấu phẩy động (IEEE 754) & Bẫy so sánh bằng $\texttt{==}$
 - Máy tính lưu số thực theo dạng chuẩn khoa học nhị phân: $(-1)^s \times (1 + f) \times 2^{e - \text{bias}}$.
 - `float` ($32$-bit): chính xác khoảng $6$–$7$ chữ số thập phân.
 - `double` ($64$-bit): chính xác khoảng $15$–$17$ chữ số thập phân.

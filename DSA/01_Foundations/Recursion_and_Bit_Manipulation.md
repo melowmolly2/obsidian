@@ -92,6 +92,6 @@ def bin_pow(a: int, b: int, mod: int) -> int:
 ```
 
 > [!warning] Cạm bẫy độ ưu tiên toán tử Bitwise
-> Toán tử so sánh (`==`, `!=`, `<`, `>`) có độ ưu tiên **CAO HƠN** toán tử bitwise (`&`, `|`, `^`).
+> Toán tử so sánh ($\texttt{==}$, `!=`, `<`, `>`) có độ ưu tiên **CAO HƠN** toán tử bitwise (`&`, `|`, `^`).
 > - Viết `if (x & 1 == 0)` sẽ được hiểu là `if (x & (1 == 0))` $\implies$ **SAI!**
 > - Luôn đóng ngoặc tường minh: `if ((x & 1) == 0)`.
