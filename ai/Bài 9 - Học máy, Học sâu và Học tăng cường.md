@@ -69,6 +69,43 @@ Xây dựng cây theo chiến lược tham lam **chia để trị**: chọn thu�
   - **Bagging & Random Forest:** huấn luyện nhiều cây độc lập trên các mẫu Bootstrap + chọn ngẫu nhiên tập con đặc trưng tại mỗi nút tách $\implies$ **giảm Variance**.
   - **Boosting (AdaBoost / Gradient Boosting / XGBoost):** huấn luyện tuần tự, mô hình sau tập trung sửa lỗi của mô hình trước $\implies$ **giảm Bias**.
 
+### 2.3. Phân lớp Naive Bayes & So sánh với SVM (SVM $n$ lớp)
+
+#### Phân lớp Naive Bayes (Categorical & Multinomial)
+Dựa trên định lý Bayes và **giả thiết độc lập có điều kiện ("ngây thơ")** giữa các đặc trưng khi biết nhãn lớp $c$:
+$$P(c \mid \mathbf{x}) = \frac{P(c) P(\mathbf{x} \mid c)}{P(\mathbf{x})} \propto P(c) \prod_{j} P(x_j \mid c)$$
+*(Do $P(\mathbf{x})$ giống nhau với mọi lớp $c$, khi phân lớp chỉ cần so sánh tử số).*
+
+1. **Categorical Naive Bayes** *(dữ liệu bảng thuộc tính rời rạc — vd: chẩn đoán bệnh từ triệu chứng)*:
+   - Tiên nghiệm: $P(c) = \dfrac{\text{count}(c)}{N}$.
+   - Khả năng (likelihood) cho thuộc tính thứ $j$ có $|V_j|$ giá trị khác nhau:
+     $$P(x_j = v \mid c) = \frac{\text{count}(x_j = v, c) + \alpha}{\text{count}(c) + \alpha |V_j|}$$
+     *(Nếu không làm trơn thì $\alpha = 0$; khi có một cặp $(x_j = v, c)$ xuất hiện $0$ lần sẽ kéo cả tích xác suất về $0$ $\implies$ cần dùng làm trơn Laplace $\alpha = 1$).*
+2. **Multinomial Naive Bayes** *(phân loại văn bản: Spam/Ham, phân tích cảm xúc)*:
+   - Biểu diễn văn bản theo **túi từ (*Bag-of-Words*)**: $\mathbf{x} = [x_1, x_2, \dots, x_V]$ với $V$ là kích thước từ điển (*vocabulary*) và $x_i$ là số lần từ $w_i$ xuất hiện trong văn bản.
+   - **Làm trơn Laplace / Add-$\alpha$ Smoothing** (tránh xác suất $0$ cho từ chưa thấy trong lớp $c$):
+     $$P(w_i \mid c) = \frac{\text{count}(w_i, c) + \alpha}{\sum_{w \in V} \text{count}(w, c) + \alpha V}$$
+     *(Add-1 Laplace Smoothing ứng với $\alpha = 1$; chú ý mẫu số cộng $\alpha \cdot V$ chứ không phải $\alpha$).*
+   - **Chống tràn dưới (*Numerical Underflow*) bằng Log-xác suất:** Khi văn bản dài, tích nhiều xác suất nhỏ dễ tràn về $0$ trên dấu phẩy động $\implies$ lấy $\log$ hai vế (đồng biến):
+     $$\hat{c} = \arg\max_{c} \left( \log P(c) + \sum_{i=1}^{V} x_i \log P(w_i \mid c) \right)$$
+   - *Lưu ý cài đặt Python/NumPy:* Khởi tạo ma trận đếm cần truyền tuple kích thước `np.zeros((len(X), len(word_idx)), dtype=np.int32)` (tránh lỗi `np.zeros(m, n)` hiểu nhầm `n` là `dtype`) và ưu tiên ma trận thưa khi $V$ lớn.
+
+#### So sánh SVM vs Naive Bayes & Mở rộng SVM cho $n$ lớp
+
+| Tiêu chí | **SVM (Support Vector Machine)** | **Naive Bayes** |
+|---|---|---|
+| **Bản chất mô hình** | **Discriminative** (học trực tiếp siêu phẳng biên cực đại) | **Generative** (học $P(c)$ và $P(\mathbf{x} \mid c)$) |
+| **Ưu điểm** | Độ chính xác cao, xử lý tốt dữ liệu phi tuyến (qua **Kernel Trick**) và không gian nhiều chiều; ít bị overfit nhờ tối đa hóa lề (*margin*) | Huấn luyện và suy luận **cực nhanh** ($O(Nd)$), cài đặt đơn giản, hoạt động tốt ngay cả khi dữ liệu ít, xử lý tự nhiên bài toán nhiều lớp & văn bản thưa |
+| **Nhược điểm** | Huấn luyện chậm khi số mẫu $N$ rất lớn; nhạy cảm với thang đo đặc trưng (bắt buộc chuẩn hóa) và siêu tham số ($C$, kernel); khó giải thích trực tiếp | Giả thiết độc lập có điều kiện thường bị vi phạm trong thực tế; ước lượng xác suất hậu nghiệm kém chính xác (*overconfident*); ranh giới quyết định yếu với quan hệ phi tuyến phức tạp |
+
+- **Tại sao SVM suy luận (và dự đoán) nhanh?**
+  - Hàm quyết định chỉ tính tổng trên tập con nhỏ các **Support Vectors** ($\alpha_i > 0$):
+    $$f(\mathbf{x}) = \operatorname{sign}\!\left( \sum_{i \in SV} \alpha_i y_i K(\mathbf{x}_i, \mathbf{x}) + b \right)$$
+    Toàn bộ các điểm nằm ngoài lề đều có $\alpha_i = 0$ nên **bị loại bỏ hoàn toàn** khi dự đoán (với Linear SVM còn rút về đúng 1 tích vô hướng $\mathbf{w}^\top \mathbf{x} + b$). Ngoài ra, bài toán tối ưu là **lồi bậc hai (convex QP)** nên đảm bảo nghiệm toàn cục duy nhất (và giải nhanh bằng thuật toán SMO).
+- **Mở rộng SVM nhị phân cho bài toán phân $n$ lớp ($n > 2$):**
+  1. **One-vs-Rest (OvR / One-vs-All):** Huấn luyện **$n$ bộ phân lớp nhị phân** (bộ thứ $k$ phân biệt lớp $k$ với $n-1$ lớp còn lại). Khi dự đoán, chọn lớp có giá trị hàm quyết định $f_k(\mathbf{x})$ (khoảng cách có dấu tới siêu phẳng) **lớn nhất**. *Ưu:* ít mô hình; *Nhược:* mất cân bằng lớp ($1$ đấu $n-1$).
+  2. **One-vs-One (OvO):** Huấn luyện **$\binom{n}{2} = \dfrac{n(n-1)}{2}$ bộ phân lớp** cho mọi cặp lớp $(i, j)$. Khi dự đoán, đưa $\mathbf{x}$ qua toàn bộ các bộ và chọn lớp thắng bằng **bỏ phiếu đa số (*majority voting*)**. *Ưu:* mỗi bộ học trên tập nhỏ cân bằng hơn; *Nhược:* số mô hình tăng bậc hai $O(n^2)$ khi $n$ lớn.
+
 ---
 
 ## 3. Học thống kê & Mô hình xác suất (AIMA Ch 21)
@@ -124,6 +161,34 @@ Trong huấn luyện mạng nơ-ron, hàm mất mát $\mathcal{L}: \mathbb{R}^n 
 | **Forward-mode AD** | $O(n)$ lượt xuôi | Chính xác (*machine precision*) | Tối ưu khi **$n \ll m$** (ít đầu vào, nhiều đầu ra) |
 | **Sai phân hữu hạn (Numerical)** | $O(n)$ lượt tính hàm | Xấp xỉ (sai số cắt cụt & làm tròn) | Chậm, chỉ phù hợp kiểm thử (*gradient checking*) |
 | **Đạo hàm ký hiệu (Symbolic)** | Phụ thuộc kích thước biểu thức | Chính xác giải tích | Dễ phình to biểu thức (*expression swell*) |
+
+#### Thiết kế kiến trúc MLP & Thuật toán Backpropagation hiệu quả (Vector hóa)
+**Bài toán mẫu kinh điển:** Nhận diện chữ số viết tay ($0 \to 9$) từ ảnh xám kích thước $8 \times 8$ bằng mạng *feed-forward fully-connected* (MLP) có **1 tầng ẩn gồm 10 nơ-ron**.
+
+1. **Thiết kế kiến trúc & Đếm tham số:**
+   - **Tầng đầu vào (Input Layer):** Trải phẳng (*flatten*) ảnh $8 \times 8$ thành vector $\mathbf{x} \in \mathbb{R}^{64}$ (chuẩn hóa giá trị pixel về $[0, 1]$ hoặc chuẩn hóa $z$-score).
+   - **Tầng ẩn (Hidden Layer):** $10$ nơ-ron, hàm kích hoạt phi tuyến **ReLU** $g(z) = \max(0, z)$ (khởi tạo trọng số He $\mathbf{W}^{(1)} \in \mathbb{R}^{10 \times 64}$, $\mathbf{b}^{(1)} \in \mathbb{R}^{10}$).
+   - **Tầng đầu ra (Output Layer):** $10$ nơ-ron ứng với 10 lớp chữ số ($0 \dots 9$), hàm kích hoạt **Softmax** $\hat{y}_k = \dfrac{e^{z_k}}{\sum_{j=0}^9 e^{z_j}}$ (trọng số $\mathbf{W}^{(2)} \in \mathbb{R}^{10 \times 10}$, $\mathbf{b}^{(2)} \in \mathbb{R}^{10}$).
+   - **Hàm mất mát:** **Categorical Cross-Entropy** trên nhãn one-hot $\mathbf{y} \in \{0, 1\}^{10}$:
+     $$\mathcal{L} = -\frac{1}{m} \sum_{i=1}^{m} \sum_{k=0}^{9} y_{i,k} \log \hat{y}_{i,k}$$
+   - **Tổng số tham số huấn luyện:** $(64 \times 10 + 10) + (10 \times 10 + 10) = 650 + 110 = \mathbf{760}$ tham số.
+
+2. **Thuật toán Backpropagation hiệu quả (Mini-batch vector hóa, kích thước lô $m$):**
+   Với $\mathbf{X} \in \mathbb{R}^{64 \times m}$, nhãn one-hot $\mathbf{Y} \in \mathbb{R}^{10 \times m}$, tốc độ học $\eta$, lặp qua các epoch & mini-batch:
+   - **Bước 1 — Forward pass** *(lưu các giá trị trung gian $\mathbf{Z}^{(1)}, \mathbf{A}^{(1)}, \hat{\mathbf{Y}}$ để tái sử dụng)*:
+     $$\mathbf{Z}^{(1)} = \mathbf{W}^{(1)} \mathbf{X} + \mathbf{b}^{(1)}, \qquad \mathbf{A}^{(1)} = \operatorname{ReLU}(\mathbf{Z}^{(1)})$$
+     $$\mathbf{Z}^{(2)} = \mathbf{W}^{(2)} \mathbf{A}^{(1)} + \mathbf{b}^{(2)}, \qquad \hat{\mathbf{Y}} = \operatorname{softmax}(\mathbf{Z}^{(2)})$$
+   - **Bước 2 — Backward pass** *(Reverse-mode AD — tránh vòng lặp từng nơ-ron bằng phép nhân ma trận BLAS/GPU)*:
+     - Đạo hàm tầng ra (kết hợp **Softmax + Cross-Entropy** rút gọn trực tiếp):
+       $$\boldsymbol{\delta}^{(2)} = \frac{\partial \mathcal{L}_{\text{sum}}}{\partial \mathbf{Z}^{(2)}} = \hat{\mathbf{Y}} - \mathbf{Y} \in \mathbb{R}^{10 \times m}$$
+     - Gradient tham số tầng 2:
+       $$\nabla_{\mathbf{W}^{(2)}} = \frac{1}{m} \boldsymbol{\delta}^{(2)} \mathbf{A}^{(1)\top}, \qquad \nabla_{\mathbf{b}^{(2)}} = \frac{1}{m} \sum_{i=1}^{m} \boldsymbol{\delta}^{(2)}_{:,i}$$
+     - Lan truyền tín hiệu lỗi ngược về tầng ẩn ($\odot$ là nhân từng phần tử):
+       $$\boldsymbol{\delta}^{(1)} = \big(\mathbf{W}^{(2)\top} \boldsymbol{\delta}^{(2)}\big) \odot \mathbb{I}\!\left(\mathbf{Z}^{(1)} > 0\right) \in \mathbb{R}^{10 \times m}$$
+     - Gradient tham số tầng 1:
+       $$\nabla_{\mathbf{W}^{(1)}} = \frac{1}{m} \boldsymbol{\delta}^{(1)} \mathbf{X}^\top, \qquad \nabla_{\mathbf{b}^{(1)}} = \frac{1}{m} \sum_{i=1}^{m} \boldsymbol{\delta}^{(1)}_{:,i}$$
+   - **Bước 3 — Cập nhật tham số** *(SGD / Momentum / Adam; có thể thêm $L_2$ weight decay $\lambda \mathbf{W}^{(l)}$)*:
+     $$\mathbf{W}^{(l)} \leftarrow \mathbf{W}^{(l)} - \eta \nabla_{\mathbf{W}^{(l)}}, \qquad \mathbf{b}^{(l)} \leftarrow \mathbf{b}^{(l)} - \eta \nabla_{\mathbf{b}^{(l)}} \qquad (l = 1, 2)$$
 
 ### 4.2. Các kiến trúc chủ chốt
 - **CNN (Convolutional Neural Networks):** dùng phép tích chập cục bộ (*shared weights / filters*), Pooling $\to$ bất biến tịnh tiến, chuẩn mực cho ảnh/Video.

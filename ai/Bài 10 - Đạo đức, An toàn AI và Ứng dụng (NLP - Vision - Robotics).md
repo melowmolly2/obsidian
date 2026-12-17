@@ -94,6 +94,12 @@ Với hệ thống hỏi đáp dùng mô hình ngôn ngữ lớn (LLM) trong b�
 4. **Tính minh bạch & Khả năng giải thích:** Không được giả danh cán bộ tư vấn hoặc hoạt động kiểu "hộp đen" khẳng định chắc chắn "đỗ/trượt". Phải công bố rõ đây là trợ lý AI tự động và **trích dẫn nguồn tài liệu chính thức** cho từng quy định, mốc điểm hay gợi ý.
 5. **Trách nhiệm giải trình & Giám sát con người (*Human-in-the-loop*):** Xác định rõ đơn vị chủ quản chịu trách nhiệm (nhà trường), lưu nhật ký kiểm toán (*audit logs*) để xử lý khiếu nại, và luôn có kênh **chuyển tiếp sang cán bộ tư vấn thật** cho các trường hợp ngoại lệ, phức tạp hoặc nhạy cảm.
 
+#### Mở rộng cho hệ thống LLM tổng quát (như ChatGPT)
+Ngoài 5 khía cạnh trên (đặc biệt là *ảo giác*, *quyền riêng tư prompt*, *thiên kiến văn hóa/ngôn ngữ* và *minh bạch hộp đen*), với các hệ thống AI tạo sinh đa dụng quy mô lớn cần phân tích thêm **3 khía cạnh đặc thù**:
+- **Bản quyền & Sở hữu trí tuệ (*Copyright & IP*):** Nguy cơ thu thập dữ liệu huấn luyện có bản quyền mà chưa xin phép tác giả, tranh chấp quyền sở hữu đối với nội dung do AI tạo ra.
+- **Lạm dụng tạo sinh & An toàn nội dung (*Misuse*):** Nguy cơ dùng để đạo văn/gian lận học thuật, tạo tin giả (*disinformation*) hàng loạt, lừa đảo (*phishing*) hoặc sinh mã độc $\implies$ cần bộ lọc an toàn, RLHF / Constitutional AI và gắn nhãn nguồn gốc nội dung.
+- **Tác động kinh tế – xã hội & Môi trường:** Nguy cơ thay thế/dịch chuyển lao động tri thức, sự phụ thuộc nhận thức (*over-reliance* làm giảm tư duy phản biện của người học) và mức tiêu thụ năng lượng/nước lớn của các trung tâm dữ liệu huấn luyện và suy luận LLM.
+
 ---
 
 ## Liên kết & Tự kiểm tra

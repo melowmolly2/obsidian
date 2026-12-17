@@ -61,10 +61,10 @@ flowchart TD
 ### Phần III — Học máy, Đạo đức AI & Sổ tay ôn thi
 | Bài | Nội dung cốt lõi | Đối chiếu giáo trình |
 |---|---|---|
-| [[Bài 9 - Học máy, Học sâu và Học tăng cường]] | Học có giám sát (Decision Tree, Entropy/IG, Overfitting/CV, Linear/Logistic, kNN, SVM, Boosting/Random Forest), Học thống kê (MLE, MAP, Bayesian, EM), Deep Learning (MLP, Backprop, CNN, RNN/LSTM, Transformer/Attention), Reinforcement Learning (Passive ADP/TD, Active SARSA/Q-Learning, Function Approx, Policy Gradient, IRL) | AIMA Ch 19–23 |
-| [[Bài 10 - Đạo đức, An toàn AI và Ứng dụng (NLP - Vision - Robotics)]] | NLP (n-gram, CFG/CYK, Embeddings, Seq2Seq, LLM/BERT), Computer Vision, Robotics; Đạo đức & An toàn AI (Value Alignment, Gorilla & King Midas problems, Bias, Transparency, Privacy, Lethal Autonomous Weapons) | ĐMT Nhập môn + AIMA Ch 24–29 |
-| [[Sổ tay ôn thi - Trí tuệ nhân tạo]] | Bảng tra cứu độ phức tạp & tính chất thuật toán, Công thức cốt lõi, Quy trình giải từng dạng tự luận thi VNU-UET và bẫy sai kinh điển | Toàn môn |
-| [[Bài tập tiêu biểu - Trí tuệ nhân tạo]] | Bộ **17 bài tập tự luận tiêu biểu** kèm lời giải từng bước (PEAS, BFS/UCS/$A^*$, SA/GA, AC-3, Alpha–Beta, Phân giải Mệnh đề & FOL, MYCIN CF, Mạng Bayes, VPI/MDP, Logic mờ, ML/DL/RL & Đạo đức AI) | Toàn môn |
+| [[Bài 9 - Học máy, Học sâu và Học tăng cường]] | Học có giám sát (Decision Tree, Entropy/IG, Overfitting/CV, Linear/Logistic, kNN, **Naive Bayes** Add-$\alpha$/Categorical, **SVM** & SVM $n$ lớp, Boosting/Random Forest), Học thống kê (MLE, MAP, Bayesian, EM), Deep Learning (**MLP thiết kế & Backprop vector hóa**, tuyến tính $f(x)=kx$, **Reverse-mode AD**, CNN, RNN/LSTM, Transformer/Attention), Reinforcement Learning (Passive ADP/TD, Active SARSA/Q-Learning, Function Approx, Policy Gradient, IRL) | AIMA Ch 19–23 |
+| [[Bài 10 - Đạo đức, An toàn AI và Ứng dụng (NLP - Vision - Robotics)]] | NLP (n-gram, CFG/CYK, Embeddings, Seq2Seq, LLM/BERT), Computer Vision, Robotics; Đạo đức & An toàn AI (Value Alignment, Gorilla & King Midas problems, Bias, Transparency, Privacy, Lethal Autonomous Weapons, **Chatbot LLM/ChatGPT & khung UET 2026**) | ĐMT Nhập môn + AIMA Ch 24–29 |
+| [[Sổ tay ôn thi - Trí tuệ nhân tạo]] | Bảng tra cứu độ phức tạp & tính chất thuật toán, Công thức cốt lõi, Quy trình giải **11 dạng tự luận thi VNU-UET** và bẫy sai kinh điển | Toàn môn |
+| [[Bài tập tiêu biểu - Trí tuệ nhân tạo]] | Bộ **21 bài tập tự luận tiêu biểu** kèm lời giải từng bước (PEAS, BFS/UCS/$A^*$, SA/GA, AC-3, Alpha–Beta & Move Ordering, Phân giải Mệnh đề & FOL, MYCIN CF, Mạng Bayes, VPI/MDP, Logic mờ, Naive Bayes, SVM, MLP/Backprop, RL & Đạo đức AI) | Toàn môn |
 
 ---
 

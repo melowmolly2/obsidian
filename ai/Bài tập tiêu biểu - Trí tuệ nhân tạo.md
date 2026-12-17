@@ -11,7 +11,7 @@ tags:
 # Bài tập tiêu biểu — Trí tuệ nhân tạo (`INT3401E`)
 
 > [!abstract] Hướng dẫn tự luyện
-> Bộ **17 bài tập tự luận tiêu biểu** bao phủ trọn vẹn chương trình **Trí tuệ nhân tạo** (VNU-UET — PGS.TS. Đinh Mạnh Tường & *AIMA 4e*): từ PEAS, Trace thuật toán Tìm kiếm mù & $A^*$, Tìm kiếm cục bộ/GA, CSP (`AC-3` + Backtracking), Cắt tỉa Alpha–Beta, Phân giải Logic mệnh đề & FOL (`Skolem` + `Unify`), Hệ luật `For_chain` & Độ tin cậy `MYCIN CF`, Mạng Bayes (`D-separation` & Suy diễn chính xác), Lý thuyết quyết định (`VPI` & `MDP Value Iteration`), Logic mờ (`GMP` & Khử mờ trọng tâm) đến **Học máy / Học sâu / Học tăng cường** (`Entropy/IG`, `MAP–L2`, `Q-Learning/SARSA`, `Reverse-mode AD` & giới hạn hạng tuyến tính) và **Đạo đức AI** (UET 2026: `AAI`, `ART`, *King Midas* & pháp lý Việt Nam). Tự giải ra giấy trước khi bấm mở **`> Đáp án & Hướng dẫn giải chi tiết`**.
+> Bộ **21 bài tập tự luận tiêu biểu** bao phủ trọn vẹn chương trình **Trí tuệ nhân tạo** (VNU-UET — PGS.TS. Đinh Mạnh Tường & *AIMA 4e*): từ PEAS, Trace thuật toán Tìm kiếm mù & $A^*$, Tìm kiếm cục bộ/GA, CSP (`AC-3` + Backtracking), Cắt tỉa Alpha–Beta & **Move Ordering**, Phân giải Logic mệnh đề (gồm kết luận dạng hội) & FOL (`Skolem` + `Unify`), Hệ luật `For_chain` & Độ tin cậy `MYCIN CF`, Mạng Bayes (`D-separation` & Suy diễn chính xác), Lý thuyết quyết định (`VPI` & `MDP Value Iteration`), Logic mờ (`GMP` & Khử mờ trọng tâm) đến **Học máy / Học sâu / Học tăng cường** (`Entropy/IG`, `Naive Bayes` Add-1 & Categorical, `SVM` vs NB / $n$ lớp, `MAP–L2`, `Q-Learning/SARSA`, thiết kế `MLP` & `Backpropagation` vector hóa, `Reverse-mode AD`) và **Đạo đức AI** (UET 2026: `AAI`, `ART`, *King Midas* & pháp lý Việt Nam). Tự giải ra giấy trước khi bấm mở **`> Đáp án & Hướng dẫn giải chi tiết`**.
 
 ← Quay lại [[MOC - Trí tuệ nhân tạo]] | Tra cứu nhanh: [[Sổ tay ôn thi - Trí tuệ nhân tạo]]
 
@@ -421,3 +421,125 @@ Một trường đại học triển khai **AI Agent tự động xếp hạng v
 >    - **Luật Dữ liệu** (ban hành `30/11/2024`, hiệu lực `01/07/2025`).
 >    - **Luật Bảo vệ dữ liệu cá nhân** (ban hành `26/06/2025`, hiệu lực `01/01/2026`).
 >    - **Luật Trí tuệ nhân tạo** (ban hành `10/12/2025`, hiệu lực `01/03/2026`).
+
+---
+
+### Bài 18 (Bài 4 — Move Ordering tối ưu cho Cắt tỉa Alpha–Beta)
+Xét cây trò chơi 2 người có gốc $R$ (**MAX**), tầng 1 gồm 3 nút **MIN** ($A, B, C$), mỗi nút có 3 nút lá từ trái sang phải:
+- Con của $A$: $A_1 = 9, \; A_2 = 6, \; A_3 = 2$
+- Con của $B$: $B_1 = 10, \; B_2 = 7, \; B_3 = 5$
+- Con của $C$: $C_1 = 12, \; C_2 = 9, \; C_3 = 8$
+
+1. Chạy **Cắt tỉa Alpha–Beta** theo thứ tự cây ban đầu từ trái sang phải; tìm giá trị tại $R$ và số nút lá bị cắt.
+2. Đề xuất **cách sắp xếp lại thứ tự các nhánh con (Move Ordering)** tại tầng MAX và tầng MIN để cắt tỉa được nhiều nút lá nhất; chạy lại Alpha–Beta trên cây đã sắp xếp và liệt kê các lá bị cắt kèm giá trị $(\alpha, \beta)$.
+
+> [!success]- Đáp án & Hướng dẫn giải chi tiết — Bài 18
+> 1. **Chạy trên cây ban đầu** (gốc $R$: $\alpha = -\infty, \beta = +\infty$):
+>    - $A$ (MIN): duyệt $9, 6, 2 \implies v_A = 2$. Cập nhật tại $R$: $\alpha_R = 2$.
+>    - $B$ (MIN) nhận $(\alpha = 2, \beta = +\infty)$: duyệt $10, 7, 5$ (mọi giá trị đều $> 2$, không cắt) $\implies v_B = 5$. Cập nhật tại $R$: $\alpha_R = 5$.
+>    - $C$ (MIN) nhận $(\alpha = 5, \beta = +\infty)$: duyệt $12, 9, 8$ (mọi giá trị đều $> 5$, không cắt) $\implies v_C = 8$. Cập nhật tại $R$: $v_R = \mathbf{8}$.
+>    - **Nhận xét:** Giá trị tại gốc $R$ là **$8$**, **0 nút lá nào bị cắt** (thứ tự xấu nhất).
+> 2. **Sắp xếp lại theo quy tắc Move Ordering tối ưu** (*MAX xếp con giảm dần, MIN xếp con tăng dần*):
+>    - Giá trị Minimax các nhánh tầng 1: $C = 8$, $B = 5$, $A = 2 \implies$ tại $R$ (MAX) xếp thứ tự **$C \to B \to A$**.
+>    - Trong từng nút MIN, xếp các lá tăng dần: $C: [8, 9, 12]$, $B: [5, 7, 10]$, $A: [2, 6, 9]$.
+>    - **Chạy lại Alpha–Beta trên cây mới:**
+>      - Duyệt $C$ (MIN) với $(\alpha = -\infty, \beta = +\infty)$: xét $8, 9, 12 \implies v_C = 8$. Cập nhật tại $R$: **$\alpha_R = 8$**.
+>      - Duyệt $B$ (MIN) với $(\alpha = 8, \beta = +\infty)$: xét lá đầu $5 \implies \beta_B = 5$. Vì **$\alpha = 8 \ge \beta_B = 5$ $\implies$ cắt $\alpha$**, bỏ qua **2 lá $(7, 10)$**.
+>      - Duyệt $A$ (MIN) với $(\alpha = 8, \beta = +\infty)$: xét lá đầu $2 \implies \beta_A = 2$. Vì **$\alpha = 8 \ge \beta_A = 2$ $\implies$ cắt $\alpha$**, bỏ qua **2 lá $(6, 9)$**.
+>    - **Kết luận:** Giá trị tại gốc vẫn là **$8$**, nhưng đã cắt tỉa được **4/9 nút lá** ($7, 10, 6, 9$).
+
+---
+
+### Bài 19 (Bài 9 — Phân lớp Naive Bayes: Multinomial Add-1 & Categorical)
+1. **Multinomial Naive Bayes (Add-1 Laplace Smoothing):** Cho tập huấn luyện phân loại thư rác gồm 5 văn bản:
+   - `"free money offer now"` $\to$ **Spam**
+   - `"win free cash prize"` $\to$ **Spam**
+   - `"meeting schedule tomorrow morning"` $\to$ **Ham**
+   - `"project report review meeting"` $\to$ **Ham**
+   - `"cheap offer win now"` $\to$ **Spam**
+
+   Dùng **Multinomial Naive Bayes** với làm trơn **Add-1 ($\alpha = 1$)** để phân loại văn bản kiểm thử: `"free meeting offer"`. Tính cả xác suất chưa chuẩn hóa và log-xác suất tự nhiên ($\ln$).
+2. **Categorical Naive Bayes & bẫy xác suất $0$:** Cho bảng 8 mẫu dự đoán *Đi chơi* (`Có` / `Không`):
+   - `(Nắng, Nhẹ) -> Có`, `(Nắng, Mạnh) -> Không`, `(Mưa, Nhẹ) -> Có`, `(Mưa, Mạnh) -> Không`,
+   - `(Râm, Nhẹ) -> Có`, `(Râm, Mạnh) -> Có`, `(Nắng, Nhẹ) -> Có`, `(Mưa, Mạnh) -> Không`.
+
+   Dự đoán nhãn cho mẫu mới **`(Trời = Mưa, Gió = Nhẹ)`** trong 2 trường hợp: *(a)* không làm trơn và *(b)* có làm trơn Laplace $\alpha = 1$ (biết $|V_{\text{Trời}}| = 3,\; |V_{\text{Gió}}| = 2$).
+
+> [!success]- Đáp án & Hướng dẫn giải chi tiết — Bài 19
+> 1. **Multinomial Naive Bayes (Add-1):**
+>    - Tập từ điển gồm **$V = 15$ từ phân biệt**: `{cash, cheap, free, meeting, money, morning, now, offer, prize, project, report, review, schedule, tomorrow, win}`.
+>    - Tiên nghiệm: $P(\text{Spam}) = \dfrac{3}{5} = 0{,}6$, $\; P(\text{Ham}) = \dfrac{2}{5} = 0{,}4$.
+>    - Tổng số lượt từ theo lớp: $\text{total}_{\text{Spam}} = 12$, $\; \text{total}_{\text{Ham}} = 8$.
+>    - Với văn bản `"free meeting offer"` (mẫu số Spam là $12 + 15 = 27$, mẫu số Ham là $8 + 15 = 23$):
+>      - **Lớp Spam:**
+>        - $P(\text{free} \mid \text{Spam}) = \dfrac{2 + 1}{27} = \dfrac{3}{27}$, $\; P(\text{meeting} \mid \text{Spam}) = \dfrac{0 + 1}{27} = \dfrac{1}{27}$, $\; P(\text{offer} \mid \text{Spam}) = \dfrac{2 + 1}{27} = \dfrac{3}{27}$.
+>        - $P(\text{Spam} \mid X) \propto \dfrac{3}{5} \cdot \dfrac{3}{27} \cdot \dfrac{1}{27} \cdot \dfrac{3}{27} = \dfrac{27}{5 \cdot 27^3} \approx 2{,}743 \times 10^{-4}$ ($\ln \approx -8{,}2011$).
+>      - **Lớp Ham:**
+>        - $P(\text{free} \mid \text{Ham}) = \dfrac{0 + 1}{23} = \dfrac{1}{23}$, $\; P(\text{meeting} \mid \text{Ham}) = \dfrac{2 + 1}{23} = \dfrac{3}{23}$, $\; P(\text{offer} \mid \text{Ham}) = \dfrac{0 + 1}{23} = \dfrac{1}{23}$.
+>        - $P(\text{Ham} \mid X) \propto \dfrac{2}{5} \cdot \dfrac{1}{23} \cdot \dfrac{3}{23} \cdot \dfrac{1}{23} = \dfrac{6}{5 \cdot 23^3} \approx 9{,}863 \times 10^{-5}$ ($\ln \approx -9{,}2242$).
+>    - **Kết luận:** Vì $2{,}743 \times 10^{-4} > 9{,}863 \times 10^{-5}$ (tương đương $-8{,}2011 > -9{,}2242$), phân loại văn bản là **Spam**.
+> 2. **Categorical Naive Bayes cho `(Mưa, Nhẹ)`:**
+>    - Trong 8 mẫu có $5$ `Có` (gồm $1$ `Mưa`, $4$ `Nhẹ`) và $3$ `Không` (gồm $2$ `Mưa`, $0$ `Nhẹ`).
+>    - *(a) Không làm trơn:*
+>      - $P(\text{Có} \mid X) \propto \dfrac{5}{8} \cdot \dfrac{1}{5} \cdot \dfrac{4}{5} = 0{,}1000$.
+>      - $P(\text{Không} \mid X) \propto \dfrac{3}{8} \cdot \dfrac{2}{3} \cdot \dfrac{0}{3} = 0$ *(bị kéo về $0$ do `Nhẹ` chưa xuất hiện trong lớp `Không`)*.
+>    - *(b) Làm trơn Laplace ($\alpha = 1$, $|V_{\text{Trời}}| = 3,\; |V_{\text{Gió}}| = 2$):*
+>      - $P(\text{Có} \mid X) \propto \dfrac{5}{8} \cdot \dfrac{1+1}{5+3} \cdot \dfrac{4+1}{5+2} = \dfrac{5}{8} \cdot \dfrac{2}{8} \cdot \dfrac{5}{7} \approx 0{,}1116$.
+>      - $P(\text{Không} \mid X) \propto \dfrac{3}{8} \cdot \dfrac{2+1}{3+3} \cdot \dfrac{0+1}{3+2} = \dfrac{3}{8} \cdot \dfrac{3}{6} \cdot \dfrac{1}{5} = 0{,}0375$.
+>    - **Kết luận:** Cả hai cách đều dự đoán **Có** (đi chơi), nhưng làm trơn Laplace tránh được hiện tượng triệt tiêu xác suất về $0$.
+
+---
+
+### Bài 20 (Bài 9 — Thiết kế MLP + Backpropagation & SVM đa lớp)
+1. Thiết kế một mạng *feed-forward fully-connected* (MLP) có **1 tầng ẩn gồm 10 nơ-ron** để nhận diện chữ số viết tay ($0 \to 9$) từ ảnh xám kích thước $8 \times 8$. Chỉ rõ số nút từng tầng, hàm kích hoạt, hàm mất mát, **tổng số tham số** và viết **thuật toán Backpropagation vector hóa** hiệu quả cho mạng trên.
+2. Tại sao **SVM** suy luận nhanh dù tập huấn luyện có nhiều điểm dữ liệu? Nếu cần dùng SVM cho bài toán nhận diện $10$ chữ số ($0 \to 9$), hãy trình bày 2 chiến lược mở rộng SVM nhị phân sang $n = 10$ lớp và tính số lượng bộ phân lớp nhị phân cần huấn luyện của mỗi chiến lược.
+
+> [!success]- Đáp án & Hướng dẫn giải chi tiết — Bài 20
+> 1. **Thiết kế MLP ($64\text{-}10\text{-}10$) & Backpropagation vector hóa:**
+>    - **Kiến trúc:** Input $64$ nút (trải phẳng ảnh $8 \times 8$, chuẩn hóa về $[0, 1]$) $\to$ Hidden $10$ nơ-ron kích hoạt **ReLU** ($\mathbf{W}^{(1)} \in \mathbb{R}^{10 \times 64}, \mathbf{b}^{(1)} \in \mathbb{R}^{10}$) $\to$ Output $10$ nơ-ron kích hoạt **Softmax** ($\mathbf{W}^{(2)} \in \mathbb{R}^{10 \times 10}, \mathbf{b}^{(2)} \in \mathbb{R}^{10}$); hàm mất mát **Categorical Cross-Entropy**.
+>    - **Tổng số tham số:** $(64 \times 10 + 10) + (10 \times 10 + 10) = 650 + 110 = \mathbf{760}$.
+>    - **Thuật toán Backpropagation theo mini-batch kích thước $m$** ($\mathbf{X} \in \mathbb{R}^{64 \times m}$, $\mathbf{Y} \in \mathbb{R}^{10 \times m}$ one-hot):
+>      1. *Forward:* $\mathbf{Z}^{(1)} = \mathbf{W}^{(1)}\mathbf{X} + \mathbf{b}^{(1)}$, $\mathbf{A}^{(1)} = \operatorname{ReLU}(\mathbf{Z}^{(1)})$, $\mathbf{Z}^{(2)} = \mathbf{W}^{(2)}\mathbf{A}^{(1)} + \mathbf{b}^{(2)}$, $\hat{\mathbf{Y}} = \operatorname{softmax}(\mathbf{Z}^{(2)})$.
+>      2. *Backward:*
+>         - $\boldsymbol{\delta}^{(2)} = \hat{\mathbf{Y}} - \mathbf{Y}$; $\quad \nabla_{\mathbf{W}^{(2)}} = \dfrac{1}{m}\boldsymbol{\delta}^{(2)}\mathbf{A}^{(1)\top}$; $\quad \nabla_{\mathbf{b}^{(2)}} = \dfrac{1}{m}\sum_{i=1}^m \boldsymbol{\delta}^{(2)}_{:,i}$.
+>         - $\boldsymbol{\delta}^{(1)} = (\mathbf{W}^{(2)\top}\boldsymbol{\delta}^{(2)}) \odot \mathbb{I}(\mathbf{Z}^{(1)} > 0)$; $\quad \nabla_{\mathbf{W}^{(1)}} = \dfrac{1}{m}\boldsymbol{\delta}^{(1)}\mathbf{X}^\top$; $\quad \nabla_{\mathbf{b}^{(1)}} = \dfrac{1}{m}\sum_{i=1}^m \boldsymbol{\delta}^{(1)}_{:,i}$.
+>      3. *Update:* $\mathbf{W}^{(l)} \leftarrow \mathbf{W}^{(l)} - \eta \nabla_{\mathbf{W}^{(l)}}$, $\; \mathbf{b}^{(l)} \leftarrow \mathbf{b}^{(l)} - \eta \nabla_{\mathbf{b}^{(l)}}$ ($l = 1, 2$).
+> 2. **SVM suy luận nhanh & mở rộng sang $n = 10$ lớp:**
+>    - **Lý do nhanh:** Hàm quyết định $f(\mathbf{x}) = \operatorname{sign}\!\big(\sum_{i \in SV} \alpha_i y_i K(\mathbf{x}_i, \mathbf{x}) + b\big)$ chỉ tính trên tập con rất nhỏ các **Support Vectors** ($\alpha_i > 0$), bỏ qua toàn bộ các mẫu có $\alpha_i = 0$ (và với Linear SVM chỉ cần đúng một tích vô hướng $\mathbf{w}^\top \mathbf{x} + b$).
+>    - **Mở rộng cho $n = 10$ lớp:**
+>      - **One-vs-Rest (OvR):** cần **$n = 10$** bộ phân lớp nhị phân (mỗi bộ tách 1 chữ số với 9 chữ số còn lại), chọn lớp có điểm quyết định $f_k(\mathbf{x})$ lớn nhất.
+>      - **One-vs-One (OvO):** cần **$\dfrac{n(n-1)}{2} = \dfrac{10 \times 9}{2} = 45$** bộ phân lớp cho từng cặp chữ số, quyết định bằng bỏ phiếu đa số (*majority voting*).
+
+---
+
+### Bài 21 (Bài 5 — Phân giải mệnh đề với kết luận dạng hội & Bẫy phủ định)
+Cho cơ sở tri thức mệnh đề $KB$:
+1. $A \Rightarrow B$
+2. $(C \lor D) \Rightarrow T$
+3. $\neg(\neg C \land \neg D)$
+4. $A$
+5. $B \Rightarrow U$
+
+Hãy chuẩn hóa $KB$ sang tập các câu tuyển (CNF) và dùng **phân giải bác bỏ** để chứng minh kết luận dạng hội **$(T \land U)$**.
+
+> [!success]- Đáp án & Hướng dẫn giải chi tiết — Bài 21
+> 1. **Chuẩn hóa $KB$ sang CNF:**
+>    - (1) $A \Rightarrow B \equiv \neg A \lor B \implies$ **C1:** $\{\neg A, B\}$.
+>    - (2) $(C \lor D) \Rightarrow T \equiv \neg(C \lor D) \lor T \equiv (\neg C \land \neg D) \lor T \equiv (\neg C \lor T) \land (\neg D \lor T) \implies$ tách thành 2 câu tuyển:
+>      - **C2a:** $\{\neg C, T\}$
+>      - **C2b:** $\{\neg D, T\}$
+>    - (3) $\neg(\neg C \land \neg D) \equiv C \lor D$ *(luật De Morgan)* $\implies$ **C3:** $\{C, D\}$.
+>    - (4) **C4:** $\{A\}$.
+>    - (5) $B \Rightarrow U \equiv \neg B \lor U \implies$ **C5:** $\{\neg B, U\}$.
+>    - **Phủ định kết luận cần chứng minh (CHÚ Ý BẪY):**
+>      $$\neg(T \land U) \equiv \neg T \lor \neg U \implies \textbf{C6: } \{\neg T, \neg U\}$$
+>      *(Đây là **1 câu tuyển duy nhất**, tuyệt đối KHÔNG tách thành $\{\neg T\}$ và $\{\neg U\}$!)*
+> 2. **Các bước phân giải bác bỏ:**
+>    - Từ C1 $\{\neg A, B\}$ và C4 $\{A\}$ $\implies$ **C7:** $\{B\}$.
+>    - Từ C5 $\{\neg B, U\}$ và C7 $\{B\}$ $\implies$ **C8:** $\{U\}$.
+>    - Từ C6 $\{\neg T, \neg U\}$ và C8 $\{U\}$ $\implies$ **C9:** $\{\neg T\}$.
+>    - Từ C2a $\{\neg C, T\}$ và C9 $\{\neg T\}$ $\implies$ **C10:** $\{\neg C\}$.
+>    - Từ C2b $\{\neg D, T\}$ và C9 $\{\neg T\}$ $\implies$ **C11:** $\{\neg D\}$.
+>    - Từ C3 $\{C, D\}$ và C10 $\{\neg C\}$ $\implies$ **C12:** $\{D\}$.
+>    - Từ C12 $\{D\}$ và C11 $\{\neg D\}$ $\implies$ **$\square$ (Câu rỗng — mâu thuẫn)**.
+> - **Kết luận:** $KB \models (T \land U)$ được chứng minh.

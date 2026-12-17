@@ -108,6 +108,10 @@ $$
 - **Hiệu quả phụ thuộc vào thứ tự duyệt nước đi (*Move Ordering*):**
   - Xấu nhất (thứ tự tệ nhất): vẫn tốn $O(b^m)$.
   - **Lý tưởng (tốt nhất — duyệt nước mạnh nhất trước):** giảm độ phức tạp từ $O(b^m)$ xuống **$O(b^{m/2})$** $\implies$ **tăng gấp đôi độ sâu tìm kiếm** với cùng chi phí tính toán!
+  - **Nguyên tắc sắp xếp nhánh con để cắt tỉa tối đa (dạng bài thi):**
+    - Tại nút **MAX**: sắp các nhánh con theo giá trị Minimax **giảm dần** (duyệt nhánh có giá trị *lớn nhất* trước để nâng cận $\alpha$ lên cao nhất ngay từ đầu).
+    - Tại nút **MIN**: sắp các nhánh con theo giá trị Minimax **tăng dần** (duyệt nhánh có giá trị *nhỏ nhất* trước để hạ cận $\beta$ xuống thấp nhất ngay từ đầu).
+    - *Cách làm trên đề thi cho sẵn cây:* tính trước giá trị Minimax của mọi nút trung gian, sau đó hoán đổi thứ tự trái–phải các nhánh con ở mỗi tầng theo quy tắc trên (**MAX giảm dần, MIN tăng dần**) — giá trị gốc không đổi nhưng số nút lá bị cắt đạt tối đa.
 - **Cải tiến thực tế cho Game Engine (như BTL Cờ tướng):**
   - *Iterative Deepening + Transposition Table* (Zobrist Hashing lưu trạng thái đã tính).
   - *Move Ordering* (ăn quân MVV-LVA, Killer Move, History Heuristic).
