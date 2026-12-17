@@ -115,3 +115,41 @@ $$\tau=\frac{t}{\ln(V_0/V)}=\frac{4{,}00}{\ln(12{,}0/3{,}0)}=\frac{4{,}00}{\ln 4
 $$C=\frac{\tau}{R}=\frac{2{,}89}{3{,}40\times10^{6}}\approx 8{,}49\times10^{-7}\ \text{F}\approx 0{,}849\ \mu\text{F}$$
 
 Bài 6 (26.24) mình giải theo cách đọc hình của mình. Bạn nên đối chiếu lại với hình E26.24 trong đề, đặc biệt chiều của pin 5,00 V.
+
+
+---
+
+## Bổ sung bài tập mẫu trọng tâm *(Thi CK: 6.2 & 6.3 — theo Slide Ch1 & Y&F)*
+
+### Dạng 6.2: Giải hệ quy tắc Kirchhoff (nhiều nguồn, nhiều vòng — dạng Bài 7 / Slide Ch1 tr. 52)
+> **Đề mẫu:** Ba nhánh song song giữa hai nút $A$ và $B$:
+> - Nhánh 1: nguồn $\mathcal E_1 = 12{,}0\ \mathrm{V}$, $r_1 = 1{,}00\ \Omega$ (cực dương phía trên).
+> - Nhánh 2: nguồn $\mathcal E_2 = 6{,}00\ \mathrm{V}$, $r_2 = 2{,}00\ \Omega$ (cực dương phía trên).
+> - Nhánh 3: điện trở ngoài $R = 3{,}00\ \Omega$.
+> Tìm dòng điện trong mỗi nhánh và hiệu điện thế $V_{AB}$.
+
+**Lời giải:**
+Giả sử dòng $I_1, I_2$ đi lên vào nút $A$, còn $I_3$ đi xuống từ nút $A$ qua $R$:
+1. **Quy tắc nút tại $A$:** $I_1 + I_2 = I_3$.
+2. **Quy tắc vòng 1 (nhánh 1 + nhánh 3, đi thuận chiều kim đồng hồ):**
+   $$+\mathcal E_1 - I_1 r_1 - I_3 R = 0 \implies 12{,}0 - 1{,}00 I_1 - 3{,}00 I_3 = 0 \quad (1)$$
+3. **Quy tắc vòng 2 (nhánh 2 + nhánh 3, đi thuận chiều kim đồng hồ):**
+   $$+\mathcal E_2 - I_2 r_2 - I_3 R = 0 \implies 6{,}00 - 2{,}00 I_2 - 3{,}00 I_3 = 0 \quad (2)$$
+Từ $(1)$ và $(2)$ suy ra $I_1 = 12{,}0 - 3{,}00 I_3$ và $I_2 = 3{,}00 - 1{,}50 I_3$. Thay vào phương trình nút:
+$$(12{,}0 - 3{,}00 I_3) + (3{,}00 - 1{,}50 I_3) = I_3 \implies 5{,}50 I_3 = 15{,}0 \implies I_3 \approx 2{,}73\ \mathrm{A}$$
+$$I_1 = 12{,}0 - 3{,}00(2{,}73) \approx 3{,}82\ \mathrm{A},\qquad I_2 = 3{,}00 - 1{,}50(2{,}73) \approx -1{,}09\ \mathrm{A}$$
+*(Dấu âm ở $I_2$ cho biết dòng thực tế đi **xuống** qua nguồn $\mathcal E_2$, tức nguồn $\mathcal E_2$ đang bị sạc bởi $\mathcal E_1$.)*
+$$V_{AB} = I_3 R = (2{,}73)(3{,}00) \approx 8{,}18\ \mathrm{V}$$
+
+### Dạng 6.3: Mạch RC — Quá trình nạp tụ
+> **Đề mẫu:** Tụ $C = 5{,}00\ \mu\mathrm{F}$ ban đầu chưa tích điện, mắc nối tiếp với điện trở $R = 400\ \mathrm{k}\Omega$ và nguồn lý tưởng $\mathcal E = 12{,}0\ \mathrm{V}$.
+> (a) Tính hằng số thời gian $\tau$, điện tích cực đại $Q_f$ và dòng ban đầu $i_0$.
+> (b) Tìm thời điểm $t$ để tụ tích được $80\%$ điện tích cực đại và dòng điện tại thời điểm đó.
+
+**Lời giải:**
+- **(a)**
+  $$\tau = RC = (400\times 10^3)(5{,}00\times 10^{-6}) = 2{,}00\ \mathrm{s}$$
+  $$Q_f = C\mathcal E = (5{,}00\times 10^{-6})(12{,}0) = 60{,}0\ \mu\mathrm{C},\qquad i_0 = \frac{\mathcal E}{R} = \frac{12{,}0}{400\times 10^3} = 30{,}0\ \mu\mathrm{A}$$
+- **(b)** Từ $q(t) = Q_f(1 - e^{-t/\tau}) = 0{,}80\,Q_f$:
+  $$e^{-t/\tau} = 0{,}20 \implies t = -\tau\ln(0{,}20) = 2{,}00\ln 5 \approx 3{,}22\ \mathrm{s}$$
+  $$i(t) = i_0 e^{-t/\tau} = (30{,}0\ \mu\mathrm{A})(0{,}20) = 6{,}00\ \mu\mathrm{A}$$

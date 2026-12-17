@@ -31,11 +31,23 @@ $$E_x=-\frac{\partial V}{\partial x},\qquad E_r=-\frac{dV}{dr}$$
 - $\vec E$ hướng về phía điện thế **giảm**.
 - Trong điện trường đều: $V_{ab}=Ed$ (dọc theo chiều $\vec E$). Dùng cho Bài 3(b) với $E=\dfrac{|V_{AB}|}{d}$.
 
-### 4. Mặt đẳng thế
+### 4. Mặt đẳng thế [Thi CK: 3.3 — Lý thuyết]
 
-- $\vec E$ luôn **vuông góc** với mặt đẳng thế, và không có công khi di chuyển trên mặt đẳng thế.
-- Mặt đẳng thế **dày hơn (gần nhau hơn)** ở nơi $E$ lớn.
-- Vật dẫn ở cân bằng tĩnh điện: toàn bộ vật là một khối đẳng thế, và $\vec E$ vuông góc với bề mặt.
+- **Định nghĩa:** Mặt đẳng thế là tập hợp tất cả các điểm trong không gian có **cùng giá trị điện thế** ($V = \text{const}$).
+- **Các tính chất cơ bản:**
+  1. **Không tốn công** khi di chuyển một điện tích dọc theo mặt đẳng thế ($W_{a\to b} = q(V_a - V_b) = 0$).
+  2. **Vuông góc với đường sức điện:** Vectơ $\vec E$ tại mọi điểm luôn vuông góc với mặt đẳng thế đi qua điểm đó và hướng từ mặt có $V$ **cao** sang mặt có $V$ **thấp**.
+  3. **Hai mặt đẳng thế ứng với các giá trị $V$ khác nhau không bao giờ cắt nhau** (vì mỗi điểm chỉ có một giá trị điện thế duy nhất).
+  4. **Độ dày (khoảng cách) mặt đẳng thế:** Với cùng hiệu điện thế $\Delta V$ giữa hai mặt liên tiếp ($d \approx \Delta V / E$), các mặt đẳng thế **gần nhau (dày hơn)** ở nơi điện trường $E$ mạnh và **thưa hơn** ở nơi $E$ yếu.
+  5. **Vật dẫn ở cân bằng tĩnh điện:** Vì $\vec E = \vec 0$ bên trong vật dẫn, toàn bộ thể tích và bề mặt vật dẫn là một **khối đẳng thế**; bề mặt vật dẫn là một mặt đẳng thế nên $\vec E$ ngay sát bề mặt luôn vuông góc với bề mặt.
+- **Hình dạng mặt đẳng thế của các nguồn điển hình *(Gộp từ tổng hợp C23)*:**
+
+| Nguồn điện trường | Hình dạng mặt đẳng thế |
+| :--- | :--- |
+| Điện tích điểm / Quả cầu đối xứng | Các **mặt cầu đồng tâm** |
+| Dây thẳng dài / Hình trụ dài | Các **mặt trụ đồng trục** |
+| Tấm phẳng vô hạn / Điện trường đều | Các **mặt phẳng song song**, cách đều nhau |
+
 - Dùng cho Bài 10 và Bài 11(b, c).
 
 ### 5. Các công thức điện thế hay gặp
@@ -88,7 +100,22 @@ Mật độ năng lượng điện trường:
 $$u=\frac12\varepsilon_0E^2$$  
 Công thức này dùng chung cho **mọi** dạng tụ, kể cả tụ cầu (Bài 9). Với tụ cầu, $E$ **không đều** nên $u$ phụ thuộc $r$ (khác tụ phẳng).
 
-### 5. Điện môi
+### 5. Điện môi [Thi CK: 4.4 — Lý thuyết]
+
+- **Khái niệm & Hằng số điện môi:** Điện môi là vật liệu cách điện (không có điện tích tự do). Khi lấp đầy không gian giữa hai bản tụ bằng điện môi, điện dung tăng lên $K$ lần so với chân không:
+  $$K = \frac{C}{C_0} = \frac{E_0}{E} = \frac{V_0}{V}\quad(\text{khi } Q = \text{const},\; K > 1)$$
+  *(Lưu ý ký hiệu: sách Young & Freedman dùng $K$ hoặc $\kappa$; slide Tiếng Việt dùng $\varepsilon$ cho hằng số điện môi tương đối, với $\varepsilon_{\text{tuyệt đối}} = K\varepsilon_0$).*
+- **Ba tác dụng chính của điện môi trong tụ điện:**
+  1. Giữ hai bản kim loại cách nhau một khoảng rất nhỏ mà không chạm nhau.
+  2. Tăng điện áp chịu đựng tối đa trước khi xảy ra phóng điện đánh thủng.
+  3. Tăng điện dung của tụ lên $K$ lần với cùng kích thước hình học.
+- **Cơ chế vật lý — Sự phân cực điện môi *(Bổ sung từ tổng hợp C24 & Y&F)*:**
+  - *Điện môi phân cực* (như nước $\mathrm{H_2O}$): phân tử vốn có mô-men lưỡng cực điện vĩnh cửu; khi có $\vec E_0$, các lưỡng cực quay xuôi chiều $\vec E_0$.
+  - *Điện môi không phân cực* (như $\mathrm{O_2, N_2}$, nhựa): khi có $\vec E_0$, tâm điện tích dương và âm bị dịch chuyển lệch nhau tạo lưỡng cực cảm ứng.
+  - Kết quả: trên hai mặt ngoài của khối điện môi xuất hiện **điện tích liên kết (cảm ứng)** với mật độ $\sigma_{\text{ind}}$ trái dấu với bản tụ đối diện, tạo ra điện trường phụ ngược chiều $\vec E_0$, làm yếu điện trường tổng hợp bên trong:
+    $$E = \frac{E_0}{K} = \frac{\sigma - \sigma_{\text{ind}}}{\varepsilon_0} \implies \sigma_{\text{ind}} = \sigma\left(1 - \frac{1}{K}\right)$$
+- **Định luật Gauss trong điện môi:**
+  $$\oint K\vec E \cdot d\vec A = \frac{Q_{\text{tự do}}}{\varepsilon_0} \quad\Longleftrightarrow\quad \oint \vec E \cdot d\vec A = \frac{Q_{\text{tự do}}}{K\varepsilon_0}\quad(\text{điện môi đồng chất})$$
 
 Khi lấp đầy bằng điện môi có hằng số $K$:  
 $$C=KC_0,\qquad \varepsilon=K\varepsilon_0,\qquad E=\frac{E_0}{K}\ \ (\text{cùng } Q)$$  

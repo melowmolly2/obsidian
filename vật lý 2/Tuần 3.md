@@ -61,14 +61,18 @@ $$P=VI=I^2R=\frac{V^2}{R}$$
 - Bài 1 (26.2): $\dfrac{1}{R_{ab}}=\dfrac{1}{X}+\dfrac{1}{15}+\dfrac{1}{5}+\dfrac{1}{10}$ với $R_{ab}=2{,}00\ \Omega$.
 - Bài 3, 4 (26.11): $R_1\parallel R_2$, rồi nối tiếp với $R_3$. Dòng qua $R_3$ là tổng $I_1+I_2$, và $\mathcal E=I_3R_3+V_{12}$ với $V_{12}=I_2R_2=I_1R_1$.
 
-**Quy tắc Kirchhoff (cho mạch phức tạp như Bài 7, 26.25)**
+**Quy tắc Kirchhoff [Thi CK: 6.2 — Bài tập] (cho mạch phức tạp như Bài 7, 26.25)**
 
-- Quy tắc nút: $\sum I_{\text{vào}}=\sum I_{\text{ra}}$.
-- Quy tắc vòng: $\sum \Delta V=0$ khi đi hết một vòng kín.
-- Quy ước dấu khi đi theo chiều đã chọn:
-    - Qua điện trở cùng chiều dòng: $-IR$. Ngược chiều dòng: $+IR$.
-    - Qua nguồn từ cực − sang cực +: $+\mathcal E$. Từ cực + sang cực −: $-\mathcal E$.
-- Nếu giải ra dòng điện âm thì chiều thực tế ngược với chiều đã giả sử.
+- **Quy tắc nút (KCL — bảo toàn điện tích):** Tổng dòng điện đi vào một nút bằng tổng dòng đi ra khỏi nút đó: $\sum I_{\text{vào}}=\sum I_{\text{ra}}$ (hay $\sum I = 0$).
+- **Quy tắc vòng (KVL — bảo toàn năng lượng):** Tổng đại số các biến thiên điện thế dọc theo một vòng kín bất kỳ bằng $0$: $\sum \Delta V=0$.
+- **Quy ước dấu khi đi theo chiều khảo sát đã chọn:**
+    - Qua điện trở cùng chiều dòng $I$: $-IR$. Ngược chiều dòng $I$: $+IR$.
+    - Qua nguồn từ cực $-$ sang cực $+$: $+\mathcal E$. Từ cực $+$ sang cực $-$: $-\mathcal E$.
+- **Quy trình 4 bước giải mạch Kirchhoff *(Bổ sung từ Slide Ch1 tr. 51)*:**
+    1. Giả sử chiều dòng điện cho từng nhánh và gắn ẩn $I_1, I_2, \dots$
+    2. Chọn chiều đi (thuận hoặc ngược kim đồng hồ) cho từng vòng kín độc lập.
+    3. Viết $(n_{\text{nút}} - 1)$ phương trình nút và đủ phương trình vòng sao cho số phương trình bằng số ẩn.
+    4. Giải hệ phương trình; nếu nghiệm $I_k < 0$ nghĩa là chiều dòng thực tế **ngược lại** với chiều đã giả sử.
 - Bài 6 (26.24): chọn dòng cho mỗi nhánh, viết một phương trình nút và hai phương trình vòng, rồi giải hệ.
 - Bài 7(d): khi mạch đứt tại $x$ thì nhánh đó có $I=0$, nên mạch được vẽ lại và giải như mạch đơn giản.
 
@@ -84,19 +88,24 @@ $$P=VI=I^2R=\frac{V^2}{R}$$
 - Ampe kế lý tưởng: $R_A=0$, mắc nối tiếp, coi như dây dẫn.
 - Vôn kế lý tưởng: $R_V=\infty$, mắc song song, không có dòng chạy qua.
 
-**Mạch RC**
+**Mạch RC [Thi CK: 6.3 — Bài tập]**
 
-Hằng số thời gian: $\tau=RC$.
+Hằng số thời gian: $\tau=RC$ (đơn vị: $\mathrm{s}$, vì $1\ \Omega\cdot\mathrm{F} = 1\ \mathrm{s}$).
 
-Nạp điện:
+- **Quá trình nạp điện** (tụ ban đầu chưa tích điện, đóng khóa nối với nguồn $\mathcal E$ qua $R$):
 
-$$q(t)=C\mathcal E\left(1-e^{-t/RC}\right),\qquad v_C(t)=\mathcal E\left(1-e^{-t/RC}\right)$$
+$$q(t)=Q_f\left(1-e^{-t/RC}\right)=C\mathcal E\left(1-e^{-t/RC}\right),\qquad v_C(t)=\mathcal E\left(1-e^{-t/RC}\right),\qquad i(t)=\frac{dq}{dt}=\frac{\mathcal E}{R}e^{-t/RC}$$
 
-Xả điện:
+  - Ngay lúc đóng khóa ($t=0^+$): $q=0,\; v_C=0,\; i_0=\dfrac{\mathcal E}{R}$ (tụ chưa tích điện coi như **nối tắt**).
+  - Sau $t=\tau$: điện tích đạt $(1-e^{-1})\approx 63{,}2\%$ giá trị cực đại, dòng giảm còn $e^{-1}\approx 36{,}8\%$.
+  - Ở trạng thái dừng ($t\to\infty$): $q=C\mathcal E,\; v_C=\mathcal E,\; i=0$ (tụ đầy coi như **hở mạch**).
 
-$$q(t)=Q_0e^{-t/RC},\qquad v_C(t)=V_0e^{-t/RC},\qquad i(t)=\frac{V_0}{R}e^{-t/RC}$$
+- **Quá trình xả điện** (tụ đang có điện tích $Q_0=CV_0$, xả qua điện trở $R$):
 
-- Bài 8 (26.39): tụ xả qua vôn kế, nên $R=R_V=3{,}40\ \text{M}\Omega$. Từ $V=V_0e^{-t/\tau}$ suy ra
+$$q(t)=Q_0e^{-t/RC},\qquad v_C(t)=V_0e^{-t/RC},\qquad i(t)=\left|\frac{dq}{dt}\right|=\frac{Q_0}{RC}e^{-t/RC}=\frac{V_0}{R}e^{-t/RC}$$
+
+  - Sau $t=\tau$: $q, v_C, i$ đều giảm còn $e^{-1}\approx 36{,}8\%$ giá trị ban đầu.
+  - Bài 8 (26.39): tụ xả qua vôn kế, nên $R=R_V=3{,}40\ \text{M}\Omega$. Từ $V=V_0e^{-t/\tau}$ suy ra
 
 $$\tau=\frac{t}{\ln\!\left(V_0/V\right)},\qquad C=\frac{\tau}{R}$$
 

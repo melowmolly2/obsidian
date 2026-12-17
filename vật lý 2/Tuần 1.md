@@ -60,16 +60,38 @@ $$a=\frac{qE}{m}$$
 - Proton và electron có cùng $|q|$ nhưng $m_p\gg m_e$, nên gia tốc của electron lớn hơn nhiều và hai hạt lệch ngược chiều nhau.
 - So sánh với trọng lực: $\dfrac{eE}{m g}$ thường rất lớn, nên trọng lực thường bỏ qua được.
 
-### 6. Lưỡng cực điện (bài 10, 11)
+### 6. Lưỡng cực điện [Thi CK: 1.6 — Lý thuyết] (bài 10, 11)
 
-- Mô-men lưỡng cực: $p=qd$. Vectơ $\vec p$ hướng từ điện tích âm sang điện tích dương.
-- Mô-men xoắn và thế năng:
+- **Định nghĩa:** Hệ gồm hai điện tích điểm bằng nhau về độ lớn, trái dấu ($+q$ và $-q$), đặt cách nhau một khoảng cố định $d$.
+- **Mô-men lưỡng cực điện:** $\vec p = q\vec d$ (độ lớn $p=qd$, đơn vị $\mathrm{C\cdot m}$). Vectơ $\vec p$ hướng từ điện tích **âm ($-q$)** sang điện tích **dương ($+q$)**.
+- **Trong điện trường đều $\vec E$:**
+  - Tổng lực tác dụng lên lưỡng cực bằng $0$: $\vec F_{\text{tổng}} = q\vec E + (-q)\vec E = \vec 0$ (lưỡng cực không tịnh tiến, chỉ quay).
+  - Mô-men xoắn và thế năng:
 
-$$\vec\tau=\vec p\times\vec E,\quad \tau=pE\sin\phi,\qquad U=-\vec p\cdot\vec E$$
+$$\vec\tau=\vec p\times\vec E,\quad \tau=pE\sin\phi,\qquad U=-\vec p\cdot\vec E=-pE\cos\phi$$
 
-- Điện trường của lưỡng cực tại điểm xa trên trục ($x\gg d$):
+  - **Cân bằng:**
+    - $\phi = 0^\circ$ ($\vec p \uparrow\uparrow \vec E$): $\tau = 0$, $U_{\min} = -pE$ $\Rightarrow$ **cân bằng bền**.
+    - $\phi = 180^\circ$ ($\vec p \uparrow\downarrow \vec E$): $\tau = 0$, $U_{\max} = +pE$ $\Rightarrow$ **cân bằng không bền**.
+  - Công của lực điện khi lưỡng cực quay từ góc $\phi_1$ sang $\phi_2$: $W = U_1 - U_2 = pE(\cos\phi_2 - \cos\phi_1)$.
+- **Trong điện trường không đều:** Hai điện tích chịu hai lực không cân bằng về độ lớn nên ngoài mô-men quay, lưỡng cực còn chịu **hợp lực kéo về phía điện trường mạnh hơn** (giải thích hiện tượng lược nhựa hút mẩu giấy nhỏ).
+- **Điện trường của lưỡng cực ở khoảng cách xa ($r \gg d$):**
+  - Trên trục lưỡng cực: $E_{\parallel} = \dfrac{1}{4\pi\varepsilon_0}\dfrac{2p}{x^3}$ (cùng chiều $\vec p$).
+  - Trên mặt phẳng trung trực: $E_{\perp} = \dfrac{1}{4\pi\varepsilon_0}\dfrac{p}{y^3}$ (ngược chiều $\vec p$).
 
-$$E=\frac{1}{4\pi\varepsilon_0}\frac{2p}{x^3}$$
+### 6b. Đường sức điện trường *(Bổ sung — Thi CK: 1.5 — Lý thuyết)*
+
+- **Định nghĩa:** Đường sức điện trường là đường cong tưởng tượng vẽ trong điện trường sao cho **tiếp tuyến tại mỗi điểm trùng với phương của vectơ $\vec E$** tại điểm đó, và chiều của đường sức là chiều của $\vec E$.
+- **Tính chất cốt lõi:**
+  1. **Không bao giờ cắt nhau:** Tại mỗi điểm trong điện trường chỉ có một vectơ $\vec E$ xác định duy nhất; nếu hai đường sức cắt nhau thì tại giao điểm có hai hướng $\vec E$ khác nhau (vô lý).
+  2. **Là đường cong hở (đối với điện trường tĩnh):** Bắt đầu (đi ra) từ điện tích **dương** (hoặc vô cực) và kết thúc (đi vào) ở điện tích **âm** (hoặc vô cực).
+  3. **Mật độ đường sức** (số đường sức xuyên qua một đơn vị diện tích vuông góc với $\vec E$) tỉ lệ thuận với **độ lớn cường độ điện trường $E$**: nơi đường sức dày thì $E$ mạnh, nơi thưa thì $E$ yếu.
+  4. **Số đường sức** đi ra/vào một điện tích tỉ lệ thuận với độ lớn $|q|$ của điện tích đó.
+- **Hình dạng đường sức điển hình:**
+  - *Điện tích điểm cô lập:* Các tia thẳng xuyên tâm (hướng ra nếu $q>0$, hướng vào nếu $q<0$).
+  - *Lưỡng cực điện ($+q, -q$):* Đường cong xuất phát từ $+q$ và kết thúc ở $-q$, đối xứng qua trục và mặt trung trực.
+  - *Hai điện tích cùng dấu:* Đường sức đẩy nhau ra xa, tồn tại điểm triệt tiêu $E=0$ ở giữa.
+  - *Điện trường đều (giữa hai bản tụ phẳng lớn):* Các đường thẳng song song, cách đều nhau.
 
 ### 7. Điều kiện cân bằng (bài 13)
 

@@ -86,3 +86,57 @@ $$E\cdot4\pi r^2=\frac{q+2\pi\alpha(r^2-a^2)}{\varepsilon_0}\ \Rightarrow\ E=\fr
 Để $E$ không phụ thuộc $r$ thì số hạng đầu phải bằng $0$, tức là $q=2\pi\alpha a^2$. Khi đó:
 
 $$E=\frac{\alpha}{2\varepsilon_0}$$
+
+
+---
+
+## Bổ sung bài tập mẫu trọng tâm *(Thi CK: 1.4 & 2.2 — theo chuẩn Young & Freedman)*
+
+### Dạng 1.4a: Cân bằng lực (Con lắc tĩnh điện — dạng Bài 12 C1)
+> **Đề mẫu:** Hai quả cầu nhỏ giống nhau khối lượng $m=15{,}0\ \mathrm{g}$, tích điện giống nhau $q$, treo bằng hai sợi dây mảnh dài $L=0{,}500\ \mathrm{m}$ vào cùng một điểm. Ở trạng thái cân bằng, mỗi dây lệch góc $\theta=10{,}0^\circ$ so với phương thẳng đứng. Tìm $|q|$.
+
+**Lời giải:**
+Khoảng cách giữa hai quả cầu: $r = 2L\sin\theta = 2(0{,}500)\sin 10{,}0^\circ \approx 0{,}1736\ \mathrm{m}$.
+Điều kiện cân bằng trên phương ngang và thẳng đứng:
+$$T\cos\theta = mg,\qquad T\sin\theta = F_e = \frac{kq^2}{r^2} \implies \tan\theta = \frac{kq^2}{mgr^2}$$
+$$|q| = r\sqrt{\frac{mg\tan\theta}{k}} = 0{,}1736\sqrt{\frac{(0{,}0150)(9{,}80)\tan 10{,}0^\circ}{8{,}99\times 10^9}} \approx 2{,}95\times 10^{-7}\ \mathrm{C} = 0{,}295\ \mu\mathrm{C}$$
+
+### Dạng 1.4b: Thanh tích điện hữu hạn (tích phân — dạng Bài 14, 15 C1)
+> **Đề mẫu:** Một thanh thẳng dài $a$ đặt dọc theo trục $Ox$ từ $x=0$ đến $x=a$, tích điện đều với tổng điện tích dương $Q$. Tính điện trường tại điểm $P$ nằm trên trục $Ox$ tại tọa độ $x>a$.
+
+**Lời giải:**
+Mật độ điện tích dài $\lambda = \dfrac{Q}{a}$. Xét phần tử $dx'$ ở tọa độ $x'$ ($0 \le x' \le a$) mang điện $dq = \lambda\,dx'$, cách $P$ một đoạn $x-x'$:
+$$dE_x = \frac{k\,dq}{(x-x')^2} = \frac{k\lambda\,dx'}{(x-x')^2}$$
+$$E_x = k\lambda\int_0^a \frac{dx'}{(x-x')^2} = k\lambda\left[\frac{1}{x-x'}\right]_0^a = k\frac{Q}{a}\left(\frac{1}{x-a}-\frac{1}{x}\right) = \frac{kQ}{x(x-a)}$$
+*Kiểm tra giới hạn:* Khi $x \gg a$, $x(x-a)\approx x^2 \Rightarrow E_x \to \dfrac{kQ}{x^2}$ (như điện tích điểm).
+
+### Dạng 1.4c: Đĩa và vòng dây tích điện (dạng Bài 7, 9 C1)
+> **Đề mẫu:** Đĩa tròn bán kính $R=0{,}100\ \mathrm{m}$ tích điện đều $Q=5{,}00\ \mu\mathrm{C}$. Tính điện trường trên trục cách tâm $x=0{,}200\ \mathrm{m}$ và so sánh nếu toàn bộ điện tích dồn ra vành ngoài.
+
+**Lời giải:**
+- **Đĩa tích điện đều:** $\sigma = \dfrac{Q}{\pi R^2} = \dfrac{5{,}00\times 10^{-6}}{\pi(0{,}100)^2} \approx 1{,}59\times 10^{-4}\ \mathrm{C/m^2}$.
+  $$E_{\text{đĩa}} = \frac{\sigma}{2\varepsilon_0}\left(1 - \frac{x}{\sqrt{x^2+R^2}}\right) = \frac{1{,}59\times 10^{-4}}{2(8{,}854\times 10^{-12})}\left(1 - \frac{0{,}200}{\sqrt{0{,}200^2+0{,}100^2}}\right) \approx 9{,}49\times 10^5\ \mathrm{N/C}$$
+- **Điện tích dồn ra vành (vòng dây):**
+  $$E_{\text{vòng}} = \frac{kQx}{(x^2+R^2)^{3/2}} = \frac{(8{,}99\times 10^9)(5{,}00\times 10^{-6})(0{,}200)}{(0{,}0500)^{3/2}} \approx 8{,}04\times 10^5\ \mathrm{N/C}$$
+
+### Dạng 2.2a: Vỏ cầu dẫn có điện tích ở tâm (dạng Bài 7 C2)
+> **Đề mẫu:** Một vỏ cầu dẫn bán kính trong $a$, bán kính ngoài $b$, mang điện tích tổng cộng $Q=-3{,}00\ \mathrm{nC}$. Đặt điện tích điểm $q=+5{,}00\ \mathrm{nC}$ ở tâm khoang rỗng. Tìm điện tích trên mặt trong, mặt ngoài và biểu thức $E(r)$ ở 3 vùng.
+
+**Lời giải:**
+1. **Trong lòng vỏ dẫn ($a < r < b$):** Ở cân bằng tĩnh điện $E=0$. Vẽ mặt Gauss cầu nằm trong vật dẫn $\Rightarrow Q_{\text{trong}} = q + q_{\text{mặt trong}} = 0 \implies q_{\text{mặt trong}} = -q = -5{,}00\ \mathrm{nC}$.
+2. **Bảo toàn điện tích trên vỏ dẫn:** $q_{\text{mặt trong}} + q_{\text{mặt ngoài}} = Q \implies q_{\text{mặt ngoài}} = Q + q = -3{,}00 + 5{,}00 = +2{,}00\ \mathrm{nC}$.
+3. **Điện trường ở 3 vùng:**
+   - $r < a$: $E = \dfrac{kq}{r^2}$ (hướng ra ngoài vì $q>0$).
+   - $a < r < b$: $E = 0$.
+   - $r > b$: $E = \dfrac{k(Q+q)}{r^2}$ (hướng ra ngoài vì $Q+q = +2{,}00\ \mathrm{nC} > 0$).
+
+### Dạng 2.2b: Hai tấm phẳng vô hạn song song (dạng Bài 10 C2)
+> **Đề mẫu:** Hai tấm phẳng cách điện vô hạn đặt song song nhau với mật độ điện mặt $\sigma_1 = +4{,}00\ \mu\mathrm{C/m^2}$ (bên trái) và $\sigma_2 = -6{,}00\ \mu\mathrm{C/m^2}$ (bên phải). Tìm cường độ điện trường ở 3 miền.
+
+**Lời giải:**
+Mỗi tấm tạo điện trường đều có độ lớn $E_i = \dfrac{|\sigma_i|}{2\varepsilon_0}$:
+$$E_1 = \frac{4{,}00\times 10^{-6}}{2(8{,}854\times 10^{-12})} \approx 2{,}26\times 10^5\ \mathrm{N/C},\qquad E_2 = \frac{6{,}00\times 10^{-6}}{2(8{,}854\times 10^{-12})} \approx 3{,}39\times 10^5\ \mathrm{N/C}$$
+Chọn chiều dương hướng sang phải ($+\hat{i}$):
+- **Bên trái tấm 1:** $\vec E_1$ hướng trái ($-$), $\vec E_2$ hướng phải ($+$) $\Rightarrow E = -E_1 + E_2 = +1{,}13\times 10^5\ \mathrm{N/C}$ (sang phải).
+- **Giữa hai tấm:** $\vec E_1$ hướng phải ($+$), $\vec E_2$ hướng phải ($+$) $\Rightarrow E = E_1 + E_2 = +5{,}65\times 10^5\ \mathrm{N/C}$ (sang phải).
+- **Bên phải tấm 2:** $\vec E_1$ hướng phải ($+$), $\vec E_2$ hướng trái ($-$) $\Rightarrow E = E_1 - E_2 = -1{,}13\times 10^5\ \mathrm{N/C}$ (sang trái).
