@@ -60,7 +60,7 @@ Ký hiệu: $b$ = nhân tố rẽ nhánh, $d$ = độ sâu nghiệm nông nhất
 
 ---
 
-## 3. Quy trình giải nhanh 7 dạng bài tự luận kinh điển
+## 3. Quy trình giải nhanh 10 dạng bài tự luận kinh điển
 
 ### Dạng 1: Trace thuật toán Tìm kiếm (BFS / DFS / UCS / Greedy / $A^*$ / Branch & Bound)
 1. Vẽ bảng gồm các cột: **Bước | Đỉnh đang xét (`pop`) | Đỉnh kề sinh mới | Hàng đợi `OPEN` (kèm $g, h, f$) | Tập `CLOSED`**.
