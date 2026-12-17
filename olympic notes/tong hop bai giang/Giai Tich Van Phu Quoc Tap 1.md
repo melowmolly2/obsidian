@@ -101,7 +101,7 @@ folder: "tong hop bai giang"
 | Định lý | Nội dung |
 |---------|----------|
 | **Heine** | $\lim_{x\to x_0} f(x) = L \Leftrightarrow \forall x_n\to x_0, f(x_n)\to L$ |
-| **Cauchy** | $\lim_{x\to x_0} f(x)$ tồn tại $\Leftrightarrow \forall \varepsilon>0, \exists \delta>0: |x-y|<\delta \Rightarrow |f(x)-f(y)|<\varepsilon$ |
+| **Cauchy** | $\lim_{x\to x_0} f(x)$ tồn tại $\Leftrightarrow \forall \varepsilon>0, \exists \delta>0: \vert x-y\vert<\delta \Rightarrow \vert f(x)-f(y)\vert<\varepsilon$ |
 | **Squeeze** | $g(x)\le f(x)\le h(x)$, $g,h\to L \Rightarrow f\to L$ |
 | **L'Hospital** | $\frac{0}{0}$ or $\frac{\infty}{\infty}$, $f,g$ khả vi, $g'\ne0$, $\lim f'/g'$ tồn tại $\Rightarrow \lim f/g = \lim f'/g'$ |
 | **Taylor** | $f(x_0+h) = \sum_{k=0}^n \frac{f^{(k)}(x_0)}{k!}h^k + o(h^n)$ (Peano) / $+ \frac{f^{(n+1)}(c)}{(n+1)!}h^{n+1}$ (Lagrange) |
@@ -191,12 +191,12 @@ folder: "tong hop bai giang"
 
 | Quy tắc | Điều kiện | Kết luận |
 |---------|-----------|----------|
-| **Cauchy (Root)** | $\limsup \sqrt[n]{|a_n|} = L$ | $L<1$: hội tụ; $L>1$: phân kỳ; $L=1$: không kết luận |
-| **D'Alembert (Ratio)** | $\lim |\frac{a_{n+1}}{a_n}| = L$ | Tương tự Cauchy |
-| **Raabe** | $n(\frac{|a_n|}{|a_{n+1}|}-1) \to R$ | $R>1$: hội tụ; $R<1$: phân kỳ |
+| **Cauchy (Root)** | $\limsup \sqrt[n]{\vert a_n\vert} = L$ | $L<1$: hội tụ; $L>1$: phân kỳ; $L=1$: không kết luận |
+| **D'Alembert (Ratio)** | $\lim \vert\frac{a_{n+1}}{a_n}\vert = L$ | Tương tự Cauchy |
+| **Raabe** | $n(\frac{\vert a_n\vert}{\vert a_{n+1}\vert}-1) \to R$ | $R>1$: hội tụ; $R<1$: phân kỳ |
 | **Abel** | $\sum a_n$ hội tụ, $b_n$ đơn điệu chặn | $\sum a_n b_n$ hội tụ |
 | **Dirichlet** | Partial sums $A_n$ chặn, $b_n\searrow 0$ | $\sum a_n b_n$ hội tụ |
-| **Weierstrass M-test** | $|f_n(x)| \le M_n$, $\sum M_n$ hội tụ | $\sum f_n$ hội tụ đều |
+| **Weierstrass M-test** | $\vert f_n(x)\vert \le M_n$, $\sum M_n$ hội tụ | $\sum f_n$ hội tụ đều |
 
 ### 5.2 Chuỗi Hàm & Hàm Lực
 

@@ -1,7 +1,6 @@
 ---
 title: "Cheatsheet: {Chuyên đề} - Công thức & Định lý cốt lõi"
-date:
-  "{ date:YYYY-MM-DD }":
+date: "{{date:YYYY-MM-DD}}"
 tags:
   - OLP/cong-thuc
   - OLP/{giai-tich|dai-so}

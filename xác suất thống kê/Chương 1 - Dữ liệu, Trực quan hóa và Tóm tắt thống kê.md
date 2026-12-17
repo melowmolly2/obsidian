@@ -75,7 +75,7 @@ Khi tóm tắt **hai biến phân loại**, phân biệt rõ 3 loại phân ph�
 | Đặc trưng | Công thức biến đổi theo $Y = aX + b$ | Lưu ý |
 |---|---|---|
 | **Mean, Median, $Q_1, Q_3$** | Nhân $a$ và cộng $b$: $\bar{y} = a\bar{x} + b$ | Nếu $a < 0$, thứ tự $Q_1, Q_3$ đảo ngược |
-| **SD ($s$), IQR, Range** | Chỉ nhân $|a|$: $s_Y = |a|s_X$, $\text{IQR}_Y = |a|\text{IQR}_X$ | Cộng hằng số $b$ chỉ dịch chuyển vị trí, **không đổi độ phân tán**! |
+| **SD ($s$), IQR, Range** | Chỉ nhân $\vert a\vert$: $s_Y = \vert a\vert s_X$, $\text{IQR}_Y = \vert a\vert\text{IQR}_X$ | Cộng hằng số $b$ chỉ dịch chuyển vị trí, **không đổi độ phân tán**! |
 | **Phương sai ($s^2$)** | Nhân $a^2$: $s_Y^2 = a^2 s_X^2$ | Luôn không âm |
 
 ---

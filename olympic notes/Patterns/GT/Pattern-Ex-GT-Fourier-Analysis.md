@@ -26,10 +26,10 @@ related:
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
 | 1 | GT 2026 Tuần 5 | Biến đổi Fourier của hàm Poisson | *(Chưa có PDF: `Giải tích tuần 5 (Fourier).pdf`)* | 6 | ⭐⭐ | | | $\mathcal{F}\left[ \frac{1}{x^2+a^2} \right]$ qua định lý thặng dư |
-| 2 | Kỷ yếu 2023 | Tích chập hai hàm mũ suy giảm | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=18|OTSV2023_Ky_yeu.pdf]] | 18 | ⭐⭐⭐ | | | Tính $(f * g)(x)$ và kiểm tra tính liên tục |
-| 3 | Kỷ yếu 2022 | Đẳng thức Plancherel tính tích phân | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=12|OTSV2022_Ky_yeu.pdf]] | 12 | ⭐⭐⭐ | | | $\int_{-\infty}^\infty \left( \frac{\sin x}{x} \right)^4 dx$ |
-| 4 | Kỷ yếu 2019 | Giải phương trình đạo hàm riêng | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=18|OTSV2019_Ky_yeu.pdf]] | 18 | ⭐⭐⭐ | | | Phương trình truyền nhiệt nửa không gian |
-| 5 | Kỷ yếu 2018 | Bổ đề Riemann-Lebesgue | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=16|OTSV2018_Ky_yeu.pdf]] | 16 | ⭐⭐ | | | Giới hạn dao động nhanh $\lim_{\lambda \to \infty} \int f(x) \cos(\lambda x) dx$ |
+| 2 | Kỷ yếu 2023 | Tích chập hai hàm mũ suy giảm | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=18\|OTSV2023_Ky_yeu.pdf]] | 18 | ⭐⭐⭐ | | | Tính $(f * g)(x)$ và kiểm tra tính liên tục |
+| 3 | Kỷ yếu 2022 | Đẳng thức Plancherel tính tích phân | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=12\|OTSV2022_Ky_yeu.pdf]] | 12 | ⭐⭐⭐ | | | $\int_{-\infty}^\infty \left( \frac{\sin x}{x} \right)^4 dx$ |
+| 4 | Kỷ yếu 2019 | Giải phương trình đạo hàm riêng | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=18\|OTSV2019_Ky_yeu.pdf]] | 18 | ⭐⭐⭐ | | | Phương trình truyền nhiệt nửa không gian |
+| 5 | Kỷ yếu 2018 | Bổ đề Riemann-Lebesgue | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=16\|OTSV2018_Ky_yeu.pdf]] | 16 | ⭐⭐ | | | Giới hạn dao động nhanh $\lim_{\lambda \to \infty} \int f(x) \cos(\lambda x) dx$ |
 | 6 | Giáo trình OLP | Biến đổi Fourier của hàm Gauss | Tuyển tập OLP | - | ⭐⭐ | | | Chứng minh $\mathcal{F}[e^{-\pi x^2}](\xi) = e^{-\pi \xi^2}$ qua ODE |
 | 7 | Tuyển tập OLP | Nguyên lý bất định Heisenberg | Tuyển tập OLP | - | ⭐⭐⭐⭐ | | | Bất đẳng thức $\|x f\|_2 \|\xi \hat{f}\|_2 \ge \frac{1}{4\pi} \|f\|_2^2$ |
 
@@ -107,7 +107,7 @@ related:
 | Kiểu bài toán | Công cụ lý thuyết cốt lõi | Kỹ năng tính toán |
 |---------------|---------------------------|-------------------|
 | **Tính biến đổi Fourier trực tiếp** | Tích phân thặng dư Cauchy | Chọn contour nửa mặt phẳng trên/dưới tùy dấu của tần số $\xi$ |
-| **Tính tích phân $L^2$** | Đẳng cự Plancherel | Đưa hàm tích phân về dạng $|f|^2$ hoặc $f \cdot g$ của các hàm đã biết ảnh Fourier |
+| **Tính tích phân $L^2$** | Đẳng cự Plancherel | Đưa hàm tích phân về dạng $\vert f\vert^2$ hoặc $f \cdot g$ của các hàm đã biết ảnh Fourier |
 | **Tính tích chập $(f * g)$** | Định lý tích chập $\mathcal{F}(f*g) = \hat{f}\hat{g}$ | Tích phân đại số từng đoạn của hàm chỉ thị |
 | **Giải phương trình đạo hàm riêng** | Biến đổi đạo hàm $\partial_x \to 2\pi i \xi$ | Khử đạo hàm không gian, biến PDE thành ODE |
 | **Giới hạn dao động nhanh** | Bổ đề Riemann-Lebesgue | Xấp xỉ hàm bằng hàm bậc thang trơn |

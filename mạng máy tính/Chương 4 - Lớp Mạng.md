@@ -150,14 +150,15 @@ Input Ports → Switching Fabric → Output Ports
 - **Notation**: 8 groups hex 16-bit, `::` nén zeros: `2001:0db8:85a3::8a2e:0370:7334`
 - **Prefix**: `/64` chuẩn cho subnet (SLAAC)
 - **Loại địa chỉ**:
-  | Loại | Prefix | Mô tả |
-  |------|--------|-------|
-  | **Global Unicast** | 2000::/3 | Routable Internet |
-  | **Unique Local (ULA)** | fc00::/7 | Private (thay site-local) |
-  | **Link-Local** | fe80::/10 | Chỉ trên link, auto-config |
-  | **Loopback** | ::1/128 | Localhost |
-  | **Unspecified** | ::/128 | Chưa có địa chỉ |
-  | **Multicast** | ff00::/8 | Group communication |
+
+| Loại | Prefix | Mô tả |
+|------|--------|-------|
+| **Global Unicast** | 2000::/3 | Routable Internet |
+| **Unique Local (ULA)** | fc00::/7 | Private (thay site-local) |
+| **Link-Local** | fe80::/10 | Chỉ trên link, auto-config |
+| **Loopback** | ::1/128 | Localhost |
+| **Unspecified** | ::/128 | Chưa có địa chỉ |
+| **Multicast** | ff00::/8 | Group communication |
   | **Embedded IPv4** | ::ffff:0:0/96 | IPv4-mapped IPv6 |
 
 #### ICMPv6 - RFC 4443 (Thay thế ICMPv4 + ARP + IGMP)

@@ -9,7 +9,7 @@ tags:
 # 📝 Chương 3 – Transport Layer
 
 > Dựa trên giáo trình *Computer Networking: A Top-Down Approach* – Kurose & Ross, 8th ed.
-> Nguồn ghi chú: [[../C3. Transport Layer/3.1 Giới thiệu về Transport Layer]] · [[../C3. Transport Layer/3.2 Multiplexing, Demultiplexing]] · [[../C3. Transport Layer/3.3 UDP]] · [[../C3. Transport Layer/3.4 RDT]] · [[../C3. Transport Layer/3.5 TCP]] · [[../C3. Transport Layer/3.7 TCP Congestion Control]]
+> Nguồn ghi chú: [[C3. Transport Layer/3.1 Giới thiệu về Transport Layer]] · [[C3. Transport Layer/3.2 Multiplexing, Demultiplexing]] · [[C3. Transport Layer/3.3 UDP]] · [[C3. Transport Layer/3.4 RDT]] · [[C3. Transport Layer/3.5 TCP]] · [[C3. Transport Layer/3.7 TCP Congestion Control]]
 
 ---
 
@@ -914,5 +914,5 @@ tags:
 ---
 
 ## Điều hướng
-up:: [[../Mạng máy tính MOC]]
+up:: [[Mạng máy tính MOC]]
 prev:: [[C2 – Câu hỏi ôn tập]]

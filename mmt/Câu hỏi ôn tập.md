@@ -1,6 +1,6 @@
-![](../../Assets/Pasted%20image%2020261018205518.png)![](../../Assets/Pasted%20image%2020261018205527.png)![](../../Assets/Pasted%20image%2020261018205536.png)
-![](../../Assets/Pasted%20image%2020261018210138.png)![](../../Assets/Pasted%20image%2020261018210829.png)![](../../Assets/Pasted%20image%2020261018210854.png)
-![](../../Assets/Pasted%20image%2020261018211059.png)```
+![](../Assets/Pasted%20image%2020261018205518.png)![](../Assets/Pasted%20image%2020261018205527.png)![](../Assets/Pasted%20image%2020261018205536.png)
+![](../Assets/Pasted%20image%2020261018210138.png)![](../Assets/Pasted%20image%2020261018210829.png)![](../Assets/Pasted%20image%2020261018210854.png)
+![](../Assets/Pasted%20image%2020261018211059.png)```
 
 ```
 C:\Users\Acer>   tracert -w 5000 -h 50 gaia.cs.umass.edu
@@ -48,9 +48,9 @@ over a maximum of 50 hops:
 
 Trace complete.
 ```
-![](../../Assets/Pasted%20image%2020261018213457.png)
-![](../../Assets/Pasted%20image%2020261018213526.png)
-![](../../Assets/Pasted%20image%2020261018213701.png)**Answers: 1 → C, 2 → A, 3 → B**
+![](../Assets/Pasted%20image%2020261018213457.png)
+![](../Assets/Pasted%20image%2020261018213526.png)
+![](../Assets/Pasted%20image%2020261018213701.png)**Answers: 1 → C, 2 → A, 3 → B**
 
 **1. Average 2.1 Mbps, 15 Mbps when transmitting: C (neither works well)**
 
@@ -75,9 +75,9 @@ The traffic is very bursty, and the total average demand is small:
 $$5 \times 0.21 = 1.05 \text{ Mbps} \ll 10 \text{ Mbps}$$
 
 A circuit would give each user only $2$ Mbps, far below their $15$ Mbps burst rate, and that capacity would sit idle most of the time. With packet switching, a user who is transmitting can use the whole channel, and it is unlikely that several users burst at once.
-![](../../Assets/Pasted%20image%2020261018214003.png)![](../../Assets/Pasted%20image%2020261018214028.png)![](../../Assets/Pasted%20image%2020261019102429.png)![](../../Assets/Pasted%20image%2020261019102812.png)![](../../Assets/Pasted%20image%2020261019103638.png)![](../../Assets/Pasted%20image%2020261019103733.png)![](../../Assets/Pasted%20image%2020261019104229.png)![](../../Assets/Pasted%20image%2020261019104501.png)![](../../Assets/Pasted%20image%2020261019104634.png)![](../../Assets/Pasted%20image%2020261019104803.png)![](../../Assets/Pasted%20image%2020261019104928.png)![](../../Assets/Pasted%20image%2020261019105112.png)![](../../Assets/Pasted%20image%2020261019105224.png)
-![](../../Assets/Pasted%20image%2020261019111510.png)vv![](../../Assets/Pasted%20image%2020261019112112.png)![](../../Assets/Pasted%20image%2020261019112131.png)v![](../../Assets/Pasted%20image%2020261019112147.png)![](../../Assets/Pasted%20image%2020261019112222.png)![](../../Assets/Pasted%20image%2020261019112232.png)![](../../Assets/Pasted%20image%2020261019112237.png)![](../../Assets/Pasted%20image%2020261019112241.png)![](../../Assets/Pasted%20image%2020261019112245.png)![](../../Assets/Pasted%20image%2020261019113008.png)
-![](../../Assets/Pasted%20image%2020261019113109.png)![](../../Assets/Pasted%20image%2020261019113145.png)![](../../Assets/Pasted%20image%2020261019113226.png)![](../../Assets/Pasted%20image%2020261019113658.png)![](../../Assets/Pasted%20image%2020261019114806.png)![](../../Assets/Pasted%20image%2020261019114936.png)v![](../../Assets/Pasted%20image%2020261019115755.png)![](../../Assets/Pasted%20image%2020261019115923.png)![](../../Assets/Pasted%20image%2020261019120131.png)![](../../Assets/Pasted%20image%2020261019120247.png)![](../../Assets/Pasted%20image%2020261019120548.png)![](../../Assets/Pasted%20image%2020261019120723.png)![](../../Assets/Pasted%20image%2020261019120828.png)![](../../Assets/Pasted%20image%2020261019121307.png)![](../../Assets/Pasted%20image%2020261019213614.png)![](../../Assets/Pasted%20image%2020261019213708.png)![](../../Assets/Pasted%20image%2020261019213829.png)![](../../Assets/Pasted%20image%2020261019213947.png)![](../../Assets/Pasted%20image%2020261019214027.png)![](../../Assets/Pasted%20image%2020261019214207.png)![](../../Assets/Pasted%20image%2020261019214223.png)![](../../Assets/Pasted%20image%2020261019214507.png)![](../../Assets/Pasted%20image%2020261027143359.png)![](../../Assets/Pasted%20image%2020261027143411.png)![](../../Assets/Pasted%20image%2020261027143441.png)![](../../Assets/Pasted%20image%2020261027143521.png)**The requests at t=0, t=1, and t=30 take 8 time units.**
+![](../Assets/Pasted%20image%2020261018214003.png)![](../Assets/Pasted%20image%2020261018214028.png)![](../Assets/Pasted%20image%2020261019102429.png)![](../Assets/Pasted%20image%2020261019102812.png)![](../Assets/Pasted%20image%2020261019103638.png)![](../Assets/Pasted%20image%2020261019103733.png)![](../Assets/Pasted%20image%2020261019104229.png)![](../Assets/Pasted%20image%2020261019104501.png)![](../Assets/Pasted%20image%2020261019104634.png)![](../Assets/Pasted%20image%2020261019104803.png)![](../Assets/Pasted%20image%2020261019104928.png)![](../Assets/Pasted%20image%2020261019105112.png)![](../Assets/Pasted%20image%2020261019105224.png)
+![](../Assets/Pasted%20image%2020261019111510.png)vv![](../Assets/Pasted%20image%2020261019112112.png)![](../Assets/Pasted%20image%2020261019112131.png)v![](../Assets/Pasted%20image%2020261019112147.png)![](../Assets/Pasted%20image%2020261019112222.png)![](../Assets/Pasted%20image%2020261019112232.png)![](../Assets/Pasted%20image%2020261019112237.png)![](../Assets/Pasted%20image%2020261019112241.png)![](../Assets/Pasted%20image%2020261019112245.png)![](../Assets/Pasted%20image%2020261019113008.png)
+![](../Assets/Pasted%20image%2020261019113109.png)![](../Assets/Pasted%20image%2020261019113145.png)![](../Assets/Pasted%20image%2020261019113226.png)![](../Assets/Pasted%20image%2020261019113658.png)![](../Assets/Pasted%20image%2020261019114806.png)![](../Assets/Pasted%20image%2020261019114936.png)v![](../Assets/Pasted%20image%2020261019115755.png)![](../Assets/Pasted%20image%2020261019115923.png)![](../Assets/Pasted%20image%2020261019120131.png)![](../Assets/Pasted%20image%2020261019120247.png)![](../Assets/Pasted%20image%2020261019120548.png)![](../Assets/Pasted%20image%2020261019120723.png)![](../Assets/Pasted%20image%2020261019120828.png)![](../Assets/Pasted%20image%2020261019121307.png)![](../Assets/Pasted%20image%2020261019213614.png)![](../Assets/Pasted%20image%2020261019213708.png)![](../Assets/Pasted%20image%2020261019213829.png)![](../Assets/Pasted%20image%2020261019213947.png)![](../Assets/Pasted%20image%2020261019214027.png)![](../Assets/Pasted%20image%2020261019214207.png)![](../Assets/Pasted%20image%2020261019214223.png)![](../Assets/Pasted%20image%2020261019214507.png)![](../Assets/Pasted%20image%2020261027143359.png)![](../Assets/Pasted%20image%2020261027143411.png)![](../Assets/Pasted%20image%2020261027143441.png)![](../Assets/Pasted%20image%2020261027143521.png)**The requests at t=0, t=1, and t=30 take 8 time units.**
 
 A full iterative resolution takes 8 units: host to local server (1), then local server to root and back (2), to TLD and back (2), to authoritative and back (2), and finally local server to host (1). Cached entries let you skip steps. Each entry lasts 20 time units.
 
@@ -92,13 +92,13 @@ A full iterative resolution takes 8 units: host to local server (1), then local 
 
 The t=5 and t=30 requests are the tricky ones. At t=5 the .edu TLD cache from the first request still helps, while at t=30 the same name needs a full resolution again because all cached entries have expired.
 
-![](../../Assets/Pasted%20image%2020261027143625.png)**The first and third statements are true.**
+![](../Assets/Pasted%20image%2020261027143625.png)**The first and third statements are true.**
 
 1. **True.** The local DNS server caches results, so a repeated or partially overlapping query can be answered without going through the root, TLD, and authoritative servers. This is what made the t=10 request in the previous problem take only 2 time units.
 2. **False.** The local host always contacts its local DNS server first. The local server is the one that queries the DNS hierarchy on the host's behalf, so the host never contacts it only as a fallback.
 3. **True.** The local server's cached record can be out of date. If the authoritative server changes a record before the cached copy's time-to-live expires, the local server may still hand out the old record until its cache entry expires.
 4. **False.** Local DNS servers can cache other record types too, such as MX, NS, and CNAME records, not only hostname-to-IP mappings.
-![](../../Assets/Pasted%20image%2020261027143921.png)
+![](../Assets/Pasted%20image%2020261027143921.png)
 
 **Only the second statement is correct.**
 
@@ -107,14 +107,14 @@ The t=5 and t=30 requests are the tricky ones. At t=5 the .edu TLD cache from th
 7. **False.** This describes the local DNS server. A cache is not authoritative, because its entries can be stale, and an authoritative server is not necessarily local to the querying host.
 8. **False.** Pointing the resolver to the server that can give the definitive answer is the job of the TLD servers, which return the address of the authoritative server. By the time a query reaches the authoritative server, it answers directly.
 
-![](../../Assets/Pasted%20image%2020261027144048.png)
+![](../Assets/Pasted%20image%2020261027144048.png)
 
 **The two checked answers are correct: HTTP local web caching and local DNS server caching.**
 
 - **HTTP local web caching (checked):** A local web cache (proxy server) is shared by many users on the same network. If another user recently requested an object, its copy is already stored, so your request can be served from the cache without going to the origin server.
 - **HTTP browser caching (unchecked):** A browser cache lives on your own machine and only holds items that you requested. Other users' requests never populate it, so it doesn't help you in that way.
 - **Local DNS server caching (checked):** The local DNS server serves many hosts. If another host recently resolved a name, or one of the TLD or authoritative server lookups along the way, those cached results speed up your own resolution too. The t=1 and t=5 requests in the earlier problem showed the same effect, where cached TLD information made later requests faster.
-![](../../Assets/Pasted%20image%2020261027144150.png)
+![](../Assets/Pasted%20image%2020261027144150.png)
 **The first option is correct: a manifest file lets a client know where it can retrieve different video segments, encoded at different rates.**
 
 In DASH (Dynamic Adaptive Streaming over HTTP), the video is split into short chunks, and each chunk is encoded at several bitrates. The server provides a manifest file listing the URLs of these chunks for each encoding rate. The client downloads the manifest first, then requests chunks one at a time, choosing the rate that fits its current network conditions.
@@ -124,7 +124,7 @@ The other options are wrong:
 - **Telling the server which video the client wants:** The client already does this by requesting the manifest's URL.
 - **Logging the video and server:** Logging is not the manifest's purpose.
 - **Reserving bandwidth along a path:** Streaming over HTTP involves no bandwidth reservation. Adaptive bitrate selection is the client's way of coping with the bandwidth it actually gets.
-![](../../Assets/Pasted%20image%2020261027144222.png)**The third option, which is already selected, is correct: store and serve multiple copies of videos at multiple geographically distributed sites.**
+![](../Assets/Pasted%20image%2020261027144222.png)**The third option, which is already selected, is correct: store and serve multiple copies of videos at multiple geographically distributed sites.**
 
 A CDN (content distribution network) places servers at many locations, either in large data centers near major network hubs or inside access ISPs close to users. Each client is directed to a nearby server holding a copy of the content. This gives three benefits:
 
@@ -137,7 +137,7 @@ The other options are wrong:
 - **Single mega-server:** This is a single point of failure, the path to distant clients is long, and the server's outgoing link would be a bottleneck for hundreds of thousands of users.
 - **Pushing videos to clients with machine learning:** Prediction-based prefetching can supplement a CDN but is not its core approach.
 - **Clients sending content to each other:** This is peer-to-peer distribution, which is a different architecture from a CDN.
-![](../../Assets/Pasted%20image%2020261027144420.png)
+![](../Assets/Pasted%20image%2020261027144420.png)
 **Matches:**
 
 1. A unit of video, each of which may be encoded at multiple rates and stored in different files: **C. Chunk**
@@ -149,7 +149,7 @@ The other options are wrong:
 
 "Video frame" and "Over The Top (OTT)" are not used here. A video frame is a single image in a video, and OTT means delivering video over the public internet, independent of the user's ISP.
 
-![](../../Assets/Pasted%20image%2020261027144513.png)
+![](../Assets/Pasted%20image%2020261027144513.png)
 **The first option is correct.**
 
 In DASH, the server stores each chunk encoded at several rates (quality levels). The client requests the chunks one by one, choosing for each chunk the encoding rate that fits the bandwidth available at that moment. If the network slows down, it asks for a lower-rate chunk, and if it speeds up, it asks for a higher-rate one.

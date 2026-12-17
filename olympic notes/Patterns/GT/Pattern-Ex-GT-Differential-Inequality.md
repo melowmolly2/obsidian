@@ -28,10 +28,10 @@ related:
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
 | 1 | GT 2026 Tuần 1 | Bổ đề Gronwall vi phân với nhân tử tích phân biến thiên | *(Chưa có PDF: `Giải tích tuần 1 (PTVP).pdf`)* | 7 | ⭐⭐ | | | $y' \le 2xy + x$ |
 | 2 | GT 2026 Tuần 1 | Bổ đề Gronwall dạng tích phân cơ bản | *(Chưa có PDF: `Giải tích tuần 1 (PTVP).pdf`)* | 8 | ⭐⭐ | | | $u(t) \le 2 + \int_0^t 3u(s) ds$ |
-| 3 | Kỷ yếu 2023 | GT Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=18|OTSV2023_Ky_yeu.pdf]] | 18 | ⭐⭐⭐ | | | So sánh dao động Sturm cho $y'' + x^2 y = 0$ |
-| 4 | Kỷ yếu 2022 | GT Bảng B C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=26|OTSV2022_Ky_yeu.pdf]] | 26 | ⭐⭐⭐ | | | Gronwall phi tuyến $u' \le u^2$ và thời gian nổ nghiệm |
+| 3 | Kỷ yếu 2023 | GT Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=18\|OTSV2023_Ky_yeu.pdf]] | 18 | ⭐⭐⭐ | | | So sánh dao động Sturm cho $y'' + x^2 y = 0$ |
+| 4 | Kỷ yếu 2022 | GT Bảng B C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=26\|OTSV2022_Ky_yeu.pdf]] | 26 | ⭐⭐⭐ | | | Gronwall phi tuyến $u' \le u^2$ và thời gian nổ nghiệm |
 | 5 | Kỷ yếu 2020 | GT Bảng A C3 | *(Chưa có PDF: `OTSV2020_Ky_yeu.pdf`)* | 18 | ⭐⭐⭐ | | | Bổ đề Bihari-LaSalle cho $u' \le t u^p$ ($p > 1$) |
-| 6 | `Tai Lieu Giai Tich.pdf` | Tính duy nhất nghiệm PTVP qua Bổ đề Gronwall | [[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=70|Tai Lieu Giai Tich.pdf]] | 70 | ⭐⭐ | | | Điều kiện Lipschitz |
+| 6 | `Tai Lieu Giai Tich.pdf` | Tính duy nhất nghiệm PTVP qua Bổ đề Gronwall | [[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=70\|Tai Lieu Giai Tich.pdf]] | 70 | ⭐⭐ | | | Điều kiện Lipschitz |
 | 7 | Tuyển tập OLP | Nổ nghiệm siêu tuyến tính $y' \ge y^{1+\alpha}$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Thời gian nổ $T^* \le \frac{1}{\alpha y_0^\alpha}$ |
 | 8 | Tuyển tập OLP | Bất đẳng thức tích phân phi tuyến $u(t) \le 1 + \int_0^t u(s)^2 ds$ | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Chuyển đổi sang PTVP tương đương |
 | 9 | Tuyển tập OLP | Ước lượng khoảng cách không điểm của nghiệm Airy | Tuyển chọn OLP | - | ⭐⭐⭐ | | | So sánh Sturm với hàm điều hòa |
@@ -252,7 +252,7 @@ related:
 | 1 | Nhân tử tích phân sai dấu | Nhầm $y' - py \le q$ thành nhân $e^{\int p}$ | Luôn viết rõ: $[y e^{-\int p}]' = (y' - py)e^{-\int p} \le q e^{-\int p}$ |
 | 2 | Nhầm lẫn hướng so sánh Sturm | Tưởng $Q \ge q$ thì khoảng cách nghiệm dài hơn | $Q$ lớn hơn $\implies$ sóng dao động nhanh hơn $\implies$ khoảng cách nghiệm NGẮN HƠN |
 | 3 | Quên kiểm tra miền xác định khi có nổ nghiệm | Tích phân vượt qua điểm kỳ dị | Xác định thời điểm nổ $T^*$ trước khi kết luận nghiệm toàn cục |
-| 4 | Bỏ quên điều kiện không âm trong Gronwall | Áp dụng cho hàm đổi dấu | Luôn đánh giá trị tuyệt đối $|u(t)|$ trước khi áp dụng Gronwall tích phân |
+| 4 | Bỏ quên điều kiện không âm trong Gronwall | Áp dụng cho hàm đổi dấu | Luôn đánh giá trị tuyệt đối $\vert u(t)\vert$ trước khi áp dụng Gronwall tích phân |
 
 ---
 

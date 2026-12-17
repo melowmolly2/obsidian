@@ -1,4 +1,4 @@
-﻿---
+---
 tags:
   - triết-học
   - mác-lênin

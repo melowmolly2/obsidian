@@ -76,10 +76,11 @@ $$ \|T\| = \sup_{x \neq 0} \frac{\|Tx\|_Y}{\|x\|_X} = \sup_{\|x\|_X \le 1} \|Tx\
 Không gian $B(X, Y)$ các toán tử tuyến tính bị chặn là không gian Banach nếu $Y$ là Banach. Không gian đối ngẫu $X^* = B(X, \mathbb{K})$ luôn là không gian Banach.
 
 **Các loại toán tử quan trọng trên không gian Hilbert $H$**:
+
 | Loại toán tử | Định nghĩa toán học | Tính chất then chốt |
 |--------------|---------------------|---------------------|
 | **Toán tử liên hợp ($T^*$)** | $\langle Tx, y \rangle = \langle x, T^* y \rangle$ $\forall x, y \in H$ | $\|T^*\| = \|T\|$, $\|T^* T\| = \|T\|^2$ (C*-identity) |
-| **Tự liên hợp (Self-adjoint)** | $T^* = T$ (tức $\langle Tx, y \rangle = \langle x, Ty \rangle$) | Mọi giá trị riêng đều thực: $\lambda \in \mathbb{R}$. $\|T\| = \sup_{\|x\|=1} |\langle Tx, x \rangle|$ |
+| **Tự liên hợp (Self-adjoint)** | $T^* = T$ (tức $\langle Tx, y \rangle = \langle x, Ty \rangle$) | Mọi giá trị riêng đều thực: $\lambda \in \mathbb{R}$. $\|T\| = \sup_{\|x\|=1} \vert\langle Tx, x \rangle\vert$ |
 | **Chuẩn tắc (Normal)** | $T T^* = T^* T$ | $\|Tx\| = \|T^* x\|$ $\forall x \in H$ |
 | **Unita (Unitary)** | $T^* T = T T^* = I$ | Bảo toàn tích vô hướng và chuẩn: $\|Tx\| = \|x\|$ |
 | **Hình chiếu trực giao** | $P^2 = P$ và $P^* = P$ | $\|P\| = 1$ (nếu $P \neq 0$), $\text{Im}(P) \perp \text{Ker}(P)$ |

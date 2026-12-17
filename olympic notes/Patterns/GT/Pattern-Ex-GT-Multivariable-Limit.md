@@ -27,11 +27,11 @@ related:
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
 | 1 | GT 2026 Tuần 1 | Phân thức không tồn tại giới hạn $\lim \frac{x^2 y}{x^4 + y^2}$ | *(Chưa có PDF: `Giải tích tuần 1 (PTVP).pdf`)* | 2 | ⭐⭐ | | | Thử đường $y = x^2$ |
-| 2 | GT 2026 Tuần 1 | Tọa độ cực và nguyên lý kẹp cho $\lim \frac{x^3 + y^3}{x^2 + y^2} = 0$ | *(Chưa có PDF: `Giải tích tuần 1 (PTVP).pdf`)* | 2 | ⭐⭐ | | | Chặn đều $|\cos^3\theta + \sin^3\theta| \le 2$ |
-| 3 | Kỷ yếu 2023 | GT Bảng A C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=14|OTSV2023_Ky_yeu.pdf]] | 14 | ⭐⭐⭐ | | | $\lim \frac{\sin(x^2 + y^2)}{x^2 + y^2} = 1$ |
-| 4 | Kỷ yếu 2022 | GT Bảng B C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=22|OTSV2022_Ky_yeu.pdf]] | 22 | ⭐⭐⭐ | | | $\lim \frac{x^2 y^2}{x^4 + y^4}$ (phụ thuộc đường thẳng) |
-| 5 | Kỷ yếu 2019 | GT Bảng A C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=10|OTSV2019_Ky_yeu.pdf]] | 10 | ⭐⭐⭐ | | | Tiêu chuẩn số mũ $\lim \frac{x^a y^b}{x^c + y^d}$ |
-| 6 | Kỷ yếu 2018 | GT Bảng B C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=12|OTSV2018_Ky_yeu.pdf]] | 12 | ⭐⭐⭐ | | | Đánh giá AM-GM cho $\lim \frac{x^3 y}{x^4 + y^2} = 0$ |
+| 2 | GT 2026 Tuần 1 | Tọa độ cực và nguyên lý kẹp cho $\lim \frac{x^3 + y^3}{x^2 + y^2} = 0$ | *(Chưa có PDF: `Giải tích tuần 1 (PTVP).pdf`)* | 2 | ⭐⭐ | | | Chặn đều $\vert\cos^3\theta + \sin^3\theta\vert \le 2$ |
+| 3 | Kỷ yếu 2023 | GT Bảng A C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=14\|OTSV2023_Ky_yeu.pdf]] | 14 | ⭐⭐⭐ | | | $\lim \frac{\sin(x^2 + y^2)}{x^2 + y^2} = 1$ |
+| 4 | Kỷ yếu 2022 | GT Bảng B C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=22\|OTSV2022_Ky_yeu.pdf]] | 22 | ⭐⭐⭐ | | | $\lim \frac{x^2 y^2}{x^4 + y^4}$ (phụ thuộc đường thẳng) |
+| 5 | Kỷ yếu 2019 | GT Bảng A C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=10\|OTSV2019_Ky_yeu.pdf]] | 10 | ⭐⭐⭐ | | | Tiêu chuẩn số mũ $\lim \frac{x^a y^b}{x^c + y^d}$ |
+| 6 | Kỷ yếu 2018 | GT Bảng B C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=12\|OTSV2018_Ky_yeu.pdf]] | 12 | ⭐⭐⭐ | | | Đánh giá AM-GM cho $\lim \frac{x^3 y}{x^4 + y^2} = 0$ |
 | 7 | Tuyển chọn OLP | Khử căn thức đa biến $\lim \frac{x y}{\sqrt{x^2 + y^2}} = 0$ | Tuyển chọn OLP | - | ⭐⭐ | | | Tọa độ cực $r \cos\theta\sin\theta$ |
 | 8 | Tuyển chọn OLP | Phân thức bậc 6 và bậc 4 $\lim \frac{x^2 y^2}{x^2 y^2 + (x - y)^2}$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Thử đường $y = x$ và $y = 0$ |
 | 9 | Tuyển chọn OLP | Khai triển Maclaurin tương đương $\lim \frac{\ln(1 + x^2 + y^2)}{x^2 + y^2} = 1$ | Tuyển chọn OLP | - | ⭐⭐ | | | Đặt $t = x^2 + y^2 \to 0$ |
@@ -191,7 +191,7 @@ related:
 
 | Dạng bài toán | Phương pháp giải quyết chính | Kỹ năng biến đổi mấu chốt |
 |---------------|------------------------------|----------------------------|
-| **Mẫu số là $x^2 + y^2$ đối xứng** | Tọa độ cực $x = r\cos\theta, y = r\sin\theta$ | Rút gọn $r$, đánh giá $|\cos\theta|^a |\sin\theta|^b \le M$ |
+| **Mẫu số là $x^2 + y^2$ đối xứng** | Tọa độ cực $x = r\cos\theta, y = r\sin\theta$ | Rút gọn $r$, đánh giá $\vert\cos\theta\vert^a \vert\sin\theta\vert^b \le M$ |
 | **Mẫu số lệch bậc $x^4 + y^2$** | Đường cong parabol $y = k x^2$ | Kiểm tra tỷ số bậc để chọn đường cong cân bằng |
 | **Phân thức cùng bậc thuần nhất** | Chùm đường thẳng $y = mx$ | Rút gọn $x^k$, biểu thức phụ thuộc $m \implies$ Không tồn tại |
 | **Biểu thức chứa hàm sơ cấp $\sin, \ln, e$** | Khai triển Maclaurin tương đương | Thay thế VCB tương đương: $\sin t \sim t, \ln(1+t) \sim t$ |
@@ -221,8 +221,8 @@ related:
 | STT | Lỗi sai đã gặp | Nguyên nhân gốc rễ | Biện pháp khắc phục |
 |-----|----------------|---------------------|----------------------|
 | 1 | Thử $y = mx$ bằng 0 rồi kết luận giới hạn bằng 0 | Ngộ nhận đường thẳng đại diện cho mọi đường | BẮT BUỘC thử tiếp đường parabol $y = k x^2$ nếu mẫu có số mũ lệch |
-| 2 | Quên chứng minh biểu thức góc bị chặn trong tọa độ cực | Chỉ tính giới hạn khi cố định góc $\theta$ | Phải tìm hằng số $M$ sao cho $|g(\theta)| \le M$ với mọi $\theta \in [0, 2\pi)$ |
-| 3 | Áp dụng AM-GM khi các số hạng có thể âm | Quên đặt dấu giá trị tuyệt đối | Luôn xét trị tuyệt đối $|f(x, y)|$ trước khi áp dụng AM-GM |
+| 2 | Quên chứng minh biểu thức góc bị chặn trong tọa độ cực | Chỉ tính giới hạn khi cố định góc $\theta$ | Phải tìm hằng số $M$ sao cho $\vert g(\theta)\vert \le M$ với mọi $\theta \in [0, 2\pi)$ |
+| 3 | Áp dụng AM-GM khi các số hạng có thể âm | Quên đặt dấu giá trị tuyệt đối | Luôn xét trị tuyệt đối $\vert f(x, y)\vert$ trước khi áp dụng AM-GM |
 | 4 | Nhầm lẫn giữa giới hạn lặp và giới hạn kép | Coi $\lim_x \lim_y = \lim_{(x, y)}$ | Giới hạn lặp chỉ là điều kiện cần; bằng nhau chưa đủ để suy ra giới hạn kép |
 
 ---

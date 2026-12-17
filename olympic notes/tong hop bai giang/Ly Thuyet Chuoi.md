@@ -56,8 +56,8 @@ Dãy $s_k$ tăng $\Rightarrow$ hội tụ $\Leftrightarrow$ chặn trên.
 
 | Khái niệm | Định nghĩa |
 |-----------|------------|
-| **Hội tụ tuyệt đối** | $\sum |a_n|$ hội tụ |
-| **Hội tụ điều kiện** | $\sum a_n$ hội tụ nhưng $\sum |a_n|$ phân kỳ |
+| **Hội tụ tuyệt đối** | $\sum \vert a_n\vert$ hội tụ |
+| **Hội tụ điều kiện** | $\sum a_n$ hội tụ nhưng $\sum \vert a_n\vert$ phân kỳ |
 
 **Định lý**: Hội tụ tuyệt đối $\Rightarrow$ hội tụ. Ngược lại SAI (vd: $\sum \frac{(-1)^{n+1}}{n}$).
 
@@ -80,7 +80,7 @@ Dãy $s_k$ tăng $\Rightarrow$ hội tụ $\Leftrightarrow$ chặn trên.
 
 | Định lý | Điều kiện | Kết luận |
 |---------|-----------|----------|
-| **Weierstrass (M-test)** | $|f_n(x)| \le M_n, \sum M_n$ hội tụ | $\sum f_n$ hội tụ đều |
+| **Weierstrass (M-test)** | $\vert f_n(x)\vert \le M_n, \sum M_n$ hội tụ | $\sum f_n$ hội tụ đều |
 | **Dirichlet** | $A_n(x)=\sum_{k=1}^n f_k(x)$ chặn đều, $g_n(x)\searrow 0$ đều | $\sum f_n g_n$ hội tụ đều |
 | **Abel** | $\sum f_n$ hội tụ đều, $g_n$ đơn điệu chặn đều | $\sum f_n g_n$ hội tụ đều |
 

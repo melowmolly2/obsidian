@@ -150,6 +150,7 @@ folder: "sach & de thi"
 - Phân loại sai lầm, drill weak spots
 
 **Giai đoạn 3: Mở rộng & Nâng cao (2-3 tuần) - Dùng Sách `sach & de thi/`**
+
 | Sách | Mục đích | Thời gian |
 |------|----------|-----------|
 | **DeOLP1993-2005** | Bổ sung đề cũ, pattern lặp lại | 3-4 ngày |

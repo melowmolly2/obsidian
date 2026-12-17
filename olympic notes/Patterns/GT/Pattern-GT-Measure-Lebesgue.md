@@ -83,7 +83,7 @@ related:
 | Định lý | Điều kiện | Kết luận | Khi nào dùng |
 |---------|-----------|----------|--------------|
 | **MCT** (Monotone Convergence Theorem) | $0 \le f_1 \le f_2 \le \dots \uparrow f$ (tăng điểm) | $\int f_n \uparrow \int f$ | Dãy hàm **tăng**, không âm |
-| **DCT** (Dominated Convergence Theorem) | $f_n \to f$ điểm, $\exists g \in L^1: |f_n| \le g$ $\forall n$ | $\int f_n \to \int f$ | Có hàm chặn **khả tích** $g$ |
+| **DCT** (Dominated Convergence Theorem) | $f_n \to f$ điểm, $\exists g \in L^1: \vert f_n\vert \le g$ $\forall n$ | $\int f_n \to \int f$ | Có hàm chặn **khả tích** $g$ |
 | **Fatou** | $f_n \ge 0$ | $\int \liminf f_n \le \liminf \int f_n$ | Chỉ cần **không âm**, không cần hội tụ |
 | **Fatou ngược** (Reverse Fatou) | $f_n \le g$, $g \in L^1$ | $\int \limsup f_n \ge \limsup \int f_n$ | Hàm bị chặn **trên** bởi $g \in L^1$ |
 
@@ -122,9 +122,9 @@ related:
 
 | Bất đẳng thức | Công thức | Điều kiện |
 |--------------|-----------|-----------|
-| **Hölder** | $\int |fg| d\mu \le \|f\|_p \|g\|_q$ | $\frac{1}{p} + \frac{1}{q} = 1$, $p,q \in [1,\infty]$ |
+| **Hölder** | $\int \vert fg\vert d\mu \le \|f\|_p \|g\|_q$ | $\frac{1}{p} + \frac{1}{q} = 1$, $p,q \in [1,\infty]$ |
 | **Minkowski** | $\|f+g\|_p \le \|f\|_p + \|g\|_p$ | $p \in [1,\infty]$ (bất đẳng thức tam giác) |
-| **Cauchy-Schwarz** | $\int |fg| \le \|f\|_2 \|g\|_2$ | Trường hợp $p=q=2$ của Hölder |
+| **Cauchy-Schwarz** | $\int \vert fg\vert \le \|f\|_2 \|g\|_2$ | Trường hợp $p=q=2$ của Hölder |
 | **Jensen** | $\phi(\int f d\mu) \le \int \phi(f) d\mu$ | $\phi$ lồi, $\mu$ xác suất |
 
 **Tính chất L^p**:
@@ -138,7 +138,7 @@ related:
 
 | Định lý | Điều kiện trong ngôn ngữ L^p |
 |---------|------------------------------|
-| **DCT** | $f_n \to f$ điểm, $|f_n| \le g \in L^1$ $\Rightarrow$ $f_n \to f$ trong $L^1$ |
+| **DCT** | $f_n \to f$ điểm, $\vert f_n\vert \le g \in L^1$ $\Rightarrow$ $f_n \to f$ trong $L^1$ |
 | **MCT** | $0 \le f_n \uparrow f$, $f_n \in L^1$ $\Rightarrow$ $f \in L^1$ và $\|f_n - f\|_1 \to 0$ |
 | **Fatou** | $f_n \ge 0$, $\liminf \|f_n\|_1 < \infty$ $\Rightarrow$ $\liminf f_n \in L^1$ |
 
@@ -152,9 +152,9 @@ related:
 | 2 | **Xác định hàm** $f_n, f$ | Viết rõ công thức |
 | 3 | **Kiểm tra điều kiện từng định lý** | Theo thứ tự ưu tiên: MCT $\to$ DCT $\to$ Fatou |
 | 4 | **MCT**: Check $f_n \ge 0$ VÀ $f_n \uparrow f$ điểm | Nếu đúng $\to$ đổi limit ngay |
-| 5 | **DCT**: Tìm $g \in L^1$ chặn $|f_n| \le g$ | **Quan trọng**: Phải chứng minh $g \in L^1$! |
+| 5 | **DCT**: Tìm $g \in L^1$ chặn $\vert f_n\vert \le g$ | **Quan trọng**: Phải chứng minh $g \in L^1$! |
 | 6 | **Fatou**: Chỉ cần $f_n \ge 0$ | Cho bất đẳng thức $\int \liminf f_n \le \liminf \int f_n$ |
-| 7 | **Fubini/Tonelli**: Check $f \ge 0$ (Tonelli) hoặc $|f| \in L^1$ (Fubini) | Tính tích phân lặp theo thứ tự dễ hơn |
+| 7 | **Fubini/Tonelli**: Check $f \ge 0$ (Tonelli) hoặc $\vert f\vert \in L^1$ (Fubini) | Tính tích phân lặp theo thứ tự dễ hơn |
 | 8 | **L^p**: Dùng Hölder/Minkowski khi có tích phân $\int fg$ hoặc $\|f+g\|_p$ | Xác định $p,q$ liên hợp |
 
 ---

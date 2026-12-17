@@ -20,14 +20,15 @@
 - **Socket** = cửa ngõ giữa ứng dụng và transport layer
 - **Address** = IP address + Port number
 - **Well-known ports**:
-  |Port|Protocol|Service|
-  |------|----------|---------|
-  | 20/21 | TCP | FTP |
-  | 22 | TCP | SSH |
-  | 25 | TCP | SMTP |
-  | 53 | UDP/TCP | DNS |
-  | 80 | TCP | HTTP |
-  | 110 | TCP | POP3 |
+
+|Port|Protocol|Service|
+|------|----------|---------|
+| 20/21 | TCP | FTP |
+| 22 | TCP | SSH |
+| 25 | TCP | SMTP |
+| 53 | UDP/TCP | DNS |
+| 80 | TCP | HTTP |
+| 110 | TCP | POP3 |
   | 143 | TCP | IMAP |
   | 443 | TCP | HTTPS |
   | 993 | TCP | IMAPS |

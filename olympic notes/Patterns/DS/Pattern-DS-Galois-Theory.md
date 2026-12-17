@@ -130,7 +130,7 @@ related:
 | 1 | **Kiểm tra bất khả quy** | Eisenstein, modulo $p$, rational root test |
 | 2 | **Tính discriminant** $\Delta$ | Nếu $\Delta$ là bình phương $\Rightarrow$ nhóm con của $A_n$ |
 | 3 | **Xét trường phân rã** | Tìm các nghiệm, xác định $[E:\mathbb{Q}]$ |
-| 4 | **Ước lượng nhóm Galois** | $|\text{Gal}| = [E:\mathbb{Q}]$, nhóm con của $S_n$ |
+| 4 | **Ước lượng nhóm Galois** | $\vert\text{Gal}\vert = [E:\mathbb{Q}]$, nhóm con của $S_n$ |
 | 5 | **Dùng reduction modulo $p$** | Phân tích $f \pmod p$, chu kỳ $\leftrightarrow$ kiểu hoán vị trong nhóm |
 | 6 | **Xác định chính xác** | Kết hợp các thông tin: $\Delta$, bậc mở rộng, reduction mod $p$ |
 | 7 | **Xét giải được bằng căn thức** | Kiểm tra nhóm có giải được không (solvable) |

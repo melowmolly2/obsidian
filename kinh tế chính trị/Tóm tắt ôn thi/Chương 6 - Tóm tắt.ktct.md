@@ -51,8 +51,8 @@ NỘI DUNG CƠ BẢN ──┼── 2. Chuyển dịch cơ cấu KTE theo hư�
 CNH, HĐH          └── 3. Từng bước hoàn thiện QH SX thích ứng trình độ LLSX
 ```
 
-| # | Nội dung | Chi tiết |
-|---|----------|----------|
+| Nội dung | Chi tiết |
+|----------|----------|
 | **1. KHCN & KTE tri thức** | - Cơ khí hóa toàn diện KTE, HĐH NN - nông thôn.<br>- Phát triển CN nền tảng, CN chế biến/chế tạo, CN cao, tự động hóa, CN số. |
 | **2. Chuyển dịch cơ cấu** | - **Cơ cấu ngành**: Giảm dần % NN trong GDP, tăng % CN & DV (nhưng **nâng cao GTGT & chất lượng NN**).<br>- **Cơ cấu vùng & thành phần KT**: Phát huy lợi thế so sánh từng vùng trọng điểm, kết nối đa ngành. |
 | **3. Hoàn thiện QH SX** | - Hoàn thiện chế độ SH, cơ chế QL, phân phối → giải phóng tối đa sức SX xã hội. |
@@ -106,8 +106,8 @@ HNKTQT            ├── 5. Nâng cao năng lực cạnh tranh QG, DN & SP
                   └── 6. XÂY DỰNG NỀN KINH TẾ ĐỘC LẬP, TỰ CHỦ
 ```
 
-| # | Phương hướng | Cụ thể hóa |
-|---|--------------|------------|
+| Phương hướng | Cụ thể hóa |
+|--------------|------------|
 | **1. Nhận thức** | Coi HNKTQT ko chỉ khẩu hiệu mà là **phương thức tồn tại & phát triển**; DN & Doanh nhân = lực lượng tiên phong nòng cốt; Nhân dân = chủ thể trung tâm. |
 | **2. Chiến lược & Lộ trình** | Đánh giá đúng NL cạnh tranh trong nước → mở cửa thị trường **có lộ trình, có bước đi vững chắc**. |
 | **3. Tham gia sâu rộng** | Khai thác tối đa lợi ích từ FTA thế hệ mới (**CPTPP, EVFTA...**). |
@@ -124,8 +124,8 @@ HNKTQT            ├── 5. Nâng cao năng lực cạnh tranh QG, DN & SP
 
 ### 5 Biện pháp chủ yếu tại VN
 
-| # | Biện pháp | Nội dung |
-|---|-----------|----------|
+| Biện pháp | Nội dung |
+|-----------|----------|
 | **1. Kiên định đường lối ĐL, TChủ** | Tự chủ xác định chiến lược, quy hoạch PT KTE dựa trên LI QG - dân tộc. |
 | **2. Đẩy mạnh CNH, HĐH & Cơ cấu lại KTE** | Tăng cường **nội lực SX**, làm chủ **CN nguồn & CN lõi**, giảm phụ thuộc nhập khẩu NL đầu vào. |
 | **3. Đa dạng hóa, đa phương hóa TGTG, ĐT & Nguồn vốn** | Tránh **quá lệ thuộc** vào 1 vài TGTG XK/NK hoặc ĐT lớn duy nhất. |

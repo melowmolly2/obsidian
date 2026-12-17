@@ -80,8 +80,8 @@ Với $\eta(a)=\eta(b)=0$, điều kiện cần cực trị: **Phương trình E
 | Loại | Mô tả | Điều kiện Toán học |
 |------|-------|-------------------|
 | **Cố định (Fixed)** | $y(a)=A, y(b)=B$ cho trước | $\eta(a)=\eta(b)=0$ |
-| **Tự do một đầu (Free)** | $y(a)=A$ cố định, $y(b)$ tự do | $\frac{\partial L}{\partial y'}\big|_{x=b} = 0$ |
-| **Tự do cả hai** | $y(a), y(b)$ đều tự do | $\frac{\partial L}{\partial y'}\big|_{x=a} = \frac{\partial L}{\partial y'}\big|_{x=b} = 0$ |
+| **Tự do một đầu (Free)** | $y(a)=A$ cố định, $y(b)$ tự do | $\frac{\partial L}{\partial y'}\big\vert_{x=b} = 0$ |
+| **Tự do cả hai** | $y(a), y(b)$ đều tự do | $\frac{\partial L}{\partial y'}\big\vert_{x=a} = \frac{\partial L}{\partial y'}\big\vert_{x=b} = 0$ |
 | **Xuyên qua (Transversality)** | Điểm cuối nằm trên đường cong $\phi(x,y)=0$ | $\left[ L + \frac{\partial \phi/\partial x}{\partial \phi/\partial y} L_{y'} \right]_{x=b} = 0$ |
 
 > [!note] **Derivation điều kiện tự do**:

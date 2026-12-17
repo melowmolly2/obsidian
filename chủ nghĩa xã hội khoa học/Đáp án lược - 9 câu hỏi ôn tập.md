@@ -35,15 +35,15 @@
 ### 4. Kỹ thuật ghi nhớ nhanh (Mnemonic)
 | Câu | Từ khóa nhớ |
 |-----|-------------|
-| 1 | **Địa vị tiên tiến → SMLS** | **Đảng (CNML+CN) → Nhân tố chủ quan** |
-| 2 | **Trước Tư sản → Yêu nước → Đặc thù** | **Trí thức hóa → 4.0** |
-| 3 | **Không tức thời → Đan xen** | **Bỏ qua TBCN (4 nội dung)** |
+| 1 | **Địa vị tiên tiến → SMLS** · **Đảng (CNML+CN) → Nhân tố chủ quan** |
+| 2 | **Trước Tư sản → Yêu nước → Đặc thù** · **Trí thức hóa → 4.0** |
+| 3 | **Không tức thời → Đan xen** · **Bỏ qua TBCN (4 nội dung)** |
 | 4 | **6 ML → 8 VN (Mới: QL SX tiến bộ, Con người, NPQXHCN, Đa phương hóa)** |
-| 5 | **3 bản chất (CT-KT-VH)** | **6 đặc điểm NPQXHCN** |
-| 6 | **CT-XH + KT (quan trọng nhất)** | **3 lĩnh vực VN** |
-| 7 | **3 nguyên tắc Lênin** | **6 đặc điểm DT** | **5 chính sách** |
-| 8 | **4 nguyên tắc** | **5 đặc điểm TN** | **Cốt lõi: Vận động quần chúng** |
-| 9 | **4 cơ sở** | **3 hôn nhân** | **3 biến đổi (Quy mô, Chức năng, Quan hệ)** |
+| 5 | **3 bản chất (CT-KT-VH)** · **6 đặc điểm NPQXHCN** |
+| 6 | **CT-XH + KT (quan trọng nhất)** · **3 lĩnh vực VN** |
+| 7 | **3 nguyên tắc Lênin** · **6 đặc điểm DT** · **5 chính sách** |
+| 8 | **4 nguyên tắc** · **5 đặc điểm TN** · **Cốt lõi: Vận động quần chúng** |
+| 9 | **4 cơ sở** · **3 hôn nhân** · **3 biến đổi (Quy mô, Chức năng, Quan hệ)** |
 
 ### 5. Phân bổ thời gian gợi ý (90-120 phút)
 - **15-20 phút:** Đọc đề, chọn câu, lập dàn ý nhanh trên giấy thước

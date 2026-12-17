@@ -200,13 +200,14 @@ UE (User Equipment) ←→ eNodeB (Evolved Node B) ←→ EPC (Evolved Packet Co
 #### Bearer & QoS
 - **EPS Bearer**: Default Bearer (always on) + Dedicated Bearers (QoS-specific)
 - **QCI (QoS Class Identifier)**: 1-9 (GBR: 1-4, Non-GBR: 5-9)
-  | QCI | Type | Priority | Delay | Loss | Example |
-  |-----|------|----------|-------|------|---------|
-  | 1 | GBR | 2 | 100ms | 10⁻² | VoLTE |
-  | 5 | Non-GBR | 1 | 100ms | 10⁻⁶ | IMS Signaling |
-  | 6 | Non-GBR | 6 | 300ms | 10⁻⁶ | Video (buffered) |
-  | 7 | Non-GBR | 7 | 100ms | 10⁻³ | Voice/Video (live) |
-  | 9 | Non-GBR | 9 | 300ms | 10⁻⁶ | Best effort (default) |
+
+| QCI | Type | Priority | Delay | Loss | Example |
+|-----|------|----------|-------|------|---------|
+| 1 | GBR | 2 | 100ms | 10⁻² | VoLTE |
+| 5 | Non-GBR | 1 | 100ms | 10⁻⁶ | IMS Signaling |
+| 6 | Non-GBR | 6 | 300ms | 10⁻⁶ | Video (buffered) |
+| 7 | Non-GBR | 7 | 100ms | 10⁻³ | Voice/Video (live) |
+| 9 | Non-GBR | 9 | 300ms | 10⁻⁶ | Best effort (default) |
 
 ---
 

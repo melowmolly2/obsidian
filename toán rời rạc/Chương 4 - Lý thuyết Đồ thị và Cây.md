@@ -38,7 +38,7 @@ tags:
 |---|---|---|
 | **Chu trình (về lại điểm đầu)** | *(Đồ thị liên thông)* $\iff$ **Mọi đỉnh đều có bậc CHẴN** ($\deg^+(v)=\deg^-(v)$ với có hướng) | Chưa có điều kiện cần & đủ đơn giản (NP-complete!) |
 | **Đường đi (không cần khép kín)** | *(Đồ thị liên thông)* $\iff$ Có **đúng 0 hoặc 2 đỉnh bậc lẻ** (bắt đầu và kết thúc ở 2 đỉnh lẻ đó) | Các điều kiện **ĐỦ** (đồ thị đơn $n \ge 3$):<br>• **Dirac:** $\deg(v) \ge n/2$ với mọi $v$<br>• **Ore:** $\deg(u)+\deg(v) \ge n$ với mọi cặp không kề $u, v$ |
-| **Thuật toán tìm** | **Thuật toán Fleury** hoặc **Hierholzer** $O(|E|)$ | Quay lui / Quy hoạch động bitmask $O(n^2 2^n)$ |
+| **Thuật toán tìm** | **Thuật toán Fleury** hoặc **Hierholzer** $O(\vert E\vert)$ | Quay lui / Quy hoạch động bitmask $O(n^2 2^n)$ |
 
 ---
 

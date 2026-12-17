@@ -42,9 +42,9 @@ Cho không gian đo $(X, \Sigma, \mu)$ và dãy các hàm đo được $f_n, f: 
 | STT | Chế độ hội tụ | Ký hiệu | Định nghĩa toán học chính xác |
 |-----|---------------|---------|--------------------------------|
 | **1** | **Hầu khắp nơi (a.e.)** | $f_n \xrightarrow{\text{a.e.}} f$ | $\mu(\{x \in X : \lim_{n \to \infty} f_n(x) \neq f(x)\}) = 0$ |
-| **2** | **Theo độ đo (in measure)** | $f_n \xrightarrow{\mu} f$ | $\forall \varepsilon > 0, \quad \lim_{n \to \infty} \mu(\{x \in X : |f_n(x) - f(x)| > \varepsilon\}) = 0$ |
-| **3** | **Trong chuẩn $L^p$ ($1 \le p < \infty$)** | $f_n \xrightarrow{L^p} f$ | $\|f_n - f\|_p = \left( \int_X |f_n - f|^p d\mu \right)^{1/p} \to 0$ khi $n \to \infty$ |
-| **4** | **Trong chuẩn $L^\infty$** | $f_n \xrightarrow{L^\infty} f$ | $\|f_n - f\|_\infty = \text{ess\,sup}_{x \in X} |f_n(x) - f(x)| \to 0$ |
+| **2** | **Theo độ đo (in measure)** | $f_n \xrightarrow{\mu} f$ | $\forall \varepsilon > 0, \quad \lim_{n \to \infty} \mu(\{x \in X : \vert f_n(x) - f(x)\vert > \varepsilon\}) = 0$ |
+| **3** | **Trong chuẩn $L^p$ ($1 \le p < \infty$)** | $f_n \xrightarrow{L^p} f$ | $\|f_n - f\|_p = \left( \int_X \vert f_n - f\vert^p d\mu \right)^{1/p} \to 0$ khi $n \to \infty$ |
+| **4** | **Trong chuẩn $L^\infty$** | $f_n \xrightarrow{L^\infty} f$ | $\|f_n - f\|_\infty = \text{ess\,sup}_{x \in X} \vert f_n(x) - f(x)\vert \to 0$ |
 | **5** | **Yếu trong $L^p$ ($1 < p < \infty$)** | $f_n \rightharpoonup f$ | $\lim_{n \to \infty} \int_X f_n g \, d\mu = \int_X f g \, d\mu \quad (\forall g \in L^q, \frac{1}{p} + \frac{1}{q} = 1)$ |
 
 ---
@@ -70,9 +70,9 @@ $$ f_n \xrightarrow{L^p} f \implies f_n \xrightarrow{L^r} f \quad (1 \le r \le p
 
 | Hiện tượng | Tên dãy hàm phản ví dụ | Biểu thức cụ thể trên $[0, 1]$ | Tính chất |
 |------------|------------------------|--------------------------------|-----------|
-| **Hội tụ theo độ đo nhưng KHÔNG hội tụ a.e. tại bất kỳ điểm nào** | **Dãy máy chữ (Typewriter Sequence)** | Đặt $n = 2^k + j$ ($0 \le j < 2^k$), $f_n(x) = \mathbf{1}_{\left[ \frac{j}{2^k}, \frac{j+1}{2^k} \right]}(x)$ | $\mu(|f_n| > \varepsilon) = \frac{1}{2^k} \to 0 \implies f_n \xrightarrow{\mu} 0$. Nhưng tại mọi $x \in [0, 1]$, $f_n(x)$ dao động vô hạn lần giữa 0 và 1 $\implies \limsup f_n = 1, \liminf f_n = 0$! |
-| **Hội tụ a.e. nhưng KHÔNG hội tụ $L^1$ (Thất thoát khối lượng)** | **Dãy kim nhọn (Sliding Needle / Peak)** | $f_n(x) = n \cdot \mathbf{1}_{(0, 1/n)}(x)$ | $f_n(x) \to 0$ với mọi $x \in [0, 1]$. Nhưng $\int_0^1 |f_n - 0| dx = n \cdot \frac{1}{n} = 1 \not\to 0$! |
-| **Hội tụ a.e. nhưng KHÔNG hội tụ theo độ đo (Miền vô hạn)** | **Dãy khối dịch chuyển (Escaping Mass)** | $f_n(x) = \mathbf{1}_{[n, n+1]}(x)$ trên $\mathbb{R}$ | Với mọi $x \in \mathbb{R}$, $f_n(x) = 0$ khi $n > x \implies f_n \to 0$ điểm. Nhưng $\mu(|f_n| > 1/2) = 1 \not\to 0$! |
+| **Hội tụ theo độ đo nhưng KHÔNG hội tụ a.e. tại bất kỳ điểm nào** | **Dãy máy chữ (Typewriter Sequence)** | Đặt $n = 2^k + j$ ($0 \le j < 2^k$), $f_n(x) = \mathbf{1}_{\left[ \frac{j}{2^k}, \frac{j+1}{2^k} \right]}(x)$ | $\mu(\vert f_n\vert > \varepsilon) = \frac{1}{2^k} \to 0 \implies f_n \xrightarrow{\mu} 0$. Nhưng tại mọi $x \in [0, 1]$, $f_n(x)$ dao động vô hạn lần giữa 0 và 1 $\implies \limsup f_n = 1, \liminf f_n = 0$! |
+| **Hội tụ a.e. nhưng KHÔNG hội tụ $L^1$ (Thất thoát khối lượng)** | **Dãy kim nhọn (Sliding Needle / Peak)** | $f_n(x) = n \cdot \mathbf{1}_{(0, 1/n)}(x)$ | $f_n(x) \to 0$ với mọi $x \in [0, 1]$. Nhưng $\int_0^1 \vert f_n - 0\vert dx = n \cdot \frac{1}{n} = 1 \not\to 0$! |
+| **Hội tụ a.e. nhưng KHÔNG hội tụ theo độ đo (Miền vô hạn)** | **Dãy khối dịch chuyển (Escaping Mass)** | $f_n(x) = \mathbf{1}_{[n, n+1]}(x)$ trên $\mathbb{R}$ | Với mọi $x \in \mathbb{R}$, $f_n(x) = 0$ khi $n > x \implies f_n \to 0$ điểm. Nhưng $\mu(\vert f_n\vert > 1/2) = 1 \not\to 0$! |
 
 ---
 

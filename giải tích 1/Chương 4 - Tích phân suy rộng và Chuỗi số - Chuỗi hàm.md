@@ -51,8 +51,8 @@ tags:
 | **2. D'Alembert (Tỷ số)** | $u_n > 0$ *(hợp giai thừa $n!$, lũy thừa $a^n$)* | $D = \lim_{n\to\infty} \dfrac{u_{n+1}}{u_n}$: **$D < 1 \to$ Hội tụ**; $D > 1 \to$ Phân kỳ; $D = 1 \to$ Chưa kết luận được! |
 | **3. Cauchy (Căn bậc $n$)** | $u_n \ge 0$ *(hợp biểu thức $(\dots)^n$, $(\dots)^{n^2}$)* | $C = \lim_{n\to\infty} \sqrt[n]{u_n}$: **$C < 1 \to$ Hội tụ**; $C > 1 \to$ Phân kỳ; $C = 1 \to$ Chưa kết luận! |
 | **4. Tích phân (Maclaurin–Cauchy)** | $f(x)$ dương, liên tục, giảm trên $[1, +\infty)$, $u_n = f(n)$ | $\sum_{n=1}^\infty f(n)$ và $\int_1^{+\infty} f(x)\,dx$ **cùng hội tụ hoặc cùng phân kỳ** (vd dùng cho $\sum \frac{1}{n (\ln n)^p}$). |
-| **5. Leibniz (Chuỗi đan dấu)** | $\sum (-1)^n a_n$ với $a_n > 0$ | Nếu $a_n$ **giảm** ($a_{n+1} \le a_n$) **VÀ** $\lim_{n\to\infty} a_n = 0 \implies$ **Hội tụ** (và sai số $|S - S_n| \le a_{n+1}$). |
-| **6. Hội tụ tuyệt đối** | Chuỗi dấu bất kỳ $\sum u_n$ | Nếu $\sum |u_n|$ hội tụ $\implies \sum u_n$ **hội tụ tuyệt đối**. Nếu $\sum |u_n|$ phân kỳ nhưng $\sum u_n$ hội tụ $\implies$ **Bán hội tụ**. |
+| **5. Leibniz (Chuỗi đan dấu)** | $\sum (-1)^n a_n$ với $a_n > 0$ | Nếu $a_n$ **giảm** ($a_{n+1} \le a_n$) **VÀ** $\lim_{n\to\infty} a_n = 0 \implies$ **Hội tụ** (và sai số $\vert S - S_n\vert \le a_{n+1}$). |
+| **6. Hội tụ tuyệt đối** | Chuỗi dấu bất kỳ $\sum u_n$ | Nếu $\sum \vert u_n\vert$ hội tụ $\implies \sum u_n$ **hội tụ tuyệt đối**. Nếu $\sum \vert u_n\vert$ phân kỳ nhưng $\sum u_n$ hội tụ $\implies$ **Bán hội tụ**. |
 
 ---
 

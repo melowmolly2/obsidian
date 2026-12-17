@@ -102,7 +102,7 @@ $$\det A = \sum_{\sigma \in S_n} \operatorname{sgn}(\sigma) a_{1\sigma(1)}a_{2\s
 | Phương pháp | Độ phức tạp | Khi dùng |
 |-------------|-------------|----------|
 | **Phụ hợp** | $O(n^4)$ | $n \le 3$ |
-| **Gauss-Jordan** $[A|I] \to [I|A^{-1}]$ | $O(n^3)$ | $n \ge 3$, tổng quát |
+| **Gauss-Jordan** $[A\vert I] \to [I\vert A^{-1}]$ | $O(n^3)$ | $n \ge 3$, tổng quát |
 | **Phân tích LU** | $O(n^3)$ | Ma trận đặc biệt |
 | **Block inverse** | - | Ma trận khối |
 | **Sherman-Morrison** | $O(n^2)$ | $A + uv^T$ rank-1 update |
@@ -201,7 +201,7 @@ $f: V \to U$ tuyến tính $\iff$
 ### 5.5 Bài Tập Minh Họa
 | Bài | Đề bài | Kỹ thuật |
 |-----|--------|----------|
-| **9** | $\operatorname{rank}(\psi\phi) \le \min(\operatorname{rank}\phi, \operatorname{rank}\psi)$ | $\psi\phi(V) \subset \psi(W)$ và $\psi|_{\operatorname{Im}\phi}$ |
+| **9** | $\operatorname{rank}(\psi\phi) \le \min(\operatorname{rank}\phi, \operatorname{rank}\psi)$ | $\psi\phi(V) \subset \psi(W)$ và $\psi\vert_{\operatorname{Im}\phi}$ |
 | **10** | $f$ đơn $\iff \ker f = \{0\}$ $\iff \operatorname{rank} f = \dim V$ | Rank-nullity |
 | **11** | Ma trận $f$ trong cơ sở $u_1,u_2,u_3$ cho trước | Giải hệ $f(u_j) = \sum a_{ij}u_i$ |
 

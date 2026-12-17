@@ -1,7 +1,6 @@
 ---
 title: Tuần {Tuần} - {Chủ đề} - {GT/DS}
-date:
-  "{ date:YYYY-MM-DD }":
+date: "{{date:YYYY-MM-DD}}"
 tags:
   - OLP/2026
   - OLP/tuan-{Tuần}

@@ -25,13 +25,13 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|--------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | GT 2026 Tuần 4 | Tích phân hữu tỷ trên $\mathbb{R}$ | [[olympic notes/2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf#page=15|Giải tích tuần 4 (Tích phân).pdf]] | 15 | ⭐⭐ | | | $\int_{-\infty}^\infty \frac{dx}{x^2+1}$ |
-| 2 | GT 2026 Tuần 4 | Tích phân lượng giác $[0, 2\pi]$ | [[olympic notes/2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf#page=16|Giải tích tuần 4 (Tích phân).pdf]] | 16 | ⭐⭐⭐ | | | $\int_0^{2\pi} \frac{d\theta}{5+4\cos\theta}$ |
-| 3 | Kỷ yếu 2023 | GT Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=18|OTSV2023_Ky_yeu.pdf]] | 18 | ⭐⭐⭐ | | | Định lý thặng dư hai cực điểm |
-| 4 | Kỷ yếu 2022 | GT Bảng B C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=26|OTSV2022_Ky_yeu.pdf]] | 26 | ⭐⭐⭐ | | | Khai triển chuỗi Laurent đa vùng |
-| 5 | Kỷ yếu 2019 | GT Bảng A C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=18|OTSV2019_Ky_yeu.pdf]] | 18 | ⭐⭐⭐ | | | Ánh xạ bảo giác nửa đĩa lên đĩa đơn vị |
-| 6 | Kỷ yếu 2018 | GT Bảng B C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=18|OTSV2018_Ky_yeu.pdf]] | 18 | ⭐⭐⭐ | | | Đếm nghiệm bằng định lý Rouché |
-| 7 | `Tai Lieu Giai Tich.pdf` | Bài tập chương 9 | [[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=90|Tai Lieu Giai Tich.pdf]] | 90 | ⭐⭐ | | | Tổng hợp thặng dư & ánh xạ |
+| 1 | GT 2026 Tuần 4 | Tích phân hữu tỷ trên $\mathbb{R}$ | [[olympic notes/2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf#page=15\|Giải tích tuần 4 (Tích phân).pdf]] | 15 | ⭐⭐ | | | $\int_{-\infty}^\infty \frac{dx}{x^2+1}$ |
+| 2 | GT 2026 Tuần 4 | Tích phân lượng giác $[0, 2\pi]$ | [[olympic notes/2026/pdf_sources/Giải tích tuần 4 (Tích phân).pdf#page=16\|Giải tích tuần 4 (Tích phân).pdf]] | 16 | ⭐⭐⭐ | | | $\int_0^{2\pi} \frac{d\theta}{5+4\cos\theta}$ |
+| 3 | Kỷ yếu 2023 | GT Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=18\|OTSV2023_Ky_yeu.pdf]] | 18 | ⭐⭐⭐ | | | Định lý thặng dư hai cực điểm |
+| 4 | Kỷ yếu 2022 | GT Bảng B C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=26\|OTSV2022_Ky_yeu.pdf]] | 26 | ⭐⭐⭐ | | | Khai triển chuỗi Laurent đa vùng |
+| 5 | Kỷ yếu 2019 | GT Bảng A C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=18\|OTSV2019_Ky_yeu.pdf]] | 18 | ⭐⭐⭐ | | | Ánh xạ bảo giác nửa đĩa lên đĩa đơn vị |
+| 6 | Kỷ yếu 2018 | GT Bảng B C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=18\|OTSV2018_Ky_yeu.pdf]] | 18 | ⭐⭐⭐ | | | Đếm nghiệm bằng định lý Rouché |
+| 7 | `Tai Lieu Giai Tich.pdf` | Bài tập chương 9 | [[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=90\|Tai Lieu Giai Tich.pdf]] | 90 | ⭐⭐ | | | Tổng hợp thặng dư & ánh xạ |
 | 8 | OLP Kinh điển | Tích phân Dirichlet | Tuyển tập OLP | - | ⭐⭐⭐ | | | $\int_0^\infty \frac{\sin x}{x} dx$ (tránh kỳ dị tại 0) |
 | 9 | OLP Nâng cao | Tích phân Mellin | Tuyển tập OLP | - | ⭐⭐⭐⭐ | | | $\int_0^\infty \frac{x^{p-1}}{1+x} dx$ (Contour chìa khóa) |
 | 10 | Cơ sở | Phân loại điểm kỳ dị | Giáo trình phức | - | ⭐⭐ | | | $e^{1/z}, \frac{\sin z}{z}, \frac{1}{z(z-1)}$ |
@@ -143,13 +143,13 @@ related:
 
 | Kiểu bài toán | Dấu hiệu đặc trưng | Phương pháp giải quyết | Mức độ |
 |---------------|-------------------|------------------------|--------|
-| **Tích phân lượng giác** | $\int_0^{2\pi} R(\cos\theta, \sin\theta) d\theta$ | Đặt $z = e^{i\theta}$, chuyển thành tích phân trên $|z|=1$ | ⭐⭐ |
+| **Tích phân lượng giác** | $\int_0^{2\pi} R(\cos\theta, \sin\theta) d\theta$ | Đặt $z = e^{i\theta}$, chuyển thành tích phân trên $\vert z\vert=1$ | ⭐⭐ |
 | **Tích phân hữu tỷ trên $\mathbb{R}$** | $\int_{-\infty}^\infty \frac{P(x)}{Q(x)} dx$ ($\deg Q \ge \deg P + 2$) | Semicircle nửa mặt phẳng trên, tính thặng dư tại các cực điểm $\text{Im}(z) > 0$ | ⭐⭐ |
 | **Tích phân Fourier** | $\int_{-\infty}^\infty \frac{P(x)}{Q(x)} \cos(ax) dx$ | Xét $e^{iaz}$, áp dụng Bổ đề Jordan, lấy phần thực $\text{Re}$ | ⭐⭐⭐ |
 | **Kỳ dị trên trục tích phân** | Cực điểm tại 0 hoặc trên trục thực | Đường cong thụt lề (Indented contour), thặng dư góc nửa chu kỳ $-\pi i \text{Res}$ | ⭐⭐⭐ |
 | **Hàm đa trị (lũy thừa vô tỷ)** | $\int_0^\infty x^{\alpha} R(x) dx$ | Contour chìa khóa (Keyhole), tách 2 bờ vết cắt nhánh $[0, \infty)$ | ⭐⭐⭐⭐ |
-| **Khai triển chuỗi Laurent** | Khai triển quanh điểm kỳ dị theo từng miền vành khăn | Đưa về chuỗi hình học $\frac{1}{1-w} = \sum w^n$ thỏa $|w| < 1$ | ⭐⭐⭐ |
-| **Đếm số nghiệm** | Số nghiệm đa thức trong miền tròn/vành khăn | Định lý Rouché: chọn hàm trội $|f| > |g|$ trên biên | ⭐⭐⭐ |
+| **Khai triển chuỗi Laurent** | Khai triển quanh điểm kỳ dị theo từng miền vành khăn | Đưa về chuỗi hình học $\frac{1}{1-w} = \sum w^n$ thỏa $\vert w\vert < 1$ | ⭐⭐⭐ |
+| **Đếm số nghiệm** | Số nghiệm đa thức trong miền tròn/vành khăn | Định lý Rouché: chọn hàm trội $\vert f\vert > \vert g\vert$ trên biên | ⭐⭐⭐ |
 | **Ánh xạ bảo giác** | Đưa miền hình học này về hình học khác | Phép biến đổi Möbius $\frac{az+b}{cz+d}$, ánh xạ lũy thừa, hàm mũ | ⭐⭐⭐ |
 
 ---

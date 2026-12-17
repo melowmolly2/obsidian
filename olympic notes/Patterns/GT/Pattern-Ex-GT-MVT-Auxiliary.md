@@ -161,7 +161,7 @@ $$ \int_a^c f(x)\,dx = f(c). $$
 | STT | Lỗi sai thường gặp | Nguyên nhân gốc rễ | Cách khắc phục |
 |---|---|---|---|
 | 1 | Áp dụng Rolle trên $[a, b]$ khi chỉ biết $f$ khả vi trên $(a, b)$ mà quên kiểm tra liên tục tại mút $a, b$ | Bỏ sót giả thiết liên tục trên đoạn đóng $[a, b]$ | Luôn nêu rõ: "$g$ liên tục trên $[a, b]$ và khả vi trên $(a, b)$" |
-| 2 | Ở Bài 2 lấy $\arcsin(f(x))$ trên $[-\frac{\pi}{2}, \frac{\pi}{2}]$ mà quên hàm $\arcsin u$ không khả vi tại $u = \pm 1$ | Chưa tách trường hợp $|f(x_0)| = 1$ tại điểm trong | Tách riêng trường hợp $\exists x_0 \in (-\frac{\pi}{2}, \frac{\pi}{2}): |f(x_0)| = 1$ bằng Định lý Fermat trước |
+| 2 | Ở Bài 2 lấy $\arcsin(f(x))$ trên $[-\frac{\pi}{2}, \frac{\pi}{2}]$ mà quên hàm $\arcsin u$ không khả vi tại $u = \pm 1$ | Chưa tách trường hợp $\vert f(x_0)\vert = 1$ tại điểm trong | Tách riêng trường hợp $\exists x_0 \in (-\frac{\pi}{2}, \frac{\pi}{2}): \vert f(x_0)\vert = 1$ bằng Định lý Fermat trước |
 | 3 | Nhầm chiều chặn số nghiệm của Rolle: $f^{(k)}$ có $r$ nghiệm $\implies f$ có $r - k$ nghiệm | Đảo ngược chiều bất đẳng thức của Rolle | Nhớ quy tắc: đạo hàm làm **giảm** tối đa 1 nghiệm mỗi lần ($Z(f) \le Z(f^{(k)}) + k$) |
 
 ---

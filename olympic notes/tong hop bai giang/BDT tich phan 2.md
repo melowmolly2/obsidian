@@ -32,12 +32,12 @@ author: TOANMATH.com (Tổng hợp các kỳ thi Olympic)
 | Bất đẳng thức | Công thức | Điều kiện |
 |--------------|-----------|-----------|
 | **Cauchy-Schwarz (Bunyakovsky)** | $\left(\int_a^b f(x)g(x)dx\right)^2 \le \int_a^b f^2(x)dx \int_a^b g^2(x)dx$ | $f,g \in C[a,b]$ |
-| **Hölder** | $\int_a^b |f(x)g(x)|dx \le \left(\int_a^b |f|^p\right)^{1/p} \left(\int_a^b |g|^q\right)^{1/q}$ | $\frac1p+\frac1q=1, p,q>1$ |
-| **Minkowski** | $\left(\int_a^b |f+g|^p\right)^{1/p} \le \left(\int_a^b |f|^p\right)^{1/p} + \left(\int_a^b |g|^p\right)^{1/p}$ | $p \ge 1$ |
+| **Hölder** | $\int_a^b \vert f(x)g(x)\vert dx \le \left(\int_a^b \vert f\vert^p\right)^{1/p} \left(\int_a^b \vert g\vert^q\right)^{1/q}$ | $\frac1p+\frac1q=1, p,q>1$ |
+| **Minkowski** | $\left(\int_a^b \vert f+g\vert^p\right)^{1/p} \le \left(\int_a^b \vert f\vert^p\right)^{1/p} + \left(\int_a^b \vert g\vert^p\right)^{1/p}$ | $p \ge 1$ |
 | **Jensen** | $\phi\left(\frac{\int_a^b f}{b-a}\right) \le \frac{\int_a^b \phi(f)}{b-a}$ | $\phi$ lồi (convex) |
 | **Chebyshev** | $\int_a^b fg \ge \frac1{b-a}\int_a^b f \int_a^b g$ | $f,g$ cùng đơn điệu |
 | **Young** | $ab \le \frac{a^p}p + \frac{b^q}q$ | $\frac1p+\frac1q=1$ |
-| **Grüss** | $\left|\int fg - \frac1{b-a}\int f\int g\right| \le \frac14(M-m)(N-n)$ | $m\le f\le M, n\le g\le N$ |
+| **Grüss** | $\left\vert\int fg - \frac1{b-a}\int f\int g\right\vert \le \frac14(M-m)(N-n)$ | $m\le f\le M, n\le g\le N$ |
 
 ### 2. Bất Đẳng Thức Có Đạo Hàm (Rất Quan Trọng!)
 
@@ -45,7 +45,7 @@ author: TOANMATH.com (Tổng hợp các kỳ thi Olympic)
 |-----|-----------|-----------|
 | **Wirtinger / Poincaré** | $\int_0^1 f^2(x)dx \le \frac1{\pi^2}\int_0^1 f'^2(x)dx$ | $f \in C^1[0,1], f(0)=f(1)=0$ |
 | **Wirtinger dạng khác** | $\int_0^1 f^2(x)dx \le \frac1{\pi^2}\int_0^1 f'^2(x)dx$ | $f \in C^1[0,1], \int_0^1 f = 0$ |
-| **Opial** | $\int_0^a |f(x)f'(x)|dx \le \frac a2 \int_0^a f'^2(x)dx$ | $f(0)=0$ |
+| **Opial** | $\int_0^a \vert f(x)f'(x)\vert dx \le \frac a2 \int_0^a f'^2(x)dx$ | $f(0)=0$ |
 | **Hardy** | $\int_0^\infty \left(\frac1x\int_0^x f(t)dt\right)^p dx \le \left(\frac p{p-1}\right)^p \int_0^\infty f^p(x)dx$ | $p>1, f\ge0$ |
 
 ### 3. Các Kỹ Thuật Chứng Minh Thường Dùng
@@ -162,14 +162,14 @@ author: TOANMATH.com (Tổng hợp các kỳ thi Olympic)
 | # | Bất đẳng thức | Công thức | Ghi chú |
 |---|---------------|-----------|---------|
 | 1 | **Cauchy-Schwarz** | $(\int fg)^2 \le \int f^2 \int g^2$ | Dùng 80% bài |
-| 2 | **Hölder** | $\int |fg| \le \|f\|_p \|g\|_q$ | $\frac1p+\frac1q=1$ |
+| 2 | **Hölder** | $\int \vert fg\vert \le \|f\|_p \|g\|_q$ | $\frac1p+\frac1q=1$ |
 | 3 | **Wirtinger** | $\int_0^1 f^2 \le \frac1{\pi^2}\int_0^1 f'^2$ | $f(0)=f(1)=0$ |
 | 4 | **Jensen** | $\phi(\int f) \le \int \phi(f)$ | $\phi$ lồi |
 | 5 | **Chebyshev** | $\int fg \ge \frac1{b-a}\int f \int g$ | Cùng đơn điệu |
 | 6 | **Minkowski** | $\|f+g\|_p \le \|f\|_p + \|g\|_p$ | Bất đẳng thức tam giác $L^p$ |
 | 7 | **Young** | $ab \le \frac{a^p}p + \frac{b^q}q$ | Tách tích phân |
-| 8 | **Opial** | $\int_0^a |ff'| \le \frac a2 \int_0^a f'^2$ | $f(0)=0$ |
-| 9 | **Grüss** | $|\int fg - \frac1{b-a}\int f\int g| \le \frac14(M-m)(N-n)$ | Chặn $f,g$ |
+| 8 | **Opial** | $\int_0^a \vert ff'\vert \le \frac a2 \int_0^a f'^2$ | $f(0)=0$ |
+| 9 | **Grüss** | $\vert\int fg - \frac1{b-a}\int f\int g\vert \le \frac14(M-m)(N-n)$ | Chặn $f,g$ |
 | 10 | **Cauchy-Schwarz biến thể** | $\int f^2 \ge \frac{(\int f)^2}{b-a}$ | $g=1$ |
 
 ### 2. Các Mẹo Nhỏ "Thần Thánh"
@@ -177,7 +177,7 @@ author: TOANMATH.com (Tổng hợp các kỳ thi Olympic)
 |-----|-----------|----------|
 | **Hàm phụ** | $h(x) = f(x) - \lambda g(x)$, chọn $\lambda = \frac{\int fg}{\int g^2}$ | CMR $\int f^2 \ge C(\int gf)^2$ |
 | **Đổi biến $x \to a+b-x$** | $\int_a^b f(x)dx = \int_a^b f(a+b-x)dx$ | Hàm đối xứng, $\ln, \arctan$ |
-| **Tích phân từng phần** | $\int fg' = fg|_a^b - \int f'g$ | Có đạo hàm, chuyển $f'$ sang $g'$ |
+| **Tích phân từng phần** | $\int fg' = fg\vert_a^b - \int f'g$ | Có đạo hàm, chuyển $f'$ sang $g'$ |
 | **Chuẩn hóa** | $\int f = 1 \Rightarrow$ dùng Cauchy với $\sqrt{f}$ | Bài 1999, 2011 B5 |
 | **Fourier sine** | $f(x) = \sum a_n\sin(n\pi x)$ | $f(0)=f(1)=0$ |
 

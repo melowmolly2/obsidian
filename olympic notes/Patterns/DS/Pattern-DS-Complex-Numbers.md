@@ -40,15 +40,15 @@ related:
 ## 2. CÁC CÔNG THỨC CỐT LÕI (CHEATSHEET ĐẦY ĐỦ)
 
 ### 2.1. Đại số cơ bản
-| Phép toán     | Công thức                                          | Ghi chú                                                                          |                   |                       |
-| ------------- | -------------------------------------------------- | -------------------------------------------------------------------------------- | ----------------- | --------------------- |
-| Cộng          | $(a+bi) + (c+di) = (a+c) + (b+d)i$                 |                                                                                  |                   |                       |
-| Trừ           | $(a+bi) - (c+di) = (a-c) + (b-d)i$                 |                                                                                  |                   |                       |
-| Nhân          | $(a+bi)(c+di) = (ac-bd) + (ad+bc)i$                |                                                                                  |                   |                       |
-| Chia          | $\frac{a+bi}{c+di} = \frac{(a+bi)(c-di)}{c^2+d^2}$ | Nhân tử & mẫu cho liên hợp mẫu                                                   |                   |                       |
-| Môđun         | $                                                  | a+bi                                                                             | = \sqrt{a^2+b^2}$ | Khoảng cách đến gốc   |
-| Liên hợp      | $\overline{a+bi} = a-bi$                           | $\overline{z_1+z_2}=\bar{z}_1+\bar{z}_2$, $\overline{z_1z_2}=\bar{z}_1\bar{z}_2$ |                   |                       |
-| Tích liên hợp | $z\bar{z} =                                        | z                                                                                | ^2$               | Quan trọng để xóa mẫu |
+| Phép toán     | Công thức                                          | Ghi chú                                                                          |
+| ------------- | -------------------------------------------------- | -------------------------------------------------------------------------------- |
+| Cộng          | $(a+bi) + (c+di) = (a+c) + (b+d)i$                 |                                                                                  |
+| Trừ           | $(a+bi) - (c+di) = (a-c) + (b-d)i$                 |                                                                                  |
+| Nhân          | $(a+bi)(c+di) = (ac-bd) + (ad+bc)i$                |                                                                                  |
+| Chia          | $\frac{a+bi}{c+di} = \frac{(a+bi)(c-di)}{c^2+d^2}$ | Nhân tử & mẫu cho liên hợp mẫu                                                   |
+| Môđun         | $\vert a+bi\vert = \sqrt{a^2+b^2}$                 | Khoảng cách đến gốc                                                              |
+| Liên hợp      | $\overline{a+bi} = a-bi$                           | $\overline{z_1+z_2}=\bar{z}_1+\bar{z}_2$, $\overline{z_1z_2}=\bar{z}_1\bar{z}_2$ |
+| Tích liên hợp | $z\bar{z} = \vert z\vert^2$                        | Quan trọng để xóa mẫu                                                            |
 
 ### 2.2. Biểu diễn lượng giác & Mũ
 Cho $z = x + iy \neq 0$:
@@ -86,15 +86,15 @@ Có **đúng $n$ giá trị** phân biệt. Gốc đơn vị bậc $n$: $\vareps
 
 ### 2.4. Hình học mặt phẳng phức (Gauss/Argand)
 
-| Đối tượng                               | Phương trình / Biểu diễn                                                                                                       | Ý nghĩa                                                               |      |     |
-| --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------- | ---- | --- |
-| **Đường thẳng** qua $z_1, z_2$          | $\frac{z - z_1}{z_2 - z_1} \in \mathbb{R}$ hay $\frac{z - z_1}{\bar{z} - \bar{z}_1} = \frac{z_2 - z_1}{\bar{z}_2 - \bar{z}_1}$ | 3 điểm thẳng hàng $\iff$ $\frac{z_3 - z_1}{z_2 - z_1} \in \mathbb{R}$ |      |     |
-| **Đường tròn** tâm $z_0$, bán kính $R$  | $                                                                                                                              | z - z_0                                                               | = R$ |     |
-| **Đường tròn** đường kính $z_1, z_2$    | $\frac{z - z_1}{z - z_2} \in i\mathbb{R}$ (thuần ảo) hay $\arg\frac{z - z_1}{z - z_2} = \pm\frac{\pi}{2}$                      | Góc nội tiếp chắn nửa đường tròn = $90^\circ$                         |      |     |
-| **Nửa đường tròn** (cung)               | $\arg\frac{z - z_1}{z - z_2} = \alpha$ ($0 < \alpha < \pi$)                                                                    | Cung khả thi góc $\alpha$                                             |      |     |
-| **Đường phân giác góc** $z_1, z_2, z_3$ | $\arg\frac{z - z_1}{z_2 - z_1} = \frac{1}{2}\arg\frac{z_3 - z_1}{z_2 - z_1}$                                                   |                                                                       |      |     |
-| **Khoảng cách** $z_1, z_2$              | $d(z_1, z_2) =                                                                                                                 | z_1 - z_2                                                             | $    |     |
-| **Góc** $\angle z_1 z_0 z_2$            | $\arg\frac{z_2 - z_0}{z_1 - z_0}$ (mod $2\pi$)                                                                                 |                                                                       |      |     |
+| Đối tượng                               | Phương trình / Biểu diễn                                                                                                       | Ý nghĩa                                                               |
+| --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------- |
+| **Đường thẳng** qua $z_1, z_2$          | $\frac{z - z_1}{z_2 - z_1} \in \mathbb{R}$ hay $\frac{z - z_1}{\bar{z} - \bar{z}_1} = \frac{z_2 - z_1}{\bar{z}_2 - \bar{z}_1}$ | 3 điểm thẳng hàng $\iff$ $\frac{z_3 - z_1}{z_2 - z_1} \in \mathbb{R}$ |
+| **Đường tròn** tâm $z_0$, bán kính $R$  | $\vert z - z_0\vert = R$                                                                                                       |                                                                       |
+| **Đường tròn** đường kính $z_1, z_2$    | $\frac{z - z_1}{z - z_2} \in i\mathbb{R}$ (thuần ảo) hay $\arg\frac{z - z_1}{z - z_2} = \pm\frac{\pi}{2}$                      | Góc nội tiếp chắn nửa đường tròn = $90^\circ$                         |
+| **Nửa đường tròn** (cung)               | $\arg\frac{z - z_1}{z - z_2} = \alpha$ ($0 < \alpha < \pi$)                                                                    | Cung khả thi góc $\alpha$                                             |
+| **Đường phân giác góc** $z_1, z_2, z_3$ | $\arg\frac{z - z_1}{z_2 - z_1} = \frac{1}{2}\arg\frac{z_3 - z_1}{z_2 - z_1}$                                                   |                                                                       |
+| **Khoảng cách** $z_1, z_2$              | $d(z_1, z_2) = \vert z_1 - z_2\vert$                                                                                           |                                                                       |
+| **Góc** $\angle z_1 z_0 z_2$            | $\arg\frac{z_2 - z_0}{z_1 - z_0}$ (mod $2\pi$)                                                                                 |                                                                       |
 
 **Tam giác đều**: $z_1, z_2, z_3$ tạo tam giác đều $\iff z_1^2 + z_2^2 + z_3^2 = z_1z_2 + z_2z_3 + z_3z_1$  
 $\iff \frac{z_1 - z_2}{z_3 - z_2} = e^{\pm i\pi/3}$ (quay $\pm 60^\circ$)

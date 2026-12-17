@@ -112,12 +112,12 @@ Quy trình 3 bước chuẩn đổi thứ tự tích phân:
 
 ### 2.5. Các Phép Biến Đổi Mặt Phẳng Kinh Điển Trong OLP
 
-| STT | Phép đổi biến | Công thức nghịch đảo | Định thức Jacobi $|J|$ | Ứng dụng tiêu biểu |
+| STT | Phép đổi biến | Công thức nghịch đảo | Định thức Jacobi $\vert J\vert$ | Ứng dụng tiêu biểu |
 |-----|---------------|----------------------|------------------------|---------------------|
-| **1** | **Xoay trục $45^\circ$** | $u = x + y, \ v = x - y$ | $x = \frac{u+v}{2}, y = \frac{u-v}{2} \implies |J| = \frac{1}{2}$ | Tích phân trên hình vuông quay $[0, 1]^2$, hàm chứa $(x+y)$ |
-| **2** | **Cắt tỉa tam giác** | $u = x + y, \ v = x$ | $x = v, y = u - v \implies |J| = 1$ | Miền tam giác $x, y \ge 0, x+y \le 1$, hàm phân thức $\frac{f(x+y)}{x+y}$ |
-| **3** | **Biến đổi Hyperbolic** | $u = xy, \ v = \frac{y}{x}$ | $x = \sqrt{u/v}, y = \sqrt{uv} \implies |J| = \frac{1}{2v}$ | Miền giới hạn bởi các nhánh hypebol $xy = c_1, xy = c_2$ và tia $y = k x$ |
-| **4** | **Phân rã Beta-Gamma** | $x = u v, \ y = u(1 - v)$ | $u = x + y, \ v = \frac{x}{x+y} \implies |J| = u$ | Chứng minh đẳng thức $\Gamma(p)\Gamma(q) = \Gamma(p+q)B(p, q)$ |
+| **1** | **Xoay trục $45^\circ$** | $u = x + y, \ v = x - y$ | $x = \frac{u+v}{2}, y = \frac{u-v}{2} \implies \vert J\vert = \frac{1}{2}$ | Tích phân trên hình vuông quay $[0, 1]^2$, hàm chứa $(x+y)$ |
+| **2** | **Cắt tỉa tam giác** | $u = x + y, \ v = x$ | $x = v, y = u - v \implies \vert J\vert = 1$ | Miền tam giác $x, y \ge 0, x+y \le 1$, hàm phân thức $\frac{f(x+y)}{x+y}$ |
+| **3** | **Biến đổi Hyperbolic** | $u = xy, \ v = \frac{y}{x}$ | $x = \sqrt{u/v}, y = \sqrt{uv} \implies \vert J\vert = \frac{1}{2v}$ | Miền giới hạn bởi các nhánh hypebol $xy = c_1, xy = c_2$ và tia $y = k x$ |
+| **4** | **Phân rã Beta-Gamma** | $x = u v, \ y = u(1 - v)$ | $u = x + y, \ v = \frac{x}{x+y} \implies \vert J\vert = u$ | Chứng minh đẳng thức $\Gamma(p)\Gamma(q) = \Gamma(p+q)B(p, q)$ |
 
 ---
 

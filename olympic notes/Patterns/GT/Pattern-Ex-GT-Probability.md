@@ -26,11 +26,11 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | Kỷ yếu 2023 | GT Bảng A C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=24|OTSV2023_Ky_yeu.pdf]] | 24 | ⭐⭐⭐ | | | Ứng dụng CLT tính giới hạn xác suất |
-| 2 | Kỷ yếu 2022 | GT Bảng B C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=28|OTSV2022_Ky_yeu.pdf]] | 28 | ⭐⭐⭐ | | | Martingale và Định lý dừng Doob |
-| 3 | Kỷ yếu 2019 | GT Bảng A C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=18|OTSV2019_Ky_yeu.pdf]] | 18 | ⭐⭐⭐ | | | Kỳ vọng có điều kiện $E[X \mid X + Y]$ |
-| 4 | Kỷ yếu 2018 | GT Bảng B C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=14|OTSV2018_Ky_yeu.pdf]] | 14 | ⭐⭐ | | | Luật Số Lớn tính giới hạn tích phân đa biến |
-| 5 | `Tai Lieu Giai Tich.pdf` | Bất đẳng thức Chebyshev và luật số lớn yếu | [[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=110|Tai Lieu Giai Tich.pdf]] | 110 | ⭐⭐ | | | Đánh giá xác suất độ lệch |
+| 1 | Kỷ yếu 2023 | GT Bảng A C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=24\|OTSV2023_Ky_yeu.pdf]] | 24 | ⭐⭐⭐ | | | Ứng dụng CLT tính giới hạn xác suất |
+| 2 | Kỷ yếu 2022 | GT Bảng B C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=28\|OTSV2022_Ky_yeu.pdf]] | 28 | ⭐⭐⭐ | | | Martingale và Định lý dừng Doob |
+| 3 | Kỷ yếu 2019 | GT Bảng A C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=18\|OTSV2019_Ky_yeu.pdf]] | 18 | ⭐⭐⭐ | | | Kỳ vọng có điều kiện $E[X \mid X + Y]$ |
+| 4 | Kỷ yếu 2018 | GT Bảng B C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=14\|OTSV2018_Ky_yeu.pdf]] | 14 | ⭐⭐ | | | Luật Số Lớn tính giới hạn tích phân đa biến |
+| 5 | `Tai Lieu Giai Tich.pdf` | Bất đẳng thức Chebyshev và luật số lớn yếu | [[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=110\|Tai Lieu Giai Tich.pdf]] | 110 | ⭐⭐ | | | Đánh giá xác suất độ lệch |
 | 6 | Tuyển tập OLP | Giới hạn tiệm cận của giá trị cực đại $\frac{\max X_i}{\ln n} \to 1$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Phân phối cực trị Gumbel |
 | 7 | Tuyển tập OLP | Tính $\lim_{n \to \infty} e^{-n} \sum_{k=0}^n \frac{n^k}{k!} = \frac{1}{2}$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | CLT cho chuỗi Poisson |
 | 8 | Tuyển tập OLP | Quá trình ngẫu nhiên và thời gian dừng phá sản | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Bước ngẫu nhiên đối xứng |
@@ -178,7 +178,7 @@ $$ \tau = \inf\{n \ge 0 \mid S_n = a \text{ hoặc } S_n = -b\} $$
 | **Giới hạn tổng tổ hợp/chuỗi** | CLT Lindeberg-Lévy | Chuẩn hóa $\frac{S_n - n\mu}{\sigma\sqrt{n}}$ rồi đưa về phân phối Gauss $\Phi(x)$ |
 | **Bài toán cờ bạc dừng** | Martingale & Doob's OST | Thiết lập hai martingale $S_n$ và $S_n^2 - n$ |
 | **Kỳ vọng có điều kiện** | Tính chất tháp & Đối xứng | Khai thác tính bình đẳng $E[X \mid X+Y] = E[Y \mid X+Y]$ |
-| **Đánh giá xác suất đuôi** | BĐT Markov & Chebyshev | Dùng $P(|X - \mu| \ge \epsilon) \le \frac{\sigma^2}{\epsilon^2}$ |
+| **Đánh giá xác suất đuôi** | BĐT Markov & Chebyshev | Dùng $P(\vert X - \mu\vert \ge \epsilon) \le \frac{\sigma^2}{\epsilon^2}$ |
 
 ---
 
@@ -201,9 +201,9 @@ $$ \tau = \inf\{n \ge 0 \mid S_n = a \text{ hoặc } S_n = -b\} $$
 | STT | Lỗi sai đã gặp | Nguyên nhân gốc rễ | Biện pháp khắc phục |
 |-----|----------------|---------------------|----------------------|
 | 1 | Áp dụng CLT khi biến ngẫu nhiên không có phương sai hữu hạn | Quên kiểm tra $\operatorname{Var}(X) < \infty$ | CLT chỉ áp dụng khi $\sigma^2 < \infty$ (phân phối Cauchy không áp dụng được) |
-| 2 | Áp dụng Định lý Dừng Doob mà không kiểm tra tính bị chặn | Nhầm tưởng OST luôn đúng | Phải kiểm tra $P(\tau \le N) = 1$ hoặc $|M_n|$ bị chặn đều |
+| 2 | Áp dụng Định lý Dừng Doob mà không kiểm tra tính bị chặn | Nhầm tưởng OST luôn đúng | Phải kiểm tra $P(\tau \le N) = 1$ hoặc $\vert M_n\vert$ bị chặn đều |
 | 3 | Nhầm thứ tự điều kiện trong tính chất tháp | Viết ngược $E[E[X \mid \mathcal{H}] \mid \mathcal{G}]$ | Quy tắc: "Đại số nhỏ hơn luôn chiến thắng": $E[E[X \mid \mathcal{G}] \mid \mathcal{H}] = E[X \mid \mathcal{H}]$ với $\mathcal{H} \subset \mathcal{G}$ |
-| 4 | Đánh giá xác suất đuôi bằng Chebyshev quá lỏng | Không chuyển sang hàm mũ | Dùng kỹ thuật Chernơff / Hoeffding $E[e^{\lambda X}]$ để thu được chặn mũ $|\exp(-\epsilon^2)|$ |
+| 4 | Đánh giá xác suất đuôi bằng Chebyshev quá lỏng | Không chuyển sang hàm mũ | Dùng kỹ thuật Chernơff / Hoeffding $E[e^{\lambda X}]$ để thu được chặn mũ $\vert\exp(-\epsilon^2)\vert$ |
 
 ---
 

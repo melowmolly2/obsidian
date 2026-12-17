@@ -34,7 +34,7 @@ Một văn phạm gồm bộ bốn $G = (V, T, S, P)$:
 | Loại | Tên văn phạm & Ngôn ngữ | Ràng buộc luật sinh $\alpha \to \beta$ | Mô hình máy đoán nhận |
 |---|---|---|---|
 | **Loại 0** | Không hạn chế (Recursively Enumerable) | $\alpha \to \beta$ tự do ($\alpha$ có $\ge 1$ ký hiệu không kết thúc) | **Máy Turing (TM)** |
-| **Loại 1** | Nhạy ngữ cảnh (Context-Sensitive) | $|\alpha| \le |\beta|$ (trừ $S \to \lambda$ nếu $S$ không ở vế phải) | **Automat giới hạn tuyến tính (LBA)** |
+| **Loại 1** | Nhạy ngữ cảnh (Context-Sensitive) | $\vert\alpha\vert \le \vert\beta\vert$ (trừ $S \to \lambda$ nếu $S$ không ở vế phải) | **Automat giới hạn tuyến tính (LBA)** |
 | **Loại 2** | **Phi ngữ cảnh (Context-Free — CFG)** | $\alpha = A \in N$ (vế trái chỉ là **1 biến đơn**) | **Máy đẩy xuống (PDA)** |
 | **Loại 3** | **Chính quy (Regular)** | $A \to aB$ hoặc $A \to a$ (tuyến tính phải), hay $A \to Ba$ hoặc $A \to a$ ($A, B \in N, a \in T$ hoặc $S \to \lambda$) | **Automat hữu hạn (DFA / NFA)** |
 

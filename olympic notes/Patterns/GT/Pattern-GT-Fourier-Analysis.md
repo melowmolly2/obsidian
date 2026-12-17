@@ -55,7 +55,7 @@ $$ f(x) = \int_{\mathbb{R}^d} \hat{f}(\xi) e^{2\pi i x \cdot \xi} d\xi $$
 |----------------------|---------------------------------------|-------------------|
 | **Tịnh tiến (Translation)** | Nhân pha (Phase modulation) | $\mathcal{F}[f(x - x_0)](\xi) = e^{-2\pi i x_0 \cdot \xi} \hat{f}(\xi)$ |
 | **Điều biến (Modulation)** | Dịch chuyển tần số | $\mathcal{F}[e^{2\pi i \xi_0 \cdot x} f(x)](\xi) = \hat{f}(\xi - \xi_0)$ |
-| **Co giãn tỷ lệ (Dilation)** | Co giãn nghịch đảo biên độ | $\mathcal{F}[f(ax)](\xi) = \frac{1}{|a|^d} \hat{f}\left( \frac{\xi}{a} \right)$ ($a \neq 0$) |
+| **Co giãn tỷ lệ (Dilation)** | Co giãn nghịch đảo biên độ | $\mathcal{F}[f(ax)](\xi) = \frac{1}{\vert a\vert^d} \hat{f}\left( \frac{\xi}{a} \right)$ ($a \neq 0$) |
 | **Đạo hàm (Differentiation)** | Nhân đa thức đại số | $\mathcal{F}[\partial_{x_j} f](\xi) = 2\pi i \xi_j \hat{f}(\xi)$ |
 | **Nhân với biến số ($x_j$)** | Đạo hàm theo tần số | $\mathcal{F}[x_j f(x)](\xi) = -\frac{1}{2\pi i} \partial_{\xi_j} \hat{f}(\xi)$ |
 | **Liên hợp phức (Conjugation)** | Đảo dấu biến và liên hợp | $\mathcal{F}[\overline{f(x)}](\xi) = \overline{\hat{f}(-\xi)}$ |
@@ -89,8 +89,8 @@ Vì $L^1 \cap L^2$ trù mật trong $L^2$, toán tử biến đổi Fourier đư
 |-------------------------------------|----------------------------|---------------------|
 | $e^{-\pi x^2}$ (Hàm Gauss chuẩn) | $e^{-\pi \xi^2}$ | Hàm riêng của toán tử Fourier với giá trị riêng 1 |
 | $e^{-a x^2}$ ($a > 0$) | $\sqrt{\frac{\pi}{a}} e^{-\frac{\pi^2 \xi^2}{a}}$ | Hạt nhân truyền nhiệt Gauss-Weierstrass |
-| $e^{-a|x|}$ ($a > 0$) | $\frac{2a}{a^2 + 4\pi^2 \xi^2}$ | Phân phối Cauchy / Hạt nhân Poisson |
-| $\frac{1}{x^2 + a^2}$ ($a > 0$) | $\frac{\pi}{a} e^{-2\pi a |\xi|}$ | Cặp biến đổi đối ngẫu của hàm Poisson |
+| $e^{-a\vert x\vert}$ ($a > 0$) | $\frac{2a}{a^2 + 4\pi^2 \xi^2}$ | Phân phối Cauchy / Hạt nhân Poisson |
+| $\frac{1}{x^2 + a^2}$ ($a > 0$) | $\frac{\pi}{a} e^{-2\pi a \vert\xi\vert}$ | Cặp biến đổi đối ngẫu của hàm Poisson |
 | $\mathbf{1}_{[-a, a]}(x)$ (Hàm chữ nhật) | $\frac{\sin(2\pi a \xi)}{\pi \xi} = 2a \, \text{sinc}(2\pi a \xi)$ | Tích phân Dirichlet kinh điển |
 | $\frac{\sin(ax)}{\pi x}$ | $\mathbf{1}_{[-a/(2\pi), a/(2\pi)]}(\xi)$ | Bộ lọc thông thấp lý tưởng |
 
@@ -100,8 +100,8 @@ Vì $L^1 \cap L^2$ trù mật trong $L^2$, toán tử biến đổi Fourier đư
 
 | Bước | Hành động | Chi tiết kỹ thuật |
 |------|-----------|-------------------|
-| 1 | **Lấy biến đổi Fourier theo biến không gian $x$** | Đặt $\hat{u}(\xi, t) = \mathcal{F}_x[u(x, t)]$. Đạo hàm không gian chuyển thành phép nhân: $\Delta_x u \mapsto -4\pi^2 |\xi|^2 \hat{u}$. |
-| 2 | **Giải phương trình vi phân thường (ODE) theo biến thời gian $t$** | PDE biến thành ODE tuyến tính cấp 1 hoặc cấp 2 theo $t$. Nghiệm tổng quát: $\hat{u}(\xi, t) = \hat{u}(\xi, 0) e^{-4\pi^2 |\xi|^2 t}$. |
+| 1 | **Lấy biến đổi Fourier theo biến không gian $x$** | Đặt $\hat{u}(\xi, t) = \mathcal{F}_x[u(x, t)]$. Đạo hàm không gian chuyển thành phép nhân: $\Delta_x u \mapsto -4\pi^2 \vert\xi\vert^2 \hat{u}$. |
+| 2 | **Giải phương trình vi phân thường (ODE) theo biến thời gian $t$** | PDE biến thành ODE tuyến tính cấp 1 hoặc cấp 2 theo $t$. Nghiệm tổng quát: $\hat{u}(\xi, t) = \hat{u}(\xi, 0) e^{-4\pi^2 \vert\xi\vert^2 t}$. |
 | 3 | **Nhận dạng nghiệm dưới dạng tích của hai ảnh Fourier** | Viết $\hat{u}(\xi, t) = \hat{f}(\xi) \cdot \hat{K}_t(\xi)$, trong đó $K_t(x)$ là nghiệm cơ bản (fundamental solution). |
 | 4 | **Áp dụng Định lý Tích chập để lấy biến đổi ngược** | $u(x, t) = (f * K_t)(x) = \int_{\mathbb{R}^d} f(y) K_t(x - y) dy$. |
 

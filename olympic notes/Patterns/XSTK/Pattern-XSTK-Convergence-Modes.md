@@ -74,7 +74,7 @@ $$\phi_X(t) = E[e^{itX}] = \int e^{itx} dF_X(x)$$
 | $Exp(\lambda)$ | $\frac{\lambda}{\lambda - it}$ |
 | $Gamma(\alpha,\lambda)$ | $(\frac{\lambda}{\lambda-it})^\alpha$ |
 | $Uniform(a,b)$ | $\frac{e^{itb}-e^{ita}}{it(b-a)}$ |
-| $Cauchy(0,1)$ | $e^{-|t|}$ |
+| $Cauchy(0,1)$ | $e^{-\vert t\vert}$ |
 
 ### Martingale (cơ bản)
 $(X_n, \mathcal{F}_n)$ martingale $\Leftrightarrow$ $E[|X_n|] < \infty$, $E[X_{n+1}|\mathcal{F}_n] = X_n$.
@@ -90,9 +90,9 @@ $(X_n, \mathcal{F}_n)$ martingale $\Leftrightarrow$ $E[|X_n|] < \infty$, $E[X_{n
 |------|-----------|-------|
 | 1 | Xác định chế độ hội tụ cần chứng minh | a.s. / prob / dist / $L^p$ |
 | 2 | Dùng định nghĩa hoặc định lý đã biết | Borel-Cantelli cho a.s., Chebyshev cho prob |
-| 3 | LLN/CLT: check điều kiện i.i.d., moment | $E|X|<\infty$ cho LLN, $Var<\infty$ cho CLT |
+| 3 | LLN/CLT: check điều kiện i.i.d., moment | $E\vert X\vert<\infty$ cho LLN, $Var<\infty$ cho CLT |
 | 4 | Hàm đặc trưng: tính $\phi_X$, nhận dạng phân phối | $\phi_{X+Y}=\phi_X\phi_Y$ nếu độc lập |
-| 5 | Martingale: check $E[X_{n+1}|\mathcal{F}_n] = X_n$ | Doob inequality, optional stopping |
+| 5 | Martingale: check $E[X_{n+1}\mid \mathcal{F}_n] = X_n$ | Doob inequality, optional stopping |
 
 > [!tip] **Shortcut**
 > - a.s.: dùng Borel-Cantelli ($\sum P(|X_n-X|>\epsilon) < \infty \Rightarrow$ a.s.)

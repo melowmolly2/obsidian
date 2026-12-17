@@ -48,10 +48,10 @@ related:
 | Không gian | Metric / Chuẩn sinh ra | Tính đầy đủ (Hoàn chỉnh)? | Giải thích / Ghi chú |
 |------------|------------------------|---------------------------|----------------------|
 | $\mathbb{R}^n$ | Chuẩn Euclid $\|x\|_2 = \sqrt{\sum x_i^2}$ | **Đầy đủ** | Không gian Banach hữu hạn chiều |
-| $\mathbb{Q}$ | Metric Euclid $d(x, y) = |x - y|$ | **Không đầy đủ** | Dãy số hữu tỉ xấp xỉ $\sqrt{2}$ là Cauchy nhưng không có giới hạn trong $\mathbb{Q}$ |
-| $C([a, b])$ | Chuẩn hội tụ đều $\|f\|_\infty = \max |f(x)|$ | **Đầy đủ** | Giới hạn đều của dãy hàm liên tục là hàm liên tục |
-| $C([0, 1])$ | Chuẩn tích phân $\|f\|_1 = \int_0^1 |f(t)| dt$ | **Không đầy đủ** | Dãy hàm liên tục trơn dốc xấp xỉ hàm bước nhảy gián đoạn |
-| $l^p$ ($1 \le p \le \infty$) | Chuẩn dãy số $\|x\|_p = (\sum |x_i|^p)^{1/p}$ | **Đầy đủ** | Không gian Banach kinh điển |
+| $\mathbb{Q}$ | Metric Euclid $d(x, y) = \vert x - y\vert$ | **Không đầy đủ** | Dãy số hữu tỉ xấp xỉ $\sqrt{2}$ là Cauchy nhưng không có giới hạn trong $\mathbb{Q}$ |
+| $C([a, b])$ | Chuẩn hội tụ đều $\|f\|_\infty = \max \vert f(x)\vert$ | **Đầy đủ** | Giới hạn đều của dãy hàm liên tục là hàm liên tục |
+| $C([0, 1])$ | Chuẩn tích phân $\|f\|_1 = \int_0^1 \vert f(t)\vert dt$ | **Không đầy đủ** | Dãy hàm liên tục trơn dốc xấp xỉ hàm bước nhảy gián đoạn |
+| $l^p$ ($1 \le p \le \infty$) | Chuẩn dãy số $\|x\|_p = (\sum \vert x_i\vert^p)^{1/p}$ | **Đầy đủ** | Không gian Banach kinh điển |
 
 ---
 

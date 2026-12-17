@@ -1,5 +1,5 @@
 ---
-tags: [olp, 2026, lectures, exercises, algebra, analysis, index]
+tags: [olp, olp-2026, lectures, exercises, algebra, analysis, index]
 folder: "2026"
 ---
 

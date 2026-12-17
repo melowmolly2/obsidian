@@ -31,7 +31,7 @@ author: Collection compiled March 28, 2011
 ### 1.1 Giới Hạn Dãy Số
 | Khái niệm | Định nghĩa |
 |-----------|------------|
-| **Hội tụ** | $\exists l \in \mathbb{R}: \forall \varepsilon > 0, \exists N: \forall n \ge N, |a_n - l| < \varepsilon$ |
+| **Hội tụ** | $\exists l \in \mathbb{R}: \forall \varepsilon > 0, \exists N: \forall n \ge N, \vert a_n - l\vert < \varepsilon$ |
 | **Phân kỳ** | Không hội tụ hoặc giới hạn $\pm\infty$ |
 | **Độ duy nhất** | Nếu $\lim a_n$ tồn tại $\Rightarrow$ duy nhất |
 
@@ -40,7 +40,7 @@ author: Collection compiled March 28, 2011
 |---------|----------|----------|
 | **Squeeze (Kẹp)** | $a_n \le b_n \le c_n$, $\lim a_n = \lim c_n = l \Rightarrow \lim b_n = l$ | $\frac{\sin n}{n}$, $\frac{\cos n}{n}$ |
 | **Monotone Convergence** | $(a_n)$ đơn điệu & bị chặn $\Rightarrow$ hội tụ | Dãy đệ quy $x_{n+1} = f(x_n)$ |
-| **Cauchy Criterion** | $\forall \varepsilon > 0, \exists N: \forall m,n \ge N, |a_m - a_n| < \varepsilon$ | Chứng minh hội tụ không cần giới hạn |
+| **Cauchy Criterion** | $\forall \varepsilon > 0, \exists N: \forall m,n \ge N, \vert a_m - a_n\vert < \varepsilon$ | Chứng minh hội tụ không cần giới hạn |
 | **Stolz-Cesàro** | $\lim \frac{a_n}{b_n} = \lim \frac{a_{n+1}-a_n}{b_{n+1}-b_n}$ ($b_n \nearrow \infty$) | Giới hạn dạng $\frac{\infty}{\infty}$ dãy số |
 | **Stolz-Cesàro (0/0)** | $\lim \frac{a_n}{b_n} = \lim \frac{a_{n+1}-a_n}{b_{n+1}-b_n}$ ($b_n \searrow 0$) | Giới hạn dạng $\frac{0}{0}$ dãy số |
 
@@ -171,7 +171,7 @@ author: Collection compiled March 28, 2011
 | **78** | $\lim_{x\to 0} \frac{\ln(\cos x)}{\ln(\cos 2x)}$ | Taylor $\to \frac14$ |
 | **79** | $\lim_{x\to 0} \frac{\sin(\ln(1+x)) - \ln(1+\sin x)}{x^3}$ | Taylor $\to \frac16$ |
 | **80** | $\lim_{x\to 0} \frac{\tan(\ln(1+x)) - \ln(1+\tan x)}{x^3}$ | Taylor $\to \frac12$ |
-| **81** | $\lim_{n\to\infty} \sum_{k=2}^n \frac1{k\ln k}$ | Tích phân $\int_2^\infty \frac{dx}{x\ln x} = \ln\ln x|_2^\infty = \infty$ |
+| **81** | $\lim_{n\to\infty} \sum_{k=2}^n \frac1{k\ln k}$ | Tích phân $\int_2^\infty \frac{dx}{x\ln x} = \ln\ln x\vert_2^\infty = \infty$ |
 | **82** | $\lim_{n\to\infty} \lim_{x\to 0} \frac{1+\sum_{k=1}^n \sin^2(kx)}{n^3x^2}$ | $\sin^2(kx) \sim k^2x^2$, $\sum k^2 = \frac{n(n+1)(2n+1)}6 \to \frac13$, $e^{1/3} = \sqrt[3]e$ |
 
 ---
@@ -218,7 +218,7 @@ author: Collection compiled March 28, 2011
 | $e^x$ | $1+x+\frac{x^2}2+\frac{x^3}6+\frac{x^4}{24}+\dots$ | Tùy bài |
 | $\sin x$ | $x-\frac{x^3}6+\frac{x^5}{120}-\dots$ | Lẻ |
 | $\cos x$ | $1-\frac{x^2}2+\frac{x^4}{24}-\dots$ | Chẵn |
-| $\ln(1+x)$ | $x-\frac{x^2}2+\frac{x^3}3-\frac{x^4}4+\dots$ | $|x|<1$ |
+| $\ln(1+x)$ | $x-\frac{x^2}2+\frac{x^3}3-\frac{x^4}4+\dots$ | $\vert x\vert<1$ |
 | $\tan x$ | $x+\frac{x^3}3+\frac{2x^5}{15}+\dots$ | Lẻ |
 | $\arcsin x$ | $x+\frac{x^3}6+\frac{3x^5}{40}+\dots$ | Lẻ |
 | $\arctan x$ | $x-\frac{x^3}3+\frac{x^5}5-\dots$ | Lẻ |

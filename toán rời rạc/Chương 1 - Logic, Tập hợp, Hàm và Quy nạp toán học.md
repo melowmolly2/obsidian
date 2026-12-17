@@ -60,9 +60,9 @@ tags:
 ### 2.2. Hàm ánh xạ $f: A \to B$
 | Tính chất | Định nghĩa toán học | Ý nghĩa đếm khi $A, B$ hữu hạn |
 |---|---|---|
-| **Đơn ánh (Injective / 1–1)** | $f(x_1) = f(x_2) \implies x_1 = x_2$ | $|A| \le |B|$ |
-| **Toàn ánh (Surjective / Onto)** | $\forall b \in B, \; \exists a \in A : f(a) = b$ | $|A| \ge |B|$ |
-| **Song ánh (Bijective)** | Vừa đơn ánh vừa toàn ánh $\implies$ tồn tại **hàm ngược $f^{-1}$** | $|A| = |B|$ |
+| **Đơn ánh (Injective / 1–1)** | $f(x_1) = f(x_2) \implies x_1 = x_2$ | $\vert A\vert \le \vert B\vert$ |
+| **Toàn ánh (Surjective / Onto)** | $\forall b \in B, \; \exists a \in A : f(a) = b$ | $\vert A\vert \ge \vert B\vert$ |
+| **Song ánh (Bijective)** | Vừa đơn ánh vừa toàn ánh $\implies$ tồn tại **hàm ngược $f^{-1}$** | $\vert A\vert = \vert B\vert$ |
 
 - **Lực lượng tập vô hạn (Cardinality):**
   - Tập **đếm được (Countable):** hữu hạn hoặc có song ánh tới $\mathbb{N}$ ($\mathbb{Z}$, $\mathbb{Q}$, tập hợp hữu hạn các xâu bit đều đếm được!).

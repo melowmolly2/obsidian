@@ -37,8 +37,8 @@ related:
 
 | Loại | Định nghĩa | Ký hiệu | Đặc điểm |
 |------|------------|---------|----------|
-| **Hội tụ điểm** (Pointwise) | $\forall x \in E, \forall \epsilon > 0, \exists N(x,\epsilon): n > N \Rightarrow |f_n(x) - f(x)| < \epsilon$ | $f_n \to f$ | $N$ phụ thuộc vào $x$ và $\epsilon$ |
-| **Hội tụ đều** (Uniform) | $\forall \epsilon > 0, \exists N(\epsilon): n > N \Rightarrow \sup_{x \in E} |f_n(x) - f(x)| < \epsilon$ | $f_n \rightrightarrows f$ | $N$ chỉ phụ thuộc vào $\epsilon$, **không phụ thuộc $x$** |
+| **Hội tụ điểm** (Pointwise) | $\forall x \in E, \forall \epsilon > 0, \exists N(x,\epsilon): n > N \Rightarrow \vert f_n(x) - f(x)\vert < \epsilon$ | $f_n \to f$ | $N$ phụ thuộc vào $x$ và $\epsilon$ |
+| **Hội tụ đều** (Uniform) | $\forall \epsilon > 0, \exists N(\epsilon): n > N \Rightarrow \sup_{x \in E} \vert f_n(x) - f(x)\vert < \epsilon$ | $f_n \rightrightarrows f$ | $N$ chỉ phụ thuộc vào $\epsilon$, **không phụ thuộc $x$** |
 
 > [!important] **Mối quan hệ quan trọng**
 > - Hội tụ đều $\Rightarrow$ Hội tụ điểm (luôn đúng)
@@ -104,8 +104,8 @@ Dãy $(f_n)$ hội tụ đều trên $E$ $\Leftrightarrow$ $\forall \epsilon > 0
 |------|-----------|------------------|
 | 1 | **Xác định tập xác định** $E$ của dãy/chuỗi hàm | $[a,b]$, $(a,b)$, $\mathbb{R}$... |
 | 2 | **Tìm hàm giới hạn điểm** $f(x) = \lim f_n(x)$ | Tính $\lim_{n\to\infty} f_n(x)$ cố định $x$ |
-| 3 | **Kiểm tra hội tụ đều** | $\sup_{x \in E} |f_n(x) - f(x)| \to 0$? |
-| 4 | **Nếu chuỗi hàm**: Dùng M-test | Tìm $M_n \ge \sup|f_n|$, kiểm tra $\sum M_n$ hội tụ |
+| 3 | **Kiểm tra hội tụ đều** | $\sup_{x \in E} \vert f_n(x) - f(x)\vert \to 0$? |
+| 4 | **Nếu chuỗi hàm**: Dùng M-test | Tìm $M_n \ge \sup\vert f_n\vert$, kiểm tra $\sum M_n$ hội tụ |
 | 5 | **Nếu M-test thất bại**: Dùng Dirichlet/Abel test | Kiểm tra tổng phần bị chặn, $b_n$ đơn điệu |
 | 6 | **Đổi limit - tích phân**: Kiểm tra điều kiện đủ | $f_n$ liên tục + hội tụ đều $\Rightarrow$ đổi được |
 | 7 | **Đổi limit - đạo hàm**: Kiểm tra điều kiện đủ | $f_n'$ hội tụ đều $\Rightarrow$ đổi được |

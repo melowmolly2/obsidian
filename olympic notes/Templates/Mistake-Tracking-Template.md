@@ -1,7 +1,6 @@
 ---
 title: "Sai lầm: {Mô tả ngắn} - {Chuyên đề}"
-date:
-  "{ date:YYYY-MM-DD }":
+date: "{{date:YYYY-MM-DD}}"
 tags:
   - OLP/sai-lam
   - OLP/{giai-tich|dai-so}

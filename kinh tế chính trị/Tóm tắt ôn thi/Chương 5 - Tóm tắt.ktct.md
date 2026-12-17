@@ -31,8 +31,8 @@ HƯỚNG XHCN   └── 5. Gắn TĂNG TRƯỞNG KT với TIẾN BỘ & CÔNG 
 
 ### Chi tiết 5 đặc trưng
 
-| # | Đặc trưng | Nội dung then chốt |
-|---|-----------|-------------------|
+| Đặc trưng | Nội dung then chốt |
+|-----------|-------------------|
 | **1. Mục tiêu** | Phát triển LLSX, xây dựng cơ sở VC-KT CNXH; Nâng cao đời sống; **"Dân giàu, nước mạnh, dân chủ, công bằng, văn minh"**. Khác TBCN: Mục đích tối thượng TBCN = LN thiểu số tư sản; VN = vì con người, ấm no hạnh phúc toàn thể nhân dân. |
 | **2. Sở hữu & Thành phần KT** | **Đa dạng hóa HTSH**: SH toàn dân, SH tập thể, SH tư nhân...<br>**Cơ cấu**: **KT NN (Vai trò chủ đạo, nắm ngành huyết mạch)** + **KT Tập thể (củng cố, Hợp tác xã kiểu mới)** = Nền tảng vững chắc KTQD.<br>**KT Tư nhân** = Động lực quan trọng.<br>**KT FDI** = Khuyến khích, phát huy ngoại lực, KH, TGTG.<br>→ Tất cả thành phần **bình đẳng trước PL, hợp tác & cạnh tranh lành mạnh**. |
 | **3. Quản lý KTE** | **Đảng CSVN lãnh đạo** (Cương lĩnh, đường lối, chủ trương, quyết sách chiến lược).<br>**NN pháp quyền XHCN quản lý** (PL, cơ chế, chính sách, chiến lược, quy hoạch, nguồn lực KTE NN; tôn trọng nguyên tắc thị trường).<br>**Nhân dân làm chủ & giám sát** (quyền làm chủ trực tiếp/gián tiếp qua tổ chức CT-XH). |

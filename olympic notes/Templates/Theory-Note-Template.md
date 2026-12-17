@@ -1,7 +1,6 @@
 ---
 title: "[Chuyên đề] - {Tên chuyên đề}"
-date:
-  "{ date:YYYY-MM-DD }":
+date: "{{date:YYYY-MM-DD}}"
 tags:
   - OLP/ly-thuyet
   - OLP/{giai-tich|dai-so}

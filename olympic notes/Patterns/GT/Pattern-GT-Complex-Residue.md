@@ -77,7 +77,7 @@ $$ \text{Res}(f, z_0) = c_{-1} = \frac{1}{2\pi i} \oint_{|z-z_0|=\rho} f(z) dz $
 
 | Loại tích phân | Contour sử dụng | Công thức/Kỹ thuật then chốt |
 |----------------|-----------------|------------------------------|
-| $\int_0^{2\pi} R(\cos\theta, \sin\theta) d\theta$ | Đường tròn đơn vị $|z| = 1$ | $z = e^{i\theta}, d\theta = \frac{dz}{iz}$, $\cos\theta = \frac{z^2+1}{2z}, \sin\theta = \frac{z^2-1}{2iz}$ |
+| $\int_0^{2\pi} R(\cos\theta, \sin\theta) d\theta$ | Đường tròn đơn vị $\vert z\vert = 1$ | $z = e^{i\theta}, d\theta = \frac{dz}{iz}$, $\cos\theta = \frac{z^2+1}{2z}, \sin\theta = \frac{z^2-1}{2iz}$ |
 | $\int_{-\infty}^\infty \frac{P(x)}{Q(x)} dx$ ($\deg Q \ge \deg P + 2$) | Nửa mặt phẳng trên: $[-R, R] \cup C_R$ | $2\pi i \sum_{\text{Im}(z_k)>0} \text{Res}(f, z_k)$ |
 | $\int_{-\infty}^\infty \frac{P(x)}{Q(x)} \cos(ax) dx$ ($a>0$) | Nửa mặt phẳng trên với hàm $f(z)e^{iaz}$ | Lấy phần thực $\text{Re}\left( 2\pi i \sum_{\text{Im}>0} \text{Res} \right)$ |
 | $\int_{-\infty}^\infty \frac{\sin x}{x} dx$ (kỳ dị tại $x=0$) | Nửa mặt phẳng trên khoét gốc tọa độ $C_\epsilon$ | $\int_{-\infty}^\infty = i\pi \text{Res}(f, 0)$ |
@@ -95,7 +95,7 @@ $$ \text{Res}(f, z_0) = c_{-1} = \frac{1}{2\pi i} \oint_{|z-z_0|=\rho} f(z) dz $
 | $\int_{-\infty}^\infty \frac{dx}{(1 + x^2)^2}$ | $\frac{\pi}{2}$ | Cực điểm bậc 2 tại $z = i$, thặng dư $\frac{1}{4i}$ |
 | $\int_{-\infty}^\infty \frac{\cos(ax)}{1 + x^2} dx$ ($a \ge 0$) | $\pi e^{-a}$ | Bổ đề Jordan, thặng dư tại $z = i$ của $\frac{e^{iaz}}{1+z^2}$ |
 | $\int_0^\infty \frac{\sin x}{x} dx$ | $\frac{\pi}{2}$ | Contour thụt lề quanh 0, hàm $\frac{e^{iz}}{z}$ |
-| $\int_0^{2\pi} \frac{d\theta}{a + b\cos\theta}$ ($a > |b| > 0$) | $\frac{2\pi}{\sqrt{a^2 - b^2}}$ | Cực điểm bên trong $|z|=1$ là nghiệm có môđun nhỏ |
+| $\int_0^{2\pi} \frac{d\theta}{a + b\cos\theta}$ ($a > \vert b\vert > 0$) | $\frac{2\pi}{\sqrt{a^2 - b^2}}$ | Cực điểm bên trong $\vert z\vert=1$ là nghiệm có môđun nhỏ |
 | $\int_0^\infty \frac{x^{p-1}}{1 + x} dx$ ($0 < p < 1$) | $\frac{\pi}{\sin(\pi p)}$ | Contour chìa khóa, vết cắt nhánh $[0, \infty)$ |
 | $\int_0^\infty \frac{\ln x}{1 + x^2} dx$ | $0$ | Dùng contour nửa đường tròn khoét 0, hoặc đổi biến $x = 1/t$ |
 | $\int_0^\infty \frac{(\ln x)^2}{1 + x^2} dx$ | $\frac{\pi^3}{8}$ | Nửa đường tròn khoét 0 với hàm $f(z) = \frac{(\text{Log } z)^2}{1+z^2}$ |

@@ -119,13 +119,13 @@ $$\frac{f(b)-f(a)}{g(b)-g(a)} = \frac{f'(\xi)}{g'(\xi)}$$
 | # | Tên | Công thức | Điều kiện | Ứng dụng Olympic |
 |---|-----|-----------|-----------|------------------|
 | 1 | **Cauchy-Schwarz (Bunyakovsky)** | $(\int fg)^2 \le \int f^2 \int g^2$ | $f,g \in L^2$ | ~80% bài BDT tích phân |
-| 2 | **Hölder** | $\int |fg| \le \|f\|_p \|g\|_q$ | $1/p+1/q=1$ | Lũy thừa $p \neq 2$ |
+| 2 | **Hölder** | $\int \vert fg\vert \le \|f\|_p \|g\|_q$ | $1/p+1/q=1$ | Lũy thừa $p \neq 2$ |
 | 3 | **Minkowski** | $\|f+g\|_p \le \|f\|_p + \|g\|_p$ | $p \ge 1$ | Bất đẳng thức tam giác $L^p$ |
 | 4 | **Jensen** | $\phi(\int f) \le \int \phi(f)$ | $\phi$ lồi | Hàm mũ, log, lũy thừa |
 | 5 | **Wirtinger / Poincaré** | $\int_0^1 f^2 \le \frac1{\pi^2}\int_0^1 f'^2$ | $f(0)=f(1)=0$ | Bài 3, 4, 2010 B5, 2011 B4 |
 | 6 | **Chebyshev** | $\int fg \ge \int f \int g$ | $f,g$ cùng đơn điệu | Sắp xếp, trọng số |
 | 7 | **Young** | $ab \le \frac{a^p}p + \frac{b^q}q$ | $1/p+1/q=1$ | Tách tích phân |
-| 8 | **Grüss** | $|\int fg - \int f \int g| \le \frac14(M-m)(N-n)$ | $m\le f\le M, n\le g\le N$ | Ước lượng sai số |
+| 8 | **Grüss** | $\vert\int fg - \int f \int g\vert \le \frac14(M-m)(N-n)$ | $m\le f\le M, n\le g\le N$ | Ước lượng sai số |
 
 ---
 

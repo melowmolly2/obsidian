@@ -59,7 +59,7 @@ related:
 | STT | Tên Bất đẳng thức | Giả thiết | Bất đẳng thức tường minh |
 |-----|-------------------|-----------|--------------------------|
 | **1** | **Markov** | $X \ge 0$, $\lambda > 0$ | $$ P(X \ge \lambda) \le \frac{E[X]}{\lambda} $$ |
-| **2** | **Chebyshev** | $X$ có kỳ vọng $\mu$ và phương sai $\sigma^2$, $\epsilon > 0$ | $$ P(|X - \mu| \ge \epsilon) \le \frac{\operatorname{Var}(X)}{\epsilon^2} $$ |
+| **2** | **Chebyshev** | $X$ có kỳ vọng $\mu$ và phương sai $\sigma^2$, $\epsilon > 0$ | $$ P(\vert X - \mu\vert \ge \epsilon) \le \frac{\operatorname{Var}(X)}{\epsilon^2} $$ |
 | **3** | **Jensen** | $g: \mathbb{R} \to \mathbb{R}$ lồi, $X$ khả tích | $$ g(E[X]) \le E[g(X)] $$ |
 | **4** | **Cauchy-Schwarz** | $X, Y \in L^2(P)$ | $$ (E[XY])^2 \le E[X^2] E[Y^2] $$ |
 | **5** | **Cantelli (Chebyshev một phía)** | $E[X] = 0, \operatorname{Var}(X) = \sigma^2, \lambda > 0$ | $$ P(X \ge \lambda) \le \frac{\sigma^2}{\sigma^2 + \lambda^2} $$ |
@@ -152,7 +152,7 @@ Cho $\{X_n\}_{n=1}^\infty$ là dãy các biến ngẫu nhiên độc lập cùng
 |-------------------------|------------------------------|-----------------|
 | $\lim_{n \to \infty} \int_0^1 \dots \int_0^1 f\left(\frac{x_1+\dots+x_n}{n}\right) dx_1 \dots dx_n$ | $X_i \sim \mathcal{U}(0, 1)$ độc lập, $E[X_1] = 1/2$ | Luật số lớn: $\frac{S_n}{n} \xrightarrow{P} \frac{1}{2} \implies$ Giới hạn $= f(1/2)$ |
 | $\lim_{n \to \infty} e^{-n} \sum_{k=0}^n \frac{n^k}{k!}$ | $S_n \sim \operatorname{Poisson}(n)$, $S_n = \sum_{i=1}^n X_i$ ($X_i \sim \operatorname{Poisson}(1)$) | CLT: $P(S_n \le n) = P\left(\frac{S_n - n}{\sqrt{n}} \le 0\right) \to \Phi(0) = \frac{1}{2}$ |
-| Đánh giá tích phân $\int |f(x)|^p dx$ | Kỳ vọng $E[|X|^p]$ với độ đo chuẩn hóa | Bất đẳng thức Jensen, Hölder trong không gian xác suất |
+| Đánh giá tích phân $\int \vert f(x)\vert^p dx$ | Kỳ vọng $E[\vert X\vert^p]$ với độ đo chuẩn hóa | Bất đẳng thức Jensen, Hölder trong không gian xác suất |
 | Dãy truy hồi xác suất cờ bạc dừng | Martingale bước ngẫu nhiên $S_n$ hoặc $S_n^2 - n$ | Định lý dừng tùy ý Doob: $E[S_\tau] = S_0$ |
 
 ---

@@ -47,8 +47,8 @@ Cho $V$ là không gian vector $n$ chiều trên trường $\mathbb{R}$.
 Trong một cơ sở chính tắc $\{e_1, \dots, e_n\}$ của $\mathbb{R}^n$, với $x = (x_1, \dots, x_n)^T$:
 $$ Q(x) = \sum_{i=1}^n \sum_{j=1}^n a_{ij} x_i x_j = \sum_{i=1}^n a_{ii} x_i^2 + 2 \sum_{1 \le i < j \le n} a_{ij} x_i x_j = x^T A x $$
 trong đó $A = (a_{ij}) \in M_n(\mathbb{R})$ là **ma trận đối xứng duy nhất** ($A = A^T$) liên kết với $Q$:
-- Phần tử trên đường chéo: $a_{ii} = $ hệ số của số hạng $x_i^2$.
-- Phần tử ngoài đường chéo ($i \neq j$): $a_{ij} = a_{ji} = \frac{1}{2} \times $ hệ số của số hạng tích chéo $x_i x_j$.
+- Phần tử trên đường chéo: $a_{ii} =$ hệ số của số hạng $x_i^2$.
+- Phần tử ngoài đường chéo ($i \neq j$): $a_{ij} = a_{ji} = \frac{1}{2} \times$ hệ số của số hạng tích chéo $x_i x_j$.
 
 ### 2.2. Quan hệ Tương hợp và Đổi Cơ sở
 Khi đổi sang cơ sở mới với ma trận chuyển cơ sở khả nghịch $C \in GL_n(\mathbb{R})$ ($x = C y$):

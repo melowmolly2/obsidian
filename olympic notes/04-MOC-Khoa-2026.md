@@ -147,24 +147,39 @@ Tuần 9-11: Làm đề OLP 2009-2023 (12 năm)
 ## 🔍 DATVIEW QUERIES
 
 ### Bài giảng theo tuần
-```dataview
-LIST FROM "olympic notes/2026/pdf_sources"
-WHERE contains(file.name, "tuần")
-SORT file.name ASC
+```dataviewjs
+const files = app.vault.getFiles()
+  .filter(f => f.path.startsWith("obsidian/olympic notes/2026/pdf_sources/") && f.extension === "pdf")
+  .filter(f => {
+    const n = f.name.toLowerCase();
+    return n.includes("tuần") || n.includes("tuan");
+  })
+  .sort((a, b) => a.name.localeCompare(b.name, "vi"));
+dv.list(files.map(f => dv.fileLink(f.path, false, f.basename)));
 ```
 
 ### Bài tập về nhà
-```dataview
-LIST FROM "olympic notes/2026/pdf_sources"
-WHERE contains(file.name, "btvn") OR contains(file.name, "bài tập")
-SORT file.name ASC
+```dataviewjs
+const files = app.vault.getFiles()
+  .filter(f => f.path.startsWith("obsidian/olympic notes/2026/pdf_sources/") && f.extension === "pdf")
+  .filter(f => {
+    const n = f.name.toLowerCase();
+    return n.includes("btvn") || n.includes("bài tập") || n.includes("baitap");
+  })
+  .sort((a, b) => a.name.localeCompare(b.name, "vi"));
+dv.list(files.map(f => dv.fileLink(f.path, false, f.basename)));
 ```
 
 ### Đáp án thi thử
-```dataview
-LIST FROM "olympic notes/2026/pdf_sources"
-WHERE contains(file.name, "đáp án") OR contains(file.name, "dap an")
-SORT file.name ASC
+```dataviewjs
+const files = app.vault.getFiles()
+  .filter(f => f.path.startsWith("obsidian/olympic notes/2026/pdf_sources/") && f.extension === "pdf")
+  .filter(f => {
+    const n = f.name.toLowerCase();
+    return n.includes("đáp án") || n.includes("dap an");
+  })
+  .sort((a, b) => a.name.localeCompare(b.name, "vi"));
+dv.list(files.map(f => dv.fileLink(f.path, false, f.basename)));
 ```
 
 ---

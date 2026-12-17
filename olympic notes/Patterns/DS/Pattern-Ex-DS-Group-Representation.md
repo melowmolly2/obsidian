@@ -28,11 +28,11 @@ related:
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
 | 1 | DS 2026 Tuần 4 | Bảng đặc trưng nhóm đối xứng $S_3$ | *(Chưa có PDF: `Đại trên lớp tuần 4 (Group Rep).pdf`)* | 5 | ⭐⭐⭐ | | | 3 lớp liên hợp, bậc 1, 1, 2 |
 | 2 | DS 2026 Tuần 4 | Phân rã tích tensor biểu diễn chuẩn $V \otimes V$ | *(Chưa có PDF: `Đại trên lớp tuần 4 (Group Rep).pdf`)* | 6 | ⭐⭐⭐ | | | Phân tích qua tích vô hướng đặc trưng |
-| 3 | Kỷ yếu 2023 | ĐS Bảng B C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=14|OTSV2023_Ky_yeu.pdf]] | 14 | ⭐⭐⭐ | | | Hệ thức trực giao hàng và cột |
-| 4 | Kỷ yếu 2022 | ĐS Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=18|OTSV2022_Ky_yeu.pdf]] | 18 | ⭐⭐⭐⭐ | | | Định lý Burnside về nhóm cấp $p^a q^b$ |
-| 5 | Kỷ yếu 2019 | ĐS Bảng B C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=14|OTSV2019_Ky_yeu.pdf]] | 14 | ⭐⭐⭐ | | | Bảng đặc trưng nhóm nhị diện $D_8$ |
-| 6 | Kỷ yếu 2018 | ĐS Bảng A C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=10|OTSV2018_Ky_yeu.pdf]] | 10 | ⭐⭐ | | | Tiêu chuẩn bất khả quy $\langle \chi, \chi \rangle = 1$ |
-| 7 | `bai giang dai so - KTQD.pdf` | Bảng đặc trưng nhóm Quaternion $Q_8$ | [[olympic notes/tong hop bai giang/pdf_sources/bai giang dai so - KTQD.pdf#page=35|bai giang dai so - KTQD.pdf]] | 35 | ⭐⭐⭐ | | | 5 lớp liên hợp, so sánh với $D_8$ |
+| 3 | Kỷ yếu 2023 | ĐS Bảng B C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=14\|OTSV2023_Ky_yeu.pdf]] | 14 | ⭐⭐⭐ | | | Hệ thức trực giao hàng và cột |
+| 4 | Kỷ yếu 2022 | ĐS Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=18\|OTSV2022_Ky_yeu.pdf]] | 18 | ⭐⭐⭐⭐ | | | Định lý Burnside về nhóm cấp $p^a q^b$ |
+| 5 | Kỷ yếu 2019 | ĐS Bảng B C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=14\|OTSV2019_Ky_yeu.pdf]] | 14 | ⭐⭐⭐ | | | Bảng đặc trưng nhóm nhị diện $D_8$ |
+| 6 | Kỷ yếu 2018 | ĐS Bảng A C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=10\|OTSV2018_Ky_yeu.pdf]] | 10 | ⭐⭐ | | | Tiêu chuẩn bất khả quy $\langle \chi, \chi \rangle = 1$ |
+| 7 | `bai giang dai so - KTQD.pdf` | Bảng đặc trưng nhóm Quaternion $Q_8$ | [[olympic notes/tong hop bai giang/pdf_sources/bai giang dai so - KTQD.pdf#page=35\|bai giang dai so - KTQD.pdf]] | 35 | ⭐⭐⭐ | | | 5 lớp liên hợp, so sánh với $D_8$ |
 | 8 | Tuyển tập OLP | Bảng đặc trưng nhóm luân phiên $A_4$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Căn bậc ba đơn vị $\omega = e^{2\pi i/3}$ |
 | 9 | Tuyển tập OLP | Biểu diễn cảm sinh $\operatorname{Ind}_H^G$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Định lý tương hỗ Frobenius |
 | 10 | Chuyên sâu | Bậc của biểu diễn bất khả quy của $A_5$ | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Nhóm đơn cấp 60, các bậc 1, 3, 3, 4, 5 |
@@ -189,8 +189,8 @@ related:
 
 | Kiểu bài toán | Công cụ định lý chính | Kỹ năng biến đổi mấu chốt |
 |---------------|------------------------|----------------------------|
-| **Xây dựng bảng đặc trưng** | Hệ thức trực giao hàng/cột | Xác định lớp liên hợp, tính bậc qua $\sum d_i^2 = |G|$ |
-| **Phân rã biểu diễn khả quy** | Tích vô hướng $\langle \chi, \chi_i \rangle$ | Tính $m_i = \frac{1}{|G|}\sum |C_j|\chi(g_j)\overline{\chi_i(g_j)}$ |
+| **Xây dựng bảng đặc trưng** | Hệ thức trực giao hàng/cột | Xác định lớp liên hợp, tính bậc qua $\sum d_i^2 = \vert G\vert$ |
+| **Phân rã biểu diễn khả quy** | Tích vô hướng $\langle \chi, \chi_i \rangle$ | Tính $m_i = \frac{1}{\vert G\vert}\sum \vert C_j\vert\chi(g_j)\overline{\chi_i(g_j)}$ |
 | **Phân rã tích tensor $V \otimes W$** | $\chi_{V \otimes W} = \chi_V \chi_W$ | Nhân các giá trị đặc trưng rồi chiếu lên từng $\chi_i$ |
 | **Kiểm tra tính bất khả quy** | Chuẩn của đặc trưng | Tính $\langle \chi, \chi \rangle$: bằng 1 là BKQ, $>1$ là khả quy |
 | **Biểu diễn cảm sinh** | Tương hỗ Frobenius | Chuyển việc tính trên $G$ về tích vô hướng trên nhóm con $H$ |

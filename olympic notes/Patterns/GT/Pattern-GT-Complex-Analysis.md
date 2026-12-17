@@ -77,7 +77,7 @@ với $c_n = \frac{1}{2\pi i} \oint_\gamma \frac{f(w)}{(w - z_0)^{n+1}} \, dw$.
 | Loại điểm kỳ dị cô lập $z_0$ | Đặc điểm phần chính chuỗi Laurent | Giới hạn $\lim_{z \to z_0} f(z)$ |
 |------------------------------|-----------------------------------|-----------------------------------|
 | **Kỳ dị khử được** (Removable) | Không có phần chính ($c_{-n} = 0 \ \forall n \ge 1$) | Giới hạn tồn tại hữu hạn |
-| **Cực điểm bậc $m$** (Pole of order $m$) | Phần chính hữu hạn, dừng ở $c_{-m} \neq 0$ | $\lim_{z \to z_0} |f(z)| = \infty$ |
+| **Cực điểm bậc $m$** (Pole of order $m$) | Phần chính hữu hạn, dừng ở $c_{-m} \neq 0$ | $\lim_{z \to z_0} \vert f(z)\vert = \infty$ |
 | **Kỳ dị cốt yếu** (Essential) | Phần chính có vô hạn số hạng khác 0 | Giới hạn không tồn tại (Weierstrass-Casorati) |
 
 ### 2.4. Định lý Thặng dư (Residue Theorem)
@@ -128,7 +128,7 @@ với $c_n = \frac{1}{2\pi i} \oint_\gamma \frac{f(w)}{(w - z_0)^{n+1}} \, dw$.
 
 | Dạng tích phân | Contour lựa chọn | Công thức/Kỹ thuật |
 |----------------|------------------|-------------------|
-| $\int_0^{2\pi} R(\cos\theta, \sin\theta) d\theta$ | Đường tròn đơn vị $|z| = 1$ | Đặt $z = e^{i\theta}$, $d\theta = \frac{dz}{iz}$, $\cos\theta = \frac{z+z^{-1}}{2}$, $\sin\theta = \frac{z-z^{-1}}{2i}$ |
+| $\int_0^{2\pi} R(\cos\theta, \sin\theta) d\theta$ | Đường tròn đơn vị $\vert z\vert = 1$ | Đặt $z = e^{i\theta}$, $d\theta = \frac{dz}{iz}$, $\cos\theta = \frac{z+z^{-1}}{2}$, $\sin\theta = \frac{z-z^{-1}}{2i}$ |
 | $\int_{-\infty}^\infty \frac{P(x)}{Q(x)} dx$ ($\deg Q \ge \deg P + 2$) | Bán nguyệt trên $C_R \cup [-R,R]$ | Lấy tổng thặng dư các cực điểm có $\text{Im}(z_k) > 0$. $\int_{C_R} \to 0$ theo bổ đề ước lượng |
 | $\int_{-\infty}^\infty \frac{P(x)}{Q(x)} \cos(ax) dx$ ($a>0$) | Bán nguyệt trên nửa mặt phẳng trên | Xét $f(z) = \frac{P(z)}{Q(z)} e^{iaz}$. Dùng **bổ đề Jordan**: $\deg Q \ge \deg P + 1$ là đủ |
 | $\int_0^\infty x^{\alpha-1} f(x) dx$ ($0 < \alpha < 1$) | Contour chìa khóa (Keyhole contour) | Tránh vết cắt nhánh $[0, \infty)$ của hàm đa trị $z^{\alpha-1}$ |

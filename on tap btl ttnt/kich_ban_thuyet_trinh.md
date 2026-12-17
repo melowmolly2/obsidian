@@ -1,6 +1,6 @@
 # Kịch bản Thuyết trình — Phân tích So sánh Minimax Alpha-Beta và MCTS-UCT
 
-Tài liệu này đi kèm trực tiếp với bộ 17 slide trong [slides.pdf](../btl-ttnt/slides/slides.pdf) ([slides.tex](../btl-ttnt/slides/slides.tex)), tổng thời lượng dự kiến **12,5 phút trình bày + 2–3 phút Demo trực tiếp** (tổng ~15 phút).
+Tài liệu này đi kèm trực tiếp với bộ 17 slide trong [slides.pdf](file:///c:/Users/Acer/Documents/GitHub/btl-ttnt/slides/slides.pdf) ([slides.tex](file:///c:/Users/Acer/Documents/GitHub/btl-ttnt/slides/slides.tex)), tổng thời lượng dự kiến **12,5 phút trình bày + 2–3 phút Demo trực tiếp** (tổng ~15 phút).
 
 ---
 

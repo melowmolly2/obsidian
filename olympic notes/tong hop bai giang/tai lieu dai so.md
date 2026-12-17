@@ -140,7 +140,7 @@ $A$ vuông cấp $n$ gọi là **lũy linh** nếu $\exists q\in\mathbb{N}^*: A^
 | **12** | Hệ 4 phương trình 4 ẩn tham số $l$ | Gaussian elimination |
 | **13** | Diagonalize $A = \begin{pmatrix}3&0&2\\0&1&2\\2&2&2\end{pmatrix}$ | Find $V$: $V^{-1}AV = \operatorname{diag}$ |
 | **14** | Solve $AX=B$ for $X$, find $l$ | Consistency: $\operatorname{rank}A = \operatorname{rank}(A\|B)$ |
-| **16** | Real $A$ no real eigenvalues $\Rightarrow \det A > 0$ | Complex conjugate pairs $\Rightarrow \det = \prod|\lambda|^2 > 0$ |
+| **16** | Real $A$ no real eigenvalues $\Rightarrow \det A > 0$ | Complex conjugate pairs $\Rightarrow \det = \prod\vert\lambda\vert^2 > 0$ |
 | **18** | $A$ invertible, $x^TAAx=0 \Leftrightarrow x=0$ | $AA^T$ positive definite |
 | **22** | Eigenvalues of $A^2$ = squares of eigenvalues of $A$ | $Av=\lambda v \Rightarrow A^2v=\lambda^2v$ |
 | **23** | $\det A < 0 \Rightarrow A$ has real eigenvalue | Odd degree real polynomial has real root |

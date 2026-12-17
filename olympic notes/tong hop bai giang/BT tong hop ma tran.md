@@ -346,7 +346,7 @@ Tₙ(x) = 2x Tₙ₋₁(x) - Tₙ₋₂(x)
 | $r(B)=1$ | $B=uv^T$, $B^2=(v^Tu)B$ |
 | $\det$ tridiagonal | Recursion $D_n = a D_{n-1} + b D_{n-2}$ |
 | $P(k)=y_k, k=0..n$ | Lagrange or finite differences |
-| Chebyshev $T_n$ | Max leading coeff for $|P|\le 1$ on $[-1,1]$ |
+| Chebyshev $T_n$ | Max leading coeff for $\vert P\vert\le 1$ on $[-1,1]$ |
 | $u_k = 3u_i-2u_j$ | Max norm contradiction |
 
 ### Weak Spots to Drill

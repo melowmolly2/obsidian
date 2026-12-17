@@ -37,14 +37,14 @@ related:
 | **Cesàro-Stolz** | $\lim \frac{a_n}{b_n}$, $b_n$ đơn điệu, không chặn | Định lý Cesàro-Stolz (2 thể) | GT Đợt 2: `định lý Cesaro-Stolz (1).pdf`, `một số loại dãy quan trọng (1).pdf` |
 | **Dãy đệ quy** | $x_{n+1}=f(x_n)$, tìm giới hạn, chứng minh hội tụ | Đơn điệu + chặn, điểm bất động, Newton-Raphson | GT Tuần 5-6: Bài 7 ($x^3-4x=0$), Bài 6 (Wirtinger) |
 | **Dãy đặc biệt** | AGM, $\sqrt{a_n b_n}$, $\frac{a_n+b_n}{2}$, nested radicals | AGM inequality, monotone convergence | GT Đợt 2: `một số loại dãy quan trọng (1).pdf` |
-| **Giới hạn tích phân** | $\lim \int f_n$, $\lim_{p\to\infty} \|f\|_p$, $\int_0^1 x^n f(x)$ | Dominated convergence, $L^p$ norm, Riemann-Lebesgue | GT Tuần 6: Bài 2 ($\max|f|$), Tuần 5: Bài 4 |
+| **Giới hạn tích phân** | $\lim \int f_n$, $\lim_{p\to\infty} \|f\|_p$, $\int_0^1 x^n f(x)$ | Dominated convergence, $L^p$ norm, Riemann-Lebesgue | GT Tuần 6: Bài 2 ($\max\vert f\vert$), Tuần 5: Bài 4 |
 | **Dãy hàm / Chuỗi hàm** | $f_n(x)$, hội tụ điểm/đều, đổi limit-đạo hàm/tích phân | Weierstrass M-test, Cauchy criterion, Dini | GT Đợt 2: `lý thuyết chuỗi, dày hàm, chuổi hàm.pdf`, Trên lớp tuần 5 |
 
 ### 2️⃣ HÀM SỐ & LIÊN TỤC
 
 | Dạng bài | Nhận dạng | Công cụ chính | Nguồn |
 |----------|-----------|---------------|-------|
-| **Điểm bất động** | $f(f(x))=x$, $f:[a,b]\to[a,b]$, $|f(x)-f(y)|>|x-y|$ | IVT, Banach fixed point, monotonicity | GT Tuần 1: Bài 1-5 |
+| **Điểm bất động** | $f(f(x))=x$, $f:[a,b]\to[a,b]$, $\vert f(x)-f(y)\vert>\vert x-y\vert$ | IVT, Banach fixed point, monotonicity | GT Tuần 1: Bài 1-5 |
 | **Hàm đơn ánh/đơn điệu** | $f$ liên tục đơn ánh $\Rightarrow$ đơn điệu ngặt | IVT + đơn ánh $\Rightarrow$ strict mono | GT Tuần 1: Bài 2 |
 | **Bất đẳng thức hàm** | $f(x)f(2x)\le 0$, $f(x^2)\le f(x)$, $f(x)\le f(\sin x)$ | Iteration, fixed point, constant function | GT Tuần 1: Bài 5 |
 | **Phương trình hàm** | $f(x+y)=f(x)f(y)$, $f(y/x)=f(y)-f(x)$ | Cauchy exponential/log, continuity | GT Tuần 5: Bài 4, Tuần 6: Bài 4 |
@@ -59,7 +59,7 @@ related:
 | **Taylor + Peano/Lagrange remainder** | $f(x)=P_n(x)+R_n(x)$, ước lượng dư | Taylor formula, integral remainder | GT Tuần 3: Bài 3, `ly thuyet phan dao ham.pdf` |
 | **Cực trị / Vẽ đồ thị / Bất đẳng thức** | max/min, convex/concave, $f''\ge 0$ | $f'=0$, $f''$ test, Jensen, tangent line | GT Tuần 3: Bài 5 (viewing angle), Tuần 2: Bài 5 |
 | **Đạo hàm cao cấp / ODE đơn giản** | $f^{(n)}$, $(1+x^2)f^{(n)}+\dots=0$ | Induction, recurrence, Leibniz rule | GT Tuần 3: Bài 2 |
-| **Bất đẳng thức tích phân / Landau** | $\int |ff'| \le \frac12 \int (f')^2$, $\int f \le \dots$ | Cauchy-Schwarz, Wirtinger, Poincaré | GT Tuần 5: Bài 6, `Tai Lieu Giai Tich.pdf` |
+| **Bất đẳng thức tích phân / Landau** | $\int \vert ff'\vert \le \frac12 \int (f')^2$, $\int f \le \dots$ | Cauchy-Schwarz, Wirtinger, Poincaré | GT Tuần 5: Bài 6, `Tai Lieu Giai Tich.pdf` |
 
 ### 4️⃣ TÍCH PHÂN
 
@@ -68,7 +68,7 @@ related:
 | **Riemann / Định nghĩa** | $\sum f(\xi_i)\Delta x_i$, chia đoạn $[0,1]$ thành $n$ | Riemann sums, Darboux, step functions | GT Tuần 4: Bài 1 |
 | **Newton-Leibniz / FTC** | $\int_a^b f = F(b)-F(a)$, $F'=f$ | Primitive, FTC I & II | GT Tuần 4, `ly thuyet tich phan (1).pdf` |
 | **Kỹ thuật: đổi biến, phân phần, hàm hữu tỉ** | $\int R(x)dx$, $\int \frac{P}{Q}$, $\int f(g)g'$ | Partial fractions, Euler subs, symmetry | GT Đợt 1 Tuần 3, `BDT tich phan 1-2.pdf` |
-| **Tích phân rộng / Hội tụ** | $\int_0^\infty$, $\int_a^b$ singular, $\int |f|^p$ | Comparison, Dirichlet, Abel, $L^p$ | `BDT tich phan 1-2.pdf`, GT Tuần 6: Bài 2 |
+| **Tích phân rộng / Hội tụ** | $\int_0^\infty$, $\int_a^b$ singular, $\int \vert f\vert^p$ | Comparison, Dirichlet, Abel, $L^p$ | `BDT tich phan 1-2.pdf`, GT Tuần 6: Bài 2 |
 | **Ứng dụng: diện tích, thể tích, đường cong** | Area between curves, disk/washer, arc length | Geometry setup, parametric | GT Tuần 5, BTVN tuần 3 |
 | **Tích phân tham số / Leibniz rule** | $\frac{d}{dx}\int_a^b f(x,t)dt$, $\int_0^1 x^n f(x)dx$ | Differentiation under integral | GT Tuần 6: Bài 2, Tuần 5: Bài 4 |
 | **Mean Value Theorem for Integrals** | $\exists c: \int_a^b f = f(c)(b-a)$ | MVT integrals, continuity | GT Tuần 4: Bài 2 |
@@ -79,9 +79,9 @@ related:
 | Dạng bài | Nhận dạng | Công cụ chính | Nguồn |
 |----------|-----------|---------------|-------|
 | **Hội tụ / Phân kỳ chuỗi số** | $\sum a_n$, $\sum \frac{1}{n^p}$, $\sum (-1)^n a_n$ | Comparison, Ratio, Root, Dirichlet, Abel, Leibniz | `Ly Thuyet Chuoi.pdf`, `A collection of limits.pdf` |
-| **Hội tụ tuyệt đối / điều kiện** | $\sum |a_n|$, $\sum a_n$ hội tụ nhưng $\sum|a_n|$ phân kỳ | Riemann rearrangement, Cauchy product | `Ly Thuyet Chuoi.pdf` |
-| **Chuỗi lũy thừa / Taylor / Fourier** | $\sum a_n x^n$, $R = 1/\limsup |a_n|^{1/n}$ | Radius of convergence, term-by-term diff/int | `luy thua ma tran.pdf`, `Ly Thuyet Chuoi.pdf` |
-| **Hội tụ điểm / đều chuỗi hàm** | $f_n(x) \to f(x)$, $\sup|f_n-f|\to 0$ | Weierstrass M-test, Dini, Cauchy uniform | `lý thuyết chuỗi, dày hàm, chuổi hàm.pdf` |
+| **Hội tụ tuyệt đối / điều kiện** | $\sum \vert a_n\vert$, $\sum a_n$ hội tụ nhưng $\sum\vert a_n\vert$ phân kỳ | Riemann rearrangement, Cauchy product | `Ly Thuyet Chuoi.pdf` |
+| **Chuỗi lũy thừa / Taylor / Fourier** | $\sum a_n x^n$, $R = 1/\limsup \vert a_n\vert^{1/n}$ | Radius of convergence, term-by-term diff/int | `luy thua ma tran.pdf`, `Ly Thuyet Chuoi.pdf` |
+| **Hội tụ điểm / đều chuỗi hàm** | $f_n(x) \to f(x)$, $\sup\vert f_n-f\vert\to 0$ | Weierstrass M-test, Dini, Cauchy uniform | `lý thuyết chuỗi, dày hàm, chuổi hàm.pdf` |
 | **Ứng dụng tính limit/integral/derivative** | $\lim \sum$, $\int \sum$, $\frac{d}{dx}\sum$ | Uniform convergence $\Rightarrow$ interchange | `A collection of limits.pdf`, GT Tuần 6 |
 
 ### 6️⃣ KHÔNG GIAN METRIC & CẤP TÍNH
@@ -123,9 +123,9 @@ related:
 | Dạng bài | Nhận dạng | Công cụ chính | Nguồn |
 |----------|-----------|---------------|-------|
 | **Chia dư / Nghiệm / Vieta** | $P(x)=(x-a)Q(x)+r$, $\sum x_i$, $\sum x_ix_j$ | Remainder theorem, Vieta, symmetric sums | DS Tuần 4, Đợt 2 Tuần 4, 6 |
-| **Đa thức trên $\mathbb{C}$ / $\mathbb{R}$** | Phân tích, nghiệm phức liên hợp, $|z|=1$ | Fundamental theorem, conjugate pairs | DS Tuần 6, Đợt 2 Tuần 6 |
+| **Đa thức trên $\mathbb{C}$ / $\mathbb{R}$** | Phân tích, nghiệm phức liên hợp, $\vert z\vert=1$ | Fundamental theorem, conjugate pairs | DS Tuần 6, Đợt 2 Tuần 6 |
 | **Đa thức Chebyshev / Đặc biệt** | $T_n(\cos\theta)=\cos n\theta$, $U_n$, interpolation | Recurrence, orthogonality, min-max property | DS Đợt 2 Tuần 6, `BaiGiang_2026-DS-38-41 (1).pdf` |
-| **Bất đẳng thức đa thức** | $|P(x)|\le 1$ trên $[-1,1]$, $P(1)=1 \Rightarrow P'(1)\le n^2$ | Chebyshev, Markov/Bernstein inequalities | `bai giang dai so - KTQD.pdf`, `BaiTap_2026-DS.pdf` |
+| **Bất đẳng thức đa thức** | $\vert P(x)\vert\le 1$ trên $[-1,1]$, $P(1)=1 \Rightarrow P'(1)\le n^2$ | Chebyshev, Markov/Bernstein inequalities | `bai giang dai so - KTQD.pdf`, `BaiTap_2026-DS.pdf` |
 | **Đa thức đặc trưng / Minimal** | $\chi_A(\lambda)$, $\mu_A(\lambda)$, $\mu_A\mid\chi_A$ | Cayley-Hamilton, rational canonical form | DS Tuần 4-5, `BT khong gian vector.pdf` |
 
 ### 4️⃣ TỔ HỢP & XÁC SUẤT

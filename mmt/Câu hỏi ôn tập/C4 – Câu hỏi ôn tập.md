@@ -9,7 +9,7 @@ tags:
 # 📝 Chương 4 – Network Layer: Data Plane
 
 > Dựa trên giáo trình *Computer Networking: A Top-Down Approach* – Kurose & Ross, 8th ed.
-> Nguồn ghi chú: [[../C4. Network Layer - Data Plane/4.1 Overview of Network Layer]] · [[../C4. Network Layer - Data Plane/4.2 What's Inside a Router]] · [[../C4. Network Layer - Data Plane/4.3 The Internet Protocol (IPv4, DHCP, NAT, IPv6)]] · [[../C4. Network Layer - Data Plane/4.4 Generalized Forwarding and SDN]] · [[../C4. Network Layer - Data Plane/4.5 Middleboxes]]
+> Nguồn ghi chú: [[C4. Network Layer - Data Plane/4.1 Overview of Network Layer]] · [[C4. Network Layer - Data Plane/4.2 What's Inside a Router]] · [[C4. Network Layer - Data Plane/4.3 The Internet Protocol (IPv4, DHCP, NAT, IPv6)]] · [[C4. Network Layer - Data Plane/4.4 Generalized Forwarding and SDN]] · [[C4. Network Layer - Data Plane/4.5 Middleboxes]]
 
 ---
 
@@ -459,5 +459,6 @@ tags:
 ---
 
 ## Điều hướng
-up:: [[../Mạng máy tính MOC]]
+up:: [[Mạng máy tính MOC]]
 prev:: [[C3 – Câu hỏi ôn tập]]
+next:: [[C5 – Câu hỏi ôn tập]]

@@ -98,7 +98,7 @@ Tại các điểm gián đoạn bước nhảy của hàm khả vi từng khúc
 |---------------------------|---------------------------|------------------------------------------|
 | $f(x) = x$ (Hàm lẻ) | $2 \sum_{n=1}^\infty \frac{(-1)^{n+1}}{n} \sin(nx)$ | Tại $x = \frac{\pi}{2}$: $\sum_{k=0}^\infty \frac{(-1)^k}{2k+1} = \frac{\pi}{4}$ (Chuỗi Leibniz) |
 | $f(x) = x^2$ (Hàm chẵn) | $\frac{\pi^2}{3} + 4 \sum_{n=1}^\infty \frac{(-1)^n}{n^2} \cos(nx)$ | Tại $x = \pi$: $\sum_{n=1}^\infty \frac{1}{n^2} = \frac{\pi^2}{6}$<br>Tại $x = 0$: $\sum_{n=1}^\infty \frac{(-1)^{n+1}}{n^2} = \frac{\pi^2}{12}$<br>Parseval: $\sum_{n=1}^\infty \frac{1}{n^4} = \frac{\pi^4}{90}$ |
-| $f(x) = |x|$ (Hàm chẵn) | $\frac{\pi}{2} - \frac{4}{\pi} \sum_{k=1}^\infty \frac{\cos((2k-1)x)}{(2k-1)^2}$ | Tại $x = 0$: $\sum_{k=1}^\infty \frac{1}{(2k-1)^2} = \frac{\pi^2}{8}$ |
+| $f(x) = \vert x\vert$ (Hàm chẵn) | $\frac{\pi}{2} - \frac{4}{\pi} \sum_{k=1}^\infty \frac{\cos((2k-1)x)}{(2k-1)^2}$ | Tại $x = 0$: $\sum_{k=1}^\infty \frac{1}{(2k-1)^2} = \frac{\pi^2}{8}$ |
 | $f(x) = \text{sgn}(x)$ (Xung vuông) | $\frac{4}{\pi} \sum_{k=1}^\infty \frac{\sin((2k-1)x)}{2k-1}$ | Minh họa kinh điển của Hiện tượng Gibbs |
 | $f(x) = \cos(\alpha x)$ ($\alpha \notin \mathbb{Z}$) | $\frac{\sin(\alpha\pi)}{\alpha\pi} + \frac{2\alpha\sin(\alpha\pi)}{\pi} \sum_{n=1}^\infty \frac{(-1)^n}{\alpha^2 - n^2} \cos(nx)$ | Tại $x = \pi$: $\pi \cot(\alpha\pi) = \frac{1}{\alpha} + \sum_{n=1}^\infty \frac{2\alpha}{\alpha^2 - n^2}$ (Euler cotangent) |
 

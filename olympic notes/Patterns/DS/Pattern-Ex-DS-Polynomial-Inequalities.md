@@ -26,15 +26,15 @@ related:
 
 | STT | Nguồn | Tên bài / Nội dung toán học | Link PDF | Trang | Mức độ | Trạng thái | Ngày làm | Ghi chú lỗi |
 |-----|-------|------------------------------|----------|-------|--------|------------|----------|-------------|
-| 1 | `bai giang dai so - KTQD.pdf` | Bất đẳng thức Markov cơ bản trên đoạn $[-1, 1]$ | [[olympic notes/tong hop bai giang/pdf_sources/bai giang dai so - KTQD.pdf#page=25|bai giang dai so - KTQD.pdf]] | 25 | ⭐⭐ | | | $|P'(1)| \le n^2$ |
-| 2 | `BaiGiang_2026-DS-38-41 (1).pdf` | Tính chất cực trị của đa thức Chebyshev $T_n(x)$ | [[olympic notes/2026/pdf_sources/BaiGiang_2026-DS-38-41 (1).pdf#page=5|BaiGiang_2026-DS-38-41 (1).pdf]] | 5 | ⭐⭐⭐ | | | $T_n'(1) = n^2$, hệ số dẫn đầu $2^{n-1}$ |
-| 3 | Kỷ yếu 2023 | ĐS Bảng B C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=14|OTSV2023_Ky_yeu.pdf]] | 14 | ⭐⭐⭐ | | | Cực trị đạo hàm tại biên với $P(1) = 1$ |
+| 1 | `bai giang dai so - KTQD.pdf` | Bất đẳng thức Markov cơ bản trên đoạn $[-1, 1]$ | [[olympic notes/tong hop bai giang/pdf_sources/bai giang dai so - KTQD.pdf#page=25\|bai giang dai so - KTQD.pdf]] | 25 | ⭐⭐ | | | $\vert P'(1)\vert \le n^2$ |
+| 2 | `BaiGiang_2026-DS-38-41 (1).pdf` | Tính chất cực trị của đa thức Chebyshev $T_n(x)$ | [[olympic notes/2026/pdf_sources/BaiGiang_2026-DS-38-41 (1).pdf#page=5\|BaiGiang_2026-DS-38-41 (1).pdf]] | 5 | ⭐⭐⭐ | | | $T_n'(1) = n^2$, hệ số dẫn đầu $2^{n-1}$ |
+| 3 | Kỷ yếu 2023 | ĐS Bảng B C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=14\|OTSV2023_Ky_yeu.pdf]] | 14 | ⭐⭐⭐ | | | Cực trị đạo hàm tại biên với $P(1) = 1$ |
 | 4 | Kỷ yếu 2020 | ĐS Bảng A C3 | *(Chưa có PDF: `OTSV2020_Ky_yeu.pdf`)* | 12 | ⭐⭐⭐ | | | Bất đẳng thức Bernstein trên khoảng trong $(-1, 1)$ |
-| 5 | Kỷ yếu 2018 | ĐS Bảng B C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=10|OTSV2018_Ky_yeu.pdf]] | 10 | ⭐⭐⭐ | | | Chặn đạo hàm cấp hai $|P''(x)| \le \frac{n^2(n^2-1)}{3}$ |
-| 6 | Kỷ yếu 2014 | ĐS Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2014_Ky_yeu.pdf#page=8|OTSV2014_Ky_yeu.pdf]] | 8 | ⭐⭐⭐⭐ | | | Bất đẳng thức Bernstein cho đa thức phức trên $|z|=1$ |
-| 7 | `BaiTap_2026-DS.pdf` | Đa thức monic có chuẩn cực đại nhỏ nhất | [[olympic notes/2026/pdf_sources/BaiTap_2026-DS.pdf#page=8|BaiTap_2026-DS.pdf]] | 8 | ⭐⭐ | | | Định lý Minimax Chebyshev |
-| 8 | `BT khong gian vector.pdf` | Chặn hệ số bậc cao nhất $|a_n| \le 2^{n-1}$ | [[olympic notes/tong hop bai giang/pdf_sources/BT khong gian vector.pdf#page=15|BT khong gian vector.pdf]] | 15 | ⭐⭐⭐ | | | Đa thức Chebyshev đạt dấu bằng |
-| 9 | Tuyển tập OLP | Ước lượng giá trị đa thức ngoài đoạn $|x_0| > 1$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | $|P(x_0)| \le |T_n(x_0)|$ |
+| 5 | Kỷ yếu 2018 | ĐS Bảng B C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=10\|OTSV2018_Ky_yeu.pdf]] | 10 | ⭐⭐⭐ | | | Chặn đạo hàm cấp hai $\vert P''(x)\vert \le \frac{n^2(n^2-1)}{3}$ |
+| 6 | Kỷ yếu 2014 | ĐS Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2014_Ky_yeu.pdf#page=8\|OTSV2014_Ky_yeu.pdf]] | 8 | ⭐⭐⭐⭐ | | | Bất đẳng thức Bernstein cho đa thức phức trên $\vert z\vert=1$ |
+| 7 | `BaiTap_2026-DS.pdf` | Đa thức monic có chuẩn cực đại nhỏ nhất | [[olympic notes/2026/pdf_sources/BaiTap_2026-DS.pdf#page=8\|BaiTap_2026-DS.pdf]] | 8 | ⭐⭐ | | | Định lý Minimax Chebyshev |
+| 8 | `BT khong gian vector.pdf` | Chặn hệ số bậc cao nhất $\vert a_n\vert \le 2^{n-1}$ | [[olympic notes/tong hop bai giang/pdf_sources/BT khong gian vector.pdf#page=15\|BT khong gian vector.pdf]] | 15 | ⭐⭐⭐ | | | Đa thức Chebyshev đạt dấu bằng |
+| 9 | Tuyển tập OLP | Ước lượng giá trị đa thức ngoài đoạn $\vert x_0\vert > 1$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | $\vert P(x_0)\vert \le \vert T_n(x_0)\vert$ |
 | 10 | Tuyển tập OLP | Bất đẳng thức Markov trên đoạn tổng quát $[a, b]$ | Tuyển chọn OLP | - | ⭐⭐ | | | Biến đổi affin tỉ lệ $\frac{2}{b-a}$ |
 
 ---
@@ -239,7 +239,7 @@ $$ \max_{x \in [a, b]} |P'(x)| \le \frac{2 M n^2}{b - a} $$
 | 1 | Dùng chặn Markov $n^2$ khi đề bài hỏi tại điểm $x = 0$ | Không biết BĐT Bernstein | Tại tâm $x = 0$, chặn Bernstein là $n$, chặt hơn $n^2$ rất nhiều |
 | 2 | Quên hệ số $\frac{2}{b-a}$ khi đoạn không phải $[-1, 1]$ | Quên đạo hàm hàm hợp khi đổi biến affin | Luôn tính $P'(x) = \frac{2}{b-a} Q'(t)$ khi đổi biến |
 | 3 | Tưởng hệ số dẫn đầu của $T_n(x)$ bằng 1 | Nhầm đa thức monic với Chebyshev loại 1 | Hệ số dẫn đầu là $2^{n-1}$; chỉ có $\widetilde{T}_n(x)$ mới có hệ số 1 |
-| 4 | Nhầm BĐT Bernstein phức và thực | Áp dụng $\frac{n}{\sqrt{1-x^2}}$ cho số phức | Trên đĩa phức $|z| \le 1$, chặn đạo hàm là số hằng $n$ |
+| 4 | Nhầm BĐT Bernstein phức và thực | Áp dụng $\frac{n}{\sqrt{1-x^2}}$ cho số phức | Trên đĩa phức $\vert z\vert \le 1$, chặn đạo hàm là số hằng $n$ |
 
 ---
 

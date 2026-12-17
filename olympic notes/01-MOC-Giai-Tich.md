@@ -90,23 +90,37 @@ related:
 ## 🔗 LIÊN KẾT CHI TIẾT
 
 ### Bài giảng khóa 2026 (Theo tuần)
-```dataview
-LIST FROM "olympic notes/2026"
-WHERE contains(file.folder, "Giải tích") OR contains(file.name, "Giải tích")
-SORT file.path ASC
+```dataviewjs
+const files = app.vault.getFiles()
+  .filter(f => f.path.startsWith("obsidian/olympic notes/2026/pdf_sources/") && f.extension === "pdf")
+  .filter(f => {
+    const n = f.name.toLowerCase();
+    const isGT = n.includes("giải tích") || n.includes("giai tich") || n.includes("-gt");
+    const isEx = n.includes("btvn") || n.includes("bài tập") || n.includes("baitap") || n.includes("đáp án") || n.includes("dap an");
+    return isGT && !isEx;
+  })
+  .sort((a, b) => a.name.localeCompare(b.name, "vi"));
+dv.list(files.map(f => dv.fileLink(f.path, false, f.basename)));
 ```
 
 ### Bài tập & Đáp án 2026
-```dataview
-LIST FROM "olympic notes/2026"
-WHERE contains(file.name, "Giải tích") AND (contains(file.name, "btvn") OR contains(file.name, "đáp án"))
-SORT file.path ASC
+```dataviewjs
+const files = app.vault.getFiles()
+  .filter(f => f.path.startsWith("obsidian/olympic notes/2026/pdf_sources/") && f.extension === "pdf")
+  .filter(f => {
+    const n = f.name.toLowerCase();
+    const isGT = n.includes("giải tích") || n.includes("giai tich") || n.includes("-gt");
+    const isEx = n.includes("btvn") || n.includes("bài tập") || n.includes("baitap") || n.includes("đáp án") || n.includes("dap an");
+    return isGT && isEx;
+  })
+  .sort((a, b) => a.name.localeCompare(b.name, "vi"));
+dv.list(files.map(f => dv.fileLink(f.path, false, f.basename)));
 ```
 
 ### Tổng hợp bài giảng cũ
 ```dataview
-LIST FROM "olympic notes/tong hop bai giang"
-WHERE contains(file.name, "giai tich") OR contains(file.name, "dao ham") OR contains(file.name, "tich phan") OR contains(file.name, "chuoi") OR contains(file.name, "ham so") OR contains(file.name, "limit")
+LIST FROM "obsidian/olympic notes/tong hop bai giang"
+WHERE contains(lower(file.name), "giai tich") OR contains(lower(file.name), "dao ham") OR contains(lower(file.name), "tich phan") OR contains(lower(file.name), "chuoi") OR contains(lower(file.name), "ham so") OR contains(lower(file.name), "limit")
 SORT file.name ASC
 ```
 

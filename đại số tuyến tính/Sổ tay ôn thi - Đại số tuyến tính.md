@@ -35,7 +35,7 @@ Quay lại: [[MOC - Đại số tuyến tính]] | Luyện tập: [[Bài tập ti
 | **Nghịch đảo khối tam giác trên** | $\begin{bmatrix} A_{11} & A_{12} \\ O & A_{22} \end{bmatrix}^{-1} = \begin{bmatrix} A_{11}^{-1} & -A_{11}^{-1} A_{12} A_{22}^{-1} \\ O & A_{22}^{-1} \end{bmatrix}$ |
 | **Tính chất Định thức ($n\times n$)** | $\det(cA) = c^n\det A$; $\det(AB) = \det A \det B$; $\det(A^T) = \det A$; $\det(A^{-1}) = \frac{1}{\det A}$ |
 | **Quy tắc Cramer** | $x_i = \frac{\det A_i(\mathbf{b})}{\det A}$ (thay cột $i$ của $A$ bằng $\mathbf{b}$) |
-| **Diện tích / Thể tích** | $\operatorname{Vol}(T(S)) = |\det A| \cdot \operatorname{Vol}(S)$ |
+| **Diện tích / Thể tích** | $\operatorname{Vol}(T(S)) = \vert\det A\vert \cdot \operatorname{Vol}(S)$ |
 
 ### 3. Không gian vector & Trị riêng ([[Chương 4 - Không gian vector]], [[Chương 5 - Giá trị riêng và Vector riêng]])
 | Khái niệm | Công thức / Quy tắc nhớ nhanh |

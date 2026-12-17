@@ -99,7 +99,7 @@ flowchart TD
 
 ```dataview
 TABLE difficulty AS "Độ khó", pattern AS "Kỹ thuật", next_review AS "Ngày ôn lại"
-FROM "DSA/04_Problem_Bank"
+FROM "obsidian/DSA/04_Problem_Bank"
 WHERE status = "need_review"
 SORT next_review ASC
 ```

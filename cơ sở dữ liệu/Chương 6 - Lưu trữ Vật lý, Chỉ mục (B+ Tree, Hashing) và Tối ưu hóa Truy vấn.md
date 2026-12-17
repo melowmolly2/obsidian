@@ -104,7 +104,7 @@ Giả sử $R$ có $M$ trang ($p_R$ bộ/trang), $S$ có $N$ trang ($p_S$ bộ/t
 |---|---|---|
 | **Page-oriented Nested Loop** | Mỗi trang của $R$ quét toàn bộ $N$ trang của $S$ | $M + M \cdot N$ |
 | **Block Nested-Loop (BNLJ)** | Đọc từng khối **$B - 2$ trang** của bảng nhỏ $R$ vào RAM, quét $S$ 1 lượt cho mỗi khối | $M + \left\lceil \dfrac{M}{B - 2} \right\rceil \cdot N$ *(Nếu $M \le B-2 \implies$ chỉ tốn $M + N$!)* |
-| **Index Nested-Loop (INLJ)** | Quét $R$; với mỗi bộ trong $R$, tra chỉ mục trên cột join của $S$ | $M + (|R| \times \text{chi phí tra B+ Tree } \approx 2\text{–}4\text{ I/O})$ *(Tốt khi $|R|$ nhỏ!)* |
+| **Index Nested-Loop (INLJ)** | Quét $R$; với mỗi bộ trong $R$, tra chỉ mục trên cột join của $S$ | $M + (\vert R\vert \times \text{chi phí tra B+ Tree } \approx 2\text{–}4\text{ I/O})$ *(Tốt khi $\vert R\vert$ nhỏ!)* |
 | **Sort-Merge Join** | Sort cả $R$ và $S$ theo khóa join, rồi dùng 2 con trỏ trượt quét qua | Chi phí sort $R, S$ + $(M + N)$ *(Nếu cả 2 đã sort sẵn $\implies$ chỉ $M + N$!)* |
 | **Grace Hash Join** | **Pha 1 (Partition):** băm $R, S$ bằng $h_1$ vào $B-1$ phân vùng trên đĩa.<br>**Pha 2 (Build & Probe):** với từng phân vùng vừa RAM, băm bảng nhỏ bằng $h_2$ rồi dò tìm khớp | **$3(M + N)$** *(Chỉ dùng được cho **Equi-join `=`**; chi phí tuyến tính cực mạnh!)* |
 

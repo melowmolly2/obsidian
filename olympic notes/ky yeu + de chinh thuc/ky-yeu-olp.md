@@ -276,7 +276,7 @@ olympic notes/ky yeu + de chinh thuc/
 | `f(f(x)) = g(x)` iteration | 2010, 2012, 2023 | Linear map powers, eigenvalues |
 | `det(I + A²) ≥ 0` | 2019, 2015 | Eigenvalues ±i or real, pairs |
 | `AB = 0 → rank inequality` | 2019, 2016, 2014 | Sylvester: r(A)+r(B) ≤ n |
-| `∫f = 0, ∫x²f = 1 → |f| > 4` | 2023, 2017 | Cauchy-Schwarz / MVT integral |
+| `∫f = 0, ∫x²f = 1 → \|f\| > 4` | 2023, 2017 | Cauchy-Schwarz / MVT integral |
 | `Trace(AB) = Trace(BA)` | 2017, 2015, 2010 | Cyclic property, compute high power trace |
 | `A² = 0 or A² = I or A² = A` | Almost every year | Nilpotent/involutory/idempotent classification |
 | `f' ≤ f → f(x+1)-f(x) ≤ eˣ` | 2015, 2010 | Grönwall / integrating factor |

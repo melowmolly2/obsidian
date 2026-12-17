@@ -257,7 +257,7 @@ lim ∫₀^π (sin nx)/x f(x) dx = π/2 f(0+)  (Dirichlet)
 | $\int_0^1 n x^n f(x)dx$ | Limit $= f(1)$ (B3.9) |
 | $\int_0^1 n^2 x^n f(x)dx$, $f(1)=0$ | Limit $= -f'(1)$ (B3.10) |
 | $f'' - 5f' + 6f \ge 0$ | Factor $(\partial-2)(\partial-3)$, chain integrating factors |
-| $|f'' + 2xf' + (x^2+1)f| \le C$ | $(e^{x^2/2}f)''$, L'Hospital at infinity |
+| $\vert f'' + 2xf' + (x^2+1)f\vert \le C$ | $(e^{x^2/2}f)''$, L'Hospital at infinity |
 | $f'(x)+f(x) < \varepsilon$, max at $x_0$ | If interior $f'(x_0)=0 \Rightarrow f<\varepsilon$ |
 | $c = \inf\{x: f(x)=0\}$ | First zero, $f'(c)\le 0$ if $f>0$ before |
 

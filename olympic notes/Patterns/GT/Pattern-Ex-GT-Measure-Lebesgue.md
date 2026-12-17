@@ -27,10 +27,10 @@ related:
 | 1 | GT 2026 Tuần 4 | MCT cơ bản | *(Chưa có PDF: `Giải tích trên lớp tuần 4 (Đo lường Lebesgue).pdf`)* | 3 | ⭐⭐ | | | $\lim \int f_n$, $f_n \uparrow$ |
 | 2 | GT 2026 Tuần 5 | DCT cơ bản | *(Chưa có PDF: `Giải tích trên lớp tuần 5 (Đo lường Lebesgue tiếp).pdf`)* | 4 | ⭐⭐⭐ | | | Tìm hàm chặn $g \in L^1$ |
 | 3 | GT 2026 Tuần 5 | Fatou lemma | *(Chưa có PDF: `Giải tích trên lớp tuần 5 (Đo lường Lebesgue tiếp).pdf`)* | 6 | ⭐⭐ | | | Bất đẳng thức $\int \liminf \le \liminf \int$ |
-| 4 | Kỷ yếu 2023 | Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=16|OTSV2023_Ky_yeu.pdf]] | 16 | ⭐⭐⭐ | | | DCT + Fubini |
-| 5 | Kỷ yếu 2022 | Bảng B C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=22|OTSV2022_Ky_yeu.pdf]] | 22 | ⭐⭐⭐⭐ | | | L^p spaces, Hölder, Minkowski |
-| 6 | Kỷ yếu 2019 | Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=14|OTSV2019_Ky_yeu.pdf]] | 14 | ⭐⭐⭐ | | | Fubini-Tonelli đổi thứ tự tích phân |
-| 7 | `Tai Lieu Giai Tich.pdf` | Chương đo lường | [[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=90|Tai Lieu Giai Tich.pdf]] | 90 | ⭐⭐ | | | Các bài tập MCT, DCT, Fatou cơ bản |
+| 4 | Kỷ yếu 2023 | Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=16\|OTSV2023_Ky_yeu.pdf]] | 16 | ⭐⭐⭐ | | | DCT + Fubini |
+| 5 | Kỷ yếu 2022 | Bảng B C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=22\|OTSV2022_Ky_yeu.pdf]] | 22 | ⭐⭐⭐⭐ | | | L^p spaces, Hölder, Minkowski |
+| 6 | Kỷ yếu 2019 | Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=14\|OTSV2019_Ky_yeu.pdf]] | 14 | ⭐⭐⭐ | | | Fubini-Tonelli đổi thứ tự tích phân |
+| 7 | `Tai Lieu Giai Tich.pdf` | Chương đo lường | [[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=90\|Tai Lieu Giai Tich.pdf]] | 90 | ⭐⭐ | | | Các bài tập MCT, DCT, Fatou cơ bản |
 
 ---
 
@@ -137,11 +137,11 @@ related:
 | Kiểu bài | Đặc điểm nhận dạng | Công cụ chính | Mức độ |
 |----------|-------------------|---------------|--------|
 | **MCT** | $f_n \ge 0$, $f_n \uparrow f$ (tăng dần) | $\lim \int f_n = \int f$ | ⭐⭐ |
-| **DCT** | $f_n \to f$ điểm, tìm $g \in L^1$ chặn $|f_n| \le g$ | $\lim \int f_n = \int f$ | ⭐⭐⭐ |
+| **DCT** | $f_n \to f$ điểm, tìm $g \in L^1$ chặn $\vert f_n\vert \le g$ | $\lim \int f_n = \int f$ | ⭐⭐⭐ |
 | **Fatou** | $f_n \ge 0$, chỉ cần bất đẳng thức | $\int \liminf f_n \le \liminf \int f_n$ | ⭐⭐ |
 | **Fatou ngược** | $f_n \le g \in L^1$ | $\int \limsup f_n \ge \limsup \int f_n$ | ⭐⭐⭐ |
 | **Tonelli** | $f \ge 0$, tích phân nhiều biến | Đổi thứ tự tự do | ⭐⭐ |
-| **Fubini** | $f \in L^1(\mu \times \nu)$ ($\int |f| < \infty$) | Đổi thứ tự tích phân | ⭐⭐⭐ |
+| **Fubini** | $f \in L^1(\mu \times \nu)$ ($\int \vert f\vert < \infty$) | Đổi thứ tự tích phân | ⭐⭐⭐ |
 | **Hölder** | Tích phân $\int fg$, biết $\|f\|_p$, $\|g\|_q$ | $\|fg\|_1 \le \|f\|_p \|g\|_q$ | ⭐⭐ |
 | **Minkowski** | Norma $\|f+g\|_p$ | $\|f+g\|_p \le \|f\|_p + \|g\|_p$ | ⭐⭐ |
 | **L^p embedding** | Miền hữu hạn đo, so sánh $L^p$ vs $L^q$ | $p \le q \Rightarrow L^q \subset L^p$ | ⭐⭐ |

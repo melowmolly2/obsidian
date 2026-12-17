@@ -226,7 +226,7 @@ Abel: ∑aₙ convergent, bₙ monotone bounded → ∑aₙbₙ convergent
 |---------|--------|
 | $f(x+y) \le f(x)+y$ + $f(x+z) \ge f(x)+z$ | Bézout combination to get $f(x+1)=f(x)+1$ |
 | $f'' - 5f' + 6f \ge 0$ | Factor: $(\partial-2)(\partial-3)f \ge 0$, set $g=f'-2f$ |
-| $|f'' + 2xf' + (x^2+1)f| \le C$ | $(e^{x^2/2}f)''$ form, L'Hospital at infinity |
+| $\vert f'' + 2xf' + (x^2+1)f\vert \le C$ | $(e^{x^2/2}f)''$ form, L'Hospital at infinity |
 | $f'(x) = g(f(x))$ | $f\in C^\infty$ by induction on derivatives |
 | $\lim n[f(a+1/n)-f(a)]$ | Definition of derivative: $f'(a)$ |
 | $\int_0^1 f(x)x^n dx = 0 \forall n$ | Weierstrass approx $\Rightarrow f\equiv 0$ |

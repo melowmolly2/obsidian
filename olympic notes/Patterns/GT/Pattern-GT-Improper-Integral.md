@@ -59,7 +59,7 @@ $$ \int_a^b f(x) dx = \lim_{\varepsilon \to 0^+} \int_a^{b - \varepsilon} f(x) d
 | **$p$-test điểm 0** | $\int_0^b \frac{dx}{x^p}$ ($b > 0$) | $0^+$ | **$p < 1$** | $p \ge 1$ |
 | **$p$-test mút $a$** | $\int_a^b \frac{dx}{(x - a)^p}$ | $a^+$ | **$p < 1$** | $p \ge 1$ |
 | **Bertrand vô hạn** | $\int_e^{+\infty} \frac{dx}{x^p (\ln x)^q}$ | $+\infty$ | $p > 1$ (mọi $q$) hoặc ($p = 1$ và $q > 1$) | $p < 1$ hoặc ($p = 1$ và $q \le 1$) |
-| **Bertrand điểm 0** | $\int_0^{1/e} \frac{dx}{x^p |\ln x|^q}$ | $0^+$ | $p < 1$ (mọi $q$) hoặc ($p = 1$ và $q > 1$) | $p > 1$ hoặc ($p = 1$ và $q \le 1$) |
+| **Bertrand điểm 0** | $\int_0^{1/e} \frac{dx}{x^p \vert\ln x\vert^q}$ | $0^+$ | $p < 1$ (mọi $q$) hoặc ($p = 1$ và $q > 1$) | $p > 1$ hoặc ($p = 1$ và $q \le 1$) |
 
 ---
 

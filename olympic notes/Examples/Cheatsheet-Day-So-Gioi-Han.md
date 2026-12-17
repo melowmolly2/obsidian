@@ -34,7 +34,7 @@ related:
 ### 1. Định nghĩa & Công thức cơ bản (Phải thuộc lòng 100%)
 | # | Công thức | Khi nào dùng |
 |---|-----------|--------------|
-| 1 | $\lim x_n = L \iff \forall \varepsilon>0, \exists N: n\ge N \Rightarrow |x_n-L|<\varepsilon$ | Chứng minh theo định nghĩa |
+| 1 | $\lim x_n = L \iff \forall \varepsilon>0, \exists N: n\ge N \Rightarrow \vert x_n-L\vert<\varepsilon$ | Chứng minh theo định nghĩa |
 | 2 | $x_n \to L \iff x_n - L = o(1)$ | Biến đổi dạng |
 | 3 | $x_n \to L \iff \forall$ dãy con $x_{n_k} \to L$ | Chứng minh không hội tụ |
 

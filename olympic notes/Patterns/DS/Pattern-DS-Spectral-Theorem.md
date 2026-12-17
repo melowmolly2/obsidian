@@ -54,12 +54,12 @@ related:
 
 **Các lớp ma trận chuẩn tắc quan trọng**:
 
-| Lớp ma trận                         | Điều kiện định nghĩa           | Phổ giá trị riêng $\sigma(A)$                                      | Dạng chéo hóa unita                                                                      |                                   |                                                              |
-| ----------------------------------- | ------------------------------ | ------------------------------------------------------------------ | ---------------------------------------------------------------------------------------- | --------------------------------- | ------------------------------------------------------------ |
-| **Hermitian (Tự liên hợp)**         | $A^* = A$                      | Mọi $\lambda_i \in \mathbb{R}$ (toàn bộ thực)                      | $A = U \text{diag}(\lambda_1, \dots, \lambda_n) U^*$                                     |                                   |                                                              |
-| **Phản Hermitian (Skew-Hermitian)** | $A^* = -A$                     | Mọi $\lambda_i \in i\mathbb{R}$ (thuần ảo hoặc 0)                  | $A = U \text{diag}(i\mu_1, \dots, i\mu_n) U^*$                                           |                                   |                                                              |
-| **Unita (Unitary)**                 | $A^* A = I_n$                  | Mọi $                                                              | \lambda_i                                                                                | = 1$ (nằm trên đường tròn đơn vị) | $A = U \text{diag}(e^{i\theta_1}, \dots, e^{i\theta_n}) U^*$ |
-| **Phản đối xứng thực**              | $A^T = -A \in M_n(\mathbb{R})$ | Các cặp giá trị riêng thuần ảo liên hợp $\pm i\beta_k$ và các số 0 | Khối trực giao $2 \times 2$: $\begin{pmatrix} 0 & \beta_k \\ -\beta_k & 0 \end{pmatrix}$ |                                   |                                                              |
+| Lớp ma trận                         | Điều kiện định nghĩa           | Phổ giá trị riêng $\sigma(A)$                                      | Dạng chéo hóa unita                                                                      |
+| ----------------------------------- | ------------------------------ | ------------------------------------------------------------------ | ---------------------------------------------------------------------------------------- |
+| **Hermitian (Tự liên hợp)**         | $A^* = A$                      | Mọi $\lambda_i \in \mathbb{R}$ (toàn bộ thực)                      | $A = U \text{diag}(\lambda_1, \dots, \lambda_n) U^*$                                     |
+| **Phản Hermitian (Skew-Hermitian)** | $A^* = -A$                     | Mọi $\lambda_i \in i\mathbb{R}$ (thuần ảo hoặc 0)                  | $A = U \text{diag}(i\mu_1, \dots, i\mu_n) U^*$                                           |
+| **Unita (Unitary)**                 | $A^* A = I_n$                  | Mọi $\vert\lambda_i\vert = 1$ (nằm trên đường tròn đơn vị)         | $A = U \text{diag}(e^{i\theta_1}, \dots, e^{i\theta_n}) U^*$                             |
+| **Phản đối xứng thực**              | $A^T = -A \in M_n(\mathbb{R})$ | Các cặp giá trị riêng thuần ảo liên hợp $\pm i\beta_k$ và các số 0 | Khối trực giao $2 \times 2$: $\begin{pmatrix} 0 & \beta_k \\ -\beta_k & 0 \end{pmatrix}$ |
 
 ### 2.3. Thương số Rayleigh và Định lý Min-Max Courant-Fischer
 Cho $A \in M_n(\mathbb{R})$ đối xứng với các giá trị riêng sắp xếp theo thứ tự:
