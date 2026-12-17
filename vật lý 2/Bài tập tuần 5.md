@@ -106,3 +106,43 @@ Mình đọc hình theo hướng: $I_3$ nằm ngoài $a$, trong $d$. Bạn đố
 
 - **Chương 7:** nắm chắc $\vec F=q\vec v\times\vec B$, $R=\dfrac{mv}{|q|B}$ và $\tau=\mu B\sin\phi$.
 - **Chương 8:** dây thẳng $B=\dfrac{\mu_0I}{2\pi r}$, nguyên lý chồng chất vectơ, và dấu của dòng điện khi dùng Ampère.
+
+
+---
+
+## Bổ sung bài tập mẫu trọng tâm *(Thi CK: 7.5, 8.1, 8.3, 8.4 — theo chuẩn Young & Freedman)*
+
+### Dạng 7.5: Lực từ lên thanh dây dẫn cân bằng với trọng lực (dạng Bài 10 C7)
+> **Đề mẫu:** Một thanh kim loại thẳng dài $L=0{,}450\ \mathrm{m}$, khối lượng $m=0{,}0600\ \mathrm{kg}$, điện trở $R=12{,}0\ \Omega$, đặt nằm ngang vuông góc với từ trường đều $B=0{,}800\ \mathrm{T}$ hướng vào mặt giấy. Đặt hiệu điện thế $V$ lên hai đầu thanh để lực từ hướng lên trên. Tìm hiệu điện thế tối đa $V_{\max}$ để thanh chưa bị nhấc khỏi giá đỡ.
+
+**Lời giải:**
+Điều kiện thanh vẫn tiếp xúc giá đỡ: $F_B \le mg$ với $F_B = ILB = \dfrac{V}{R}LB$:
+$$V_{\max} = \frac{mgR}{LB} = \frac{(0{,}0600)(9{,}80)(12{,}0)}{(0{,}450)(0{,}800)} \approx 19{,}6\ \mathrm{V}$$
+Nếu giảm $R$ (hoặc tăng $V > V_{\max}$), thanh sẽ bị đẩy lên với gia tốc ban đầu $a = \dfrac{F_B - mg}{m}$.
+
+### Dạng 8.1: Từ trường của một điện tích chuyển động (dạng Bài 1, 2 C8)
+> **Đề mẫu:** Một điện tích điểm $q = +6{,}00\ \mu\mathrm{C}$ chuyển động dọc trục $+x$ với vận tốc $v = 8{,}00\times 10^6\ \mathrm{m/s}$. Khi $q$ đi qua gốc tọa độ $O$, tìm vectơ cảm ứng từ $\vec B$ tại: (a) $A(0{,}500;\; 0;\; 0)\ \mathrm{m}$, (b) $C(0;\; 0{,}500;\; 0)\ \mathrm{m}$, (c) $D(0{,}300;\; 0{,}400;\; 0)\ \mathrm{m}$.
+
+**Lời giải:**
+Áp dụng $\vec B = \dfrac{\mu_0}{4\pi}\dfrac{q\,\vec v \times \hat r}{r^2}$ với $\dfrac{\mu_0}{4\pi} = 10^{-7}\ \mathrm{T\cdot m/A}$:
+- **(a) Tại $A$:** $\hat r = +\hat i \parallel \vec v \implies \vec v \times \hat r = \vec 0 \implies \vec B_A = \vec 0$.
+- **(b) Tại $C$:** $r = 0{,}500\ \mathrm{m}$, $\hat r = +\hat j$, $\hat i \times \hat j = +\hat k$:
+  $$B_C = 10^{-7}\cdot\frac{(6{,}00\times 10^{-6})(8{,}00\times 10^6)}{(0{,}500)^2} = 1{,}92\times 10^{-5}\ \mathrm{T} \implies \vec B_C = +1{,}92\times 10^{-5}\hat k\ \mathrm{T}$$
+- **(c) Tại $D$:** $r = \sqrt{0{,}300^2 + 0{,}400^2} = 0{,}500\ \mathrm{m}$, $\sin\phi = \dfrac{0{,}400}{0{,}500} = 0{,}800$, hướng $\vec v \times \hat r$ vẫn là $+\hat k$:
+  $$B_D = 10^{-7}\cdot\frac{(6{,}00\times 10^{-6})(8{,}00\times 10^6)(0{,}800)}{(0{,}500)^2} \approx 1{,}54\times 10^{-5}\ \mathrm{T} \implies \vec B_D = +1{,}54\times 10^{-5}\hat k\ \mathrm{T}$$
+
+### Dạng 8.3: Lực giữa hai dây dẫn thẳng song song (dạng Bài 7 C8)
+> **Đề mẫu:** Hai dây dẫn thẳng dài song song cách nhau $r=4{,}00\ \mathrm{cm}$, mang dòng $I_1 = 5{,}00\ \mathrm{A}$ và $I_2 = 8{,}00\ \mathrm{A}$ ngược chiều nhau. Tính độ lớn và hướng lực từ tác dụng lên mỗi đoạn dài $L=1{,}20\ \mathrm{m}$ của dây 2.
+
+**Lời giải:**
+$$F = \frac{\mu_0 I_1 I_2 L}{2\pi r} = \frac{(4\pi\times 10^{-7})(5{,}00)(8{,}00)(1{,}20)}{2\pi(0{,}0400)} = 2{,}40\times 10^{-4}\ \mathrm{N}$$
+Hai dòng **ngược chiều** nên hai dây **đẩy nhau**.
+
+### Dạng 8.4: Từ trường trên trục của vòng dây tròn
+> **Đề mẫu:** Cuộn dây tròn gồm $N=50$ vòng sít nhau, bán kính $R=0{,}120\ \mathrm{m}$, mang dòng $I=3{,}00\ \mathrm{A}$. Tính cảm ứng từ (a) tại tâm vòng dây và (b) tại điểm trên trục cách tâm $x=0{,}160\ \mathrm{m}$.
+
+**Lời giải:**
+- **(a) Tại tâm ($x=0$):**
+  $$B_0 = \frac{\mu_0 N I}{2R} = \frac{(4\pi\times 10^{-7})(50)(3{,}00)}{2(0{,}120)} \approx 7{,}85\times 10^{-4}\ \mathrm{T}$$
+- **(b) Trên trục tại $x=0{,}160\ \mathrm{m}$** ($\sqrt{x^2+R^2} = \sqrt{0{,}160^2 + 0{,}120^2} = 0{,}200\ \mathrm{m}$):
+  $$B_x = \frac{\mu_0 N I R^2}{2(x^2+R^2)^{3/2}} = \frac{(4\pi\times 10^{-7})(50)(3{,}00)(0{,}120)^2}{2(0{,}200)^3} \approx 1{,}70\times 10^{-4}\ \mathrm{T}$$

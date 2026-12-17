@@ -150,3 +150,46 @@ $$2nt=\left(m+\tfrac12\right)\lambda$$
 Độ dày nhỏ nhất ứng với $m=0$:
 
 $$t_{\min}=\frac{\lambda}{4n}=\frac{575}{4\times1{,}501}\approx 95{,}8\ \text{nm}$$
+
+
+---
+
+## Bổ sung bài tập mẫu trọng tâm *(Thi CK: 14.3 & 14.4 — theo Slide Ch3 & Y&F)*
+
+### Dạng 14.3a: Cường độ sáng tại một vị trí $y$ trong giao thoa Young
+> **Đề mẫu:** Hai khe Young cách nhau $d = 0{,}250\ \mathrm{mm}$, màn đặt cách khe $R = 1{,}50\ \mathrm{m}$, chiếu ánh sáng đơn sắc $\lambda = 600\ \mathrm{nm}$. Cường độ sáng tại vân trung tâm là $I_0 = 8{,}00\times 10^{-3}\ \mathrm{W/m^2}$.
+> (a) Tính cường độ sáng $I$ tại điểm $P$ cách vân trung tâm $y = 1{,}20\ \mathrm{mm}$.
+> (b) Tìm vị trí $y$ nhỏ nhất gần tâm để cường độ bằng $I_0/4$.
+
+**Lời giải:**
+Khoảng vân: $\Delta y = \dfrac{\lambda R}{d} = \dfrac{(600\times 10^{-9})(1{,}50)}{0{,}250\times 10^{-3}} = 3{,}60\times 10^{-3}\ \mathrm{m} = 3{,}60\ \mathrm{mm}$.
+- **(a)** Độ lệch pha tại $y = 1{,}20\ \mathrm{mm}$:
+  $$\phi = 2\pi\frac{y}{\Delta y} = 2\pi\cdot\frac{1{,}20}{3{,}60} = \frac{2\pi}{3}\ \mathrm{rad}$$
+  $$I = I_0\cos^2\!\left(\frac{\phi}{2}\right) = (8{,}00\times 10^{-3})\cos^2\!\left(\frac{\pi}{3}\right) = (8{,}00\times 10^{-3})(0{,}25) = 2{,}00\times 10^{-3}\ \mathrm{W/m^2}$$
+- **(b)** $I = \dfrac{I_0}{4} \implies \cos^2\!\left(\dfrac{\phi}{2}\right) = \dfrac{1}{4} \implies \dfrac{\phi}{2} = \dfrac{\pi}{3} \implies \phi = \dfrac{2\pi}{3}$ (ứng với $y_{\min} = \dfrac{\Delta y}{3} = 1{,}20\ \mathrm{mm}$).
+
+### Dạng 14.3b: Giao thoa hai sóng kết hợp khác cường độ ($I_1 \ne I_2$)
+> **Đề mẫu:** Hai nguồn sáng kết hợp cùng tần số có cường độ $I_1 = 4I$ và $I_2 = I$ giao thoa tại $M$ với hiệu quang lộ $\Delta L = \dfrac{\lambda}{3}$. Tính cường độ tổng hợp $I_M$, cùng $I_{\max}$ và $I_{\min}$.
+
+**Lời giải:**
+Độ lệch pha $\phi = \dfrac{2\pi}{\lambda}\Delta L = \dfrac{2\pi}{3}\ \mathrm{rad} \implies \cos\phi = -\dfrac{1}{2}$:
+$$I_M = I_1 + I_2 + 2\sqrt{I_1 I_2}\cos\phi = 4I + I + 2\sqrt{4I^2}\left(-\frac{1}{2}\right) = 5I - 2I = 3I$$
+$$I_{\max} = \left(\sqrt{4I}+\sqrt{I}\right)^2 = 9I,\qquad I_{\min} = \left(\sqrt{4I}-\sqrt{I}\right)^2 = I$$
+
+### Dạng 14.4a: Bản mỏng bề dày không đổi — Tia tới xiên (vân cùng độ nghiêng)
+> **Đề mẫu:** Chiếu chùm ánh sáng đơn sắc $\lambda = 589\ \mathrm{nm}$ dưới góc tới $i = 30{,}0^\circ$ vào màng xà phòng chiết suất $n = 1{,}33$ trong không khí. Tìm độ dày nhỏ nhất $t_{\min} > 0$ để tia phản xạ cho vân sáng cực đại.
+
+**Lời giải:**
+- Không khí $\to$ màng ($1 < 1{,}33$): **đảo pha $\pi$**.
+- Màng $\to$ không khí ($1{,}33 > 1$): **không đảo pha**.
+Tổng cộng **1 lần đảo pha**, nên điều kiện vân sáng cực đại cho tia tới xiên là:
+$$2t\sqrt{n^2 - \sin^2 i} = \left(m + \frac{1}{2}\right)\lambda$$
+Với $m=0$ và $\sqrt{1{,}33^2 - \sin^2 30{,}0^\circ} = \sqrt{1{,}7689 - 0{,}2500} \approx 1{,}232$:
+$$t_{\min} = \frac{\lambda}{4\sqrt{n^2 - \sin^2 i}} = \frac{589}{4(1{,}232)} \approx 119{,}5\ \mathrm{nm}$$
+
+### Dạng 14.4b: Vân tròn Newton
+> **Đề mẫu:** Hệ vân tròn Newton dùng thấu kính phẳng–lồi bán kính cong $R = 4{,}00\ \mathrm{m}$ đặt trên bản kính phẳng trong không khí, chiếu ánh sáng đơn sắc $\lambda = 500\ \mathrm{nm}$ vuông góc. Tính bán kính vân tối thứ 5 (không kể tâm $m=0$) và vân sáng thứ 5 ($m=4$).
+
+**Lời giải:**
+- **Vân tối thứ 5 ($m=5$):** $r_5 = \sqrt{mR\lambda} = \sqrt{5(4{,}00)(500\times 10^{-9})} = \sqrt{10^{-5}} \approx 3{,}16\times 10^{-3}\ \mathrm{m} = 3{,}16\ \mathrm{mm}$.
+- **Vân sáng thứ 5 ($m=4$, vì sáng thứ nhất ứng với $m=0$):** $r = \sqrt{(4{,}5)(4{,}00)(500\times 10^{-9})} = \sqrt{9{,}00\times 10^{-6}} = 3{,}00\ \mathrm{mm}$.

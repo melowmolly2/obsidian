@@ -10,6 +10,8 @@ course: Vật lý đại cương 2
 # Mục lục tổng hợp kiến thức & Bảng công thức Vật lý 2
 
 > Tài liệu điều hướng trung tâm và bảng tra cứu nhanh toàn bộ lý thuyết, bài tập trọng tâm, slide bài giảng và công thức của học phần **Vật lý đại cương 2** (Điện – Từ – Sóng điện từ – Quang học – Quang học lượng tử).
+>
+> **🎯 Đề cương ôn thi cuối kỳ (30 mục — 18 Lý thuyết, 12 Bài tập):** [[01 - Tổng hợp ôn thi cuối kỳ Vật lý 2 (30 mục)]]
 
 ---
 

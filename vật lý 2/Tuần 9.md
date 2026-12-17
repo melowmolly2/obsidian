@@ -2,16 +2,41 @@
 
 > ← [[00 - Mục lục Vật lý 2]] | Bài tập mẫu: [[Bài tập tuần 9]] | Đề bài tập: [[Tuần 9_Bài tập trọng tâm.pdf]]
 
-## 1. Tính chất cơ bản của sóng điện từ
+## 0. Phương trình Maxwell và Sóng điện từ *(Bổ sung theo Slide Ch2 tr. 12–19 — Thi CK: 12.1 — Lý thuyết)*
 
-- Sóng ngang, $\vec{E} \perp \vec{B} \perp$ phương truyền, và $\vec{E}\times\vec{B}$ cùng hướng truyền sóng.
-- $\vec{E}$ và $\vec{B}$ cùng pha.
+### Hai luận điểm cơ bản của Maxwell
+1. **Luận điểm 1 (Faraday – Maxwell):** Bất kỳ một **từ trường nào biến đổi theo thời gian** đều sinh ra một **điện trường xoáy** ($\oint \vec E\cdot d\vec l = -\dfrac{d\Phi_B}{dt}$).
+2. **Luận điểm 2 (Ampère – Maxwell):** Bất kỳ một **điện trường nào biến đổi theo thời gian** đều sinh ra một **từ trường** (tương đương dòng điện dịch $\vec j_D = \varepsilon_0\dfrac{\partial \vec E}{\partial t}$, tồn tại cả trong điện môi và chân không).
+
+### Hệ 4 phương trình Maxwell trong chân không (không nguồn: $Q=0,\; i_C=0$)
+- **Dạng tích phân:** Xem bảng đầy đủ tại [[Tuần 6]] (mục 6). Trong không gian tự do không có điện tích và dòng dẫn:
+  $$\oint\vec E\cdot d\vec A=0,\quad \oint\vec B\cdot d\vec A=0,\quad \oint\vec E\cdot d\vec l=-\frac{d\Phi_B}{dt},\quad \oint\vec B\cdot d\vec l=\varepsilon_0\mu_0\frac{d\Phi_E}{dt}$$
+- **Dạng vi phân (toán tử $\nabla$):**
+  $$\nabla\cdot\vec E = 0,\quad \nabla\cdot\vec B = 0,\quad \nabla\times\vec E = -\frac{\partial\vec B}{\partial t},\quad \nabla\times\vec B = \varepsilon_0\mu_0\frac{\partial\vec E}{\partial t}$$
+
+### Sự hình thành & Phương trình sóng điện từ
+- Khi một điện tích **chuyển động có gia tốc** (hoặc mạch dao động LC cao tần), tại điểm phát tạo ra $\vec E$ biến thiên $\to$ sinh ra $\vec B$ biến thiên ở lân cận $\to$ lại sinh ra $\vec E$ biến thiên tiếp theo... Hai trường tự duy trì và lan truyền trong không gian thành **sóng điện từ** (được Hertz kiểm chứng bằng thực nghiệm năm 1887).
+- Từ phương trình Faraday và Ampère–Maxwell rút ra **phương trình sóng điện từ 1D trong chân không**:
+  $$\frac{\partial^2 E_y}{\partial x^2} = \varepsilon_0\mu_0\frac{\partial^2 E_y}{\partial t^2} = \frac{1}{c^2}\frac{\partial^2 E_y}{\partial t^2},\qquad \frac{\partial^2 B_z}{\partial x^2} = \frac{1}{c^2}\frac{\partial^2 B_z}{\partial t^2}$$
+- **Ý nghĩa của hệ phương trình Maxwell:**
+  1. **Thống nhất** điện trường và từ trường thành một thực thể duy nhất là **trường điện từ**.
+  2. **Dự đoán** sự tồn tại của sóng điện từ truyền trong chân không với tốc độ $c = \dfrac{1}{\sqrt{\varepsilon_0\mu_0}} \approx 3{,}00\times 10^8\ \mathrm{m/s}$, từ đó **chứng minh ánh sáng có bản chất là sóng điện từ**.
+
+## 1. Tính chất cơ bản của sóng điện từ & Sóng điện từ phẳng [Thi CK: 12.2 — Lý thuyết]
+
+- Tồn tại cả trong môi trường vật chất lẫn **chân không** (không cần môi trường đàn hồi để truyền).
+- Sóng ngang: $\vec{E} \perp \vec{B} \perp$ phương truyền sóng ($\vec v$), tạo thành **tam diện thuận** sao cho $\vec{E}\times\vec{B}$ cùng hướng truyền sóng.
+- $\vec{E}$ và $\vec{B}$ luôn dao động **cùng pha** theo thời gian và không gian.
+- **Đặc tính của sóng điện từ phẳng đơn sắc *(Bổ sung theo Slide Ch2 tr. 22)*:**
+  1. Các **mặt sóng** (tập hợp điểm cùng pha) là những **mặt phẳng song song** nhau, vuông góc với phương truyền sóng.
+  2. Các vectơ $\vec E, \vec B$ có phương không đổi (sóng phân cực thẳng) và biến thiên theo thời gian theo quy luật hình sin/cosin cùng tần số $f$.
+  3. Trong một môi trường đồng chất, đẳng hướng, sóng có bước sóng xác định $\lambda = vT = \dfrac{v}{f}$.
 - Trong chân không:  
     $$c=\frac{1}{\sqrt{\varepsilon_0\mu_0}}\approx 3{,}00\times10^{8}\ \text{m/s},\qquad E_{max}=cB_{max}$$
 
 **Trong vật liệu** (Bài 1):  
-$$v=\frac{1}{\sqrt{\varepsilon\mu}}=\frac{c}{\sqrt{K\,K_m}},\qquad E_{max}=vB_{max}$$  
-trong đó $K$ là hằng số điện môi, $K_m$ là độ từ thẩm tương đối.
+$$v=\frac{1}{\sqrt{\varepsilon_{\text{tđ}}\mu_{\text{tđ}}}}=\frac{c}{\sqrt{K\,K_m}}=\frac{c}{n},\qquad E_{max}=vB_{max}$$  
+trong đó $K$ (slide gọi là $\varepsilon$) là hằng số điện môi tương đối, $K_m$ (slide gọi là $\mu$) là độ từ thẩm tương đối, và $n = \sqrt{KK_m}$ (slide viết $n=\sqrt{\varepsilon\mu} \ge 1$) là **chiết suất tuyệt đối** của môi trường.
 
 ## 2. Sóng hình sin (Bài 1, 2)
 

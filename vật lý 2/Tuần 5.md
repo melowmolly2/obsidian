@@ -6,6 +6,23 @@ Bài tập tuần này gồm Chương 7 (Từ trường và lực từ) và Chư
 
 ## Chương 7 (Y&F: Chương 27): Từ trường và lực từ
 
+### 7.1. Từ trường *(Bổ sung — Thi CK: 7.1 — Lý thuyết)*
+
+- **Khái niệm:** Từ trường là dạng vật chất đặc biệt tồn tại xung quanh **dòng điện** (điện tích chuyển động) và **nam châm vĩnh cửu**, biểu hiện qua việc tác dụng **lực từ** lên một dòng điện khác, một điện tích chuyển động khác, hoặc một nam châm đặt trong nó.
+- **Đặc trưng bằng vectơ cảm ứng từ $\vec B$** (đơn vị Tesla: $1\ \mathrm{T} = 1\ \mathrm{N/(A\cdot m)} = 10^4\ \mathrm{G}$).
+- **Cực từ & Không tồn tại đơn cực từ:**
+  - Mọi nam châm luôn có hai cực: Bắc ($N$) và Nam ($S$); cùng cực đẩy nhau, khác cực hút nhau.
+  - Khi cắt đôi một nam châm, ta luôn thu được hai nam châm nhỏ hơn mỗi cái đều có đủ hai cực $N$–$S$, **không thể tách rời đơn cực từ cô lập** (về mặt bản chất, từ trường của nam châm sinh ra bởi các dòng điện vòng vi mô và spin electron).
+  - Trái Đất tương đương một nam châm khổng lồ với cực Nam từ nằm gần cực Bắc địa lý (nên đầu Bắc của kim la bàn chỉ về phía Bắc địa lý).
+- **So sánh nhanh Điện trường tĩnh ($\vec E$) vs Từ trường ($\vec B$):**
+
+| Tiêu chí | Điện trường tĩnh ($\vec E$) | Từ trường ($\vec B$) |
+| :--- | :--- | :--- |
+| Nguồn sinh ra | Điện tích đứng yên hoặc chuyển động | Chỉ **điện tích chuyển động** (dòng điện) / nam châm |
+| Lực tác dụng lên $q$ | $\vec F_E = q\vec E$ (cùng/ngược phương $\vec E$) | $\vec F_B = q\vec v \times \vec B$ (vuông góc $\vec v$ và $\vec B$) |
+| Sinh công | Có thể sinh công ($\Delta K \ne 0$) | **Không sinh công** (chỉ đổi hướng $\vec v$, không đổi độ lớn $v$) |
+| Đơn cực cô lập | Có ($+q$ hoặc $-q$ riêng lẻ) | **Không tồn tại đơn cực từ** |
+
 ### 7.2. Lực từ lên điện tích chuyển động
 
 $$\vec F = q\,\vec v\times\vec B,\qquad F=|q|\,vB\sin\phi$$
@@ -18,7 +35,15 @@ $$\vec F = q\,\vec v\times\vec B,\qquad F=|q|\,vB\sin\phi$$
 - **Bài 2b:** thành phần của $\vec B$ song song với $\vec v$ không tạo lực ($\sin 0=0$), nên không thể xác định từ phép đo lực. Ở bài này đó là $B_y$.
 - Luôn có $\vec F\perp\vec B$, tức $\vec B\cdot\vec F=0$ (dùng để kiểm tra Bài 2c, 2d).
 
-### 7.3. Từ thông
+### 7.3. Đường sức từ và Từ thông [Thi CK: 7.2 — Lý thuyết]
+
+- **Đường sức từ *(Bổ sung)*:** Là đường cong vẽ trong từ trường sao cho tiếp tuyến tại mỗi điểm trùng với phương của $\vec B$ tại điểm đó, và chiều đường sức là chiều của $\vec B$ (chiều từ cực Nam sang cực Bắc của kim nam châm thử đặt tại điểm đó).
+  - **Tính chất cốt lõi:**
+    1. **Luôn là đường cong khép kín** (không có điểm bắt đầu hay điểm kết thúc — hệ quả trực tiếp của việc không tồn tại đơn cực từ). Với nam châm thẳng: ngoài nam châm đi từ cực **Bắc ($N$) $\to$ Nam ($S$)**, trong lòng nam châm đi từ **Nam ($S$) $\to$ Bắc ($N$)** tạo vòng kín.
+    2. **Không bao giờ cắt nhau** (tại mỗi điểm $\vec B$ có phương chiều duy nhất).
+    3. **Mật độ đường sức** qua một đơn vị diện tích vuông góc với $\vec B$ tỉ lệ thuận với độ lớn $B$: nơi đường sức dày thì từ trường mạnh, nơi thưa thì yếu; từ trường đều có đường sức song song, cách đều.
+    4. *Lưu ý bẫy lý thuyết:* Đường sức từ **không phải** là đường biểu diễn chiều lực từ (lực từ $\vec F = q\vec v\times\vec B$ luôn **vuông góc** với đường sức từ, khác với đường sức điện!).
+- **Từ thông:**
 
 $$\Phi_B=\int \vec B\cdot d\vec A,\qquad \Phi_B=BA\cos\phi\ \ (\text{B đều, mặt phẳng})$$
 
@@ -26,7 +51,7 @@ $$\Phi_B=\int \vec B\cdot d\vec A,\qquad \Phi_B=BA\cos\phi\ \ (\text{B đều, m
 - Định luật Gauss cho từ trường: $\displaystyle\oint \vec B\cdot d\vec A=0$, nên tổng thông lượng qua mặt kín bằng 0 (Bài 4d).
 - Bài 4: $\vec B\parallel +z$, nên chỉ mặt có pháp tuyến dọc theo $z$ hoặc có thành phần theo $z$ mới có thông lượng khác 0. Với mặt nghiêng, dùng $\Phi=B\,A_{\perp}$, trong đó $A_\perp$ là diện tích hình chiếu lên mặt phẳng $xy$. Pháp tuyến hướng ra ngoài mặt kín.
 
-### 7.4. Chuyển động của hạt trong từ trường đều ($\vec v\perp\vec B$)
+### 7.4. Chuyển động của hạt trong từ trường đều [Thi CK: 7.3 — Bài tập] ($\vec v\perp\vec B$)
 
 $$R=\frac{mv}{|q|B},\qquad \omega=\frac{|q|B}{m},\qquad T=\frac{2\pi m}{|q|B},\qquad a=\frac{v^2}{R}=\frac{|q|vB}{m}$$
 
@@ -37,7 +62,7 @@ $$R=\frac{mv}{|q|B},\qquad \omega=\frac{|q|B}{m},\qquad T=\frac{2\pi m}{|q|B},\q
 - **Bài 5, 6:** ở đây $R=\dfrac{AB}{2}$. Với proton thì $m$ đổi nên độ lớn $B$ đổi, và hướng $B$ ngược với electron.
 - **Bài 7:** hạt có $q=+3e$, $m=12m_p$. Tính $v=\dfrac{qBR}{m}$. Trọng lực bỏ qua được vì rất nhỏ so với lực từ, và tốc độ không đổi vì lực từ không sinh công.
 
-### 7.5. Ứng dụng
+### 7.5. Lực từ lên dây dẫn mang dòng điện & Ứng dụng [Thi CK: 7.5 — Bài tập]
 
 - **Bộ chọn vận tốc** (chùm không lệch khi $\vec F_E+\vec F_B=0$):  
     $$qE=qvB\ \Rightarrow\ v=\frac{E}{B}$$  
