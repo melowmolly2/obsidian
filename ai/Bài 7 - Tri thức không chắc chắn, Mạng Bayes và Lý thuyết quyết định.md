@@ -148,7 +148,38 @@ $$
 ### 6.1. Quá trình quyết định Markov (MDP)
 Môi trường tuần tự, ngẫu nhiên, quan sát đầy đủ đặc tả bởi bộ $\langle S, A, P(s' \mid s, a), R(s, a, s'), \gamma \rangle$:
 - Hệ số chiết khấu (Discount factor) $\gamma \in [0, 1)$.
-- **Chính sách (Policy) $\pi: S \to A$:** ánh xạ mỗi trạng thái sang một hành động.
+- **Chính sách (Policy):**
+  - *Tất định:* $\pi: S \to A$ (ánh xạ mỗi trạng thái sang một hành động).
+  - *Ngẫu nhiên (dừng — stationary stochastic policy):* $\pi(a \mid s) = \mathbb{P}_{\pi}(A_t = a \mid S_t = s)$.
+- **Lợi ích chiết khấu (Discounted Return) & Hàm giá trị:**
+  - $G_t = \sum_{k=0}^{\infty} \gamma^k R_{t+k+1}$ (khi $|R_t| \le R_{\max}$ và $\gamma \in [0, 1)$, chuỗi hội tụ tuyệt đối và $|G_t| \le \dfrac{R_{\max}}{1 - \gamma}$).
+  - **Hàm giá trị trạng thái:** $V^{\pi}(s) = \mathbb{E}_{\pi}[G_t \mid S_t = s]$ (trong AIMA thường ký hiệu là $U^{\pi}(s)$), thỏa mãn $|V^{\pi}(s)| \le \dfrac{R_{\max}}{1 - \gamma}$.
+  - **Hàm giá trị hành động:** $Q^{\pi}(s, a) = \mathbb{E}_{\pi}[G_t \mid S_t = s, A_t = a]$.
+  - **Phần thưởng kỳ vọng tức thời:** $R(s, a, s') = \mathbb{E}[R_{t+1} \mid S_t = s, A_t = a, S_{t+1} = s']$.
+
+#### Chứng minh phương trình kỳ vọng Bellman cho $V^{\pi}(s)$
+Giả thiết MDP dừng, $\mathcal{S}, \mathcal{A}$ rời rạc, $\gamma \in [0, 1)$ và phần thưởng bị chặn. Ta cần chứng minh:
+$$V^{\pi}(s) = \sum_{a} \pi(a \mid s) \sum_{s'} P(s' \mid s, a) \big[ R(s, a, s') + \gamma V^{\pi}(s') \big]$$
+
+1. **Tách đệ quy $G_t$:** Tách số hạng $k = 0$, đặt $j = k - 1$ và đưa $\gamma$ ra ngoài:
+   $$G_t = R_{t+1} + \sum_{k=1}^{\infty} \gamma^k R_{t+k+1} = R_{t+1} + \gamma \sum_{j=0}^{\infty} \gamma^j R_{(t+1)+j+1} = R_{t+1} + \gamma G_{t+1}$$
+2. **Thay vào định nghĩa $V^{\pi}(s)$:**
+   $$V^{\pi}(s) = \mathbb{E}_{\pi}[G_t \mid S_t = s] = \mathbb{E}_{\pi}[R_{t+1} + \gamma G_{t+1} \mid S_t = s]$$
+3. **Áp dụng quy tắc kỳ vọng toàn phần** theo hành động $A_t = a$ (xác suất $\pi(a \mid s)$) và trạng thái kế tiếp $S_{t+1} = s'$ (xác suất $P(s' \mid s, a)$, xét các $a, s'$ có xác suất dương):
+   $$V^{\pi}(s) = \sum_{a} \pi(a \mid s) \sum_{s'} P(s' \mid s, a) \, \mathbb{E}_{\pi}\big[ R_{t+1} + \gamma G_{t+1} \mid S_t = s, A_t = a, S_{t+1} = s' \big]$$
+4. **Tách kỳ vọng theo tính tuyến tính** (hợp lệ do chuỗi lợi ích hội tụ tuyệt đối):
+   - $\mathbb{E}_{\pi}[R_{t+1} \mid S_t = s, A_t = a, S_{t+1} = s'] = \mathbb{E}[R_{t+1} \mid S_t = s, A_t = a, S_{t+1} = s'] = R(s, a, s')$ (khi đã biết $(s, a, s')$, phần thưởng tức thời không phụ thuộc $\pi$).
+   - Do **tính chất Markov** (tương lai $G_{t+1}$ độc lập có điều kiện với $(S_t, A_t)$ khi đã biết $S_{t+1} = s'$) và **tính dừng (stationarity)**:
+     $$\mathbb{E}_{\pi}[G_{t+1} \mid S_t = s, A_t = a, S_{t+1} = s'] = \mathbb{E}_{\pi}[G_{t+1} \mid S_{t+1} = s'] = V^{\pi}(s')$$
+5. **Kết luận:** Thay ngược hai số hạng vào Bước 3 ta thu được:
+   $$V^{\pi}(s) = \sum_{a} \pi(a \mid s) \sum_{s'} P(s' \mid s, a) \big[ R(s, a, s') + \gamma V^{\pi}(s') \big] \quad \blacksquare$$
+
+> [!tip] Hệ quả mở rộng thường gặp trong đề thi
+> - **Dạng rút gọn theo $R(s, a)$:** Đặt $R(s, a) = \sum_{s'} P(s' \mid s, a) R(s, a, s')$, suy ra:
+>   $$V^{\pi}(s) = \sum_{a} \pi(a \mid s) \left[ R(s, a) + \gamma \sum_{s'} P(s' \mid s, a) V^{\pi}(s') \right]$$
+> - **Liên hệ với $Q^{\pi}(s, a)$:** $V^{\pi}(s) = \sum_a \pi(a \mid s) Q^{\pi}(s, a)$ và
+>   $$Q^{\pi}(s, a) = \sum_{s'} P(s' \mid s, a) \left[ R(s, a, s') + \gamma \sum_{a'} \pi(a' \mid s') Q^{\pi}(s', a') \right]$$
+> - **Tuyến tính vs Phi tuyến:** Phương trình kỳ vọng cho $\pi$ cố định là **hệ tuyến tính**; phương trình tối ưu Bellman bên dưới thay $\sum_a \pi(a \mid s)$ bằng $\max_a$ nên trở thành **phi tuyến**.
 
 #### Phương trình tối ưu Bellman
 Giá trị hữu ích (Utility) của trạng thái $s$ dưới chính sách tối ưu $\pi^*$:
