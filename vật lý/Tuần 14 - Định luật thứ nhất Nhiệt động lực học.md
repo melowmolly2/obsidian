@@ -8,7 +8,7 @@ tags:
 
 # Tuần 14 — Định luật thứ nhất của Nhiệt động lực học (Chương 15 / Y&F: Chương 19)
 
-← [[00 - Mục lục Vật lý 1]] | Tuần trước: [[Tuần 12 - Tính chất nhiệt của Vật chất]] | Bài tập trọng tâm (`19.1**..19.62**`): [[Bài tập]]
+← [[00 - Mục lục Vật lý 1]] | Tuần trước: [[Tuần 12 - Tính chất nhiệt của Vật chất]] | Bài tập trọng tâm (`19.1**..19.62**`): [[vật lý/Bài tập|Bài tập]]
 
 ---
 
@@ -35,6 +35,9 @@ tags:
   - Khí lưỡng nguyên tử ($i=5$): $C_V = \frac{5}{2}R,\; C_p = \frac{7}{2}R \implies \gamma = \frac{7}{5} = 1{,}40$.
 
 ## 4. Bốn (4) quá trình nhiệt động lực học cơ bản (`15.5`, `15.8`)
+
+![[viz_vl1_pv_processes.png]]
+*Đồ thị $P\text{–}V$ của 4 quá trình cơ bản: Đẳng áp, Đẳng tích, Đẳng nhiệt và Đoạn nhiệt (đường đoạn nhiệt luôn dốc hơn đường đẳng nhiệt).*
 
 | Quá trình | Đặc trưng | Công $W$ | Nhiệt lượng $Q$ | Biến thiên nội năng $\Delta U$ |
 | :--- | :--- | :--- | :--- | :--- |

@@ -4,6 +4,9 @@
 
 ## 1. Nhiễu xạ qua một khe (Bài 1, 2, 3, 9)
 
+![[viz_vl2_interference_diffraction.png]]
+*So sánh cường độ sáng của nhiễu xạ 1 khe đơn và giao thoa 2 khe có bao nhiễu xạ (vân bị khuyết khi cực đại giao thoa trùng cực tiểu nhiễu xạ).*
+
 **Điều kiện cực tiểu** (vân tối), với $a$ là bề rộng khe:
 
 $$a\sin\theta = m\lambda,\qquad m=\pm1,\pm2,\dots$$

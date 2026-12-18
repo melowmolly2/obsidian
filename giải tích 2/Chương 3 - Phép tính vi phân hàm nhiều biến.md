@@ -61,6 +61,9 @@ $$z - z_0 = f_x(x_0, y_0)(x - x_0) + f_y(x_0, y_0)(y - y_0)$$
 
 ## 4. Đạo hàm theo hướng (Directional Derivative) & Gradient
 
+![[viz_gt2_gradient_contours.png]]
+*Bản đồ đường đồng mức và trường vector Gradient $\nabla f(x, y)$ luôn vuông góc với đường mức và hướng về phía hàm tăng nhanh nhất.*
+
 ### 4.1. Véc-tơ Gradient
 $$\nabla f(x,y) = \left\langle \frac{\partial f}{\partial x}, \frac{\partial f}{\partial y} \right\rangle = f_x \mathbf{i} + f_y \mathbf{j}$$
 (Với hàm 3 biến: $\nabla f(x,y,z) = \langle f_x, f_y, f_z \rangle$).

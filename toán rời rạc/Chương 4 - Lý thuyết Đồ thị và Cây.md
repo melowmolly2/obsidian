@@ -44,6 +44,9 @@ tags:
 
 ## 3. Đồ thị phẳng (Planar Graphs) & Tô màu đồ thị
 
+![[viz_trr_euler_hamilton_planar.png]]
+*So sánh đồ thị phẳng $K_4$ ($V - E + F = 2$) và đồ thị không phẳng $K_{3,3}$ theo Định lý Kuratowski.*
+
 ### 3.1. Đồ thị phẳng & Công thức Euler
 Đồ thị phẳng là đồ thị vẽ được trên mặt phẳng sao cho **không có hai cạnh nào cắt nhau** ngoài các đỉnh chung.
 - **Công thức Euler** (cho đồ thị phẳng liên thông $v$ đỉnh, $e$ cạnh, chia mặt phẳng thành $f$ miền/mặt kể cả miền ngoài):

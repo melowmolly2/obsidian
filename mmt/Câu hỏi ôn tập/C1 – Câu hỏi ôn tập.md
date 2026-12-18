@@ -9,7 +9,7 @@ tags:
 # 📝 Chương 1 – Computer Networks & the Internet
 
 > Dựa trên giáo trình *Computer Networking: A Top-Down Approach* – Kurose & Ross, 8th ed.
-> Nguồn ghi chú: [[C1. Computer networks and the internet/1.1 Internet là gì, giao thức là gì]] · [[C1. Computer networks and the internet/1.2 The Network Edge]] · [[C1. Computer networks and the internet/1.3 The Network Core]] · [[C1. Computer networks and the internet/1.4 Performance]] · [[C1. Computer networks and the internet/1.5 Protocol layers and Their Service Models]] · [[C1. Computer networks and the internet/1.6 Network Security]]
+> Nguồn ghi chú: [[mmt/C1. Computer networks and the internet/1.1 Internet là gì, giao thức là gì]] · [[mmt/C1. Computer networks and the internet/1.2 The Network Edge]] · [[mmt/C1. Computer networks and the internet/1.3 The Network Core]] · [[mmt/C1. Computer networks and the internet/1.4 Performance]] · [[mmt/C1. Computer networks and the internet/1.5 Protocol layers and Their Service Models]] · [[mmt/C1. Computer networks and the internet/1.6 Network Security]]
 
 ---
 

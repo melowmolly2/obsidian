@@ -13,6 +13,15 @@ tags:
 
 ## 1. Cơ sở hình thành Tư tưởng Hồ Chí Minh
 
+```mermaid
+flowchart TD
+    G1["Giá trị truyền thống tốt đẹp<br/>của dân tộc Việt Nam"] --> HCM["TƯ TƯỞNG HỒ CHÍ MINH"]
+    G2["Tinh hoa văn hóa nhân loại<br/>(Phương Đông & Phương Tây)"] --> HCM
+    G3["Chủ nghĩa Mác – Lênin<br/>(Cơ sở quyết định trực tiếp)"] --> HCM
+    G4["Nhân tố chủ quan<br/>(Phẩm chất, tài năng Hồ Chí Minh)"] --> HCM
+    HCM --> P["5 Giai đoạn phát triển:<br/>1890-1911 → 1911-1920 → 1920-1930<br/>→ 1930-1941 → 1941-1969"]
+```
+
 ### 1.1. Cơ sở thực tiễn
 1. **Thực tiễn Việt Nam cuối thế kỷ XIX – đầu thế kỷ XX:**
    - Từ `1858`, thực dân Pháp xâm lược; triều đình nhà Nguyễn đầu hàng, biến Việt Nam thành nước **thuộc địa nửa phong kiến**.

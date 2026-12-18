@@ -8,7 +8,7 @@ tags:
 # 📝 Chương 6 – The Link Layer and LANs
 
 > Dựa trên giáo trình *Computer Networking: A Top-Down Approach* – Kurose & Ross, 8th ed.
-> Nguồn ghi chú: [[C6. The Link Layer and LANs/6.1 Introduction to the Link Layer]] · [[C6. The Link Layer and LANs/6.2 Error-Detection and Error-Correction Techniques]] · [[C6. The Link Layer and LANs/6.3 Multiple Access Links and Protocols]] · [[C6. The Link Layer and LANs/6.4 Switched Local Area Networks (ARP, Ethernet, Switches, VLANs)]] · [[C6. The Link Layer and LANs/6.5 Link Virtualization (MPLS)]] · [[C6. The Link Layer and LANs/6.6 Data Center Networking]] · [[C6. The Link Layer and LANs/6.7 Retrospective - A Day in the Life of a Web Page Request]]
+> Nguồn ghi chú: [[mmt/C6. The Link Layer and LANs/6.1 Introduction to the Link Layer]] · [[mmt/C6. The Link Layer and LANs/6.2 Error-Detection and Error-Correction Techniques]] · [[mmt/C6. The Link Layer and LANs/6.3 Multiple Access Links and Protocols]] · [[mmt/C6. The Link Layer and LANs/6.4 Switched Local Area Networks (ARP, Ethernet, Switches, VLANs)]] · [[mmt/C6. The Link Layer and LANs/6.5 Link Virtualization (MPLS)]] · [[mmt/C6. The Link Layer and LANs/6.6 Data Center Networking]] · [[mmt/C6. The Link Layer and LANs/6.7 Retrospective - A Day in the Life of a Web Page Request]]
 
 ---
 

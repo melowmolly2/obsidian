@@ -22,6 +22,9 @@ Trước: [[Balanced_Trees_AVL_RedBlack]] | Quay lại: [[MOC_04_Trees_Heaps]] |
 
 ## 1. Ánh xạ chỉ số trên mảng (0-indexed) & Cơ chế Swim / Sink
 
+![[viz_dsa_minheap_array.png]]
+*Biểu diễn song song Min-Heap dưới dạng cây nhị phân đầy đủ và mảng 0-indexed.*
+
 ```mermaid
 flowchart TD
     subgraph Tree["Biểu diễn logic: Max-Heap (Cây nhị phân hoàn chỉnh)"]

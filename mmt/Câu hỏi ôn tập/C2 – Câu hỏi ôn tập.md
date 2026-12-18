@@ -9,7 +9,7 @@ tags:
 # 📝 Chương 2 – Application Layer
 
 > Dựa trên giáo trình *Computer Networking: A Top-Down Approach* – Kurose & Ross, 8th ed.
-> Nguồn ghi chú: [[C2. Application layer/2.1 Principles of Network Applications]] · [[C2. Application layer/2.2 The Web and HTTP]] · [[C2. Application layer/2.3 Email]] · [[C2. Application layer/2.4 DNS]] · [[C2. Application layer/2.5 Video Streaming + CDNS]] · [[C2. Application layer/2.6 Socket Programming]]
+> Nguồn ghi chú: [[mmt/C2. Application layer/2.1 Principles of Network Applications]] · [[mmt/C2. Application layer/2.2 The Web and HTTP]] · [[mmt/C2. Application layer/2.3 Email]] · [[mmt/C2. Application layer/2.4 DNS]] · [[mmt/C2. Application layer/2.5 Video Streaming + CDNS]] · [[mmt/C2. Application layer/2.6 Socket Programming]]
 
 ---
 

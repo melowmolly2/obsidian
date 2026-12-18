@@ -19,6 +19,9 @@ Quay lại: [[MOC - Đại số tuyến tính]] | Trước: [[Chương 4 - Khôn
 
 ## 1. Giá trị riêng, Vector riêng & Phương trình đặc trưng (5.1 – 5.2)
 
+![[viz_dstt_eigen_transform.png]]
+*Ý nghĩa hình học của giá trị riêng và vector riêng: phép biến đổi $A$ kéo giãn đường tròn đơn vị thành elip dọc theo 2 phương bất biến $\mathbf{v}_1, \mathbf{v}_2$.*
+
 ### 1.1. Định nghĩa
 Cho $A$ là ma trận vuông $n \times n$:
 - Vector $\mathbf{x} \in \mathbb{R}^n$ (**BẮT BUỘC $\mathbf{x} \neq \mathbf{0}$**) là một **vector riêng** của $A$ nếu tồn tại vô hướng $\lambda$ sao cho:

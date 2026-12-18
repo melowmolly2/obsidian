@@ -23,6 +23,9 @@ tags:
 
 ## 1. Phân loại Học máy & Khung lý thuyết đánh giá (AIMA Ch 19)
 
+![[viz_ai_overfitting_gd.png]]
+*Đánh đổi Bias–Variance (Underfitting vs. Overfitting) và ảnh hưởng của tốc độ học $\eta$ trong Gradient Descent.*
+
 | Hình thái học | Dữ liệu đầu vào | Mục tiêu | Bài toán điển hình |
 |---|---|---|---|
 | **Supervised Learning** *(Có giám sát)* | Cặp $(\mathbf{x}_i, y_i)$ đã gán nhãn | Học ánh xạ $h: \mathcal{X} \to \mathcal{Y}$ khái quát hóa tốt | Phân lớp (Classification), Hồi quy (Regression) |

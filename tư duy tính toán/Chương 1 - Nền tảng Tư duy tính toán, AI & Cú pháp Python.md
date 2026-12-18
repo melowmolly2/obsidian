@@ -18,6 +18,14 @@ created: 2026-12-16
 
 ## 1. Bốn trụ cột của Tư duy tính toán (Computational Thinking)
 
+```mermaid
+flowchart LR
+    P["Bài toán phức tạp"] --> D["1. Phân rã<br/>(Decomposition)"]
+    D --> R["2. Nhận diện mẫu<br/>(Pattern Recognition)"]
+    R --> A["3. Trừu tượng hóa<br/>(Abstraction)"]
+    A --> AL["4. Thiết kế thuật toán<br/>(Algorithm Design)"]
+```
+
 1. **Phân rã (Decomposition):** Chia bài toán lớn thành các bài toán con nhỏ, độc lập, dễ kiểm thử (vd: bài toán quản lý `Date` tách thành kiểm tra năm nhuận `is_leap`, số ngày trong tháng `days_in_month`, kiểm tra hợp lệ `is_valid`, tìm ngày kế tiếp `next_day`).
 2. **Nhận diện mẫu (Pattern Recognition):** Tìm quy luật lặp lại giữa các bước hoặc giữa các bài toán.
    - *Ví dụ kinh điển (`COM1050`):* Đếm số chấm của các ngôi sao sáu cánh kích thước $n = 1, 2, 3$:

@@ -49,6 +49,9 @@ $$P=VI=I^2R=\frac{V^2}{R}$$
 
 ## Chương 6 (Y&F: Chương 26): Mạch điện một chiều
 
+![[viz_vl2_rc_rl_transients.png]]
+*Đồ thị quá trình quá độ mạch RC (nạp–xả tụ theo $\tau = RC$) và mạch RL (tăng–giảm dòng tự cảm theo $\tau_L = L/R$).*
+
 **Điện trở mắc nối tiếp và song song**
 
 | |Nối tiếp|Song song|

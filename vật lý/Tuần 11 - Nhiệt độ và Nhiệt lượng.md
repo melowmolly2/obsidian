@@ -7,7 +7,7 @@ tags:
 
 # Tuần 11 — Nhiệt độ và Nhiệt lượng (Chương 13 / Y&F: Chương 17)
 
-← [[00 - Mục lục Vật lý 1]] | Công thức: [[Công thức cần nhớ]] | Bài tập trọng tâm (`17.5**..17.87*`): [[Bài tập]]
+← [[00 - Mục lục Vật lý 1]] | Công thức: [[Công thức cần nhớ]] | Bài tập trọng tâm (`17.5**..17.87*`): [[vật lý/Bài tập|Bài tập]]
 
 ---
 

@@ -33,6 +33,9 @@ flowchart TD
     M4 --> M5["[[MOC_05_Graphs]]\n(BFS/DFS, Topo, DSU, Dijkstra, MST, Tarjan SCC, Euler)"]
     M4 --> M6
     M5 --> M6
+    M5 --> M8["[[MOC_08_Competitive_Programming]]\n(Number Theory, HLD/LCA, Flow/2-SAT, CHT/SOS DP, Geometry, Game Theory)"]
+    M6 --> M8
+    M7 --> M8
 
     M1 -.-> CHEAT["[[Sổ tay ôn thi - DSA]]"]
     M4 -.-> CHEAT
@@ -80,6 +83,15 @@ flowchart TD
 ### 7. [[MOC_07_Advanced_Strings]] — Xử lý chuỗi nâng cao
 * **[[String_Matching_Algorithms]]**: Thuật toán KMP (Prefix Function), Z-Algorithm và Rabin-Karp (Double Rolling Hash).
 
+### 8. [[MOC_08_Competitive_Programming]] — Competitive Programming (ICPC / Codeforces / VNOI)
+* **[[CP_Number_Theory_and_Combinatorics]]**: Lũy thừa nhị phân, Nghịch đảo modulo, Sàng tuyến tính, Miller–Rabin, Phi hàm Euler, CRT, Tổ hợp $nCr \bmod p$, Bao hàm–Loại trừ, Catalan & Nhân ma trận.
+* **[[CP_Advanced_Tree_Algorithms]]**: Euler Tour (Subtree $\to$ Range), Binary Lifting LCA, Heavy-Light Decomposition (HLD), DSU on Tree (Small-to-Large) & Centroid Decomposition.
+* **[[CP_Network_Flow_Matching_and_2SAT]]**: Dinic Max Flow / Min Cut, Min-Cost Max-Flow (MCMF), Ghép cặp hai phía (König) & 2-SAT (Tarjan SCC).
+* **[[CP_Advanced_Data_Structures]]**: GNU PBDS (`ordered_set`), Mo's Algorithm (Sqrt), Persistent Segment Tree, Implicit Treap & Li Chao Tree.
+* **[[CP_Advanced_DP_Optimizations]]**: Digit DP, SOS DP, Convex Hull Trick (CHT), Divide & Conquer DP Optimization, Rerooting Tree DP & Meet-in-the-Middle.
+* **[[CP_Advanced_Strings_Aho_Suffix]]**: Aho–Corasick Automaton, Suffix Array + Kasai LCP, Manacher ($O(n)$ Palindrome) & Binary Trie (Max XOR).
+* **[[CP_Geometry_and_Game_Theory]]**: Hình học tính toán 2D (CCW, Shoelace, Bao lồi Monotone Chain) & Lý thuyết trò chơi (Nim, Định lý Sprague–Grundy / Mex).
+
 ---
 
 ## 🔄 Bộ bài tập tiêu biểu & Danh sách ôn tập (Spaced Repetition)
@@ -94,6 +106,10 @@ flowchart TD
 * **Binary Search on Answer:** [[Prob_06_Binary_Search_On_Answer]] *(LeetCode 875 / CSES 1620)*
 * **Đồ thị Dijkstra & Kruskal MST:** [[Prob_07_Graph_Dijkstra_and_MST]] *(CSES 1671 & CSES 1675)*
 * **Quay lui & Cắt tỉa (Backtracking):** [[Prob_08_Backtracking_N_Queens]] *(LeetCode 51 / CSES 1624)*
+* **CP — HLD trên cây:** [[Prob_09_CP_HLD_Path_Queries]] *(CSES 2134 — Path Queries II)*
+* **CP — Dinic Max Flow:** [[Prob_10_CP_Dinic_Max_Flow]] *(CSES 1694 — Download Speed)*
+* **CP — Digit DP:** [[Prob_11_CP_Digit_DP_Counting_Numbers]] *(CSES 2220 — Counting Numbers)*
+* **CP — Convex Hull 2D:** [[Prob_12_CP_Convex_Hull_CSES]] *(CSES 2195 — Convex Hull)*
 
 ### Bảng Dataview tự động lọc bài cần ôn (`status: need_review`)
 

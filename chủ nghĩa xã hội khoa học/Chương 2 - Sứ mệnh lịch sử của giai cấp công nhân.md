@@ -1,7 +1,7 @@
 # CHƯƠNG 2: SỨ MỆNH LỊCH SỬ CỦA GIAI CẤP CÔNG NHÂN
 
 Tài liệu gốc: [[Giáo trình CNXHKH]]
-Liên kết câu hỏi thi: [[Câu hỏi ôn tập]] (Câu 1, Câu 2)
+Liên kết câu hỏi thi: [[chủ nghĩa xã hội khoa học/Câu hỏi ôn tập|Câu hỏi ôn tập]] (Câu 1, Câu 2)
 
 ---
 

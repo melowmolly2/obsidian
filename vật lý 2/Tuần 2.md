@@ -6,6 +6,9 @@ Bài tập này gồm **Chương 3 (Điện thế)** và **Chương 4 (Điện d
 
 ## Chương 3 (Y&F: Chương 23): Điện thế
 
+![[viz_vl2_electric_dipole_equipotential.png]]
+*Mặt đẳng thế (nét đứt) luôn vuông góc với đường sức điện trường (nét liền); mặt phẳng trung trực của lưỡng cực có $V = 0$.*
+
 ### 1. Thế năng điện và công của lực điện
 
 - Công của lực điện bằng độ giảm thế năng:  

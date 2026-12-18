@@ -7,7 +7,7 @@ tags:
 
 # Tuần 5 — Vật rắn quay (Chương 9)
 
-← [[00 - Mục lục Vật lý 1]] | Công thức: [[Công thức cần nhớ]] | Bài tập trọng tâm (`9.1*..9.72**`): [[Bài tập]]
+← [[00 - Mục lục Vật lý 1]] | Công thức: [[Công thức cần nhớ]] | Bài tập trọng tâm (`9.1*..9.72**`): [[vật lý/Bài tập|Bài tập]]
 
 ---
 

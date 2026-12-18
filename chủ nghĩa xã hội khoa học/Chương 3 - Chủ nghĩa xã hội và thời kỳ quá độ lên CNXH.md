@@ -1,11 +1,18 @@
 # CHƯƠNG 3: CHỦ NGHĨA XÃ HỘI VÀ THỜI KỲ QUÁ ĐỘ LÊN CHỦ NGHĨA XÃ HỘI
 
 Tài liệu gốc: [[Giáo trình CNXHKH]]
-Liên kết câu hỏi thi: [[Câu hỏi ôn tập]] (Câu 3, Câu 4)
+Liên kết câu hỏi thi: [[chủ nghĩa xã hội khoa học/Câu hỏi ôn tập|Câu hỏi ôn tập]] (Câu 3, Câu 4)
 
 ---
 
 ## 1. CHỦ NGHĨA XÃ HỘI – GIAI ĐOẠN ĐẦU CỦA HÌNH THÁI KT-XH CỘNG SẢN CHỦ NGHĨA
+
+```mermaid
+flowchart LR
+    A["Chủ nghĩa tư bản<br/>(hoặc Tiền tư bản)"] --> B["Thời kỳ quá độ lên CNXH<br/>(Cải biến cách mạng toàn diện)"]
+    B --> C["Giai đoạn thấp: CNXH<br/>(Làm theo năng lực, hưởng theo lao động)"]
+    C --> D["Giai đoạn cao: CNCS<br/>(Làm theo năng lực, hưởng theo nhu cầu)"]
+```
 
 ### a. Các góc độ tiếp cận CNXH
 1. Là phong trào thực tiễn đấu tranh của nhân dân lao động chống áp bức bất công.

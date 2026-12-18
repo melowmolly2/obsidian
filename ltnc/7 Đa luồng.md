@@ -38,6 +38,20 @@ Trong đó **B** = tỉ lệ code *không* song song được, **N** = số ti�
 
 ## 4. Tạo và khởi chạy Thread trong Java
 
+```mermaid
+stateDiagram-v2
+    [*] --> NEW: new Thread()
+    NEW --> RUNNABLE: start()
+    RUNNABLE --> BLOCKED: Chờ monitor lock (synchronized)
+    BLOCKED --> RUNNABLE: Nhận được lock
+    RUNNABLE --> WAITING: wait() / join()
+    WAITING --> RUNNABLE: notify() / notifyAll()
+    RUNNABLE --> TIMED_WAITING: sleep(ms) / wait(ms)
+    TIMED_WAITING --> RUNNABLE: Hết thời gian / notify()
+    RUNNABLE --> TERMINATED: Hoàn thành run() hoặc lỗi
+    TERMINATED --> [*]
+```
+
 Ba cách:
 
 ```java

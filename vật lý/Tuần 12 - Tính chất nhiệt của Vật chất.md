@@ -8,7 +8,7 @@ tags:
 
 # Tuần 12 — Tính chất nhiệt của Vật chất (Chương 14 / Y&F: Chương 18)
 
-← [[00 - Mục lục Vật lý 1]] | Công thức: [[Công thức cần nhớ]] | Bài tập trọng tâm (`18.1*..18.44*`): [[Bài tập]]
+← [[00 - Mục lục Vật lý 1]] | Công thức: [[Công thức cần nhớ]] | Bài tập trọng tâm (`18.1*..18.44*`): [[vật lý/Bài tập|Bài tập]]
 
 ---
 
@@ -30,6 +30,10 @@ Từ giả thiết các phân tử chất điểm chuyển động hỗn loạn 
 - **Động năng tịnh tiến trung bình của 1 phân tử:** $\frac{1}{2}m\overline{v^2} = \frac{3}{2}k_B T$ *(chỉ phụ thuộc nhiệt độ tuyệt đối $T$!)*.
 
 ## 3. Tốc độ phân tử & Quãng đường tự do trung bình (`14.5`)
+
+![[viz_vl1_maxwell_boltzmann.png]]
+*Phân bố tốc độ phân tử Maxwell–Boltzmann theo nhiệt độ $T$ và thứ tự $v_{mp} < v_{avg} < v_{rms}$.*
+
 Theo **Phân bố tốc độ Maxwell–Boltzmann**:
 - **Tốc độ căn quân phương (rms):** $v_{\text{rms}} = \sqrt{\dfrac{3k_B T}{m}} = \sqrt{\dfrac{3RT}{M}}$
 - **Tốc độ trung bình:** $v_{\text{av}} = \sqrt{\dfrac{8k_B T}{\pi m}} \approx 0{,}921\,v_{\text{rms}}$

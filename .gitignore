@@ -1,0 +1,14 @@
+# Obsidian local workspace & cache
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Optional: uncomment to ignore future large video files
+# *.mp4
+# *.mov

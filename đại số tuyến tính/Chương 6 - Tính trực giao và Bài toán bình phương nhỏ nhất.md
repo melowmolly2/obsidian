@@ -60,6 +60,9 @@ Quay lại: [[MOC - Đại số tuyến tính]] | Trước: [[Chương 5 - Giá 
 
 ## 3. Hình chiếu trực giao & Xấp xỉ tốt nhất (6.3)
 
+![[viz_dstt_orthogonal_projection.png]]
+*Hình chiếu trực giao $\hat{\mathbf{y}} = \mathrm{proj}_W(\mathbf{y})$ trong $\mathbb{R}^3$ (trái) và ứng dụng hồi quy bình phương nhỏ nhất OLS (phải).*
+
 ### 3.1. Hình chiếu lên 1 vector & lên không gian con $W$
 - Hình chiếu của $\mathbf{y}$ lên đường thẳng sinh bởi $\mathbf{u}$:
   $$\operatorname{proj}_{\mathbf{u}}\mathbf{y} = \frac{\mathbf{y} \cdot \mathbf{u}}{\mathbf{u} \cdot \mathbf{u}} \mathbf{u}$$

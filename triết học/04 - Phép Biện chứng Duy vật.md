@@ -14,6 +14,19 @@ date: 2026-11-08
 
 ## Hai nguyên lý cơ bản
 
+```mermaid
+flowchart TD
+    PB["PHÉP BIỆN CHỨNG DUY VẬT"] --> NL["2 Nguyên lý cơ bản"]
+    PB --> QL["3 Quy luật cơ bản"]
+    PB --> PT["6 Cặp phạm trù"]
+    NL --> NL1["Mối liên hệ phổ biến<br/>(Quan điểm toàn diện)"]
+    NL --> NL2["Sự phát triển<br/>(Quan điểm phát triển)"]
+    QL --> QL1["Lượng - Chất (Cách thức)"]
+    QL --> QL2["Mâu thuẫn (Nguồn gốc, động lực)"]
+    QL --> QL3["Phủ định của phủ định (Khuynh hướng)"]
+    PT --> PT1["Cái chung-riêng · Nguyên nhân-kết quả<br/>Tất nhiên-ngẫu nhiên · Nội dung-hình thức<br/>Bản chất-hiện tượng · Khả năng-hiện thực"]
+```
+
 | Nguyên lý | Nội dung | Ý nghĩa phương pháp luận |
 |---|---|---|
 | **Liên hệ phổ biến** | Mọi sự vật, hiện tượng liên hệ, ràng buộc lẫn nhau | Nhìn sự vật trong tổng thể, nhiều chiều |

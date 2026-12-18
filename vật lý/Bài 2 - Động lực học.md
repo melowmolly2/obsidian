@@ -9,7 +9,7 @@ tags:
 
 # Tuần 2 — Các định luật Newton & Động lực học chất điểm (Chương 4–5)
 
-← [[00 - Mục lục Vật lý 1]] | Công thức: [[Công thức cần nhớ]] | Bài tập trọng tâm: [[Bài tập]]
+← [[00 - Mục lục Vật lý 1]] | Công thức: [[Công thức cần nhớ]] | Bài tập trọng tâm: [[vật lý/Bài tập|Bài tập]]
 
 ---
 
@@ -38,6 +38,10 @@ $$\sum \vec{F} = \vec{F}_1 + \vec{F}_2 = 0 \implies \sum \vec{F} = 0$$
 ![](../Assets/Pasted%20image%2020260618162100.png)
 
 ## 3. Định luật thứ hai của Newton (`4.3`)
+
+![[viz_vl1_free_body_incline.png]]
+*Giản đồ phân tích lực (Free-Body Diagram) chuẩn cho bài toán vật trượt trên mặt phẳng nghiêng có ma sát.*
+
 $$\vec{a} = \frac{\sum \vec{F}}{m}$$
 - Nếu một lực tổng hợp bên ngoài tác dụng lên một vật, vật đó sẽ gia tốc. Gia tốc của vật tỷ lệ thuận với tổng hợp lực tác dụng, tỷ lệ nghịch với khối lượng của vật.
 - Phương trình $\sum \vec{F} = m\vec{a}$ là một phương trình vectơ được phân tích thành phương trình riêng cho từng thành phần của lực và thành phần tương ứng của gia tốc:

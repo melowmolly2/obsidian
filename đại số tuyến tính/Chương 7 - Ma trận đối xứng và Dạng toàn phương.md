@@ -74,6 +74,9 @@ Cho $Q(\mathbf{x}) = \mathbf{x}^T A \mathbf{x}$ ($A$ đối xứng):
 
 ## 3. Phân tích giá trị kỳ dị — SVD (7.3)
 
+![[viz_dstt_svd_pca.png]]
+*Minh họa PCA/SVD: chiếu đám mây dữ liệu 2D lên trục thành phần chính PC1 giữ lại phương sai lớn nhất.*
+
 **SVD (Singular Value Decomposition)** là định lý tổng quát hóa chéo hóa trực giao cho **MỌI ma trận $A$ cỡ $m \times n$ bất kỳ** (không cần vuông, không cần đối xứng!).
 
 ### 3.1. Giá trị kỳ dị (Singular Values)

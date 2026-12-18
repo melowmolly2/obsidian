@@ -103,6 +103,9 @@ Dòng điện dịch giữa hai bản bằng dòng điện dẫn $i_C$ ở dây 
 
 ## Chương 10 (Y&F: Chương 30): Độ tự cảm
 
+![[viz_vl2_rc_rl_transients.png]]
+*Đồ thị tăng và giảm dòng điện trong mạch RL (bên phải) với hằng số thời gian $\tau_L = L/R$.*
+
 **1. Hỗ cảm**
 
 $$M=\frac{N_2\Phi_{B2}}{i_1}=\frac{N_1\Phi_{B1}}{i_2},\qquad \mathcal E_2=-M\frac{di_1}{dt}$$

@@ -43,6 +43,9 @@ tags:
 
 ## 2. Tích phân xác định & Định lý cơ bản của Giải tích
 
+![[viz_gt1_riemann_polar.png]]
+*Minh họa Tổng Riemann trung điểm xấp xỉ tích phân xác định (trái) và các đường cong tọa độ cực kinh điển (phải).*
+
 ### 2.1. Tổng Riemann & Tính khả tích
 $$\int_a^b f(x)\,dx = \lim_{\max \Delta x_i \to 0} \sum_{i=1}^n f(c_i)\Delta x_i$$
 *(Mẹo giải bài tập giới hạn tổng dãy: biến $\lim_{n\to\infty} \frac{1}{n} \sum_{k=1}^n f\left(\frac{k}{n}\right) = \int_0^1 f(x)\,dx$!).*

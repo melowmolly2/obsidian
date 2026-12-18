@@ -22,6 +22,9 @@ Quay lại: [[MOC_01_Complexity_Math]] | Tiếp theo: [[Recursion_and_Bit_Manipu
 
 ## 1. Ba ký hiệu tiệm cận ($O, \Omega, \Theta$)
 
+![[viz_dsa_complexity_growth.png]]
+*So sánh tốc độ tăng trưởng của các lớp độ phức tạp thời gian phổ biến từ $O(1)$ đến $O(2^n)$.*
+
 Cho hai hàm không âm $f(n)$ và $g(n)$:
 
 | Ký hiệu | Tên gọi | Định nghĩa toán học ($\exists c > 0, n_0 > 0, \forall n \ge n_0$) | Ý nghĩa trực quan |

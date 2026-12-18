@@ -80,6 +80,9 @@ $$\hat{y} = b_0 + b_1 x_1 + b_2 x_2 + b_3 (x_1 x_2) = b_0 + b_2 x_2 + (b_1 + b_3
 
 ## 4. Hồi quy Logistic & Đánh giá mô hình phân loại (Tuần 15)
 
+![[viz_xstk_roc_logistic.png]]
+*Hàm Sigmoid trong Hồi quy Logistic (trái) và đường cong ROC–AUC đánh giá chất lượng mô hình phân loại (phải).*
+
 ### 4.1. Hồi quy Logistic cho kết quả nhị phân $Y \in \{0, 1\}$
 Thay vì dự đoán thẳng $Y$ (dễ vượt ra ngoài $[0,1]$), hồi quy logistic mô hình hóa xác suất $p(\mathbf{x}) = P(Y = 1 \mid \mathbf{x})$ qua hàm **Sigmoid**:
 $$\hat{p}(\mathbf{x}) = \frac{1}{1 + e^{-(b_0 + b_1 x_1 + \dots + b_p x_p)}}$$

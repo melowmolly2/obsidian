@@ -17,6 +17,16 @@ course: Vật lý đại cương 2
 
 ## 1. Bản đồ học phần & Liên kết tài liệu theo tuần
 
+```mermaid
+flowchart LR
+    A["Tĩnh điện học<br/>(Tuần 1-2: Coulomb, Gauss, V, C)"] --> B["Dòng điện & Mạch DC<br/>(Tuần 3: Ohm, Kirchhoff)"]
+    B --> C["Từ trường & Lực từ<br/>(Tuần 5: Lorentz, Biot-Savart, Ampere)"]
+    C --> D["Cảm ứng & Mạch RLC<br/>(Tuần 6-8: Faraday, Lenz, Cộng hưởng)"]
+    D --> E["Sóng điện từ<br/>(Tuần 9: Maxwell, Poynting)"]
+    E --> F["Quang học sóng<br/>(Tuần 11-12: Giao thoa, Nhiễu xạ)"]
+    F --> G["Quang lượng tử<br/>(Tuần 14: Photon, De Broglie)"]
+```
+
 ### Phần I: Điện trường và Từ trường
 * **Slide bài giảng:** [[Chương 1 Điện trường và từ trường 2025.pdf]]
 

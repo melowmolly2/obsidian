@@ -73,6 +73,15 @@ tags:
 
 ## Phần III: Vi phạm pháp luật (VPPL)
 
+```mermaid
+flowchart TD
+    VP["VI PHẠM PHÁP LUẬT<br/>(Hành vi trái PL, có lỗi, có năng lực TNPL)"] --> C1["Mặt khách quan<br/>(Hành vi, hậu quả, nhân quả)"]
+    VP --> C2["Mặt chủ quan<br/>(Lỗi cố ý/vô ý, động cơ, mục đích)"]
+    VP --> C3["Chủ thể<br/>(Cá nhân/Tổ chức đủ năng lực)"]
+    VP --> C4["Khách thể<br/>(QHXH được pháp luật bảo vệ)"]
+    VP --> TN["4 Loại Trách nhiệm pháp lý:<br/>Hình sự · Hành chính · Dân sự · Kỷ luật"]
+```
+
 ### 1. Khái niệm & Ba (3) dấu hiệu nhận diện VPPL (Slide `05b`)
 1. **Là hành vi xác định của con người** (hành động hoặc không hành động — **không xử lý ý nghĩ/tư tưởng** chưa biểu hiện ra hành vi).
 2. **Trái pháp luật và có tính nguy hiểm/gây hại cho xã hội** (xâm hại quan hệ xã hội được pháp luật bảo vệ).

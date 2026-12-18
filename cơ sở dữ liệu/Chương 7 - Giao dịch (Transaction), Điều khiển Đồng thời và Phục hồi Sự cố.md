@@ -23,6 +23,18 @@ tags:
 
 ## 1. Giao dịch (Transaction) & Tính chất ACID
 
+```mermaid
+stateDiagram-v2
+    [*] --> Active: BEGIN
+    Active --> PartiallyCommitted: Đọc/Ghi xong câu lệnh cuối
+    Active --> Failed: Lỗi / Hủy ngang
+    PartiallyCommitted --> Committed: Ghi log WAL & flush đĩa thành công
+    PartiallyCommitted --> Failed: Lỗi hệ thống / Vi phạm ràng buộc
+    Failed --> Aborted: ROLLBACK (Hoàn tác bằng Undo log)
+    Committed --> [*]
+    Aborted --> [*]
+```
+
 Giao dịch ($T$) là một đơn vị công việc logic gồm nhiều thao tác `Read (R)` / `Write (W)` phải thực hiện **trọn vẹn hoặc không thực hiện gì cả** (vd: chuyển khoản ngân hàng = trừ A + cộng B).
 
 | Tính chất | Ý nghĩa | Thành phần DBMS đảm bảo |

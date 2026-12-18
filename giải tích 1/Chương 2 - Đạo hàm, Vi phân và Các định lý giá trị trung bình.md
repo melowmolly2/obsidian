@@ -37,6 +37,9 @@ $$f'(x_0) = \lim_{h \to 0} \frac{f(x_0 + h) - f(x_0)}{h} = \lim_{x \to x_0} \fra
 
 ## 2. Ba Định lý Giá trị trung bình & Quy tắc L'Hôpital
 
+![[viz_gt1_mvt_taylor.png]]
+*Ý nghĩa hình học Định lý Lagrange (tiếp tuyến song song cát tuyến) và sự hội tụ của khai triển Maclaurin cho $\sin(x)$.*
+
 | Định lý | Giả thiết trên $[a, b]$ | Kết luận (tồn tại $c \in (a, b)$) |
 |---|---|---|
 | **1. Fermat** | $f$ đạt cực trị địa phương tại điểm trong $c$ và khả vi tại $c$ | $f'(c) = 0$ |

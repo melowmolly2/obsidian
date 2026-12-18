@@ -12,7 +12,7 @@ source: "[[Bài Tập Triết Học Mác Lênin 2024]]"
 
 # Trắc nghiệm Triết học Mác–Lênin (Đầy đủ)
 
-← [[00 - Index Triết học Mác-Lênin]] | Gốc: [[07 - Trắc nghiệm và Đáp án chi tiết]] | Nguồn: [[bài tập]]
+← [[00 - Index Triết học Mác-Lênin]] | Gốc: [[07 - Trắc nghiệm và Đáp án chi tiết]] | Nguồn: [[triết học/bài tập|bài tập]]
 
 > [!info] Toàn bộ 195 câu trắc nghiệm A/B/C/D + đáp án ẩn
 > Bấm **"Đáp án ▶"** dưới mỗi câu để xem đáp án đúng và giải thích ngắn gọn.

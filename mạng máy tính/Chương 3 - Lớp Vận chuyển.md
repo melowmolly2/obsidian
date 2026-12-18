@@ -56,6 +56,9 @@
 
 ## 3.3 TCP (Transmission Control Protocol) - RFC 793, 9293
 
+![[viz_mmt_tcp_congestion.png]]
+*Biểu đồ cửa sổ tắc nghẽn `cwnd` của TCP: Slow Start, Congestion Avoidance (AIMD), TCP Reno (3 Dup ACKs) và Timeout.*
+
 ### Đặc điểm chính
 - **Connection-oriented**: 3-way handshake thiết lập kết nối
 - **Reliable**: Sequence number, ACK, retransmission
@@ -146,6 +149,21 @@ RTO = EstimatedRTT + 4 × DevRTT
 ---
 
 ## 3.4 Flow Control (Kiểm soát luồng)
+
+```mermaid
+sequenceDiagram
+    participant C as Client
+    participant S as Server
+    Note over C,S: Bắt tay 3 bước (3-Way Handshake)
+    C->>S: SYN (seq = x)
+    S->>C: SYN-ACK (seq = y, ack = x + 1)
+    C->>S: ACK (ack = y + 1) — Kết nối ESTABLISHED
+    Note over C,S: Đóng kết nối 4 bước (4-Way Teardown)
+    C->>S: FIN
+    S->>C: ACK
+    S->>C: FIN
+    C->>S: ACK (Client chờ TIME_WAIT)
+```
 
 ### Receiver Window (rwnd)
 - **rwnd** = `RcvBuffer - (LastByteRcvd - LastByteRead)`

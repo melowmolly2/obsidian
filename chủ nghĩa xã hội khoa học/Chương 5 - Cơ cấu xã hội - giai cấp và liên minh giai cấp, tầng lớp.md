@@ -1,7 +1,7 @@
 # CHƯƠNG 5: CƠ CẤU XÃ HỘI - GIAI CẤP VÀ LIÊN MINH GIAI CẤP, TẦNG LỚP TRONG THỜI KỲ QUÁ ĐỘ LÊN CNXH
 
 Tài liệu gốc: [[Giáo trình CNXHKH]]
-Liên kết câu hỏi thi: [[Câu hỏi ôn tập]] (Câu 6)
+Liên kết câu hỏi thi: [[chủ nghĩa xã hội khoa học/Câu hỏi ôn tập|Câu hỏi ôn tập]] (Câu 6)
 
 ---
 

@@ -62,6 +62,9 @@ Với mọi hằng số $a, b, c$ và biến ngẫu nhiên $X, Y$:
 
 ## 3. Các phân phối xác suất thông dụng
 
+![[viz_xstk_distributions.png]]
+*Hình dạng 4 phân phối xác suất cốt lõi: Nhị thức, Poisson, Chuẩn (với quy tắc 68–95–99.7%) và Mũ.*
+
 ### 3.1. Bảng phân phối Rời rạc (Tuần 06)
 | Phân phối | Ký hiệu | Hàm khối xác suất $P(X = k)$ | $E(X)$ | $\operatorname{Var}(X)$ | Tình huống nhận dạng |
 |---|---|---|---|---|---|

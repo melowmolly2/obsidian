@@ -8,11 +8,15 @@ tags:
 
 # Tuần 9 — Dao động tuần hoàn (Chương 12 / Y&F: Chương 14)
 
-← [[00 - Mục lục Vật lý 1]] | Công thức: [[Công thức cần nhớ]] | Bài tập trọng tâm (`14.2*..14.65**`): [[Bài tập]]
+← [[00 - Mục lục Vật lý 1]] | Công thức: [[Công thức cần nhớ]] | Bài tập trọng tâm (`14.2*..14.65**`): [[vật lý/Bài tập|Bài tập]]
 
 ---
 
 ## 1. Dao động điều hòa đơn giản — SHM (`12.1`)
+
+![[viz_vl1_shm_damped.png]]
+*Quan hệ pha giữa $x(t), v(t), a(t)$ trong dao động điều hòa (trái) và 3 chế độ dao động tắt dần (phải).*
+
 - **Điều kiện động lực học:** Lực hồi phục tỉ lệ thuận với li độ và luôn hướng về vị trí cân bằng:
   $$F_x = -kx \implies \frac{d^2x}{dt^2} + \omega^2 x = 0 \qquad \left(\omega = \sqrt{\frac{k}{m}}\right)$$
 - **Các phương trình động học theo thời gian:**

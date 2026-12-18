@@ -22,6 +22,13 @@ tags:
 
 ## 1. Văn phạm & Ngôn ngữ hình thức (Tuần 12)
 
+```mermaid
+flowchart BT
+    T3["Loại 3: Ngôn ngữ Chính quy<br/>(Regular · DFA / NFA / Regex)"] --> T2["Loại 2: Phi ngữ cảnh<br/>(Context-Free · PDA)"]
+    T2 --> T1["Loại 1: Nhạy ngữ cảnh<br/>(Context-Sensitive · LBA)"]
+    T1 --> T0["Loại 0: Đệ quy đếm được<br/>(Recursively Enumerable · Máy Turing)"]
+```
+
 ### 1.1. Văn phạm cấu trúc đoạn (Phrase-Structure Grammar)
 Một văn phạm gồm bộ bốn $G = (V, T, S, P)$:
 - $V$: tập từ vựng (gồm ký hiệu kết thúc $T$ và biến/không kết thúc $N = V \setminus T$).

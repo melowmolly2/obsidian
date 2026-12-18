@@ -77,6 +77,9 @@ $$\tan\theta_p=\frac{n_b}{n_a}$$
 
 ## Chương 14 (Y&F: Chương 35): Giao thoa ánh sáng và sóng
 
+![[viz_vl2_interference_diffraction.png]]
+*Phổ cường độ nhiễu xạ qua 1 khe đơn và giao thoa 2 khe Young có xét đường bao nhiễu xạ.*
+
 **1. Điều kiện giao thoa & Nguồn kết hợp [Thi CK: 14.2 — Bài tập]**
 
 - **Điều kiện xảy ra giao thoa *(Bổ sung theo Slide Ch3 tr. 14)*:** Hai sóng ánh sáng phải là **sóng kết hợp** — tức **cùng phương dao động, cùng tần số (chu kỳ) và có hiệu số pha ban đầu không đổi theo thời gian** ($\varphi_1 - \varphi_2 = \text{const}$). Nếu hiệu số pha thay đổi ngẫu nhiên (nguồn không kết hợp), cường độ tổng hợp chỉ bằng $I = I_1 + I_2$ (không xuất hiện vân giao thoa).

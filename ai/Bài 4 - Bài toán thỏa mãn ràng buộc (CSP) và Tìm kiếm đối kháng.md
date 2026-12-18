@@ -72,6 +72,9 @@ Do phép gán biến trong CSP có tính **giao hoán** (thứ tự gán không 
 
 ## Phần B — Tìm kiếm đối kháng (Adversarial Search & Games — ĐMT Ch 4 + AIMA Ch 6)
 
+![[viz_ai_alphabeta_tree.png]]
+*Cây trò chơi Minimax với cắt tỉa Alpha–Beta: nhánh lá 9 bị bỏ qua hoàn toàn vì nút MIN đã có $\beta = 2 \leq \alpha = 3$.*
+
 ### 1. Mô hình cây trò chơi
 Xét trò chơi **2 người, thay phiên, tổng bằng 0 (zero-sum), tất định, thông tin đầy đủ** (Cờ vua, Cờ tướng, Caro, Tic-Tac-Toe):
 - **MAX** muốn **tối đa hóa** điểm số $U(s)$.

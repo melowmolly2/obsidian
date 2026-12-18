@@ -24,6 +24,16 @@ Trước: [[Binary_Trees_and_BST]] | Quay lại: [[MOC_04_Trees_Heaps]] | Tiếp
 
 ## 1. Cây AVL (Adelson-Velsky & Landis)
 
+```mermaid
+flowchart TD
+    U["Nút mất cân bằng |BF| > 1"] --> L["Lệch Trái (BF > +1)"]
+    U --> R["Lệch Phải (BF < -1)"]
+    L --> LL["Case LL: Chèn vào Trái-Trái<br/>-> Xoay Phải đơn"]
+    L --> LR["Case LR: Chèn vào Trái-Phải<br/>-> Xoay Trái con, rồi Xoay Phải gốc"]
+    R --> RR["Case RR: Chèn vào Phải-Phải<br/>-> Xoay Trái đơn"]
+    R --> RL["Case RL: Chèn vào Phải-Trái<br/>-> Xoay Phải con, rồi Xoay Trái gốc"]
+```
+
 * **Bất biến cân bằng:** Tại mọi nút $u$, hệ số cân bằng $\text{BF}(u) = \text{height}(u.\text{left}) - \text{height}(u.\text{right}) \in \{-1, 0, +1\}$.
 * **4 trường hợp mất cân bằng & cách xoay:**
 

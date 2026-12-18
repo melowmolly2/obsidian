@@ -52,6 +52,9 @@ tags:
 
 ## Phần II: Đường cong tham số & Tọa độ cực (Chương 10 Portal)
 
+![[viz_gt1_riemann_polar.png]]
+*Minh họa đường cong Cardioid ($r = 1 + \cos\theta$) và Hoa hồng 4 cánh ($r = 1.5\cos 2\theta$) trong hệ tọa độ cực (bên phải).*
+
 ### 1. Đường cong tham số: $x = f(t), \; y = g(t)$ ($a \le t \le b$)
 - **Điểm đầu:** $(f(a), g(a))$; **Điểm cuối:** $(f(b), g(b))$.
 - **Khử tham số:** Loại bỏ $t$ để tìm hệ thức giữa $x, y$ giúp nhận diện hình dạng, nhưng **làm mất thông tin vị trí theo thời gian $t$ và chiều chuyển động**.

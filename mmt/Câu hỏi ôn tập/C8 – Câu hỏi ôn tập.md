@@ -8,7 +8,7 @@ tags:
 # 📝 Chương 8 – Security in Computer Networks
 
 > Dựa trên giáo trình *Computer Networking: A Top-Down Approach* – Kurose & Ross, 8th ed.
-> Nguồn ghi chú: [[C8. Security in Computer Networks/8.1 What is Network Security]] · [[C8. Security in Computer Networks/8.2 Principles of Cryptography]] · [[C8. Security in Computer Networks/8.3 Message Integrity and End-Point Authentication]] · [[C8. Security in Computer Networks/8.4 Securing E-mail]] · [[C8. Security in Computer Networks/8.5 Securing TCP Connections - TLS]] · [[C8. Security in Computer Networks/8.6 Network Layer Security - IPsec and VPNs]] · [[C8. Security in Computer Networks/8.7 Securing Wireless and Mobile Networks (802.11i, 4G, 5G)]] · [[C8. Security in Computer Networks/8.8 Operational Security - Firewalls and IDS]]
+> Nguồn ghi chú: [[mmt/C8. Security in Computer Networks/8.1 What is Network Security]] · [[mmt/C8. Security in Computer Networks/8.2 Principles of Cryptography]] · [[mmt/C8. Security in Computer Networks/8.3 Message Integrity and End-Point Authentication]] · [[mmt/C8. Security in Computer Networks/8.4 Securing E-mail]] · [[mmt/C8. Security in Computer Networks/8.5 Securing TCP Connections - TLS]] · [[mmt/C8. Security in Computer Networks/8.6 Network Layer Security - IPsec and VPNs]] · [[mmt/C8. Security in Computer Networks/8.7 Securing Wireless and Mobile Networks (802.11i, 4G, 5G)]] · [[mmt/C8. Security in Computer Networks/8.8 Operational Security - Firewalls and IDS]]
 
 ---
 

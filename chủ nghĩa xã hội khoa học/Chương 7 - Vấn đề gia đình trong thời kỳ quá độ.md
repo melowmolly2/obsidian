@@ -1,7 +1,7 @@
 # CHƯƠNG 7: VẤN ĐỀ GIA ĐÌNH TRONG THỜI KỲ QUÁ ĐỘ LÊN CHỦ NGHĨA XÃ HỘI
 
 Tài liệu gốc: [[Giáo trình CNXHKH]]
-Liên kết câu hỏi thi: [[Câu hỏi ôn tập]] (Câu 9)
+Liên kết câu hỏi thi: [[chủ nghĩa xã hội khoa học/Câu hỏi ôn tập|Câu hỏi ôn tập]] (Câu 9)
 
 ---
 

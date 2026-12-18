@@ -1,7 +1,7 @@
 # CHƯƠNG 1: NHẬP MÔN CHỦ NGHĨA XÃ HỘI KHOA HỌC
 
 Tài liệu gốc: [[Giáo trình CNXHKH]]
-Tài liệu câu hỏi: [[Câu hỏi ôn tập]]
+Tài liệu câu hỏi: [[chủ nghĩa xã hội khoa học/Câu hỏi ôn tập|Câu hỏi ôn tập]]
 
 ---
 

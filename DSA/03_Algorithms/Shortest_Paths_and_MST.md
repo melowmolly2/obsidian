@@ -24,6 +24,16 @@ Trước: [[Graph_Traversals_and_TopoSort]] | Quay lại: [[MOC_05_Graphs]]
 
 ## 1. Bảng chọn thuật toán Đường đi ngắn nhất
 
+```mermaid
+flowchart TD
+    Q1{"Tìm giữa mọi cặp đỉnh?"} -->|Có, V nhỏ <= 400| FW["Floyd-Warshall O(V^3)"]
+    Q1 -->|Không, từ 1 nguồn| Q2{"Trọng số cạnh thế nào?"}
+    Q2 -->|"Không trọng số (w = 1)"| BFS["BFS O(V + E)"]
+    Q2 -->|"Chỉ gồm 0 và 1"| BFS01["0-1 BFS với Deque O(V + E)"]
+    Q2 -->|"Không âm (w >= 0)"| DIJ["Dijkstra + Min-Heap O((V+E) log V)"]
+    Q2 -->|"Có trọng số âm (w < 0)"| BF["Bellman-Ford O(V * E)<br/>(Phát hiện chu trình âm)"]
+```
+
 | Thuật toán | Bài toán | Trọng số âm? | Độ phức tạp | Ghi chú |
 | :--- | :--- | :---: | :---: | :--- |
 | **BFS** | Single-Source | Không (tất cả = 1) | $O(V + E)$ | Dùng Queue thường |

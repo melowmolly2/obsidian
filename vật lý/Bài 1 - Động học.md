@@ -9,7 +9,7 @@ tags:
 
 # Tuần 1 — Sai số phép đo, Vectơ và Động học chất điểm (Chương 1–3)
 
-← [[00 - Mục lục Vật lý 1]] | Công thức: [[Công thức cần nhớ]] | Bài tập trọng tâm: [[Bài tập]]
+← [[00 - Mục lục Vật lý 1]] | Công thức: [[Công thức cần nhớ]] | Bài tập trọng tâm: [[vật lý/Bài tập|Bài tập]]
 
 ---
 
@@ -98,6 +98,9 @@ $$v_x(t) = v_{0x} + \int_0^t a_x(t')\,dt', \qquad x(t) = x_0 + \int_0^t v_x(t')\
 ---
 
 ## 4. Chuyển động trong mặt phẳng và không gian (`Chương 3`)
+
+![[viz_vl1_projectile_motion.png]]
+*Quỹ đạo chuyển động ném xiên theo các góc bắn: tầm xa đạt cực đại tại $\theta = 45^\circ$, các cặp góc phụ nhau có cùng tầm xa $R$.*
 
 ### 4.1. Vectơ vị trí, Vận tốc và Gia tốc tổng quát
 $$\vec{r}(t) = x(t)\hat{i} + y(t)\hat{j} + z(t)\hat{k}, \qquad \vec{v} = \frac{d\vec{r}}{dt}, \qquad \vec{a} = \frac{d\vec{v}}{dt} = \vec{a}_{\text{tan}} + \vec{a}_{\text{rad}}$$

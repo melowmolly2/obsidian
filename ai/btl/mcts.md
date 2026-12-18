@@ -13,6 +13,14 @@ Nó không cần hàm đánh giá heuristic, chỉ cần biết luật chơi (h�
 
 ## 2. Bốn pha của một vòng lặp
 
+```mermaid
+flowchart LR
+    S["1. Selection<br/>(Đi xuống theo max UCT)"] --> E["2. Expansion<br/>(Mở rộng 1 nút con chưa thăm)"]
+    E --> M["3. Simulation / Rollout<br/>(Chơi ngẫu nhiên đến kết thúc)"]
+    M --> B["4. Backpropagation<br/>(Cập nhật W, N ngược lên gốc)"]
+    B -->|"Lặp đến khi hết ngân sách"| S
+```
+
 Mỗi node $v$ lưu hai số: $N(v)$ là số lần node được thăm và $W(v)$ là tổng phần thưởng tích lũy. Lặp lại 4 bước cho đến khi hết thời gian hoặc hết số lần lặp:
 
 1. **Selection (Chọn)**: từ gốc, đi xuống cây theo một chính sách chọn con (ở đây là UCT) cho đến khi gặp node chưa được mở rộng hết.

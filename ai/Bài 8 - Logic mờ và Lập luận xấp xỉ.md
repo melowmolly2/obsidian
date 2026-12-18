@@ -23,6 +23,9 @@ tags:
 
 ## 1. Tập mờ (Fuzzy Sets) & Các khái niệm cơ bản
 
+![[viz_ai_fuzzy_membership.png]]
+*Hàm thuộc tam giác/hình thang cho biến ngôn ngữ "Nhiệt độ" (trái) và minh họa suy diễn Mamdani kết hợp giải mờ Trọng tâm COG (phải).*
+
 ### 1.1. Định nghĩa
 Trong vũ trụ đối tượng $U$:
 - **Tập rõ (Crisp Set):** hàm đặc trưng nhận giá trị rời rạc $\{0, 1\}$.

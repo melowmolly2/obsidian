@@ -68,7 +68,7 @@ flowchart TD
 ## 🎯 Ngân hàng câu hỏi & Tài liệu ôn thi
 
 ### Bộ tài liệu luyện thi chính thức
-* **[[Câu hỏi ôn tập]]** — Danh mục 9 câu hỏi trọng tâm theo đề cương ĐHQGHN.
+* **[[chủ nghĩa xã hội khoa học/Câu hỏi ôn tập|Câu hỏi ôn tập]]** — Danh mục 9 câu hỏi trọng tâm theo đề cương ĐHQGHN.
 * **[[Đáp án chi tiết 9 câu hỏi ôn tập]]** — Bài giải đầy đủ ý lý luận + liên hệ thực tiễn Việt Nam cho cả 9 câu.
 * **[[Đáp án lược - 9 câu hỏi ôn tập]]** — Bản tóm tắt từ khóa *"điểm chạm"*, khung mở/kết bài chuẩn và mẹo tránh mất điểm trước giờ thi.
 * **[[bài làm thử]]** — Bản nháp luyện viết thực tế.

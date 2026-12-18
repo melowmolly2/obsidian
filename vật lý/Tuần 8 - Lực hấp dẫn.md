@@ -8,7 +8,7 @@ tags:
 
 # Tuần 8 — Lực hấp dẫn (Chương 11 / Y&F: Chương 13)
 
-← [[00 - Mục lục Vật lý 1]] | Công thức: [[Công thức cần nhớ]] | Bài tập trọng tâm (`13.3*..13.69***`): [[Bài tập]]
+← [[00 - Mục lục Vật lý 1]] | Công thức: [[Công thức cần nhớ]] | Bài tập trọng tâm (`13.3*..13.69***`): [[vật lý/Bài tập|Bài tập]]
 
 ---
 

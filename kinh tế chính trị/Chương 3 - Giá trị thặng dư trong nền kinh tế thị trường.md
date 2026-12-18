@@ -14,6 +14,15 @@ tags:
 
 ## 3.1 Lý luận của C. Mác về giá trị thặng dư
 
+```mermaid
+flowchart LR
+    T["Tiền ứng trước (T)"] --> C["Tư bản bất biến (c)<br/>TLSX: máy móc, nguyên liệu"]
+    T --> V["Tư bản khả biến (v)<br/>Hàng hóa Sức lao động"]
+    C --> G["Giá trị hàng hóa mới<br/>G = c + v + m"]
+    V -->|"Tạo ra giá trị mới (v + m)"| G
+    G --> T2["Tiền thu về (T' = T + ΔT)<br/>với ΔT = m (Giá trị thặng dư)"]
+```
+
 ### 3.1.1 Nguồn gốc của giá trị thặng dư
 
 #### 1. Công thức chung của tư bản

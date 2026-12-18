@@ -1,7 +1,7 @@
 # ĐÁP ÁN CHI TIẾT 9 CÂU HỎI ÔN TẬP MÔN CHỦ NGHĨA XÃ HỘI KHOA HỌC
 
 Tài liệu gốc tham chiếu: [[Giáo trình CNXHKH]]
-Liên kết câu hỏi: [[Câu hỏi ôn tập]]
+Liên kết câu hỏi: [[chủ nghĩa xã hội khoa học/Câu hỏi ôn tập|Câu hỏi ôn tập]]
 
 ---
 

@@ -8,7 +8,7 @@ tags:
 # 📝 Chương 7 – Wireless and Mobile Networks
 
 > Dựa trên giáo trình *Computer Networking: A Top-Down Approach* – Kurose & Ross, 8th ed.
-> Nguồn ghi chú: [[C7. Wireless and Mobile Networks/7.1 Introduction, Wireless Links and Network Characteristics]] · [[C7. Wireless and Mobile Networks/7.2 WiFi - 802.11 Wireless LANs]] · [[C7. Wireless and Mobile Networks/7.3 Cellular Networks - 4G and 5G]] · [[C7. Wireless and Mobile Networks/7.4 Mobility Management - Principles]] · [[C7. Wireless and Mobile Networks/7.5 Mobility Management in Practice - 4G, 5G and Mobile IP]] · [[C7. Wireless and Mobile Networks/7.6 Wireless and Mobility Impact on Higher-Layer Protocols]]
+> Nguồn ghi chú: [[mmt/C7. Wireless and Mobile Networks/7.1 Introduction, Wireless Links and Network Characteristics]] · [[mmt/C7. Wireless and Mobile Networks/7.2 WiFi - 802.11 Wireless LANs]] · [[mmt/C7. Wireless and Mobile Networks/7.3 Cellular Networks - 4G and 5G]] · [[mmt/C7. Wireless and Mobile Networks/7.4 Mobility Management - Principles]] · [[mmt/C7. Wireless and Mobile Networks/7.5 Mobility Management in Practice - 4G, 5G and Mobile IP]] · [[mmt/C7. Wireless and Mobile Networks/7.6 Wireless and Mobility Impact on Higher-Layer Protocols]]
 
 ---
 

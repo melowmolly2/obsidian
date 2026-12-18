@@ -77,6 +77,9 @@ Với cờ vua, $b \approx 35$, nên tìm kiếm đầy đủ là không khả t
 
 ## Cắt tỉa Alpha-Beta
 
+![[viz_ai_alphabeta_tree.png]]
+*Minh họa cây trò chơi Minimax và nhánh bị cắt tỉa Alpha–Beta khi thỏa điều kiện $\beta \leq \alpha$.*
+
 Alpha-Beta cho **cùng kết quả** với minimax nhưng bỏ qua các nhánh chắc chắn không ảnh hưởng đến quyết định:
 
 - $\alpha$: giá trị tốt nhất mà MAX đã tìm được trên đường đi hiện tại.

@@ -8,7 +8,7 @@ tags:
 # 📝 Chương 5 – Network Layer: Control Plane
 
 > Dựa trên giáo trình *Computer Networking: A Top-Down Approach* – Kurose & Ross, 8th ed.
-> Nguồn ghi chú: [[C5. Network Layer - Control Plane/5.1 Introduction to Control Plane]] · [[C5. Network Layer - Control Plane/5.2 Routing Algorithms (Link-State & Distance-Vector)]] · [[C5. Network Layer - Control Plane/5.3 Intra-AS Routing in the Internet (OSPF)]] · [[C5. Network Layer - Control Plane/5.4 Routing Among the ISPs (BGP)]] · [[C5. Network Layer - Control Plane/5.5 The SDN Control Plane]] · [[C5. Network Layer - Control Plane/5.6 ICMP (Internet Control Message Protocol)]] · [[C5. Network Layer - Control Plane/5.7 Network Management (SNMP, NETCONF, YANG)]]
+> Nguồn ghi chú: [[mmt/C5. Network Layer - Control Plane/5.1 Introduction to Control Plane]] · [[mmt/C5. Network Layer - Control Plane/5.2 Routing Algorithms (Link-State & Distance-Vector)]] · [[mmt/C5. Network Layer - Control Plane/5.3 Intra-AS Routing in the Internet (OSPF)]] · [[mmt/C5. Network Layer - Control Plane/5.4 Routing Among the ISPs (BGP)]] · [[mmt/C5. Network Layer - Control Plane/5.5 The SDN Control Plane]] · [[mmt/C5. Network Layer - Control Plane/5.6 ICMP (Internet Control Message Protocol)]] · [[mmt/C5. Network Layer - Control Plane/5.7 Network Management (SNMP, NETCONF, YANG)]]
 
 ---
 

@@ -39,6 +39,9 @@ Trên tập $\mathbb{B} = \{0, 1\}$ với phép cộng logic $+ \; (\text{OR})$,
 
 ## 3. Tối thiểu hóa hàm Boolean bằng Bìa Karnaugh (K-map)
 
+![[viz_trr_kmap.png]]
+*Minh họa Bìa Karnaugh 4 biến (mã Gray `00-01-11-10`) với kỹ thuật khoanh nhóm 4 ô và nhóm 2 ô để rút gọn hàm Boolean.*
+
 ### 3.1. Nguyên tắc đánh chỉ số Gray & Khoanh nhóm
 1. Các hàng/cột đánh theo **Mã Gray** (`00, 01, 11, 10`) sao cho hai ô kề nhau (kể cả **cuộn mép trái–phải** và **trên–dưới**) chỉ khác nhau **đúng 1 bit**!
 2. Chỉ khoanh các hình chữ nhật gồm **$2^k$ ô số `1`** ($1, 2, 4, 8, 16$ ô) có kích thước **lớn nhất có thể** (**Prime Implicants**).

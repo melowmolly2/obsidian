@@ -89,6 +89,9 @@ Trên 1 mẫu cỡ $n$, xét bảng liên hợp $r$ hàng $\times$ $c$ cột c�
 
 ## 4. Sai lầm Loại I, Loại II & Lực kiểm định (Power)
 
+![[viz_xstk_hypothesis_test.png]]
+*Mối quan hệ giữa Sai lầm loại I ($\alpha$), Sai lầm loại II ($\beta$), Lực kiểm định ($1-\beta$) và vùng bác bỏ $H_0$.*
+
 | Thực tế \ Quyết định | Không bác bỏ $H_0$ | Bác bỏ $H_0$ |
 |---|---|---|
 | **$H_0$ ĐÚNG** | Quyết định đúng ($1 - \alpha$) | **Sai lầm loại I** (Dương tính giả, XS $= \alpha$) |

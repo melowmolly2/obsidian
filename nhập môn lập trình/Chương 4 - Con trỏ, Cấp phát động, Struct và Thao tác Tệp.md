@@ -18,6 +18,9 @@ created: 2026-12-16
 
 ## 1. Phân vùng bộ nhớ tiến trình (Memory Layout)
 
+![[viz_nmlt_memory_layout.png]]
+*Phân vùng bộ nhớ tiến trình C/C++ (Text, Data/BSS, Heap, Stack) và minh họa cơ chế con trỏ `int *p = &x`.*
+
 ```mermaid
 flowchart TB
     CODE["Text / Code Segment: Mã máy câu lệnh"] --> DATA["Data / BSS: Biến toàn cục & static"]

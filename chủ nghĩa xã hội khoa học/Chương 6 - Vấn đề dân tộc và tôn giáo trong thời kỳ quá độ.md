@@ -1,7 +1,7 @@
 # CHƯƠNG 6: VẤN ĐỀ DÂN TỘC VÀ TÔN GIÁO TRONG THỜI KỲ QUÁ ĐỘ LÊN CHỦ NGHĨA XÃ HỘI
 
 Tài liệu gốc: [[Giáo trình CNXHKH]]
-Liên kết câu hỏi thi: [[Câu hỏi ôn tập]] (Câu 7, Câu 8)
+Liên kết câu hỏi thi: [[chủ nghĩa xã hội khoa học/Câu hỏi ôn tập|Câu hỏi ôn tập]] (Câu 7, Câu 8)
 
 ---
 

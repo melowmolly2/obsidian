@@ -24,6 +24,9 @@
 
 ## 1. Tính chất cơ bản của sóng điện từ & Sóng điện từ phẳng [Thi CK: 12.2 — Lý thuyết]
 
+![[viz_vl2_em_wave.png]]
+*Sóng điện từ phẳng truyền theo trục $x$: $\vec{E} \perp \vec{B} \perp \vec{k}$, dao động cùng pha và tạo tam diện thuận với chiều truyền sóng.*
+
 - Tồn tại cả trong môi trường vật chất lẫn **chân không** (không cần môi trường đàn hồi để truyền).
 - Sóng ngang: $\vec{E} \perp \vec{B} \perp$ phương truyền sóng ($\vec v$), tạo thành **tam diện thuận** sao cho $\vec{E}\times\vec{B}$ cùng hướng truyền sóng.
 - $\vec{E}$ và $\vec{B}$ luôn dao động **cùng pha** theo thời gian và không gian.

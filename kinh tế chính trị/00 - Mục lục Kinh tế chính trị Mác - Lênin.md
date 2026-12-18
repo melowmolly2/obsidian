@@ -14,6 +14,15 @@ tags:
 
 ## 🗺️ Bản đồ các chương (MOC)
 
+```mermaid
+flowchart LR
+    C1["Ch 1: Đối tượng &<br/>Phương pháp KTCT"] --> C2["Ch 2: Hàng hóa,<br/>Thị trường & Tiền tệ"]
+    C2 --> C3["Ch 3: Giá trị thặng dư<br/>(G = c + v + m)"]
+    C3 --> C4["Ch 4: Cạnh tranh &<br/>Độc quyền"]
+    C4 --> C5["Ch 5: KTTT định hướng<br/>XHCN ở Việt Nam"]
+    C5 --> C6["Ch 6: CNH, HĐH &<br/>Hội nhập quốc tế"]
+```
+
 | Chương | Tên chuyên đề | Nội dung trọng tâm |
 |---|---|---|
 | [[Chương 1 - Đối tượng, phương pháp nghiên cứu và chức năng của Kinh tế chính trị Mác - Lênin\|Chương 1]] | **Đối tượng, phương pháp nghiên cứu và chức năng** | - Sự hình thành KTCT Mác - Lênin (Trọng thương ➔ Trọng nông ➔ Cổ điển Anh ➔ Mác - Lênin)<br>- Đối tượng nghiên cứu: Quan hệ xã hội của sản xuất và trao đổi<br>- Phương pháp trừu tượng hóa khoa học<br>- 4 chức năng: Nhận thức, Thực tiễn, Tư tưởng, Phương pháp luận |

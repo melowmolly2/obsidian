@@ -2,6 +2,14 @@
 
 ## 1. Bài toán & Khái niệm nền tảng
 
+```mermaid
+flowchart LR
+    B["Trạng thái bàn cờ<br/>(Board State)"] --> M["Minimax + Alpha-Beta<br/>(Tìm theo độ sâu + Hàm lượng giá)"]
+    B --> MC["MCTS + UCT<br/>(4 pha: Select-Expand-Rollout-Backprop)"]
+    M --> BEST["Chọn nước đi tối ưu<br/>(Best Move)"]
+    MC --> BEST
+```
+
 ### Trò chơi mình làm là gì?
 
 Làm AI chơi **Tic-Tac-Toe** trên 2 kích thước:

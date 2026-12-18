@@ -55,6 +55,15 @@ Hệ thống câu hỏi ôn tập theo từng chương chia nhỏ, tích hợp c
 
 ## ⏱️ NIÊN BIỂU SỰ KIỆN LỊCH SỬ CỐT LÕI (TIMELINE ÔN THI CẤP TỐC)
 
+```mermaid
+flowchart LR
+    M1["1930<br/>Thành lập Đảng &<br/>Cương lĩnh đầu tiên"] --> M2["1945<br/>Cách mạng Tháng Tám<br/>& Khai sinh VNDCCH"]
+    M2 --> M3["1946–1954<br/>Kháng chiến chống Pháp<br/>(Điện Biên Phủ)"]
+    M3 --> M4["1954–1975<br/>Kháng chiến chống Mỹ<br/>& Thống nhất đất nước"]
+    M4 --> M5["1986<br/>Đại hội VI<br/>Mở đầu Đổi mới"]
+    M5 --> M6["1986–Nay<br/>CNH, HĐH &<br/>Hội nhập quốc tế"]
+```
+
 | Mốc thời gian | Sự kiện / Văn kiện lịch sử | Ý nghĩa / Nội dung cốt lõi |
 | :--- | :--- | :--- |
 | **05/06/1911** | Nguyễn Tất Thành rời bến Nhà Rồng ra đi tìm đường cứu nước | Mở đầu hành trình khảo nghiệm thực tiễn tìm đường cứu nước đúng đắn |

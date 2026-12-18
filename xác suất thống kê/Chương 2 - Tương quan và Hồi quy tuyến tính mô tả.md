@@ -18,6 +18,9 @@ Quay lại: [[MOC - Xác suất thống kê]] | Trước: [[Chương 1 - Dữ li
 
 ## 1. Biểu đồ phân tán & Hệ số tương quan Pearson $r$
 
+![[viz_xstk_correlation_r.png]]
+*Bốn dạng biểu đồ phân tán minh họa hệ số tương quan Pearson $r$ — lưu ý bẫy quan hệ phi tuyến mạnh nhưng $r \approx 0$.*
+
 ### 1.1. Đọc biểu đồ phân tán (Scatterplot)
 Khi mô tả quan hệ giữa biến giải thích $x$ (trục hoành) và biến phản hồi $y$ (trục tung), cần nêu đủ 4 yếu tố:
 1. **Chiều hướng**: đồng biến (dương) hay nghịch biến (âm).

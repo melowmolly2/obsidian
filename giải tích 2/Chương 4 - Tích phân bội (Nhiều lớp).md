@@ -63,6 +63,9 @@ $$A(S) = \iint_D \sqrt{1 + \left(\frac{\partial f}{\partial x}\right)^2 + \left(
 
 ## 5. Tích phân 3 lớp trên $\mathbb{R}^3$
 
+![[viz_gt2_cylindrical_spherical.png]]
+*Hệ tọa độ trụ $(r, \theta, z)$ và hệ tọa độ cầu $(\rho, \varphi, \theta)$ cùng yếu tố thể tích $dV$ tương ứng.*
+
 ### 5.1. Tọa độ Descartes
 Chiếu khối $E$ xuống mặt phẳng $Oxy$ thành miền $D$:
 $$\iiint_E f(x,y,z)\,dV = \iint_D \left( \int_{u_1(x,y)}^{u_2(x,y)} f(x,y,z)\,dz \right) dA$$

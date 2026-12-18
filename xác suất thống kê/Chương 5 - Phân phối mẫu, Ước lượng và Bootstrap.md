@@ -18,6 +18,9 @@ Quay lại: [[MOC - Xác suất thống kê]] | Trước: [[Chương 4 - Biến 
 
 ## 1. Từ Mẫu đến Tổng thể & Phân phối mẫu (Tuần 09)
 
+![[viz_xstk_clt.png]]
+*Mô phỏng Định lý Giới hạn Trung tâm (CLT): dù tổng thể gốc lệch phải mạnh ($\mathrm{Exp}(1)$), phân phối trung bình mẫu $\bar{X}$ vẫn hội tụ về phân phối Chuẩn khi $n = 30$.*
+
 ### 1.1. Tổng thể, Mẫu, Tham số & Thống kê
 | Khái niệm | Tổng thể (Population) | Mẫu (Sample) |
 |---|---|---|

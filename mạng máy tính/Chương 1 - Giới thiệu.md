@@ -77,6 +77,9 @@ CDN (Content Delivery Network) - Cache content gần user
 
 ## 1.4 Hiệu suất mạng (Performance Metrics)
 
+![[viz_mmt_queueing_delay.png]]
+*Độ trễ hàng đợi tăng tiệm cận vô cùng khi cường độ lưu lượng $I = La/R \to 1$.*
+
 | Chỉ số | Công thức / Mô tả | Nguyên nhân |
 |--------|-------------------|-------------|
 | **Loss (Mất gói)** | Gói bị drop khi queue đầy | Buffer overflow, congestion |

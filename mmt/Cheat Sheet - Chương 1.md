@@ -20,6 +20,10 @@ $$d_{\text{nodal}} = d_{\text{proc}} + d_{\text{queue}} + d_{\text{trans}} + d_{
 - **Propagation ($d_{\text{prop}}$):** $d/s$ ($d$ = chiều dài link, $s \approx 2\times 10^8$ m/s).
 
 ## 4. Traffic Intensity & Loss
+
+![[viz_mmt_queueing_delay.png]]
+*Minh họa độ trễ hàng đợi theo cường độ lưu lượng $I = La/R$.*
+
 - $\text{Traffic Intensity} = \frac{La}{R}$ ($a$ = tốc độ gói đến).
   - $\to 0$: Delay nhỏ.
   - $\to 1$: Delay lớn.

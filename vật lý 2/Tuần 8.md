@@ -22,6 +22,9 @@ Với mạch chỉ có cuộn cảm (Bài 2): $\phi = +90^\circ$ (điện áp ng
 
 ## 3. Mạch LRC nối tiếp
 
+![[viz_vl2_rlc_resonance.png]]
+*Giản đồ Fresnel cho mạch RLC nối tiếp ($X_L > X_C$) và đường cong cộng hưởng dòng điện $I(\omega)$ theo điện trở $R$.*
+
 $$Z=\sqrt{R^2+(X_L-X_C)^2},\qquad V = IZ,\qquad \tan\phi=\frac{X_L-X_C}{R}$$
 
 - $\phi>0$ (tức $X_L>X_C$): mạch cảm kháng, điện áp nguồn **sớm** pha hơn dòng điện.

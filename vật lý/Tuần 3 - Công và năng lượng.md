@@ -9,7 +9,7 @@ tags:
 
 # Tuần 3 — Công, Năng lượng, Động lượng & Va chạm (Chương 6–8)
 
-← [[00 - Mục lục Vật lý 1]] | Công thức: [[Công thức cần nhớ]] | Bài tập trọng tâm: [[Bài tập]]
+← [[00 - Mục lục Vật lý 1]] | Công thức: [[Công thức cần nhớ]] | Bài tập trọng tâm: [[vật lý/Bài tập|Bài tập]]
 
 ---
 

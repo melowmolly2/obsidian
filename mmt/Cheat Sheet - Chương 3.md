@@ -20,6 +20,10 @@ up:: [[Mạng máy tính MOC]]
   - **Selective Repeat (SR):** ACK riêng từng gói. Bộ đệm ở receiver. Gói lỗi/mất nào gửi lại gói đó.
 
 ## 4. TCP (Transmission Control Protocol)
+
+![[viz_mmt_tcp_congestion.png]]
+*Cơ chế kiểm soát tắc nghẽn TCP (Slow Start, AIMD, Fast Recovery vs. Timeout).*
+
 - **Đặc điểm:** Connection-oriented, reliable, byte-stream, full-duplex, flow-controlled.
 - **Handshake 3 bước (3-way handshake):**
   1. SYN ($seq = x$)

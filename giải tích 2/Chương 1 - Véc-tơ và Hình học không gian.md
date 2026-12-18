@@ -78,6 +78,9 @@ $$(\mathbf{a} \times \mathbf{b}) \cdot \mathbf{c} = \begin{vmatrix} a_1 & a_2 & 
 
 ## 4. Các mặt bậc hai (Quadric Surfaces)
 
+![[viz_gt2_quadric_surfaces.png]]
+*Bốn mặt bậc hai tiêu biểu trong $\mathbb{R}^3$: Paraboloid eliptic, Yên ngựa (Hyperbolic Paraboloid), Ellipsoid và Hyperboloid 1 tầng.*
+
 Phương trình tổng quát bậc 2 trong không gian: $Ax^2 + By^2 + Cz^2 + \dots = 0$.
 
 | Tên mặt | Phương trình chuẩn | Hình dáng đặc trưng & Nhận dạng |

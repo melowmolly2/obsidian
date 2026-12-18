@@ -80,6 +80,9 @@ DELETE FROM SinhVien WHERE MaSV = '23020001';
 
 ## 3. JOIN, Phép Tập hợp & Truy vấn Lồng (Subqueries)
 
+![[viz_csdl_sql_joins.png]]
+*Sơ đồ Venn trực quan hóa 6 phép SQL JOIN thường gặp nhất.*
+
 ### 3.1. Các phép JOIN chuẩn ANSI SQL
 - **`INNER JOIN`:** chỉ giữ các cặp dòng khớp điều kiện `ON`.
 - **`LEFT [OUTER] JOIN`:** giữ *toàn bộ* dòng bảng trái; bên phải không khớp điền `NULL` *(Mẹo tìm "những ai KHÔNG tham gia": `LEFT JOIN ... WHERE B.PK IS NULL`)*.

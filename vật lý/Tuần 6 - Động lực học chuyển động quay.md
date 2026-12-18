@@ -7,7 +7,7 @@ tags:
 
 # Tuần 6 — Động lực học chuyển động quay (Chương 10)
 
-← [[00 - Mục lục Vật lý 1]] | Tuần trước: [[Tuần 5 - Vật rắn quay]] | Bài tập trọng tâm (`10.1*..10.51**`): [[Bài tập]]
+← [[00 - Mục lục Vật lý 1]] | Tuần trước: [[Tuần 5 - Vật rắn quay]] | Bài tập trọng tâm (`10.1*..10.51**`): [[vật lý/Bài tập|Bài tập]]
 
 ---
 

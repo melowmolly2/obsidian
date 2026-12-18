@@ -6,6 +6,9 @@ Bài tập tuần này gồm Chương 7 (Từ trường và lực từ) và Chư
 
 ## Chương 7 (Y&F: Chương 27): Từ trường và lực từ
 
+![[viz_vl2_magnetic_field_lorentz.png]]
+*Quỹ đạo xoắn ốc của hạt mang điện trong từ trường đều (lực Lorentz) và đường sức từ của 2 dây dẫn song song cùng chiều.*
+
 ### 7.1. Từ trường *(Bổ sung — Thi CK: 7.1 — Lý thuyết)*
 
 - **Khái niệm:** Từ trường là dạng vật chất đặc biệt tồn tại xung quanh **dòng điện** (điện tích chuyển động) và **nam châm vĩnh cửu**, biểu hiện qua việc tác dụng **lực từ** lên một dòng điện khác, một điện tích chuyển động khác, hoặc một nam châm đặt trong nó.

@@ -52,6 +52,20 @@ Kết hợp nhiều ổ đĩa vật lý thành một đơn vị logic để tăn
 
 ## 3. Cây B+ (B+ Tree) & Băm động (Dynamic Hashing)
 
+```mermaid
+flowchart TD
+    R["Root: [ 30 | 60 ]"] --> I1["Internal: [ 10 | 20 ]"]
+    R --> I2["Internal: [ 40 | 50 ]"]
+    R --> I3["Internal: [ 70 | 80 ]"]
+    I1 --> L1["Leaf: 5, 10 -> Data"]
+    I1 --> L2["Leaf: 20, 25 -> Data"]
+    I2 --> L3["Leaf: 30, 40 -> Data"]
+    I2 --> L4["Leaf: 50, 55 -> Data"]
+    I3 --> L5["Leaf: 60, 70 -> Data"]
+    I3 --> L6["Leaf: 80, 90 -> Data"]
+    L1 -.-> L2 -.-> L3 -.-> L4 -.-> L5 -.-> L6
+```
+
 ### 3.1. B+ Tree vs B-Tree
 **B+ Tree** là cấu trúc chỉ mục tiêu chuẩn trong hầu hết RDBMS (InnoDB, PostgreSQL):
 - **Nút trong (Internal Nodes):** chỉ chứa **khóa dẫn đường** và con trỏ tới nút con (**không** chứa dữ liệu/RID) $\implies$ nhồi được rất nhiều khóa vào 1 trang (*Fanout* $F$ lớn, thường $F \ge 100$) $\implies$ **chiều cao cây cực thấp** (chỉ 3–4 tầng đã lưu được hàng trăm triệu bản ghi!).

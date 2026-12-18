@@ -12,6 +12,9 @@ $$e=1{,}6\times10^{-19}\ \mathrm{C},\quad m_e=9{,}11\times10^{-31}\ \mathrm{kg},
 
 ## Chương 1 (Y&F: Chương 21): Điện tích và điện trường
 
+![[viz_vl2_electric_dipole_equipotential.png]]
+*Minh họa đường sức điện trường (nét liền) và mặt đẳng thế (nét đứt) của lưỡng cực điện (+q, -q).*
+
 ### 1. Điện tích
 
 - Điện tích bị lượng tử hóa: $q=\pm Ne$. Điện tích được bảo toàn.
@@ -100,6 +103,9 @@ $$\vec\tau=\vec p\times\vec E,\quad \tau=pE\sin\phi,\qquad U=-\vec p\cdot\vec E=
 ---
 
 ## Chương 2 (Y&F: Chương 22): Định luật Gauss
+
+![[viz_vl2_gauss_sphere.png]]
+*So sánh cường độ điện trường $E(r)$ và điện thế $V(r)$ giữa quả cầu cách điện tích điện đều và vỏ cầu dẫn điện theo Định luật Gauss.*
 
 ### 1. Thông lượng điện
 
