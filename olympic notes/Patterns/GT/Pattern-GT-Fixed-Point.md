@@ -36,6 +36,11 @@ study_status: todo
 
 ---
 
+
+> [!info] Minh họa trực quan
+> ![[viz_olp_banach_cobweb.png]]
+> *Sơ đồ mạng nhện (cobweb) của ánh xạ co Banach $x_{n+1} = \cos(x_n)$ hội tụ về điểm bất động duy nhất*
+
 ## 2. CÁC ĐỊNH NGHĨA VÀ ĐỊNH LÝ CỐT LÕI (BẢNG TRA CỨU ĐẦY ĐỦ)
 
 ### 2.1. Định Lý Điểm Bất Động Brouwer 1 Chiều (Qua Định Lý IVT)

@@ -35,6 +35,11 @@ study_status: todo
 
 ---
 
+
+> [!info] Minh họa trực quan
+> ![[viz_olp_measure_counterexamples.png]]
+> *Ba phản ví dụ kinh điển về hội tụ độ đo: khối trôi, kim nhọn và dãy máy chữ*
+
 ## 2. CÁC ĐỊNH NGHĨA VÀ ĐỊNH LÝ CỐT LÕI (BẢNG TRA CỨU ĐẦY ĐỦ)
 
 ### 2.1. Năm Chế Độ Hội Tụ Cơ Bản

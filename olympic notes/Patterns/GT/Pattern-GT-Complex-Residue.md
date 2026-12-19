@@ -35,6 +35,11 @@ study_status: todo
 
 ---
 
+
+> [!info] Minh họa trực quan
+> ![[viz_olp_complex_contours.png]]
+> *Ba đường cong tích phân phức kinh điển: bán nguyệt Jordan, khuyết tại $0$, và lỗ khóa (branch cut)*
+
 ## 2. CÁC ĐỊNH LÝ VÀ CÔNG THỨC CỐT LÕI (BẢNG TRA CỨU ĐẦY ĐỦ)
 
 ### 2.1. Định nghĩa và Cách tính Thặng dư (Residue)

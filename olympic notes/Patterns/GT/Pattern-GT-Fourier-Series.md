@@ -35,6 +35,11 @@ study_status: todo
 
 ---
 
+
+> [!info] Minh họa trực quan
+> ![[viz_olp_gibbs_phenomenon.png]]
+> *Hiện tượng Gibbs (~9% bước nhảy) tại điểm gián đoạn của chuỗi Fourier sóng vuông*
+
 ## 2. CÁC ĐỊNH LÝ VÀ CÔNG THỨC CỐT LÕI (BẢNG TRA CỨU ĐẦY ĐỦ)
 
 ### 2.1. Hệ số Fourier và Khai triển Dạng thực / Dạng phức

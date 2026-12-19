@@ -38,6 +38,11 @@ study_status: todo
 
 ---
 
+
+> [!info] Minh họa trực quan
+> ![[viz_olp_topologist_sine.png]]
+> *Đường cong sin nhà tô-pô: ví dụ kinh điển liên thông nhưng không liên thông đường*
+
 ## 2. CÁC ĐỊNH NGHĨA VÀ ĐỊNH LÝ CỐT LÕI (BẢNG TRA CỨU ĐẦY ĐỦ)
 
 ### 2.1. Không Gian Tô-pô và Ánh Xạ Liên Tục

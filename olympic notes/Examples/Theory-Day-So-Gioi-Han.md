@@ -166,7 +166,7 @@ Hội tụ ⟺ limsup = liminf
 
 ---
 
-## 🔟 TODO & REVIEW
+## 🔟 Ghi chú bổ sung & REVIEW
 
 - [x] Hoàn thiện note này
 - [ ] Làm flashcard cho: Cesàro-Stolz DK, Giới hạn nổi tiếng, $\limsup/\liminf$

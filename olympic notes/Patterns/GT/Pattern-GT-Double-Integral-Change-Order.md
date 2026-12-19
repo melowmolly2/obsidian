@@ -36,6 +36,11 @@ study_status: todo
 
 ---
 
+
+> [!info] Minh họa trực quan
+> ![[viz_olp_double_integral_order.png]]
+> *Minh họa đổi thứ tự tích phân kép giữa dải dọc ($dy\,dx$) và dải ngang ($dx\,dy$)*
+
 ## 2. CÁC ĐỊNH NGHĨA VÀ ĐỊNH LÝ CỐT LÕI (BẢNG TRA CỨU ĐẦY ĐỦ)
 
 ### 2.1. Định Lý Fubini và Định Lý Tonelli

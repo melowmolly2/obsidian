@@ -35,6 +35,11 @@ study_status: todo
 
 ---
 
+
+> [!info] Minh họa trực quan
+> ![[viz_olp_heisenberg_gauss.png]]
+> *Nguyên lý bất định Heisenberg qua cặp hàm Gauss: hẹp trong miền không gian $\Leftrightarrow$ rộng trong miền tần số*
+
 ## 2. CÁC ĐỊNH NGHĨA VÀ ĐỊNH LÝ CỐT LÕI (BẢNG TRA CỨU ĐẦY ĐỦ)
 
 ### 2.1. Biến đổi Fourier trong $L^1(\mathbb{R}^d)$

@@ -36,6 +36,11 @@ study_status: todo
 
 ---
 
+
+> [!info] Minh họa trực quan
+> ![[viz_olp_chebyshev_oscillation.png]]
+> *Minh họa tính dao động đều (equioscillation) của đa thức Chebyshev chuẩn hóa trên $[-1, 1]$*
+
 ## 2. CÁC ĐỊNH LÝ VÀ HỆ THỐNG CÔNG THỨC CỐT LÕI (BẢNG TRA CỨU ĐẦY ĐỦ)
 
 ### 2.1. Đa thức Chebyshev Loại 1 ($T_n(x)$)

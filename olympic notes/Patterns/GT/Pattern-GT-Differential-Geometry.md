@@ -36,6 +36,11 @@ study_status: todo
 
 ---
 
+
+> [!info] Minh họa trực quan
+> ![[viz_olp_gaussian_curvature.png]]
+> *So sánh độ cong Gauss: mặt cầu ($K>0$), mặt trụ phẳng ($K=0$) và mặt yên ngựa ($K<0$)*
+
 ## 2. CÁC ĐỊNH NGHĨA VÀ CÔNG THỨC CỐT LÕI (BẢNG TRA CỨU ĐẦY ĐỦ)
 
 ### 2.1. Lý thuyết Đường cong trong $\mathbb{R}^3$ (Hệ khung Frenet-Serret)

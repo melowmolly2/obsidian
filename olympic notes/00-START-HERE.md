@@ -177,3 +177,7 @@ flowchart TD
 
 ---
 *Tạo ngày: 2026-11-20 | Cập nhật: Tự động khi bạn dùng*
+
+## 🧩 Mẫu Note & Ví dụ Tham khảo
+- Mẫu Pattern: [[Template-Theory|Template Lý thuyết]] | [[Template-Exercise|Template Bài tập]]
+- Ví dụ mẫu: [[Cheatsheet-Day-So-Gioi-Han|Cheatsheet Dãy số & Giới hạn]]

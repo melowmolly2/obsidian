@@ -36,6 +36,11 @@ study_status: todo
 
 ---
 
+
+> [!info] Minh họa trực quan
+> ![[viz_olp_gershgorin_disks.png]]
+> *Minh họa định lý đĩa Geršgorin: mọi trị riêng đều nằm trong hợp các đĩa tâm $a_{ii}$*
+
 ## 2. BẢNG TRA CỨU CÁC LỚP MA TRẬN ĐẶC BIỆT
 
 | Lớp ma trận | Định nghĩa | Giá trị riêng & Chéo hóa | Tính chất "ăn điểm" OLP |

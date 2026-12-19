@@ -37,6 +37,11 @@ study_status: todo
 
 ---
 
+
+> [!info] Minh họa trực quan
+> ![[viz_olp_laplace_method.png]]
+> *Phương pháp Laplace: khối lượng tích phân tập trung nhọn quanh điểm cực đại $x_0$ khi $\lambda \to \infty$*
+
 ## 2. CÁC ĐỊNH NGHĨA VÀ ĐỊNH LÝ CỐT LÕI (BẢNG TRA CỨU ĐẦY ĐỦ)
 
 ### 2.1. Khái Niệm Tiệm Cận & Chuỗi Tiệm Cận Poincaré

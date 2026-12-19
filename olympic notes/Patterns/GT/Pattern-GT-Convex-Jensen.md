@@ -36,6 +36,11 @@ study_status: todo
 
 ---
 
+
+> [!info] Minh họa trực quan
+> ![[viz_olp_hermite_hadamard.png]]
+> *Minh họa hình học Bất đẳng thức Hermite–Hadamard cho hàm lồi*
+
 ## 2. CÁC ĐỊNH NGHĨA VÀ ĐỊNH LÝ CỐT LÕI (BẢNG TRA CỨU ĐẦY ĐỦ)
 
 ### 2.1. Định Nghĩa Hàm Lồi & Hàm Lõm

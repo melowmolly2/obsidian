@@ -95,3 +95,22 @@ Giải tích: Văn Phú Quốc, Đoàn Chí, Titu, Berkeley
 - ✅ `sach & de thi/` - 14 PDFs → [[sach-de-thi]] index
 - ✅ `2026/` - 69 PDFs gốc → [[olp-2026-lectures]] index
 - ✅ `Patterns/` - 55 bộ Pattern (35 GT + 19 DS + 1 XSTK) → [[INDEX-Patterns]]
+
+
+## ⚡ Ôn Thi Cấp Tốc & Đề Thi Thử Trộn Dạng
+
+- **Tờ công thức 1 trang (Core Patterns):** [[Master-Cheatsheet-OLP-DS|⚡ Master Cheatsheet Đại số (13 Core)]] | [[Master-Cheatsheet-OLP-GT|⚡ Master Cheatsheet Giải tích (22 Core)]]
+- **Bộ đề thi thử 180 phút (ẩn tên Pattern):**
+  - Đại số: [[Mock-OLP-DS-01|Đề thử Đại số 01]] | [[Mock-OLP-DS-02|Đề thử Đại số 02]]
+  - Giải tích: [[Mock-OLP-GT-01|Đề thử Giải tích 01]] | [[Mock-OLP-GT-02|Đề thử Giải tích 02]]
+
+## 📊 Dashboard Tiến Độ Học Tự Động (Dataview)
+
+> Cập nhật trường `study_status` trong YAML của từng file Pattern thành `learning` hoặc `mastered` để bảng dưới tự động đồng bộ.
+
+```dataview
+TABLE priority AS "Ưu tiên", study_status AS "Trạng thái"
+FROM "olympic notes/Patterns"
+WHERE priority = "core" AND study_status != "mastered" AND !contains(file.name, "Pattern-Ex-")
+SORT file.folder ASC, file.name ASC
+```
