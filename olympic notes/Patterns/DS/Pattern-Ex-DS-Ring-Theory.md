@@ -141,6 +141,54 @@ related:
 >
 ---
 
+---
+
+## 2B. BÀI TẬP MỞ RỘNG (BERKELEY, DUMMIT–FOOTE, PUTNAM & OLP)
+
+### Bài 11 (⭐⭐⭐ — Berkeley): Phân loại iđêan nguyên tố và tối đại trong $\mathbb{Z}[x]$
+**Đề bài**: Trong $\mathbb{Z}[x]$, xét $I_1 = (x)$, $I_2 = (2, x)$, $I_3 = (x^2+1)$, $I_4 = (3, x^2+1)$. Iđêan nào nguyên tố? Iđêan nào tối đại?
+
+> [!hint]- Hướng dẫn
+> - $\mathbb{Z}[x]/(x) \cong \mathbb{Z}$ (miền nguyên) $\implies I_1$ nguyên tố, không tối đại.
+> - $\mathbb{Z}[x]/(2, x) \cong \mathbb{F}_2$ (trường) $\implies I_2$ tối đại.
+> - $\mathbb{Z}[x]/(x^2+1) \cong \mathbb{Z}[i]$ (miền nguyên) $\implies I_3$ nguyên tố, không tối đại.
+> - $\mathbb{Z}[x]/(3, x^2+1) \cong \mathbb{F}_3[x]/(x^2+1) \cong \mathbb{F}_9$ (vì $x^2+1$ bất khả quy trên $\mathbb{F}_3$) $\implies I_4$ tối đại.
+
+### Bài 12 (⭐⭐⭐ — Dummit & Foote): Nilradical và tổng phần tử khả nghịch với phần tử lũy linh
+**Đề bài**: Cho vành giao hoán có đơn vị $R$. Chứng minh: (a) nếu $u \in R^\times$ và $x$ lũy linh thì $u + x \in R^\times$; (b) tập phần tử lũy linh $\mathcal{N}(R)$ là một iđêan.
+
+> [!hint]- Hướng dẫn
+> 1. (a) Đặt $y = -u^{-1}x$ ($y^n = 0$). Ta có $(u+x)^{-1} = (1 + y + y^2 + \dots + y^{n-1})u^{-1}$.
+> 2. (b) Nếu $x^m = y^n = 0$ thì $(x+y)^{m+n-1} = 0$ theo khai triển nhị thức Newton; và $(rx)^m = r^m x^m = 0$.
+
+### Bài 13 (⭐⭐⭐ — Putnam): Vành Boolean $x^2 = x$ luôn giao hoán
+**Đề bài**: Cho vành $R$ thỏa $x^2 = x$ với mọi $x \in R$. Chứng minh $2x = 0$ với mọi $x$ và $R$ giao hoán.
+
+> [!hint]- Hướng dẫn
+> 1. $(x+x)^2 = x+x \implies 4x = 2x \implies 2x = 0$ (tức $-x = x$).
+> 2. $(x+y)^2 = x+y \implies xy + yx = 0 \implies xy = -yx = yx$.
+
+### Bài 14 (⭐⭐⭐⭐ — Berkeley): Miền nguyên hữu hạn là một trường
+**Đề bài**: Chứng minh mọi miền nguyên hữu hạn $D$ là một trường. Suy ra trong vành giao hoán hữu hạn có đơn vị, mọi iđêan nguyên tố đều tối đại.
+
+> [!hint]- Hướng dẫn
+> 1. Với $a \neq 0$, ánh xạ $L_a(x) = ax$ đơn ánh (không có ước của $0$) trên tập hữu hạn $D$ nên là song ánh $\implies \exists b: ab = 1$.
+> 2. Nếu $P$ nguyên tố trong vành giao hoán hữu hạn $R$ thì $R/P$ là miền nguyên hữu hạn $\implies$ trường $\implies P$ tối đại.
+
+### Bài 15 (⭐⭐⭐ — Dummit & Foote): $\mathbb{Z}[\sqrt{-5}]$ không phải UFD và không phải PID
+**Đề bài**: Trong $\mathbb{Z}[\sqrt{-5}]$, chứng minh $6 = 2\cdot 3 = (1+\sqrt{-5})(1-\sqrt{-5})$ là hai phân tích bất khả quy khác nhau, và $I = (2, 1+\sqrt{-5})$ không phải iđêan chính.
+
+> [!hint]- Hướng dẫn
+> 1. Dùng chuẩn $N(a+b\sqrt{-5}) = a^2+5b^2$: không có phần tử chuẩn $2$ hay $3$, nên $2, 3, 1\pm\sqrt{-5}$ đều bất khả quy.
+> 2. Nếu $I = (\alpha)$ thì $N(\alpha) \mid \gcd(4, 6) = 2 \implies N(\alpha) = 1 \implies 1 \in I$, vô lý vì mọi phần tử của $I$ đều có chuẩn chẵn.
+
+### Bài 16 (⭐⭐⭐⭐ — OLP): Định lý Trung Hoa cho Iđêan (CRT tổng quát)
+**Đề bài**: Cho $I, J$ là hai iđêan của vành giao hoán $R$ thỏa $I + J = R$. Chứng minh $I \cap J = IJ$ và $R/(I \cap J) \cong R/I \times R/J$.
+
+> [!hint]- Hướng dẫn
+> 1. Tồn tại $a \in I, b \in J$ với $a+b=1$. Mọi $x \in I \cap J$ có $x = xa + xb \in IJ \implies I \cap J = IJ$.
+> 2. Đồng cấu $\phi(r) = (r+I, r+J)$ có $\ker\phi = I \cap J$ và toàn ánh vì $\phi(xb + ya) = (x+I, y+J)$.
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Kiểu bài toán | Công cụ định lý chính | Kỹ thuật biến đổi mấu chốt |

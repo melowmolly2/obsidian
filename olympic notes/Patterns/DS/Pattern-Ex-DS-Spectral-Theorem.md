@@ -152,6 +152,54 @@ $$ A = \begin{pmatrix} 2 & 1 & 0 \\ 1 & a & 1 \\ 0 & 1 & 2 \end{pmatrix} $$
 >
 ---
 
+---
+
+## 2B. BÀI TẬP MỞ RỘNG (PUTNAM, IMC, BERKELEY & HOFFMAN–KUNZE)
+
+### Bài 11 (⭐⭐⭐ — Berkeley): Phân tích cực (Polar Decomposition) của ma trận khả nghịch
+**Đề bài**: Chứng minh mọi ma trận khả nghịch $A \in GL_n(\mathbb{R})$ phân tích duy nhất dưới dạng $A = U P$ với $U$ trực giao và $P$ đối xứng xác định dương.
+
+> [!hint]- Hướng dẫn
+> 1. $A^T A \succ 0$ nên tồn tại duy nhất $P = (A^T A)^{1/2} \succ 0$.
+> 2. Đặt $U = A P^{-1}$. Khi đó $U^T U = P^{-1} A^T A P^{-1} = I_n$.
+> 3. Tính duy nhất: từ $A = U_1 P_1$ suy ra $P_1^2 = A^T A \implies P_1 = P \implies U_1 = U$.
+
+### Bài 12 (⭐⭐⭐ — Putnam): Đặc trưng ma trận chuẩn tắc $A^* A = A A^*$
+**Đề bài**: Chứng minh $A \in M_n(\mathbb{C})$ chéo hóa được bằng ma trận unita $\iff A^* A = A A^*$.
+
+> [!hint]- Hướng dẫn
+> 1. ($\Rightarrow$) Hiển nhiên vì ma trận đường chéo giao hoán với liên hợp chuyển vị của nó.
+> 2. ($\Leftarrow$) Dùng dạng tam giác hóa Schur: $T = U^* A U$ tam giác trên và chuẩn tắc ($T^* T = T T^*$).
+> 3. So sánh phần tử $(1,1)$ hai vế: $|t_{11}|^2 = \sum_{j=1}^n |t_{1j}|^2 \implies t_{1j} = 0$ ($\forall j > 1$). Quy nạp theo hàng suy ra $T$ đường chéo.
+
+### Bài 13 (⭐⭐⭐ — IMC): Định lý trục quay Euler trong không gian lẻ chiều
+**Đề bài**: Cho $Q \in O_n(\mathbb{R})$ với $n$ lẻ và $\det(Q) = 1$. Chứng minh $\lambda = 1$ là một giá trị riêng của $Q$.
+
+> [!hint]- Hướng dẫn
+> 1. $\det(Q - I_n) = \det(Q - Q Q^T) = \det(Q)\det(I_n - Q^T) = \det(I_n - Q) = (-1)^n \det(Q - I_n) = -\det(Q - I_n)$.
+> 2. Suy ra $\det(Q - I_n) = 0$.
+
+### Bài 14 (⭐⭐⭐⭐ — Putnam / IMC): Bất đẳng thức Schur $\sum |\lambda_k|^2 \le \|A\|_F^2$
+**Đề bài**: Cho $A \in M_n(\mathbb{C})$ có các trị riêng $\lambda_1, \dots, \lambda_n$. Chứng minh $\sum_{k=1}^n |\lambda_k|^2 \le \sum_{i,j=1}^n |a_{ij}|^2$. Khi nào dấu bằng xảy ra?
+
+> [!hint]- Hướng dẫn
+> 1. Dùng tam giác hóa Schur $T = U^* A U$ (bảo toàn chuẩn Frobenius): $\operatorname{tr}(A^* A) = \operatorname{tr}(T^* T) = \sum_{i=1}^n |\lambda_i|^2 + \sum_{i<j} |t_{ij}|^2 \ge \sum |\lambda_i|^2$.
+> 2. Dấu bằng $\iff t_{ij} = 0\;\forall i < j \iff A$ là ma trận chuẩn tắc.
+
+### Bài 15 (⭐⭐⭐ — Berkeley): Đồng thời chéo hóa trực giao hai ma trận đối xứng giao hoán
+**Đề bài**: Cho $A, B \in M_n(\mathbb{R})$ đối xứng và $AB = BA$. Chứng minh tồn tại $Q$ trực giao sao cho $Q^T A Q$ và $Q^T B Q$ đều đường chéo.
+
+> [!hint]- Hướng dẫn
+> 1. Phân tích $\mathbb{R}^n = \bigoplus E_{\lambda_i}(A)$ trực giao. Do $AB = BA$, mỗi $E_{\lambda_i}(A)$ bất biến dưới $B$.
+> 2. Hạn chế $B|_{E_{\lambda_i}}$ vẫn đối xứng nên chéo hóa trực giao được trên từng $E_{\lambda_i}$. Hợp các cơ sở trực chuẩn lại là xong.
+
+### Bài 16 (⭐⭐⭐⭐ — IMC 2019): Phổ và định thức của ma trận phản đối xứng thực
+**Đề bài**: Cho $A \in M_n(\mathbb{R})$ thỏa $A^T = -A$. Chứng minh mọi trị riêng khác $0$ đều thuần ảo và $\det(A) \ge 0$ (bằng $0$ nếu $n$ lẻ).
+
+> [!hint]- Hướng dẫn
+> 1. Nếu $Av = \lambda v$ ($v \neq 0$) thì $\overline{\lambda}\|v\|^2 = v^* A^T v = -v^* A v = -\lambda\|v\|^2 \implies \overline{\lambda} = -\lambda$.
+> 2. Các trị riêng thuần ảo khác $0$ đi thành cặp liên hợp $\pm i\beta_k$ có tích $\beta_k^2 > 0$, nên $\det(A) \ge 0$. Nếu $n$ lẻ: $\det(A) = (-1)^n \det(A) = 0$.
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Dạng bài tập | Công cụ định lý chính | Kỹ thuật tính toán trọng tâm |

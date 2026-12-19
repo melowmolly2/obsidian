@@ -175,6 +175,50 @@ related:
 >
 ---
 
+---
+
+## 2B. BÀI TẬP MỞ RỘNG (HOFFMAN–KUNZE, BERKELEY & IMC)
+
+### Bài 11 (⭐⭐⭐ — Berkeley): Đồng dạng trên $\mathbb{C}$ kéo theo đồng dạng trên $\mathbb{R}$
+**Đề bài**: Cho $A, B \in M_n(\mathbb{R})$. Chứng minh nếu $A, B$ đồng dạng trên $\mathbb{C}$ thì cũng đồng dạng trên $\mathbb{R}$.
+
+> [!hint]- Hướng dẫn
+> 1. **Qua RCF**: Các nhân tử bất biến của $xI - A$ không đổi khi mở rộng trường $\mathbb{R} \subset \mathbb{C}$, nên cùng RCF trên $\mathbb{C} \implies$ cùng RCF trên $\mathbb{R}$.
+> 2. **Sơ cấp**: Viết $P = X + iY$ ($AP = PB$). Khi đó $A(X+tY) = (X+tY)B$ và $\det(X+tY) \not\equiv 0$ (vì khác $0$ tại $t=i$), nên tồn tại $t_0 \in \mathbb{R}$ để $Q = X + t_0 Y$ khả nghịch.
+
+### Bài 12 (⭐⭐⭐ — Hoffman & Kunze): Đếm lớp đồng dạng trên $\mathbb{Q}$ của $A \in M_4(\mathbb{Q})$ thỏa $A^4 = I_4$
+**Đề bài**: Có bao nhiêu lớp đồng dạng trên $\mathbb{Q}$ của ma trận $A \in M_4(\mathbb{Q})$ thỏa mãn $A^4 = I_4$?
+
+> [!hint]- Hướng dẫn
+> 1. $m_A(x) \mid x^4 - 1 = (x-1)(x+1)(x^2+1)$ (không có nghiệm bội $\implies$ mọi nhân tử sơ cấp đều bậc $1$).
+> 2. Đếm theo số lần xuất hiện của $(x^2+1)$ trong danh sách nhân tử sơ cấp (tổng bậc $4$):
+>    - $0$ lần: chọn $4$ nhân tử từ $\{x-1, x+1\} \implies 5$ lớp.
+>    - $1$ lần: chọn $2$ nhân tử từ $\{x-1, x+1\} \implies 3$ lớp.
+>    - $2$ lần: $d_1 = d_2 = x^2+1 \implies 1$ lớp.
+> 3. **Tổng cộng**: $9$ lớp đồng dạng.
+
+### Bài 13 (⭐⭐⭐ — IMC): $A$ và $A^T$ luôn đồng dạng trên mọi trường $\mathbb{F}$
+**Đề bài**: Chứng minh mọi ma trận vuông $A \in M_n(\mathbb{F})$ đều đồng dạng với chuyển vị $A^T$ trên $\mathbb{F}$.
+
+> [!hint]- Hướng dẫn
+> 1. Mọi định thức con cấp $k$ của $xI - A^T$ trùng với định thức con cấp $k$ của $xI - A$.
+> 2. Suy ra hai ma trận có cùng GCD định thức con $\Delta_k(x)$, do đó cùng dãy nhân tử bất biến (cùng RCF) $\implies A \sim A^T$.
+
+### Bài 14 (⭐⭐⭐⭐ — Berkeley): Đặc trưng không gian cyclic $m_T(x) = \chi_T(x)$
+**Đề bài**: Chứng minh tồn tại $v \in V$ sao cho $\{v, Tv, \dots, T^{n-1}v\}$ là cơ sở của $V$ $\iff m_T(x) = \chi_T(x)$.
+
+> [!hint]- Hướng dẫn
+> 1. Phân tích $\mathbb{F}[x]$-môđun: $V \cong \bigoplus_{i=1}^k \mathbb{F}[x]/(d_i)$ với $d_1 \mid \dots \mid d_k = m_T$ và $\prod d_i = \chi_T$.
+> 2. Tồn tại vector cyclic $\iff k = 1 \iff \deg(m_T) = n \iff m_T = \chi_T$.
+
+### Bài 15 (⭐⭐⭐⭐ — Hoffman & Kunze): Kiểm tra đồng dạng qua Companion Matrix
+**Đề bài**: Kiểm tra xem $A = \begin{pmatrix} 0 & 0 & 2 \\ 1 & 0 & -3 \\ 0 & 1 & 2 \end{pmatrix}$ và $B = \begin{pmatrix} 1 & 1 & 0 \\ 0 & 1 & 1 \\ 2 & -1 & 0 \end{pmatrix}$ có đồng dạng trên $\mathbb{Q}$ không.
+
+> [!hint]- Hướng dẫn
+> 1. $A$ là ma trận đồng hành của $\chi_A(x) = x^3 - 2x^2 + 3x - 2$.
+> 2. Tính $\chi_B(x) = \det(xI - B) = x(x-1)^2 + (x-1) - 2 = x^3 - 2x^2 + 2x - 3 \neq \chi_A(x)$.
+> 3. **Kết luận**: $A$ và $B$ không đồng dạng (trên cả $\mathbb{Q}$ lẫn $\mathbb{C}$).
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Kiểu bài toán | Công cụ lý thuyết chính | Kỹ năng biến đổi mấu chốt |

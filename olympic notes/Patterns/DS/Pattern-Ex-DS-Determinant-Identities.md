@@ -156,6 +156,59 @@ $$ D_n = \begin{vmatrix} 5 & 2 & 0 & \dots & 0 \\ 2 & 5 & 2 & \dots & 0 \\ 0 & 2
 >
 ---
 
+---
+
+## 2B. BÀI TẬP MỞ RỘNG (PUTNAM, IMC, PRASOLOV & TUYỂN TẬP KINH ĐIỂN)
+
+### Bài 11 (⭐⭐⭐ — IMC): Định thức ma trận Hilbert $\det\left(\frac{1}{i+j-1}\right)$
+**Đề bài**: Tính định thức của ma trận Hilbert cấp $n$: $H_n = \left( \frac{1}{i + j - 1} \right)_{1 \le i, j \le n}$.
+
+> [!hint]- Hướng dẫn
+> 1. Nhận dạng: $H_n$ là ma trận Cauchy $C_{ij} = \frac{1}{x_i + y_j}$ với $x_i = i$ và $y_j = j - 1$.
+> 2. Áp dụng công thức định thức Cauchy: $\det(H_n) = \frac{\prod_{1 \le i < j \le n} (j - i)^2}{\prod_{i=1}^n \prod_{j=1}^n (i + j - 1)}$.
+> 3. Đặt $c_n = \prod_{k=1}^{n-1} k!$. Tử số bằng $c_n^2$, mẫu số bằng $\frac{c_{2n}}{c_n^2}$.
+> 4. **Kết luận**: $\det(H_n) = \frac{c_n^4}{c_{2n}}$.
+
+### Bài 12 (⭐⭐⭐ — Putnam 1992 B5): Định thức Smith $\det(\gcd(i, j))$
+**Đề bài**: Cho ma trận $A_n = (\gcd(i, j))_{1 \le i, j \le n}$. Chứng minh rằng $\det(A_n) = \prod_{k=1}^n \varphi(k)$, trong đó $\varphi$ là hàm phi Euler.
+
+> [!hint]- Hướng dẫn
+> 1. Dùng đồng nhất thức số học: $\gcd(i, j) = \sum_{d \mid i,\, d \mid j} \varphi(d)$.
+> 2. Xét ma trận tam giác dưới $L = (l_{id})$ với $l_{id} = 1$ nếu $d \mid i$ và $0$ nếu ngược lại ($\det L = 1$), và $D = \operatorname{diag}(\varphi(1), \dots, \varphi(n))$.
+> 3. Khi đó $(L D L^T)_{ij} = \sum_{d \mid i,\, d \mid j} \varphi(d) = \gcd(i, j) \implies A_n = L D L^T$.
+> 4. Suy ra $\det(A_n) = (\det L)^2 \det(D) = \prod_{k=1}^n \varphi(k)$.
+
+### Bài 13 (⭐⭐⭐ — Putnam / IMC): Tính không âm của $\det(A^2 + B^2)$ khi $AB = BA$
+**Đề bài**: Cho $A, B \in M_n(\mathbb{R})$ thỏa mãn $AB = BA$. Chứng minh rằng $\det(A^2 + B^2) \ge 0$.
+
+> [!hint]- Hướng dẫn
+> 1. Do $AB = BA$, ta nhân tử hóa trên $\mathbb{C}$: $(A + iB)(A - iB) = A^2 + B^2$.
+> 2. Lấy định thức: $\det(A^2 + B^2) = \det(A + iB)\overline{\det(A + iB)} = |\det(A + iB)|^2 \ge 0$.
+
+### Bài 14 (⭐⭐⭐⭐ — IMC 2016): Định thức $\det(A^2 + AB + B^2) \ge 0$
+**Đề bài**: Cho $A, B \in M_n(\mathbb{R})$ thỏa mãn $AB = BA$. Chứng minh $\det(A^2 + AB + B^2) \ge 0$.
+
+> [!hint]- Hướng dẫn
+> 1. Đặt $\omega = e^{2\pi i/3}$ ($\overline{\omega} = \omega^2$, $\omega + \omega^2 = -1$).
+> 2. Vì $AB = BA$: $A^2 + AB + B^2 = (A - \omega B)(A - \overline{\omega} B)$.
+> 3. Suy ra $\det(A^2 + AB + B^2) = |\det(A - \omega B)|^2 \ge 0$.
+
+### Bài 15 (⭐⭐⭐ — Prasolov): Định thức ma trận Pascal $\det\binom{i+j-2}{i-1} = 1$
+**Đề bài**: Chứng minh rằng ma trận Pascal cấp $n$ với $P_{ij} = \binom{i+j-2}{i-1}$ ($1 \le i, j \le n$) có $\det(P) = 1$.
+
+> [!hint]- Hướng dẫn
+> 1. Xét ma trận tam giác dưới $L_{ik} = \binom{i-1}{k-1}$ ($\det L = 1$).
+> 2. Theo đồng nhất thức Vandermonde: $(L L^T)_{ij} = \sum_{k=1}^n \binom{i-1}{k-1}\binom{j-1}{k-1} = \binom{i+j-2}{i-1} = P_{ij}$.
+> 3. Vậy $P = L L^T \implies \det(P) = (\det L)^2 = 1$.
+
+### Bài 16 (⭐⭐⭐⭐ — Berkeley): Bất đẳng thức định thức Fischer & Hadamard
+**Đề bài**: Cho ma trận thực đối xứng xác định dương $M = \begin{pmatrix} A & B \\ B^T & C \end{pmatrix}$. Chứng minh $\det(M) \le \det(A)\det(C)$ và suy ra $\det(M) \le \prod_{i=1}^n m_{ii}$.
+
+> [!hint]- Hướng dẫn
+> 1. Phần bù Schur $S = C - B^T A^{-1} B$ thỏa mãn $0 \prec S \preceq C$ (do $B^T A^{-1} B \succeq 0$).
+> 2. Suy ra $C^{-1/2} S C^{-1/2} \preceq I$, nên mọi trị riêng của nó $\in (0, 1] \implies \det(S) \le \det(C)$.
+> 3. Do đó $\det(M) = \det(A)\det(S) \le \det(A)\det(C)$. Quy nạp theo $n$ được BĐT Hadamard.
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Kiểu bài toán | Công cụ lý thuyết chính | Kỹ năng biến đổi mấu chốt |

@@ -191,6 +191,56 @@ $$ \operatorname{rank}(A + B) = \operatorname{rank}(A) + \operatorname{rank}(B) 
 >
 ---
 
+---
+
+## 2B. BÀI TẬP MỞ RỘNG (PUTNAM, IMC, PROSKURYAKOV & OLP)
+
+### Bài 11 (⭐⭐⭐ — Putnam 1999 B5 / IMC): Tổng các ma trận có tổng hạng bằng $n$
+**Đề bài**: Cho $A_1, \dots, A_k \in M_n(\mathbb{C})$ thỏa mãn $A_1 + \dots + A_k = I_n$ và $\sum_{i=1}^k \operatorname{rank}(A_i) = n$. Chứng minh $A_i^2 = A_i$ ($\forall i$) và $A_i A_j = 0$ ($\forall i \neq j$).
+
+> [!hint]- Hướng dẫn
+> 1. Đặt $V_i = \operatorname{Im}(A_i)$. Từ $\sum A_i = I_n$ suy ra $\mathbb{C}^n = V_1 + \dots + V_k$.
+> 2. Vì $\sum \dim(V_i) = n = \dim(\mathbb{C}^n)$, đây là tổng trực tiếp: $\mathbb{C}^n = V_1 \oplus \dots \oplus V_k$.
+> 3. Với mọi $x$, viết $A_j x = \sum_{i=1}^k A_i(A_j x)$. Tính duy nhất của tổng trực tiếp cho $A_j^2 x = A_j x$ và $A_i A_j x = 0$ ($i \neq j$).
+
+### Bài 12 (⭐⭐⭐ — Prasolov): Đặc trưng hạng của ma trận lũy đẳng
+**Đề bài**: Cho $A \in M_n(\mathbb{C})$. Chứng minh $\operatorname{rank}(A) + \operatorname{rank}(I_n - A) = n \iff A^2 = A$.
+
+> [!hint]- Hướng dẫn
+> 1. ($\Leftarrow$) Nếu $A^2 = A$ thì $A(I_n - A) = 0$. Theo BĐT Sylvester: $\operatorname{rank}(A) + \operatorname{rank}(I_n - A) \le n + 0 = n$, kết hợp $\operatorname{rank}(A) + \operatorname{rank}(I_n - A) \ge \operatorname{rank}(I_n) = n$.
+> 2. ($\Rightarrow$) Áp dụng trực tiếp Bài 11 cho $k = 2$ với $A_1 = A, A_2 = I_n - A$.
+
+### Bài 13 (⭐⭐⭐ — IMC 2018): Ma trận thỏa $A^2 = A$, $B^2 = B$ và $AB = BA = 0$
+**Đề bài**: Cho $A, B \in M_n(\mathbb{C})$ có $A^2 = A$, $B^2 = B$, $\operatorname{rank}(A + B) = n$ và $AB = BA = 0$. Chứng minh $A + B = I_n$.
+
+> [!hint]- Hướng dẫn
+> 1. Đặt $P = A + B$. Ta có $P^2 = A^2 + AB + BA + B^2 = A + B = P$.
+> 2. Vì $\operatorname{rank}(P) = n$ nên $P$ khả nghịch $\implies P(P - I_n) = 0 \implies P = I_n$.
+
+### Bài 14 (⭐⭐⭐⭐ — IMC 2012): Giao hoán tử hạng 1 và vector riêng chung
+**Đề bài**: Cho $A, B \in M_n(\mathbb{C})$ sao cho $\operatorname{rank}(AB - BA) \le 1$. Chứng minh $A$ và $B$ có ít nhất một vector riêng chung.
+
+> [!hint]- Hướng dẫn
+> 1. Quy nạp theo $n$. Nếu có không gian con bất biến chung $0 < \dim W < n$, quy nạp trên $W$ là xong.
+> 2. Xét $C = AB - BA$ có $\operatorname{rank}(C) = 1$, $\operatorname{tr}(C) = 0 \implies C^2 = 0$, $\dim\ker(C) = n - 1$.
+> 3. Nếu $\dim\ker(A - \lambda I) \ge 2$ thì $\ker(A - \lambda I) \cap \ker(C) \neq \{0\}$; với $v$ trong giao này, $A(Bv) = \lambda Bv$ sinh không gian bất biến chung. Nếu mọi không gian riêng $1$ chiều, dùng tính đối ngẫu với $A^T, B^T$ để thu được mâu thuẫn hoặc vector riêng chung.
+
+### Bài 15 (⭐⭐⭐ — Berkeley): Hạng của $A^T A$ trên $\mathbb{R}$ vs. trên $\mathbb{C}$
+**Đề bài**: Chứng minh $\operatorname{rank}(A^T A) = \operatorname{rank}(A)$ với mọi $A \in M_{m\times n}(\mathbb{R})$, nhưng có thể sai trên $\mathbb{C}$ (chỉ ra phản ví dụ và phiên bản đúng trên $\mathbb{C}$).
+
+> [!hint]- Hướng dẫn
+> 1. Trên $\mathbb{R}$: $A^T A x = 0 \iff x^T A^T A x = \|Ax\|_2^2 = 0 \iff Ax = 0 \implies \ker(A^T A) = \ker(A)$.
+> 2. Phản ví dụ trên $\mathbb{C}$: $A = \begin{pmatrix} 1 \\ i \end{pmatrix}$ có $\operatorname{rank}(A) = 1$ nhưng $A^T A = (0)$ có hạng $0$.
+> 3. Phiên bản đúng trên $\mathbb{C}$: $\operatorname{rank}(A^* A) = \operatorname{rank}(A)$ với $A^* = \overline{A}^T$.
+
+### Bài 16 (⭐⭐⭐⭐ — Putnam 2005 A4): Chặn kích thước khối toàn $+1$ trong ma trận Hadamard
+**Đề bài**: Cho ma trận Hadamard $H \in M_n(\{\pm 1\})$ ($H H^T = n I_n$). Nếu $H$ chứa một ma trận con $a \times b$ toàn phần tử $+1$, chứng minh $ab \le n$.
+
+> [!hint]- Hướng dẫn
+> 1. Đưa khối $a \times b$ về góc trên trái. Xét $u = (\underbrace{1,\dots,1}_{b}, 0,\dots,0)^T$.
+> 2. Ta có $\|Hu\|_2^2 = u^T H^T H u = n\|u\|_2^2 = nb$.
+> 3. Mặt khác $a$ thành phần đầu của $Hu$ đều bằng $b$, nên $\|Hu\|_2^2 \ge a b^2 \implies ab \le n$.
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Kiểu bài toán | Công cụ định lý chính | Kỹ năng biến đổi mấu chốt |

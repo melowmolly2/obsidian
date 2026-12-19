@@ -182,6 +182,52 @@ Tìm ma trận khả nghịch $C \in GL_2(\mathbb{R})$ làm chéo hóa đồng t
 >
 ---
 
+---
+
+## 2B. BÀI TẬP MỞ RỘNG (PUTNAM, IMC, PRASOLOV & BERKELEY)
+
+### Bài 11 (⭐⭐⭐ — Berkeley): Điều kiện xác định dương cho ma trận ba đường chéo
+**Đề bài**: Tìm tất cả $a \in \mathbb{R}$ để $Q(x_1, \dots, x_n) = \sum_{i=1}^n x_i^2 + 2a \sum_{i=1}^{n-1} x_i x_{i+1}$ xác định dương trên $\mathbb{R}^n$.
+
+> [!hint]- Hướng dẫn
+> 1. Ma trận của $Q$ là ma trận Toeplitz ba đường chéo $T_n(1, a, a)$, có các trị riêng $\lambda_k = 1 + 2a\cos\frac{k\pi}{n+1}$ ($k = 1, \dots, n$).
+> 2. $Q \succ 0 \iff 1 - 2|a|\cos\frac{\pi}{n+1} > 0 \iff |a| < \frac{1}{2\cos\left(\frac{\pi}{n+1}\right)}$.
+
+### Bài 12 (⭐⭐⭐ — IMC): Đồng thời chéo hóa hai dạng toàn phương ($A \succ 0$)
+**Đề bài**: Cho $A, B \in M_n(\mathbb{R})$ đối xứng với $A \succ 0$. Chứng minh tồn tại $P \in GL_n(\mathbb{R})$ sao cho $P^T A P = I_n$ và $P^T B P$ là ma trận đường chéo.
+
+> [!hint]- Hướng dẫn
+> 1. Đặt $C = A^{-1/2} B A^{-1/2}$ (đối xứng thực). Chéo hóa trực giao $Q^T C Q = D$.
+> 2. Chọn $P = A^{-1/2} Q$: khi đó $P^T A P = I_n$ và $P^T B P = D$.
+
+### Bài 13 (⭐⭐⭐ — Prasolov): Bất đẳng thức vết cho hai ma trận nửa xác định dương
+**Đề bài**: Cho $A, B \in M_n(\mathbb{R})$ đối xứng, $A \succeq 0, B \succeq 0$. Chứng minh $0 \le \operatorname{tr}(AB) \le \operatorname{tr}(A)\operatorname{tr}(B)$.
+
+> [!hint]- Hướng dẫn
+> 1. $\operatorname{tr}(AB) = \operatorname{tr}(A^{1/2} B A^{1/2}) \ge 0$ vì $A^{1/2} B A^{1/2} \succeq 0$.
+> 2. Chéo hóa $A = Q \operatorname{diag}(\lambda_i) Q^T$, đặt $\tilde{B} = Q^T B Q \succeq 0$ ($\tilde{b}_{ii} \ge 0$): $\operatorname{tr}(AB) = \sum \lambda_i \tilde{b}_{ii} \le (\sum \lambda_i)(\sum \tilde{b}_{jj}) = \operatorname{tr}(A)\operatorname{tr}(B)$.
+
+### Bài 14 (⭐⭐⭐⭐ — IMC 2015): Định lý Schur về tích Hadamard $A \circ B \succeq 0$
+**Đề bài**: Cho $A, B \in M_n(\mathbb{R})$ đối xứng nửa xác định dương. Chứng minh tích Hadamard $A \circ B = (a_{ij}b_{ij})$ cũng nửa xác định dương.
+
+> [!hint]- Hướng dẫn
+> 1. Phân tích phổ $A = \sum_{k=1}^n \lambda_k u_k u_k^T$ ($\lambda_k \ge 0$).
+> 2. Với mọi $x \in \mathbb{R}^n$, đặt $y_k = x \circ u_k$. Khi đó $x^T(A \circ B)x = \sum_{k=1}^n \lambda_k (y_k^T B y_k) \ge 0$.
+
+### Bài 15 (⭐⭐⭐ — Putnam): Tính xác định dương của ma trận Hilbert
+**Đề bài**: Chứng minh $\sum_{i,j=1}^n \frac{x_i x_j}{i+j-1} > 0$ với mọi vector $x \in \mathbb{R}^n \setminus \{0\}$.
+
+> [!hint]- Hướng dẫn
+> 1. Viết $\frac{1}{i+j-1} = \int_0^1 t^{i+j-2}\,dt$.
+> 2. Suy ra $\sum_{i,j} \frac{x_i x_j}{i+j-1} = \int_0^1 \left(\sum_{i=1}^n x_i t^{i-1}\right)^2 dt > 0$ vì đa thức khác $0$ không thể triệt tiêu trên $[0, 1]$.
+
+### Bài 16 (⭐⭐⭐⭐ — OLP): Định lý đơn điệu trị riêng Weyl từ Courant-Fischer
+**Đề bài**: Cho $A, B \in M_n(\mathbb{R})$ đối xứng với $B \succeq 0$. Chứng minh $\lambda_k(A + B) \ge \lambda_k(A)$ với mọi $k = 1, \dots, n$.
+
+> [!hint]- Hướng dẫn
+> 1. Áp dụng nguyên lý Min-Max Courant-Fischer: $\lambda_k(M) = \max_{\dim V = k} \min_{x \in V, \|x\|=1} x^T M x$.
+> 2. Vì $x^T(A+B)x \ge x^T A x$ với mọi $x$, lấy $\min$ rồi $\max$ hai vế suy ra đpcm.
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Kiểu bài toán | Công cụ định lý chính | Kỹ năng biến đổi mấu chốt |
