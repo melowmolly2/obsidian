@@ -131,16 +131,16 @@ $$ f(z) = \frac{az + b}{cz + d}, \quad ad - bc \neq 0, \quad a,b,c,d \in \mathbb
 
 ```mermaid
 graph TD
-    A[Bài toán số phức] --> B{Dạng toán?}
-    B -- Tính toán, rút gọn --> C[Chuyển về dạng a+bi, dùng liên hợp xóa mẫu]
-    B -- Tìm môđun, đối số --> D[Dùng công thức r=sqrt(a^2+b^2), tan θ = b/a, chú ý góc phần tư]
-    B -- Lũy thừa, căn bậc n --> E[Chuyển sang dạng lượng giác/mũ, dùng De Moivre]
-    B -- Giải phương trình z^n = w --> F[Viết w = re^{iθ}, nghiệm z_k = r^{1/n} e^{i(θ+2kπ)/n}]
-    B -- Bất đẳng thức môđun --> G[Dùng tam giác, tam giác ngược, Ptolemy, hoặc hình học]
-    B -- Hình học (điểm, đường thẳng, đường tròn) --> H[Dùng |z-z0|=R, arg, điều kiện thẳng hàng/cung]
-    B -- Đa thức hệ số thực --> I[Dùng nghiệm liên hợp, Vieta, phân tích nhân tử bậc 2]
-    B -- Hệ phương trình đối xứng --> J[Đặt z = x+iy hoặc dùng z+bar z, z bar z]
-    C --> K[Kiểm tra đáp số]
+    A["Bài toán số phức"] --> B{"Dạng toán?"}
+    B -- "Tính toán, rút gọn" --> C["Chuyển về dạng a+bi, dùng liên hợp xóa mẫu"]
+    B -- "Tìm môđun, đối số" --> D["Dùng công thức r=sqrt(a^2+b^2), tan θ = b/a, chú ý góc phần tư"]
+    B -- "Lũy thừa, căn bậc n" --> E["Chuyển sang dạng lượng giác/mũ, dùng De Moivre"]
+    B -- "Giải phương trình z^n = w" --> F["Viết w = re^{iθ}, nghiệm z_k = r^{1/n} e^{i(θ+2kπ)/n}"]
+    B -- "Bất đẳng thức môđun" --> G["Dùng tam giác, tam giác ngược, Ptolemy, hoặc hình học"]
+    B -- "Hình học (điểm, đường thẳng, đường tròn)" --> H["Dùng |z-z0|=R, arg, điều kiện thẳng hàng/cung"]
+    B -- "Đa thức hệ số thực" --> I["Dùng nghiệm liên hợp, Vieta, phân tích nhân tử bậc 2"]
+    B -- "Hệ phương trình đối xứng" --> J["Đặt z = x+iy hoặc dùng z+bar z, z bar z"]
+    C --> K["Kiểm tra đáp số"]
     D --> K
     E --> K
     F --> K

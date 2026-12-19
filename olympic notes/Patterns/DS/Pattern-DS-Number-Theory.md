@@ -181,12 +181,12 @@ Cho $p$ là số nguyên tố và $v_p(x)$ là số mũ đúng của $p$ trong p
 
 ```mermaid
 graph TD
-    A[Bài toán Số học OLP] --> B{Dạng bài toán là gì?}
-    B -- Hệ đồng dư tuyến tính --> C[Áp dụng CRT: M_i = M/m_i, tìm y_i = M_i^-1 mod m_i]
-    B -- Bậc và Cấp modulo n --> D[Tính phi(n), kiểm tra ord_n(a) | phi(n)]
-    B -- Thặng dư bậc hai / Legendre --> E[Dùng Tiêu chuẩn Euler & Luật Tương hỗ Gauss]
-    B -- Phương trình Pell x^2 - d y^2 = 1 --> F[Khai triển liên phân số căn d, tìm nghiệm cơ bản]
-    B -- Số mũ ước nguyên tố trong a^n - b^n --> G[Áp dụng Bổ đề LTE: v_p(a^n - b^n)]
+    A["Bài toán Số học OLP"] --> B{"Dạng bài toán là gì?"}
+    B -- "Hệ đồng dư tuyến tính" --> C["Áp dụng CRT: M_i = M/m_i, tìm y_i = M_i^-1 mod m_i"]
+    B -- "Bậc và Cấp modulo n" --> D["Tính phi(n), kiểm tra ord_n(a) | phi(n)"]
+    B -- "Thặng dư bậc hai / Legendre" --> E["Dùng Tiêu chuẩn Euler & Luật Tương hỗ Gauss"]
+    B -- "Phương trình Pell x^2 - d y^2 = 1" --> F["Khai triển liên phân số căn d, tìm nghiệm cơ bản"]
+    B -- "Số mũ ước nguyên tố trong a^n - b^n" --> G["Áp dụng Bổ đề LTE: v_p(a^n - b^n)"]
 ```
 
 ---

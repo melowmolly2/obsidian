@@ -115,16 +115,16 @@ $$ f_n \xrightarrow{L^p} f \implies f_n \xrightarrow{L^r} f \quad (1 \le r \le p
 
 ```mermaid
 graph TD
-    A[Dãy hàm đo được f_n trên không gian đo X, mu] --> B{Yêu cầu kiểm tra chế độ hội tụ nào?}
-    B -- Hội tụ theo độ đo mu --> C[Xét mu |f_n - f| > eps: Nếu -> 0 thì hội tụ theo độ đo]
-    C --> D{Có suy ra hội tụ a.e. không?}
-    D -- Không tự động suy ra toàn dãy --> E[Áp dụng Định lý Riesz: Luôn tồn tại dãy con f_nk -> f a.e.]
-    B -- Hội tụ a.e. --> F{mu X < oo?}
-    F -- Có: Không gian đo hữu hạn --> G[Định lý Egorov: Với mọi eps > 0, tồn tại tập bỏ qua mu E < eps để hội tụ đều]
-    F -- Không: Miền vô hạn --> H[Không tự động suy ra hội tụ theo độ đo: Kiểm tra trượt khối hộp]
-    B -- Hội tụ L^p (đặc biệt L^1) --> I{Có hàm chặn trội g in L^1 không?}
-    I -- Có: |f_n| <= g --> J[Áp dụng Định lý hội tụ bị chặn Lebesgue DCT]
-    I -- Không: Không có hàm chặn g --> K[Áp dụng Định lý Vitali: Kiểm tra Khả tích đều UI]
+    A["Dãy hàm đo được f_n trên không gian đo X, mu"] --> B{"Yêu cầu kiểm tra chế độ hội tụ nào?"}
+    B -- "Hội tụ theo độ đo mu" --> C["Xét mu |f_n - f| > eps: Nếu -> 0 thì hội tụ theo độ đo"]
+    C --> D{"Có suy ra hội tụ a.e. không?"}
+    D -- "Không tự động suy ra toàn dãy" --> E["Áp dụng Định lý Riesz: Luôn tồn tại dãy con f_nk -> f a.e."]
+    B -- "Hội tụ a.e." --> F{"mu X < oo?"}
+    F -- "Có: Không gian đo hữu hạn" --> G["Định lý Egorov: Với mọi eps > 0, tồn tại tập bỏ qua mu E < eps để hội tụ đều"]
+    F -- "Không: Miền vô hạn" --> H["Không tự động suy ra hội tụ theo độ đo: Kiểm tra trượt khối hộp"]
+    B -- "Hội tụ L^p (đặc biệt L^1)" --> I{"Có hàm chặn trội g in L^1 không?"}
+    I -- "Có: |f_n| <= g" --> J["Áp dụng Định lý hội tụ bị chặn Lebesgue DCT"]
+    I -- "Không: Không có hàm chặn g" --> K["Áp dụng Định lý Vitali: Kiểm tra Khả tích đều UI"]
 ```
 
 ---

@@ -100,17 +100,17 @@ Quy trình 4 bước chuẩn để tính tích phân khó $J = \int_a^b g(x) dx$
 
 ```mermaid
 graph TD
-    A[Tích phân cần tính I] --> B{Biểu thức có sẵn tham số hay cần chèn tham số?}
-    B -- Có sẵn tham số I(a) --> C[Áp dụng trực tiếp quy tắc Leibniz tính I'(a)]
-    B -- Không có tham số: mẫu có ln x hoặc x --> D[Kỹ thuật Feynman: Chèn tham số t vào lũy thừa hoặc nhân e^-tx]
-    D --> E[Lấy đạo hàm riêng theo t: triệt tiêu mẫu số phức tạp]
-    C --> F[Tính tích phân theo biến x để thu được I'(a) = h(a)]
+    A["Tích phân cần tính I"] --> B{"Biểu thức có sẵn tham số hay cần chèn tham số?"}
+    B -- "Có sẵn tham số I(a)" --> C["Áp dụng trực tiếp quy tắc Leibniz tính I'(a)"]
+    B -- "Không có tham số: mẫu có ln x hoặc x" --> D["Kỹ thuật Feynman: Chèn tham số t vào lũy thừa hoặc nhân e^-tx"]
+    D --> E["Lấy đạo hàm riêng theo t: triệt tiêu mẫu số phức tạp"]
+    C --> F["Tính tích phân theo biến x để thu được I'(a) = h(a)"]
     E --> F
-    F --> G{I'(a) là biểu thức giải được ngay hay là PTVP?}
-    G -- Biểu thức giải được h(a) --> H[Lấy nguyên hàm I(a) = int h(a) da + C]
-    H --> I[Thay giá trị đặc biệt a_0 tìm hằng số C -> Cho kết quả]
-    G -- Chứa lại chính I(a) -> PTVP --> J[Giải PTVP cấp 1 hoặc cấp 2: I' + pI = 0 hoặc I'' - I = 0]
-    J --> K[Dùng điều kiện biên I(0) và I(oo) xác định nghiệm duy nhất]
+    F --> G{"I'(a) là biểu thức giải được ngay hay là PTVP?"}
+    G -- "Biểu thức giải được h(a)" --> H["Lấy nguyên hàm I(a) = int h(a) da + C"]
+    H --> I["Thay giá trị đặc biệt a_0 tìm hằng số C -> Cho kết quả"]
+    G -- "Chứa lại chính I(a) -> PTVP" --> J["Giải PTVP cấp 1 hoặc cấp 2: I' + pI = 0 hoặc I'' - I = 0"]
+    J --> K["Dùng điều kiện biên I(0) và I(oo) xác định nghiệm duy nhất"]
 ```
 
 ---

@@ -153,13 +153,13 @@ $$ \sum_{k=0}^n |L_k'(1)| = T_n'(1) = n^2 $$
 
 ```mermaid
 graph TD
-    A[Bất đẳng thức Đa thức: |P(x)| <= 1 trên -1, 1] --> B{Yêu cầu đánh giá đại lượng nào?}
-    B -- Đạo hàm tại mút biên x = 1 hoặc -1 --> C[Dùng BĐT Markov: |P'(1)| <= n^2, cực trị T_n]
-    B -- Đạo hàm bên trong khoảng (-1, 1) --> D[Dùng BĐT Bernstein: |P'(x)| <= n / sqrt(1-x^2)]
-    B -- Đạo hàm cấp k >= 2 --> E[Dùng BĐT Markov bậc k: |P^(k)(x)| <= T_n^(k)(1)]
-    B -- Hệ số dẫn đầu a_n hoặc monic --> F[Dùng Tính chất Minimax Chebyshev: ||P|| >= 1/2^(n-1)]
-    B -- Điểm ngoài đoạn |x_0| > 1 --> G[Dùng So sánh Chebyshev: |P(x_0)| <= |T_n(x_0)|]
-    B -- Đa thức lượng giác hoặc biến phức --> H[Đổi biến x = cos theta hoặc dùng Giải tích phức]
+    A["Bất đẳng thức Đa thức: |P(x)| <= 1 trên -1, 1"] --> B{"Yêu cầu đánh giá đại lượng nào?"}
+    B -- "Đạo hàm tại mút biên x = 1 hoặc -1" --> C["Dùng BĐT Markov: |P'(1)| <= n^2, cực trị T_n"]
+    B -- "Đạo hàm bên trong khoảng (-1, 1)" --> D["Dùng BĐT Bernstein: |P'(x)| <= n / sqrt(1-x^2)"]
+    B -- "Đạo hàm cấp k >= 2" --> E["Dùng BĐT Markov bậc k: |P^(k)(x)| <= T_n^(k)(1)"]
+    B -- "Hệ số dẫn đầu a_n hoặc monic" --> F["Dùng Tính chất Minimax Chebyshev: ||P|| >= 1/2^(n-1)"]
+    B -- "Điểm ngoài đoạn |x_0| > 1" --> G["Dùng So sánh Chebyshev: |P(x_0)| <= |T_n(x_0)|"]
+    B -- "Đa thức lượng giác hoặc biến phức" --> H["Đổi biến x = cos theta hoặc dùng Giải tích phức"]
 ```
 
 ---

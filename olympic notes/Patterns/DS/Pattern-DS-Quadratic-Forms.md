@@ -129,12 +129,12 @@ $$ \Delta_k = \det(A_{1..k, 1..k}) = \begin{vmatrix} a_{11} & a_{12} & \dots & a
 
 ```mermaid
 graph TD
-    A[Dạng toàn phương Q x1,...,xn] --> B{Có chứa số hạng bình phương xi^2?}
-    B -- Có (Giả sử a11 != 0) --> C[Gom toàn bộ số hạng chứa x1: a11(x1 + ...)^2]
-    C --> D[Khai triển và trừ bù lượng dư sang các biến còn lại x2,...,xn]
-    D --> E[Lặp lại thuật toán trên dạng toàn phương n-1 biến]
-    B -- Không (Mọi aii = 0, tồn tại aij != 0) --> F[Đổi biến phụ: xi = yi + yj, xj = yi - yj]
-    F --> G[Tạo ra số hạng bình phương 2aij(yi^2 - yj^2)]
+    A["Dạng toàn phương Q x1,...,xn"] --> B{"Có chứa số hạng bình phương xi^2?"}
+    B -- "Có (Giả sử a11 != 0)" --> C["Gom toàn bộ số hạng chứa x1: a11(x1 + ...)^2"]
+    C --> D["Khai triển và trừ bù lượng dư sang các biến còn lại x2,...,xn"]
+    D --> E["Lặp lại thuật toán trên dạng toàn phương n-1 biến"]
+    B -- "Không (Mọi aii = 0, tồn tại aij != 0)" --> F["Đổi biến phụ: xi = yi + yj, xj = yi - yj"]
+    F --> G["Tạo ra số hạng bình phương 2aij(yi^2 - yj^2)"]
     G --> C
 ```
 

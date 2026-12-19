@@ -112,21 +112,21 @@ related:
 
 ```mermaid
 graph TD
-    A[Xét chuỗi số sum a_n] --> B{lim a_n = 0?}
-    B -- Không: lim a_n != 0 hoặc không tồn tại --> C[Kết luận: Chuỗi PHÂN KỲ ngay lập tức]
-    B -- Có: lim a_n = 0 --> D{Các số hạng có dấu cố định a_n >= 0 không?}
-    D -- Chuỗi số dương a_n >= 0 --> E{Cấu trúc số hạng tổng quát a_n?}
-    E -- Có n!, giai thừa, lũy thừa c^n --> F[Dùng D'Alembert: L = lim a_n+1 / a_n]
-    F -- L < 1: Hội tụ | L > 1: Phân kỳ --> G[Xong]
-    F -- L = 1: Bất lực --> H[Dùng Tiêu chuẩn Raabe: R = lim n(a_n/a_n+1 - 1)]
-    E -- Có dạng lũy thừa bậc n: (...)^n --> I[Dùng Cauchy Root: L = lim sqrt[n](a_n)]
-    E -- Phân thức hữu tỉ, căn thức đa thức --> J[So sánh tương đương a_n ~ C/n^p với chuỗi Riemann]
-    E -- Có ln n, 1/(n ln n) --> K[Tiêu chuẩn tích phân int f x dx]
-    D -- Chuỗi có dấu thay đổi / đan dấu --> L{Kiểm tra Hội tụ tuyệt đối: sum |a_n| có hội tụ?}
-    L -- Có: sum |a_n| hội tụ --> M[Kết luận: HỘI TỤ TUYỆT ĐỐI]
-    L -- Không: sum |a_n| phân kỳ --> N{Dạng đan dấu (-1)^n b_n?}
-    N -- Đan dấu và b_n giảm về 0 --> O[Tiêu chuẩn Leibniz: HỘI TỤ CÓ ĐIỀU KIỆN]
-    N -- Tích a_n b_n lượng giác sin(nx), cos(nx) --> P[Tiêu chuẩn Dirichlet hoặc Abel]
+    A["Xét chuỗi số sum a_n"] --> B{"lim a_n = 0?"}
+    B -- "Không: lim a_n != 0 hoặc không tồn tại" --> C["Kết luận: Chuỗi PHÂN KỲ ngay lập tức"]
+    B -- "Có: lim a_n = 0" --> D{"Các số hạng có dấu cố định a_n >= 0 không?"}
+    D -- "Chuỗi số dương a_n >= 0" --> E{"Cấu trúc số hạng tổng quát a_n?"}
+    E -- "Có n!, giai thừa, lũy thừa c^n" --> F["Dùng D'Alembert: L = lim a_n+1 / a_n"]
+    F -- "L < 1: Hội tụ | L > 1: Phân kỳ" --> G["Xong"]
+    F -- "L = 1: Bất lực" --> H["Dùng Tiêu chuẩn Raabe: R = lim n(a_n/a_n+1 - 1)"]
+    E -- "Có dạng lũy thừa bậc n: (...)^n" --> I["Dùng Cauchy Root: L = lim (a_n)^(1/n)"]
+    E -- "Phân thức hữu tỉ, căn thức đa thức" --> J["So sánh tương đương a_n ~ C/n^p với chuỗi Riemann"]
+    E -- "Có ln n, 1/(n ln n)" --> K["Tiêu chuẩn tích phân int f x dx"]
+    D -- "Chuỗi có dấu thay đổi / đan dấu" --> L{"Kiểm tra Hội tụ tuyệt đối: sum |a_n| có hội tụ?"}
+    L -- "Có: sum |a_n| hội tụ" --> M["Kết luận: HỘI TỤ TUYỆT ĐỐI"]
+    L -- "Không: sum |a_n| phân kỳ" --> N{"Dạng đan dấu (-1)^n b_n?"}
+    N -- "Đan dấu và b_n giảm về 0" --> O["Tiêu chuẩn Leibniz: HỘI TỤ CÓ ĐIỀU KIỆN"]
+    N -- "Tích a_n b_n lượng giác sin(nx), cos(nx)" --> P["Tiêu chuẩn Dirichlet hoặc Abel"]
 ```
 
 ---

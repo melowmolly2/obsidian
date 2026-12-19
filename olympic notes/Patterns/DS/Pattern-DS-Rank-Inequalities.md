@@ -144,12 +144,12 @@ $$ F^n \supseteq \operatorname{Im}(A) \supseteq \operatorname{Im}(A^2) \supseteq
 
 ```mermaid
 graph TD
-    A[Bài toán Bất đẳng thức Hạng] --> B{Dạng biểu thức cần chứng minh?}
-    B -- Tích AB hoặc A^2 -- > C[Áp dụng Bất đẳng thức Sylvester: rank AB >= rank A + rank B - n]
-    B -- Tích 3 ma trận ABC -- > D[Áp dụng Bất đẳng thức Frobenius hoặc ma trận khối]
-    B -- Tổng A + B -- > E[Dùng bao hàm không gian ảnh: Im A+B con Im A + Im B]
-    B -- Giao của các hạt nhân -- > F[Dùng Rank-Nullity chuyển sang dim ker rồi dùng Grassmann]
-    B -- Ma trận khối M -- > G[Dùng phép khử Gauss ma trận khối / Phần bù Schur]
+    A["Bài toán Bất đẳng thức Hạng"] --> B{"Dạng biểu thức cần chứng minh?"}
+    B -- "Tích AB hoặc A^2" --> C["Áp dụng Bất đẳng thức Sylvester: rank AB >= rank A + rank B - n"]
+    B -- "Tích 3 ma trận ABC" --> D["Áp dụng Bất đẳng thức Frobenius hoặc ma trận khối"]
+    B -- "Tổng A + B" --> E["Dùng bao hàm không gian ảnh: Im A+B con Im A + Im B"]
+    B -- "Giao của các hạt nhân" --> F["Dùng Rank-Nullity chuyển sang dim ker rồi dùng Grassmann"]
+    B -- "Ma trận khối M" --> G["Dùng phép khử Gauss ma trận khối / Phần bù Schur"]
 ```
 
 ---

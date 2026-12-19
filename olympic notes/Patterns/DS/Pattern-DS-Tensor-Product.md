@@ -49,9 +49,9 @@ Cho hai không gian vector $V$ và $W$ trên cùng trường số $F$.
 
 ```mermaid
 graph LR
-    VW[V x W] -->|otimes| V_otimes_W[V otimes W]
-    VW -->|B| X[X]
-    V_otimes_W -->|tilde B (Duy nhất)| X
+    VW["V x W"] -->|"otimes"| V_otimes_W["V otimes W"]
+    VW -->|"B"| X["X"]
+    V_otimes_W -->|"tilde B (Duy nhất)"| X
 ```
 
 > [!important] **Các Quan hệ Song tuyến tính Cốt lõi của Tensor Thuần nhất**

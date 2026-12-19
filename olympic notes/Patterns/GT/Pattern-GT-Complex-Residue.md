@@ -107,19 +107,19 @@ $$ \text{Res}(f, z_0) = c_{-1} = \frac{1}{2\pi i} \oint_{|z-z_0|=\rho} f(z) dz $
 
 ```mermaid
 graph TD
-    A[Nhận dạng loại tích phân] --> B{Có dạng lượng giác thuần túy trên 0..2pi?}
-    B -- Có --> C[Đặt z = exp i theta, tích phân trên |z|=1]
-    B -- Không --> D{Có chứa cos ax, sin ax hay không?}
-    D -- Có --> E[Chuyển sang exp iaz, dùng Bổ đề Jordan]
-    D -- Không --> F{Có chứa x^a hay ln x?}
-    F -- Có --> G[Dùng Keyhole Contour hoặc Semicircle khoét 0]
-    F -- Không --> H[Dùng Semicircle nửa mặt phẳng trên]
-    C --> I[Tìm cực điểm & tính Thặng dư]
+    A["Nhận dạng loại tích phân"] --> B{"Có dạng lượng giác thuần túy trên 0..2pi?"}
+    B -- "Có" --> C["Đặt z = exp i theta, tích phân trên |z|=1"]
+    B -- "Không" --> D{"Có chứa cos ax, sin ax hay không?"}
+    D -- "Có" --> E["Chuyển sang exp iaz, dùng Bổ đề Jordan"]
+    D -- "Không" --> F{"Có chứa x^a hay ln x?"}
+    F -- "Có" --> G["Dùng Keyhole Contour hoặc Semicircle khoét 0"]
+    F -- "Không" --> H["Dùng Semicircle nửa mặt phẳng trên"]
+    C --> I["Tìm cực điểm & tính Thặng dư"]
     E --> I
     G --> I
     H --> I
-    I --> J[Áp dụng Định lý Thặng dư]
-    J --> K[Cho R -> inf, epsilon -> 0 và kết luận]
+    I --> J["Áp dụng Định lý Thặng dư"]
+    J --> K["Cho R -> inf, epsilon -> 0 và kết luận"]
 ```
 
 ---

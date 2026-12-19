@@ -127,14 +127,14 @@ Cho $K$ là một không gian metric compac và không gian Banach $C(K)$ gồm 
 
 ```mermaid
 graph TD
-    A[Bài toán Không gian Metric & Compac] --> B{Xác định đối tượng không gian?}
-    B -- Không gian hữu hạn chiều R^n --> C[Áp dụng Heine-Borel: Kiểm tra tập K có Đóng và Bị chặn không?]
-    B -- Không gian hàm liên tục C[a, b] --> D[Áp dụng Arzelà-Ascoli: Kiểm tra 1. Chặn đều & 2. Đồng liên tục]
-    D --> E[Đồng liên tục: Đạo hàm |f'| <= M -> Lipschitz -> Tự động đồng liên tục]
-    B -- Không gian vô hạn chiều l^p, l^oo --> F{Chứng minh tính đầy đủ hay compac?}
-    F -- Đầy đủ (Banach) --> G[Lấy dãy Cauchy -> Hội tụ từng tọa độ -> Fatou/Minkowski để thuộc không gian]
-    F -- Không compac --> H[Dựng dãy trực chuẩn rời rạc d(e_n, e_m) = C > 0 -> Không có dãy con hội tụ]
-    A -- Phương trình f x = x --> I[Định lý Ánh xạ co Banach: Kiểm tra không gian đầy đủ và k < 1]
+    A["Bài toán Không gian Metric & Compac"] --> B{"Xác định đối tượng không gian?"}
+    B -- "Không gian hữu hạn chiều R^n" --> C["Áp dụng Heine-Borel: Kiểm tra tập K có Đóng và Bị chặn không?"]
+    B -- "Không gian hàm liên tục C[a, b]" --> D["Áp dụng Arzelà-Ascoli: Kiểm tra 1. Chặn đều & 2. Đồng liên tục"]
+    D --> E["Đồng liên tục: Đạo hàm |f'| <= M -> Lipschitz -> Tự động đồng liên tục"]
+    B -- "Không gian vô hạn chiều l^p, l^oo" --> F{"Chứng minh tính đầy đủ hay compac?"}
+    F -- "Đầy đủ (Banach)" --> G["Lấy dãy Cauchy -> Hội tụ từng tọa độ -> Fatou/Minkowski để thuộc không gian"]
+    F -- "Không compac" --> H["Dựng dãy trực chuẩn rời rạc d(e_n, e_m) = C > 0 -> Không có dãy con hội tụ"]
+    A -- "Phương trình f x = x" --> I["Định lý Ánh xạ co Banach: Kiểm tra không gian đầy đủ và k < 1"]
 ```
 
 ---

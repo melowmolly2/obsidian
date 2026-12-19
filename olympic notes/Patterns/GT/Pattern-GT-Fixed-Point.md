@@ -131,15 +131,15 @@ Nếu hàm $g$ còn có tính chất phủ hoặc nghịch đảo thích hợp, 
 
 ```mermaid
 graph TD
-    A[Bài toán liên quan đến f x_0 = x_0 hoặc hàm lặp] --> B{Miền và tính chất của hàm số?}
-    B -- f: [a, b] -> [a, b] liên tục --> C[Đặt g x = f x - x, tính g a >= 0 và g b <= 0 -> Dùng IVT (Brouwer 1D)]
-    B -- Cho điều kiện co |f x - f y| <= k |x - y| (k < 1) --> D[Áp dụng Nguyên lý Ánh xạ Co Banach -> Tồn tại DUY NHẤT x*]
-    B -- Cho điều kiện giãn |f x - f y| > |x - y| trên [a, b] --> E[IVT cho tồn tại; điều kiện giãn cho tính duy nhất]
-    B -- Phương trình f f x = x (Đối hợp) --> F{f đơn điệu tăng hay giảm?}
-    F -- f tăng ngặt --> G[f x = x với mọi x]
-    F -- f giảm ngặt --> H[Tồn tại duy nhất 1 điểm bất động x_0, đồ thị đối xứng qua y = x]
-    B -- Phương trình f f x = -x --> I[Đơn ánh liên tục -> đơn điệu -> f o f luôn tăng -> Mâu thuẫn với -x]
-    B -- Bất đẳng thức lặp f x <= f g x với g^n x -> x* --> J[Lặp n lần, lấy lim n -> oo: f x <= f x* -> Chứng minh hàm hằng]
+    A["Bài toán liên quan đến f x_0 = x_0 hoặc hàm lặp"] --> B{"Miền và tính chất của hàm số?"}
+    B -- "f: [a, b] -> [a, b] liên tục" --> C["Đặt g x = f x - x, tính g a >= 0 và g b <= 0 -> Dùng IVT (Brouwer 1D)"]
+    B -- "Cho điều kiện co |f x - f y| <= k |x - y| (k < 1)" --> D["Áp dụng Nguyên lý Ánh xạ Co Banach -> Tồn tại DUY NHẤT x*"]
+    B -- "Cho điều kiện giãn |f x - f y| > |x - y| trên [a, b]" --> E["IVT cho tồn tại; điều kiện giãn cho tính duy nhất"]
+    B -- "Phương trình f f x = x (Đối hợp)" --> F{"f đơn điệu tăng hay giảm?"}
+    F -- "f tăng ngặt" --> G["f x = x với mọi x"]
+    F -- "f giảm ngặt" --> H["Tồn tại duy nhất 1 điểm bất động x_0, đồ thị đối xứng qua y = x"]
+    B -- "Phương trình f f x = -x" --> I["Đơn ánh liên tục -> đơn điệu -> f o f luôn tăng -> Mâu thuẫn với -x"]
+    B -- "Bất đẳng thức lặp f x <= f g x với g^n x -> x*" --> J["Lặp n lần, lấy lim n -> oo: f x <= f x* -> Chứng minh hàm hằng"]
 ```
 
 ---

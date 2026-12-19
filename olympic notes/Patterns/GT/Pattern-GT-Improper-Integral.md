@@ -123,20 +123,20 @@ $$ \int_0^{+\infty} \frac{f(ax) - f(bx)}{x} dx = [f(0) - f(+\infty)] \ln\left( \
 
 ```mermaid
 graph TD
-    A[Tích phân suy rộng I = int_a^b f x dx] --> B{Xác định vị trí các điểm kỳ dị?}
-    B --> C[Phân chia miền tích phân: mỗi đoạn chỉ chứa 1 điểm kỳ dị duy nhất]
-    C --> D{f x giữ nguyên dấu (không âm) hay đổi dấu dao động?}
-    D -- Không âm: f x >= 0 --> E[Tìm VĐTN tương đương tại điểm kỳ dị: f x ~ C / (x-x0)^p hoặc C / x^p]
-    E --> F[So sánh với p-test hoặc Bertrand]
-    F --> G{p < 1 (tại điểm hữu hạn) hoặc p > 1 (tại vô hạn)?}
-    G -- Thỏa mãn -> Hội tụ tuyệt đối
-    G -- Không thỏa mãn -> Phân kỳ
-    D -- Đổi dấu dao động (sin x, cos x) --> H{Xét tính hội tụ tuyệt đối: int |f| dx}
-    H -- int |f| < oo -> Hội tụ tuyệt đối
-    H -- int |f| = oo -> Dùng Dirichlet hoặc Abel để xét Bán hội tụ (Hội tụ có điều kiện)
-    A -- Bài toán tính giá trị cụ thể --> I{Dạng sai phân Frullani hay Gamma-Beta?}
-    I -- Dạng [f(ax) - f(bx)]/x -> Áp dụng công thức Frullani: (f 0 - f oo) ln(b/a)
-    I -- Dạng lũy thừa x^(p-1) / (1+x^n) -> Đổi biến về hàm Beta B(p, q) rồi dùng công thức phản xạ Gamma
+    A["Tích phân suy rộng I = int_a^b f x dx"] --> B{"Xác định vị trí các điểm kỳ dị?"}
+    B --> C["Phân chia miền tích phân: mỗi đoạn chỉ chứa 1 điểm kỳ dị duy nhất"]
+    C --> D{"f x giữ nguyên dấu (không âm) hay đổi dấu dao động?"}
+    D -- "Không âm: f x >= 0" --> E["Tìm VĐTN tương đương tại điểm kỳ dị: f x ~ C / (x-x0)^p hoặc C / x^p"]
+    E --> F["So sánh với p-test hoặc Bertrand"]
+    F --> G{"p < 1 (tại điểm hữu hạn) hoặc p > 1 (tại vô hạn)?"}
+    G -- "Thỏa mãn" --> G1["Hội tụ tuyệt đối"]
+    G -- "Không thỏa mãn" --> G2["Phân kỳ"]
+    D -- "Đổi dấu dao động (sin x, cos x)" --> H{"Xét tính hội tụ tuyệt đối: int |f| dx"}
+    H -- "int |f| < oo" --> H1["Hội tụ tuyệt đối"]
+    H -- "int |f| = oo" --> H2["Dùng Dirichlet hoặc Abel để xét Bán hội tụ (Hội tụ có điều kiện)"]
+    A -- "Bài toán tính giá trị cụ thể" --> I{"Dạng sai phân Frullani hay Gamma-Beta?"}
+    I -- "Dạng [f(ax) - f(bx)]/x" --> I1["Áp dụng công thức Frullani: (f 0 - f oo) ln(b/a)"]
+    I -- "Dạng lũy thừa x^(p-1) / (1+x^n)" --> I2["Đổi biến về hàm Beta B(p, q) rồi dùng công thức phản xạ Gamma"]
 ```
 
 ---

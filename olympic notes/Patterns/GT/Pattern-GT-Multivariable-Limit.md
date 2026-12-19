@@ -115,16 +115,16 @@ $$ L_1 = \lim_{x \to x_0} \left( \lim_{y \to y_0} f(x, y) \right), \qquad L_2 = 
 
 ```mermaid
 graph TD
-    A[Tìm lim f x,y khi x,y -> 0,0] --> B{Thử các đường cơ bản: y = 0, x = 0, y = mx}
-    B -- Cho các giá trị khác nhau --> C[Kết luận: Không tồn tại giới hạn (Path test)]
-    B -- Cùng cho một giá trị L: thường L = 0 --> D{Cân bằng bậc mẫu số x^c + y^d?}
-    D -- Bậc x và y lệch nhau: ví dụ x^4 + y^2 --> E[Thử đường cong cân bằng: y = k x^c/d]
-    E -- Phụ thuộc tham số k --> C
-    E -- Vẫn bằng L --> F[Dự đoán giới hạn tồn tại và bằng L]
-    D -- Bậc x và y đối xứng tròn: x^2 + y^2 --> G[Đổi sang Tọa độ cực: x = r cos, y = r sin]
-    G --> H[Biểu diễn |f - L| <= r^alpha * |g theta|]
-    H -- g theta bị chặn đều bởi hằng số M --> I[Dùng Nguyên lý kẹp: 0 <= |f - L| <= M r^alpha -> 0]
-    F --> J[Dùng Bất đẳng thức AM-GM: x^c + y^d >= 2 sqrt x^c y^d để kẹp phân thức]
+    A["Tìm lim f x,y khi x,y -> 0,0"] --> B{"Thử các đường cơ bản: y = 0, x = 0, y = mx"}
+    B -- "Cho các giá trị khác nhau" --> C["Kết luận: Không tồn tại giới hạn (Path test)"]
+    B -- "Cùng cho một giá trị L: thường L = 0" --> D{"Cân bằng bậc mẫu số x^c + y^d?"}
+    D -- "Bậc x và y lệch nhau: ví dụ x^4 + y^2" --> E["Thử đường cong cân bằng: y = k x^c/d"]
+    E -- "Phụ thuộc tham số k" --> C
+    E -- "Vẫn bằng L" --> F["Dự đoán giới hạn tồn tại và bằng L"]
+    D -- "Bậc x và y đối xứng tròn: x^2 + y^2" --> G["Đổi sang Tọa độ cực: x = r cos, y = r sin"]
+    G --> H["Biểu diễn |f - L| <= r^alpha * |g theta|"]
+    H -- "g theta bị chặn đều bởi hằng số M" --> I["Dùng Nguyên lý kẹp: 0 <= |f - L| <= M r^alpha -> 0"]
+    F --> J["Dùng Bất đẳng thức AM-GM: x^c + y^d >= 2 sqrt x^c y^d để kẹp phân thức"]
 ```
 
 ---

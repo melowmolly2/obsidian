@@ -125,14 +125,14 @@ Cho hai ma trận hình chữ nhật $A \in M_{m \times n}(F)$ và $B \in M_{n \
 
 ```mermaid
 graph TD
-    A[Nhận dạng cấu trúc ma trận] --> B{Ma trận có dạng đặc biệt?}
-    B -- Ma trận aI + bJ hoặc A + uv^T -- > C[Dùng Matrix Determinant Lemma: det A (1 + v^T A^-1 u)]
-    B -- Ma trận khối 2n x 2n -- > D{Các khối có giao hoán?}
-    D -- Có giao hoán CD=DC -- > E[Dùng det(AD - BC)]
-    D -- Không giao hoán nhưng A khả nghịch -- > F[Dùng Phần bù Schur: det A det(D - C A^-1 B)]
-    B -- Tích chữ nhật AB m <= n -- > G[Dùng Định lý Cauchy-Binet sum det A_S det B^S]
-    B -- Ma trận 3 đường chéo -- > H[Khai triển Laplace lập hệ thức sai phân tuyến tính Dn = a Dn-1 - bc Dn-2]
-    B -- Ma trận luân hoàn Circulant -- > I[Tìm giá trị riêng qua căn đơn vị: det = prod P(omega^k)]
+    A["Nhận dạng cấu trúc ma trận"] --> B{"Ma trận có dạng đặc biệt?"}
+    B -- "Ma trận aI + bJ hoặc A + uv^T" --> C["Dùng Matrix Determinant Lemma: det A (1 + v^T A^-1 u)"]
+    B -- "Ma trận khối 2n x 2n" --> D{"Các khối có giao hoán?"}
+    D -- "Có giao hoán CD=DC" --> E["Dùng det(AD - BC)"]
+    D -- "Không giao hoán nhưng A khả nghịch" --> F["Dùng Phần bù Schur: det A det(D - C A^-1 B)"]
+    B -- "Tích chữ nhật AB m <= n" --> G["Dùng Định lý Cauchy-Binet sum det A_S det B^S"]
+    B -- "Ma trận 3 đường chéo" --> H["Khai triển Laplace lập hệ thức sai phân tuyến tính Dn = a Dn-1 - bc Dn-2"]
+    B -- "Ma trận luân hoàn Circulant" --> I["Tìm giá trị riêng qua căn đơn vị: det = prod P(omega^k)"]
 ```
 
 ---

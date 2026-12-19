@@ -135,12 +135,12 @@ Tập hợp các đa thức $s_j(x)$ có bậc $\ge 1$ chính là **tập hợp 
 
 ```mermaid
 graph TD
-    A[Cho ma trận A trong M_n F] --> B[Lập ma trận đặc trưng B x = xI - A trong F x]
-    B --> C[Tính các định thức con Delta_j x = GCD các định thức cấp j x j]
-    C --> D[Tính s_j x = Delta_j x / Delta_j-1 x]
-    D --> E[Lấy các s_j x có bậc >= 1 làm các nhân tử bất biến d_1 | ... | d_k]
-    E --> F[Với mỗi d_i x = x^d + c_d-1 x^d-1 + ... + c_0, viết ma trận C d_i]
-    F --> G[Ghép các khối C d_i trên đường chéo chính thu được RCF]
+    A["Cho ma trận A trong M_n F"] --> B["Lập ma trận đặc trưng B x = xI - A trong F x"]
+    B --> C["Tính các định thức con Delta_j x = GCD các định thức cấp j x j"]
+    C --> D["Tính s_j x = Delta_j x / Delta_j-1 x"]
+    D --> E["Lấy các s_j x có bậc >= 1 làm các nhân tử bất biến d_1 | ... | d_k"]
+    E --> F["Với mỗi d_i x = x^d + c_d-1 x^d-1 + ... + c_0, viết ma trận C d_i"]
+    F --> G["Ghép các khối C d_i trên đường chéo chính thu được RCF"]
 ```
 
 ---

@@ -132,15 +132,15 @@ Cho $R$ là vành giao hoán có đơn vị. Tập con $S \subset R$ được g�
 
 ```mermaid
 graph TD
-    A[Cho vành R và Iđêan I] --> B{Yêu cầu kiểm tra gì?}
-    B -- Tính chất của I -- > C[Xét vành thương R/I]
-    C --> D{R/I là trường?}
-    D -- Đúng --> E[I là Iđêan Tối đại]
-    D -- Sai --> F{R/I là Miền nguyên?}
-    F -- Đúng --> G[I là Iđêan Nguyên tố nhưng không tối đại]
-    F -- Sai --> H[I không phải Iđêan nguyên tố]
-    B -- Chứng minh PID --> I[Tìm hàm chuẩn Euclid d(a) hoặc chứng minh mọi I = (a)]
-    B -- Chứng minh không phải UFD --> J[Tìm phần tử có 2 phân tích bất khả quy khác nhau]
+    A["Cho vành R và Iđêan I"] --> B{"Yêu cầu kiểm tra gì?"}
+    B -- "Tính chất của I" --> C["Xét vành thương R/I"]
+    C --> D{"R/I là trường?"}
+    D -- "Đúng" --> E["I là Iđêan Tối đại"]
+    D -- "Sai" --> F{"R/I là Miền nguyên?"}
+    F -- "Đúng" --> G["I là Iđêan Nguyên tố nhưng không tối đại"]
+    F -- "Sai" --> H["I không phải Iđêan nguyên tố"]
+    B -- "Chứng minh PID" --> I["Tìm hàm chuẩn Euclid d(a) hoặc chứng minh mọi I = (a)"]
+    B -- "Chứng minh không phải UFD" --> J["Tìm phần tử có 2 phân tích bất khả quy khác nhau"]
 ```
 
 ---

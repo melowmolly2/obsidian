@@ -141,14 +141,14 @@ trong đó $A$ là ma trận vuông cấp $n \times n$.
 
 ```mermaid
 graph TD
-    A[Phương trình vi phân tuyến tính cần giải] --> B{Là PTVP một biến hay Hệ PTVP?}
-    B -- PTVP hệ số hằng số ay'' + by' + cy = f(x) --> C[Giải PT đặc trưng ar^2+br+c=0 tìm y_h]
-    C --> D{Dạng của vế phải f(x)?}
-    D -- Dạng mũ, đa thức, sin/cos --> E[Hệ số bất định: Xét alpha + i beta xem có trùng nghiệm đặc trưng? -> x^s]
-    D -- Dạng bất kỳ: tan x, 1/cos x, v.v. --> F[Biến thiên hằng số Lagrange: u1' = -y2 f/W, u2' = y1 f/W]
-    B -- Phương trình Euler-Cauchy: ax^2 y'' + bx y' + cy = f(x) --> G[Đổi biến x = e^t, t = ln x -> Đưa về hệ số hằng số]
-    B -- Cho trước một nghiệm y_1(x) của PT hệ số biến thiên --> H[Công thức Liouville-Abel: Tìm y_2 qua tích phân W(x)/y_1^2]
-    B -- Hệ vi phân x' = Ax + f(t) --> I[Tìm trị riêng ma trận A -> Tính exp(At) -> x(t) = exp(At) x_0 + tích phân chập]
+    A["Phương trình vi phân tuyến tính cần giải"] --> B{"Là PTVP một biến hay Hệ PTVP?"}
+    B -- "PTVP hệ số hằng số ay'' + by' + cy = f(x)" --> C["Giải PT đặc trưng ar^2+br+c=0 tìm y_h"]
+    C --> D{"Dạng của vế phải f(x)?"}
+    D -- "Dạng mũ, đa thức, sin/cos" --> E["Hệ số bất định: Xét alpha + i beta xem có trùng nghiệm đặc trưng? -> x^s"]
+    D -- "Dạng bất kỳ: tan x, 1/cos x, v.v." --> F["Biến thiên hằng số Lagrange: u1' = -y2 f/W, u2' = y1 f/W"]
+    B -- "Phương trình Euler-Cauchy: ax^2 y'' + bx y' + cy = f(x)" --> G["Đổi biến x = e^t, t = ln x -> Đưa về hệ số hằng số"]
+    B -- "Cho trước một nghiệm y_1(x) của PT hệ số biến thiên" --> H["Công thức Liouville-Abel: Tìm y_2 qua tích phân W(x)/y_1^2"]
+    B -- "Hệ vi phân x' = Ax + f(t)" --> I["Tìm trị riêng ma trận A -> Tính exp(At) -> x(t) = exp(At) x_0 + tích phân chập"]
 ```
 
 ---

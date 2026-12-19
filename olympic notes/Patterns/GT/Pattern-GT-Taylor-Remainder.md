@@ -100,16 +100,16 @@ $$ f(x) = P_n(x) + R_n(x) $$
 
 ```mermaid
 graph TD
-    A[Bài toán Giải tích dùng Taylor] --> B{Mục tiêu của bài toán?}
-    B -- Tính giới hạn x -> a --> C[Dùng Taylor với phần dư Peano o((x-a)^n)]
-    C --> D[Khai triển tử và mẫu đến cùng bậc vi phân nhỏ nhất không triệt tiêu]
-    B -- Chứng minh tồn tại điểm xi: f^(n+1)(xi) = 0 --> E[Dùng phần dư Lagrange hoặc lập hàm phụ Rolle]
-    E --> F[Viết Taylor bậc n tại a thế x=b, so sánh hai đầu mút]
-    B -- Chứng minh Bất đẳng thức f(x) >= P_n(x) --> G[Dùng phần dư Lagrange hoặc Tích phân]
-    G --> H[Xét dấu của đạo hàm cấp n+1: f^(n+1)(t) >= 0]
-    B -- Đạo hàm cấp cao f^(n)(x) hoặc f^(n)(0) --> I{Có phương trình vi phân hay dạng tích?}
-    I -- Dạng tích u(x)*v(x) --> J[Áp dụng Công thức Leibniz: sum C_n^k u^(k) v^(n-k)]
-    I -- Tính f^(n)(0) --> K[Khai triển Maclaurin f(x) = sum a_k x^k -> f^(n)(0) = n! * a_n]
+    A["Bài toán Giải tích dùng Taylor"] --> B{"Mục tiêu của bài toán?"}
+    B -- "Tính giới hạn x -> a" --> C["Dùng Taylor với phần dư Peano o((x-a)^n)"]
+    C --> D["Khai triển tử và mẫu đến cùng bậc vi phân nhỏ nhất không triệt tiêu"]
+    B -- "Chứng minh tồn tại điểm xi: f^(n+1)(xi) = 0" --> E["Dùng phần dư Lagrange hoặc lập hàm phụ Rolle"]
+    E --> F["Viết Taylor bậc n tại a thế x=b, so sánh hai đầu mút"]
+    B -- "Chứng minh Bất đẳng thức f(x) >= P_n(x)" --> G["Dùng phần dư Lagrange hoặc Tích phân"]
+    G --> H["Xét dấu của đạo hàm cấp n+1: f^(n+1)(t) >= 0"]
+    B -- "Đạo hàm cấp cao f^(n)(x) hoặc f^(n)(0)" --> I{"Có phương trình vi phân hay dạng tích?"}
+    I -- "Dạng tích u(x)*v(x)" --> J["Áp dụng Công thức Leibniz: sum C_n^k u^(k) v^(n-k)"]
+    I -- "Tính f^(n)(0)" --> K["Khai triển Maclaurin f(x) = sum a_k x^k -> f^(n)(0) = n! * a_n"]
 ```
 
 ---

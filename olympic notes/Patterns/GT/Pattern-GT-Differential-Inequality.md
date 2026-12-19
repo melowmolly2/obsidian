@@ -132,18 +132,18 @@ Hàm $V(\mathbf{x}) \ge 0$ được gọi là hàm Lyapunov nếu $V(\mathbf{x})
 
 ```mermaid
 graph TD
-    A[Bất đẳng thức vi phân cần khảo sát] --> B{Là cấp 1 hay cấp 2?}
-    B -- Cấp 1 tuyến tính y' <= p t y + q t --> C[Nhân tử tích phân: nhân exp -int p t dt]
-    C --> D[Lấy tích phân hai vế -> Bổ đề Gronwall vi phân]
-    B -- Cấp 1 tích phân u t <= a t + int b s u s ds --> E{Hàm a t là hằng số C hay biến thiên?}
-    E -- a t = C hằng số --> F[Công thức Gronwall tích phân: u t <= C exp int b s ds]
-    E -- a t biến thiên --> G[Đặt v t = a t + int b u, vi phân v' = b u + a' <= b v + a']
-    B -- Cấp 1 phi tuyến y' <= p t omega y --> H[Bihari-LaSalle: Phân ly biến số dy / omega y]
-    H --> I{Tích phân phân kỳ hay hội tụ?}
-    I -- Phân kỳ -> Nghiệm toàn cục
-    I -- Hội tụ -> Nổ nghiệm blow-up tại thời điểm hữu hạn T*
-    B -- Cấp 2 dạng dao động y'' + Q x y = 0 --> J[So sánh Sturm: So sánh với z'' + q x z = 0]
-    J --> K[Q >= q -> Khoảng cách nghiệm của y ngắn hơn của z]
+    A["Bất đẳng thức vi phân cần khảo sát"] --> B{"Là cấp 1 hay cấp 2?"}
+    B -- "Cấp 1 tuyến tính y' <= p t y + q t" --> C["Nhân tử tích phân: nhân exp -int p t dt"]
+    C --> D["Lấy tích phân hai vế -> Bổ đề Gronwall vi phân"]
+    B -- "Cấp 1 tích phân u t <= a t + int b s u s ds" --> E{"Hàm a t là hằng số C hay biến thiên?"}
+    E -- "a t = C hằng số" --> F["Công thức Gronwall tích phân: u t <= C exp int b s ds"]
+    E -- "a t biến thiên" --> G["Đặt v t = a t + int b u, vi phân v' = b u + a' <= b v + a'"]
+    B -- "Cấp 1 phi tuyến y' <= p t omega y" --> H["Bihari-LaSalle: Phân ly biến số dy / omega y"]
+    H --> I{"Tích phân phân kỳ hay hội tụ?"}
+    I -- "Phân kỳ" --> I1["Nghiệm toàn cục"]
+    I -- "Hội tụ" --> I2["Nổ nghiệm blow-up tại thời điểm hữu hạn T*"]
+    B -- "Cấp 2 dạng dao động y'' + Q x y = 0" --> J["So sánh Sturm: So sánh với z'' + q x z = 0"]
+    J --> K["Q >= q -> Khoảng cách nghiệm của y ngắn hơn của z"]
 ```
 
 ---
