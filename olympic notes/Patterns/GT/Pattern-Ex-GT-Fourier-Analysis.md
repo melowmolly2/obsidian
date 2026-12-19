@@ -102,6 +102,64 @@ related:
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (STEIN–SHAKARCHI, BERKELEY, FOLLAND & IMC)
+
+### Bài 11 (⭐⭐⭐ — Stein–Shakarchi): Công thức tổng Poisson và chuỗi $\sum \frac{1}{n^2 + a^2}$
+**Đề bài**: Sử dụng công thức tổng Poisson $\sum_{n=-\infty}^\infty f(n) = \sum_{k=-\infty}^\infty \hat{f}(k)$ (với quy ước $\hat{f}(\xi) = \int_{-\infty}^\infty f(x)e^{-2\pi i x\xi}\,dx$), tính tổng $S(a) = \sum_{n=-\infty}^\infty \frac{1}{n^2 + a^2}$ ($a > 0$).
+
+> [!hint]- Hướng dẫn
+> 1. Xét $g(x) = e^{-2\pi a |x|}$. Tính trực tiếp biến đổi Fourier:
+> $$\hat{g}(\xi) = \int_{-\infty}^0 e^{2\pi(a - i\xi)x}dx + \int_0^\infty e^{-2\pi(a + i\xi)x}dx = \frac{1}{2\pi(a-i\xi)} + \frac{1}{2\pi(a+i\xi)} = \frac{a}{\pi(a^2 + \xi^2)}.$$
+> 2. Áp dụng công thức tổng Poisson cho $g$: $\sum_{n=-\infty}^\infty e^{-2\pi a |n|} = \sum_{k=-\infty}^\infty \frac{a}{\pi(k^2 + a^2)}$.
+> 3. Vế trái là cấp số nhân: $1 + 2\sum_{n=1}^\infty e^{-2\pi a n} = 1 + \frac{2e^{-2\pi a}}{1 - e^{-2\pi a}} = \frac{1 + e^{-2\pi a}}{1 - e^{-2\pi a}} = \coth(\pi a)$. Suy ra $\sum_{n=-\infty}^\infty \frac{1}{n^2 + a^2} = \frac{\pi}{a}\coth(\pi a)$.
+
+### Bài 12 (⭐⭐⭐⭐ — Stein–Shakarchi / Berkeley): Bất đẳng thức bất định Heisenberg
+**Đề bài**: Cho hàm Schwartz $f \in \mathcal{S}(\mathbb{R})$ thỏa $\|f\|_{L^2} = 1$ (với $\hat{f}(\xi) = \int_{\mathbb{R}} f(x)e^{-2\pi i x\xi}\,dx$). Chứng minh:
+$$\left(\int_{-\infty}^\infty x^2 |f(x)|^2\,dx\right)\left(\int_{-\infty}^\infty \xi^2 |\hat{f}(\xi)|^2\,d\xi\right) \ge \frac{1}{16\pi^2}.$$
+
+> [!hint]- Hướng dẫn
+> 1. Tích phân từng phần (với biên triệt tiêu vì $f \in \mathcal{S}(\mathbb{R})$):
+> $$1 = \int_{-\infty}^\infty |f(x)|^2\,dx = -\int_{-\infty}^\infty x \frac{d}{dx}(|f(x)|^2)\,dx = -2\operatorname{Re}\int_{-\infty}^\infty x \overline{f(x)} f'(x)\,dx.$$
+> 2. Dùng BĐT Cauchy–Schwarz: $1 \le 2 \|xf\|_{L^2} \|f'\|_{L^2}$, suy ra $\frac{1}{4} \le \left(\int x^2|f|^2 dx\right)\left(\int |f'|^2 dx\right)$.
+> 3. Theo định lý Plancherel và tính chất đạo hàm $\widehat{f'}(\xi) = 2\pi i \xi \hat{f}(\xi)$, ta có $\int |f'(x)|^2 dx = 4\pi^2 \int \xi^2 |\hat{f}(\xi)|^2 d\xi$. Thay vào thu được $\frac{1}{16\pi^2}$. Dấu bằng xảy ra với hàm Gauss $f(x) = C e^{-\alpha x^2}$.
+
+### Bài 13 (⭐⭐⭐ — Stein–Shakarchi): Bổ đề Riemann–Lebesgue trên $L^1(\mathbb{R})$
+**Đề bài**: Chứng minh rằng với mọi $f \in L^1(\mathbb{R})$, biến đổi Fourier $\hat{f}(\xi) = \int_{-\infty}^\infty f(x)e^{-ix\xi}\,dx$ thỏa mãn $\lim_{|\xi| \to \infty} \hat{f}(\xi) = 0$.
+
+> [!hint]- Hướng dẫn
+> 1. **Cách 1 (Mẹo tịnh tiến)**: Với $\xi \ne 0$, đổi biến $x \mapsto x + \frac{\pi}{\xi}$ thì $e^{-i(x+\pi/\xi)\xi} = -e^{-ix\xi}$, nên $\hat{f}(\xi) = -\int_{\mathbb{R}} f\left(x + \frac{\pi}{\xi}\right) e^{-ix\xi}\,dx$.
+> 2. Cộng hai biểu thức và chia đôi:
+> $$|\hat{f}(\xi)| = \frac{1}{2}\left|\int_{\mathbb{R}} \left[f(x) - f\left(x + \frac{\pi}{\xi}\right)\right] e^{-ix\xi}\,dx\right| \le \frac{1}{2} \int_{\mathbb{R}} \left|f(x) - f\left(x + \frac{\pi}{\xi}\right)\right|\,dx.$$
+> 3. Do tính liên tục của phép tịnh tiến trong $L^1(\mathbb{R})$, khi $|\xi| \to \infty$ thì $\frac{\pi}{\xi} \to 0$ nên vế phải $\to 0$. (Cách 2: chứng minh cho hàm bậc thang rồi dùng tính trù mật trong $L^1$).
+
+### Bài 14 (⭐⭐⭐⭐ — Berkeley): Nhân nhiệt (Heat Kernel) qua Biến đổi Fourier
+**Đề bài**: Giải bài toán giá trị ban đầu cho phương trình nhiệt 1D trên $\mathbb{R}$: $u_t = u_{xx}$ ($t > 0$), $u(x, 0) = f(x) \in \mathcal{S}(\mathbb{R})$ bằng biến đổi Fourier theo biến $x$.
+
+> [!hint]- Hướng dẫn
+> 1. Lấy biến đổi Fourier theo biến $x$ (quy ước $\hat{u}(\xi, t) = \int_{\mathbb{R}} u(x,t)e^{-ix\xi}\,dx$): phương trình trở thành ODE theo $t$:
+> $$\frac{\partial \hat{u}}{\partial t}(\xi, t) = -\xi^2 \hat{u}(\xi, t), \quad \hat{u}(\xi, 0) = \hat{f}(\xi).$$
+> 2. Giải ODE thu được $\hat{u}(\xi, t) = \hat{f}(\xi) e^{-t\xi^2}$.
+> 3. Biết $\mathcal{F}^{-1}(e^{-t\xi^2})(x) = \frac{1}{2\pi}\int_{\mathbb{R}} e^{-t\xi^2 + ix\xi}\,d\xi = \frac{1}{\sqrt{4\pi t}} e^{-x^2/(4t)} =: K_t(x)$.
+> 4. Theo định lý tích chập, nghiệm là $u(x, t) = (f * K_t)(x) = \frac{1}{\sqrt{4\pi t}} \int_{-\infty}^\infty f(y) e^{-(x-y)^2/(4t)}\,dy$.
+
+### Bài 15 (⭐⭐⭐ — Stein–Shakarchi): Tích phân Plancherel cho hàm $\operatorname{sinc}$
+**Đề bài**: Với $a, b > 0$, tính tích phân $I(a, b) = \int_{-\infty}^\infty \frac{\sin(ax)\sin(bx)}{x^2}\,dx$ bằng định lý Parseval–Plancherel.
+
+> [!hint]- Hướng dẫn
+> 1. Xét hàm chỉ thị $f_a(t) = \mathbf{1}_{[-a, a]}(t)$. Biến đổi Fourier của nó là $\hat{f}_a(x) = \int_{-a}^a e^{-ixt}\,dt = \frac{2\sin(ax)}{x}$.
+> 2. Áp dụng đồng nhất thức Parseval–Plancherel $\int_{-\infty}^\infty \hat{f}_a(x) \overline{\hat{f}_b(x)}\,dx = 2\pi \int_{-\infty}^\infty f_a(t)\overline{f_b(t)}\,dt$:
+> $$4 \int_{-\infty}^\infty \frac{\sin(ax)\sin(bx)}{x^2}\,dx = 2\pi \int_{-\min(a,b)}^{\min(a,b)} 1\,dt = 4\pi \min(a, b).$$
+> 3. Chia hai vế cho $4$ thu được $I(a, b) = \pi \min(a, b)$ (khi $a = b = 1$ cho $\int_{-\infty}^\infty \frac{\sin^2 x}{x^2}dx = \pi$).
+
+### Bài 16 (⭐⭐⭐⭐ — Folland / IMC): Tính nửa nhóm của Nhân Poisson $P_y$
+**Đề bài**: Định nghĩa nhân Poisson trên $\mathbb{R}$ là $P_y(x) = \frac{1}{\pi}\frac{y}{x^2 + y^2}$ với $y > 0$. Chứng minh $P_{y_1} * P_{y_2} = P_{y_1 + y_2}$ với mọi $y_1, y_2 > 0$.
+
+> [!hint]- Hướng dẫn
+> 1. Từ công thức biến đổi Fourier $\widehat{e^{-y|\xi|}}(x) = \frac{2y}{x^2 + y^2}$ và công thức nghịch đảo Fourier, ta có $\widehat{P_y}(\xi) = \int_{-\infty}^\infty \frac{1}{\pi}\frac{y}{x^2+y^2} e^{-ix\xi}\,dx = e^{-y|\xi|}$.
+> 2. Lấy biến đổi Fourier của tích chập:
+> $$\widehat{P_{y_1} * P_{y_2}}(\xi) = \widehat{P_{y_1}}(\xi)\widehat{P_{y_2}}(\xi) = e^{-y_1|\xi|} e^{-y_2|\xi|} = e^{-(y_1+y_2)|\xi|} = \widehat{P_{y_1+y_2}}(\xi).$$
+> 3. Vì các hàm đều liên tục và thuộc $L^1(\mathbb{R})$, tính đơn ánh của biến đổi Fourier suy ra $P_{y_1} * P_{y_2} = P_{y_1 + y_2}$.
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Kiểu bài toán | Công cụ lý thuyết cốt lõi | Kỹ năng tính toán |

@@ -178,6 +178,56 @@ $$ S = \sum_{n=1}^\infty \frac{(-1)^{n-1}}{n(2n - 1)} $$
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (PUTNAM, RUDIN, BERKELEY, KACZOR–NOWAK & IMC)
+
+### Bài 11 (⭐⭐⭐ — Kaczor–Nowak): Áp dụng Định lý Abel cho chuỗi điều hòa đan dấu và Leibniz
+**Đề bài**: Chứng minh chặt chẽ (a) $\sum_{n=1}^\infty \frac{(-1)^{n-1}}{n} = \ln 2$ và (b) $\sum_{n=0}^\infty \frac{(-1)^n}{2n+1} = \frac{\pi}{4}$ từ khai triển chuỗi lũy thừa.
+
+> [!hint]- Hướng dẫn
+> 1. Với $|x| < 1$, tích phân chuỗi hình học $\frac{1}{1+t} = \sum_{n=0}^\infty (-1)^n t^n$ trên $[0, x]$ cho $\ln(1+x) = \sum_{n=1}^\infty \frac{(-1)^{n-1} x^n}{n}$ (hội tụ đều trên $[0, r]$ với mọi $r < 1$).
+> 2. Tại điểm biên $x = 1$, chuỗi số $\sum_{n=1}^\infty \frac{(-1)^{n-1}}{n}$ hội tụ theo tiêu chuẩn Leibniz. Theo Định lý giới hạn Abel, hàm tổng liên tục trái tại $x = 1$, nên $\sum_{n=1}^\infty \frac{(-1)^{n-1}}{n} = \lim_{x \to 1^-} \ln(1+x) = \ln 2$.
+> 3. Tương tự, tích phân $\frac{1}{1+t^2} = \sum_{n=0}^\infty (-1)^n t^{2n}$ trên $[0, x]$ ($|x| < 1$) cho $\arctan x = \sum_{n=0}^\infty \frac{(-1)^n x^{2n+1}}{2n+1}$. Tại $x = 1$ chuỗi hội tụ theo Leibniz, áp dụng Định lý Abel thu được $\lim_{x \to 1^-} \arctan x = \frac{\pi}{4}$.
+
+### Bài 12 (⭐⭐⭐ — Berkeley): Hàm sinh chuỗi lũy thừa cho dãy Fibonacci và bán kính hội tụ
+**Đề bài**: Tìm hàm sinh $F(x) = \sum_{n=0}^\infty F_n x^n$ ($F_0 = 0, F_1 = 1, F_{n+2} = F_{n+1} + F_n$), xác định chính xác bán kính hội tụ $R$ và suy ra công thức Binet.
+
+> [!hint]- Hướng dẫn
+> 1. Nhân hệ thức truy hồi với $x^{n+2}$ và lấy tổng $n \ge 0$: $F(x) - x = x F(x) + x^2 F(x) \implies F(x) = \frac{x}{1 - x - x^2}$.
+> 2. Đặt $\phi = \frac{1+\sqrt{5}}{2}$ và $\psi = \frac{1-\sqrt{5}}{2}$, phân tích phân thức hữu tỷ:
+> $$F(x) = \frac{1}{\sqrt{5}}\left(\frac{1}{1 - \phi x} - \frac{1}{1 - \psi x}\right) = \frac{1}{\sqrt{5}} \sum_{n=0}^\infty (\phi^n - \psi^n) x^n.$$
+> 3. Điểm kỳ dị gần gốc nhất của $F(x)$ là $x_1 = 1/\phi = \frac{\sqrt{5}-1}{2}$ (vì $|1/\phi| < |1/\psi|$), nên bán kính hội tụ là $R = \frac{\sqrt{5}-1}{2}$. Đồng nhất hệ số thu được $F_n = \frac{\phi^n - \psi^n}{\sqrt{5}}$.
+
+### Bài 13 (⭐⭐⭐⭐ — Putnam / Kaczor–Nowak): Lọc chỉ số chuỗi lũy thừa bằng căn đơn vị (Multisection)
+**Đề bài**: Tính chính xác tổng $S = \sum_{k=0}^\infty \frac{1}{(3k)!}$.
+
+> [!hint]- Hướng dẫn
+> 1. Gọi $\omega = e^{2\pi i / 3}$ là căn nguyên thủy bậc $3$ của đơn vị. Ta có tính chất lọc:
+> $$\frac{1 + \omega^n + \omega^{2n}}{3} = \begin{cases} 1 & \text{nếu } 3 \mid n, \\ 0 & \text{nếu } 3 \nmid n. \end{cases}$$
+> 2. Áp dụng cho chuỗi $e^z = \sum_{n=0}^\infty \frac{z^n}{n!}$ tại $z = 1, \omega, \omega^2$:
+> $$S = \frac{e^1 + e^\omega + e^{\omega^2}}{3}.$$
+> 3. Vì $\omega = -\frac{1}{2} + i\frac{\sqrt{3}}{2}$ và $\omega^2 = \bar{\omega}$, ta có $e^\omega + e^{\omega^2} = 2\operatorname{Re}(e^\omega) = 2 e^{-1/2}\cos\left(\frac{\sqrt{3}}{2}\right)$. Vậy $S = \frac{1}{3}\left(e + 2e^{-1/2}\cos\frac{\sqrt{3}}{2}\right)$.
+
+### Bài 14 (⭐⭐⭐⭐ — Rudin / Berkeley): Định lý Tauber (đảo một phần của Định lý Abel)
+**Đề bài**: Giả sử $f(x) = \sum_{n=0}^\infty a_n x^n$ hội tụ trên $(-1, 1)$, $\lim_{x \to 1^-} f(x) = L$, và $n a_n \to 0$ khi $n \to \infty$. Chứng minh chuỗi số $\sum_{n=0}^\infty a_n$ hội tụ về $L$.
+
+> [!hint]- Hướng dẫn
+> 1. Đặt $S_N = \sum_{n=0}^N a_n$ và chọn $x_N = 1 - \frac{1}{N}$. Ta đánh giá $|S_N - f(x_N)|$:
+> $$|S_N - f(x_N)| \le \sum_{n=0}^N |a_n|(1 - x_N^n) + \sum_{n=N+1}^\infty |a_n| x_N^n.$$
+> 2. Với tổng đầu, dùng $1 - x_N^n \le n(1 - x_N) = \frac{n}{N}$, suy ra $\sum_{n=0}^N |a_n|(1 - x_N^n) \le \frac{1}{N}\sum_{n=0}^N n|a_n| \to 0$ (theo định lý trung bình Cesàro vì $n|a_n| \to 0$).
+> 3. Với tổng sau, đặt $\varepsilon_N = \sup_{n > N} n|a_n| \to 0$:
+> $$\sum_{n=N+1}^\infty |a_n| x_N^n \le \frac{\varepsilon_N}{N} \sum_{n=N+1}^\infty x_N^n \le \frac{\varepsilon_N}{N(1 - x_N)} = \varepsilon_N \to 0.$$
+> 4. Kết hợp $f(x_N) \to L$ suy ra $S_N \to L$.
+
+### Bài 15 (⭐⭐⭐⭐ — IMC / Rudin): Đường biên tự nhiên của chuỗi lỗ hổng $\sum z^{n!}$
+**Đề bài**: Xét chuỗi lũy thừa $f(z) = \sum_{n=1}^\infty z^{n!}$ trên đĩa đơn vị mở $|z| < 1$. Chứng minh bán kính hội tụ $R = 1$ và $|f(r e^{2\pi i p/q})| \to \infty$ khi $r \to 1^-$ với mọi số hữu tỷ $p/q$ (suy ra $f$ không thể thác triển giải tích vượt qua bất kỳ cung nào của đường tròn $|z| = 1$).
+
+> [!hint]- Hướng dẫn
+> 1. Hệ số $a_k \in \{0, 1\}$ và có vô hạn hệ số bằng $1$, nên $\limsup |a_k|^{1/k} = 1 \implies R = 1$.
+> 2. Cố định $z_0 = e^{2\pi i p/q}$ ($p \in \mathbb{Z}, q \in \mathbb{Z}_{>0}$). Với mọi $n \ge q$, ta có $q \mid n!$, nên $z_0^{n!} = 1$.
+> 3. Với $r \in (0, 1)$, tách tổng thành phần đầu hữu hạn ($n < q$, bị chặn bởi $q$) và phần đuôi:
+> $$f(r z_0) = \sum_{n=1}^{q-1} (rz_0)^{n!} + \sum_{n=q}^\infty r^{n!}.$$
+> 4. Khi $r \to 1^-$, với mọi $M$ cho trước thì $\sum_{n=q}^{q+M} r^{n!} \to M+1$, nên $\sum_{n=q}^\infty r^{n!} \to +\infty$, kéo theo $|f(r z_0)| \to \infty$. Vì tập $\{e^{2\pi i p/q}\}$ trù mật trên $|z|=1$, mọi điểm biên đều là điểm kỳ dị!
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Kiểu bài toán | Công cụ định lý chính | Kỹ năng biến đổi mấu chốt |

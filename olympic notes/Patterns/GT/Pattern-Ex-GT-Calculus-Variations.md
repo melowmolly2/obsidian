@@ -128,6 +128,52 @@ related:
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (GELFAND–FOMIN, BERKELEY, PUTNAM & EVANS)
+
+### Bài 11 (⭐⭐⭐ — Gelfand–Fomin): Mặt tròn xoay diện tích cực tiểu (Catenoid)
+**Đề bài**: Tìm hàm dương $y \in C^2[x_1, x_2]$ nối $(x_1, y_1)$ và $(x_2, y_2)$ sao cho diện tích mặt tròn xoay quanh trục $Ox$, $J[y] = 2\pi \int_{x_1}^{x_2} y\sqrt{1 + (y')^2}\,dx$, đạt cực tiểu.
+
+> [!hint]- Hướng dẫn
+> 1. Hàm Lagrange $L(y, y') = y\sqrt{1 + y'^2}$ không chứa tường minh biến $x$, dùng đồng nhất thức Beltrami $L - y' L_{y'} = C$:
+> $$y\sqrt{1+y'^2} - \frac{y y'^2}{\sqrt{1+y'^2}} = \frac{y}{\sqrt{1+y'^2}} = C > 0.$$
+> 2. Giải ra $y' = \pm \sqrt{\frac{y^2}{C^2} - 1}$, tách biến $\frac{dy}{\sqrt{(y/C)^2 - 1}} = \pm dx$.
+> 3. Đặt $y = C\cosh t$ thu được họ đường dây xích (catenary): $y(x) = C \cosh\left(\frac{x - x_0}{C}\right)$.
+
+### Bài 12 (⭐⭐⭐ — Gelfand–Fomin / Berkeley): Đường trắc địa trên mặt trụ tròn
+**Đề bài**: Tìm đường cong ngắn nhất (đường trắc địa) nằm trên mặt trụ $x^2 + y^2 = R^2$ nối hai điểm $(R, 0, 0)$ và $(R\cos\theta_0, R\sin\theta_0, z_0)$.
+
+> [!hint]- Hướng dẫn
+> 1. Tham số hóa mặt trụ bởi $(\theta, z)$: $x = R\cos\theta, y = R\sin\theta, z = z(\theta)$.
+> 2. Độ dài cung là $J[z] = \int_0^{\theta_0} \sqrt{R^2 + (z'(\theta))^2}\,d\theta$.
+> 3. Hàm Lagrange $L(z') = \sqrt{R^2 + z'^2}$ chỉ phụ thuộc $z'$, nên phương trình Euler–Lagrange cho $\frac{d}{d\theta}\left(\frac{z'}{\sqrt{R^2 + z'^2}}\right) = 0 \implies z'(\theta) = \text{const} = \frac{z_0}{\theta_0}$.
+> 4. Vậy $z(\theta) = \frac{z_0}{\theta_0}\theta$ — đó chính là đường xoắn ốc (helix) quấn đều trên mặt trụ.
+
+### Bài 13 (⭐⭐⭐⭐ — Putnam / Evans): Hằng số tối ưu của Bất đẳng thức Poincaré 1D
+**Đề bài**: Tìm giá trị nhỏ nhất của tỷ số Rayleigh $R[y] = \frac{\int_0^\pi (y'(x))^2\,dx}{\int_0^\pi y(x)^2\,dx}$ trên tập các hàm $y \in C^2[0, \pi]$ không đồng nhất bằng $0$ thỏa $y(0) = y(\pi) = 0$.
+
+> [!hint]- Hướng dẫn
+> 1. Bài toán tương đương cực tiểu hóa $\int_0^\pi (y')^2 dx$ với ràng buộc $\int_0^\pi y^2 dx = 1$. Dùng nhân tử Lagrange $\lambda$: xét $L = (y')^2 - \lambda y^2$.
+> 2. Phương trình Euler–Lagrange là $y'' + \lambda y = 0$ với $y(0) = y(\pi) = 0$.
+> 3. Nghiệm không tầm thường tồn tại khi và chỉ khi $\lambda = n^2$ ($n = 1, 2, \dots$) ứng với $y_n(x) = c\sin(nx)$.
+> 4. Giá trị nhỏ nhất là $\lambda_1 = 1$, đạt tại $y(x) = c\sin x$. (Có thể kiểm chứng trực tiếp bằng khai triển chuỗi Fourier sin hoặc đặt $y(x) = u(x)\sin x$).
+
+### Bài 14 (⭐⭐⭐⭐ — Gelfand–Fomin): Phương trình Euler–Lagrange bậc hai cho thanh đàn hồi
+**Đề bài**: Chứng minh điều kiện cần để $y \in C^4[a, b]$ làm cực trị phiếm hàm $J[y] = \int_a^b L(x, y, y', y'')\,dx$ với điều kiện biên cố định $y, y'$ tại $a, b$ là $L_y - \frac{d}{dx}L_{y'} + \frac{d^2}{dx^2}L_{y''} = 0$. Áp dụng cho $J[y] = \int_0^1 (y'')^2\,dx$ với $y(0)=0, y'(0)=1, y(1)=0, y'(1)=0$.
+
+> [!hint]- Hướng dẫn
+> 1. Xét biến phân $\left.\frac{d}{d\varepsilon}\right|_{\varepsilon=0} J[y + \varepsilon \eta] = \int_a^b (L_y \eta + L_{y'}\eta' + L_{y''}\eta'')\,dx = 0$ với $\eta(a)=\eta(b)=\eta'(a)=\eta'(b)=0$.
+> 2. Tích phân từng phần 1 lần cho $L_{y'}\eta'$ và 2 lần cho $L_{y''}\eta''$, các số hạng biên triệt tiêu, theo bổ đề cơ bản biến phân thu được $L_y - \frac{d}{dx}L_{y'} + \frac{d^2}{dx^2}L_{y''} = 0$.
+> 3. Với $L = (y'')^2$: phương trình là $2 y^{(4)} = 0 \implies y(x) = c_0 + c_1 x + c_2 x^2 + c_3 x^3$. Thay 4 điều kiện biên: $c_0 = 0, c_1 = 1, c_2 + c_3 = -1, 2c_2 + 3c_3 = -1 \implies c_2 = -2, c_3 = 1$, tức $y(x) = x(1-x)^2$.
+
+### Bài 15 (⭐⭐⭐⭐ — Evans): Nguyên lý Dirichlet cho phương trình Laplace
+**Đề bài**: Cho miền bị chặn trơn $\Omega \subset \mathbb{R}^n$ và hàm biên $g$. Xét phiếm hàm năng lượng Dirichlet $E[w] = \frac{1}{2}\int_\Omega |\nabla w|^2\,dx$ trên tập $\mathcal{A} = \{w \in C^2(\bar{\Omega}) : w|_{\partial\Omega} = g\}$. Chứng minh $u \in \mathcal{A}$ là nghiệm cực tiểu của $E$ khi và chỉ khi $\Delta u = 0$ trong $\Omega$.
+
+> [!hint]- Hướng dẫn
+> 1. ($\Leftarrow$) Giả sử $\Delta u = 0$ và $w \in \mathcal{A}$. Đặt $v = w - u$, khi đó $v|_{\partial\Omega} = 0$. Ta có:
+> $$E[w] = E[u + v] = E[u] + \int_\Omega \nabla u \cdot \nabla v\,dx + \frac{1}{2}\int_\Omega |\nabla v|^2\,dx.$$
+> 2. Theo công thức Green, $\int_\Omega \nabla u \cdot \nabla v\,dx = \int_{\partial\Omega} v \frac{\partial u}{\partial \nu}\,dS - \int_\Omega v \Delta u\,dx = 0$. Do đó $E[w] = E[u] + \frac{1}{2}\int_\Omega |\nabla v|^2\,dx \ge E[u]$.
+> 3. ($\Rightarrow$) Nếu $u$ đạt cực tiểu, với mọi $\varphi \in C_c^\infty(\Omega)$ ta có $0 = \left.\frac{d}{d\varepsilon}\right|_0 E[u+\varepsilon\varphi] = \int_\Omega \nabla u \cdot \nabla \varphi\,dx = -\int_\Omega (\Delta u)\varphi\,dx \implies \Delta u = 0$ trên $\Omega$.
+
 ## 3. BẢNG PHÂN LOẠI KIỂU BÀI (ĐỂ NHẬN DIỆN NHANH)
 
 | Kiểu bài | Đặc điểm nhận dạng | Công cụ chính | Mức độ |

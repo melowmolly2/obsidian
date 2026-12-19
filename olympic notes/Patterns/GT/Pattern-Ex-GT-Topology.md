@@ -164,6 +164,49 @@ related:
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (MUNKRES, BERKELEY & IMC)
+
+### Bài 11 (⭐⭐⭐ — Munkres): Đường cong sin của nhà tô-pô (Liên thông nhưng không liên thông đường)
+**Đề bài**: Xét tập $S = A \cup B \subset \mathbb{R}^2$ với $A = \{(x, \sin(1/x)) : x \in (0, 1]\}$ và $B = \{0\} \times [-1, 1]$. Chứng minh $S$ liên thông nhưng **không** liên thông đường.
+
+> [!hint]- Hướng dẫn
+> 1. **Liên thông**: $A$ là ảnh liên tục của $(0, 1]$ nên $A$ liên thông. Hơn nữa $A \subset S = \overline{A}$ (mọi điểm $(0, y)$ với $y \in [-1, 1]$ đều là giới hạn của dãy $(x_n, \sin(1/x_n))$). Bao đóng của một tập liên thông luôn liên thông, nên $S$ liên thông.
+> 2. **Không liên thông đường**: Giả sử tồn tại đường đi liên tục $\gamma(t) = (x(t), y(t))$ từ $B$ sang $A$ với $\gamma(0) \in B$ và $\gamma(1) \in A$.
+> 3. Đặt $t_0 = \sup\{t \in [0, 1] : x(t) = 0\}$. Do tính liên tục, $x(t_0) = 0$ và $x(t) > 0$ với mọi $t > t_0$. Khi $t \to t_0^+$, $x(t) \to 0^+$ nên theo Định lý giá trị trung gian $x(t)$ quét qua mọi giá trị trong $(0, \delta)$, làm $y(t) = \sin(1/x(t))$ dao động vô hạn lần giữa $-1$ và $1$, mâu thuẫn tính liên tục của $y(t)$ tại $t_0$.
+
+### Bài 12 (⭐⭐⭐ — Munkres / Berkeley): Định lý điểm bất động Banach và phản ví dụ co yếu
+**Đề bài**: (a) Cho không gian metric đầy đủ $(X, d)$ và ánh xạ $f: X \to X$ thỏa $d(f(x), f(y)) \le k\,d(x, y)$ với $0 \le k < 1$. Chứng minh $f$ có duy nhất điểm bất động. (b) Chỉ ra ví dụ trên $X = \mathbb{R}$ (đầy đủ) với $d(f(x), f(y)) < d(x, y)$ ($\forall x \ne y$) nhưng $f$ không có điểm bất động.
+
+> [!hint]- Hướng dẫn
+> 1. (a) **Duy nhất**: nếu $f(x)=x, f(y)=y$ thì $d(x,y) \le k\,d(x,y) \implies d(x,y)=0$. **Tồn tại**: chọn $x_0 \in X$, đặt $x_{n+1} = f(x_n)$. Quy nạp được $d(x_{n+1}, x_n) \le k^n d(x_1, x_0)$. Với $m > n$, $d(x_m, x_n) \le \frac{k^n}{1-k}d(x_1, x_0) \to 0$, nên $\{x_n\}$ là dãy Cauchy. Do $X$ đầy đủ, $x_n \to x^*$; do $f$ liên tục, $f(x^*) = \lim f(x_n) = x^*$.
+> 2. (b) Chọn $f(x) = x + \frac{1}{1 + e^x}$ (hoặc $f(x) = \sqrt{x^2 + 1}$ trên $[0, \infty)$). Với $f(x) = \sqrt{x^2+1}$, $f'(x) = \frac{x}{\sqrt{x^2+1}} \in [0, 1)$, nên theo Lagrange $|f(x) - f(y)| < |x - y|$, nhưng $\sqrt{x^2+1} = x$ vô nghiệm! (Nếu $X$ compact thì hàm $x \mapsto d(x, f(x))$ đạt min $= 0$, nên có điểm bất động).
+
+### Bài 13 (⭐⭐⭐⭐ — Munkres / Berkeley): Định lý phạm trù Baire và $\mathbb{Q}$ không là tập $G_\delta$
+**Đề bài**: Sử dụng Định lý phạm trù Baire trên $\mathbb{R}$, chứng minh $\mathbb{Q}$ không thể biểu diễn thành giao đếm được các tập mở (tức $\mathbb{Q}$ không phải là tập $G_\delta$).
+
+> [!hint]- Hướng dẫn
+> 1. Giả sử phản chứng $\mathbb{Q} = \bigcap_{n=1}^\infty U_n$ với $U_n$ mở trong $\mathbb{R}$. Vì $\mathbb{Q} \subseteq U_n$ và $\mathbb{Q}$ trù mật trong $\mathbb{R}$, mỗi $U_n$ là tập mở trù mật trong $\mathbb{R}$.
+> 2. Liệt kê $\mathbb{Q} = \{q_1, q_2, \dots\}$. Với mỗi $k$, tập $V_k = \mathbb{R} \setminus \{q_k\}$ cũng là tập mở trù mật trong $\mathbb{R}$.
+> 3. Khi đó họ đếm được các tập mở trù mật $\{U_n\}_{n \ge 1} \cup \{V_k\}_{k \ge 1}$ có giao là:
+> $$\left(\bigcap_{n=1}^\infty U_n\right) \cap \left(\bigcap_{k=1}^\infty V_k\right) = \mathbb{Q} \cap (\mathbb{R} \setminus \mathbb{Q}) = \emptyset.$$
+> 4. Điều này mâu thuẫn với Định lý phạm trù Baire (giao đếm được các tập mở trù mật trong không gian metric đầy đủ $\mathbb{R}$ phải trù mật, đặc biệt khác rỗng).
+
+### Bài 14 (⭐⭐⭐⭐ — Munkres): Bổ đề số Lebesgue và Định lý Heine–Cantor
+**Đề bài**: Cho $(X, d)$ là không gian metric compact và $\mathcal{U}$ là một phủ mở của $X$. Chứng minh tồn tại $\delta > 0$ (số Lebesgue) sao cho mọi tập con $A \subset X$ có $\operatorname{diam}(A) < \delta$ đều nằm gọn trong ít nhất một tập $U \in \mathcal{U}$. Từ đó suy ra mọi hàm liên tục $f: X \to Y$ đều liên tục đều.
+
+> [!hint]- Hướng dẫn
+> 1. Lấy phủ con hữu hạn $\{U_1, \dots, U_m\}$ của $\mathcal{U}$. Nếu $X \in \mathcal{U}$ thì $\delta > 0$ bất kỳ đều thỏa. Ngược lại, các tập $C_i = X \setminus U_i$ đều đóng khác rỗng.
+> 2. Định nghĩa hàm liên tục $g(x) = \frac{1}{m} \sum_{i=1}^m d(x, C_i)$. Với mỗi $x \in X$, tồn tại $i$ sao cho $x \in U_i$, nên $d(x, C_i) > 0 \implies g(x) > 0$.
+> 3. Vì $X$ compact, $g$ đạt giá trị nhỏ nhất $\delta = \min_{x \in X} g(x) > 0$. Nếu $\operatorname{diam}(A) < \delta$ và $x_0 \in A$, tồn tại $i$ sao cho $d(x_0, C_i) \ge g(x_0) \ge \delta$, suy ra $A \subseteq B(x_0, \delta) \subseteq U_i$.
+> 4. **Heine–Cantor**: với $\varepsilon > 0$, xét phủ mở $\{f^{-1}(B_Y(y, \varepsilon/2))\}_{y \in Y}$ của $X$; số Lebesgue $\delta > 0$ của phủ này chính là $\delta$ của tính liên tục đều.
+
+### Bài 15 (⭐⭐⭐⭐ — Berkeley / IMC): Tính chất tô-pô của $\operatorname{GL}_n(\mathbb{R})$ và $O(n)$
+**Đề bài**: Trang bị cho $M_n(\mathbb{R}) \cong \mathbb{R}^{n^2}$ tô-pô Euclid. Chứng minh: (a) $\operatorname{GL}_n(\mathbb{R})$ mở và trù mật trong $M_n(\mathbb{R})$, nhưng không liên thông; (b) Nhóm trực giao $O(n) = \{A \in M_n(\mathbb{R}) : A^T A = I_n\}$ là tập compact.
+
+> [!hint]- Hướng dẫn
+> 1. (a) **Mở**: $\operatorname{GL}_n(\mathbb{R}) = \det^{-1}(\mathbb{R} \setminus \{0\})$ là tạo ảnh của tập mở qua hàm đa thức (liên tục) $\det$. **Trù mật**: với mọi $A \in M_n(\mathbb{R})$, đa thức $p(\varepsilon) = \det(A + \varepsilon I)$ khác $0$ (bậc $n$) nên chỉ có hữu hạn nghiệm; chọn $\varepsilon_k \to 0$ ngoài tập nghiệm được $A + \varepsilon_k I \in \operatorname{GL}_n(\mathbb{R}) \to A$. **Không liên thông**: ảnh liên tục $\det(\operatorname{GL}_n(\mathbb{R})) = \mathbb{R} \setminus \{0\}$ không liên thông.
+> 2. (b) **Đóng**: $O(n) = \Phi^{-1}(\{I_n\})$ với ánh xạ liên tục $\Phi(A) = A^T A$. **Bị chặn**: với $A \in O(n)$, mỗi cột $a_j$ là vector đơn vị, nên chuẩn Frobenius $\|A\|_F^2 = \sum_{i,j} a_{ij}^2 = \operatorname{tr}(A^T A) = n$. Theo Định lý Heine–Borel trong $\mathbb{R}^{n^2}$, $O(n)$ compact.
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Kiểu bài toán | Công cụ định lý chính | Kỹ năng biến đổi mấu chốt |

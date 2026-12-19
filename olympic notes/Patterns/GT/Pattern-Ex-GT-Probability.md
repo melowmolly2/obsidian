@@ -170,6 +170,53 @@ $$ \tau = \inf\{n \ge 0 \mid S_n = a \text{ hoặc } S_n = -b\} $$
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (DURRETT, PUTNAM, IMC & BERKELEY)
+
+### Bài 11 (⭐⭐⭐ — Durrett): Bổ đề Borel–Cantelli 1 và 2
+**Đề bài**: (a) Cho dãy biến cố $\{A_n\}$ có $\sum_{n=1}^\infty \mathbb{P}(A_n) < \infty$. Chứng minh $\mathbb{P}(A_n \text{ xảy ra vô hạn lần}) = 0$. (b) Tung đồng xu cân bằng vô hạn lần, chứng minh với xác suất $1$ tồn tại vô hạn lần xuất hiện chuỗi $k$ mặt ngửa liên tiếp.
+
+> [!hint]- Hướng dẫn
+> 1. (a) Đặt $A = \limsup A_n = \bigcap_{m=1}^\infty \bigcup_{n=m}^\infty A_n$. Với mọi $m$, $\mathbb{P}(A) \le \mathbb{P}\left(\bigcup_{n=m}^\infty A_n\right) \le \sum_{n=m}^\infty \mathbb{P}(A_n) \xrightarrow{m\to\infty} 0$.
+> 2. (b) Chia dãy lần tung thành các khối rời nhau độ dài $k$: khối thứ $m$ gồm các lần tung $(m-1)k+1, \dots, mk$. Gọi $B_m$ là biến cố cả $k$ lần trong khối $m$ đều ra ngửa.
+> 3. Các biến cố $\{B_m\}$ độc lập và $\sum_{m=1}^\infty \mathbb{P}(B_m) = \sum_{m=1}^\infty 2^{-k} = +\infty$. Theo Bổ đề Borel–Cantelli thứ hai, $\mathbb{P}(B_m \text{ i.o.}) = 1$.
+
+### Bài 12 (⭐⭐⭐ — Putnam / IMC): Kỳ vọng và phương sai số điểm bất động của hoán vị ngẫu nhiên
+**Đề bài**: Chọn ngẫu nhiên đều một hoán vị $\pi \in S_n$ ($n \ge 2$). Gọi $X$ là số điểm bất động của $\pi$ (số chỉ số $i$ thỏa $\pi(i) = i$). Tính $\mathbb{E}[X]$ và $\operatorname{Var}(X)$.
+
+> [!hint]- Hướng dẫn
+> 1. Viết $X = \sum_{i=1}^n I_i$ với $I_i = \mathbf{1}_{\{\pi(i) = i\}}$. Ta có $\mathbb{E}[I_i] = \mathbb{P}(\pi(i)=i) = \frac{1}{n}$, suy ra $\mathbb{E}[X] = n \cdot \frac{1}{n} = 1$.
+> 2. Tính $\mathbb{E}[X^2] = \sum_{i=1}^n \mathbb{E}[I_i^2] + \sum_{i \ne j} \mathbb{E}[I_i I_j]$. Với $i \ne j$, $\mathbb{E}[I_i I_j] = \mathbb{P}(\pi(i)=i, \pi(j)=j) = \frac{(n-2)!}{n!} = \frac{1}{n(n-1)}$.
+> 3. Do đó $\mathbb{E}[X^2] = 1 + n(n-1) \cdot \frac{1}{n(n-1)} = 2 \implies \operatorname{Var}(X) = \mathbb{E}[X^2] - (\mathbb{E}[X])^2 = 2 - 1 = 1$ (không phụ thuộc $n \ge 2$!).
+
+### Bài 13 (⭐⭐⭐⭐ — Putnam / Durrett): Chứng minh xác suất của Định lý Weierstrass (Đa thức Bernstein)
+**Đề bài**: Với $f \in C[0, 1]$, định nghĩa đa thức Bernstein $B_n(f)(x) = \sum_{k=0}^n f\left(\frac{k}{n}\right) \binom{n}{k} x^k (1-x)^{n-k}$. Sử dụng BĐT Chebyshev cho biến ngẫu nhiên $S_n \sim \operatorname{Bin}(n, x)$, chứng minh $B_n(f) \rightrightarrows f$ đều trên $[0, 1]$.
+
+> [!hint]- Hướng dẫn
+> 1. Nhận xét $B_n(f)(x) = \mathbb{E}\left[f\left(\frac{S_n}{n}\right)\right]$ với $\mathbb{E}[S_n/n] = x$ và $\operatorname{Var}(S_n/n) = \frac{x(1-x)}{n} \le \frac{1}{4n}$.
+> 2. Vì $f$ liên tục đều trên $[0, 1]$ (và bị chặn bởi $M$), với mọi $\varepsilon > 0$ chọn $\delta > 0$ sao cho $|u - v| < \delta \implies |f(u) - f(v)| < \varepsilon/2$.
+> 3. Tách kỳ vọng trên hai miền $\{|S_n/n - x| < \delta\}$ và $\{|S_n/n - x| \ge \delta\}$:
+> $$|B_n(f)(x) - f(x)| \le \mathbb{E}\left|f\left(\frac{S_n}{n}\right) - f(x)\right| \le \frac{\varepsilon}{2} + 2M \cdot \mathbb{P}\left(\left|\frac{S_n}{n} - x\right| \ge \delta\right).$$
+> 4. Theo BĐT Chebyshev, $\mathbb{P}(|S_n/n - x| \ge \delta) \le \frac{1}{4n\delta^2} \to 0$ đều theo $x \in [0, 1]$. Chọn $n > \frac{M}{\varepsilon\delta^2}$ thu được $|B_n(f)(x) - f(x)| < \varepsilon$.
+
+### Bài 14 (⭐⭐⭐⭐ — IMC / Putnam): Bài toán sưu tập thẻ (Coupon Collector)
+**Đề bài**: Có $n$ loại thẻ khác nhau; mỗi lần mở gói nhận được ngẫu nhiên đều một loại (độc lập giữa các lần). Gọi $T_n$ là số gói cần mở để thu đủ cả $n$ loại. Tính $\mathbb{E}[T_n]$ và chứng minh $\operatorname{Var}(T_n) \le \frac{\pi^2}{6}n^2$.
+
+> [!hint]- Hướng dẫn
+> 1. Tách $T_n = X_1 + X_2 + \dots + X_n$, trong đó $X_k$ là số gói cần mở thêm để có được loại thẻ mới thứ $k$ sau khi đã có $k-1$ loại.
+> 2. Các biến $X_k$ độc lập và có phân phối hình học $X_k \sim \operatorname{Geom}(p_k)$ với $p_k = \frac{n - k + 1}{n}$.
+> 3. Do đó $\mathbb{E}[T_n] = \sum_{k=1}^n \frac{1}{p_k} = n \sum_{j=1}^n \frac{1}{j} = n H_n \sim n\ln n$.
+> 4. Vì các $X_k$ độc lập, $\operatorname{Var}(T_n) = \sum_{k=1}^n \frac{1 - p_k}{p_k^2} \le \sum_{k=1}^n \frac{1}{p_k^2} = n^2 \sum_{j=1}^n \frac{1}{j^2} < \frac{\pi^2}{6} n^2$.
+
+### Bài 15 (⭐⭐⭐⭐ — Durrett): Thời gian dừng trung bình của bước ngẫu nhiên đối xứng trên $[-a, b]$
+**Đề bài**: Cho bước ngẫu nhiên đối xứng 1D $S_n = \sum_{i=1}^n \xi_i$ ($\mathbb{P}(\xi_i = \pm 1) = 1/2$, $S_0 = 0$) và thời gian dừng $\tau = \inf\{n \ge 0 : S_n \in \{-a, b\}\}$ với $a, b \in \mathbb{Z}_{>0}$. Chứng minh $\mathbb{E}[\tau] = ab$.
+
+> [!hint]- Hướng dẫn
+> 1. Kiểm tra $M_n = S_n^2 - n$ là một martingale đối với lọc tự nhiên $\mathcal{F}_n$:
+> $$\mathbb{E}[S_{n+1}^2 - (n+1) \mid \mathcal{F}_n] = \mathbb{E}[S_n^2 + 2S_n \xi_{n+1} + \xi_{n+1}^2 \mid \mathcal{F}_n] - n - 1 = S_n^2 + 0 + 1 - n - 1 = S_n^2 - n.$$
+> 2. Với thời gian dừng bị chặn $\tau \wedge n$, Định lý dừng Doob cho $\mathbb{E}[S_{\tau \wedge n}^2] = \mathbb{E}[\tau \wedge n]$.
+> 3. Cho $n \to \infty$: vế trái bị chặn bởi $\max(a, b)^2$ nên hội tụ theo DCT về $\mathbb{E}[S_\tau^2]$; vế phải đơn điệu tăng nên hội tụ theo MCT về $\mathbb{E}[\tau]$.
+> 4. Ta biết từ martingale $S_n$ rằng $\mathbb{P}(S_\tau = b) = \frac{a}{a+b}$ và $\mathbb{P}(S_\tau = -a) = \frac{b}{a+b}$. Vậy $\mathbb{E}[\tau] = \mathbb{E}[S_\tau^2] = b^2\frac{a}{a+b} + a^2\frac{b}{a+b} = ab$.
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Kiểu bài toán | Công cụ định lý chính | Kỹ năng biến đổi mấu chốt |

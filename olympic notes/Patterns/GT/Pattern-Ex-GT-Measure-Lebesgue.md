@@ -132,6 +132,49 @@ related:
 
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (RUDIN, FOLLAND, BERKELEY & IMC)
+
+### Bài 11 (⭐⭐⭐ — Rudin / Berkeley): Phản ví dụ Bổ đề Fatou chặt và điều kiện hàm trội DCT
+**Đề bài**: Xây dựng các dãy hàm không âm $f_n \in L^1(\mathbb{R})$ sao cho: (a) $f_n(x) \to 0$ với mọi $x \in \mathbb{R}$, nhưng $\int_{\mathbb{R}} f_n = 1$ (cho thấy BĐT Fatou có thể chặt và DCT sai nếu thiếu hàm trội $g \in L^1$); (b) $f_n \to 0$ từng điểm trên $[0, 1]$ với $\int_0^1 f_n = 1$.
+
+> [!hint]- Hướng dẫn
+> 1. (a) **Khối trôi ra vô cực (escaping mass)**: $f_n = \mathbf{1}_{[n, n+1]}$, hoặc **khối dàn phẳng**: $f_n = \frac{1}{n}\mathbf{1}_{[0, n]}$. Cả hai đều có $f_n(x) \to 0$ với mọi $x$, $\int f_n = 1 > 0 = \int \liminf f_n$.
+> 2. (b) **Khối nhọn tập trung tại $0$**: $f_n = n \mathbf{1}_{(0, 1/n]}$ trên $[0, 1]$. Với mọi $x \in [0, 1]$, khi $n > 1/x$ thì $f_n(x) = 0$ (và $f_n(0) = 0$), nhưng $\int_0^1 f_n = 1$.
+
+### Bài 12 (⭐⭐⭐ — Folland / Berkeley): Ứng dụng DCT cho hàm Gamma và tích phân chứa $\sin(x/n)$
+**Đề bài**: Tính các giới hạn sau (chứng minh chặt chẽ bước chuyển giới hạn qua dấu tích phân):
+(a) $\lim_{n \to \infty} \int_0^n \left(1 - \frac{x}{n}\right)^n x^{\alpha - 1}\,dx$ ($\alpha > 0$);
+(b) $\lim_{n \to \infty} \int_0^\infty \frac{n \sin(x/n)}{x(1 + x^2)}\,dx$.
+
+> [!hint]- Hướng dẫn
+> 1. (a) Đặt $f_n(x) = \mathbf{1}_{[0, n]}(x)\left(1 - \frac{x}{n}\right)^n x^{\alpha-1}$. Dùng BĐT $1 - u \le e^{-u}$ ($u \ge 0$), suy ra $0 \le f_n(x) \le e^{-x} x^{\alpha-1} \in L^1(0, \infty)$ vì $\alpha > 0$. Hơn nữa $f_n(x) \to e^{-x} x^{\alpha-1}$ từng điểm. Theo DCT, giới hạn bằng $\int_0^\infty e^{-x}x^{\alpha-1}\,dx = \Gamma(\alpha)$.
+> 2. (b) Dùng $|\sin t| \le |t|$, ta có $\left|\frac{n\sin(x/n)}{x(1+x^2)}\right| \le \frac{1}{1+x^2} \in L^1(0, \infty)$. Khi $n \to \infty$, hàm dưới dấu tích phân hội tụ về $\frac{1}{1+x^2}$. Theo DCT, giới hạn bằng $\int_0^\infty \frac{dx}{1+x^2} = \frac{\pi}{2}$.
+
+### Bài 13 (⭐⭐⭐⭐ — Folland): Phản ví dụ Định lý Fubini khi $f \notin L^1$
+**Đề bài**: Xét hàm $f(x, y) = \frac{x^2 - y^2}{(x^2 + y^2)^2}$ trên $(0, 1] \times (0, 1]$. Tính hai tích phân lặp $\int_0^1 \left(\int_0^1 f(x, y)\,dy\right)dx$ và $\int_0^1 \left(\int_0^1 f(x, y)\,dx\right)dy$, rồi giải thích vì sao kết quả khác nhau.
+
+> [!hint]- Hướng dẫn
+> 1. Nhận xét $\frac{\partial}{\partial y}\left(\frac{y}{x^2+y^2}\right) = \frac{x^2 - y^2}{(x^2 + y^2)^2}$. Do đó:
+> $$\int_0^1 \left(\int_0^1 f(x, y)\,dy\right)dx = \int_0^1 \left[\frac{y}{x^2+y^2}\right]_{y=0}^{y=1} dx = \int_0^1 \frac{dx}{x^2+1} = \frac{\pi}{4}.$$
+> 2. Vì $f(y, x) = -f(x, y)$, đổi vai trò $x, y$ cho tích phân lặp thứ hai bằng $-\frac{\pi}{4}$.
+> 3. Điều này không mâu thuẫn Định lý Fubini vì $\iint_{(0,1]^2} |f(x,y)|\,dx\,dy = +\infty$ (kiểm tra trong tọa độ cực: $\int_0^{\pi/2}\int_0^1 \frac{|\cos 2\theta|}{r^2} r\,dr\,d\theta = \infty$).
+
+### Bài 14 (⭐⭐⭐⭐ — Rudin / IMC): Định lý Egorov và điều kiện độ đo hữu hạn
+**Đề bài**: (a) Phát biểu Định lý Egorov trên không gian độ đo hữu hạn $\mu(X) < \infty$. (b) Chứng minh giả thiết $\mu(X) < \infty$ là thiết yếu bằng cách xét $f_n = \mathbf{1}_{[n, n+1]}$ trên $\mathbb{R}$.
+
+> [!hint]- Hướng dẫn
+> 1. (a) Nếu $\mu(X) < \infty$ và $f_n \to f$ hầu khắp nơi (với $f_n, f$ đo được hữu hạn h.k.n.), thì với mọi $\varepsilon > 0$ tồn tại tập đo được $E$ với $\mu(E) < \varepsilon$ sao cho $f_n \rightrightarrows f$ đều trên $X \setminus E$.
+> 2. (b) Trên $\mathbb{R}$, $f_n = \mathbf{1}_{[n, n+1]} \to 0$ từng điểm. Nếu tồn tại tập $E$ với $m(E) < \frac{1}{2}$ sao cho $f_n \rightrightarrows 0$ trên $\mathbb{R} \setminus E$, thì với $n$ đủ lớn ta phải có $|f_n(x)| < \frac{1}{2}$ trên $\mathbb{R} \setminus E$, tức $[n, n+1] \subseteq E \implies m(E) \ge 1$, mâu thuẫn!
+
+### Bài 15 (⭐⭐⭐⭐ — Berkeley): Tính liên tục của phép tịnh tiến trong $L^1(\mathbb{R})$
+**Đề bài**: Cho $f \in L^1(\mathbb{R})$ và đặt $(\tau_h f)(x) = f(x + h)$. Chứng minh $\lim_{h \to 0} \|\tau_h f - f\|_{L^1} = 0$.
+
+> [!hint]- Hướng dẫn
+> 1. Với $\varepsilon > 0$ bất kỳ, do $C_c(\mathbb{R})$ (hàm liên tục có giá compact) trù mật trong $L^1(\mathbb{R})$, tồn tại $g \in C_c(\mathbb{R})$ sao cho $\|f - g\|_{L^1} < \varepsilon/3$.
+> 2. Vì phép tịnh tiến bảo toàn độ đo Lebesgue, $\|\tau_h f - \tau_h g\|_{L^1} = \|f - g\|_{L^1} < \varepsilon/3$.
+> 3. Giả sử $\operatorname{supp}(g) \subseteq [-M, M]$. Với $|h| \le 1$, $\operatorname{supp}(\tau_h g - g) \subseteq [-M-1, M+1]$. Do $g$ liên tục đều trên $[-M-1, M+1]$, tồn tại $\delta \in (0, 1)$ sao cho $|h| < \delta \implies |g(x+h) - g(x)| < \frac{\varepsilon}{6(M+1)}$.
+> 4. Khi đó $\|\tau_h g - g\|_{L^1} < \varepsilon/3$, và theo BĐT tam giác $\|\tau_h f - f\|_{L^1} < \varepsilon$.
+
 ## 3. BẢNG PHÂN LOẠI KIỂU BÀI (ĐỂ NHẬN DIỆN NHANH)
 
 | Kiểu bài | Đặc điểm nhận dạng | Công cụ chính | Mức độ |
