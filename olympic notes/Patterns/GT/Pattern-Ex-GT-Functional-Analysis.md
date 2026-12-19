@@ -117,6 +117,57 @@ related:
 >
 ---
 
+---
+
+## 2B. BÀI TẬP MỞ RỘNG (BREZIS, RUDIN, BERKELEY & IMC)
+
+### Bài 5 (⭐⭐⭐ — Brezis): Phản ví dụ không gian Banach không đầy đủ & Nguyên lý bị chặn đều
+**Đề bài**: Xét không gian $X = c_{00}$ (các dãy thực chỉ có hữu hạn số hạng khác $0$) với chuẩn $\|x\|_\infty = \sup_n |x_n|$. Xét dãy phiếm hàm $f_n(x) = n x_n$. Chứng minh $\sup_n |f_n(x)| < \infty$ với mọi $x \in X$ nhưng $\sup_n \|f_n\| = \infty$. Tại sao không mâu thuẫn với Nguyên lý Bị chặn đều (Banach–Steinhaus)?
+
+> [!hint]- Hướng dẫn
+> 1. Với mỗi $x \in c_{00}$, tồn tại $N$ sao cho $x_n = 0\;\forall n > N$, nên $\sup_n |f_n(x)| = \max_{1\le n\le N} n|x_n| < \infty$.
+> 2. Tuy nhiên $\|f_n\| = n \to \infty$ (đạt tại $e_n$).
+> 3. Không mâu thuẫn vì $(c_{00}, \|\cdot\|_\infty)$ **không đầy đủ** (không phải không gian Banach — phần bao đóng của nó là $c_0$).
+
+### Bài 6 (⭐⭐⭐ — Brezis / Berkeley): Định lý Đồ thị Đóng (Closed Graph Theorem) cho toán tử đối xứng
+**Đề bài**: Cho $H$ là không gian Hilbert và $T: H \to H$ là toán tử tuyến tính thỏa $\langle Tx, y \rangle = \langle x, Ty \rangle$ với mọi $x, y \in H$ (Định lý Hellinger–Toeplitz). Chứng minh $T$ là toán tử **liên tục (bị chặn)**.
+
+> [!hint]- Hướng dẫn
+> 1. Kiểm tra đồ thị của $T$ đóng: giả sử $x_n \to x$ và $Tx_n \to z$ trong $H$.
+> 2. Với mọi $y \in H$: $\langle z, y \rangle = \lim \langle Tx_n, y \rangle = \lim \langle x_n, Ty \rangle = \langle x, Ty \rangle = \langle Tx, y \rangle$.
+> 3. Suy ra $\langle z - Tx, y \rangle = 0\;\forall y \in H \implies z = Tx$. Theo Định lý Đồ thị Đóng, $T$ liên tục!
+
+### Bài 7 (⭐⭐⭐ — Rudin): Bổ đề Riesz & Quả cầu đơn vị compact $\iff$ Hữu hạn chiều
+**Đề bài**: Chứng minh rằng quả cầu đơn vị đóng $B_X = \{x \in X : \|x\| \le 1\}$ của không gian định chuẩn $X$ là tập compact khi và chỉ khi $\dim X < \infty$.
+
+> [!hint]- Hướng dẫn
+> 1. ($\Leftarrow$) Hữu hạn chiều đẳng cấu tôpô với $\mathbb{R}^n$, áp dụng Heine–Borel.
+> 2. ($\Rightarrow$) Giả sử $\dim X = \infty$. Dựng quy nạp dãy $x_n \in B_X$ bằng **Bổ đề Riesz**: với $Y_n = \operatorname{span}\{x_1, \dots, x_n\} \subsetneq X$ (đóng), tồn tại $x_{n+1}$ với $\|x_{n+1}\| = 1$ và $\operatorname{dist}(x_{n+1}, Y_n) \ge 1/2$.
+> 3. Khi đó $\|x_m - x_n\| \ge 1/2\;\forall m \neq n$, nên $(x_n)$ không có dãy con hội tụ $\implies B_X$ không compact.
+
+### Bài 8 (⭐⭐⭐ — Brezis): Tính chuẩn toán tử tích phân Volterra trên $C[0, 1]$
+**Đề bài**: Cho toán tử $T: C[0, 1] \to C[0, 1]$ xác định bởi $(Tf)(x) = \int_0^x f(t)\,dt$ với chuẩn $\|\cdot\|_\infty$. Tính $\|T\|$, $\|T^n\|$ và bán kính phổ $r(T) = \lim_{n\to\infty} \|T^n\|^{1/n}$.
+
+> [!hint]- Hướng dẫn
+> 1. Bằng quy nạp, $(T^n f)(x) = \frac{1}{(n-1)!}\int_0^x (x-t)^{n-1} f(t)\,dt$.
+> 2. Chặn trên: $|(T^n f)(x)| \le \frac{x^n}{n!}\|f\|_\infty \le \frac{1}{n!}\|f\|_\infty$. Dấu bằng đạt tại $f \equiv 1$ và $x = 1 \implies \|T^n\| = \frac{1}{n!}$ (đặc biệt $\|T\| = 1$).
+> 3. Bán kính phổ $r(T) = \lim (1/n!)^{1/n} = 0$ ($T$ là toán tử tựa lũy linh, phổ $\sigma(T) = \{0\}$).
+
+### Bài 9 (⭐⭐⭐⭐ — Berkeley): Không gian đối ngẫu và Định lý Hahn–Banach tách điểm
+**Đề bài**: Cho $M$ là không gian con đóng của không gian Banach $X$ và $x_0 \in X \setminus M$. Chứng minh tồn tại $f \in X^*$ sao cho $f|_M = 0$, $f(x_0) = 1$ và $\|f\| = \frac{1}{d}$ với $d = \operatorname{dist}(x_0, M) > 0$.
+
+> [!hint]- Hướng dẫn
+> 1. Xét $Y = M \oplus \mathbb{R} x_0$. Định nghĩa $g(m + \alpha x_0) = \alpha$ trên $Y$.
+> 2. Với $\alpha \neq 0$: $\|m + \alpha x_0\| = |\alpha|\cdot\|x_0 + m/\alpha\| \ge |\alpha| d \implies |g(y)| = |\alpha| \le \frac{1}{d}\|y\|$, nên $\|g\|_Y \le 1/d$.
+> 3. Chọn dãy $m_n \in M$ sao cho $\|x_0 - m_n\| \to d$: suy ra $\|g\|_Y = 1/d$. Theo Hahn–Banach, thác triển $g$ lên $f \in X^*$ bảo toàn chuẩn $\|f\| = 1/d$.
+
+### Bài 10 (⭐⭐⭐⭐ — IMC / Hilbert): Định lý biểu diễn Riesz & Phép chiếu trực giao
+**Đề bài**: Cho $K$ là tập lồi đóng khác rỗng trong không gian Hilbert $H$ và $x \in H$. Chứng minh tồn tại duy nhất $p = P_K(x) \in K$ gần $x$ nhất, và đặc trưng bởi $\operatorname{Re}\langle x - p, y - p \rangle \le 0\;\forall y \in K$.
+
+> [!hint]- Hướng dẫn
+> 1. Lấy dãy cực tiểu $y_n \in K$ với $\|x - y_n\| \to d = \operatorname{dist}(x, K)$. Áp dụng đẳng thức hình bình hành cho $x - y_n$ và $x - y_m$ (lưu ý $\frac{y_n+y_m}{2} \in K$ nên $\|x - \frac{y_n+y_m}{2}\| \ge d$): suy ra $(y_n)$ Cauchy $\implies y_n \to p \in K$.
+> 2. Với mọi $y \in K$ và $t \in (0, 1)$, $p_t = (1-t)p + ty \in K$, xét hàm $\phi(t) = \|x - p_t\|^2 \ge \phi(0)$ rồi lấy đạo hàm phải tại $t = 0^+$ thu được $\operatorname{Re}\langle x - p, y - p \rangle \le 0$.
+
 ## 3. BẢNG PHÂN LOẠI DẠNG TOÁN
 
 | Dạng bài tập | Công cụ định lý chính | Kỹ thuật mấu chốt |

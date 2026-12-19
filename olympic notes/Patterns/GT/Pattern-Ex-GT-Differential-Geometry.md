@@ -110,6 +110,56 @@ related:
 >
 ---
 
+---
+
+## 2B. BÀI TẬP MỞ RỘNG (DO CARMO, PRESSLEY & BERKELEY)
+
+### Bài 5 (⭐⭐ — Do Carmo): Độ cong và độ xoắn của đường xoắn ốc trụ
+**Đề bài**: Tính độ cong $\kappa$ và độ xoắn $\tau$ của đường xoắn ốc $\gamma(t) = (a\cos t, a\sin t, bt)$ ($a > 0, b \in \mathbb{R}$).
+
+> [!hint]- Hướng dẫn
+> 1. $\gamma' = (-a\sin t, a\cos t, b)$, $\|\gamma'\| = \sqrt{a^2+b^2}$; $\gamma'' = (-a\cos t, -a\sin t, 0)$; $\gamma''' = (a\sin t, -a\cos t, 0)$.
+> 2. $\gamma' \times \gamma'' = (ab\sin t, -ab\cos t, a^2) \implies \|\gamma' \times \gamma''\| = a\sqrt{a^2+b^2}$.
+> 3. $\kappa = \frac{\|\gamma' \times \gamma''\|}{\|\gamma'\|^3} = \frac{a}{a^2 + b^2}$; và $\tau = \frac{\det(\gamma', \gamma'', \gamma''')}{\|\gamma' \times \gamma''\|^2} = \frac{a^2 b}{a^2(a^2+b^2)} = \frac{b}{a^2+b^2}$ (cả hai đều hằng số!).
+
+### Bài 6 (⭐⭐⭐ — Do Carmo): Đặc trưng đường cong phẳng ($\tau \equiv 0$) và đường tròn
+**Đề bài**: Cho đường cong chính quy $\gamma(s)$ tham số hóa theo độ dài cung với $\kappa(s) > 0$. Chứng minh $\gamma$ nằm hoàn toàn trong một mặt phẳng khi và chỉ khi độ xoắn $\tau(s) \equiv 0$.
+
+> [!hint]- Hướng dẫn
+> 1. ($\Rightarrow$) Nếu $\langle \gamma(s) - p_0, \vec{n} \rangle = 0$ thì đạo hàm 2 lần cho $\vec{T} \perp \vec{n}, \vec{N} \perp \vec{n} \implies \vec{B} = \pm \vec{n}$ là hằng vector $\implies \vec{B}' = -\tau\vec{N} = 0 \implies \tau \equiv 0$.
+> 2. ($\Leftarrow$) Nếu $\tau \equiv 0$ thì $\vec{B}' = 0 \implies \vec{B} = \vec{B}_0$ không đổi. Xét $g(s) = \langle \gamma(s), \vec{B}_0 \rangle$: $g'(s) = \langle \vec{T}, \vec{B}_0 \rangle = 0 \implies g(s) = \text{const}$, tức $\gamma$ nằm trong mặt phẳng vuông góc $\vec{B}_0$.
+
+### Bài 7 (⭐⭐⭐ — Pressley): Dạng cơ bản I, II và Độ cong Gauss của mặt cầu bán kính $R$
+**Đề bài**: Tham số hóa mặt cầu $S^2(R)$ bằng $\mathbf{r}(\theta, \varphi) = (R\sin\theta\cos\varphi, R\sin\theta\sin\varphi, R\cos\theta)$. Tính dạng cơ bản thứ nhất $(E, F, G)$, thứ hai $(e, f, g)$, độ cong Gauss $K$ và độ cong trung bình $H$.
+
+> [!hint]- Hướng dẫn
+> 1. $E = R^2$, $F = 0$, $G = R^2\sin^2\theta$.
+> 2. Pháp vector đơn vị hướng ra ngoài $\mathbf{N} = \mathbf{r}/R$. Khi đó $e = -R$, $f = 0$, $g = -R\sin^2\theta$ (hoặc đổi dấu nếu chọn pháp tuyến hướng vào trong).
+> 3. $K = \frac{eg - f^2}{EG - F^2} = \frac{1}{R^2} > 0$, và $|H| = \frac{|eG - 2fF + gE|}{2(EG-F^2)} = \frac{1}{R}$.
+
+### Bài 8 (⭐⭐⭐ — Do Carmo): Độ cong Gauss của mặt tròn xoay & Giả cầu (Pseudosphere)
+**Đề bài**: Tính độ cong Gauss $K$ của mặt yên ngựa $z = xy$ tại gốc tọa độ $(0, 0, 0)$ và chứng minh mặt paraboloid hyperbolic có $K < 0$ tại mọi điểm.
+
+> [!hint]- Hướng dẫn
+> 1. Với đồ thị $z = f(x, y)$: $K = \frac{f_{xx} f_{yy} - f_{xy}^2}{(1 + f_x^2 + f_y^2)^2}$.
+> 2. Với $f(x, y) = xy$: $f_x = y, f_y = x, f_{xx} = 0, f_{yy} = 0, f_{xy} = 1$.
+> 3. Suy ra $K(x, y) = \frac{-1}{(1 + x^2 + y^2)^2} < 0$ tại mọi điểm (tại gốc $K(0,0) = -1$).
+
+### Bài 9 (⭐⭐⭐⭐ — Định lý Theorema Egregium Gauss): Mặt cầu không đẳng cự cục bộ với mặt phẳng
+**Đề bài**: Chứng minh không tồn tại phép đẳng cự cục bộ (bảo toàn độ dài đường cong — tức không có bản đồ phẳng nào giữ nguyên mọi khoảng cách) giữa một phần mặt cầu $S^2(R)$ và một tập mở của mặt phẳng $\mathbb{R}^2$.
+
+> [!hint]- Hướng dẫn
+> 1. Theo **Theorema Egregium của Gauss**, độ cong Gauss $K$ chỉ phụ thuộc vào dạng cơ bản thứ nhất $(E, F, G)$ và đạo hàm của chúng, nên là bất biến qua phép đẳng cự cục bộ.
+> 2. Mặt phẳng có $K \equiv 0$, còn mặt cầu $S^2(R)$ có $K \equiv \frac{1}{R^2} > 0$. Mâu thuẫn!
+
+### Bài 10 (⭐⭐⭐⭐ — Định lý Gauss–Bonnet): Tổng góc trong của tam giác trắc địa trên mặt cầu
+**Đề bài**: Áp dụng Định lý Gauss–Bonnet cục bộ cho một tam giác trắc địa $\Delta$ (3 cạnh là 3 cung đường tròn lớn, có độ cong trắc địa $\kappa_g = 0$) trên mặt cầu đơn vị $S^2$, chứng minh $\text{Diện tích}(\Delta) = (\alpha + \beta + \gamma) - \pi$.
+
+> [!hint]- Hướng dẫn
+> 1. Định lý Gauss–Bonnet cho miền đơn liên có biên trơn từng khúc: $\iint_\Delta K\,dA + \int_{\partial\Delta} \kappa_g\,ds + \sum_{i=1}^3 \theta_i = 2\pi$, trong đó $\theta_i = \pi - \alpha_i$ là các góc ngoài tại 3 đỉnh.
+> 2. Vì $K \equiv 1$ trên $S^2$ và $\kappa_g \equiv 0$ trên 3 cạnh trắc địa: $\operatorname{Area}(\Delta) + (\pi-\alpha) + (\pi-\beta) + (\pi-\gamma) = 2\pi$.
+> 3. Suy ra $\operatorname{Area}(\Delta) = \alpha + \beta + \gamma - \pi$.
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Dạng bài tập | Công cụ lý thuyết cốt lõi | Kỹ năng tính toán |

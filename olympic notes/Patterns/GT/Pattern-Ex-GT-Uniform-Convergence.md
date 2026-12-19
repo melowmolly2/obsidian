@@ -87,6 +87,57 @@ related:
 >
 ---
 
+---
+
+## 2B. BÀI TẬP MỞ RỘNG (RUDIN, PUTNAM, IMC & KACZOR–NOWAK)
+
+### Bài 7 (⭐⭐⭐ — Định lý Dini / Rudin): Hội tụ đơn điệu của dãy hàm liên tục trên tập compact
+**Đề bài**: Cho dãy hàm liên tục $f_n: [a, b] \to \mathbb{R}$ thỏa mãn $f_1(x) \ge f_2(x) \ge \dots \ge 0$ với mọi $x \in [a, b]$ và $\lim_{n\to\infty} f_n(x) = 0$ tại từng điểm. Chứng minh rằng $f_n \rightrightarrows 0$ (hội tụ đều) trên $[a, b]$.
+
+> [!hint]- Hướng dẫn
+> 1. Cố định $\varepsilon > 0$. Đặt tập đóng $K_n = \{x \in [a, b] : f_n(x) \ge \varepsilon\}$.
+> 2. Vì $f_n$ liên tục và giảm theo $n$, ta có dãy tập compact lồng nhau $K_1 \supseteq K_2 \supseteq \dots$
+> 3. Vì $f_n(x) \to 0$ tại mọi $x$, giao $\bigcap_{n=1}^\infty K_n = \emptyset$.
+> 4. Theo tính chất giao hữu hạn của tập compact, tồn tại $N$ sao cho $K_N = \emptyset \implies 0 \le f_n(x) < \varepsilon$ với mọi $n \ge N, x \in [a, b]$.
+
+### Bài 8 (⭐⭐⭐ — Kaczor & Nowak): Chuỗi hàm với tiêu chuẩn Dirichlet $\sum_{n=1}^\infty \frac{\sin(nx)}{n^\alpha}$
+**Đề bài**: Xét sự hội tụ đều của chuỗi $\sum_{n=1}^\infty \frac{\sin(nx)}{n}$ trên $[\delta, 2\pi - \delta]$ (với $0 < \delta < \pi$) và trên $(0, 2\pi)$.
+
+> [!hint]- Hướng dẫn
+> 1. **Trên $[\delta, 2\pi - \delta]$**: Tổng riêng $\left|\sum_{k=1}^N \sin(kx)\right| = \left|\frac{\cos(x/2) - \cos((N+1/2)x)}{2\sin(x/2)}\right| \le \frac{1}{\sin(\delta/2)}$ bị chặn đều; còn $\frac{1}{n} \downarrow 0$ đều. Theo Tiêu chuẩn Dirichlet, chuỗi **hội tụ đều** trên $[\delta, 2\pi - \delta]$.
+> 2. **Trên $(0, 2\pi)$**: Xét đuôi Cauchy từ $n+1$ đến $2n$ tại $x_n = \frac{\pi}{4n}$: $\sum_{k=n+1}^{2n} \frac{\sin(k\pi/(4n))}{k} \ge n \cdot \frac{\sin(\pi/4)}{2n} = \frac{\sqrt{2}}{4} \not\to 0$. Vậy **không hội tụ đều** trên $(0, 2\pi)$.
+
+### Bài 9 (⭐⭐⭐ — Putnam / Berkeley): Hội tụ đều của $f_n(x) = \left(1 + \frac{x}{n}\right)^n$ trên $[0, M]$
+**Đề bài**: Chứng minh $f_n(x) = \left(1 + \frac{x}{n}\right)^n$ hội tụ đều về $e^x$ trên mọi đoạn $[0, M]$, nhưng **không** hội tụ đều trên $[0, \infty)$.
+
+> [!hint]- Hướng dẫn
+> 1. Trên $[0, M]$: theo BĐT Bernoulli / AM-GM, $f_n(x)$ tăng đơn điệu theo $n$ và liên tục, hội tụ điểm về $e^x$ liên tục $\implies$ theo Định lý Dini, hội tụ đều trên $[0, M]$.
+> 2. Trên $[0, \infty)$: chọn $x_n = n$, ta có $e^n - (1 + 1)^n = e^n - 2^n \to +\infty \implies \sup_{x \ge 0} |e^x - f_n(x)| = \infty$.
+
+### Bài 10 (⭐⭐⭐⭐ — IMC 2017): Hội tụ đều của dãy đa thức và bảo toàn tính đơn điệu
+**Đề bài**: Cho dãy hàm khả vi $f_n: [0, 1] \to \mathbb{R}$ thỏa $f_n(0) = 0$ và $f_n' \rightrightarrows g$ trên $[0, 1]$. Chứng minh $f_n$ hội tụ đều về $f(x) = \int_0^x g(t)\,dt$ trên $[0, 1]$.
+
+> [!hint]- Hướng dẫn
+> 1. Với mọi $x \in [0, 1]$: $|f_n(x) - f(x)| = \left|\int_0^x (f_n'(t) - g(t))\,dt\right| \le \int_0^1 |f_n'(t) - g(t)|\,dt \le \sup_{t \in [0,1]} |f_n'(t) - g(t)|$.
+> 2. Lấy $\sup_{x \in [0,1]}$ hai vế: $\|f_n - f\|_\infty \le \|f_n' - g\|_\infty \to 0$.
+
+### Bài 11 (⭐⭐⭐⭐ — Định lý Pólya / OLP): Dãy hàm đơn điệu hội tụ điểm về hàm liên tục
+**Đề bài**: Cho $f_n: [a, b] \to \mathbb{R}$ là dãy hàm **tăng** (không cần giả thiết liên tục!) hội tụ điểm về hàm **liên tục** $f$ trên $[a, b]$. Chứng minh $f_n \rightrightarrows f$ trên $[a, b]$.
+
+> [!hint]- Hướng dẫn
+> 1. Vì $f$ liên tục đều trên $[a, b]$, với mọi $\varepsilon > 0$ chia $[a, b]$ thành $m$ đoạn bởi $a = x_0 < x_1 < \dots < x_m = b$ sao cho $f(x_k) - f(x_{k-1}) < \varepsilon/2$.
+> 2. Chọn $N$ đủ lớn sao cho $|f_n(x_k) - f(x_k)| < \varepsilon/2$ với mọi $k = 0, \dots, m$ và mọi $n \ge N$.
+> 3. Với $x \in [x_{k-1}, x_k]$, dùng tính tăng của $f_n$ và $f$:
+>    $f_n(x) - f(x) \le f_n(x_k) - f(x_{k-1}) = (f_n(x_k) - f(x_k)) + (f(x_k) - f(x_{k-1})) < \varepsilon$, tương tự chặn dưới $> -\varepsilon$.
+
+### Bài 12 (⭐⭐⭐⭐ — Berkeley): Tính $C^\infty$ của hàm Zeta Riemann $\zeta(x) = \sum_{n=1}^\infty n^{-x}$ trên $(1, \infty)$
+**Đề bài**: Chứng minh $\zeta(x) = \sum_{n=1}^\infty \frac{1}{n^x}$ khả vi vô hạn lần trên $(1, \infty)$ và $\zeta^{(k)}(x) = (-1)^k \sum_{n=1}^\infty \frac{(\ln n)^k}{n^x}$.
+
+> [!hint]- Hướng dẫn
+> 1. Cố định $a > 1$. Trên $[a, \infty)$, với mọi $k \ge 1$, đặt $\varepsilon = (a - 1)/2 > 0$.
+> 2. Vì $\lim_{n\to\infty} \frac{(\ln n)^k}{n^\varepsilon} = 0$, tồn tại hằng số $C_k$ sao cho $\frac{(\ln n)^k}{n^x} \le \frac{(\ln n)^k}{n^a} \le \frac{C_k}{n^{1+\varepsilon}}$.
+> 3. Theo Weierstrass M-test, chuỗi đạo hàm cấp $k$ hội tụ đều trên $[a, \infty)$ với mọi $a > 1 \implies$ quy nạp theo $k$ suy ra $\zeta \in C^\infty(1, \infty)$.
+
 ## 3. BẢNG PHÂN LOẠI KIỂU BÀI (ĐỂ NHẬN DIỆN NHANH)
 
 | Kiểu bài | Đặc điểm nhận dạng | Công cụ chính | Mức độ |

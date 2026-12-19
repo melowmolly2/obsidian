@@ -115,6 +115,64 @@ related:
 >
 ---
 
+---
+
+## 2B. BÀI TẬP MỞ RỘNG (AHLFORS, BERKELEY, PUTNAM & IMC)
+
+### Bài 6 (⭐⭐⭐ — Ahlfors / Berkeley): Tích phân lượng giác $\int_0^{2\pi} \frac{d\theta}{a + b\cos\theta}$ ($a > |b| > 0$)
+**Đề bài**: Dùng định lý thặng dư chứng minh $\int_0^{2\pi} \frac{d\theta}{a + b\cos\theta} = \frac{2\pi}{\sqrt{a^2 - b^2}}$ với $a > b > 0$.
+
+> [!hint]- Hướng dẫn
+> 1. Đặt $z = e^{i\theta}$ ($|z| = 1$), $\cos\theta = \frac{z + z^{-1}}{2}$, $d\theta = \frac{dz}{iz}$.
+> 2. Tích phân thành $\frac{2}{bi} \oint_{|z|=1} \frac{dz}{z^2 + \frac{2a}{b}z + 1}$.
+> 3. Mẫu có 2 nghiệm $z_\pm = \frac{-a \pm \sqrt{a^2-b^2}}{b}$, trong đó chỉ có $z_+ = \frac{-a + \sqrt{a^2-b^2}}{b}$ nằm trong đĩa đơn vị $|z| < 1$.
+> 4. Tính $\operatorname{Res}(f, z_+) = \frac{1}{z_+ - z_-} = \frac{b}{2\sqrt{a^2-b^2}} \implies I = 2\pi i \cdot \frac{2}{bi} \cdot \frac{b}{2\sqrt{a^2-b^2}} = \frac{2\pi}{\sqrt{a^2-b^2}}$.
+
+### Bài 7 (⭐⭐⭐ — Berkeley): Tích phân Fresnel / Bổ đề Jordan $\int_0^\infty \frac{\cos(ax)}{x^2 + b^2}\,dx$
+**Đề bài**: Tính $I = \int_{-\infty}^{\infty} \frac{\cos(ax)}{x^2 + b^2}\,dx$ với $a > 0, b > 0$.
+
+> [!hint]- Hướng dẫn
+> 1. Xét $f(z) = \frac{e^{iaz}}{z^2 + b^2}$ trên nửa đường tròn trên $C_R$ bán kính $R > b$.
+> 2. Cực đơn duy nhất trong nửa mặt phẳng trên là $z = ib$ với $\operatorname{Res}(f, ib) = \frac{e^{-ab}}{2ib}$.
+> 3. Theo Bổ đề Jordan, tích phân trên cung tròn $\to 0$ khi $R \to \infty$.
+> 4. Lấy phần thực: $I = \operatorname{Re}\left(2\pi i \cdot \frac{e^{-ab}}{2ib}\right) = \frac{\pi e^{-ab}}{b}$.
+
+### Bài 8 (⭐⭐⭐⭐ — Ahlfors): Tích phân có điểm rẽ nhánh $\int_0^\infty \frac{x^{\alpha - 1}}{1 + x}\,dx$ ($0 < \alpha < 1$)
+**Đề bài**: Bằng đường cong lỗ khóa (Keyhole Contour), chứng minh công thức phản xạ Euler:
+$$ \int_0^\infty \frac{x^{\alpha - 1}}{1 + x}\,dx = \frac{\pi}{\sin(\pi\alpha)} \quad (0 < \alpha < 1) $$
+
+> [!hint]- Hướng dẫn
+> 1. Chọn nhánh cắt dọc tia dương $[0, \infty)$ với $\arg z \in (0, 2\pi)$, xét $f(z) = \frac{z^{\alpha-1}}{1+z}$.
+> 2. Cực đơn duy nhất tại $z = -1 = e^{i\pi}$ có $\operatorname{Res}(f, -1) = e^{i\pi(\alpha-1)} = -e^{i\pi\alpha}$.
+> 3. Khi $R \to \infty, \varepsilon \to 0$, tích phân trên hai đường tròn tiến về $0$, còn hai bờ nhánh cắt cho $(1 - e^{2\pi i \alpha}) I$.
+> 4. Do đó $(1 - e^{2\pi i \alpha}) I = -2\pi i e^{i\pi\alpha} \implies I = \frac{2\pi i}{e^{i\pi\alpha} - e^{-i\pi\alpha}} = \frac{\pi}{\sin(\pi\alpha)}$.
+
+### Bài 9 (⭐⭐⭐⭐ — Berkeley / Putnam): Tính tổng chuỗi vô hạn bằng hàm $\pi \cot(\pi z)$
+**Đề bài**: Dùng định lý thặng dư cho $g(z) = \frac{\pi \cot(\pi z)}{z^2}$ trên hình vuông $C_N$ cạnh $2N+1$, chứng minh $\sum_{n=1}^\infty \frac{1}{n^2} = \frac{\pi^2}{6}$.
+
+> [!hint]- Hướng dẫn
+> 1. Trên biên $C_N$, $|\cot(\pi z)|$ bị chặn đều bởi hằng số $M$, nên $\left|\oint_{C_N} g(z)\,dz\right| \le \frac{8\pi M (2N+1)}{(N+1/2)^2} \to 0$.
+> 2. Tại $z = n \in \mathbb{Z}\setminus\{0\}$: $\operatorname{Res}(g, n) = \frac{1}{n^2}$.
+> 3. Tại $z = 0$: $\pi \cot(\pi z) = \frac{1}{z} - \frac{\pi^2}{3}z + O(z^3) \implies \operatorname{Res}(g, 0) = -\frac{\pi^2}{3}$.
+> 4. Tổng thặng dư bằng $0 \implies -\frac{\pi^2}{3} + 2\sum_{n=1}^\infty \frac{1}{n^2} = 0 \implies \sum_{n=1}^\infty \frac{1}{n^2} = \frac{\pi^2}{6}$.
+
+### Bài 10 (⭐⭐⭐ — Berkeley): Định lý Rouché đếm nghiệm trong đĩa đơn vị
+**Đề bài**: Tìm số nghiệm của phương trình $z^5 + 4z^2 + z + 1 = 0$ nằm trong hình vành khăn $1 < |z| < 2$.
+
+> [!hint]- Hướng dẫn
+> 1. Trên $|z| = 1$: chọn $f(z) = 4z^2$ và $g(z) = z^5 + z + 1$. Ta có $|g(z)| \le 3 < 4 = |f(z)| \implies$ có đúng **2 nghiệm** trong $|z| < 1$.
+> 2. Trên $|z| = 2$: chọn $f(z) = z^5$ ($|f| = 32$) và $g(z) = 4z^2 + z + 1$ ($|g| \le 16 + 2 + 1 = 19 < 32$) $\implies$ có đủ **5 nghiệm** trong $|z| < 2$.
+> 3. Không có nghiệm trên $|z| = 1$ (vì $|f| > |g|$). Vậy có $5 - 2 = 3$ nghiệm trong $1 < |z| < 2$.
+
+### Bài 11 (⭐⭐⭐⭐ — IMC): Tích phân có cực trên trục thực (Principal Value) $\int_0^\infty \frac{\sin x}{x}\,dx$
+**Đề bài**: Dùng nửa đường tròn có vết lõm quanh $z = 0$ (Indented Contour), chứng minh $\int_0^\infty \frac{\sin x}{x}\,dx = \frac{\pi}{2}$.
+
+> [!hint]- Hướng dẫn
+> 1. Xét $f(z) = \frac{e^{iz}}{z}$ trên nửa đường tròn lớn $C_R$ khoét nửa đường tròn nhỏ $\gamma_\varepsilon$ (chạy cùng chiều kim đồng hồ) quanh $0$.
+> 2. Trong miền không có cực nào nên tổng tích phân bằng $0$. Khi $R \to \infty$, $\int_{C_R} \to 0$ (Bổ đề Jordan).
+> 3. Khi $\varepsilon \to 0$: $\int_{\gamma_\varepsilon} \frac{e^{iz}}{z}\,dz \to -\pi i \operatorname{Res}(f, 0) = -\pi i$.
+> 4. Lấy phần ảo: $2\int_0^\infty \frac{\sin x}{x}\,dx - \pi = 0 \implies \int_0^\infty \frac{\sin x}{x}\,dx = \frac{\pi}{2}$.
+
 ## 3. BẢNG PHÂN LOẠI DẠNG TOÁN VÀ CHIẾN LƯỢC TỐI ƯU
 
 | STT | Dạng toán | Contour nhận diện | Biểu thức thặng dư cần tính |

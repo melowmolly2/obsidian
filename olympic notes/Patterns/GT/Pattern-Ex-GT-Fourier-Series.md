@@ -111,6 +111,60 @@ $$ \int_0^{2\pi} |f(x)|^2 dx \le \int_0^{2\pi} |f'(x)|^2 dx $$
 >
 ---
 
+---
+
+## 2B. BÀI TẬP MỞ RỘNG (STEIN–SHAKARCHI, PUTNAM, IMC & BERKELEY)
+
+### Bài 6 (⭐⭐⭐ — Stein & Shakarchi): Đẳng thức Parseval tính $\sum_{n=1}^\infty \frac{1}{n^4} = \frac{\pi^4}{90}$
+**Đề bài**: Khai triển chuỗi Fourier của $f(x) = x^2$ trên $[-\pi, \pi]$ rồi áp dụng đẳng thức Parseval để chứng minh $\sum_{n=1}^\infty \frac{1}{n^4} = \frac{\pi^4}{90}$.
+
+> [!hint]- Hướng dẫn
+> 1. Vì $f$ chẵn: $a_0 = \frac{2}{\pi}\int_0^\pi x^2\,dx = \frac{2\pi^2}{3}$, và $a_n = \frac{2}{\pi}\int_0^\pi x^2\cos(nx)\,dx = \frac{4(-1)^n}{n^2}$ ($b_n = 0$).
+> 2. Áp dụng Parseval: $\frac{1}{\pi}\int_{-\pi}^\pi x^4\,dx = \frac{a_0^2}{2} + \sum_{n=1}^\infty a_n^2 \iff \frac{2\pi^4}{5} = \frac{2\pi^4}{9} + 16\sum_{n=1}^\infty \frac{1}{n^4}$.
+> 3. Rút gọn: $16\sum \frac{1}{n^4} = \frac{8\pi^4}{45} \implies \sum_{n=1}^\infty \frac{1}{n^4} = \frac{\pi^4}{90}$.
+
+### Bài 7 (⭐⭐⭐ — Putnam / BĐT Wirtinger): Bất đẳng thức Wirtinger $\int_0^{2\pi} f^2 \le \int_0^{2\pi} (f')^2$
+**Đề bài**: Cho $f \in C^1(\mathbb{R})$ tuần hoàn chu kỳ $2\pi$ thỏa mãn $\int_0^{2\pi} f(x)\,dx = 0$. Chứng minh $\int_0^{2\pi} f(x)^2\,dx \le \int_0^{2\pi} f'(x)^2\,dx$. Khi nào dấu bằng xảy ra?
+
+> [!hint]- Hướng dẫn
+> 1. Khai triển Fourier phức $f(x) \sim \sum_{n \in \mathbb{Z}} c_n e^{inx}$. Điều kiện trung bình $0 \implies c_0 = 0$.
+> 2. Hệ số Fourier của $f'$ là $c_n(f') = in c_n$.
+> 3. Theo Parseval: $\frac{1}{2\pi}\int_0^{2\pi} |f'|^2 = \sum_{n \neq 0} n^2 |c_n|^2 \ge \sum_{n \neq 0} |c_n|^2 = \frac{1}{2\pi}\int_0^{2\pi} |f|^2$.
+> 4. Dấu bằng $\iff c_n = 0\;\forall |n| \ge 2 \iff f(x) = a\cos x + b\sin x$.
+
+### Bài 8 (⭐⭐⭐⭐ — Stein & Shakarchi): Bất đẳng thức Đẳng chu (Isoperimetric Inequality) qua chuỗi Fourier
+**Đề bài**: Cho đường cong kín trơn đơn $\gamma$ độ dài $L = 2\pi$ bao quanh diện tích $A$. Tham số hóa theo độ dài cung $s \in [0, 2\pi]$ sao cho $(x'(s))^2 + (y'(s))^2 = 1$. Dùng chuỗi Fourier chứng minh $A \le \pi$ (tức tổng quát $L^2 \ge 4\pi A$).
+
+> [!hint]- Hướng dẫn
+> 1. Đặt $z(s) = x(s) + iy(s) \sim \sum_{n\in\mathbb{Z}} c_n e^{ins}$. Khi đó $1 = |z'(s)|^2 \implies \sum_{n\in\mathbb{Z}} n^2 |c_n|^2 = 1$.
+> 2. Theo công thức Green, diện tích $A = \frac{1}{2}\int_0^{2\pi} (xy' - yx')\,ds = \pi \sum_{n\in\mathbb{Z}} n |c_n|^2$.
+> 3. Vì $n \le n^2$ với mọi $n \in \mathbb{Z}$, suy ra $A = \pi \sum n|c_n|^2 \le \pi \sum n^2|c_n|^2 = \pi$. Dấu bằng khi chỉ $c_1 \neq 0$ (đường tròn).
+
+### Bài 9 (⭐⭐⭐ — Berkeley): Bổ đề Riemann–Lebesgue và tốc độ suy giảm hệ số Fourier
+**Đề bài**: Cho $f \in C^k(\mathbb{R})$ tuần hoàn chu kỳ $2\pi$. Chứng minh $|\hat{f}(n)| = o(|n|^{-k})$ khi $|n| \to \infty$.
+
+> [!hint]- Hướng dẫn
+> 1. Tích phân từng phần $k$ lần (số hạng biên triệt tiêu do tính tuần hoàn): $\widehat{f^{(k)}}(n) = (in)^k \hat{f}(n)$.
+> 2. Do $f^{(k)}$ liên tục (khả tích trên $[-\pi, \pi]$), theo Bổ đề Riemann–Lebesgue thì $\widehat{f^{(k)}}(n) \to 0$ khi $|n| \to \infty$.
+> 3. Suy ra $|n|^k |\hat{f}(n)| \to 0 \implies |\hat{f}(n)| = o(|n|^{-k})$.
+
+### Bài 10 (⭐⭐⭐ — IMC): Hiện tượng Gibbs cho hàm bước vuông
+**Đề bài**: Xét hàm lẻ chu kỳ $2\pi$ với $f(x) = 1$ trên $(0, \pi)$ và tổng riêng Fourier $S_{2N-1}(x) = \frac{4}{\pi}\sum_{k=1}^N \frac{\sin((2k-1)x)}{2k-1}$. Tính $\lim_{N\to\infty} S_{2N-1}\left(\frac{\pi}{2N}\right)$ để thấy hiện tượng vọt lố (Gibbs).
+
+> [!hint]- Hướng dẫn
+> 1. Tại $x_N = \frac{\pi}{2N}$, viết $S_{2N-1}(x_N) = \frac{2}{\pi} \sum_{k=1}^N \frac{\sin\left(\frac{(2k-1)\pi}{2N}\right)}{\frac{(2k-1)\pi}{2N}} \cdot \frac{\pi}{N}$.
+> 2. Nhận dạng đây là tổng Riemann trung điểm trên $[0, \pi]$ của hàm $\frac{\sin t}{t}$.
+> 3. Giới hạn bằng $\frac{2}{\pi}\int_0^\pi \frac{\sin t}{t}\,dt \approx 1.17898 > 1$ (vọt lố xấp xỉ $8.95\%$ chiều cao bước nhảy!).
+
+### Bài 11 (⭐⭐⭐⭐ — Putnam 2000): Chuỗi Fourier của $f(x) = e^{ax}$ và công thức tổng $\sum_{n=1}^\infty \frac{1}{n^2 + a^2}$
+**Đề bài**: Khai triển Fourier phức cho $f(x) = e^{ax}$ ($a > 0$) trên $[-\pi, \pi]$ để chứng minh:
+$$ \sum_{n=1}^\infty \frac{1}{n^2 + a^2} = \frac{\pi}{2a}\coth(\pi a) - \frac{1}{2a^2} $$
+
+> [!hint]- Hướng dẫn
+> 1. Tính $c_n = \frac{1}{2\pi}\int_{-\pi}^\pi e^{(a - in)x}\,dx = \frac{(-1)^n \sinh(\pi a)}{\pi(a - in)}$.
+> 2. Tại $x = \pi$ (điểm gián đoạn), theo Định lý Dirichlet chuỗi hội tụ về trung bình hai phía $\frac{e^{\pi a} + e^{-\pi a}}{2} = \cosh(\pi a)$.
+> 3. Thay $x = \pi$ ($e^{in\pi} = (-1)^n$): $\cosh(\pi a) = \frac{\sinh(\pi a)}{\pi}\sum_{n=-\infty}^\infty \frac{1}{a - in} = \frac{\sinh(\pi a)}{\pi}\left(\frac{1}{a} + \sum_{n=1}^\infty \frac{2a}{n^2 + a^2}\right)$, rút ra đpcm.
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Dạng bài tập | Công cụ lý thuyết cốt lõi | Kỹ năng biến đổi đại số |

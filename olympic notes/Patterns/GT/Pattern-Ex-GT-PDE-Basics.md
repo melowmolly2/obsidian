@@ -116,6 +116,51 @@ $$ \begin{cases} \Delta u = 0 & (r < 2, 0 \le \theta < 2\pi) \\ u(2, \theta) = 3
 >
 ---
 
+---
+
+## 2B. BÀI TẬP MỞ RỘNG (EVANS, STRAUSS & BERKELEY)
+
+### Bài 6 (⭐⭐⭐ — Strauss): Công thức D'Alembert cho phương trình sóng 1D
+**Đề bài**: Giải bài toán Cauchy cho phương trình truyền sóng $u_{tt} = c^2 u_{xx}$ ($x \in \mathbb{R}, t > 0$) với $u(x, 0) = \sin x$ và $u_t(x, 0) = \cos x$.
+
+> [!hint]- Hướng dẫn
+> 1. Áp dụng công thức D'Alembert: $u(x, t) = \frac{1}{2}[\phi(x+ct) + \phi(x-ct)] + \frac{1}{2c}\int_{x-ct}^{x+ct} \psi(s)\,ds$.
+> 2. Thay $\phi(x) = \sin x, \psi(x) = \cos x$:
+>    $u(x, t) = \frac{\sin(x+ct)+\sin(x-ct)}{2} + \frac{\sin(x+ct)-\sin(x-ct)}{2c} = \sin x \cos(ct) + \frac{1}{c}\cos x \sin(ct)$.
+
+### Bài 7 (⭐⭐⭐ — Evans / Strauss): Phương pháp Năng lượng chứng minh tính duy nhất cho phương trình sóng
+**Đề bài**: Cho $u \in C^2([0, L] \times [0, T])$ thỏa $u_{tt} - c^2 u_{xx} = 0$, điều kiện biên $u(0, t) = u(L, t) = 0$ và điều kiện đầu $u(x, 0) = u_t(x, 0) = 0$. Chứng minh $u \equiv 0$.
+
+> [!hint]- Hướng dẫn
+> 1. Xét hàm năng lượng $E(t) = \frac{1}{2}\int_0^L (u_t^2 + c^2 u_x^2)\,dx \ge 0$.
+> 2. Đạo hàm theo $t$ và tích phân từng phần (số hạng biên triệt tiêu do $u_t(0, t) = u_t(L, t) = 0$):
+>    $E'(t) = \int_0^L (u_t u_{tt} + c^2 u_x u_{xt})\,dx = \int_0^L u_t(u_{tt} - c^2 u_{xx})\,dx = 0$.
+> 3. Do đó $E(t) = E(0) = 0 \implies u_t \equiv 0, u_x \equiv 0 \implies u \equiv \text{const} = u(0, 0) = 0$.
+
+### Bài 8 (⭐⭐⭐ — Evans): Nguyên lý Cực đại & Tính duy nhất cho phương trình nhiệt 1D
+**Đề bài**: Cho $u$ giải phương trình nhiệt $u_t - k u_{xx} = 0$ ($k > 0$) trên $[0, L] \times [0, T]$ với $u(0, t) = u(L, t) = 0$. Chứng minh $\int_0^L u(x, t)^2\,dx$ là hàm giảm theo $t$, từ đó suy ra tính duy nhất nghiệm.
+
+> [!hint]- Hướng dẫn
+> 1. Đặt $E(t) = \frac{1}{2}\int_0^L u(x, t)^2\,dx$.
+> 2. $E'(t) = \int_0^L u u_t\,dx = k\int_0^L u u_{xx}\,dx = -k\int_0^L u_x^2\,dx \le 0$ (tích phân từng phần, biên bằng $0$).
+> 3. Nếu $u_1, u_2$ cùng thỏa bài toán thì $w = u_1 - u_2$ có $E(0) = 0$ và $0 \le E(t) \le E(0) = 0 \implies w \equiv 0$.
+
+### Bài 9 (⭐⭐⭐ — Strauss): Tách biến giải phương trình Laplace trên hình chữ nhật / đĩa tròn
+**Đề bài**: Giải phương trình Laplace $\Delta u = u_{rr} + \frac{1}{r}u_r + \frac{1}{r^2}u_{\theta\theta} = 0$ trong đĩa đơn vị $r < 1$ với điều kiện biên $u(1, \theta) = 3 + 2\cos\theta - 5\sin(2\theta)$.
+
+> [!hint]- Hướng dẫn
+> 1. Nghiệm điều hòa bị chặn trong đĩa đơn vị có dạng chuỗi Fourier: $u(r, \theta) = a_0 + \sum_{n=1}^\infty r^n (a_n \cos n\theta + b_n \sin n\theta)$.
+> 2. Đồng nhất hệ số tại $r = 1$: $a_0 = 3, a_1 = 2, b_2 = -5$, các hệ số khác bằng $0$.
+> 3. **Nghiệm duy nhất**: $u(r, \theta) = 3 + 2r\cos\theta - 5r^2\sin(2\theta)$ (hay $u(x, y) = 3 + 2x - 10xy$).
+
+### Bài 10 (⭐⭐⭐⭐ — Evans): Phương pháp Đặc trưng giải PDE vận chuyển phi tuyến (Phương trình Burgers)
+**Đề bài**: Dùng phương pháp đường đặc trưng giải phương trình vận chuyển $u_t + c u_x + \lambda u = 0$ với $u(x, 0) = g(x)$ ($c, \lambda \in \mathbb{R}$), và giải thích hiện tượng tạo sóng sốc (shock) ở phương trình Burgers $u_t + u u_x = 0$.
+
+> [!hint]- Hướng dẫn
+> 1. Dọc đường đặc trưng $x(t) = x_0 + ct$: $\frac{d}{dt}u(x(t), t) = -\lambda u \implies u(x(t), t) = g(x_0)e^{-\lambda t}$.
+> 2. Thế $x_0 = x - ct$: $u(x, t) = e^{-\lambda t} g(x - ct)$.
+> 3. Với Burgers $u_t + u u_x = 0$, $u$ không đổi dọc đường thẳng $x = x_0 + g(x_0)t$. Nếu $g'(x_0) < 0$ tại điểm nào đó, các đường đặc trưng sẽ cắt nhau tại thời điểm sớm nhất $t^* = \frac{-1}{\min g'(x_0)}$, tạo ra sóng sốc (gián đoạn).
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Dạng bài tập | Công cụ lý thuyết cốt lõi | Kỹ năng biến đổi đại số |
