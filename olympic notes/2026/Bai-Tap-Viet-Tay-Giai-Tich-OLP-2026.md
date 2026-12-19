@@ -207,3 +207,249 @@ $$2c f(c) = \int_{2026}^c f(x)\,dx.$$
 
 ### Câu 11
 Cho $f$ liên tục trên $[0, a]$, khả vi trên $(0, a)$ sao cho $f(a) = 0$. Chứng minh tồn tại $c \in (0, a)$ để $f'(c) = f(c)\left(1 - \frac{1}{c}\right)$.
+
+
+---
+
+## PHẦN 4: PHÉP TÍNH TÍCH PHÂN HÀM MỘT BIẾN
+
+*(Nguồn: Trang 8, 7, 5, 6)*
+
+### Câu 1
+Tính tích phân:
+$$\int_0^{\pi/2} \frac{\alpha\sin x + \beta\cos x}{\alpha\cos x + \beta\sin x}\,dx \quad \text{với } \alpha \ge \beta > 0.$$
+
+### Câu 2
+Cho $f \in C^2[-1, 1]$ (khả vi liên tục đến cấp 2) với $f(0) = 0$. Chứng minh rằng:
+$$\int_{-1}^1 \bigl(f''(x)\bigr)^2\,dx \ge 10\left[\int_{-1}^1 f(x)\,dx\right]^2.$$
+
+### Câu 3
+Cho $f$ liên tục trên $[0, 1]$ với $\max_{x \in [0, 1]} f(x) = 2$, $\min_{x \in [0, 1]} f(x) = \frac{1}{2}$. Chứng minh rằng:
+$$\int_0^1 f(x)\,dx \cdot \int_0^1 \frac{1}{f(x)}\,dx \le \frac{25}{8}.$$
+*(Ghi chú: Bản viết tay ghi dấu giữa hai tích phân trông như `-` hoặc `·`; theo bất đẳng thức Kantorovich với $M = 2, m = \frac{1}{2}$ ta có $\int_0^1 f \cdot \int_0^1 \frac{1}{f} \le \frac{(M+m)^2}{4Mm} = \frac{25}{16} < \frac{25}{8}$.)*
+
+### Câu 4
+Cho hàm $f \in C^1([a, b])$, $f(a) \ge 0$, $f'(x) \ge (t - 2)(x - a)^{t - 3}$ với mọi $x \in [a, b]$, $t \ge 3$. Chứng minh rằng:
+$$\left(\int_a^b f(x)\,dx\right)^{t - 1} \le \int_a^b [f(x)]^t\,dx.$$
+
+### Câu 5
+Giả sử $f$ khả vi liên tục trên $[0, 1]$, $f(0) = 0$ và $0 \le f'(x) \le 1$ với mọi $x \in [0, 1]$. Chứng minh rằng:
+$$\left(\int_0^1 f(x)\,dx\right)^2 \ge \int_0^1 \bigl(f(x)\bigr)^3\,dx.$$
+Cho ví dụ về $f$ mà có đẳng thức xảy ra.
+
+### Câu 6
+Cho $f: (-1, 1) \to \mathbb{R}$ khả vi đến cấp 2 sao cho $f(0) = 1$ và $f''(x) + 2f'(x) + f(x) \ge 1$ với mọi $x \in (-1, 1)$. Tìm giá trị nhỏ nhất của:
+$$\int_{-1}^1 e^x f(x)\,dx.$$
+
+### Câu 7
+Cho $f: [0, 2026] \to (0, +\infty)$ là hàm khả tích và $f(x)f(2026 - x) = 1$ với mọi $x \in [0, 2026]$. Chứng minh rằng:
+$$\int_0^{2026} f(x)\,dx \ge 2026.$$
+
+### Câu 8
+Tính tích phân:
+$$I = \int_{-\pi}^{\pi} \frac{\sin(nx)}{(1 + 2026^x)\sin x}\,dx.$$
+
+### Câu 9
+Cho $f: [0, 1] \to \mathbb{R}$ liên tục với $\int_0^1 f(x)\,dx = \int_0^1 x f(x)\,dx$. Chứng minh rằng tồn tại $c \in (0, 1)$ sao cho:
+$$c f(c) + 2026\int_0^c f(x)\,dx = 0.$$
+
+### Câu 10
+Cho $\mathcal{F}$ là lớp tất cả các hàm $f: [-1, 1] \to [0, +\infty)$ sao cho $f(-1) = f(1) = 1$ và $|f(x) - f(y)| \le 2026|x - y|$ với mọi $x, y \in [-1, 1]$.
+1. Chứng minh rằng nếu $f \in \mathcal{F}$ thì $f$ liên tục.
+2. Chứng minh rằng nếu $f \in \mathcal{F}$ thì $\int_{-1}^1 f(x)\,dx \ge \frac{1}{2026}$.
+3. Dấu bằng trong ý (2) có đạt được hay không?
+
+### Câu 11
+Chứng minh rằng:
+$$\sin x \cdot \ln\left(\frac{1 + \sin x}{1 - \sin x}\right) > 2x^2 \quad \forall x \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right) \setminus \{0\}.$$
+
+### Câu 12
+Cho $f: [0, 1] \to \mathbb{R}$ khả vi sao cho $f'$ liên tục trên $[0, 1]$ và $f(0) = 0$. Chứng minh rằng:
+$$\int_0^1 |f'(x)f(x)|\,dx \le \frac{1}{2}\int_0^1 |f'(x)|^2\,dx.$$
+
+### Câu 13
+Cho $f: [0, +\infty) \to [0, +\infty)$ liên tục. Biết tồn tại giới hạn:
+$$\lim_{x \to +\infty} f(x)\int_0^x \bigl(f(t)\bigr)^2\,dt = a \in (0, +\infty).$$
+Tìm $\lim_{x \to +\infty} \sqrt[3]{x}\,f(x)$.
+
+### Câu 14
+Cho $f$ xác định và liên tục trên $[0, 1]$ thỏa mãn $x f(y) + y f(x) \le 1$ với mọi $x, y \in [0, 1]$.
+1. Chứng minh rằng $f(x) \le \frac{1}{2x}$ với mọi $x \in (0, 1]$.
+2. Chứng minh rằng $\int_0^1 f(x)\,dx \le \frac{\pi}{4}$.
+
+### Câu 15
+Giả sử $f: [a, b] \to \mathbb{R}$ khả vi liên tục cấp 2 sao cho $f(a) \ne -f(b)$ và $\int_a^b f(x)\,dx = 0$. Tìm giá trị nhỏ nhất của:
+$$A = \frac{(b - a)^3}{\bigl(f(a) + f(b)\bigr)^2} \cdot \int_a^b \bigl(f''(x)\bigr)^2\,dx.$$
+
+### Câu 16
+Cho $f: \mathbb{R} \to [0, +\infty)$ khả vi liên tục và $f(0) = 0$. Chứng minh rằng:
+$$\int_0^1 f^3(x)\,dx \le \left(\max_{0 \le x \le 1} f'(x)\right) \cdot \left(\int_0^1 f(x)\,dx\right)^2.$$
+
+### Câu 17
+Cho $f \in C^1([0, 1])$ khả vi liên tục trên $[0, 1]$ với $f(0) = 0$ và $f'(x) > 0$ với mọi $x \in (0, 1)$. Chứng minh rằng:
+$$\int_0^1 \frac{\bigl(f(x)\bigr)^3}{\bigl(f'(x)\bigr)^2}\,dx \ge \frac{1}{9}\int_0^1 (1 - x)^2 f(x)\,dx.$$
+
+### Câu 18
+Cho $f, g$ cùng đồng biến hoặc cùng nghịch biến trên $[0, 1]$. Chứng minh rằng:
+$$\int_0^1 f(x)g(x)\,dx \ge \int_0^1 f(x)\,dx \cdot \int_0^1 g(x)\,dx.$$
+
+---
+
+## PHẦN 5: CHUỖI SỐ, DÃY HÀM VÀ CHUỖI HÀM
+
+*(Nguồn: Trang 13, 12, 11, 9, 10)*
+
+### Câu 1
+Nghiên cứu sự hội tụ và hội tụ tuyệt đối của chuỗi:
+$$\sum_{n=1}^\infty \frac{(-1)^{[n/3]}}{n}.$$
+
+### Câu 2
+Xác định xem chuỗi sau hội tụ tuyệt đối, hội tụ có điều kiện hay phân kỳ:
+$$\sum_{n=1}^\infty \frac{(-1)^{[\ln n]}}{n}.$$
+
+### Câu 3
+Nghiên cứu sự hội tụ của chuỗi:
+$$\sum_{n=1}^\infty (-1)^n \frac{\sqrt{n}}{(-1)^n + \sqrt{n}}\sin\frac{1}{\sqrt{n}}.$$
+
+### Câu 4
+Cho $a, b > 0$, xét sự hội tụ của các chuỗi:
+1. $\sum_{n=1}^\infty (-1)^n \dfrac{(\ln n)^a}{n^b}$.
+2. $\sum_{n=1}^\infty (-1)^n \dfrac{(\ln n)^{\ln n}}{n^b}$.
+
+### Câu 5
+Cho dãy $\{a_n\}$ hội tụ về $0$ và các số $a, b, c$ sao cho $a + b + c \ne 0$. Chứng minh rằng hai chuỗi $\sum_{n=1}^\infty a_n$ và $\sum_{n=1}^\infty (a a_n + b a_{n+1} + c a_{n+2})$ cùng hội tụ hoặc cùng phân kỳ.
+
+### Câu 6
+Nghiên cứu sự hội tụ của các chuỗi:
+1. $\sum_{n=1}^\infty (\cos n)^n$.
+2. $\sum_{n=1}^\infty (\sin n)^n$.
+
+### Câu 7
+Sử dụng tiêu chuẩn Dirichlet và tiêu chuẩn Abel, nghiên cứu sự hội tụ của các chuỗi:
+1. $\sum_{n=1}^\infty (-1)^n \dfrac{\sin^2 n}{n}$.
+2. $\sum_{n=1}^\infty \dfrac{\sin n}{n}\left(1 + \dfrac{1}{2} + \dots + \dfrac{1}{n}\right)$.
+3. $\sum_{n=2}^\infty \dfrac{1}{\ln^2 n}\cos\left(\pi\dfrac{n^2}{n+1}\right)$.
+4. $\sum_{n=1}^\infty \dfrac{\sin\frac{n\pi}{4}}{n^a + \sin\frac{n\pi}{4}}$, với $a > 0$.
+
+> [!info] Nhắc lại trong vở (Trang 12)
+> - **Tiêu chuẩn Abel**: Nếu $\sum b_n$ hội tụ và dãy $\{a_n\}$ đơn điệu, bị chặn thì $\sum a_n b_n$ hội tụ.
+> - **Tiêu chuẩn Dirichlet**: Nếu dãy tổng riêng $A_n = \sum_{k=1}^n a_k$ bị chặn và dãy $\{b_n\}$ đơn điệu tiến tới $0$ thì $\sum a_n b_n$ hội tụ.
+
+### Câu 8
+Chứng minh rằng giới hạn các dãy sau đều thuộc khoảng $(0, 1)$:
+1. $1 + \dfrac{1}{2} + \dots + \dfrac{1}{n} - \ln n$.
+2. $1 + \dfrac{1}{2^\alpha} + \dots + \dfrac{1}{n^\alpha} - \int_1^n \dfrac{1}{x^\alpha}\,dx$, với $0 < \alpha < 1$.
+
+### Câu 9
+Tìm chuỗi Taylor của hàm $f$ tại $0$ khi:
+1. $f(x) = \sin(x^3)$, $x \in \mathbb{R}$.
+2. $f(x) = (\sin x)^3$, $x \in \mathbb{R}$.
+3. $f(x) = \ln(1 + x + x^2)$, $x \in (-1, 1)$.
+4. $f(x) = \dfrac{e^x}{1 - x}$, $x \in (-1, 1)$.
+
+### Câu 10
+Với $|x| < 1$, thiết lập các đẳng thức:
+1. $\arcsin x = x + \sum_{n=1}^\infty \dfrac{(2n-1)!!}{(2n)!!(2n+1)} x^{2n+1}$.
+2. $\arctan x = \sum_{n=0}^\infty (-1)^n \dfrac{1}{2n+1} x^{2n+1}$.
+
+Từ đó chỉ ra rằng:
+$$\frac{\pi}{6} = \frac{1}{2} + \sum_{n=1}^\infty \frac{(2n-1)!!}{2^{2n+1}(2n)!!(2n+1)} \quad \text{và} \quad \frac{\pi}{4} = \sum_{n=0}^\infty (-1)^n \frac{1}{2n+1}.$$
+
+### Câu 11
+Tìm tổng các chuỗi:
+1. $\sum_{n=1}^\infty \dfrac{(-1)^{n+1}}{n(n+1)}$.
+2. $\sum_{n=0}^\infty \dfrac{(-1)^n n}{(2n+1)!}$.
+3. $\sum_{n=2}^\infty \dfrac{(-1)^n}{n^2 + n - 2}$.
+4. $\sum_{n=0}^\infty \dfrac{3^n(n+1)}{n!}$.
+
+### Câu 12
+Tìm miền hội tụ điểm của các chuỗi hàm:
+1. $\sum_{n=1}^\infty \dfrac{1}{1 + x^n}$, $x \ne -1$.
+2. $\sum_{n=1}^\infty \dfrac{2^n + x^n}{1 + 3^n x^n}$, $x \ne -\dfrac{1}{3}$.
+3. $\sum_{n=2}^\infty \left(\dfrac{\ln n}{n}\right)^x$.
+4. $\sum_{n=0}^\infty \sin^2\left(2\pi\sqrt{n^2 + x^2}\right)$.
+
+### Câu 13
+Nghiên cứu sự hội tụ đều trên tập $A$:
+1. $\sum_{n=1}^\infty \left(\dfrac{\pi}{2} - \arctan\bigl(n^2(1+x^2)\bigr)\right)$, $A = \mathbb{R}$.
+2. $\sum_{n=1}^\infty \dfrac{\ln(1+nx)}{n x^n}$, $A = [2, +\infty)$.
+3. $\sum_{n=1}^\infty \dfrac{n^2}{\sqrt{n!}}(x^n + x^{-n})$, $A = \left\{x \in \mathbb{R} : \dfrac{1}{2} \le |x| \le 2\right\}$.
+4. $\sum_{n=2}^\infty \ln\left(1 + \dfrac{x^2}{n\ln^2 n}\right)$, $A = (-a, a)$, $a > 0$.
+
+### Câu 14
+Xác định tính liên tục trên $[0, +\infty)$ của hàm $f$ cho bởi:
+$$f(x) = \sum_{n=1}^\infty \frac{x}{\bigl((n-1)x + 1\bigr)(nx + 1)}.$$
+
+---
+
+## PHẦN 6: KHÔNG GIAN MÊTRIC
+
+*(Nguồn: Trang 4, 1, 2, 3)*
+
+### Câu 1
+Cho $(X, \rho)$ là một không gian mêtric và $A \subset X$. Với $x \in X$, ký hiệu $\rho(x, A) = \inf_{y \in A} \rho(x, y)$. Chứng minh rằng:
+1. Nếu $A$ đóng thì $\rho(x, A) = 0 \iff x \in A$.
+2. Với mọi $\varepsilon > 0$, tập $\{x \in X : \rho(x, A) < \varepsilon\}$ là tập mở và tập $\{x \in X : \rho(x, A) \le \varepsilon\}$ là tập đóng.
+
+### Câu 2
+Cho $F_1, F_2$ là hai tập đóng, rời nhau trong không gian mêtric $(X, \rho)$. Chứng minh rằng:
+1. Tập $G = \{x \in X : \rho(x, F_1) < \rho(x, F_2)\}$ là tập mở thỏa mãn $F_1 \subset G$ và $\overline{G} \cap F_2 = \emptyset$.
+2. Tồn tại hai tập mở $G_1, G_2$ sao cho $F_1 \subset G_1$, $F_2 \subset G_2$ và $G_1 \cap G_2 = \emptyset$.
+
+### Câu 3
+Xét $X$ là tập các dãy số thực $x = (x_1, x_2, \dots, x_n, \dots)$ sao cho $x_n \to 0$ *(ghi chú: bản viết tay ghi nhầm thành $x_n \to \infty$, nhưng thực chất là không gian $c_0$ để $\max_n |x_n - y_n|$ tồn tại)*. Chứng minh rằng $\rho(x, y) = \max_n |x_n - y_n|$ là một mêtric trong $X$ và với nó $X$ là không gian đủ.
+
+### Câu 4
+Cho $X$ là không gian các hàm $f(x)$ liên tục trên $\mathbb{R}$ và $f(x) = 0$ với mọi $x$ nằm ngoài một đoạn hữu hạn nào đó (tùy thuộc vào $f$). Chứng minh rằng với mêtric $\rho(f, g) = \sup_{x \in \mathbb{R}} |f(x) - g(x)|$ thì $X$ không là không gian đủ.
+
+### Câu 5
+Xét $C([a, b])$ là không gian các hàm liên tục trên $[a, b]$.
+1. Xét $\rho(f, g) = \sup_{x \in [a, b]} |f(x) - g(x)|$ với mọi $f, g \in C([a, b])$. Chứng minh rằng $\rho$ là một mêtric trên $C([a, b])$ và với nó $C([a, b])$ là không gian mêtric đủ.
+2. Xét $\hat{\rho}(f, g) = \left(\int_a^b |f(x) - g(x)|^2\,dx\right)^{1/2}$ *(ghi chú: bản viết tay ghi $\int_a^b |f(x) - g(x)|^2\,dx$, thiếu căn bậc hai của chuẩn $L^2$)*. Chứng minh rằng $\hat{\rho}$ là một mêtric trên $C([a, b])$ và với nó $C([a, b])$ không phải là không gian đủ.
+3. Xét ánh xạ đồng nhất $\mathrm{id}: (C([a, b]), \rho) \to (C([a, b]), \hat{\rho})$, $f \mapsto f$. Chứng minh rằng $\mathrm{id}$ là một ánh xạ liên tục.
+
+### Câu 6
+Cho một ánh xạ liên tục $f: X \to Y$ giữa hai không gian mêtric và $K \subset X$ là tập compact. Chứng minh rằng $f(K) \subset Y$ cũng là tập compact.
+
+- **Câu 6'**: Cho $f: \mathbb{R} \to \mathbb{R}$ liên tục. Chứng minh rằng $f([0, 1])$ là một tập compact trên $\mathbb{R}$.
+
+### Câu 7
+Chứng minh rằng nếu $f$ liên tục trên tập $M$ compact thì $f$ liên tục đều trên $M$.
+
+- **Câu 7'**: Cho $f: [0, 1] \to \mathbb{R}$ liên tục. Chứng minh rằng $f$ liên tục đều trên $[0, 1]$.
+
+### Câu 8
+Cho $A, B$ là hai tập con khác rỗng của không gian mêtric $(X, d)$. Đặt $f(x) = d(x, A) - d(x, B)$.
+1. Chứng minh $f(x)$ là một hàm liên tục trên $X$.
+2. Chứng minh tập $E = \{x \in X \mid d(x, A) = d(x, B)\}$ là tập đóng.
+3. Giả sử $A \cap \overline{B} = \overline{A} \cap B = \emptyset$. Chứng minh rằng tồn tại hai tập mở $U, V$ thỏa mãn $U \supset A$, $V \supset B$ và $U \cap V = \emptyset$.
+
+### Câu 9
+Chứng minh rằng:
+1. $\rho(x, y) = |\sin(x - y)|$ là một mêtric trên $[0, 1]$ nhưng không là mêtric trên $\mathbb{R}$.
+2. $\rho(x, y) = |\arctan x - \arctan y|$ là một mêtric trên $\mathbb{R}$.
+
+### Câu 10
+Cho $\{u_n\}$ là một dãy số thực thỏa mãn $u_n \ge 0$ và $u_n \to 0$. Chứng minh rằng tồn tại vô số chỉ số $n$ sao cho với mọi $m \ge n$ ta có $u_n \ge u_m$.
+
+### Câu 11
+Cho $\{x_n\}$ là một dãy trong không gian mêtric $X$. Chứng minh rằng nếu các dãy con $\{x_{2n}\}$, $\{x_{2n+1}\}$, $\{x_{3n}\}$ đều hội tụ thì dãy $\{x_n\}$ cũng hội tụ.
+
+### Câu 12
+Trong không gian $\bigl(C([0, 1]), \rho\bigr)$ với $\rho(f, g) = \sup_{x \in [0, 1]} |f(x) - g(x)|$, khảo sát sự hội tụ của các dãy hàm:
+1. $x_n(t) = t^n$.
+2. $x_n(t) = \dfrac{\sin(nt)}{n}$.
+
+### Câu 13
+Trong không gian mêtric $(X, \rho)$:
+1. Chứng minh rằng với mỗi tập đóng $F$, luôn tồn tại dãy tập mở $\{G_n\}$ sao cho $F = \bigcap_{n=1}^\infty G_n$.
+2. Chứng minh rằng với mỗi tập mở $G$, luôn tồn tại dãy tập đóng $\{F_n\}$ sao cho $G = \bigcup_{n=1}^\infty F_n$.
+
+### Câu 14
+Trên $\mathbb{R}$ xét $d_1(x, y) = |\arctan x - \arctan y|$ và $d_2(x, y) = |e^x - e^y|$.
+1. Chứng minh rằng $d_1, d_2$ là các mêtric trên $\mathbb{R}$.
+2. Chứng minh rằng $(\mathbb{R}, d_1)$ và $(\mathbb{R}, d_2)$ là các không gian mêtric không đầy đủ.
+
+### Câu 15
+Cho $f: \mathbb{R} \to \mathbb{R}$ là hàm liên tục đều. Chứng minh rằng tồn tại các hằng số $\alpha, \beta \ge 0$ sao cho với mọi $x \in \mathbb{R}$ ta có:
+$$|f(x)| \le \alpha |x| + \beta.$$

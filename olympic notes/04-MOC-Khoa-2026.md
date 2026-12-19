@@ -17,7 +17,7 @@ related:
 
 **Cấu trúc**: 3 giai đoạn - Trước đợt 1 (Cơ bản) → Đợt 1 (Nâng cao GT) → Đợt 2 (Chuyên sâu GT+DS)
 
-Xem chi tiết: [[olp-2026-lectures|OLP 2026 Lectures Index]] | Mới từ Portal 2026–2027: [[olp-2026-2027-portal-updates|Đề 2026 Bảng A, Vòng 1 UET & Tài liệu 2027]]
+Xem chi tiết: [[olp-2026-lectures|OLP 2026 Lectures Index]] | Mới từ Portal 2026–2027: [[olp-2026-2027-portal-updates|Đề 2026 Bảng A, Vòng 1 UET & Tài liệu 2027]] | Vở bài tập viết tay (25 trang): [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026|Bài Tập Viết Tay Giải Tích OLP 2026]]
 
 ---
 
