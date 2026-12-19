@@ -201,6 +201,50 @@ $$ \left(\frac{3}{p}\right) = \begin{cases} 1 & \text{nếu } p \equiv \pm 1 \pm
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (PUTNAM, IMC, IRELAND–ROSEN & OLP QUỐC TẾ)
+
+### Bài 11 (⭐⭐⭐ — Ireland–Rosen): Định lý Wilson mở rộng và tổng các phần tử đơn vị
+**Đề bài**: Với số nguyên tố $p \ge 3$, chứng minh: (a) $(p-1)! \equiv -1 \pmod p$; (b) nếu $p \equiv 1 \pmod 4$ thì $\left(\frac{p-1}{2}\right)!$ là một nghiệm của $x^2 \equiv -1 \pmod p$.
+
+> [!hint]- Hướng dẫn
+> 1. (a) Trong trường $\mathbb{F}_p$, mọi phần tử khác $0, \pm 1$ ghép cặp với nghịch đảo phân biệt của nó, tích bằng $1$. Còn lại $1 \cdot (-1) = -1$.
+> 2. (b) Ghép $p - k \equiv -k \pmod p$ cho $k = 1, \dots, \frac{p-1}{2}$:
+> $$-1 \equiv (p-1)! \equiv (-1)^{(p-1)/2} \left[\left(\frac{p-1}{2}\right)!\right]^2 \pmod p.$$
+> 3. Vì $p \equiv 1 \pmod 4$ nên $\frac{p-1}{2}$ chẵn, suy ra $\left[\left(\frac{p-1}{2}\right)!\right]^2 \equiv -1 \pmod p$.
+
+### Bài 12 (⭐⭐⭐ — Putnam): Bổ đề nâng lũy thừa LTE (Lifting The Exponent)
+**Đề bài**: Cho số nguyên tố lẻ $p$ và $a, b \in \mathbb{Z}$ thỏa $p \mid (a - b)$ nhưng $p \nmid a, p \nmid b$. Chứng minh $v_p(a^n - b^n) = v_p(a - b) + v_p(n)$ với mọi $n \ge 1$. Áp dụng tìm số mũ lớn nhất của $3$ chia hết $2^{3^k} + 1$.
+
+> [!hint]- Hướng dẫn
+> 1. Chứng minh trước trường hợp $n = p$: viết $b = a + kp$, khai triển nhị thức $\frac{a^p - b^p}{a - b} = \sum_{j=0}^{p-1} a^{p-1-j}b^j \equiv p a^{p-1} \pmod{p^2}$ (vì $b^j \equiv a^j + j a^{j-1} kp \pmod{p^2}$ và $\sum_{j=0}^{p-1} j = \frac{p(p-1)}{2}$ chia hết cho $p$ khi $p$ lẻ). Suy ra $v_p\left(\frac{a^p-b^p}{a-b}\right) = 1$.
+> 2. Quy nạp theo $v_p(n)$ và dùng $v_p\left(\frac{a^m - b^m}{a-b}\right) = 0$ khi $p \nmid m$.
+> 3. Áp dụng với $a = 2, b = -1, p = 3, n = 3^k$ (lẻ): $v_3(2^{3^k} - (-1)^{3^k}) = v_3(2 - (-1)) + v_3(3^k) = 1 + k$.
+
+### Bài 13 (⭐⭐⭐⭐ — Putnam 1998 / Ireland–Rosen): Định lý Fermat về tổng hai bình phương
+**Đề bài**: Chứng minh mọi số nguyên tố $p \equiv 1 \pmod 4$ đều biểu diễn được dưới dạng $p = a^2 + b^2$ ($a, b \in \mathbb{Z}$).
+
+> [!hint]- Hướng dẫn
+> 1. Theo Bài 11(b), tồn tại $x \in \mathbb{Z}$ sao cho $x^2 \equiv -1 \pmod p$.
+> 2. **Cách Thue (Nguyên lý Dirichlet)**: Đặt $k = \lfloor \sqrt{p} \rfloor$. Có $(k+1)^2 > p$ cặp $(u, v) \in \{0, 1, \dots, k\}^2$, nên tồn tại hai cặp phân biệt $(u_1, v_1) \ne (u_2, v_2)$ sao cho $u_1 + x v_1 \equiv u_2 + x v_2 \pmod p$.
+> 3. Đặt $a = u_1 - u_2, b = v_1 - v_2$: khi đó $a \equiv -xb \pmod p \implies a^2 + b^2 \equiv (x^2 + 1)b^2 \equiv 0 \pmod p$.
+> 4. Mặt khác $0 < a^2 + b^2 \le k^2 + k^2 < 2p$, nên bắt buộc $a^2 + b^2 = p$.
+
+### Bài 14 (⭐⭐⭐⭐ — IMC): Công thức nghịch đảo Möbius và số đa thức bất khả quy trên $\mathbb{F}_p$
+**Đề bài**: Định nghĩa hàm Möbius $\mu(n)$. Chứng minh: (a) $\sum_{d \mid n} \mu(d) = \mathbf{1}_{n=1}$; (b) nếu $g(n) = \sum_{d \mid n} f(d)$ thì $f(n) = \sum_{d \mid n} \mu(d) g(n/d)$; (c) suy ra công thức đếm số đa thức monic bất khả quy bậc $n$ trên $\mathbb{F}_p$: $I_p(n) = \frac{1}{n} \sum_{d \mid n} \mu(d) p^{n/d}$.
+
+> [!hint]- Hướng dẫn
+> 1. (a) Nếu $n = p_1^{e_1} \cdots p_k^{e_k}$, chỉ các ước không chứa bình phương góp phần: $\sum_{d \mid n} \mu(d) = \sum_{j=0}^k \binom{k}{j}(-1)^j = (1-1)^k = 0$ với $k \ge 1$.
+> 2. (b) Đổi thứ tự tổng: $\sum_{d \mid n} \mu(d) g(n/d) = \sum_{d \mid n} \mu(d) \sum_{e \mid (n/d)} f(e) = \sum_{e \mid n} f(e) \sum_{d \mid (n/e)} \mu(d) = f(n)$.
+> 3. (c) Đa thức $x^{p^n} - x$ trên $\mathbb{F}_p$ chính là tích của tất cả các đa thức monic bất khả quy có bậc $d \mid n$, nên so sánh bậc thu được $p^n = \sum_{d \mid n} d \cdot I_p(d)$. Áp dụng nghịch đảo Möbius cho $f(d) = d I_p(d)$ suy ra $I_p(n) = \frac{1}{n}\sum_{d \mid n} \mu(d) p^{n/d}$.
+
+### Bài 15 (⭐⭐⭐⭐ — Putnam 2003): Phương trình đồng dư nâng Hensel (Hensel's Lemma)
+**Đề bài**: Cho đa thức nguyên $f(x) \in \mathbb{Z}[x]$ và số nguyên tố $p$. Giả sử $f(a_1) \equiv 0 \pmod p$ và $f'(a_1) \not\equiv 0 \pmod p$. Chứng minh với mọi $k \ge 1$ tồn tại duy nhất $a_k \pmod{p^k}$ sao cho $f(a_k) \equiv 0 \pmod{p^k}$ và $a_k \equiv a_1 \pmod p$.
+
+> [!hint]- Hướng dẫn
+> 1. Quy nạp theo $k$: giả sử đã có $a_k$ thỏa $f(a_k) \equiv 0 \pmod{p^k}$. Tìm $a_{k+1} = a_k + t p^k$.
+> 2. Khai triển Taylor cho đa thức: $f(a_k + t p^k) \equiv f(a_k) + t p^k f'(a_k) \pmod{p^{k+1}}$.
+> 3. Chia hai vế cho $p^k$ ta cần $t f'(a_k) \equiv -\frac{f(a_k)}{p^k} \pmod p$. Vì $f'(a_k) \equiv f'(a_1) \not\equiv 0 \pmod p$, phương trình đồng dư bậc nhất này có duy nhất nghiệm $t \pmod p$.
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Kiểu bài toán | Công cụ định lý chính | Kỹ năng biến đổi mấu chốt |

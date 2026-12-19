@@ -148,6 +148,47 @@ Biện luận theo $a, b$ hạng của ma trận $A$.
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (PUTNAM, IMC, BERKELEY & PRASOLOV)
+
+### Bài 11 (⭐⭐⭐ — Berkeley): Điều kiện $V = \ker(T) \oplus \operatorname{im}(T)$
+**Đề bài**: Cho toán tử tuyến tính $T: V \to V$ trên không gian hữu hạn chiều $V$. Chứng minh rằng $V = \ker(T) \oplus \operatorname{im}(T)$ khi và chỉ khi $\operatorname{rank}(T^2) = \operatorname{rank}(T)$ (tương đương $\ker(T^2) = \ker(T)$).
+
+> [!hint]- Hướng dẫn
+> 1. Vì $\dim \ker(T) + \dim \operatorname{im}(T) = \dim V$, điều kiện $V = \ker(T) \oplus \operatorname{im}(T)$ tương đương với $\ker(T) \cap \operatorname{im}(T) = \{0\}$.
+> 2. Xét $v \in \ker(T) \cap \operatorname{im}(T)$: viết $v = T(u)$ với $T(v) = 0 \implies T^2(u) = 0$, tức $u \in \ker(T^2)$.
+> 3. Do đó $\ker(T) \cap \operatorname{im}(T) = \{0\} \iff \forall u \in \ker(T^2), T(u) = 0 \iff \ker(T^2) = \ker(T) \iff \operatorname{rank}(T^2) = \operatorname{rank}(T)$.
+
+### Bài 12 (⭐⭐⭐ — IMC): Không tồn tại hai toán tử thỏa $AB - BA = I$ trên không gian hữu hạn chiều
+**Đề bài**: Chứng minh không tồn tại hai ma trận $A, B \in M_n(\mathbb{C})$ thỏa mãn $AB - BA = I_n$. Điều này có còn đúng trên trường $\mathbb{F}_p$ không?
+
+> [!hint]- Hướng dẫn
+> 1. Trên $\mathbb{C}$ (hay mọi trường đặc số $0$), lấy vết hai vế: $\operatorname{tr}(AB - BA) = \operatorname{tr}(AB) - \operatorname{tr}(BA) = 0$, trong khi $\operatorname{tr}(I_n) = n \ne 0$, mâu thuẫn!
+> 2. Trên $\mathbb{F}_p$ với $p \mid n$, **có tồn tại**! Ví dụ với $n = p$, xét toán tử đạo hàm $D$ và toán tử nhân $x$ trên không gian đa thức $\mathbb{F}_p[x]/(x^p)$: $(Dx - xD)(f) = f \implies DX - XD = I_p$.
+
+### Bài 13 (⭐⭐⭐⭐ — Putnam 1988 / Prasolov): Định lý Fitting tách không gian thành phần lũy linh và khả nghịch
+**Đề bài**: Cho $T: V \to V$ là toán tử tuyến tính trên không gian $n$ chiều. Chứng minh tồn tại số nguyên $k \le n$ sao cho $V = \ker(T^k) \oplus \operatorname{im}(T^k)$, trong đó $T|_{\ker(T^k)}$ lũy linh còn $T|_{\operatorname{im}(T^k)}$ là đẳng cấu.
+
+> [!hint]- Hướng dẫn
+> 1. Xét dãy tăng $\ker(T) \subseteq \ker(T^2) \subseteq \dots \subseteq V$. Vì $\dim V = n$, dãy phải dừng tại một $k \le n$: $\ker(T^k) = \ker(T^{k+1}) = \dots = \ker(T^{2k})$.
+> 2. Áp dụng Bài 11 cho toán tử $S = T^k$: vì $\ker(S^2) = \ker(S)$, ta có $V = \ker(T^k) \oplus \operatorname{im}(T^k)$.
+> 3. Cả hai không gian con đều $T$-bất biến; $T^k = 0$ trên $\ker(T^k)$ nên $T|_{\ker(T^k)}$ lũy linh; còn trên $\operatorname{im}(T^k)$, $\ker(T) \cap \operatorname{im}(T^k) \subseteq \ker(T^k) \cap \operatorname{im}(T^k) = \{0\}$ nên $T|_{\operatorname{im}(T^k)}$ đơn ánh, do đó là đẳng cấu.
+
+### Bài 14 (⭐⭐⭐⭐ — IMC 2010): Hệ phương trình tuyến tính đồng nhất với số phương trình ít hơn ẩn
+**Đề bài**: Cho hệ $m$ phương trình tuyến tính thuần nhất với $n$ ẩn ($m < n$) có các hệ số nguyên $a_{ij}$ thỏa $|a_{ij}| \le M$. Chứng minh hệ có nghiệm nguyên không tầm thường $x \in \mathbb{Z}^n \setminus \{0\}$ với $|x_j| \le (nM)^{m/(n-m)}$ (Bổ đề Siegel).
+
+> [!hint]- Hướng dẫn
+> 1. Xét tập các vector nguyên $x \in \{0, 1, \dots, B\}^n$ có $(B+1)^n$ phần tử.
+> 2. Với mỗi $x$ như vậy, tọa độ thứ $i$ của $Ax$ nằm trong đoạn $[ -n^- M B, n^+ M B ]$, tổng độ dài $n M B$, tức có tối đa $n M B + 1$ giá trị nguyên khả dĩ.
+> 3. Vậy ảnh $Ax$ nhận tối đa $(n M B + 1)^m$ giá trị. Theo nguyên lý Dirichlet, nếu $(B+1)^n > (n M B + 1)^m$ (chọn $B = \lfloor (nM)^{m/(n-m)} \rfloor$), tồn tại $x \ne y$ có $Ax = Ay \implies z = x - y \ne 0$ thỏa $Az = 0$ và $|z_j| \le B$.
+
+### Bài 15 (⭐⭐⭐ — Berkeley): Không gian thương và ánh xạ cảm sinh
+**Đề bài**: Cho $T: V \to V$ và không gian con $W \subseteq V$ bất biến dưới $T$ ($T(W) \subseteq W$). Chứng minh $T$ cảm sinh toán tử $\bar{T}: V/W \to V/W$ và $\det(T) = \det(T|_W) \cdot \det(\bar{T})$, $\operatorname{tr}(T) = \operatorname{tr}(T|_W) + \operatorname{tr}(\bar{T})$.
+
+> [!hint]- Hướng dẫn
+> 1. Nếu $v_1 - v_2 \in W$ thì $T(v_1) - T(v_2) = T(v_1 - v_2) \in W$, nên $\bar{T}(v + W) = T(v) + W$ định nghĩa tốt và tuyến tính.
+> 2. Chọn cơ sở $\{w_1, \dots, w_k\}$ của $W$ và bổ sung thành cơ sở $\{w_1, \dots, w_k, v_1, \dots, v_m\}$ của $V$. Khi đó $\{\bar{v}_1, \dots, \bar{v}_m\}$ là cơ sở của $V/W$.
+> 3. Ma trận của $T$ trong cơ sở này có dạng khối tam giác trên $\begin{pmatrix} A & B \\ 0 & C \end{pmatrix}$, trong đó $A = [T|_W]$ và $C = [\bar{T}]$. Từ đó suy ngay ra công thức định thức và vết.
+
 ## 3. BẢNG PHÂN TÍCH SAI LẦM
 
 | STT | Lỗi sai thường gặp | Nguyên nhân gốc rễ | Cách khắc phục |

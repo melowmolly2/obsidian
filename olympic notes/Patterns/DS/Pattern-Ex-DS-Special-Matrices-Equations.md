@@ -160,6 +160,50 @@ Chứng minh rằng $ACA - ACB + BCA - BCB = 2A$.
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (PUTNAM, IMC, PRASOLOV & BERKELEY)
+
+### Bài 11 (⭐⭐⭐ — IMC): Phương trình Sylvester $AX - XB = C$
+**Đề bài**: Cho $A \in M_m(\mathbb{C})$ và $B \in M_n(\mathbb{C})$ không có trị riêng chung ($\sigma(A) \cap \sigma(B) = \emptyset$). Chứng minh rằng với mọi $C \in M_{m \times n}(\mathbb{C})$, phương trình $AX - XB = C$ có duy nhất nghiệm $X \in M_{m \times n}(\mathbb{C})$.
+
+> [!hint]- Hướng dẫn
+> 1. Toán tử tuyến tính $L(X) = AX - XB$ đi từ $M_{m\times n}(\mathbb{C})$ vào chính nó; tồn tại duy nhất nghiệm với mọi $C \iff \ker(L) = \{0\}$.
+> 2. Giả sử $AX = XB$. Quy nạp suy ra $A^k X = X B^k$ với mọi $k \ge 0$, do đó $p(A) X = X p(B)$ với mọi đa thức $p$.
+> 3. Chọn $p(t) = \chi_B(t)$ (đa thức đặc trưng của $B$). Theo Cayley–Hamilton, $p(B) = 0$, nên $\chi_B(A) X = 0$.
+> 4. Vì $\sigma(A) \cap \sigma(B) = \emptyset$, mọi trị riêng $\lambda$ của $A$ đều có $\chi_B(\lambda) \ne 0$, nên $\chi_B(A)$ khả nghịch $\implies X = 0$.
+
+### Bài 12 (⭐⭐⭐⭐ — Putnam 1991 / IMC): Định lý Geršgorin và ma trận chéo trội chặt (Levy–Desplanques)
+**Đề bài**: Cho ma trận $A = (a_{ij}) \in M_n(\mathbb{C})$ chéo trội chặt theo hàng, tức $|a_{ii}| > \sum_{j \ne i} |a_{ij}|$ với mọi $i$. Chứng minh $A$ khả nghịch và mọi trị riêng $\lambda$ của $A$ đều nằm trong hợp các đĩa Geršgorin $\bigcup_{i=1}^n \{z : |z - a_{ii}| \le \sum_{j \ne i} |a_{ij}|\}$.
+
+> [!hint]- Hướng dẫn
+> 1. Giả sử $Av = \lambda v$ ($v \ne 0$). Chọn chỉ số $i$ sao cho $|v_i| = \max_{1 \le j \le n} |v_j| > 0$.
+> 2. Từ phương trình hàng $i$: $(\lambda - a_{ii}) v_i = \sum_{j \ne i} a_{ij} v_j$.
+> 3. Lấy mô-đun hai vế và chia cho $|v_i|$: $|\lambda - a_{ii}| \le \sum_{j \ne i} |a_{ij}| \frac{|v_j|}{|v_i|} \le \sum_{j \ne i} |a_{ij}|$.
+> 4. Nếu $A$ chéo trội chặt thì $0$ không nằm trong bất kỳ đĩa Geršgorin nào, nên $0$ không là trị riêng $\implies \det(A) \ne 0$.
+
+### Bài 13 (⭐⭐⭐⭐ — IMC 2013): Phương trình ma trận $X^2 + X = A$ và nghiệm liên tục
+**Đề bài**: (a) Tìm tất cả các ma trận $X \in M_2(\mathbb{R})$ thỏa mãn $X^2 = -I_2$. (b) Chứng minh không tồn tại $X \in M_{2k+1}(\mathbb{R})$ nào thỏa $X^2 = -I_{2k+1}$.
+
+> [!hint]- Hướng dẫn
+> 1. (b) Lấy định thức hai vế: $(\det X)^2 = \det(-I_{2k+1}) = (-1)^{2k+1} = -1$, vô lý vì $\det X \in \mathbb{R}$.
+> 2. (a) Với $X \in M_2(\mathbb{R})$ thỏa $X^2 + I_2 = 0$, đa thức đặc trưng phải là $\lambda^2 + 1$ (vì $X$ không thể có nghiệm thực), nên $\operatorname{tr}(X) = 0$ và $\det(X) = 1$.
+> 3. Ngược lại, theo Cayley–Hamilton mọi ma trận $2 \times 2$ có $\operatorname{tr}(X) = 0$ và $\det(X) = 1$ đều thỏa $X^2 + I_2 = 0$. Vậy tập nghiệm là $\left\{\begin{pmatrix} a & b \\ c & -a \end{pmatrix} : a^2 + bc = -1\right\}$.
+
+### Bài 14 (⭐⭐⭐⭐ — Prasolov / Berkeley): Ma trận Vandermonde suy rộng (Confluent Vandermonde)
+**Đề bài**: Cho $a, b, c$ phân biệt. Tính định thức $D = \det \begin{pmatrix} 1 & a & a^2 & a^3 \\ 0 & 1 & 2a & 3a^2 \\ 1 & b & b^2 & b^3 \\ 1 & c & c^2 & c^3 \end{pmatrix}$.
+
+> [!hint]- Hướng dẫn
+> 1. Xét định thức Vandermonde $V(x, a, b, c) = \det \begin{pmatrix} 1 & a & a^2 & a^3 \\ 1 & x & x^2 & x^3 \\ 1 & b & b^2 & b^3 \\ 1 & c & c^2 & c^3 \end{pmatrix} = (x-a)(b-a)(c-a)(b-x)(c-x)(c-b)$.
+> 2. Lấy đạo hàm hai vế theo $x$ rồi thay $x = a$ (hàng 2 biến thành $(0, 1, 2a, 3a^2)$):
+> $$D = \left.\frac{d}{dx} V(x, a, b, c)\right|_{x=a} = (b-a)^2 (c-a)^2 (c-b).$$
+
+### Bài 15 (⭐⭐⭐ — Putnam): Tính chất của ma trận luân hoàn (Circulant Matrix)
+**Đề bài**: Cho ma trận luân hoàn $C = \operatorname{circ}(c_0, c_1, \dots, c_{n-1})$ với $C_{ij} = c_{(j-i) \bmod n}$. Chứng minh mọi ma trận luân hoàn đều có cùng một hệ vector riêng độc lập với $c_k$, và $\det(C) = \prod_{k=0}^{n-1} P(\omega^k)$ với $P(x) = \sum_{j=0}^{n-1} c_j x^j$, $\omega = e^{2\pi i/n}$.
+
+> [!hint]- Hướng dẫn
+> 1. Gọi $S$ là ma trận dịch vòng ($S_{i, i+1 \bmod n} = 1$). Khi đó $C = P(S) = \sum_{j=0}^{n-1} c_j S^j$.
+> 2. Với mỗi $k = 0, \dots, n-1$, vector $v_k = (1, \omega^k, \omega^{2k}, \dots, \omega^{(n-1)k})^T$ thỏa $S v_k = \omega^k v_k$.
+> 3. Do đó $C v_k = P(S) v_k = P(\omega^k) v_k$. Vì $\{v_0, \dots, v_{n-1}\}$ độc lập tuyến tính (ma trận Vandermonde/DFT), các trị riêng của $C$ chính là $P(\omega^k)$, suy ra $\det(C) = \prod_{k=0}^{n-1} P(\omega^k)$.
+
 ## 3. BẢNG PHÂN TÍCH SAI LẦM
 
 | STT | Lỗi sai thường gặp | Nguyên nhân gốc rễ | Cách khắc phục |

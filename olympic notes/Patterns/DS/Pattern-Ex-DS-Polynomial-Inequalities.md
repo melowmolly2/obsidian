@@ -205,6 +205,50 @@ $$ \max_{x \in [a, b]} |P'(x)| \le \frac{2 M n^2}{b - a} $$
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (PUTNAM, PRASOLOV, BERKELEY & IMC)
+
+### Bài 11 (⭐⭐⭐ — Putnam): Đa thức Chebyshev tối ưu chuẩn đều trên $[-1, 1]$
+**Đề bài**: Chứng minh rằng trong tất cả các đa thức monic bậc $n$ hệ số thực $P(x) = x^n + a_{n-1}x^{n-1} + \dots + a_0$, ta luôn có $\max_{x \in [-1, 1]} |P(x)| \ge \frac{1}{2^{n-1}}$, và dấu bằng đạt được duy nhất tại $\tilde{T}_n(x) = \frac{1}{2^{n-1}} T_n(x)$.
+
+> [!hint]- Hướng dẫn
+> 1. Giả sử tồn tại đa thức monic bậc $n$ có $\max_{[-1, 1]} |P(x)| < \frac{1}{2^{n-1}}$.
+> 2. Xét $Q(x) = \tilde{T}_n(x) - P(x)$ có bậc $\le n - 1$. Tại $n + 1$ điểm cực trị $x_k = \cos\left(\frac{k\pi}{n}\right)$ ($k = 0, 1, \dots, n$), ta có $\tilde{T}_n(x_k) = \frac{(-1)^k}{2^{n-1}}$.
+> 3. Vì $|P(x_k)| < \frac{1}{2^{n-1}}$, dấu của $Q(x_k)$ luân phiên đổi dấu tại $n + 1$ điểm $x_0 > x_1 > \dots > x_n$. Theo định lý giá trị trung gian, $Q$ có ít nhất $n$ nghiệm thực, suy ra $Q \equiv 0$, mâu thuẫn!
+
+### Bài 12 (⭐⭐⭐⭐ — Prasolov): Bất đẳng thức hệ số đa thức Chebyshev (Markov–Chebyshev)
+**Đề bài**: Cho đa thức thực $P(x) = \sum_{k=0}^n a_k x^k$ thỏa mãn $|P(x)| \le 1$ với mọi $x \in [-1, 1]$. Chứng minh $|a_n| \le 2^{n-1}$ và $|a_{n-1}| \le 2^{n-1}$ (nếu $n \ge 1$).
+
+> [!hint]- Hướng dẫn
+> 1. Nếu $a_n \ne 0$, áp dụng Bài 11 cho đa thức monic $P(x)/a_n$: $\frac{1}{|a_n|} \ge \max_{[-1,1]} |P(x)/a_n| \ge \frac{1}{2^{n-1}} \implies |a_n| \le 2^{n-1}$.
+> 2. Để chặn $a_{n-1}$, xét đa thức chẵn/lẻ $R(x) = \frac{P(x) + (-1)^{n-1}P(-x)}{2}$. Ta có $|R(x)| \le 1$ trên $[-1, 1]$, và $R(x)$ có bậc $n - 1$ với hệ số dẫn đầu là $a_{n-1}$ (hệ số $x^n$ bị triệt tiêu).
+> 3. Áp dụng kết quả vừa chứng minh cho $R(x)$ bậc $n-1$ (khi $n \ge 2$): $|a_{n-1}| \le 2^{n-2} < 2^{n-1}$!
+
+### Bài 13 (⭐⭐⭐⭐ — Putnam 1995 / IMC): Định lý Remez / Đánh giá ngoài đoạn $[-1, 1]$
+**Đề bài**: Cho đa thức thực $P(x)$ bậc $n$ thỏa $|P(x)| \le 1$ trên $[-1, 1]$. Chứng minh rằng với mọi $x_0 \in \mathbb{R}$ thỏa $|x_0| \ge 1$, ta có $|P(x_0)| \le |T_n(x_0)|$.
+
+> [!hint]- Hướng dẫn
+> 1. Giả sử phản chứng tồn tại $x_0 > 1$ sao cho $|P(x_0)| > T_n(x_0)$ (trường hợp $x_0 < -1$ tương tự). Thay $P$ bằng $-P$ nếu cần để $P(x_0) > T_n(x_0) > 0$.
+> 2. Đặt $c = \frac{T_n(x_0)}{P(x_0)} \in (0, 1)$ và xét $Q(x) = T_n(x) - c P(x)$ bậc $\le n$.
+> 3. Tại $n + 1$ điểm cực trị $x_k = \cos(k\pi/n)$ trên $[-1, 1]$, vì $|cP(x_k)| < 1 = |T_n(x_k)|$, $Q(x)$ đổi dấu $n$ lần nên có ít nhất $n$ nghiệm trong $(-1, 1)$.
+> 4. Mặt khác $Q(x_0) = 0$ cho thêm 1 nghiệm thứ $n + 1$ ngoài $[-1, 1] \implies Q \equiv 0$, vô lý vì $c < 1$.
+
+### Bài 14 (⭐⭐⭐⭐ — IMC 2016): Bất đẳng thức tích phân $\int_{-1}^1 P(x)^2 dx$ với giá trị tại biên
+**Đề bài**: Cho $P(x)$ là đa thức thực bậc $\le n$. Chứng minh $P(1)^2 \le \frac{(n+1)^2}{2} \int_{-1}^1 P(x)^2\,dx$.
+
+> [!hint]- Hướng dẫn
+> 1. Khai triển $P(x) = \sum_{k=0}^n c_k L_k(x)$ theo hệ đa thức Legendre chuẩn hóa $L_k(1) = 1$, biết tính trực giao $\int_{-1}^1 L_j(x) L_k(x)\,dx = \frac{2}{2k+1} \delta_{jk}$.
+> 2. Khi đó $P(1) = \sum_{k=0}^n c_k$ và $\int_{-1}^1 P(x)^2\,dx = \sum_{k=0}^n \frac{2}{2k+1} c_k^2$.
+> 3. Áp dụng Cauchy–Schwarz:
+> $$P(1)^2 = \left(\sum_{k=0}^n \sqrt{\frac{2k+1}{2}} \cdot \sqrt{\frac{2}{2k+1}} c_k\right)^2 \le \left(\sum_{k=0}^n \frac{2k+1}{2}\right)\left(\sum_{k=0}^n \frac{2}{2k+1} c_k^2\right) = \frac{(n+1)^2}{2} \int_{-1}^1 P(x)^2\,dx.$$
+
+### Bài 15 (⭐⭐⭐ — Berkeley): Định lý Gauss–Lucas về nghiệm của đạo hàm đa thức
+**Đề bài**: Cho đa thức $P(z) \in \mathbb{C}[z]$ bậc $n \ge 2$. Chứng minh mọi nghiệm của $P'(z)$ đều nằm trong bao lồi của tập các nghiệm của $P(z)$ trên mặt phẳng phức.
+
+> [!hint]- Hướng dẫn
+> 1. Viết $P(z) = c \prod_{k=1}^n (z - z_k)$. Nếu $w$ là nghiệm bội của $P$ thì $w$ nằm sẵn trong tập nghiệm.
+> 2. Nếu $P(w) \ne 0$ và $P'(w) = 0$, lấy đạo hàm logarit: $0 = \frac{P'(w)}{P(w)} = \sum_{k=1}^n \frac{1}{w - z_k} = \sum_{k=1}^n \frac{\overline{w} - \overline{z_k}}{|w - z_k|^2}$.
+> 3. Lấy liên hợp phức và đặt $t_k = \frac{|w - z_k|^{-2}}{\sum_j |w - z_j|^{-2}} > 0$ ($\sum t_k = 1$), suy ra $w = \sum_{k=1}^n t_k z_k$ là tổ hợp lồi của $\{z_k\}$.
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Kiểu bài toán | Công cụ định lý chính | Kỹ năng biến đổi mấu chốt |
