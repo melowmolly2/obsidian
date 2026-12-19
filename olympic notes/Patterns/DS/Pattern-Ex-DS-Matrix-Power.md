@@ -13,6 +13,8 @@ related:
   - "[[Pattern-DS-Matrix-Power]]"
   - "[[Pattern-DS-Jordan-Form]]"
   - "[[Pattern-DS-Spectral-Theorem]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 LŨY THỪA MA TRẬN $A^n$ & HÀM MA TRẬN - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -36,6 +38,11 @@ related:
 | 8 | `BT khong gian vector.pdf` | Căn bậc hai ma trận $B^2 = A$ | [[olympic notes/tong hop bai giang/pdf_sources/BT khong gian vector.pdf#page=10\|BT khong gian vector.pdf]] | 10 | ⭐⭐⭐ | | | Phương pháp nội suy Hermite |
 | 9 | `Ung Dung Caley - Hamilton.pdf` | Ma trận mũ $e^{At}$ với GTR phức | [[olympic notes/tong hop bai giang/pdf_sources/Ung Dung Caley - Hamilton.pdf#page=5\|Ung Dung Caley - Hamilton.pdf]] | 5 | ⭐⭐⭐ | | | Dao động điều hòa và ma trận quay |
 | 10 | Tuyển tập OLP | Dãy truy hồi vector $X_{n+1} = A X_n + B$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Quy về cấp số nhân ma trận |
+| 11 | Putnam | Ma trận Fibonacci và đồng nhất thức Cassini | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | IMC / Berkeley | Công thức Jacobi $\det(e^A) = e^{\operatorname{tr}(A)}$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Putnam / Prasolov | Định lý hạn chế tinh thể học trên $M_2(\mathbb{Z})$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | Berkeley | Công thức Rodrigues cho mũ ma trận phản đối xứng $3 \times 3$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | IMC | Lũy thừa và trạng thái dừng của ma trận Markov $2 \times 2$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

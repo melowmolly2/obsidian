@@ -13,6 +13,8 @@ related:
   - "[[Pattern-Ex-DS-Determinant-Identities]]"
   - "[[Pattern-DS-Rank-Inequalities]]"
   - "[[Pattern-DS-Spectral-Theorem]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 ĐỊNH THỨC (DETERMINANT IDENTITIES) - LÝ THUYẾT CHI TIẾT

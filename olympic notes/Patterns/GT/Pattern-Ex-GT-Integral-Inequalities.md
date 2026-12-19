@@ -13,6 +13,8 @@ related:
   - "[[Pattern-GT-Integral-Inequalities]]"
   - "[[Pattern-GT-Convex-Jensen]]"
   - "[[Pattern-GT-Improper-Integral]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 BẤT ĐẲNG THỨC TÍCH PHÂN - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -36,6 +38,11 @@ related:
 | 8 | Đoàn Chí GT2 | Bất đẳng thức Minkowski cho tổng hai hàm khả tích | [[olympic notes/sach & de thi/pdf_sources/Bai Tap Giai Tich Tap 2-Doan Chi.pdf#page=40\|Bai Tap Giai Tich Tap 2-Doan Chi.pdf]] | 40 | ⭐⭐⭐ | | | $\|f + g\|_p \le \|f\|_p + \|g\|_p$ |
 | 9 | Tuyển tập OLP | Bất đẳng thức Carlson cho hàm suy giảm | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | $(\int \vert f\vert)^4 \le \pi^2 (\int f^2)(\int x^2 f^2)$ |
 | 10 | Chuyên sâu | Bất đẳng thức Hölder đảo ngược (Reverse Hölder) khi $p < 1$ | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Đổi chiều bất đẳng thức |
+| 11 | Putnam 2003 / IMC | Bất đẳng thức $\int_0^1 f(x)^2\,dx \ge 12\left(\int_0^1 x f(x)\,dx\right)^2$ khi $\int_0^1 f = 0$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | IMC | Bất đẳng thức tích phân với đạo hàm $\left(\int_0^1 f(x)\,dx\right)^2 \le \frac{1}{3}\int_0^1 f'(x)^2\,dx$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Putnam 1998 / IMC | Bất đẳng thức Opial $\int_0^a /f(x) f'(x)/\,dx \le \frac{a}{2} \int_0^a f'(x)^2\,dx$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | IMC 2015 / Putnam | Bất đẳng thức Steffensen / Grüss cho hai hàm bị chặn | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Putnam 1995 | Bất đẳng thức Young dạng tích phân $\int_0^a f(x)\,dx + \int_0^b f^{-1}(y)\,dy \ge ab$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

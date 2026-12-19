@@ -13,6 +13,8 @@ related:
   - "[[Pattern-Ex-GT-Linear-ODE]]"
   - "[[Pattern-GT-Differential-Inequality]]"
   - "[[Pattern-GT-Taylor-Remainder]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 PHƯƠNG TRÌNH VI PHÂN TUYẾN TÍNH (LINEAR ORDINARY DIFFERENTIAL EQUATIONS) - LÝ THUYẾT CHI TIẾT

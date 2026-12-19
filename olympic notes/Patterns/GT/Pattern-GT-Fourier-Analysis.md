@@ -12,6 +12,8 @@ related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-Fourier-Analysis]]"
   - "[[Pattern-GT-Fourier-Series]]"
+priority: advanced
+study_status: todo
 ---
 
 # 📐 PHÂN TÍCH FOURIER (FOURIER ANALYSIS) - LÝ THUYẾT CHI TIẾT

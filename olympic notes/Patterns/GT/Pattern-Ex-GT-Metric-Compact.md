@@ -13,6 +13,8 @@ related:
   - "[[Pattern-GT-Metric-Compact]]"
   - "[[Pattern-GT-Topology]]"
   - "[[Pattern-GT-Functional-Analysis]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 KHÔNG GIAN METRIC - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -36,6 +38,11 @@ related:
 | 8 | Bài toán kinh điển | Định lý Cantor: Hàm liên tục trên metric compac thì liên tục đều | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Trích phủ con hữu hạn $B(p_i, \delta/2)$ |
 | 9 | Đề thi OLP Nâng cao | Ánh xạ co suy rộng Edelstein: $d(Tx, Ty) < d(x, y)$ trên không gian compac | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Cực tiểu hóa hàm khoảng cách $d(x, Tx)$ |
 | 10 | Đề thi OLP Nâng cao | Đặc trưng tập compac trong $l^2$: Dãy số bị chặn đều đuôi chuỗi | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | $\sum_{k=N}^\infty x_k^2 < \varepsilon$ đều |
+| 11 | Rudin / Berkeley | Định lý các tập đóng lồng nhau Cantor và phản ví dụ thiếu giả thiết | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Rudin | Tập compact $\iff$ Đầy đủ và hoàn toàn bị chặn (Totally Bounded) | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Berkeley | Ứng dụng Arzelà–Ascoli chứng minh tập tích phân $T(f)(x) = \int_0^x K(x, t) f(t)\,dt$ tương đối compact | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | IMC / Rudin | Ánh xạ không co giãn toàn ánh trên không gian metric compact là đẳng cự | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Berkeley | Không tồn tại ánh xạ đẳng cự từ không gian compact vào tập con thực sự của nó | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

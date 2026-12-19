@@ -11,6 +11,8 @@ aliases:
 related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-GT-Differential-Geometry]]"
+priority: advanced
+study_status: todo
 ---
 
 # 🎯 HÌNH HỌC VI PHÂN - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -32,6 +34,12 @@ related:
 | 6 | Giáo trình OLP | Đường trắc địa trên mặt trụ và mặt nón | Tuyển tập OLP | - | ⭐⭐⭐ | | | Thiết lập phương trình vi phân Geodesic |
 | 7 | Tuyển tập OLP | Mặt Paraboloid Hyperbolic $z = xy$ | Tuyển tập OLP | - | ⭐⭐⭐ | | | Tính chất mặt kẻ và độ cong Gauss âm |
 | 8 | Tuyển tập OLP | Dạng thể tích trên mặt cầu $S^2$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Tích phân vi phân ngoài $\omega = x dy \wedge dz + y dz \wedge dx + z dx \wedge dy$ |
+| 5 | Do Carmo | Độ cong và độ xoắn của đường xoắn ốc trụ | Mục 2B (Mở rộng) | — | ⭐⭐ | ⬜ Chưa làm |  |  |
+| 6 | Do Carmo | Đặc trưng đường cong phẳng ($\tau \equiv 0$) và đường tròn | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 7 | Pressley | Dạng cơ bản I, II và Độ cong Gauss của mặt cầu bán kính $R$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 8 | Do Carmo | Độ cong Gauss của mặt tròn xoay & Giả cầu (Pseudosphere) | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 9 | Định lý Theorema Egregium Gauss | Mặt cầu không đẳng cự cục bộ với mặt phẳng | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 10 | Định lý Gauss–Bonnet | Tổng góc trong của tam giác trắc địa trên mặt cầu | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

@@ -11,6 +11,8 @@ aliases:
 related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-GT-Functional-Analysis]]"
+priority: advanced
+study_status: todo
 ---
 
 # 🎯 GIẢI TÍCH HÀM - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -32,6 +34,12 @@ related:
 | 6 | Giáo trình OLP | Biểu diễn Riesz & Phương trình biến phân | Tuyển tập OLP | - | ⭐⭐⭐ | | | Bổ đề Lax-Milgram trong không gian Hilbert |
 | 7 | Tuyển chọn OLP | Toán tử dịch chuyển (Shift operator) | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Tính phổ của toán tử dịch chuyển phải $S$ |
 | 8 | Nâng cao | Định lý đồ thị đóng | Tuyển tập OLP | - | ⭐⭐⭐⭐ | | | Ứng dụng chứng minh toán tử vi phân liên tục |
+| 5 | Brezis | Phản ví dụ không gian Banach không đầy đủ & Nguyên lý bị chặn đều | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 6 | Brezis / Berkeley | Định lý Đồ thị Đóng (Closed Graph Theorem) cho toán tử đối xứng | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 7 | Rudin | Bổ đề Riesz & Quả cầu đơn vị compact $\iff$ Hữu hạn chiều | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 8 | Brezis | Tính chuẩn toán tử tích phân Volterra trên $C[0, 1]$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 9 | Berkeley | Không gian đối ngẫu và Định lý Hahn–Banach tách điểm | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 10 | IMC / Hilbert | Định lý biểu diễn Riesz & Phép chiếu trực giao | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

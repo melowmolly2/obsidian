@@ -13,6 +13,8 @@ related:
   - "[[Pattern-GT-Change-Variables]]"
   - "[[Pattern-GT-Double-Integral-Change-Order]]"
   - "[[Pattern-GT-Improper-Integral]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 KỸ THUẬT ĐỔI BIẾN TÍCH PHÂN - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -36,6 +38,11 @@ related:
 | 8 | Tuyển tập OLP | Tích phân Gauss đa chiều bằng tọa độ cực | Tuyển chọn OLP | - | ⭐⭐ | | | $dx dy = r dr d\theta$ |
 | 9 | Tuyển tập OLP | Tham số hóa Feynman cho $\int_0^1 \frac{x^b - x^a}{\ln x} dx$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Biến đổi đạo hàm theo tham số |
 | 10 | Chuyên sâu | Tích phân Euler phản xạ $\int_0^\infty \frac{dx}{1+x^n}$ ($n > 1$) | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Kết quả $\frac{\pi}{n \sin(\pi/n)}$ |
+| 11 | Putnam 2005 A5 | Tích phân kinh điển $\int_0^1 \frac{\ln(x+1)}{x^2 + 1}\,dx$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Putnam 1980 A3 | Đổi biến đối xứng cho $\int_0^{\pi/2} \frac{dx}{1 + (\tan x)^{\sqrt{2}}}$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | IMC / Putnam | Phép thế Glasser $\int_{-\infty}^\infty f\left(x - \frac{a}{x}\right)dx = \int_{-\infty}^\infty f(x)\,dx$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | Putnam 1998 | Tích phân $\int_0^\infty \frac{\ln x}{x^2 + a^2}\,dx$ và $\int_0^\infty \frac{\ln x}{1 + x^2}\,dx$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | IMC / Kaczor–Nowak | Tích phân logarit $\int_0^1 \frac{\ln x}{1 - x^2}\,dx$ qua chuỗi và đổi biến | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

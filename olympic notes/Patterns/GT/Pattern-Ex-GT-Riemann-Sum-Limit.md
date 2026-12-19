@@ -13,6 +13,8 @@ related:
   - "[[Pattern-GT-Riemann-Sum-Limit]]"
   - "[[Pattern-GT-Cesaro-Stolz]]"
   - "[[Pattern-GT-Asymptotic-Expansion]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 GIỚI HẠN DẠNG TỔNG RIEMANN - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -36,6 +38,11 @@ related:
 | 8 | `Tai Lieu Giai Tich.pdf` | Tổng mở rộng $2n$ số hạng $\lim \sum_{k=1}^{2n} \frac{1}{n + k}$ | [[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=30\|Tai Lieu Giai Tich.pdf]] | 30 | ⭐⭐ | | | Cận tích phân $[0, 2] \implies \ln 3$ |
 | 9 | Đề thi OLP Tuyển chọn | Sai số tổng Riemann $\lim n\left(\sum_{k=1}^n \frac{1}{n+k} - \ln 2\right)$ | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Euler-Maclaurin bậc 1: $\frac{f(1)-f(0)}{2} = -\frac{1}{4}$ |
 | 10 | Đề thi OLP Nâng cao | Tổng Riemann hai biến $\lim \frac{1}{n^2}\sum_{i=1}^n \sum_{j=1}^n \frac{1}{1 + (i/n) + (j/n)}$ | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Tích phân kép $\iint_{[0, 1]^2} \frac{dx dy}{1+x+y}$ |
+| 11 | Putnam | Giới hạn tích vô hạn đưa về tổng Riemann $\lim_{n\to\infty} \left(\prod_{k=1}^n \left(1 + \frac{k}{n}\right)\right)^{1/n}$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Kaczor–Nowak | Tổng Riemann dạng $\sum_{k=1}^n \frac{1}{\sqrt{n^2 + k^2}}$ và $\sum_{k=1}^n \sin\left(\frac{k}{n^2}\right)$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Putnam 1998 / IMC | Sai số bậc 1 của tổng Riemann (Giới hạn $n\left(\frac{1}{n}\sum_{k=1}^n f(k/n) - \int_0^1 f\right)$) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | IMC 2013 | Tổng Riemann với hàm không liên tục hữu hạn điểm / phân hoạch không đều | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Putnam 2002 / Kaczor–Nowak | Tổng Riemann cho tích phân suy rộng (cận vô cực hoặc kỳ dị tại 0) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

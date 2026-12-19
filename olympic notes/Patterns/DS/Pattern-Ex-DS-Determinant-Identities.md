@@ -12,6 +12,8 @@ related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-DS-Determinant-Identities]]"
   - "[[Pattern-DS-Rank-Inequalities]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 ĐỊNH THỨC - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -35,6 +37,12 @@ related:
 | 8 | Tuyển tập OLP | Định thức ma trận luân hoàn Circulant | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Phân tích qua căn đơn vị $e^{2\pi i/n}$ |
 | 9 | Tuyển tập OLP | Công thức Jacobi $\det(e^A) = e^{\operatorname{tr}(A)}$ | Tuyển chọn OLP | - | ⭐⭐ | | | Dạng Jordan và hàm mũ ma trận |
 | 10 | Chuyên sâu | Đồng nhất thức Desnanot-Jacobi | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Liên hệ giữa định thức và các định thức con |
+| 11 | IMC | Định thức ma trận Hilbert $\det\left(\frac{1}{i+j-1}\right)$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Putnam 1992 B5 | Định thức Smith $\det(\gcd(i, j))$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Putnam / IMC | Tính không âm của $\det(A^2 + B^2)$ khi $AB = BA$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | IMC 2016 | Định thức $\det(A^2 + AB + B^2) \ge 0$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Prasolov | Định thức ma trận Pascal $\det\binom{i+j-2}{i-1} = 1$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 16 | Berkeley | Bất đẳng thức định thức Fischer & Hadamard | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

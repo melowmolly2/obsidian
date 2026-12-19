@@ -13,6 +13,8 @@ related:
   - "[[Pattern-Ex-GT-Fixed-Point]]"
   - "[[Pattern-GT-Functional-Equation]]"
   - "[[Pattern-GT-Metric-Compact]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 ĐIỂM BẤT ĐỘNG (FIXED POINT THEOREMS) - LÝ THUYẾT CHI TIẾT

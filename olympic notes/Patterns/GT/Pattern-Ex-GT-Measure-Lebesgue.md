@@ -11,6 +11,8 @@ aliases:
 related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-GT-Measure-Lebesgue]]"
+priority: advanced
+study_status: todo
 ---
 
 # 🎯 ĐO LƯỜNG & LEBESGUE - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -31,6 +33,11 @@ related:
 | 5 | Kỷ yếu 2022 | Bảng B C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=22\|OTSV2022_Ky_yeu.pdf]] | 22 | ⭐⭐⭐⭐ | | | L^p spaces, Hölder, Minkowski |
 | 6 | Kỷ yếu 2019 | Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=14\|OTSV2019_Ky_yeu.pdf]] | 14 | ⭐⭐⭐ | | | Fubini-Tonelli đổi thứ tự tích phân |
 | 7 | `Tai Lieu Giai Tich.pdf` | Chương đo lường | [[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=90\|Tai Lieu Giai Tich.pdf]] | 90 | ⭐⭐ | | | Các bài tập MCT, DCT, Fatou cơ bản |
+| 11 | Rudin / Berkeley | Phản ví dụ Bổ đề Fatou chặt và điều kiện hàm trội DCT | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Folland / Berkeley | Ứng dụng DCT cho hàm Gamma và tích phân chứa $\sin(x/n)$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Folland | Phản ví dụ Định lý Fubini khi $f \notin L^1$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | Rudin / IMC | Định lý Egorov và điều kiện độ đo hữu hạn | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Berkeley | Tính liên tục của phép tịnh tiến trong $L^1(\mathbb{R})$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

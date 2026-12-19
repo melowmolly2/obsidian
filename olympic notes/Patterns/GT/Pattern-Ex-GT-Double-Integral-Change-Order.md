@@ -13,6 +13,8 @@ related:
   - "[[Pattern-GT-Double-Integral-Change-Order]]"
   - "[[Pattern-GT-Change-Variables]]"
   - "[[Pattern-GT-Improper-Integral]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 TÍCH PHÂN KÉP & ĐỔI THỨ TỰ TÍCH PHÂN - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -36,6 +38,11 @@ related:
 | 8 | Đoàn Chí GT1 | Tích phân trên miền giới hạn bởi các hypebol | [[olympic notes/sach & de thi/pdf_sources/Bai Tap Giai Tich Tap 1-Doan Chi.pdf#page=30\|Bai Tap Giai Tich Tap 1-Doan Chi.pdf]] | 30 | ⭐⭐⭐ | | | Đổi biến $u = xy, v = y/x$ |
 | 9 | Tuyển tập OLP | Tích phân Dirichlet hàm sinc hai biến qua tham số Feynman | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | $\iint \frac{\sin(xy)}{xy} e^{-(x+y)} dxdy$ |
 | 10 | Chuyên sâu | Chứng minh hệ thức liên hệ Gamma-Beta bằng đổi biến cực | Tuyển chọn OLP | - | ⭐⭐⭐ | | | $x = uv, y = u(1-v)$ |
+| 11 | Apostol / Berkeley | Đổi thứ tự tích phân cho $\int_0^1 \int_x^1 e^{y^2}\,dy\,dx$ và $\int_0^1 \int_{\sqrt{y}}^1 \frac{e^x}{x}\,dx\,dy$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Putnam | Tích phân lặp Cauchy rút gọn $n$ lần tích phân thành 1 lần | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Putnam 1998 | Tích phân $\int_0^1 \int_0^1 \frac{dx\,dy}{1 - xy} = \frac{\pi^2}{6}$ qua phép xoay $45^\circ$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | IMC / Berkeley | Tích phân Dirichlet $\int_0^\infty \frac{\sin x}{x}\,dx = \frac{\pi}{2}$ bằng tích phân kép Fubini | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Berkeley | Tính diện tích hình giới hạn bởi $x^{2/3} + y^{2/3} \le a^{2/3}$ (Astroid) bằng tọa độ cực suy rộng | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

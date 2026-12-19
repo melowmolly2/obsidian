@@ -13,6 +13,8 @@ related:
   - "[[Pattern-Ex-DS-Matrix-Power]]"
   - "[[Pattern-DS-Jordan-Form]]"
   - "[[Pattern-DS-Spectral-Theorem]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 LŨY THỪA MA TRẬN $A^n$ & HÀM MA TRẬN - LÝ THUYẾT CHI TIẾT

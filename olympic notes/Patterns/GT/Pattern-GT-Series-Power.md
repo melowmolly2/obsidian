@@ -14,6 +14,8 @@ related:
   - "[[Pattern-GT-Series-Convergence]]"
   - "[[Pattern-GT-Taylor-Remainder]]"
   - "[[Pattern-GT-Uniform-Convergence]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 CHUỖI LŨY THỪA (POWER SERIES) - LÝ THUYẾT CHI TIẾT

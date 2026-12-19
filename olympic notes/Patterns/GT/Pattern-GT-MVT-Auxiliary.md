@@ -15,6 +15,8 @@ related:
   - "[[Pattern-GT-Taylor-Remainder]]"
   - "[[Pattern-GT-Differential-Inequality]]"
   - "[[Pattern-GT-Integral-Limits-Moment]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 ĐỊNH LÝ GIÁ TRỊ TRUNG BÌNH & KỸ THUẬT HÀM PHỤ (MVT & AUXILIARY FUNCTIONS)

@@ -13,6 +13,8 @@ related:
   - "[[Pattern-Ex-DS-Rational-Canonical]]"
   - "[[Pattern-DS-Jordan-Form]]"
   - "[[Pattern-DS-Module-Theory]]"
+priority: advanced
+study_status: todo
 ---
 
 # 📐 DẠNG CHUẨN TẮC HỮU TỶ (RATIONAL CANONICAL FORM) - LÝ THUYẾT CHI TIẾT

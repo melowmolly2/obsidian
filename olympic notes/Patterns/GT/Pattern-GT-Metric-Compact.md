@@ -14,6 +14,8 @@ related:
   - "[[Pattern-GT-Topology]]"
   - "[[Pattern-GT-Functional-Analysis]]"
   - "[[Pattern-GT-Fixed-Point]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 KHÔNG GIAN METRIC - TÍNH ĐẦY ĐỦ & TẬP COMPAC (METRIC SPACES & COMPACTNESS) - LÝ THUYẾT CHI TIẾT

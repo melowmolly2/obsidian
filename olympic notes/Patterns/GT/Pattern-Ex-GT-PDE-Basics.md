@@ -12,6 +12,8 @@ related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-GT-PDE-Basics]]"
   - "[[Pattern-GT-Fourier-Series]]"
+priority: advanced
+study_status: todo
 ---
 
 # 🎯 PHƯƠNG TRÌNH ĐẠO HÀM RIÊNG CƠ BẢN - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -33,6 +35,11 @@ related:
 | 6 | Kỷ yếu 2022 | GT Bảng A C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=12\|OTSV2022_Ky_yeu.pdf]] | 12 | ⭐⭐⭐ | | | Ứng dụng Nguyên lý Cực đại mạnh |
 | 7 | Kỷ yếu 2019 | GT Bảng B C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=16\|OTSV2019_Ky_yeu.pdf]] | 16 | ⭐⭐⭐ | | | Laplace trên hình chữ nhật 2 biến |
 | 8 | Nâng cao OLP | Phương pháp năng lượng cho PTVP phi tuyến | Tuyển tập OLP | - | ⭐⭐⭐⭐ | | | Đánh giá suy giảm $E(t) \le E(0) e^{-c t}$ |
+| 6 | Strauss | Công thức D'Alembert cho phương trình sóng 1D | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 7 | Evans / Strauss | Phương pháp Năng lượng chứng minh tính duy nhất cho phương trình sóng | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 8 | Evans | Nguyên lý Cực đại & Tính duy nhất cho phương trình nhiệt 1D | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 9 | Strauss | Tách biến giải phương trình Laplace trên hình chữ nhật / đĩa tròn | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 10 | Evans | Phương pháp Đặc trưng giải PDE vận chuyển phi tuyến (Phương trình Burgers) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

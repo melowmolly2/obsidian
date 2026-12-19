@@ -14,6 +14,8 @@ related:
   - "[[Pattern-DS-Jordan-Form]]"
   - "[[Pattern-DS-Matrix-Power]]"
   - "[[Pattern-DS-Rank-Inequalities]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 MA TRẬN ĐẶC BIỆT, VẾT & PHƯƠNG TRÌNH MA TRẬN

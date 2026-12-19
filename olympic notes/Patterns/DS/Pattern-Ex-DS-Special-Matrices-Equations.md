@@ -12,6 +12,8 @@ related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-DS-Special-Matrices-Equations]]"
   - "[[Pattern-DS-Jordan-Form]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 MA TRẬN ĐẶC BIỆT, VẾT & PHƯƠNG TRÌNH MA TRẬN - BÀI TẬP & GỢI Ý GIẢI
@@ -34,6 +36,11 @@ related:
 | 7 | `BT khong gian vector.pdf` | $AB - BA = B \implies B$ là ma trận lũy linh | [[olympic notes/tong hop bai giang/pdf_sources/BT khong gian vector.pdf#page=1\|BT khong gian vector.pdf]] | 1 | ⭐⭐⭐ | | | Quy nạp $AB^k - B^k A = k B^k$ rồi lấy vết |
 | 8 | OLP 2010 / `BT khong gian vector.pdf` | $\operatorname{tr}(A^k) = 0$ ($\forall k = 1..n$) $\implies A$ lũy linh | [[olympic notes/tong hop bai giang/pdf_sources/BT khong gian vector.pdf#page=1\|BT khong gian vector.pdf]] | 1 | ⭐⭐⭐ | | | Hệ Vandermonde cho các giá trị riêng $\ne 0$ |
 | 9 | OLP 2023 ĐS A.5 | Tập $P_n$ các ma trận khả nghịch $0$-$1$ sao cho $A^{-1}$ cũng chỉ gồm $0, 1$ | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=10\|OTSV2023_Ky_yeu.pdf]] | 10 | ⭐⭐⭐ | | | Chính là nhóm ma trận hoán vị! |
+| 11 | IMC | Phương trình Sylvester $AX - XB = C$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Putnam 1991 / IMC | Định lý Geršgorin và ma trận chéo trội chặt (Levy–Desplanques) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | IMC 2013 | Phương trình ma trận $X^2 + X = A$ và nghiệm liên tục | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | Prasolov / Berkeley | Ma trận Vandermonde suy rộng (Confluent Vandermonde) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Putnam | Tính chất của ma trận luân hoàn (Circulant Matrix) | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

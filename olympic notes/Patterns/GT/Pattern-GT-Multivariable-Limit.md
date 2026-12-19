@@ -13,6 +13,8 @@ related:
   - "[[Pattern-Ex-GT-Multivariable-Limit]]"
   - "[[Pattern-GT-Taylor-Remainder]]"
   - "[[Pattern-GT-Double-Integral-Change-Order]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 GIỚI HẠN HÀM NHIỀU BIẾN (MULTIVARIABLE LIMITS) - LÝ THUYẾT CHI TIẾT

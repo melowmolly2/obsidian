@@ -13,6 +13,8 @@ related:
   - "[[Pattern-Ex-GT-Differential-Inequality]]"
   - "[[Pattern-GT-Linear-ODE]]"
   - "[[Pattern-GT-Integral-Inequalities]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 BẤT ĐẲNG THỨC VI PHÂN (DIFFERENTIAL INEQUALITIES) - LÝ THUYẾT CHI TIẾT

@@ -13,6 +13,8 @@ related:
   - "[[Pattern-GT-Measure-Convergence]]"
   - "[[Pattern-GT-Measure-Lebesgue]]"
   - "[[Pattern-GT-Uniform-Convergence]]"
+priority: advanced
+study_status: todo
 ---
 
 # 🎯 HỘI TỤ TRONG LÝ THUYẾT ĐO - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -36,6 +38,11 @@ related:
 | 8 | Bài toán kinh điển | Dãy máy chữ Typewriter: Hội tụ theo độ đo nhưng phân kỳ a.e. | Tuyển chọn OLP | - | ⭐⭐⭐ | | | $f_n = \mathbf{1}_{I_n}$ dao động vô hạn |
 | 9 | Bài toán kinh điển | Thất bại của Định lý Egorov trên miền có độ đo vô hạn $\mathbb{R}$ | Tuyển chọn OLP | - | ⭐⭐ | | | Dãy khối trượt $\mathbf{1}_{[n, n+1]}$ |
 | 10 | Đề thi OLP Nâng cao | Khảo sát tính hội tụ yếu trong $L^2$: Dãy Riemann-Lebesgue $\sin(nx) \rightharpoonup 0$ | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Hội tụ yếu nhưng $\|\sin(nx)\|_2 \not\to 0$ |
+| 11 | Folland | Chuỗi hội tụ nhanh theo độ đo $\implies$ hội tụ hầu khắp nơi | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Berkeley | Định lý Scheffé ($f_n \to f$ h.k.n. và $\/f_n\/_1 \to \/f\/_1 \implies \/f_n - f\/_1 \to 0$) | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Folland / Rudin | Quan hệ giữa các chế độ hội tụ trong $L^p$ trên miền hữu hạn vs vô hạn | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | Berkeley | Hội tụ theo độ đo trên không gian hữu hạn được metric hóa | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | IMC / Folland | Phản ví dụ $f_n \to 0$ trong $L^p$ nhưng không hội tụ tại bất kỳ điểm nào | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

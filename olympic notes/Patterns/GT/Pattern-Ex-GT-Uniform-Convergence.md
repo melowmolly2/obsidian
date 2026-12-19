@@ -11,6 +11,8 @@ aliases:
 related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-GT-Uniform-Convergence]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 HỘI TỤ ĐỀU DÃY/CHUỖI HÀM - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -32,6 +34,12 @@ related:
 | 6 | Kỷ yếu 2018 | GT Bảng A C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=14\|OTSV2018_Ky_yeu.pdf]] | 14 | ⭐⭐⭐ | | | $f_n(x)=x^n/(1+x^n)$ |
 | 7 | `Ly Thuyet Chuoi.pdf` | Chương 4 | [[olympic notes/tong hop bai giang/pdf_sources/Ly Thuyet Chuoi.pdf#page=50\|Ly Thuyet Chuoi.pdf]] | 50 | ⭐⭐ | | | M-test, Dirichlet, Abel test |
 | 8 | `lý thuyết chuỗi, dày hàm, chuổi hàm.pdf` | Bài tập 4.1-4.10 | [[olympic notes/2026/pdf_sources/lý thuyết chuỗi, dày hàm, chuổi hàm.pdf\|lý thuyết chuỗi, dày hàm, chuổi hàm.pdf]] | - | ⭐⭐ | | | Các bài M-test cơ bản |
+| 7 | Định lý Dini / Rudin | Hội tụ đơn điệu của dãy hàm liên tục trên tập compact | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 8 | Kaczor & Nowak | Chuỗi hàm với tiêu chuẩn Dirichlet $\sum_{n=1}^\infty \frac{\sin(nx)}{n^\alpha}$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 9 | Putnam / Berkeley | Hội tụ đều của $f_n(x) = \left(1 + \frac{x}{n}\right)^n$ trên $[0, M]$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 10 | IMC 2017 | Hội tụ đều của dãy đa thức và bảo toàn tính đơn điệu | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 11 | Định lý Pólya / OLP | Dãy hàm đơn điệu hội tụ điểm về hàm liên tục | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Berkeley | Tính $C^\infty$ của hàm Zeta Riemann $\zeta(x) = \sum_{n=1}^\infty n^{-x}$ trên $(1, \infty)$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

@@ -12,6 +12,8 @@ related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-DS-Quadratic-Forms]]"
   - "[[Pattern-DS-Spectral-Theorem]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 DẠNG TOÀN PHƯƠNG - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -35,6 +37,12 @@ related:
 | 8 | Tuyển tập OLP | Cực trị thương số Rayleigh trên mặt cầu | Tuyển chọn OLP | - | ⭐⭐⭐ | | | $\max_{\|x\|=1} x^T A x = \lambda_{\max}$ |
 | 9 | Tuyển tập OLP | Chéo hóa đồng thời hai dạng toàn phương | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Đưa $A \to I$ và $B \to \Lambda$ |
 | 10 | Chuyên sâu | Bất đẳng thức Hadamard qua Cholesky | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | $\det(A) \le \prod a_{ii}$ cho ma trận xác định dương |
+| 11 | Berkeley | Điều kiện xác định dương cho ma trận ba đường chéo | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | IMC | Đồng thời chéo hóa hai dạng toàn phương ($A \succ 0$) | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Prasolov | Bất đẳng thức vết cho hai ma trận nửa xác định dương | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | IMC 2015 | Định lý Schur về tích Hadamard $A \circ B \succeq 0$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Putnam | Tính xác định dương của ma trận Hilbert | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 16 | OLP | Định lý đơn điệu trị riêng Weyl từ Courant-Fischer | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

@@ -13,6 +13,8 @@ related:
   - "[[Pattern-Ex-GT-Improper-Integral]]"
   - "[[Pattern-GT-Parametric-Integral]]"
   - "[[Pattern-GT-Double-Integral-Change-Order]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 TÍCH PHÂN SUY RỘNG (IMPROPER INTEGRALS) - LÝ THUYẾT CHI TIẾT

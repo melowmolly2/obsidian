@@ -11,6 +11,8 @@ aliases:
 related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-XSTK-Convergence-Modes]]"
+priority: advanced
+study_status: todo
 ---
 
 # 🎯 XSTK - HỘI TỤ - BÀI TẬP & GỢI Ý GIẢI
@@ -33,6 +35,11 @@ related:
 | 8 | Tự tạo | $\phi_X(t) = e^{-\vert t\vert}$ tìm phân phối | | | ⭐⭐ | | | Cauchy |
 | 9 | Tự tạo | $S_n = \sum_{i=1}^n X_i$, $X_i \sim Bernoulli(p)$ CLT | | | ⭐⭐ | | | De Moivre-Laplace |
 | 10 | Tự tạo | Borel-Cantelli lemma ứng dụng | | | ⭐⭐⭐ | | | $\sum P(A_n) < \infty$ |
+| 11 | Durrett | Hội tụ theo phân phối về hằng số $\iff$ Hội tụ theo xác suất | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Durrett | So sánh hội tụ $L^2$, theo xác suất và hầu chắc chắn | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Billingsley | Định lý liên tục Lévy chứng minh luật Poisson từ Nhị thức | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | Durrett / Berkeley | Phương pháp Delta (Delta Method) từ CLT | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | IMC / Durrett | Luật số lớn mạnh (SLLN) với điều kiện moment bậc 4 hữu hạn | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 > **Mức độ**: ⭐ Cơ bản | ⭐⭐ Trung bình | ⭐⭐⭐ Khó (OLP) | ⭐⭐⭐⭐ Rất khó (Vòng 2,3)
 

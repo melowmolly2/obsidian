@@ -14,6 +14,8 @@ related:
   - "[[Pattern-GT-Measure-Lebesgue]]"
   - "[[Pattern-GT-Measure-Convergence]]"
   - "[[Pattern-GT-Integral-Inequalities]]"
+priority: advanced
+study_status: todo
 ---
 
 # 📐 XÁC SUẤT & THỐNG KÊ TRONG GIẢI TÍCH (PROBABILITY) - LÝ THUYẾT CHI TIẾT

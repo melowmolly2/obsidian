@@ -13,6 +13,8 @@ related:
   - "[[Pattern-Ex-DS-Rank-Inequalities]]"
   - "[[Pattern-DS-Determinant-Identities]]"
   - "[[Pattern-DS-Spectral-Theorem]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 BẤT ĐẲNG THỨC HẠNG (RANK INEQUALITIES) - LÝ THUYẾT CHI TIẾT

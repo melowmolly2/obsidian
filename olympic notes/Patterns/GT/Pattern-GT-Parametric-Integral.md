@@ -13,6 +13,8 @@ related:
   - "[[Pattern-Ex-GT-Parametric-Integral]]"
   - "[[Pattern-GT-Improper-Integral]]"
   - "[[Pattern-GT-Double-Integral-Change-Order]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 TÍCH PHÂN PHỤ THUỘC THAM SỐ (PARAMETRIC INTEGRALS) - LÝ THUYẾT CHI TIẾT

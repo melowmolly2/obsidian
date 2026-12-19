@@ -13,6 +13,8 @@ related:
   - "[[Pattern-Ex-DS-Number-Theory]]"
   - "[[Pattern-DS-Ring-Theory]]"
   - "[[Pattern-DS-Group-Representation]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 LÝ THUYẾT SỐ TRONG ĐẠI SỐ (NUMBER THEORY) - LÝ THUYẾT CHI TIẾT

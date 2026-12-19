@@ -12,6 +12,8 @@ aliases:
 related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-Calculus-Variations]]"
+priority: advanced
+study_status: todo
 ---
 
 # 📐 BIẾN PHÂN (CALCULUS OF VARIATIONS) - LÝ THUYẾT CHI TIẾT

@@ -12,6 +12,8 @@ related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-GT-Integral-Limits-Moment]]"
   - "[[Pattern-GT-Integral-Inequalities]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 GIỚI HẠN TÍCH PHÂN, ĐỐI XỨNG & MOMENT - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -34,6 +36,11 @@ related:
 | 7 | OLP 2023 GT A.4 | $\int_0^1 f(x) P(x)^m\,dx = 0 \ \forall m \ge 0$ ($P$ bậc 2): trường hợp tổng quát vs $P \ge 0$ | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=14\|OTSV2023_Ky_yeu.pdf]] | 14 | ⭐⭐⭐⭐ | | | Phân biệt $P$ đơn điệu vs parabol đối xứng |
 | 8 | OLP 2019 GT A.5 | $f \ge 0$ liên tục không tăng, $\lim_{x \to \infty}(f(x)+\int_0^x f) < \infty \implies \lim x f(x)=0$ & phản ví dụ | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=15\|OTSV2019_Ky_yeu.pdf]] | 15 | ⭐⭐⭐ | | | Đánh giá đuôi $\int_{x/2}^x f(t)\,dt \ge \frac{x}{2} f(x)$ |
 | 9 | Tuyển tập OLP | Tính $\lim_{n \to \infty} n \int_0^1 x^n f(x)\,dx$ và $\lim_{n \to \infty} n\left(n \int_0^1 x^n f(x)\,dx - f(1)\right)$ | [[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=1\|Tai Lieu Giai Tich.pdf]] | 1 | ⭐⭐⭐ | | | Tách đoạn / Tích phân từng phần |
+| 11 | Kaczor–Nowak | Định lý Moment (Hàm liên tục có mọi moment bằng 0) | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Putnam 1995 / Berkeley | Giới hạn $L^p$ về chuẩn cực đại $L^\infty$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Putnam 2006 / IMC | Giới hạn bậc 1 và bậc 2 của $\int_0^1 x^n f(x)\,dx$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | IMC 2011 / Kaczor–Nowak | Giới hạn tích phân hàm tuần hoàn (Bổ đề Fejér) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Putnam 1998 | Giới hạn $\lim_{n \to \infty} \int_0^1 f(x^n)\,dx$ và $\lim_{n \to \infty} \int_0^1 \frac{n f(x)}{1 + n^2 x^2}\,dx$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

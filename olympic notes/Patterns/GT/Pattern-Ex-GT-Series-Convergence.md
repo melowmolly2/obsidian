@@ -13,6 +13,8 @@ related:
   - "[[Pattern-GT-Series-Convergence]]"
   - "[[Pattern-GT-Series-Power]]"
   - "[[Pattern-GT-Uniform-Convergence]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 CHUỖI SỐ HỘI TỤ & PHÂN KỲ - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -36,6 +38,11 @@ related:
 | 8 | Đoàn Chí GT2 | Chuỗi hàm mũ suy biến $a_n = \left(1 - \frac{1}{\sqrt{n}}\right)^n$ | [[olympic notes/sach & de thi/pdf_sources/Bai Tap Giai Tich Tap 2-Doan Chi.pdf#page=15\|Bai Tap Giai Tich Tap 2-Doan Chi.pdf]] | 15 | ⭐⭐⭐ | | | $a_n \le 1/n^2 \implies$ Hội tụ |
 | 9 | Đề thi OLP Tuyển chọn | Tích Cauchy của hai chuỗi điều hòa đan dấu (Định lý Mertens) | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Tích của hai chuỗi bán hội tụ |
 | 10 | Đề thi OLP Nâng cao | Khảo sát chuỗi tổng quát $\sum_{n=1}^\infty \frac{(-1)^n n^\alpha}{1 + n^\beta}$ theo tham số $\alpha, \beta$ | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Biện luận tuyệt đối / bán hội tụ / phân kỳ |
+| 11 | Rudin / Kaczor–Nowak | Định lý ngưng tụ Cauchy và chuỗi $\sum \frac{1}{n (\ln n)^p}$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Putnam / Kaczor–Nowak | Định lý Olivier ($a_n \downarrow 0$ và $\sum a_n < \infty \implies n a_n \to 0$) | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Putnam 1999 / Kaczor–Nowak | Định lý Abel–Dini cho chuỗi phân kỳ $\sum \frac{a_n}{S_n}$ và $\sum \frac{a_n}{S_n^2}$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | Rudin | Định lý sắp xếp lại chuỗi của Riemann (Riemann Rearrangement) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | IMC 2012 / Putnam | Chuỗi các số không chứa chữ số 9 (Chuỗi Kempner) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

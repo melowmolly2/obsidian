@@ -13,6 +13,8 @@ related:
   - "[[Pattern-GT-Linear-ODE]]"
   - "[[Pattern-GT-Differential-Inequality]]"
   - "[[Pattern-GT-Taylor-Remainder]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 PHƯƠNG TRÌNH VI PHÂN TUYẾN TÍNH - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -36,6 +38,11 @@ related:
 | 8 | `Tai Lieu Giai Tich.pdf` | Cặp nghiệm cơ bản của phương trình biến thiên hệ số | [[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=60\|Tai Lieu Giai Tich.pdf]] | 60 | ⭐⭐⭐ | | | Tìm $y_2$ khi biết $y_1$ qua Wronskian |
 | 9 | Đề thi OLP Tuyển chọn | Hệ PTVP dao động ghép đôi $\mathbf{x}' = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}\mathbf{x}$ | Tuyển chọn OLP | - | ⭐⭐ | | | Ma trận quay trực giao $e^{At}$ |
 | 10 | Đề thi OLP Nâng cao | Khử vế phải không sơ cấp cấp ba $y''' + y' = \sec x$ qua biến thiên hằng số | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Cramer cấp 3 cho Wronskian |
+| 11 | Berkeley | Hệ nghiệm cơ bản và Công thức Abel cho Wronskian | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Putnam | Phương trình dao động điều hòa tắt dần và tính bị chặn nghiệm | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Berkeley | Nghiệm tuần hoàn duy nhất của $y' + a y = f(t)$ ($a \ne 0$) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | IMC 2016 | Tính giới hạn $\lim_{t \to \infty} y(t)$ từ $y'' + 2y' + y = f(t)$ khi $f(t) \to L$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Putnam 1994 / Berkeley | Định lý tách nghiệm Sturm (Sturm Separation Theorem) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

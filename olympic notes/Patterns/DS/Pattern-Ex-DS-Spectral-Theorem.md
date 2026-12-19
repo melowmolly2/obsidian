@@ -12,6 +12,8 @@ related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-DS-Spectral-Theorem]]"
   - "[[Pattern-DS-Quadratic-Forms]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 ĐỊNH LÝ PHỔ - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -35,6 +37,12 @@ related:
 | 8 | Nâng cao OLP | Giả nghịch đảo Moore-Penrose | Tuyển tập OLP | - | ⭐⭐⭐ | | | Tính $A^+ = V \Sigma^+ U^T$ và 4 hệ thức Penrose |
 | 9 | Nâng cao OLP | Chuẩn ma trận từ SVD | Tuyển tập OLP | - | ⭐⭐ | | | Chuẩn phổ $\|A\|_2 = \sigma_1$ và chuẩn Frobenius |
 | 10 | Chuyên sâu | Định lý Courant-Fischer Min-Max | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Đánh giá giá trị riêng của tổng ma trận đối xứng |
+| 11 | Berkeley | Phân tích cực (Polar Decomposition) của ma trận khả nghịch | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Putnam | Đặc trưng ma trận chuẩn tắc $A^* A = A A^*$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | IMC | Định lý trục quay Euler trong không gian lẻ chiều | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | Putnam / IMC | Bất đẳng thức Schur $\sum /\lambda_k/^2 \le \/A\/_F^2$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Berkeley | Đồng thời chéo hóa trực giao hai ma trận đối xứng giao hoán | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 16 | IMC 2019 | Phổ và định thức của ma trận phản đối xứng thực | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

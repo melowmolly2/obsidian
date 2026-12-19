@@ -14,6 +14,8 @@ related:
   - "[[Pattern-DS-Ring-Theory]]"
   - "[[Pattern-DS-Jordan-Form]]"
   - "[[Pattern-DS-Rational-Canonical]]"
+priority: advanced
+study_status: todo
 ---
 
 # 📐 LÝ THUYẾT MODULE - LÝ THUYẾT CHI TIẾT

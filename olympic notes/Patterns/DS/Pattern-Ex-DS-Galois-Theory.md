@@ -11,6 +11,8 @@ aliases:
 related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-DS-Galois-Theory]]"
+priority: advanced
+study_status: todo
 ---
 
 # 🎯 LÝ THUYẾT GALOIS - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -30,6 +32,12 @@ related:
 | 4 | Kỷ yếu 2022 | Bảng B C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=24\|OTSV2022_Ky_yeu.pdf]] | 24 | ⭐⭐⭐ | | | Trường cyclo $\mathbb{Q}(\zeta_n)$ |
 | 5 | Kỷ yếu 2021 | Bảng A C3 | *(Chưa có PDF: `OTSV2021_Ky_yeu.pdf`)* | 18 | ⭐⭐⭐⭐ | | | Giải được bằng căn thức |
 | 6 | `tai lieu dai so.pdf` | Chương Galois | [[olympic notes/tong hop bai giang/pdf_sources/tai lieu dai so.pdf#page=80\|tai lieu dai so.pdf]] | 80 | ⭐⭐ | | | Các bài tính nhóm Galois |
+| 11 | Dummit–Foote | Nhóm Galois của $x^3 - 2$ và $x^4 - 2$ trên $\mathbb{Q}$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Berkeley | Nhóm Galois và trường trung gian của $x^4 + 1$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Berkeley / Dummit–Foote | Đa thức bậc 5 không giải được bằng căn thức | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | Artin | Nhóm Galois của mở rộng trường hữu hạn | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Putnam / Dummit–Foote | Phần tử nguyên thủy và đa thức tối tiểu | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 16 | Berkeley | Dựng hình bằng thước và compa (Định lý Gauss–Wantzel) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

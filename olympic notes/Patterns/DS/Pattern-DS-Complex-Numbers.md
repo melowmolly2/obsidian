@@ -14,6 +14,8 @@ related:
   - "[[Pattern-GT-Complex-Analysis]]"
   - "[[Pattern-DS-Polynomial-Inequalities]]"
   - "[[Pattern-DS-Number-Theory]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 SỐ PHỨC (COMPLEX NUMBERS) - TÍNH CHẤT ĐẠI SỐ & HÌNH HỌC

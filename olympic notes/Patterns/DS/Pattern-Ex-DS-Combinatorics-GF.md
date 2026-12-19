@@ -13,6 +13,8 @@ related:
   - "[[Pattern-DS-Combinatorics-GF]]"
   - "[[Pattern-DS-Complex-Numbers]]"
   - "[[Pattern-DS-Matrix-Power]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 TỔ HỢP & HÀM SINH - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -36,6 +38,11 @@ related:
 | 8 | DS 2026 Tuần 3 Tổ hợp (Bài 2.3, 2.6, 2.7) | Dirichlet: 9 số $\le 50$ có 2 tập con rời nhau cùng tổng; chuỗi chia hết theo phần lẻ | [[olympic notes/2026/pdf_sources/Đại số tuần 3 (Tổ hợp).pdf#page=1\|Đại số tuần 3 (Tổ hợp).pdf]] | 1 | ⭐⭐⭐ | | | $2^9 - 1 = 511 > 414$; phân tích $m = 2^s m_1$ |
 | 9 | OLP 2016 Tổ hợp (Đề xuất 7.9) | Giỏ trái cây $2016$ quả (chuối chẵn, chia hết cho 5, lê $\le 9$, xoài $\le 1$) | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2016_Ky_yeu.pdf#page=123\|OTSV2016_Ky_yeu.pdf]] | 123 | ⭐⭐ | | | OGF $\frac{1 + x^5}{(1 - x)^2} \implies 2017 + 2012 = 4029$ |
 | 10 | OLP 2016 / 2012 (Đề xuất) | Số xâu độ dài $n$ trên $\{a, b, c, d\}$ không chứa chuỗi con `"ab"` | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2016_Ky_yeu.pdf#page=20\|OTSV2016_Ky_yeu.pdf]] | 20 | ⭐⭐⭐ | | | Truy hồi $u_n = 4u_{n-1} - u_{n-2}$ |
+| 11 | Stanley / Putnam | Hàm sinh số Catalan và công thức $C_n = \frac{1}{n+1}\binom{2n}{n}$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Wilf | Hàm sinh mũ (EGF) cho số hoán vị không điểm bất động $D_n$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Euler / Stanley | Định lý phân hoạch Euler (Lẻ = Phân biệt) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | Putnam 1996 / IMC | Đếm tổng tập con chia hết cho $p$ bằng căn đơn vị | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Wilf | Đồng nhất thức Chu–Vandermonde và tổng bình phương hệ số nhị thức | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

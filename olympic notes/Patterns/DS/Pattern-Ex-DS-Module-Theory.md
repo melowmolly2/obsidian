@@ -13,6 +13,8 @@ related:
   - "[[Pattern-DS-Module-Theory]]"
   - "[[Pattern-DS-Ring-Theory]]"
   - "[[Pattern-DS-Jordan-Form]]"
+priority: advanced
+study_status: todo
 ---
 
 # 🎯 LÝ THUYẾT MODULE - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -36,6 +38,11 @@ related:
 | 8 | Tuyển tập OLP | Phân loại tất cả nhóm Abel cấp 72 | Tuyển chọn OLP | - | ⭐⭐ | | | 6 nhóm qua nhân tử bất biến |
 | 9 | Nâng cao OLP | Phân rã xyclic của toán tử lũy linh | Tuyển tập OLP | - | ⭐⭐⭐ | | | $K[x]$-module của ma trận lũy linh bậc $n$ |
 | 10 | Chuyên sâu | Định lý Cayley-Hamilton từ Lý thuyết Module | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Chứng minh $\chi_A(A) = 0$ qua ma trận phụ hợp |
+| 11 | Dummit–Foote | Bổ đề Nakayama | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Berkeley | $\mathbb{Q}$ là $\mathbb{Z}$-module không xoắn nhưng không tự do | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Dummit–Foote | Đếm số nhóm Abel hữu hạn cấp cho trước | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | Artin / Berkeley | Dãy khớp ngắn tách được và module xạ ảnh | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Hoffman–Kunze | Đếm lớp đồng dạng ma trận qua phân hoạch $F[x]$-module | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

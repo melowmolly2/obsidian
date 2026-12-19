@@ -13,6 +13,8 @@ related:
   - "[[Pattern-GT-Taylor-Remainder]]"
   - "[[Pattern-GT-Asymptotic-Expansion]]"
   - "[[Pattern-GT-Multivariable-Limit]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 CÔNG THỨC TAYLOR & CÁC DẠNG PHẦN DƯ - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -36,6 +38,11 @@ related:
 | 8 | `ly thuyet phan dao ham.pdf` | Bất đẳng thức vi phân $f(x) \ge 1 + x$ khi $f''(x) \ge 0, f(0)=1, f'(0)=1$ | [[olympic notes/2026/pdf_sources/ly thuyet phan dao ham.pdf#page=10\|ly thuyet phan dao ham.pdf]] | 10 | ⭐⭐ | | | Tính lồi và phần dư Lagrange bậc 1 |
 | 9 | `bai giang ve ham so.pdf` | Khai triển Maclaurin của hàm hợp $f(x) = \ln(\cos x)$ đến $x^4$ | [[olympic notes/tong hop bai giang/pdf_sources/bai giang ve ham so.pdf#page=25\|bai giang ve ham so.pdf]] | 25 | ⭐⭐⭐ | | | Thay Maclaurin $\cos x = 1 - u$ vào $\ln(1 - u)$ |
 | 10 | Đoàn Chí GT2 | Bất đẳng thức Landau-Kolmogorov giữa các chuẩn đạo hàm $\|f'\|_\infty^2 \le 4 \|f\|_\infty \|f''\|_\infty$ | [[olympic notes/sach & de thi/pdf_sources/Bai Tap Giai Tich Tap 2-Doan Chi.pdf#page=30\|Bai Tap Giai Tich Tap 2-Doan Chi.pdf]] | 30 | ⭐⭐⭐⭐ | | | Khai triển Taylor bước $h$ và tối ưu tam thức bậc hai |
+| 11 | Putnam / Berkeley | Bất đẳng thức đạo hàm cấp 2 khi $f(0) = f(1) = 0$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Berkeley | Chứng minh $e$ là số vô tỷ bằng phần dư Lagrange của $e^1$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Putnam 1997 / IMC | Hàm $C^\infty$ không giải tích ($e^{-1/x^2}$) có chuỗi Taylor bằng 0 | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | IMC 2015 / Kaczor–Nowak | Sai số quy tắc hình thang và quy tắc Simpson từ phần dư tích phân | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Putnam 2004 | Bất đẳng thức $/f'(x)/ \le \frac{2}{h}\/f\/_\infty + \frac{h}{2}\/f''\/_\infty$ và Landau trên $\mathbb{R}$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

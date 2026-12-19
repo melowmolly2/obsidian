@@ -12,6 +12,8 @@ related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-GT-Recurrence-Sequences]]"
   - "[[Pattern-GT-Cesaro-Stolz]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 DÃY TRUY HỒI & DÃY ĐẶC BIỆT - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -34,6 +36,11 @@ related:
 | 7 | OLP 2023 GT A.1 / B.1 | $u_n = \prod_{k=1}^n \left(1 + \frac{1}{4^k}\right)$: tìm $n$ để $u_n > \frac{5}{4}$, $u_n \le 2023$, hội tụ | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=11\|OTSV2023_Ky_yeu.pdf]] | 11 | ⭐⭐⭐ | | | $\ln(1+x) < x$ + đơn điệu tăng |
 | 8 | OLP 2019 GT A.1 | $x_1 = 2019, x_{n+1} = \ln(1+x_n) - \frac{2x_n}{2+x_n}$: chứng minh hội tụ và tìm giới hạn | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=13\|OTSV2019_Ky_yeu.pdf]] | 13 | ⭐⭐⭐ | | | Dãy không âm + co / đơn điệu |
 | 9 | Tuyển chọn OLP | Dãy phân tuyến tính nghịch biến $x_1=2, x_{n+1}=\frac{2}{1+x_n}$: tìm $\lim_{n\to\infty} x_n$ | [[olympic notes/tong hop bai giang/pdf_sources/A collection of limits.pdf#page=1\|A collection of limits.pdf]] | 1 | ⭐⭐ | | | Dãy con chẵn-lẻ vs đổi biến $y_n$ |
+| 11 | Kaczor–Nowak | Dãy trung bình số học–hình học (AGM của Gauss) | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Putnam | Dãy căn lồng nhau $x_{n+1} = \sqrt{c + x_n}$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Putnam 1990 / Kaczor–Nowak | Dãy truy hồi bậc 2 phi tuyến $x_{n+1} = \frac{1 + x_n}{x_{n-1}}$ (chu kỳ 5) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | IMC 2015 / Putnam | Dãy $x_{n+1} = x_n + \frac{x_n^2}{n^2}$ có hội tụ không? | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Berkeley / Kaczor–Nowak | Định lý dãy dưới cộng tính (Fekete's Lemma) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

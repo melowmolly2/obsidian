@@ -13,6 +13,8 @@ related:
   - "[[Pattern-DS-Tensor-Product]]"
   - "[[Pattern-DS-Group-Representation]]"
   - "[[Pattern-DS-Module-Theory]]"
+priority: advanced
+study_status: todo
 ---
 
 # 🎯 TÍCH TENSOR - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -36,6 +38,11 @@ related:
 | 8 | Tuyển tập OLP | Cơ sở và số chiều của tích nêm $\wedge^2(V)$ | Tuyển chọn OLP | - | ⭐⭐ | | | $\{e_i \wedge e_j \mid i < j\}$ |
 | 9 | Tuyển tập OLP | Cơ sở của lũy thừa đối xứng $\operatorname{Sym}^2(V)$ | Tuyển chọn OLP | - | ⭐⭐ | | | $\{e_i \odot e_j \mid i \le j\}$ |
 | 10 | Chuyên sâu | Hạng tensor và phân tích ma trận (SVD) | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | $\operatorname{rank}(t) = \operatorname{rank}(A)$ |
+| 11 | Dummit–Foote | Tích tensor của $\mathbb{Z}$-module hữu hạn và $\mathbb{Q}$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Berkeley | Điều kiện để một tensor là tensor thuần (pure tensor) | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Dummit–Foote | Mở rộng vô hướng $\mathbb{C} \otimes_{\mathbb{R}} \mathbb{C} \cong \mathbb{C} \times \mathbb{C}$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | Prasolov / IMC | Vết và định thức của tích Kronecker $A \otimes B$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Fulton–Harris | Hàm tử tích tensor chỉ khớp phải (không khớp trái) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

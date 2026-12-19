@@ -11,6 +11,8 @@ aliases:
 related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-XSTK-Convergence-Modes]]"
+priority: advanced
+study_status: todo
 ---
 
 # 📐 XÁC SUẤT THỐNG KÊ - HỘI TỤ - LÝ THUYẾT

@@ -13,6 +13,8 @@ related:
   - "[[Pattern-Ex-GT-Double-Integral-Change-Order]]"
   - "[[Pattern-GT-Change-Variables]]"
   - "[[Pattern-GT-Improper-Integral]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 TÍCH PHÂN KÉP & ĐỔI THỨ TỰ TÍCH PHÂN (DOUBLE INTEGRALS & CHANGE OF ORDER) - LÝ THUYẾT CHI TIẾT

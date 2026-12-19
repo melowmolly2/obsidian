@@ -12,6 +12,8 @@ related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-GT-Fourier-Analysis]]"
   - "[[Pattern-GT-Fourier-Series]]"
+priority: advanced
+study_status: todo
 ---
 
 # 🎯 PHÂN TÍCH FOURIER - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -32,6 +34,12 @@ related:
 | 5 | Kỷ yếu 2018 | Bổ đề Riemann-Lebesgue | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=16\|OTSV2018_Ky_yeu.pdf]] | 16 | ⭐⭐ | | | Giới hạn dao động nhanh $\lim_{\lambda \to \infty} \int f(x) \cos(\lambda x) dx$ |
 | 6 | Giáo trình OLP | Biến đổi Fourier của hàm Gauss | Tuyển tập OLP | - | ⭐⭐ | | | Chứng minh $\mathcal{F}[e^{-\pi x^2}](\xi) = e^{-\pi \xi^2}$ qua ODE |
 | 7 | Tuyển tập OLP | Nguyên lý bất định Heisenberg | Tuyển tập OLP | - | ⭐⭐⭐⭐ | | | Bất đẳng thức $\|x f\|_2 \|\xi \hat{f}\|_2 \ge \frac{1}{4\pi} \|f\|_2^2$ |
+| 11 | Stein–Shakarchi | Công thức tổng Poisson và chuỗi $\sum \frac{1}{n^2 + a^2}$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Stein–Shakarchi / Berkeley | Bất đẳng thức bất định Heisenberg | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Stein–Shakarchi | Bổ đề Riemann–Lebesgue trên $L^1(\mathbb{R})$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | Berkeley | Nhân nhiệt (Heat Kernel) qua Biến đổi Fourier | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Stein–Shakarchi | Tích phân Plancherel cho hàm $\operatorname{sinc}$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 16 | Folland / IMC | Tính nửa nhóm của Nhân Poisson $P_y$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

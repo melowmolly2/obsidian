@@ -12,6 +12,8 @@ related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-GT-Complex-Residue]]"
   - "[[Pattern-GT-Complex-Analysis]]"
+priority: advanced
+study_status: todo
 ---
 
 # 🎯 GIẢI TÍCH PHỨC (THẶNG DƯ) - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -33,6 +35,12 @@ related:
 | 6 | Kỷ yếu 2018 | GT Bảng A C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=12\|OTSV2018_Ky_yeu.pdf]] | 12 | ⭐⭐⭐ | | | Contour thụt lề cho $\frac{\sin x}{x}$ |
 | 7 | Tuyển tập OLP | Tích phân hữu tỷ có nghiệm bội | Tuyển chọn OLP | - | ⭐⭐⭐ | | | $\int_{-\infty}^\infty \frac{x^2}{(x^2+1)^2} dx$ |
 | 8 | Tuyển tập OLP | Tích phân chứa hàm Logarit | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | $\int_0^\infty \frac{\ln x}{(x^2+1)^2} dx$ |
+| 6 | Ahlfors / Berkeley | Tích phân lượng giác $\int_0^{2\pi} \frac{d\theta}{a + b\cos\theta}$ ($a > /b/ > 0$) | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 7 | Berkeley | Tích phân Fresnel / Bổ đề Jordan $\int_0^\infty \frac{\cos(ax)}{x^2 + b^2}\,dx$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 8 | Ahlfors | Tích phân có điểm rẽ nhánh $\int_0^\infty \frac{x^{\alpha - 1}}{1 + x}\,dx$ ($0 < \alpha < 1$) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 9 | Berkeley / Putnam | Tính tổng chuỗi vô hạn bằng hàm $\pi \cot(\pi z)$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 10 | Berkeley | Định lý Rouché đếm nghiệm trong đĩa đơn vị | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 11 | IMC | Tích phân có cực trên trục thực (Principal Value) $\int_0^\infty \frac{\sin x}{x}\,dx$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

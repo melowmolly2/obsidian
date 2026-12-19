@@ -13,6 +13,8 @@ related:
   - "[[Pattern-Ex-GT-Integral-Inequalities]]"
   - "[[Pattern-GT-Convex-Jensen]]"
   - "[[Pattern-GT-Improper-Integral]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 BẤT ĐẲNG THỨC TÍCH PHÂN (INTEGRAL INEQUALITIES) - LÝ THUYẾT CHI TIẾT

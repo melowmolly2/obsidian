@@ -12,6 +12,8 @@ related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-Differential-Geometry]]"
   - "[[Pattern-GT-Calculus-Variations]]"
+priority: advanced
+study_status: todo
 ---
 
 # 📐 HÌNH HỌC VI PHÂN (DIFFERENTIAL GEOMETRY) - LÝ THUYẾT CHI TIẾT

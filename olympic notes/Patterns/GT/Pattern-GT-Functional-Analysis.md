@@ -12,6 +12,8 @@ related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-Functional-Analysis]]"
   - "[[Pattern-GT-Measure-Lebesgue]]"
+priority: advanced
+study_status: todo
 ---
 
 # 📐 GIẢI TÍCH HÀM (FUNCTIONAL ANALYSIS) - LÝ THUYẾT CHI TIẾT

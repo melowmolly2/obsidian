@@ -13,6 +13,8 @@ related:
   - "[[Pattern-GT-Multivariable-Limit]]"
   - "[[Pattern-GT-Taylor-Remainder]]"
   - "[[Pattern-GT-Double-Integral-Change-Order]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 GIỚI HẠN HÀM NHIỀU BIẾN - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -36,6 +38,11 @@ related:
 | 8 | Tuyển chọn OLP | Phân thức bậc 6 và bậc 4 $\lim \frac{x^2 y^2}{x^2 y^2 + (x - y)^2}$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Thử đường $y = x$ và $y = 0$ |
 | 9 | Tuyển chọn OLP | Khai triển Maclaurin tương đương $\lim \frac{\ln(1 + x^2 + y^2)}{x^2 + y^2} = 1$ | Tuyển chọn OLP | - | ⭐⭐ | | | Đặt $t = x^2 + y^2 \to 0$ |
 | 10 | Đề thi OLP Nâng cao | Giới hạn hàm lượng giác hỗn hợp $\lim \frac{1 - \cos(x y)}{(x^2 + y^2)^2}$ | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | So sánh đường $y = x$ và $y = 0$ |
+| 11 | Berkeley | Hàm có giới hạn theo mọi đường thẳng nhưng không có giới hạn tại $(0, 0)$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Apostol | Tính khả vi Fréchet vs đạo hàm riêng và đạo hàm theo hướng | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Putnam / Berkeley | Đánh giá giới hạn nhiều biến bằng AM–GM trọng số | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | IMC | Phản ví dụ Định lý Schwarz ($f_{xy}(0,0) \ne f_{yx}(0,0)$) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Berkeley | Giới hạn tại vô cực của hàm đa thức hai biến $\frac{x^2 y^2}{x^4 + y^4 + x^2 + y^2}$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

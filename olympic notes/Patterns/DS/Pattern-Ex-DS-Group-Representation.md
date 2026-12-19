@@ -13,6 +13,8 @@ related:
   - "[[Pattern-DS-Group-Representation]]"
   - "[[Pattern-DS-Module-Theory]]"
   - "[[Pattern-DS-Tensor-Product]]"
+priority: advanced
+study_status: todo
 ---
 
 # 🎯 BIỂU DIỄN NHÓM - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -36,6 +38,12 @@ related:
 | 8 | Tuyển tập OLP | Bảng đặc trưng nhóm luân phiên $A_4$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Căn bậc ba đơn vị $\omega = e^{2\pi i/3}$ |
 | 9 | Tuyển tập OLP | Biểu diễn cảm sinh $\operatorname{Ind}_H^G$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Định lý tương hỗ Frobenius |
 | 10 | Chuyên sâu | Bậc của biểu diễn bất khả quy của $A_5$ | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Nhóm đơn cấp 60, các bậc 1, 3, 3, 4, 5 |
+| 11 | Fulton–Harris | Bảng đặc trưng của nhóm quaternion $Q_8$ và so sánh với $D_8$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Serre | Quan hệ trực giao cột và kích thước tâm hóa tử | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Fulton–Harris | Bảng đặc trưng đầy đủ của nhóm đối xứng $S_4$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | Serre / IMC | Phản ví dụ Định lý Maschke khi đặc số chia hết $/G/$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Dummit–Foote | Hệ quả Bổ đề Schur cho nhóm Abel và số biểu diễn bậc 1 | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 16 | Fulton–Harris | Tính bất khả quy của biểu diễn chuẩn từ tác động 2-bắc cầu | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

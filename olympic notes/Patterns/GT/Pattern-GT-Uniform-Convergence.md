@@ -11,6 +11,8 @@ aliases:
 related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-Uniform-Convergence]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 HỘI TỤ ĐỀU DÃY/CHUỖI HÀM - LÝ THUYẾT CHI TIẾT

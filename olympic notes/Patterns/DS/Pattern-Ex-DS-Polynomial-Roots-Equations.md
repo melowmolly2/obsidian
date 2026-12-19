@@ -12,6 +12,8 @@ related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-DS-Polynomial-Roots-Equations]]"
   - "[[Pattern-DS-Complex-Numbers]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 NGHIỆM ĐA THỨC, BẤT KHẢ QUY & PHƯƠNG TRÌNH ĐA THỨC - BÀI TẬP & GỢI Ý GIẢI
@@ -35,6 +37,11 @@ related:
 | 8 | DS 2026 Tuần 6 (Bài 9) | $a_i > 0 \implies P(x) = x^n - a_1 x^{n-1} - \dots - a_n$ có duy nhất 1 nghiệm dương | [[olympic notes/2026/pdf_sources/Đại số tuần 6 (Đa thức).pdf#page=1\|Đại số tuần 6 (Đa thức).pdf]] | 1 | ⭐⭐ | | | Chia cho $x^n$ xét đơn điệu / Descartes |
 | 9 | OLP 2013 ĐS (Đề xuất 75) | $P$ bậc $n$ toàn nghiệm thực $\implies (n - 1)(P'(x))^2 \ge n P(x) P''(x)$ | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2013_Ky_yeu.pdf#page=1\|OTSV2013_Ky_yeu.pdf]] | 1 | ⭐⭐⭐ | | | Đạo hàm logarit + Cauchy-Schwarz |
 | 10 | OLP 2022 ĐS A.3 | $P \in \mathbb{Z}[x]$ có nghiệm hữu tỉ $\alpha = \frac{2021}{2023}$ | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=20\|OTSV2022_Ky_yeu.pdf]] | 20 | ⭐⭐⭐ | | | Đồng dư $(2023x - 2021) \mid P(x)$ trong $\mathbb{Z}[x]$ |
+| 11 | Prasolov / Putnam | Bất đẳng thức hệ số cho đa thức có toàn nghiệm thực (Newton) | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Putnam | Bổ đề Gauss và tiêu chuẩn Eisenstein dịch biến | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | IMC 2015 | Tiêu chuẩn bất khả quy Cohn / Perron | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | Putnam 1999 / Barbeau | Đa thức không âm trên $\mathbb{R}$ là tổng hai bình phương | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | IMC | Quan hệ giữa nghiệm và hệ số qua tổng lũy thừa Newton | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

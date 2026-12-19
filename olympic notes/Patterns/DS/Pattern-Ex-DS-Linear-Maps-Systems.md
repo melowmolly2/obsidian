@@ -12,6 +12,8 @@ related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-DS-Linear-Maps-Systems]]"
   - "[[Pattern-DS-Rank-Inequalities]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 HỆ PTLT, KHÔNG GIAN VECTƠ & ÁNH XẠ TUYẾN TÍNH - BÀI TẬP & GỢI Ý GIẢI
@@ -33,6 +35,11 @@ related:
 | 6 | OLP 2019 ĐS A.1 | Biện luận theo $a, b$ ($a + b > 2$) hạng của ma trận $4 \times 4$ đối xứng tuần hoàn | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=11\|OTSV2019_Ky_yeu.pdf]] | 11 | ⭐⭐ | | | Biến đổi hàng/cột đối xứng hoặc giá trị riêng |
 | 7 | OLP 2023 ĐS B.1 | Tính định thức & tìm $x$ để $\operatorname{rank}(A) < 3$ với ma trận circulant $3 \times 3$ | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=20\|OTSV2023_Ky_yeu.pdf]] | 20 | ⭐⭐ | | | Cộng tất cả cột về cột 1 |
 | 8 | `BT khong gian vector.pdf` | $\dim(f^{-1}(Z)) = \dim \ker(f) + \dim(\operatorname{Im}(f) \cap Z)$ và $\dim \ker(f^2) \le 2 \dim \ker(f)$ | [[olympic notes/tong hop bai giang/pdf_sources/BT khong gian vector.pdf#page=1\|BT khong gian vector.pdf]] | 1 | ⭐⭐⭐ | | | Rank-Nullity cho ánh xạ hạn chế |
+| 11 | Berkeley | Điều kiện $V = \ker(T) \oplus \operatorname{im}(T)$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | IMC | Không tồn tại hai toán tử thỏa $AB - BA = I$ trên không gian hữu hạn chiều | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Putnam 1988 / Prasolov | Định lý Fitting tách không gian thành phần lũy linh và khả nghịch | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | IMC 2010 | Hệ phương trình tuyến tính đồng nhất với số phương trình ít hơn ẩn | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Berkeley | Không gian thương và ánh xạ cảm sinh | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

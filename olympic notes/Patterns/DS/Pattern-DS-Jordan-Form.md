@@ -13,6 +13,8 @@ related:
   - "[[Pattern-Ex-DS-Jordan-Form]]"
   - "[[Pattern-DS-Spectral-Theorem]]"
   - "[[Pattern-DS-Rational-Canonical]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 DẠNG CHUẨN TẮC JORDAN (JORDAN CANONICAL FORM) - LÝ THUYẾT CHI TIẾT

@@ -13,6 +13,8 @@ related:
   - "[[Pattern-DS-Rational-Canonical]]"
   - "[[Pattern-DS-Jordan-Form]]"
   - "[[Pattern-DS-Module-Theory]]"
+priority: advanced
+study_status: todo
 ---
 
 # 🎯 DẠNG CHUẨN TẮC HỮU TỶ - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -36,6 +38,11 @@ related:
 | 8 | Tuyển tập OLP | Xây dựng tường minh vector xyclic | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Ma trận đường chéo có giá trị riêng đôi một phân biệt |
 | 9 | Nâng cao OLP | Chuyển đổi Ước nguyên tố sang Dạng Jordan | Tuyển tập OLP | - | ⭐⭐⭐ | | | Phân tích nhân tử bất biến trên $\mathbb{C}$ |
 | 10 | Chuyên sâu | Định lý Bảo toàn đồng dạng khi mở rộng trường | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | $A \sim B$ trên $\mathbb{C} \iff A \sim B$ trên $\mathbb{R}$ |
+| 11 | Berkeley | Đồng dạng trên $\mathbb{C}$ kéo theo đồng dạng trên $\mathbb{R}$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Hoffman & Kunze | Đếm lớp đồng dạng trên $\mathbb{Q}$ của $A \in M_4(\mathbb{Q})$ thỏa $A^4 = I_4$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | IMC | $A$ và $A^T$ luôn đồng dạng trên mọi trường $\mathbb{F}$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | Berkeley | Đặc trưng không gian cyclic $m_T(x) = \chi_T(x)$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Hoffman & Kunze | Kiểm tra đồng dạng qua Companion Matrix | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

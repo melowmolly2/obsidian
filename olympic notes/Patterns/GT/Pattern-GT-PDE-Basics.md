@@ -12,6 +12,8 @@ related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-PDE-Basics]]"
   - "[[Pattern-GT-Fourier-Series]]"
+priority: advanced
+study_status: todo
 ---
 
 # 📐 PHƯƠNG TRÌNH ĐẠO HÀM RIÊNG CƠ BẢN (PDE) - LÝ THUYẾT CHI TIẾT

@@ -12,6 +12,8 @@ related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-Measure-Lebesgue]]"
   - "[[Pattern-GT-Measure-Convergence]]"
+priority: advanced
+study_status: todo
 ---
 
 # 📐 ĐO LƯỜNG & LEBESGUE - LÝ THUYẾT CHI TIẾT

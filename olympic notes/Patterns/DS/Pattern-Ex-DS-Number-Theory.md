@@ -13,6 +13,8 @@ related:
   - "[[Pattern-DS-Number-Theory]]"
   - "[[Pattern-DS-Ring-Theory]]"
   - "[[Pattern-DS-Group-Representation]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 LÝ THUYẾT SỐ TRONG ĐẠI SỐ - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -36,6 +38,11 @@ related:
 | 8 | Tuyển tập OLP | Đặc trưng số nguyên tố dạng $(\frac{3}{p})$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Khảo sát modulo 12 |
 | 9 | Tuyển tập OLP | Tìm căn bậc hai modulo $p \equiv 3 \pmod 4$ | Tuyển chọn OLP | - | ⭐⭐ | | | Nghiệm $x \equiv \pm a^{(p+1)/4}$ |
 | 10 | Tuyển tập OLP | Đồng nhất thức phi hàm Euler $\sum_{d \mid n} \phi(d) = n$ | Tuyển chọn OLP | - | ⭐⭐ | | | Đếm qua các phân số tối giản |
+| 11 | Ireland–Rosen | Định lý Wilson mở rộng và tổng các phần tử đơn vị | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Putnam | Bổ đề nâng lũy thừa LTE (Lifting The Exponent) | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Putnam 1998 / Ireland–Rosen | Định lý Fermat về tổng hai bình phương | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | IMC | Công thức nghịch đảo Möbius và số đa thức bất khả quy trên $\mathbb{F}_p$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Putnam 2003 | Phương trình đồng dư nâng Hensel (Hensel's Lemma) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

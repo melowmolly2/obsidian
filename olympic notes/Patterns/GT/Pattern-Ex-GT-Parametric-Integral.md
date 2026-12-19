@@ -13,6 +13,8 @@ related:
   - "[[Pattern-GT-Parametric-Integral]]"
   - "[[Pattern-GT-Improper-Integral]]"
   - "[[Pattern-GT-Double-Integral-Change-Order]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 TÍCH PHÂN PHỤ THUỘC THAM SỐ - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -36,6 +38,11 @@ related:
 | 8 | Tuyển chọn OLP | Tích phân hiệu mũ kết hợp Frullani $\int_0^\infty \frac{1 - e^{-ax}}{x} e^{-bx} dx$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Đạo hàm theo tham số $a$ |
 | 9 | Tuyển chọn OLP | Tích phân Serret $\int_0^1 \frac{\ln(1 + x)}{1 + x^2} dx = \frac{\pi}{8} \ln 2$ | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Chèn tham số $I(a) = \int_0^1 \frac{\ln(1 + ax)}{1 + x^2} dx$ |
 | 10 | Đề thi OLP Nâng cao | Tích phân suy rộng Euler $\int_0^\infty \frac{x^{p-1}}{1 + x} dx = \frac{\pi}{\sin(\pi p)}$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Công thức phản xạ Gamma |
+| 11 | Feynman / Putnam | Tích phân $I(a) = \int_0^\pi \ln(1 - 2a\cos x + a^2)\,dx$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Putnam / Berkeley | Tích phân Gauss có dịch tần số $\int_{-\infty}^\infty e^{-x^2}\cos(tx)\,dx$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | IMC / Kaczor–Nowak | Tích phân $\int_0^\infty e^{-a x^2 - b/x^2}\,dx$ ($a, b > 0$) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | Putnam 1992 / Feynman | Tích phân $\int_0^1 \frac{x^b - x^a}{\ln x}\,dx$ và mở rộng $\int_0^\infty \frac{e^{-ax} - e^{-bx}}{x}\cos(tx)\,dx$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | IMC 2014 | Tích phân Ahmed / $\int_0^\infty \frac{\arctan(ax) - \arctan(bx)}{x}\,dx$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

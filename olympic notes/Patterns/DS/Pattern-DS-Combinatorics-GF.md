@@ -15,6 +15,8 @@ related:
   - "[[Pattern-DS-Complex-Numbers]]"
   - "[[Pattern-DS-Matrix-Power]]"
   - "[[Pattern-GT-Series-Power]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 TỔ HỢP & HÀM SINH (COMBINATORICS & GENERATING FUNCTIONS)

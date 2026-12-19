@@ -13,6 +13,8 @@ related:
   - "[[Pattern-DS-Jordan-Form]]"
   - "[[Pattern-DS-Spectral-Theorem]]"
   - "[[Pattern-DS-Rational-Canonical]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 DẠNG CHUẨN TẮC JORDAN - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -36,6 +38,11 @@ related:
 | 8 | Tuyển tập OLP | Phân rã Jordan-Chevalley $A = D + N$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Tách phần chéo hóa và lũy linh giao hoán |
 | 9 | Nâng cao OLP | Không gian ma trận giao hoán với $J_n(\lambda)$ | Tuyển tập OLP | - | ⭐⭐⭐ | | | Ma trận giao hoán với khối Jordan là đa thức của nó |
 | 10 | Chuyên sâu | Chứng minh $A$ đồng dạng với $A^T$ | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Ma trận đối xứng hóa khối Jordan qua ma trận hoán vị |
+| 11 | Prasolov / IMC | Điều kiện chéo hóa cho $A^k = I$ và ma trận lũy đẳng | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Berkeley | Dạng Jordan của lũy thừa $J_m(0)^k$ và căn bậc hai ma trận lũy linh | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Putnam / IMC | Số chiều không gian giao hoán tử $\mathcal{C}(A)$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | Hoffman–Kunze | Dạng Jordan của ma trận hạng 1 | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | IMC / Berkeley | Đặc trưng Jordan của sự hội tụ và bị chặn của dãy $A^k$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

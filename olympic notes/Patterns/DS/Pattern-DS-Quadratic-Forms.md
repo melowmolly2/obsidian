@@ -13,6 +13,8 @@ related:
   - "[[Pattern-Ex-DS-Quadratic-Forms]]"
   - "[[Pattern-DS-Spectral-Theorem]]"
   - "[[Pattern-DS-Jordan-Form]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 DẠNG TOÀN PHƯƠNG (QUADRATIC FORMS) - LÝ THUYẾT CHI TIẾT

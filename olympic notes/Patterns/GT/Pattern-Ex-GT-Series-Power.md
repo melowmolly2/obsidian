@@ -13,6 +13,8 @@ related:
   - "[[Pattern-GT-Series-Power]]"
   - "[[Pattern-GT-Series-Convergence]]"
   - "[[Pattern-GT-Taylor-Remainder]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 CHUỖI LŨY THỪA - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -36,6 +38,11 @@ related:
 | 8 | Tuyển tập OLP | Tính tổng chuỗi đan dấu $\sum_{n=1}^\infty \frac{(-1)^{n-1}}{n(2n-1)}$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Tích phân hàm phân thức hữu tỉ |
 | 9 | Tuyển tập OLP | Tính đạo hàm cấp cao $f^{(100)}(0)$ qua khai triển chuỗi | Tuyển chọn OLP | - | ⭐⭐ | | | Hệ số $a_{100} = \frac{f^{(100)}(0)}{100!}$ |
 | 10 | Chuyên sâu | Tính liên tục tại biên và Định lý Tauberian | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Đảo của Định lý Abel khi $n a_n \to 0$ |
+| 11 | Kaczor–Nowak | Áp dụng Định lý Abel cho chuỗi điều hòa đan dấu và Leibniz | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Berkeley | Hàm sinh chuỗi lũy thừa cho dãy Fibonacci và bán kính hội tụ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Putnam / Kaczor–Nowak | Lọc chỉ số chuỗi lũy thừa bằng căn đơn vị (Multisection) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | Rudin / Berkeley | Định lý Tauber (đảo một phần của Định lý Abel) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | IMC / Rudin | Đường biên tự nhiên của chuỗi lỗ hổng $\sum z^{n!}$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

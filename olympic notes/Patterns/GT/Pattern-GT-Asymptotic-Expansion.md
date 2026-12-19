@@ -14,6 +14,8 @@ related:
   - "[[Pattern-GT-Taylor-Remainder]]"
   - "[[Pattern-GT-Improper-Integral]]"
   - "[[Pattern-GT-Parametric-Integral]]"
+priority: advanced
+study_status: todo
 ---
 
 # 📐 KHAI TRIỂN TIỆM CẬN (ASYMPTOTIC EXPANSION) - LÝ THUYẾT CHI TIẾT

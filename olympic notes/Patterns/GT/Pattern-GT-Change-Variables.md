@@ -14,6 +14,8 @@ related:
   - "[[Pattern-GT-Double-Integral-Change-Order]]"
   - "[[Pattern-GT-Improper-Integral]]"
   - "[[Pattern-GT-Parametric-Integral]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 KỸ THUẬT ĐỔI BIẾN TÍCH PHÂN (CHANGE OF VARIABLES) - LÝ THUYẾT CHI TIẾT

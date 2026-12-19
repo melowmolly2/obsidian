@@ -14,6 +14,8 @@ related:
   - "[[Pattern-GT-Asymptotic-Expansion]]"
   - "[[Pattern-GT-Multivariable-Limit]]"
   - "[[Pattern-GT-Integral-Inequalities]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 CÔNG THỨC TAYLOR & CÁC DẠNG PHẦN DƯ (TAYLOR FORMULA & REMAINDERS) - LÝ THUYẾT CHI TIẾT

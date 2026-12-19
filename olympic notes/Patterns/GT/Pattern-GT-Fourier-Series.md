@@ -12,6 +12,8 @@ related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-Fourier-Series]]"
   - "[[Pattern-GT-Fourier-Analysis]]"
+priority: advanced
+study_status: todo
 ---
 
 # 📐 CHUỖI FOURIER (FOURIER SERIES) - LÝ THUYẾT CHI TIẾT

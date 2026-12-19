@@ -13,6 +13,8 @@ related:
   - "[[Pattern-GT-Differential-Inequality]]"
   - "[[Pattern-GT-Linear-ODE]]"
   - "[[Pattern-GT-Integral-Inequalities]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 BẤT ĐẲNG THỨC VI PHÂN - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -36,6 +38,11 @@ related:
 | 8 | Tuyển tập OLP | Bất đẳng thức tích phân phi tuyến $u(t) \le 1 + \int_0^t u(s)^2 ds$ | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Chuyển đổi sang PTVP tương đương |
 | 9 | Tuyển tập OLP | Ước lượng khoảng cách không điểm của nghiệm Airy | Tuyển chọn OLP | - | ⭐⭐⭐ | | | So sánh Sturm với hàm điều hòa |
 | 10 | Chuyên sâu | Độ ổn định tiệm cận mũ bằng phiếm hàm Lyapunov | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Đánh giá $V'(t) \le -c V(t)$ |
+| 11 | Berkeley | Chặn tăng trưởng nghiệm từ $y' \le a y + b$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Putnam 2001 / IMC | Phản chứng không tồn tại nghiệm toàn cục cho $y' \ge y^2 + 1$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Evans | Bất đẳng thức Gronwall cho hệ phương trình vi phân $\dot{x} = f(t, x)$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | IMC 2017 | Bất đẳng thức vi phân bậc hai $f''(x) \ge f(x)$ trên $[0, \infty)$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Putnam 1996 / Berkeley | So sánh số không điểm nghiệm của $y'' + q(x)y = 0$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

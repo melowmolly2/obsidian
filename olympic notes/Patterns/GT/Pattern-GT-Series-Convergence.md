@@ -14,6 +14,8 @@ related:
   - "[[Pattern-GT-Series-Power]]"
   - "[[Pattern-GT-Uniform-Convergence]]"
   - "[[Pattern-GT-Asymptotic-Expansion]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 CHUỖI SỐ HỘI TỤ & PHÂN KỲ (SERIES CONVERGENCE TESTS) - LÝ THUYẾT CHI TIẾT

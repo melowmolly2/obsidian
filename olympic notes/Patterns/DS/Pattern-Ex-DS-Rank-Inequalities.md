@@ -12,6 +12,8 @@ related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-DS-Rank-Inequalities]]"
   - "[[Pattern-DS-Determinant-Identities]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 BẤT ĐẲNG THỨC HẠNG - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -35,6 +37,12 @@ related:
 | 8 | Tuyển tập OLP | Công thức khuyết tật hạng Sylvester | Tuyển chọn OLP | - | ⭐⭐⭐ | | | $\operatorname{rank}(B) - \operatorname{rank}(AB) = \dim(\operatorname{Im} B \cap \ker A)$ |
 | 9 | Tuyển tập OLP | Hạng của tổng khi tích triệt tiêu | Tuyển chọn OLP | - | ⭐⭐⭐ | | | $AB = BA = 0 \implies \operatorname{rank}(A+B) = \operatorname{rank}A + \operatorname{rank}B$ |
 | 10 | Chuyên sâu | Dãy lồi của hạng các lũy thừa ma trận | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | $\operatorname{rank}(A^{k-1}) + \operatorname{rank}(A^{k+1}) \ge 2\operatorname{rank}(A^k)$ |
+| 11 | Putnam 1999 B5 / IMC | Tổng các ma trận có tổng hạng bằng $n$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Prasolov | Đặc trưng hạng của ma trận lũy đẳng | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | IMC 2018 | Ma trận thỏa $A^2 = A$, $B^2 = B$ và $AB = BA = 0$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | IMC 2012 | Giao hoán tử hạng 1 và vector riêng chung | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Berkeley | Hạng của $A^T A$ trên $\mathbb{R}$ vs. trên $\mathbb{C}$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 16 | Putnam 2005 A4 | Chặn kích thước khối toàn $+1$ trong ma trận Hadamard | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

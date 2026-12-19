@@ -12,6 +12,8 @@ related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-GT-Complex-Analysis]]"
   - "[[Pattern-GT-Complex-Residue]]"
+priority: advanced
+study_status: todo
 ---
 
 # 🎯 PHỨC BIẾN - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -35,6 +37,11 @@ related:
 | 8 | OLP Kinh điển | Tích phân Dirichlet | Tuyển tập OLP | - | ⭐⭐⭐ | | | $\int_0^\infty \frac{\sin x}{x} dx$ (tránh kỳ dị tại 0) |
 | 9 | OLP Nâng cao | Tích phân Mellin | Tuyển tập OLP | - | ⭐⭐⭐⭐ | | | $\int_0^\infty \frac{x^{p-1}}{1+x} dx$ (Contour chìa khóa) |
 | 10 | Cơ sở | Phân loại điểm kỳ dị | Giáo trình phức | - | ⭐⭐ | | | $e^{1/z}, \frac{\sin z}{z}, \frac{1}{z(z-1)}$ |
+| 11 | Berkeley | Định lý Liouville mở rộng cho hàm nguyên tăng đa thức | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Ahlfors / Berkeley | Bổ đề Schwarz và tự đẳng cấu đĩa đơn vị $\mathbb{D}$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Stein–Shakarchi | Định lý đồng nhất (Identity Theorem) cho hàm chỉnh hình | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | Berkeley | Tính chất hàm điều hòa liên hợp qua Cauchy–Riemann | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Putnam / Ahlfors | Định lý Casorati–Weierstrass cho điểm kỳ dị cốt yếu | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

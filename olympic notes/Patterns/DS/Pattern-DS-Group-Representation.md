@@ -13,6 +13,8 @@ related:
   - "[[Pattern-Ex-DS-Group-Representation]]"
   - "[[Pattern-DS-Module-Theory]]"
   - "[[Pattern-DS-Tensor-Product]]"
+priority: advanced
+study_status: todo
 ---
 
 # 📐 BIỂU DIỄN NHÓM (GROUP REPRESENTATION) - LÝ THUYẾT CHI TIẾT

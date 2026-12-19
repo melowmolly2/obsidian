@@ -12,6 +12,8 @@ related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-DS-Spectral-Theorem]]"
   - "[[Pattern-DS-Quadratic-Forms]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 ĐỊNH LÝ PHỔ (SPECTRAL THEOREM) - LÝ THUYẾT CHI TIẾT

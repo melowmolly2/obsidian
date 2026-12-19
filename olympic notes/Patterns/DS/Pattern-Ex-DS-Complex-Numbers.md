@@ -11,6 +11,8 @@ aliases:
 related:
   - "[[Pattern-DS-Complex-Numbers]]"
   - "[[Pattern-Ex-DS-Polynomial-Inequalities]]"
+priority: core
+study_status: todo
 ---
 
 # 📝 BÀI TẬP SỐ PHỨC - ÔN TẬP & THỰC HÀNH

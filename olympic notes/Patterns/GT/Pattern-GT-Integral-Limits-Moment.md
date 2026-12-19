@@ -14,6 +14,8 @@ related:
   - "[[Pattern-GT-Integral-Inequalities]]"
   - "[[Pattern-GT-Riemann-Sum-Limit]]"
   - "[[Pattern-GT-Parametric-Integral]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 GIỚI HẠN DƯỚI DẤU TÍCH PHÂN, ĐỐI XỨNG & RÀNG BUỘC MOMENT

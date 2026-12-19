@@ -12,6 +12,8 @@ aliases:
 related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-GT-Calculus-Variations]]"
+priority: advanced
+study_status: todo
 ---
 
 # 🎯 BIẾN PHÂN (CALCULUS OF VARIATIONS) - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -32,6 +34,11 @@ related:
 | 5 | Kỷ yếu 2019 | Bảng A C3 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2019_Ky_yeu.pdf#page=14\|OTSV2019_Ky_yeu.pdf]] | 14 | ⭐⭐⭐⭐ | | | Brachistochrone / Geodesic |
 | 6 | `Tai Lieu Giai Tich.pdf` | Chương biến phân | [[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=120\|Tai Lieu Giai Tich.pdf]] | 120 | ⭐⭐ | | | Các bài E-L cơ bản |
 | 7 | `Ung Dung Caley - Hamilton.pdf` | Bài tập nâng cao | [[olympic notes/tong hop bai giang/pdf_sources/Ung Dung Caley - Hamilton.pdf#page=30\|Ung Dung Caley - Hamilton.pdf]] | 30 | ⭐⭐⭐⭐ | | | Second variation, Legendre-Jacobi |
+| 11 | Gelfand–Fomin | Mặt tròn xoay diện tích cực tiểu (Catenoid) | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Gelfand–Fomin / Berkeley | Đường trắc địa trên mặt trụ tròn | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Putnam / Evans | Hằng số tối ưu của Bất đẳng thức Poincaré 1D | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | Gelfand–Fomin | Phương trình Euler–Lagrange bậc hai cho thanh đàn hồi | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Evans | Nguyên lý Dirichlet cho phương trình Laplace | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

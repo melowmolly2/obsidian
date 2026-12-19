@@ -13,6 +13,8 @@ related:
   - "[[Pattern-Ex-GT-Measure-Convergence]]"
   - "[[Pattern-GT-Measure-Lebesgue]]"
   - "[[Pattern-GT-Uniform-Convergence]]"
+priority: advanced
+study_status: todo
 ---
 
 # 📐 HỘI TỤ TRONG LÝ THUYẾT ĐO (CONVERGENCE IN MEASURE THEORY) - LÝ THUYẾT CHI TIẾT

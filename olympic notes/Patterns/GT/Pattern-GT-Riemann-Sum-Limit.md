@@ -13,6 +13,8 @@ related:
   - "[[Pattern-Ex-GT-Riemann-Sum-Limit]]"
   - "[[Pattern-GT-Cesaro-Stolz]]"
   - "[[Pattern-GT-Asymptotic-Expansion]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 GIỚI HẠN DẠNG TỔNG RIEMANN (RIEMANN SUM LIMITS) - LÝ THUYẾT CHI TIẾT

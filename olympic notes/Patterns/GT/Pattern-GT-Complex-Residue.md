@@ -12,6 +12,8 @@ related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-Complex-Residue]]"
   - "[[Pattern-GT-Complex-Analysis]]"
+priority: advanced
+study_status: todo
 ---
 
 # 📐 GIẢI TÍCH PHỨC - ĐỊNH LÝ THẶNG DƯ (RESIDUE) - LÝ THUYẾT CHI TIẾT

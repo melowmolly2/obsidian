@@ -14,6 +14,8 @@ related:
   - "[[Pattern-DS-Rank-Inequalities]]"
   - "[[Pattern-DS-Determinant-Identities]]"
   - "[[Pattern-DS-Jordan-Form]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 HỆ PTLT, KHÔNG GIAN VECTƠ & ÁNH XẠ TUYẾN TÍNH

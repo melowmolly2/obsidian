@@ -12,6 +12,8 @@ related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-GT-MVT-Auxiliary]]"
   - "[[Pattern-GT-Taylor-Remainder]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 ĐỊNH LÝ GIÁ TRỊ TRUNG BÌNH & HÀM PHỤ - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -34,6 +36,11 @@ related:
 | 7 | OLP 2023 GT A.5 | $f \in C[0, 1]$, khả vi trên $(0, 1)$, $f(0)=0$: xét tồn tại $d \in (0, 1)$ để $\|f'(d)\| \le (f(d))^2$ | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=16\|OTSV2023_Ky_yeu.pdf]] | 16 | ⭐⭐⭐⭐ | | | Phản chứng qua $\left(-\frac{1}{f}\right)'$ |
 | 8 | OLP 2022 GT B.3 | $f \in C^2(\mathbb{R})$, $\lim_{x\to+\infty} f(x)=0$, $f''$ bị chặn trên $\mathbb{R} \implies \lim_{x\to+\infty} f'(x)=0$ | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=26\|OTSV2022_Ky_yeu.pdf]] | 26 | ⭐⭐⭐ | | | Bất đẳng thức Landau nửa trục |
 | 9 | OLP 2023 GT B.5 | Hàm $f(x)=\frac{x}{\sqrt{x-1}}$ trên $(1, +\infty)$: chứng tỏ $f'(x)=0$ có nghiệm & tính diện tích | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2023_Ky_yeu.pdf#page=17\|OTSV2023_Ky_yeu.pdf]] | 17 | ⭐⭐ | | | Cực trị Fermat / Rolle mở rộng |
+| 11 | Putnam / Kaczor–Nowak | Hàm phụ mũ $e^{\alpha x} f(x)$ chứng minh nghiệm của $f'(c) + \alpha f(c) = 0$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Kaczor–Nowak | Định lý giá trị trung bình Cauchy dạng phân thức & nghiệm $f'(c) = \frac{f(c)}{c}$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | IMC 2016 / Putnam | Điều kiện $\int_0^1 f(x)\,dx = 0$ dẫn đến nghiệm $c f'(c) + k f(c) = 0$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | Putnam 2002 / Berkeley | Định lý Darboux (Tính chất giá trị trung gian của đạo hàm) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | IMC | Tồn tại điểm thỏa $f'(c) = \frac{f(c) - f(a)}{b - c}$ (Tích phân từng phần ngược) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

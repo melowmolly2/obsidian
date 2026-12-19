@@ -13,6 +13,8 @@ related:
   - "[[Pattern-GT-Cesaro-Stolz]]"
   - "[[Pattern-GT-Asymptotic-Expansion]]"
   - "[[Pattern-GT-Riemann-Sum-Limit]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 ĐỊNH LÝ STOLZ-CESÀRO - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -36,6 +38,11 @@ related:
 | 8 | Tuyển tập OLP | Tiêu chuẩn Cauchy-D'Alembert cho $\lim \sqrt[n]{(2n)!/n^{2n}}$ | Tuyển chọn OLP | - | ⭐⭐ | | | Chuyển căn số thành tỉ số |
 | 9 | Tuyển tập OLP | Dãy đệ quy $x_{n+1} = x_n - x_n^2$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Bậc tiệm cận $\lim n x_n = 1$ |
 | 10 | Chuyên sâu | Số hạng tiệm cận bậc hai qua lặp Stolz-Cesàro | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | $\frac{x_n^2 - 2n}{\ln n} \to \frac{1}{2}$ |
+| 11 | Kaczor–Nowak | Tiệm cận dãy đệ quy $x_{n+1} = \ln(1 + x_n)$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Putnam / Kaczor–Nowak | Trung bình nhân của dãy hội tụ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | IMC 2012 / Kaczor–Nowak | Tiệm cận chính xác cho dãy $x_{n+1} = x_n + \frac{1}{x_n^2}$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | Putnam 1997 / Kaczor–Nowak | Mở rộng Cesàro cho tích chập (Định lý Cesàro về tích) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | IMC / Kaczor–Nowak | Giới hạn tổng trọng số $\frac{1}{n^{\alpha+1}} \sum_{k=1}^n k^\alpha a_k$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

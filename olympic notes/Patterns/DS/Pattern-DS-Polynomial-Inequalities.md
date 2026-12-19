@@ -13,6 +13,8 @@ related:
   - "[[Pattern-Ex-DS-Polynomial-Inequalities]]"
   - "[[Pattern-DS-Quadratic-Forms]]"
   - "[[Pattern-GT-Uniform-Convergence]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 BẤT ĐẲNG THỨC ĐA THỨC (POLYNOMIAL INEQUALITIES) - LÝ THUYẾT CHI TIẾT

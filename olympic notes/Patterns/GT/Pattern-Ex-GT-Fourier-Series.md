@@ -12,6 +12,8 @@ related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-GT-Fourier-Series]]"
   - "[[Pattern-GT-Fourier-Analysis]]"
+priority: advanced
+study_status: todo
 ---
 
 # 🎯 CHUỖI FOURIER - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -33,6 +35,12 @@ related:
 | 6 | Kỷ yếu 2020 | Hiện tượng Gibbs | *(Chưa có PDF: `OTSV2020_Ky_yeu.pdf`)* | 14 | ⭐⭐⭐ | | | Tính độ vọt quá đà tại điểm gián đoạn $x = 0$ |
 | 7 | Tuyển tập OLP | Khai triển hàm mũ phức | Giáo trình OLP | - | ⭐⭐ | | | Chuỗi Fourier của $e^{ax}$ và công thức $\coth$ |
 | 8 | Tuyển tập OLP | Bất đẳng thức Wirtinger | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Chứng minh $\int_0^{2\pi} \vert f'\vert^2 \ge \int_0^{2\pi} \vert f\vert^2$ qua Parseval |
+| 6 | Stein & Shakarchi | Đẳng thức Parseval tính $\sum_{n=1}^\infty \frac{1}{n^4} = \frac{\pi^4}{90}$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 7 | Putnam / BĐT Wirtinger | Bất đẳng thức Wirtinger $\int_0^{2\pi} f^2 \le \int_0^{2\pi} (f')^2$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 8 | Stein & Shakarchi | Bất đẳng thức Đẳng chu (Isoperimetric Inequality) qua chuỗi Fourier | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 9 | Berkeley | Bổ đề Riemann–Lebesgue và tốc độ suy giảm hệ số Fourier | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 10 | IMC | Hiện tượng Gibbs cho hàm bước vuông | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 11 | Putnam 2000 | Chuỗi Fourier của $f(x) = e^{ax}$ và công thức tổng $\sum_{n=1}^\infty \frac{1}{n^2 + a^2}$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

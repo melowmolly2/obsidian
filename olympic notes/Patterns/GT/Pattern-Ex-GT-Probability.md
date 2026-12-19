@@ -13,6 +13,8 @@ related:
   - "[[Pattern-GT-Probability]]"
   - "[[Pattern-GT-Measure-Lebesgue]]"
   - "[[Pattern-GT-Measure-Convergence]]"
+priority: advanced
+study_status: todo
 ---
 
 # 🎯 XÁC SUẤT & THỐNG KÊ TRONG GIẢI TÍCH - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -36,6 +38,11 @@ related:
 | 8 | Tuyển tập OLP | Quá trình ngẫu nhiên và thời gian dừng phá sản | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Bước ngẫu nhiên đối xứng |
 | 9 | Tuyển tập OLP | Hàm đặc trưng và phân phối chuẩn $\mathcal{N}(\mu, \sigma^2)$ | Tuyển chọn OLP | - | ⭐⭐ | | | $\phi(t) = e^{i\mu t - \sigma^2 t^2/2}$ |
 | 10 | Chuyên sâu | Định lý Hội tụ Martingale Doob và ứng dụng | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Hội tụ $L^1$ và hầu chắc chắn |
+| 11 | Durrett | Bổ đề Borel–Cantelli 1 và 2 | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Putnam / IMC | Kỳ vọng và phương sai số điểm bất động của hoán vị ngẫu nhiên | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Putnam / Durrett | Chứng minh xác suất của Định lý Weierstrass (Đa thức Bernstein) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | IMC / Putnam | Bài toán sưu tập thẻ (Coupon Collector) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Durrett | Thời gian dừng trung bình của bước ngẫu nhiên đối xứng trên $[-a, b]$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

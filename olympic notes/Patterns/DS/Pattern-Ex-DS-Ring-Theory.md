@@ -12,6 +12,8 @@ related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-DS-Ring-Theory]]"
   - "[[Pattern-DS-Module-Theory]]"
+priority: advanced
+study_status: todo
 ---
 
 # 🎯 LÝ THUYẾT VÀNH - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -35,6 +37,12 @@ related:
 | 8 | Tuyển tập OLP | Iđêan $(2, x)$ không chính trong $\mathbb{Z}[x]$ | Tuyển chọn OLP | - | ⭐⭐ | | | Chứng minh $\mathbb{Z}[x]$ là UFD nhưng không là PID |
 | 9 | Tuyển tập OLP | Cấu trúc vành địa phương $\mathbb{Z}_{(p)}$ | Tuyển chọn OLP | - | ⭐⭐ | | | Tập các phần tử không khả nghịch là iđêan tối đại |
 | 10 | Nâng cao OLP | Định lý Cơ sở Hilbert cho vành chuỗi lũy thừa | Tuyển tập OLP | - | ⭐⭐⭐⭐ | | | Mở rộng tính chất Noether cho $R[\![x]\!]$ |
+| 11 | Berkeley | Phân loại iđêan nguyên tố và tối đại trong $\mathbb{Z}[x]$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Dummit & Foote | Nilradical và tổng phần tử khả nghịch với phần tử lũy linh | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Putnam | Vành Boolean $x^2 = x$ luôn giao hoán | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | Berkeley | Miền nguyên hữu hạn là một trường | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Dummit & Foote | $\mathbb{Z}[\sqrt{-5}]$ không phải UFD và không phải PID | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 16 | OLP | Định lý Trung Hoa cho Iđêan (CRT tổng quát) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

@@ -13,6 +13,8 @@ related:
   - "[[Pattern-GT-Convex-Jensen]]"
   - "[[Pattern-GT-Integral-Inequalities]]"
   - "[[Pattern-GT-Taylor-Remainder]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 HÀM LỒI & BẤT ĐẲNG THỨC JENSEN - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -36,6 +38,11 @@ related:
 | 8 | Chuyên sâu | Bất đẳng thức trội Karamata (Majorization) | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | So sánh hai bộ số có quan hệ trội |
 | 9 | Chuyên sâu | Bất đẳng thức lồi Popoviciu cho 3 biến | Tuyển chọn OLP | - | ⭐⭐⭐ | | | $f(x)+f(y)+f(z)+3f(\frac{x+y+z}{3}) \ge 2\sum f(\frac{x+y}{2})$ |
 | 10 | Chuyên sâu | Biến đổi liên hợp lồi Legendre-Fenchel & BĐT Young | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | $f^*(y) = \sup_x (xy - f(x))$ |
+| 11 | Hardy–Littlewood–Pólya | Bất đẳng thức Hermite–Hadamard | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Putnam | Bất đẳng thức Young và Hölder suy ra từ tính lồi của $e^x$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | IMC / Berkeley | Tính liên tục và khả vi trái–phải của hàm lồi trên khoảng mở | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | Putnam 2004 / IMC | Hàm lồi giữa (Midpoint Convex) + Liên tục $\implies$ Lồi | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Putnam | Bất đẳng thức hàm log-lồi cho hàm Gamma $\Gamma(x)$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

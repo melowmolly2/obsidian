@@ -13,6 +13,8 @@ related:
   - "[[Pattern-Ex-DS-Ring-Theory]]"
   - "[[Pattern-DS-Module-Theory]]"
   - "[[Pattern-DS-Galois-Theory]]"
+priority: advanced
+study_status: todo
 ---
 
 # 📐 LÝ THUYẾT VÀNH (RING THEORY) - LÝ THUYẾT CHI TIẾT

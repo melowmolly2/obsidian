@@ -15,6 +15,8 @@ related:
   - "[[Pattern-GT-Taylor-Remainder]]"
   - "[[Pattern-GT-MVT-Auxiliary]]"
   - "[[Pattern-GT-Series-Power]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 ĐẠO HÀM CẤP CAO & CÔNG THỨC LEIBNIZ

@@ -13,6 +13,8 @@ related:
   - "[[Pattern-GT-Higher-Derivatives-Leibniz]]"
   - "[[Pattern-GT-Taylor-Remainder]]"
   - "[[Pattern-GT-MVT-Auxiliary]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 ĐẠO HÀM CẤP CAO & CÔNG THỨC LEIBNIZ - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -35,6 +37,11 @@ related:
 | 7 | OLP 2017 GT (Đề xuất 5.22) | $I(x) = \int_0^x e^{-at}[t + \cos(bt)]\,dt$ ($a > 0$): tính đạo hàm cấp $n$ của $I(x)$ | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2017_Ky_Yeu.pdf#page=71\|OTSV2017_Ky_Yeu.pdf]] | 71 | ⭐⭐ | | | $I'(x) = e^{-ax}[x + \cos(bx)]$, lấy đạo hàm cấp $n-1$ |
 | 8 | OLP 2018 GT Bảng B (Bài 2) | $f(x) = x^2\sin(1/x)$ ($x\ne 0$), $f(0)=0$: tính $f'(x), f'(0)$ và xét $f''(0)$ | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2018_Ky_yeu.pdf#page=28\|OTSV2018_Ky_yeu.pdf]] | 28 | ⭐⭐ | | | $\lim_{x \to 0} \frac{f'(x)-0}{x}$ dao động không tồn tại |
 | 9 | Lý thuyết đạo hàm (`ly thuyet phan dao ham.pdf`) | Tính $y^{(n)}(0)$ với $y = \arcsin x$ và $y = e^{a\arcsin x}$ | [[olympic notes/2026/pdf_sources/ly thuyet phan dao ham.pdf#page=2\|ly thuyet phan dao ham.pdf]] | 2 | ⭐⭐⭐ | | | Lập PTVP $(1-x^2)y'' - xy' - a^2y = 0$ + Leibniz |
+| 11 | Kaczor–Nowak | Công thức Rodrigues cho đa thức Legendre qua Leibniz | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Putnam | Đạo hàm cấp $n$ của $\frac{1}{x^2 + 1}$ bằng số phức | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | IMC / Kaczor–Nowak | Hệ thức truy hồi cho $f^{(n)}(0)$ của $f(x) = \arctan x$ và $e^{x^2/2}$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | Putnam 1994 | Đạo hàm cấp $n$ của $x^{n-1} e^{1/x}$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Berkeley | Bất đẳng thức đạo hàm cho hàm có $n$ không điểm (Rolle bậc cao) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

@@ -13,6 +13,8 @@ related:
   - "[[Pattern-GT-Topology]]"
   - "[[Pattern-GT-Metric-Compact]]"
   - "[[Pattern-GT-Functional-Analysis]]"
+priority: advanced
+study_status: todo
 ---
 
 # 🎯 TÔ-PÔ ĐẠI CƯƠNG & GIẢI TÍCH - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -36,6 +38,11 @@ related:
 | 8 | Tuyển tập OLP | Điểm bất động trên tập compact liên thông | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Định lý điểm bất động Brouwer |
 | 9 | Tuyển tập OLP | Đặc trưng Hausdorff qua đường chéo $\Delta$ đóng | Tuyển chọn OLP | - | ⭐⭐ | | | $\Delta = \{(x, x)\} \subset X \times X$ đóng |
 | 10 | Chuyên sâu | Định lý Tychonoff cho tích hai không gian compact | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Kỹ thuật lát cắt (Tube Lemma) |
+| 11 | Munkres | Đường cong sin của nhà tô-pô (Liên thông nhưng không liên thông đường) | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Munkres / Berkeley | Định lý điểm bất động Banach và phản ví dụ co yếu | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Munkres / Berkeley | Định lý phạm trù Baire và $\mathbb{Q}$ không là tập $G_\delta$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | Munkres | Bổ đề số Lebesgue và Định lý Heine–Cantor | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Berkeley / IMC | Tính chất tô-pô của $\operatorname{GL}_n(\mathbb{R})$ và $O(n)$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

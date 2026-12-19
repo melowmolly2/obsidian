@@ -14,6 +14,8 @@ related:
   - "[[Pattern-GT-Metric-Compact]]"
   - "[[Pattern-GT-Functional-Analysis]]"
   - "[[Pattern-GT-Fixed-Point]]"
+priority: advanced
+study_status: todo
 ---
 
 # 📐 TÔ-PÔ ĐẠI CƯƠNG & GIẢI TÍCH (TOPOLOGY) - LÝ THUYẾT CHI TIẾT

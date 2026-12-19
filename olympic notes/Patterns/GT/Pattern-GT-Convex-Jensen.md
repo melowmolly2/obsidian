@@ -13,6 +13,8 @@ related:
   - "[[Pattern-Ex-GT-Convex-Jensen]]"
   - "[[Pattern-GT-Integral-Inequalities]]"
   - "[[Pattern-GT-Taylor-Remainder]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 HÀM LỒI & BẤT ĐẲNG THỨC JENSEN (CONVEXITY & JENSEN'S INEQUALITY) - LÝ THUYẾT CHI TIẾT

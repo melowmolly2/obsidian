@@ -13,6 +13,8 @@ related:
   - "[[Pattern-GT-Fixed-Point]]"
   - "[[Pattern-GT-Functional-Equation]]"
   - "[[Pattern-GT-Metric-Compact]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 ĐIỂM BẤT ĐỘNG - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -36,6 +38,11 @@ related:
 | 8 | Kỷ yếu 2015 | GT Bảng B C2 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2015_Ky_yeu.pdf#page=12\|OTSV2015_Ky_yeu.pdf]] | 12 | ⭐⭐⭐ | | | Chứng minh không tồn tại hàm liên tục $f(f(x)) = -x$ |
 | 9 | Kỷ yếu 2022 | GT Bảng A C1 | [[olympic notes/ky yeu + de chinh thuc/pdf_sources/OTSV2022_Ky_yeu.pdf#page=18\|OTSV2022_Ky_yeu.pdf]] | 18 | ⭐⭐⭐ | | | Phương trình hàm Cauchy liên tục tại một điểm |
 | 10 | `bai giang ve ham so.pdf` | Nguyên lý ánh xạ co Banach trên $\mathbb{R}$ | [[olympic notes/tong hop bai giang/pdf_sources/bai giang ve ham so.pdf#page=15\|bai giang ve ham so.pdf]] | 15 | ⭐⭐ | | | Tốc độ hội tụ cấp số nhân |
+| 11 | Putnam / Kaczor–Nowak | Hai hàm giao hoán trên $[0, 1]$? Phản ví dụ & Trường hợp đa thức | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Putnam 1993 / IMC | Định lý dây cung nằm ngang (Universal Chord Theorem của Lévy) | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | IMC 2014 | Hàm liên tục thỏa $f(f(x)) = x$ phải đơn điệu hoặc bằng $x$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | Putnam 1995 / Berkeley | Ánh xạ co lặp $f^k$ có duy nhất điểm bất động | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | IMC / Kaczor–Nowak | Không tồn tại hàm liên tục $f: [0, 1] \to [0, 1]$ có đúng chu kỳ chẵn? — Định lý Sharkovsky cơ bản (chu kỳ 3 $\implies$ mọi chu kỳ) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

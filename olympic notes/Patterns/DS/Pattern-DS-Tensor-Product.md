@@ -13,6 +13,8 @@ related:
   - "[[Pattern-Ex-DS-Tensor-Product]]"
   - "[[Pattern-DS-Group-Representation]]"
   - "[[Pattern-DS-Module-Theory]]"
+priority: advanced
+study_status: todo
 ---
 
 # 📐 TÍCH TENSOR (TENSOR PRODUCT) - LÝ THUYẾT CHI TIẾT

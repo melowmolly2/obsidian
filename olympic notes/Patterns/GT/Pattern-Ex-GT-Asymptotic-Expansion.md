@@ -13,6 +13,8 @@ related:
   - "[[Pattern-GT-Asymptotic-Expansion]]"
   - "[[Pattern-GT-Taylor-Remainder]]"
   - "[[Pattern-GT-Improper-Integral]]"
+priority: advanced
+study_status: todo
 ---
 
 # 🎯 KHAI TRIỂN TIỆM CẬN - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -36,6 +38,11 @@ related:
 | 8   | Tuyển tập OLP            | Phương pháp Laplace với cực tiểu tịnh tiến                                                   | Tuyển chọn OLP                                                           | -     | ⭐⭐     |            |          | Cực tiểu tại điểm trong $x = 1$                   |
 | 9   | Tuyển tập OLP            | Chuỗi tiệm cận của tích phân mũ $E_1(\lambda) = \int_0^\infty \frac{e^{-\lambda x}}{1+x} dx$ | Tuyển chọn OLP                                                           | -     | ⭐⭐⭐    |            |          | Bổ đề Watson cho chuỗi hình học                   |
 | 10  | Chuyên sâu               | Phương pháp Pha dừng cho tích phân dao động nhanh                                            | Tuyển chọn OLP                                                           | -     | ⭐⭐⭐⭐   |            |          | Tích phân Airy $\int \cos(\lambda(x^3/3 - x)) dx$ |
+| 11 | Bender–Orszag | Tiệm cận hàm sai số bổ sung $\operatorname{erfc}(x)$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Berkeley / Putnam | Phương pháp Laplace cho tích phân $\int_0^{\pi/2} (\sin x)^n dx$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Putnam 2005 / IMC | Công thức Euler–Maclaurin cho tổng điều hòa và $\sum \ln k$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | Bender–Orszag | Phương pháp Laplace ở cực đại trong $(a, b)$ cho $\int_0^1 e^{\lambda(x - x^3)} dx$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | IMC / Putnam | Tiệm cận tích phân $\int_0^\infty \frac{dx}{(1 + x^n)^n}$ khi $n \to \infty$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

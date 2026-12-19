@@ -13,6 +13,8 @@ related:
   - "[[Pattern-GT-Functional-Equation]]"
   - "[[Pattern-GT-Fixed-Point]]"
   - "[[Pattern-GT-Taylor-Remainder]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 PHƯƠNG TRÌNH HÀM - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -36,6 +38,11 @@ related:
 | 8 | `bai giang ve ham so.pdf` | Phương trình hàm Jensen $f(\frac{x+y}{2}) = \frac{f(x)+f(y)}{2}$ | [[olympic notes/tong hop bai giang/pdf_sources/bai giang ve ham so.pdf#page=35\|bai giang ve ham so.pdf]] | 35 | ⭐⭐ | | | Nghiệm afin $f(x) = ax + b$ |
 | 9 | Đoàn Chí GT2 | Phương trình tích phân Volterra đạo hàm đưa về PTVP | [[olympic notes/sach & de thi/pdf_sources/Bai Tap Giai Tich Tap 2-Doan Chi.pdf#page=40\|Bai Tap Giai Tich Tap 2-Doan Chi.pdf]] | 40 | ⭐⭐⭐ | | | $f(x) = x + \int_0^x f(t) dt$ |
 | 10 | Tuyển tập OLP | Khử đa thức hỗn hợp bậc 3: $f(x+y) = f(x) + f(y) + x^2y + xy^2$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Đặt $g(x) = f(x) - x^3/3$ |
+| 11 | Aczél / Kaczor–Nowak | Phương trình hàm Cauchy cộng tính trên $\mathbb{R}$ khi bị chặn một phía trên một khoảng | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Putnam / Aczél | Phương trình hàm nhân tính $f(xy) = f(x)f(y)$ liên tục | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | IMC 2013 / Putnam | Phương trình hàm Pexider $f(x + y) = g(x) + h(y)$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | Putnam 1996 / Aczél | Phương trình hàm lượng giác $f(x + y) + f(x - y) = 2f(x)f(y)$ (D'Alembert mở rộng) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | IMC | Phương trình hàm với giới hạn $\lim_{x \to 0} \frac{f(x)}{x} = 1$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

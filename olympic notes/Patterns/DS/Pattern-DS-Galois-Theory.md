@@ -11,6 +11,8 @@ aliases:
 related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-DS-Galois-Theory]]"
+priority: advanced
+study_status: todo
 ---
 
 # 📐 LÝ THUYẾT GALOIS - LÝ THUYẾT CHI TIẾT

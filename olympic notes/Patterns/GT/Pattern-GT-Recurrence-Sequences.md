@@ -14,6 +14,8 @@ related:
   - "[[Pattern-GT-Cesaro-Stolz]]"
   - "[[Pattern-GT-Fixed-Point]]"
   - "[[Pattern-GT-Asymptotic-Expansion]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 DÃY TRUY HỒI & DÃY ĐẶC BIỆT (RECURRENCE & SPECIAL SEQUENCES)

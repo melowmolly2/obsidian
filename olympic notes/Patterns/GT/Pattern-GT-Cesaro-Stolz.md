@@ -14,6 +14,8 @@ related:
   - "[[Pattern-GT-Asymptotic-Expansion]]"
   - "[[Pattern-GT-Riemann-Sum-Limit]]"
   - "[[Pattern-GT-Fixed-Point]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 ĐỊNH LÝ STOLZ-CESÀRO (STOLZ-CESÀRO THEOREM) - LÝ THUYẾT CHI TIẾT

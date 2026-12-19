@@ -14,6 +14,8 @@ related:
   - "[[Pattern-DS-Polynomial-Inequalities]]"
   - "[[Pattern-DS-Complex-Numbers]]"
   - "[[Pattern-DS-Number-Theory]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 NGHIỆM ĐA THỨC, BẤT KHẢ QUY & PHƯƠNG TRÌNH ĐA THỨC

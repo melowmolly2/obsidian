@@ -13,6 +13,8 @@ related:
   - "[[Pattern-DS-Polynomial-Inequalities]]"
   - "[[Pattern-DS-Quadratic-Forms]]"
   - "[[Pattern-GT-Uniform-Convergence]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 BẤT ĐẲNG THỨC ĐA THỨC - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -36,6 +38,11 @@ related:
 | 8 | `BT khong gian vector.pdf` | Chặn hệ số bậc cao nhất $\vert a_n\vert \le 2^{n-1}$ | [[olympic notes/tong hop bai giang/pdf_sources/BT khong gian vector.pdf#page=15\|BT khong gian vector.pdf]] | 15 | ⭐⭐⭐ | | | Đa thức Chebyshev đạt dấu bằng |
 | 9 | Tuyển tập OLP | Ước lượng giá trị đa thức ngoài đoạn $\vert x_0\vert > 1$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | $\vert P(x_0)\vert \le \vert T_n(x_0)\vert$ |
 | 10 | Tuyển tập OLP | Bất đẳng thức Markov trên đoạn tổng quát $[a, b]$ | Tuyển chọn OLP | - | ⭐⭐ | | | Biến đổi affin tỉ lệ $\frac{2}{b-a}$ |
+| 11 | Putnam | Đa thức Chebyshev tối ưu chuẩn đều trên $[-1, 1]$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Prasolov | Bất đẳng thức hệ số đa thức Chebyshev (Markov–Chebyshev) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Putnam 1995 / IMC | Định lý Remez / Đánh giá ngoài đoạn $[-1, 1]$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | IMC 2016 | Bất đẳng thức tích phân $\int_{-1}^1 P(x)^2 dx$ với giá trị tại biên | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Berkeley | Định lý Gauss–Lucas về nghiệm của đạo hàm đa thức | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

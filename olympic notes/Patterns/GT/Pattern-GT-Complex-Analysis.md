@@ -12,6 +12,8 @@ related:
   - "[[Tong-Hop-Dang-Bai-OLP]]"
   - "[[Pattern-Ex-GT-Complex-Analysis]]"
   - "[[Pattern-GT-Complex-Residue]]"
+priority: advanced
+study_status: todo
 ---
 
 # 📐 PHỨC BIẾN (COMPLEX ANALYSIS) - LÝ THUYẾT CHI TIẾT

@@ -13,6 +13,8 @@ related:
   - "[[Pattern-GT-Improper-Integral]]"
   - "[[Pattern-GT-Parametric-Integral]]"
   - "[[Pattern-GT-Double-Integral-Change-Order]]"
+priority: core
+study_status: todo
 ---
 
 # 🎯 TÍCH PHÂN SUY RỘNG - BÀI TẬP & GỢI Ý GIẢI CHI TIẾT
@@ -36,6 +38,11 @@ related:
 | 8 | `Tai Lieu Giai Tich.pdf` | Tích phân suy rộng độc lập tham số $\int_0^\infty \frac{dx}{(1+x^2)(1+x^\alpha)}$ | [[olympic notes/tong hop bai giang/pdf_sources/Tai Lieu Giai Tich.pdf#page=40\|Tai Lieu Giai Tich.pdf]] | 40 | ⭐⭐⭐ | | | Đổi biến đối xứng $x \to 1/x$ |
 | 9 | Tuyển tập OLP | Tích phân mômen Gauss $\int_{-\infty}^{+\infty} x^2 e^{-x^2} dx$ | Tuyển chọn OLP | - | ⭐⭐⭐ | | | Tích phân từng phần |
 | 10 | Tuyển tập OLP | Tích phân suy rộng đối xứng $\int_0^\infty \frac{\ln x}{1+x^2} dx = 0$ | Tuyển chọn OLP | - | ⭐⭐⭐⭐ | | | Tách đoạn $[0, 1]$ và $[1, \infty)$ |
+| 11 | Kaczor–Nowak | Sự hội tụ của tích phân Fresnel $\int_0^\infty \sin(x^2)\,dx$ và $\int_0^\infty \cos(x^2)\,dx$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 12 | Putnam / Berkeley | Hàm không tiến về 0 ở vô cực nhưng vẫn khả tích trên $[0, \infty)$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Putnam 1998 / Kaczor–Nowak | Tích phân Raabe $\int_a^{a+1} \ln\Gamma(x)\,dx$ và công thức nhân đôi Legendre | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | IMC / Berkeley | Tiêu chuẩn Abel–Dirichlet cho tích phân $\int_1^\infty \frac{\sin x}{x^\alpha + \sin x}\,dx$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 15 | Putnam | Tính tích phân $\int_0^\infty \frac{x \ln x}{(1 + x^2)^2}\,dx$ và $\int_0^\infty \frac{\ln x}{x^2 - 1}\,dx$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 

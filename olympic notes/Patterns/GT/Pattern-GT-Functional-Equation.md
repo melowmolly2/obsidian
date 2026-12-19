@@ -13,6 +13,8 @@ related:
   - "[[Pattern-Ex-GT-Functional-Equation]]"
   - "[[Pattern-GT-Fixed-Point]]"
   - "[[Pattern-GT-Taylor-Remainder]]"
+priority: core
+study_status: todo
 ---
 
 # 📐 PHƯƠNG TRÌNH HÀM (FUNCTIONAL EQUATIONS) - LÝ THUYẾT CHI TIẾT
