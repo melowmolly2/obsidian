@@ -139,6 +139,47 @@ related:
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (AHLFORS, STEIN–SHAKARCHI, BERKELEY & PUTNAM)
+
+### Bài 11 (⭐⭐⭐ — Berkeley): Định lý Liouville mở rộng cho hàm nguyên tăng đa thức
+**Đề bài**: Cho hàm nguyên $f: \mathbb{C} \to \mathbb{C}$ thỏa mãn $|f(z)| \le A + B|z|^k$ với mọi $z \in \mathbb{C}$ ($k \in \mathbb{Z}_{\ge 0}$). Chứng minh $f$ là đa thức bậc không quá $k$.
+
+> [!hint]- Hướng dẫn
+> 1. Với mọi $n > k$ và mọi bán kính $R > 0$, theo bất đẳng thức Cauchy cho hệ số Taylor tại $0$:
+> $$|a_n| = \frac{|f^{(n)}(0)|}{n!} \le \frac{\max_{|z|=R} |f(z)|}{R^n} \le \frac{A + B R^k}{R^n}.$$
+> 2. Cho $R \to +\infty$: vì $n > k$, vế phải tiến về $0$, suy ra $a_n = 0$ với mọi $n > k$. Vậy $f(z) = \sum_{n=0}^k a_n z^n$.
+
+### Bài 12 (⭐⭐⭐ — Ahlfors / Berkeley): Bổ đề Schwarz và tự đẳng cấu đĩa đơn vị $\mathbb{D}$
+**Đề bài**: Cho $f: \mathbb{D} \to \mathbb{D}$ chỉnh hình thỏa $f(0) = 0$. Chứng minh $|f(z)| \le |z|$ với mọi $z \in \mathbb{D}$ và $|f'(0)| \le 1$; dấu bằng tại một điểm $z_0 \ne 0$ (hoặc $|f'(0)|=1$) xảy ra $\iff f(z) = e^{i\theta} z$.
+
+> [!hint]- Hướng dẫn
+> 1. Đặt $g(z) = f(z)/z$ với $z \ne 0$ và $g(0) = f'(0)$. Vì $f(0) = 0$, $g$ chỉnh hình trên $\mathbb{D}$.
+> 2. Với mọi $r \in (0, 1)$, trên đường tròn $|z| = r$ ta có $|g(z)| = \frac{|f(z)|}{r} \le \frac{1}{r}$. Theo Nguyên lý mô-đun cực đại, $|g(z)| \le \frac{1}{r}$ với mọi $|z| \le r$.
+> 3. Cho $r \to 1^-$ thu được $|g(z)| \le 1$ trên $\mathbb{D}$, tức $|f(z)| \le |z|$ và $|f'(0)| = |g(0)| \le 1$. Nếu dấu bằng xảy ra tại điểm trong, theo Nguyên lý mô-đun cực đại $g \equiv e^{i\theta}$.
+
+### Bài 13 (⭐⭐⭐⭐ — Stein–Shakarchi): Định lý đồng nhất (Identity Theorem) cho hàm chỉnh hình
+**Đề bài**: Cho $f$ chỉnh hình trên đĩa đơn vị $\mathbb{D}$ thỏa mãn $f\left(\frac{1}{n}\right) = \frac{1}{n^2 + 1}$ với mọi $n \ge 2$. Có tồn tại hàm $f$ như vậy không? Nếu có hãy tìm công thức tường minh; nếu thay bằng $f\left(\frac{1}{n}\right) = \frac{(-1)^n}{n}$ thì sao?
+
+> [!hint]- Hướng dẫn
+> 1. Trường hợp 1: xét $g(z) = \frac{z^2}{1 + z^2}$ chỉnh hình trên $\mathbb{D}$ (hai cực $\pm i$ nằm trên biên $|z|=1$). Vì $f(1/n) = g(1/n)$ trên tập có điểm tụ $0 \in \mathbb{D}$, theo Định lý đồng nhất ta bắt buộc có $f(z) = \frac{z^2}{1+z^2}$ với mọi $z \in \mathbb{D}$.
+> 2. Trường hợp 2: không tồn tại! Vì trên dãy chẵn $f(1/(2k)) = \frac{1}{2k} \implies f(z) \equiv z$, nhưng trên dãy lẻ $f(1/(2k+1)) = -\frac{1}{2k+1} \implies f(z) \equiv -z$, mâu thuẫn!
+
+### Bài 14 (⭐⭐⭐⭐ — Berkeley): Tính chất hàm điều hòa liên hợp qua Cauchy–Riemann
+**Đề bài**: Cho $u(x, y) = e^x(x\cos y - y\sin y)$. Chứng minh $u$ điều hòa trên $\mathbb{R}^2$, tìm hàm điều hòa liên hợp $v(x, y)$ với $v(0, 0) = 0$, và biểu diễn $f(z) = u + iv$ theo $z$.
+
+> [!hint]- Hướng dẫn
+> 1. Kiểm tra $u_{xx} + u_{yy} = 0$ trực tiếp (hoặc nhận ra $u = \operatorname{Re}(z e^z)$).
+> 2. Dùng phương trình Cauchy–Riemann $v_y = u_x = e^x((x+1)\cos y - y\sin y)$, tích phân theo $y$: $v(x, y) = e^x(x\sin y + y\cos y) + h(x)$.
+> 3. Đối chiếu $v_x = -u_y$ cho $h'(x) = 0$; từ $v(0, 0) = 0 \implies h \equiv 0$. Vậy $f(z) = u + iv = z e^z$.
+
+### Bài 15 (⭐⭐⭐⭐ — Putnam / Ahlfors): Định lý Casorati–Weierstrass cho điểm kỳ dị cốt yếu
+**Đề bài**: Chứng minh nếu $z_0$ là điểm kỳ dị cốt yếu (essential singularity) của $f$ trên $B(z_0, r) \setminus \{z_0\}$, thì với mọi $0 < \delta < r$, ảnh $f(B(z_0, \delta) \setminus \{z_0\})$ trù mật trong $\mathbb{C}$.
+
+> [!hint]- Hướng dẫn
+> 1. Giả sử phản chứng tồn tại $w \in \mathbb{C}$ và $\varepsilon > 0$ sao cho $|f(z) - w| \ge \varepsilon$ trên $B(z_0, \delta) \setminus \{z_0\}$.
+> 2. Xét $g(z) = \frac{1}{f(z) - w}$: khi đó $g$ chỉnh hình và bị chặn ($|g(z)| \le 1/\varepsilon$) trên $B(z_0, \delta) \setminus \{z_0\}$, nên theo Định lý Riemann $z_0$ là điểm kỳ dị khử được của $g$.
+> 3. Do đó $f(z) = w + \frac{1}{g(z)}$ chỉ có thể có điểm kỳ dị khử được (nếu $g(z_0) \ne 0$) hoặc cực điểm (nếu $g(z_0) = 0$), mâu thuẫn giả thiết $z_0$ là kỳ dị cốt yếu!
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Kiểu bài toán | Dấu hiệu đặc trưng | Phương pháp giải quyết | Mức độ |

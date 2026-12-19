@@ -167,6 +167,50 @@ thỏa mãn các điều kiện $3 \le x_i \le 8$ với mọi $i = 1, 2, 3, 4$.
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (PUTNAM, WILF, STANLEY & IMC)
+
+### Bài 11 (⭐⭐⭐ — Stanley / Putnam): Hàm sinh số Catalan và công thức $C_n = \frac{1}{n+1}\binom{2n}{n}$
+**Đề bài**: Cho dãy số Catalan $C_0 = 1$ và $C_{n+1} = \sum_{k=0}^n C_k C_{n-k}$ ($n \ge 0$). Dùng hàm sinh $C(x) = \sum_{n=0}^\infty C_n x^n$ chứng minh $C_n = \frac{1}{n+1}\binom{2n}{n}$.
+
+> [!hint]- Hướng dẫn
+> 1. Quan hệ tích chập cho phương trình $C(x) = 1 + x C(x)^2 \implies C(x) = \frac{1 - \sqrt{1 - 4x}}{2x}$ (chọn dấu trừ vì $C(0) = 1$).
+> 2. Khai triển nhị thức Newton suy rộng: $\sqrt{1 - 4x} = \sum_{m=0}^\infty \binom{1/2}{m}(-4x)^m = 1 - 2\sum_{n=0}^\infty \frac{1}{n+1}\binom{2n}{n} x^{n+1}$.
+> 3. Thay vào $C(x)$ thu được $C_n = \frac{1}{n+1}\binom{2n}{n}$.
+
+### Bài 12 (⭐⭐⭐ — Wilf): Hàm sinh mũ (EGF) cho số hoán vị không điểm bất động $D_n$
+**Đề bài**: Gọi $D_n$ là số hoán vị của $\{1, \dots, n\}$ không có điểm bất động (derangement). Dùng hàm sinh mũ $D(x) = \sum_{n=0}^\infty D_n \frac{x^n}{n!}$, chứng minh $D(x) = \frac{e^{-x}}{1 - x}$ và suy ra $D_n = n!\sum_{k=0}^n \frac{(-1)^k}{k!}$.
+
+> [!hint]- Hướng dẫn
+> 1. Mỗi hoán vị $\pi \in S_n$ được xác định duy nhất bằng cách chọn $k$ điểm bất động (có $\binom{n}{k}$ cách) và một derangement trên $n - k$ phần tử còn lại ($D_{n-k}$ cách): $n! = \sum_{k=0}^n \binom{n}{k} D_{n-k}$.
+> 2. Chia hai vế cho $n!$ và nhân $x^n$ rồi lấy tổng: $\frac{1}{1 - x} = \sum_{n=0}^\infty x^n = \left(\sum_{k=0}^\infty \frac{x^k}{k!}\right)\left(\sum_{m=0}^\infty D_m \frac{x^m}{m!}\right) = e^x D(x)$.
+> 3. Suy ra $D(x) = \frac{e^{-x}}{1-x} = \left(\sum_{k=0}^\infty \frac{(-1)^k x^k}{k!}\right)\left(\sum_{j=0}^\infty x^j\right)$, đồng nhất hệ số $\frac{x^n}{n!}$ cho $D_n = n!\sum_{k=0}^n \frac{(-1)^k}{k!}$.
+
+### Bài 13 (⭐⭐⭐⭐ — Euler / Stanley): Định lý phân hoạch Euler (Lẻ = Phân biệt)
+**Đề bài**: Chứng minh số cách phân hoạch số nguyên dương $n$ thành tổng các số nguyên dương **lẻ** bằng số cách phân hoạch $n$ thành tổng các số nguyên dương **đôi một phân biệt**.
+
+> [!hint]- Hướng dẫn
+> 1. Hàm sinh phân hoạch thành các phần phân biệt là $D(x) = \prod_{k=1}^\infty (1 + x^k)$.
+> 2. Hàm sinh phân hoạch thành các phần lẻ là $O(x) = \prod_{m=0}^\infty \frac{1}{1 - x^{2m+1}}$.
+> 3. Biến đổi tích vô hạn:
+> $$D(x) = \prod_{k=1}^\infty \frac{1 - x^{2k}}{1 - x^k} = \frac{(1-x^2)(1-x^4)(1-x^6)\cdots}{(1-x)(1-x^2)(1-x^3)(1-x^4)\cdots} = \prod_{m=0}^\infty \frac{1}{1 - x^{2m+1}} = O(x).$$
+
+### Bài 14 (⭐⭐⭐⭐ — Putnam 1996 / IMC): Đếm tổng tập con chia hết cho $p$ bằng căn đơn vị
+**Đề bài**: Cho số nguyên tố lẻ $p$. Tìm số tập con của $\{1, 2, \dots, p\}$ có tổng các phần tử chia hết cho $p$.
+
+> [!hint]- Hướng dẫn
+> 1. Xét hàm sinh $P(x) = \prod_{k=1}^p (1 + x^k)$. Tổng hệ số của các số hạng $x^m$ với $p \mid m$ là $N = \frac{1}{p} \sum_{j=0}^{p-1} P(\omega^j)$ với $\omega = e^{2\pi i/p}$.
+> 2. Khi $j = 0$: $P(1) = 2^p$.
+> 3. Khi $1 \le j \le p - 1$: vì $p$ nguyên tố, $\{\omega^{jk}\}_{k=1}^p$ là hoán vị của tất cả $p$ căn bậc $p$ của đơn vị, nên $P(\omega^j) = \prod_{r=0}^{p-1} (1 + \omega^r) = (-1)^p ((-1)^p - 1) = 2$ (vì $\prod (x - \omega^r) = x^p - 1$, thay $x = -1$ cho $\prod (-1 - \omega^r) = -2$, nhân $(-1)^p = -1$ được $2$).
+> 4. Do đó $N = \frac{2^p + (p-1)\cdot 2}{p} = \frac{2^p - 2}{p} + 2$.
+
+### Bài 15 (⭐⭐⭐⭐ — Wilf): Đồng nhất thức Chu–Vandermonde và tổng bình phương hệ số nhị thức
+**Đề bài**: Dùng hàm sinh chứng minh $\sum_{k=0}^r \binom{m}{k}\binom{n}{r-k} = \binom{m+n}{r}$, từ đó suy ra $\sum_{k=0}^n \binom{n}{k}^2 = \binom{2n}{n}$ và tính $\sum_{k=0}^n (-1)^k \binom{n}{k}^2$.
+
+> [!hint]- Hướng dẫn
+> 1. So sánh hệ số $x^r$ hai vế của đồng nhất thức $(1+x)^m (1+x)^n = (1+x)^{m+n}$ cho ngay Chu–Vandermonde. Thay $m = n = r$ cho $\sum_{k=0}^n \binom{n}{k}^2 = \binom{2n}{n}$.
+> 2. Xét $(1 - x)^n (1 + x)^n = (1 - x^2)^n$: hệ số của $x^n$ ở vế trái là $\sum_{k=0}^n (-1)^k \binom{n}{k}\binom{n}{n-k} = \sum_{k=0}^n (-1)^k \binom{n}{k}^2$.
+> 3. Ở vế phải $(1-x^2)^n$, hệ số $x^n$ bằng $0$ nếu $n$ lẻ, và bằng $(-1)^{n/2}\binom{n}{n/2}$ nếu $n$ chẵn.
+
 ## 3. BẢNG PHÂN TÍCH SAI LẦM
 
 | STT | Lỗi sai thường gặp | Nguyên nhân gốc rễ | Cách khắc phục |

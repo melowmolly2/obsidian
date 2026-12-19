@@ -154,6 +154,52 @@ $$ L_1 = \lim_{n \to \infty} n \int_0^1 x^n f(x)\,dx, \qquad L_2 = \lim_{n \to \
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (PUTNAM, IMC, KACZOR–NOWAK & BERKELEY)
+
+### Bài 11 (⭐⭐⭐ — Kaczor–Nowak): Định lý Moment (Hàm liên tục có mọi moment bằng 0)
+**Đề bài**: Cho $f \in C[0, 1]$ thỏa mãn $\int_0^1 x^n f(x)\,dx = 0$ với mọi $n = 0, 1, 2, \dots$. Chứng minh $f(x) \equiv 0$ trên $[0, 1]$. Điều này có còn đúng nếu giả thiết chỉ cho $n \ge 100$ (hoặc chỉ cho $n$ chẵn) không?
+
+> [!hint]- Hướng dẫn
+> 1. Bằng tính tuyến tính, $\int_0^1 P(x) f(x)\,dx = 0$ với mọi đa thức $P(x)$. Theo Định lý Weierstrass, tồn tại dãy đa thức $P_k \rightrightarrows f$ đều trên $[0, 1]$.
+> 2. Chuyển giới hạn: $\int_0^1 f(x)^2\,dx = \lim_{k\to\infty} \int_0^1 P_k(x) f(x)\,dx = 0$. Vì $f$ liên tục không âm bình phương, suy ra $f \equiv 0$.
+> 3. Nếu chỉ cho $n \ge 100$: áp dụng kết quả trên cho hàm liên tục $g(x) = x^{100} f(x) \implies x^{100}f(x) \equiv 0 \implies f \equiv 0$. Nếu chỉ cho $n$ chẵn: đặt $t = x^2$ trên $[0, 1]$, suy ra $\int_0^1 t^m \frac{f(\sqrt{t})}{2\sqrt{t}} dt = 0$ (xấp xỉ $f(\sqrt{t})$ trực tiếp bằng đa thức theo $t$), vẫn suy ra $f \equiv 0$!
+
+### Bài 12 (⭐⭐⭐ — Putnam 1995 / Berkeley): Giới hạn $L^p$ về chuẩn cực đại $L^\infty$
+**Đề bài**: Cho $f \in C[a, b]$ dương ($f(x) \ge 0$). Chứng minh $\lim_{p \to +\infty} \left(\int_a^b f(x)^p\,dx\right)^{1/p} = \max_{x \in [a, b]} f(x)$.
+
+> [!hint]- Hướng dẫn
+> 1. Đặt $M = \max_{[a, b]} f(x)$. Nếu $M = 0$ thì hiển nhiên. Giả sử $M > 0$.
+> 2. **Chặn trên**: $\left(\int_a^b f(x)^p\,dx\right)^{1/p} \le (b - a)^{1/p} M \xrightarrow{p\to\infty} M$.
+> 3. **Chặn dưới**: với mọi $\varepsilon \in (0, M)$, do $f$ liên tục tại điểm đạt cực đại $x_0$, tồn tại đoạn con $[c, d] \subseteq [a, b]$ độ dài $\delta > 0$ sao cho $f(x) \ge M - \varepsilon$ trên $[c, d]$.
+> 4. Khi đó $\left(\int_a^b f(x)^p\,dx\right)^{1/p} \ge \delta^{1/p}(M - \varepsilon) \xrightarrow{p\to\infty} M - \varepsilon$. Cho $\varepsilon \to 0^+$ suy ra giới hạn bằng $M$.
+
+### Bài 13 (⭐⭐⭐⭐ — Putnam 2006 / IMC): Giới hạn bậc 1 và bậc 2 của $\int_0^1 x^n f(x)\,dx$
+**Đề bài**: Cho $f \in C^1[0, 1]$. Chứng minh: (a) $\lim_{n \to \infty} n \int_0^1 x^n f(x)\,dx = f(1)$; (b) $\lim_{n \to \infty} n^2\left(\int_0^1 x^n f(x)\,dx - \frac{f(1)}{n+1}\right) = -f'(1)$.
+
+> [!hint]- Hướng dẫn
+> 1. (a) Tích phân từng phần: $\int_0^1 x^n f(x)\,dx = \frac{f(1)}{n+1} - \frac{1}{n+1}\int_0^1 x^{n+1} f'(x)\,dx$. Vì $|f'(x)| \le M$, $\left|\int_0^1 x^{n+1} f'(x)\,dx\right| \le \frac{M}{n+2} \to 0$, suy ra $n\int_0^1 x^n f(x)\,dx \to f(1)$.
+> 2. (b) Từ đẳng thức trên: $n^2\left(\int_0^1 x^n f(x)\,dx - \frac{f(1)}{n+1}\right) = -\frac{n^2}{n+1}\int_0^1 x^{n+1} f'(x)\,dx$.
+> 3. Áp dụng câu (a) cho hàm liên tục $f'$: $(n+1)\int_0^1 x^{n+1} f'(x)\,dx \to f'(1)$, suy ra giới hạn cần tìm bằng $-f'(1)$.
+
+### Bài 14 (⭐⭐⭐⭐ — IMC 2011 / Kaczor–Nowak): Giới hạn tích phân hàm tuần hoàn (Bổ đề Fejér)
+**Đề bài**: Cho $f \in C[0, 1]$ và $g: \mathbb{R} \to \mathbb{R}$ liên tục, tuần hoàn chu kỳ $T > 0$. Chứng minh:
+$$\lim_{n \to \infty} \int_0^1 f(x) g(nx)\,dx = \left(\int_0^1 f(x)\,dx\right)\left(\frac{1}{T}\int_0^T g(t)\,dt\right).$$
+
+> [!hint]- Hướng dẫn
+> 1. Đặt $\bar{g} = \frac{1}{T}\int_0^T g(t)\,dt$ và $h(t) = g(t) - \bar{g}$. Khi đó $H(t) = \int_0^t h(s)\,ds$ là hàm tuần hoàn chu kỳ $T$, nên bị chặn: $|H(t)| \le M$.
+> 2. Cần chứng minh $\int_0^1 f(x) h(nx)\,dx \to 0$. Nếu $f \in C^1[0, 1]$, tích phân từng phần cho:
+> $$\left|\int_0^1 f(x) h(nx)\,dx\right| = \left|\left[\frac{f(x)H(nx)}{n}\right]_0^1 - \frac{1}{n}\int_0^1 f'(x) H(nx)\,dx\right| \le \frac{M(|f(1)|+|f(0)|+\|f'\|_\infty)}{n} \to 0.$$
+> 3. Với $f \in C[0, 1]$ bất kỳ, xấp xỉ đều $f$ bởi đa thức $P \in C^1[0, 1]$ với $\|f - P\|_\infty < \varepsilon$ theo Weierstrass.
+
+### Bài 15 (⭐⭐⭐⭐ — Putnam 1998): Giới hạn $\lim_{n \to \infty} \int_0^1 f(x^n)\,dx$ và $\lim_{n \to \infty} \int_0^1 \frac{n f(x)}{1 + n^2 x^2}\,dx$
+**Đề bài**: Cho $f \in C[0, 1]$. Tính $L = \lim_{n \to \infty} \int_0^1 \frac{n f(x)}{1 + n^2 x^2}\,dx$.
+
+> [!hint]- Hướng dẫn
+> 1. Đổi biến $t = nx \implies x = t/n, dx = dt/n$:
+> $$I_n = \int_0^n \frac{f(t/n)}{1 + t^2}\,dt = \int_0^\infty \mathbf{1}_{[0, n]}(t) \frac{f(t/n)}{1 + t^2}\,dt.$$
+> 2. Vì $f$ liên tục trên $[0, 1]$ nên bị chặn $|f(x)| \le M$. Do đó hàm dưới dấu tích phân bị trội bởi $\frac{M}{1 + t^2} \in L^1(0, \infty)$.
+> 3. Khi $n \to \infty$, $\mathbf{1}_{[0, n]}(t) \frac{f(t/n)}{1+t^2} \to \frac{f(0)}{1+t^2}$ từng điểm. Theo DCT, $L = f(0)\int_0^\infty \frac{dt}{1+t^2} = \frac{\pi}{2} f(0)$.
+
 ## 3. BẢNG PHÂN TÍCH SAI LẦM
 
 | STT | Lỗi sai thường gặp | Nguyên nhân gốc rễ | Cách khắc phục |

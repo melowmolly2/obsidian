@@ -191,6 +191,52 @@ $$ f(x) = \begin{cases} x^2 \sin\frac{1}{x} & \text{nếu } x \ne 0, \\ 0 & \tex
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (PUTNAM, KACZOR–NOWAK, BERKELEY & IMC)
+
+### Bài 11 (⭐⭐⭐ — Kaczor–Nowak): Công thức Rodrigues cho đa thức Legendre qua Leibniz
+**Đề bài**: Đặt $P_n(x) = \frac{1}{2^n n!} \frac{d^n}{dx^n}\left[(x^2 - 1)^n\right]$. Dùng công thức Leibniz chứng minh: (a) $P_n(1) = 1$, $P_n(-1) = (-1)^n$; (b) $(1 - x^2)P_n'' - 2x P_n' + n(n+1)P_n = 0$.
+
+> [!hint]- Hướng dẫn
+> 1. (a) Viết $(x^2 - 1)^n = (x - 1)^n (x + 1)^n$. Áp dụng công thức Leibniz: $\frac{d^n}{dx^n}[(x-1)^n(x+1)^n] = \sum_{k=0}^n \binom{n}{k} \frac{d^k}{dx^k}(x-1)^n \cdot \frac{d^{n-k}}{dx^{n-k}}(x+1)^n$. Tại $x = 1$, chỉ số hạng $k = n$ khác $0$, bằng $n! \cdot 2^n$, suy ra $P_n(1) = 1$. Tương tự $P_n(-1) = (-1)^n$.
+> 2. (b) Đặt $u = (x^2 - 1)^n$. Ta có $(x^2 - 1)u' = 2nx u$. Lấy đạo hàm cấp $n + 1$ hai vế bằng công thức Leibniz:
+> $$(x^2-1)u^{(n+2)} + (n+1)(2x)u^{(n+1)} + \frac{(n+1)n}{2}(2)u^{(n)} = 2n\left[x u^{(n+1)} + (n+1)u^{(n)}\right].$$
+> Rút gọn thu được $(1 - x^2)u^{(n+2)} - 2x u^{(n+1)} + n(n+1)u^{(n)} = 0$, chia $2^n n!$ ra đpcm.
+
+### Bài 12 (⭐⭐⭐ — Putnam): Đạo hàm cấp $n$ của $\frac{1}{x^2 + 1}$ bằng số phức
+**Đề bài**: Tính đạo hàm cấp $n$ của $f(x) = \frac{1}{x^2 + 1}$ theo dạng lượng giác, từ đó chứng minh $f^{(n)}(x) = (-1)^n n! \sin^{n+1}\theta \sin((n+1)\theta)$ với $\theta = \operatorname{arccot} x \in (0, \pi)$.
+
+> [!hint]- Hướng dẫn
+> 1. Phân tích thành phân thức đơn trên $\mathbb{C}$: $\frac{1}{x^2+1} = \frac{1}{2i}\left(\frac{1}{x - i} - \frac{1}{x + i}\right)$.
+> 2. Lấy đạo hàm cấp $n$: $f^{(n)}(x) = \frac{(-1)^n n!}{2i}\left(\frac{1}{(x-i)^{n+1}} - \frac{1}{(x+i)^{n+1}}\right)$.
+> 3. Đặt $x = \cot\theta = \frac{\cos\theta}{\sin\theta}$, suy ra $x - i = \frac{e^{-i\theta}}{\sin\theta}$ và $x + i = \frac{e^{i\theta}}{\sin\theta}$. Thay vào được:
+> $$f^{(n)}(x) = (-1)^n n! \sin^{n+1}\theta \frac{e^{i(n+1)\theta} - e^{-i(n+1)\theta}}{2i} = (-1)^n n! \sin^{n+1}\theta \sin((n+1)\theta).$$
+
+### Bài 13 (⭐⭐⭐⭐ — IMC / Kaczor–Nowak): Hệ thức truy hồi cho $f^{(n)}(0)$ của $f(x) = \arctan x$ và $e^{x^2/2}$
+**Đề bài**: Cho $g(x) = e^{x^2/2}$. Dùng công thức Leibniz thiết lập hệ thức truy hồi cho $g^{(n)}(0)$, từ đó tìm công thức tường minh của $g^{(n)}(0)$ với mọi $n \ge 0$.
+
+> [!hint]- Hướng dẫn
+> 1. Ta có $g'(x) = x g(x)$. Lấy đạo hàm cấp $n$ hai vế bằng công thức Leibniz: $g^{(n+1)}(x) = x g^{(n)}(x) + n g^{(n-1)}(x)$.
+> 2. Thay $x = 0$: $g^{(n+1)}(0) = n g^{(n-1)}(0)$ với $g(0) = 1, g'(0) = 0$.
+> 3. Suy ra với $n$ lẻ thì $g^{(n)}(0) = 0$; với $n = 2m$ chẵn thì $g^{(2m)}(0) = (2m-1)!! = \frac{(2m)!}{2^m m!}$.
+
+### Bài 14 (⭐⭐⭐⭐ — Putnam 1994): Đạo hàm cấp $n$ của $x^{n-1} e^{1/x}$
+**Đề bài**: Chứng minh rằng với mọi số nguyên dương $n$ và mọi $x \ne 0$:
+$$\frac{d^n}{dx^n}\left(x^{n-1} e^{1/x}\right) = \frac{(-1)^n}{x^{n+1}} e^{1/x}.$$
+
+> [!hint]- Hướng dẫn
+> 1. Quy nạp theo $n$. Với $n = 1$: $\frac{d}{dx}(e^{1/x}) = -\frac{1}{x^2}e^{1/x}$, đúng.
+> 2. Giả sử đúng với $n$. Xét $\frac{d^{n+1}}{dx^{n+1}}\left(x^n e^{1/x}\right) = \frac{d^n}{dx^n}\left(\frac{d}{dx}(x^n e^{1/x})\right) = \frac{d^n}{dx^n}\left(n x^{n-1} e^{1/x} - x^{n-2} e^{1/x}\right)$.
+> 3. Hoặc dùng Leibniz cho $x \cdot (x^{n-1}e^{1/x})$:
+> $$\frac{d^{n+1}}{dx^{n+1}}\left[x \cdot (x^{n-1}e^{1/x})\right] = x \frac{d}{dx}\left(\frac{(-1)^n}{x^{n+1}}e^{1/x}\right) + (n+1)\frac{(-1)^n}{x^{n+1}}e^{1/x} = \frac{(-1)^{n+1}}{x^{n+2}}e^{1/x}.$$
+
+### Bài 15 (⭐⭐⭐⭐ — Berkeley): Bất đẳng thức đạo hàm cho hàm có $n$ không điểm (Rolle bậc cao)
+**Đề bài**: Cho $f \in C^n[a, b]$ có ít nhất $n + 1$ nghiệm phân biệt trên $[a, b]$. Chứng minh tồn tại $c \in (a, b)$ sao cho $f^{(n)}(c) = 0$. Áp dụng chứng minh sai số nội suy Lagrange: $f(x) - P_n(x) = \frac{f^{(n+1)}(\xi)}{(n+1)!}\prod_{k=0}^n (x - x_k)$.
+
+> [!hint]- Hướng dẫn
+> 1. Áp dụng Định lý Rolle liên tiếp $n$ lần: $f$ có $\ge n+1$ nghiệm $\implies f'$ có $\ge n$ nghiệm $\implies \dots \implies f^{(n)}$ có $\ge 1$ nghiệm $c \in (a, b)$.
+> 2. Với sai số nội suy: cố định $x \notin \{x_0, \dots, x_n\}$, đặt $g(t) = f(t) - P_n(t) - C \prod_{k=0}^n (t - x_k)$ trong đó chọn hằng số $C$ sao cho $g(x) = 0$.
+> 3. Khi đó $g$ có ít nhất $n + 2$ nghiệm phân biệt ($x_0, \dots, x_n, x$), nên tồn tại $\xi$ sao cho $g^{(n+1)}(\xi) = f^{(n+1)}(\xi) - (n+1)! C = 0 \implies C = \frac{f^{(n+1)}(\xi)}{(n+1)!}$.
+
 ## 3. BẢNG PHÂN TÍCH SAI LẦM
 
 | STT | Lỗi sai thường gặp | Nguyên nhân gốc rễ | Cách khắc phục |

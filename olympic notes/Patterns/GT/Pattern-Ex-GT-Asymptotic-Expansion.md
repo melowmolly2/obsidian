@@ -207,6 +207,51 @@ $$ I(\lambda) = \int_0^\pi \cos(\lambda(x - \sin x)) dx $$
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (BENDER–ORSZAG, PUTNAM, BERKELEY & IMC)
+
+### Bài 11 (⭐⭐⭐ — Bender–Orszag): Tiệm cận hàm sai số bổ sung $\operatorname{erfc}(x)$
+**Đề bài**: Tìm khai triển tiệm cận khi $x \to +\infty$ của tích phân $I(x) = \int_x^\infty e^{-t^2}\,dt$ đến bậc $O(x^{-5}e^{-x^2})$.
+
+> [!hint]- Hướng dẫn
+> 1. Viết $e^{-t^2} = -\frac{1}{2t} \frac{d}{dt}(e^{-t^2})$ và tích phân từng phần liên tiếp:
+> $$I(x) = \left[-\frac{e^{-t^2}}{2t}\right]_x^\infty - \frac{1}{2}\int_x^\infty \frac{e^{-t^2}}{t^2}\,dt = \frac{e^{-x^2}}{2x} - \frac{e^{-x^2}}{4x^3} + \frac{3}{4}\int_x^\infty \frac{e^{-t^2}}{t^4}\,dt.$$
+> 2. Tiếp tục 1 bước nữa: $I(x) = e^{-x^2}\left(\frac{1}{2x} - \frac{1}{4x^3} + O\left(\frac{1}{x^5}\right)\right)$. Chú ý chuỗi tiệm cận này phân kỳ với mọi $x$ cố định nhưng sai số luôn bị chặn bởi số hạng đầu tiên bỏ đi!
+
+### Bài 12 (⭐⭐⭐ — Berkeley / Putnam): Phương pháp Laplace cho tích phân $\int_0^{\pi/2} (\sin x)^n dx$
+**Đề bài**: Tìm giới hạn $\lim_{n \to \infty} \sqrt{n} \int_0^{\pi/2} (\sin x)^n\,dx$ bằng phương pháp Laplace (không dùng công thức Wallis).
+
+> [!hint]- Hướng dẫn
+> 1. Đặt $x = \frac{\pi}{2} - t$, tích phân thành $I_n = \int_0^{\pi/2} (\cos t)^n\,dt = \int_0^{\pi/2} e^{n\ln(\cos t)}\,dt$.
+> 2. Quanh điểm cực đại $t = 0$: $\ln(\cos t) = -\frac{t^2}{2} + O(t^4)$. Đổi biến $u = \sqrt{n}\,t$:
+> $$\sqrt{n}\,I_n = \int_0^{\frac{\pi}{2}\sqrt{n}} \left(\cos\frac{u}{\sqrt{n}}\right)^n du.$$
+> 3. Vì $\cos t \le e^{-t^2/2}$ trên $[0, \pi/2]$ (dễ kiểm tra qua đạo hàm của $\ln\cos t + t^2/2$), hàm dưới dấu tích phân bị trội bởi $e^{-u^2/2} \in L^1(0, \infty)$. Theo DCT, giới hạn bằng $\int_0^\infty e^{-u^2/2}\,du = \sqrt{\frac{\pi}{2}}$.
+
+### Bài 13 (⭐⭐⭐⭐ — Putnam 2005 / IMC): Công thức Euler–Maclaurin cho tổng điều hòa và $\sum \ln k$
+**Đề bài**: Dùng công thức tổng Euler–Maclaurin chứng minh sự tồn tại của hằng số Euler–Mascheroni $\gamma = \lim_{n \to \infty}\left(H_n - \ln n\right)$ và tìm số hạng hiệu chỉnh bậc tiếp theo: $H_n = \ln n + \gamma + \frac{1}{2n} - \frac{1}{12n^2} + O(n^{-4})$.
+
+> [!hint]- Hướng dẫn
+> 1. Với $f(x) = \frac{1}{x}$: Euler–Maclaurin bậc $2$ cho
+> $$\sum_{k=1}^n \frac{1}{k} = \int_1^n \frac{dx}{x} + \frac{1}{2}\left(1 + \frac{1}{n}\right) + \frac{B_2}{2!}\left(f'(n) - f'(1)\right) + R_n.$$
+> 2. Thay $B_2 = \frac{1}{6}$, $f'(x) = -\frac{1}{x^2}$: các hằng số gom lại thành $\gamma$, còn phần phụ thuộc $n$ là $\ln n + \frac{1}{2n} - \frac{1}{12n^2} + O(n^{-4})$.
+
+### Bài 14 (⭐⭐⭐⭐ — Bender–Orszag): Phương pháp Laplace ở cực đại trong $(a, b)$ cho $\int_0^1 e^{\lambda(x - x^3)} dx$
+**Đề bài**: Tìm số hạng tiệm cận dẫn đầu khi $\lambda \to +\infty$ của $I(\lambda) = \int_0^1 e^{\lambda(x - x^3)}\,dx$.
+
+> [!hint]- Hướng dẫn
+> 1. Đặt $\phi(x) = x - x^3$ trên $[0, 1]$. Đạo hàm $\phi'(x) = 1 - 3x^2 = 0 \iff x_0 = \frac{1}{\sqrt{3}} \in (0, 1)$.
+> 2. Tại $x_0$: $\phi(x_0) = \frac{2}{3\sqrt{3}}$, và $\phi''(x_0) = -6x_0 = -2\sqrt{3} < 0$ (cực đại toàn cục trên $[0, 1]$).
+> 3. Áp dụng công thức Laplace cho cực đại trong:
+> $$I(\lambda) \sim e^{\lambda \phi(x_0)} \sqrt{\frac{2\pi}{\lambda |\phi''(x_0)|}} = \sqrt{\frac{\pi}{\sqrt{3}\,\lambda}}\, e^{\frac{2\lambda}{3\sqrt{3}}}.$$
+
+### Bài 15 (⭐⭐⭐⭐ — IMC / Putnam): Tiệm cận tích phân $\int_0^\infty \frac{dx}{(1 + x^n)^n}$ khi $n \to \infty$
+**Đề bài**: Tìm khai triển tiệm cận bậc $2$ (hoặc $\lim_{n\to\infty} n\left(1 - \int_0^\infty \frac{dx}{(1+x^n)^n}\right)$) cho $I_n = \int_0^\infty \frac{dx}{(1 + x^n)^n}$.
+
+> [!hint]- Hướng dẫn
+> 1. Đổi biến $u = x^n \implies x = u^{1/n}, dx = \frac{1}{n}u^{1/n - 1}du$:
+> $$I_n = \frac{1}{n} \int_0^\infty \frac{u^{1/n - 1}}{(1+u)^n}\,du = \frac{1}{n} B\left(\frac{1}{n}, n - \frac{1}{n}\right) = \frac{\Gamma(1 + 1/n)\Gamma(n - 1/n)}{\Gamma(n)}.$$
+> 2. Dùng tính chất $\Gamma(1 + 1/n) = 1 - \frac{\gamma}{n} + O(n^{-2})$ và $\frac{\Gamma(n - 1/n)}{\Gamma(n)} \sim n^{-1/n} = e^{-\frac{\ln n}{n}} = 1 - \frac{\ln n}{n} + O\left(\frac{\ln^2 n}{n^2}\right)$.
+> 3. Suy ra $I_n = 1 - \frac{\ln n + \gamma}{n} + o\left(\frac{1}{n}\right)$.
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Kiểu bài toán | Công cụ định lý chính | Kỹ năng biến đổi mấu chốt |

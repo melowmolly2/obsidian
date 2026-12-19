@@ -156,6 +156,51 @@ $$ \int_a^c f(x)\,dx = f(c). $$
 
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (PUTNAM, IMC, KACZOR–NOWAK & BERKELEY)
+
+### Bài 11 (⭐⭐⭐ — Putnam / Kaczor–Nowak): Hàm phụ mũ $e^{\alpha x} f(x)$ chứng minh nghiệm của $f'(c) + \alpha f(c) = 0$
+**Đề bài**: Cho $f \in C^1[a, b]$ thỏa mãn $f(a) = f(b) = 0$. Chứng minh rằng với mọi hằng số thực $\alpha \in \mathbb{R}$, tồn tại $c \in (a, b)$ sao cho $f'(c) + \alpha f(c) = 0$. Tổng quát: nếu $g \in C[a, b]$ thì tồn tại $c \in (a, b)$ sao cho $f'(c) + g(c)f(c) = 0$.
+
+> [!hint]- Hướng dẫn
+> 1. Với $\alpha$ hằng số: xét hàm phụ $h(x) = e^{\alpha x} f(x)$. Ta có $h(a) = h(b) = 0$. Theo Định lý Rolle, tồn tại $c \in (a, b)$ sao cho $h'(c) = e^{\alpha c}(f'(c) + \alpha f(c)) = 0 \implies f'(c) + \alpha f(c) = 0$.
+> 2. Tổng quát với $g \in C[a, b]$: gọi $G(x) = \int_a^x g(t)\,dt$ là một nguyên hàm của $g$, xét $h(x) = e^{G(x)} f(x)$ và áp dụng Rolle tương tự.
+
+### Bài 12 (⭐⭐⭐ — Kaczor–Nowak): Định lý giá trị trung bình Cauchy dạng phân thức & nghiệm $f'(c) = \frac{f(c)}{c}$
+**Đề bài**: Cho $f \in C[0, 1]$ khả vi trên $(0, 1)$ thỏa $f(0) = 0$ và $f(1) = 1$. Chứng minh tồn tại hai điểm phân biệt $c_1, c_2 \in (0, 1)$ sao cho $\frac{1}{f'(c_1)} + \frac{1}{f'(c_2)} = 2$ (giả sử $f'(x) \ne 0$ trên $(0, 1)$).
+
+> [!hint]- Hướng dẫn
+> 1. Vì $f$ liên tục trên $[0, 1]$ với $f(0) = 0, f(1) = 1$, theo Định lý giá trị trung gian tồn tại $a \in (0, 1)$ sao cho $f(a) = \frac{1}{2}$.
+> 2. Áp dụng Định lý Lagrange trên $[0, a]$ và $[a, 1]$: tồn tại $c_1 \in (0, a)$ và $c_2 \in (a, 1)$ sao cho
+> $$f'(c_1) = \frac{f(a) - f(0)}{a - 0} = \frac{1}{2a}, \qquad f'(c_2) = \frac{f(1) - f(a)}{1 - a} = \frac{1}{2(1 - a)}.$$
+> 3. Lấy nghịch đảo và cộng lại: $\frac{1}{f'(c_1)} + \frac{1}{f'(c_2)} = 2a + 2(1 - a) = 2$.
+
+### Bài 13 (⭐⭐⭐⭐ — IMC 2016 / Putnam): Điều kiện $\int_0^1 f(x)\,dx = 0$ dẫn đến nghiệm $c f'(c) + k f(c) = 0$
+**Đề bài**: Cho $f \in C^1[0, 1]$ thỏa mãn $f(0) = 0$ và $\int_0^1 f(x)\,dx = 0$. Chứng minh tồn tại $c \in (0, 1)$ sao cho $f'(c) = 0$ (hoặc nếu $f(1)=0$ và $\int_0^1 f = 0$, chứng minh tồn tại $c \in (0, 1)$ thỏa $f'(c) = \alpha f(c)$ với mọi $\alpha$, hoặc tồn tại $c$ thỏa $c f'(c) + f(c) = 0$).
+
+> [!hint]- Hướng dẫn
+> 1. Xét bài toán kinh điển: cho $f \in C^1[0, 1]$ với $\int_0^1 f(x)\,dx = 0$, chứng minh tồn tại $c \in (0, 1)$ sao cho $f'(c) = f(c)$ khi $f(0) = 0$? Không cần $f(0)=0$ nếu xét tích phân: đặt $F(x) = \int_0^x f(t)\,dt$.
+> 2. Ta có $F(0) = 0$ và $F(1) = \int_0^1 f(t)\,dt = 0$. Nếu $f(0) = 0$, xét $h(x) = x f(x)$: chưa đủ, ta xét hàm phụ $G(x) = e^{-x} F(x)$ cho $F'(c) = F(c)$.
+> 3. Với bài toán $c f'(c) + f(c) = 0$ khi $f(0) = 0, \int_0^1 f = 0$: vì $F(0) = F(1) = 0$, theo Rolle có $x_1 \in (0, 1)$ sao cho $f(x_1) = F'(x_1) = 0$. Áp dụng Rolle cho $h(x) = x f(x)$ trên $[0, x_1]$ (vì $h(0) = h(x_1) = 0$) suy ra tồn tại $c \in (0, x_1)$ sao cho $h'(c) = c f'(c) + f(c) = 0$!
+
+### Bài 14 (⭐⭐⭐⭐ — Putnam 2002 / Berkeley): Định lý Darboux (Tính chất giá trị trung gian của đạo hàm)
+**Đề bài**: Cho $f$ khả vi trên $[a, b]$ (không giả thiết $f'$ liên tục!) với $f'(a) < \gamma < f'(b)$. Chứng minh tồn tại $c \in (a, b)$ sao cho $f'(c) = \gamma$.
+
+> [!hint]- Hướng dẫn
+> 1. Đặt hàm phụ $g(x) = f(x) - \gamma x$. Khi đó $g$ liên tục trên $[a, b]$, khả vi với $g'(a) < 0$ và $g'(b) > 0$.
+> 2. Do $g$ liên tục trên đoạn compact $[a, b]$, $g$ đạt giá trị nhỏ nhất tại một điểm $c \in [a, b]$.
+> 3. Vì $g'(a) < 0$, tồn tại $x > a$ gần $a$ có $g(x) < g(a) \implies c \ne a$. Tương tự, vì $g'(b) > 0$, tồn tại $x < b$ gần $b$ có $g(x) < g(b) \implies c \ne b$.
+> 4. Vậy $c \in (a, b)$ là cực tiểu trong, theo định lý Fermat $g'(c) = 0 \implies f'(c) = \gamma$.
+
+### Bài 15 (⭐⭐⭐⭐ — IMC): Tồn tại điểm thỏa $f'(c) = \frac{f(c) - f(a)}{b - c}$ (Tích phân từng phần ngược)
+**Đề bài**: Cho $f \in C^1[a, b]$ thỏa mãn $f(a) = f(b) = 0$? Không — tổng quát với mọi $f \in C^1[a, b]$, chứng minh tồn tại $c \in (a, b)$ sao cho $f'(c)(b - c) = f(c) - f(a)$ (hay $(b - c)f'(c) - f(c) + f(a) = 0$).
+
+> [!hint]- Hướng dẫn
+> 1. Chuyển vế cần tìm $c$ thỏa $(b - c)f'(c) - (f(c) - f(a)) = 0$.
+> 2. Nhận thấy vế trái chính là đạo hàm của hàm phụ $h(x) = (b - x)(f(x) - f(a))$! Thật vậy:
+> $$h'(x) = -(f(x) - f(a)) + (b - x)f'(x).$$
+> 3. Kiểm tra hai đầu mút: $h(a) = (b - a)(f(a) - f(a)) = 0$ và $h(b) = (b - b)(f(b) - f(a)) = 0$.
+> 4. Theo Định lý Rolle, tồn tại $c \in (a, b)$ sao cho $h'(c) = 0$, tức $(b - c)f'(c) = f(c) - f(a)$.
+
 ## 3. BẢNG PHÂN TÍCH SAI LẦM
 
 | STT | Lỗi sai thường gặp | Nguyên nhân gốc rễ | Cách khắc phục |

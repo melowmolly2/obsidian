@@ -183,6 +183,52 @@ $$ \lim_{n \to \infty} \frac{x_n - \sqrt{2n}}{\frac{\ln n}{\sqrt{n}}} $$
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (KACZOR–NOWAK, PUTNAM, IMC & BERKELEY)
+
+### Bài 11 (⭐⭐⭐ — Kaczor–Nowak): Tiệm cận dãy đệ quy $x_{n+1} = \ln(1 + x_n)$
+**Đề bài**: Cho $x_1 > 0$ và $x_{n+1} = \ln(1 + x_n)$ với mọi $n \ge 1$. Chứng minh $\lim_{n \to \infty} n x_n = 2$.
+
+> [!hint]- Hướng dẫn
+> 1. Dễ thấy $0 < x_{n+1} < x_n$ (vì $\ln(1+x) < x$ với $x > 0$), nên $x_n$ giảm và hội tụ về $L \ge 0$ thỏa $L = \ln(1+L) \implies L = 0$.
+> 2. Áp dụng định lý Stolz–Cesàro cho $\frac{1}{x_n}$:
+> $$\lim_{n \to \infty} \frac{1/x_{n+1} - 1/x_n}{(n+1) - n} = \lim_{x \to 0^+} \frac{x - \ln(1+x)}{x \ln(1+x)} = \lim_{x \to 0^+} \frac{x^2/2 + O(x^3)}{x^2 + O(x^3)} = \frac{1}{2}.$$
+> 3. Suy ra $\lim_{n \to \infty} \frac{1}{n x_n} = \frac{1}{2} \implies \lim_{n \to \infty} n x_n = 2$.
+
+### Bài 12 (⭐⭐⭐ — Putnam / Kaczor–Nowak): Trung bình nhân của dãy hội tụ
+**Đề bài**: Cho dãy số dương $a_n$ thỏa $\lim_{n \to \infty} \frac{a_{n+1}}{a_n} = L \in (0, \infty)$. Chứng minh $\lim_{n \to \infty} \sqrt[n]{a_n} = L$, từ đó tính $\lim_{n \to \infty} \frac{1}{n}\sqrt[n]{\frac{(2n)!}{n!}}$.
+
+> [!hint]- Hướng dẫn
+> 1. Lấy logarit: $\ln \sqrt[n]{a_n} = \frac{\ln a_n}{n}$. Áp dụng Stolz–Cesàro cho $u_n = \ln a_n, v_n = n$: $\lim \frac{\ln a_{n+1} - \ln a_n}{1} = \lim \ln\frac{a_{n+1}}{a_n} = \ln L \implies \sqrt[n]{a_n} \to L$.
+> 2. Với $a_n = \frac{(2n)!}{n! n^n}$, ta có $\frac{a_{n+1}}{a_n} = \frac{(2n+2)(2n+1)}{(n+1) \cdot (n+1)} \cdot \left(\frac{n}{n+1}\right)^n \to 4 \cdot \frac{1}{e} = \frac{4}{e}$. Vậy giới hạn bằng $\frac{4}{e}$.
+
+### Bài 13 (⭐⭐⭐⭐ — IMC 2012 / Kaczor–Nowak): Tiệm cận chính xác cho dãy $x_{n+1} = x_n + \frac{1}{x_n^2}$
+**Đề bài**: Cho $x_1 = 1$ và $x_{n+1} = x_n + \frac{1}{x_n^2}$ ($n \ge 1$). Tìm hằng số $\alpha, c > 0$ sao cho $\lim_{n \to \infty} \frac{x_n}{n^\alpha} = c$.
+
+> [!hint]- Hướng dẫn
+> 1. Dãy $x_n$ tăng ngặt và không bị chặn trên (nếu $x_n \to L < \infty$ thì $L = L + 1/L^2$, vô lý), nên $x_n \to +\infty$.
+> 2. Để khử bậc $x_n^{-2}$, nâng lũy thừa bậc $3$:
+> $$x_{n+1}^3 - x_n^3 = \left(x_n + \frac{1}{x_n^2}\right)^3 - x_n^3 = 3 + \frac{3}{x_n^3} + \frac{1}{x_n^6} \xrightarrow{n \to \infty} 3.$$
+> 3. Theo định lý Stolz–Cesàro, $\lim_{n \to \infty} \frac{x_n^3}{n} = 3 \implies x_n \sim (3n)^{1/3}$, tức $\alpha = \frac{1}{3}$ và $c = \sqrt[3]{3}$.
+
+### Bài 14 (⭐⭐⭐⭐ — Putnam 1997 / Kaczor–Nowak): Mở rộng Cesàro cho tích chập (Định lý Cesàro về tích)
+**Đề bài**: Cho hai dãy thực $a_n \to A$ và $b_n \to B$. Chứng minh $\lim_{n \to \infty} \frac{1}{n}\sum_{k=1}^n a_k b_{n+1-k} = AB$.
+
+> [!hint]- Hướng dẫn
+> 1. Tách $a_k b_{n+1-k} - AB = (a_k - A) b_{n+1-k} + A(b_{n+1-k} - B)$.
+> 2. Do $b_n$ hội tụ nên bị chặn $|b_n| \le M$. Ta có:
+> $$\left|\frac{1}{n}\sum_{k=1}^n (a_k - A)b_{n+1-k}\right| \le M \cdot \frac{1}{n}\sum_{k=1}^n |a_k - A| \to 0$$
+> theo định lý trung bình Cesàro vì $|a_k - A| \to 0$.
+> 3. Số hạng thứ hai $|A| \cdot \frac{1}{n}\sum_{j=1}^n |b_j - B| \to 0$ cũng theo Cesàro. Suy ra đpcm.
+
+### Bài 15 (⭐⭐⭐⭐ — IMC / Kaczor–Nowak): Giới hạn tổng trọng số $\frac{1}{n^{\alpha+1}} \sum_{k=1}^n k^\alpha a_k$
+**Đề bài**: Cho $\alpha > -1$ và dãy $a_n \to L$. Chứng minh $\lim_{n \to \infty} \frac{1}{n^{\alpha+1}} \sum_{k=1}^n k^\alpha a_k = \frac{L}{\alpha + 1}$.
+
+> [!hint]- Hướng dẫn
+> 1. Xét $u_n = \sum_{k=1}^n k^\alpha a_k$ và $v_n = n^{\alpha+1}$ (tăng ngặt ra $+\infty$ vì $\alpha + 1 > 0$).
+> 2. Áp dụng định lý Stolz–Cesàro:
+> $$\frac{u_n - u_{n-1}}{v_n - v_{n-1}} = \frac{n^\alpha a_n}{n^{\alpha+1} - (n-1)^{\alpha+1}} = \frac{a_n}{n\left[1 - \left(1 - \frac{1}{n}\right)^{\alpha+1}\right]}.$$
+> 3. Vì $\left(1 - \frac{1}{n}\right)^{\alpha+1} = 1 - \frac{\alpha+1}{n} + o(n^{-1})$, mẫu số tiến về $\alpha + 1$, suy ra giới hạn bằng $\frac{L}{\alpha+1}$.
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Kiểu bài toán | Công cụ định lý chính | Kỹ năng biến đổi mấu chốt |

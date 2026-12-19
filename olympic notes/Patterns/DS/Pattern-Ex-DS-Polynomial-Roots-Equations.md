@@ -177,6 +177,48 @@ $$ (n - 1)\big(P'(x)\big)^2 \ge n P(x) P''(x). $$
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (PUTNAM, IMC, PRASOLOV & BARBEAU)
+
+### Bài 11 (⭐⭐⭐ — Prasolov / Putnam): Bất đẳng thức hệ số cho đa thức có toàn nghiệm thực (Newton)
+**Đề bài**: Cho đa thức thực $P(x) = \sum_{k=0}^n a_k x^k$ ($a_n \ne 0$) có $n$ nghiệm thực. Chứng minh $a_k^2 \ge a_{k-1} a_{k+1}$ với mọi $1 \le k \le n - 1$ (mạnh hơn: $\left(\frac{a_k}{\binom{n}{k}}\right)^2 \ge \frac{a_{k-1}}{\binom{n}{k-1}}\frac{a_{k+1}}{\binom{n}{k+1}}$).
+
+> [!hint]- Hướng dẫn
+> 1. Theo định lý Rolle, nếu $P(x)$ có toàn nghiệm thực thì $P'(x)$ cũng có toàn nghiệm thực.
+> 2. Lặp lại lấy đạo hàm $k - 1$ lần cho $P(x)$ và $n - k - 1$ lần cho đa thức nghịch đảo $Q(x) = x^n P(1/x)$ (cũng có toàn nghiệm thực): thu được đa thức bậc $2$ có toàn nghiệm thực:
+> $$R(x) = \frac{a_{k-1}}{\binom{n}{k-1}} + 2\frac{a_k}{\binom{n}{k}} x + \frac{a_{k+1}}{\binom{n}{k+1}} x^2.$$
+> 3. Biệt thức $\Delta' \ge 0$ của $R(x)$ chính là bất đẳng thức Newton! Đặc biệt suy ra $a_k^2 \ge \frac{k+1}{k}\frac{n-k+1}{n-k} a_{k-1}a_{k+1} > a_{k-1}a_{k+1}$ (khi $a_{k-1}a_{k+1} > 0$).
+
+### Bài 12 (⭐⭐⭐ — Putnam): Bổ đề Gauss và tiêu chuẩn Eisenstein dịch biến
+**Đề bài**: Chứng minh các đa thức sau bất khả quy trên $\mathbb{Q}[x]$: (a) $\Phi_p(x) = x^{p-1} + x^{p-2} + \dots + 1$ ($p$ nguyên tố); (b) $f(x) = x^4 + 4x + 1$.
+
+> [!hint]- Hướng dẫn
+> 1. (a) Đặt $x = y + 1$: $\Phi_p(y+1) = \frac{(y+1)^p - 1}{y} = y^{p-1} + \binom{p}{1}y^{p-2} + \dots + \binom{p}{p-1}$. Mọi hệ số trừ hệ số đầu đều chia hết cho $p$, hệ số tự do là $p$ không chia hết cho $p^2 \implies$ bất khả quy theo Eisenstein.
+> 2. (b) Thử nghiệm hữu tỷ $\pm 1$: $f(1)=6, f(-1)=-2 \implies$ không có nhân tử bậc $1$. Giả sử $x^4+4x+1 = (x^2+ax+b)(x^2-ax+c)$ với $a,b,c \in \mathbb{Z}$. Khi đó $bc = 1 \implies b = c = \pm 1$; hệ số $x$: $a(c-b) = 4 \implies 0 = 4$, vô lý!
+
+### Bài 13 (⭐⭐⭐⭐ — IMC 2015): Tiêu chuẩn bất khả quy Cohn / Perron
+**Đề bài**: Cho đa thức nguyên $P(x) = a_n x^n + \dots + a_1 x + a_0$ thỏa $P(x) \in \mathbb{Z}[x]$ và tồn tại $m \in \mathbb{Z}$ sao cho $|a_0| = p$ nguyên tố và $|a_1| > 1 + |a_2| + \dots + |a_n|$ (hoặc $|a_0| > |a_1| + \dots + |a_n|$ với $|a_0|$ nguyên tố). Chứng minh $P(x)$ bất khả quy trên $\mathbb{Z}[x]$.
+
+> [!hint]- Hướng dẫn
+> 1. Xét trường hợp $|a_0| = p > |a_1| + |a_2| + \dots + |a_n|$ ($a_n \ne 0$).
+> 2. Giả sử $z \in \mathbb{C}$ là nghiệm của $P(z) = 0$ với $|z| \le 1$. Khi đó $p = |a_0| = |a_1 z + \dots + a_n z^n| \le |a_1| + \dots + |a_n| < p$, vô lý! Vậy mọi nghiệm phức của $P$ đều có $|z| > 1$.
+> 3. Nếu $P(x) = Q(x)R(x)$ trong $\mathbb{Z}[x]$ với $\deg Q, \deg R \ge 1$, thì $|Q(0)R(0)| = p$, nên một trong hai (giả sử $Q$) có $|Q(0)| = 1$. Nhưng $|Q(0)| = |q_d| \prod |z_i| > 1$ (vì mọi nghiệm $|z_i| > 1$ và $|q_d| \ge 1$), mâu thuẫn!
+
+### Bài 14 (⭐⭐⭐⭐ — Putnam 1999 / Barbeau): Đa thức không âm trên $\mathbb{R}$ là tổng hai bình phương
+**Đề bài**: Chứng minh mọi đa thức $P(x) \in \mathbb{R}[x]$ thỏa mãn $P(x) \ge 0$ với mọi $x \in \mathbb{R}$ đều viết được dưới dạng $P(x) = A(x)^2 + B(x)^2$ với $A, B \in \mathbb{R}[x]$.
+
+> [!hint]- Hướng dẫn
+> 1. Phân tích $P(x)$ trên $\mathbb{R}$: mọi nghiệm thực $r_i$ phải có bội chẵn $2m_i$ (nếu không $P$ đổi dấu qua $r_i$), còn các nghiệm phức đi theo cặp liên hợp $(x - \alpha_j)(x - \bar{\alpha}_j) = (x - u_j)^2 + v_j^2$.
+> 2. Hơn nữa hệ số dẫn đầu $c > 0$. Do đó $P(x) = (\sqrt{c}\prod (x - r_i)^{m_i})^2 \prod_j ((x-u_j)^2 + v_j^2)$.
+> 3. Dùng đồng nhất thức Brahmagupta–Fibonacci $(u^2 + v^2)(w^2 + z^2) = (uw - vz)^2 + (uz + vw)^2$ (hay $|Z_1 Z_2|^2 = |Z_1|^2 |Z_2|^2$ với $Z_j = (x-u_j) + i v_j$), nhân toàn bộ tích các tổng hai bình phương lại thu được $P(x) = A(x)^2 + B(x)^2$.
+
+### Bài 15 (⭐⭐⭐⭐ — IMC): Quan hệ giữa nghiệm và hệ số qua tổng lũy thừa Newton
+**Đề bài**: Cho $P(z) = z^n + a_{n-1}z^{n-1} + \dots + a_0 \in \mathbb{C}[z]$ có các nghiệm $z_1, \dots, z_n$. Giả sử $s_k = \sum_{i=1}^n z_i^k = 0$ với mọi $k = 1, 2, \dots, n$. Chứng minh $z_1 = z_2 = \dots = z_n = 0$.
+
+> [!hint]- Hướng dẫn
+> 1. Theo các đồng nhất thức Newton: $s_1 + a_{n-1} = 0$, $s_2 + a_{n-1}s_1 + 2a_{n-2} = 0$, ..., tổng quát $s_k + a_{n-1}s_{k-1} + \dots + a_{n-k+1}s_1 + k a_{n-k} = 0$ với mọi $1 \le k \le n$.
+> 2. Quy nạp theo $k = 1, 2, \dots, n$: vì $s_1 = \dots = s_n = 0$, ta lần lượt suy ra $a_{n-1} = a_{n-2} = \dots = a_0 = 0$.
+> 3. Do đó $P(z) = z^n$, suy ra mọi nghiệm $z_i = 0$.
+
 ## 3. BẢNG PHÂN TÍCH SAI LẦM
 
 | STT | Lỗi sai thường gặp | Nguyên nhân gốc rễ | Cách khắc phục |
