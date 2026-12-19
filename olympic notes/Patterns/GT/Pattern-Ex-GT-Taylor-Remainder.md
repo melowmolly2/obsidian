@@ -43,6 +43,8 @@ study_status: todo
 | 13 | Putnam 1997 / IMC | Hàm $C^\infty$ không giải tích ($e^{-1/x^2}$) có chuỗi Taylor bằng 0 | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 | 14 | IMC 2015 / Kaczor–Nowak | Sai số quy tắc hình thang và quy tắc Simpson từ phần dư tích phân | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 | 15 | Putnam 2004 | Bất đẳng thức $/f'(x)/ \le \frac{2}{h}\/f\/_\infty + \frac{h}{2}\/f''\/_\infty$ và Landau trên $\mathbb{R}$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 16 | Vở OLP 2026 (P3-C1) | Hàm hoàn toàn đơn điệu $f^{(k)}(0) = 0, f^{(k)}(x) \ge 0$ trên $(0, +\infty)$ phải đồng nhất $0$ | [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026]] | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 17 | Vở OLP 2026 (P4-C2) | Bất đẳng thức đạo hàm cấp 2: $\int_{-1}^1 (f'')^2\,dx \ge 10\left[\int_{-1}^1 f\,dx\right]^2$ khi $f(0) = 0$ | [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026]] | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 
@@ -285,6 +287,28 @@ $$\left|\int_a^b f(x)\,dx - \frac{b-a}{2}(f(a) + f(b))\right| \le \frac{(b-a)^3}
 > 2. Trừ hai phương trình và chia cho $2h$:
 > $$f'(x) = \frac{f(x+h) - f(x-h)}{2h} - \frac{h}{4}(f''(\xi_1) - f''(\xi_2)) \implies |f'(x)| \le \frac{M_0}{h} + \frac{h M_2}{2}.$$
 > 3. Nếu $M_2 = 0$, cho $h \to \infty$ được $f' \equiv 0$. Nếu $M_2 > 0$, tối ưu hóa theo $h = \sqrt{2 M_0 / M_2}$ thu được $|f'(x)| \le \sqrt{2 M_0 M_2}$.
+
+
+### Bài 16 (⭐⭐⭐⭐ — Vở OLP 2026 (P3-C1)): Hàm hoàn toàn đơn điệu $f^{(k)}(0) = 0, f^{(k)}(x) \ge 0$ trên $(0, +\infty)$ phải đồng nhất $0$
+**Đề bài**: Cho hàm $f \in C^\infty(\mathbb{R})$ thỏa mãn $f^{(k)}(0) = 0$ ($k = 0, 1, 2, \dots$) và $f^{(k)}(x) \ge 0$ với mọi $k \in \mathbb{N}$ và $x > 0$. Chứng minh $f(x) = 0$ với mọi $x > 0$.
+
+> [!hint]- Hướng dẫn
+> 1. Cố định $x > 0$. Vì $f^{(k)}(0) = 0$, công thức Taylor với phần dư tích phân cho mọi $n \ge 1$:
+>    $$f(u) = \frac{1}{(n-1)!}\int_0^u (u - t)^{n-1} f^{(n)}(t)\,dt \quad (\forall u > 0).$$
+> 2. Vì $f^{(n+1)} \ge 0$ nên $f^{(n)}$ tăng trên $[0, +\infty)$. Áp dụng cho $u = x$: $0 \le f(x) \le \frac{x^n}{n!} f^{(n)}(x)$.
+> 3. Áp dụng cho $u = 3x$ và cắt cận lấy trên $[x, 3x]$:
+>    $$f(3x) \ge \frac{1}{(n-1)!}\int_x^{3x} (3x - t)^{n-1} f^{(n)}(x)\,dt = \frac{(2x)^n}{n!} f^{(n)}(x) \ge 2^n f(x).$$
+> 4. Suy ra $0 \le f(x) \le \frac{f(3x)}{2^n} \xrightarrow{n\to\infty} 0$, vậy $f(x) = 0$.
+
+### Bài 17 (⭐⭐⭐⭐ — Vở OLP 2026 (P4-C2)): Bất đẳng thức đạo hàm cấp 2: $\int_{-1}^1 (f'')^2\,dx \ge 10\left[\int_{-1}^1 f\,dx\right]^2$ khi $f(0) = 0$
+**Đề bài**: Cho $f \in C^2[-1, 1]$ với $f(0) = 0$. Chứng minh rằng $\int_{-1}^1 \bigl(f''(x)\bigr)^2\,dx \ge 10\left[\int_{-1}^1 f(x)\,dx\right]^2$.
+
+> [!hint]- Hướng dẫn
+> 1. Xét phần chẵn $g(x) = \frac{f(x) + f(-x)}{2}$. Ta có $g(0) = g'(0) = 0$, $\int_{-1}^1 f = 2\int_0^1 g$, và $\int_{-1}^1 (f'')^2 \ge \int_{-1}^1 (g'')^2 = 2\int_0^1 (g'')^2\,dx$.
+> 2. Tích phân từng phần hai lần trên $[0, 1]$ (dùng $g(0) = g'(0) = 0$):
+>    $$\int_0^1 g(x)\,dx = \int_0^1 \frac{(1 - x)^2}{2}\,g''(x)\,dx.$$
+> 3. Áp dụng Cauchy–Schwarz: $\left(\int_0^1 g\right)^2 \le \left(\int_0^1 \frac{(1-x)^4}{4}\,dx\right)\left(\int_0^1 (g'')^2\right) = \frac{1}{20}\int_0^1 (g'')^2\,dx$.
+> 4. Suy ra $\left[\int_{-1}^1 f\right]^2 = 4\left(\int_0^1 g\right)^2 \le \frac{1}{5}\int_0^1 (g'')^2 = \frac{1}{10}\int_{-1}^1 (g'')^2 \le \frac{1}{10}\int_{-1}^1 (f'')^2$.
 
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 

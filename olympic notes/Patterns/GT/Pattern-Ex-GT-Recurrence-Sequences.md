@@ -41,6 +41,9 @@ study_status: todo
 | 13 | Putnam 1990 / Kaczor–Nowak | Dãy truy hồi bậc 2 phi tuyến $x_{n+1} = \frac{1 + x_n}{x_{n-1}}$ (chu kỳ 5) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 | 14 | IMC 2015 / Putnam | Dãy $x_{n+1} = x_n + \frac{x_n^2}{n^2}$ có hội tụ không? | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 | 15 | Berkeley / Kaczor–Nowak | Định lý dãy dưới cộng tính (Fekete's Lemma) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 16 | Vở OLP 2026 (P1-C4) | Dãy truy hồi $a_{n+1} = \frac{a_n^2}{a_n^2 - a_n + 1}$ và tổng chuỗi $\sum a_k$ | [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026]] | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 17 | Vở OLP 2026 (P1-C10) | Dãy tăng nhanh $u_{n+1} = \frac{u_n^2(u_{n-1}+1)}{u_{n-1}}$ và giới hạn tổng | [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026]] | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 18 | Vở OLP 2026 (P1-C17) | Dãy căn lồng nhau $b_n = 2 + \sqrt{b_{n-1}} - 2\sqrt{1 + \sqrt{b_{n-1}}}$ và $\sum 2^k b_k$ | [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026]] | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 
@@ -234,6 +237,35 @@ $$ x_1 = 2019, \qquad x_{n+1} = \ln(1 + x_n) - \frac{2x_n}{2 + x_n} \quad (\fora
 > 2. Áp dụng tính dưới cộng tính: $a_n = a_{qk + r} \le q a_k + a_r$ (quy ước $a_0 = 0$).
 > 3. Chia hai vế cho $n = qk + r$: $\frac{a_n}{n} \le \frac{qk}{qk+r}\frac{a_k}{k} + \frac{a_r}{n}$. Cho $n \to \infty$ (giữ nguyên $k$, nên $a_r$ bị chặn): $\limsup_{n\to\infty} \frac{a_n}{n} \le \frac{a_k}{k}$.
 > 4. Lấy $\inf$ theo $k \ge 1$ được $\limsup \frac{a_n}{n} \le L \le \liminf \frac{a_n}{n} \implies \lim_{n\to\infty} \frac{a_n}{n} = L$.
+
+
+### Bài 16 (⭐⭐⭐ — Vở OLP 2026 (P1-C4)): Dãy truy hồi $a_{n+1} = \frac{a_n^2}{a_n^2 - a_n + 1}$ và tổng chuỗi $\sum a_k$
+**Đề bài**: Cho dãy số $\{a_n\}$ với $a_1 \in (0, 1)$ thỏa mãn $a_{n+1} = \dfrac{a_n^2}{a_n^2 - a_n + 1}$. Chứng minh $\{a_n\}$ giảm, tìm $\lim_{n\to\infty} a_n$ và tính $\lim_{n\to\infty} \sum_{k=1}^n a_k$.
+
+> [!hint]- Hướng dẫn
+> 1. Quy nạp $0 < a_n < 1$. Ta có $a_{n+1} - a_n = \frac{-a_n(1-a_n)^2}{a_n^2 - a_n + 1} < 0$ nên $\{a_n\}$ giảm, bị chặn dưới bởi $0$, suy ra $\lim a_n = L \in [0, 1)$ thỏa $L = \frac{L^2}{L^2-L+1} \implies L = 0$.
+> 2. Biến đổi sai phân rút gọn:
+>    $$1 - a_{n+1} = \frac{1 - a_n}{a_n^2 - a_n + 1} \implies \frac{a_{n+1}}{1 - a_{n+1}} = \frac{a_n^2}{1 - a_n} = \frac{a_n}{1 - a_n} - a_n.$$
+> 3. Suy ra $a_n = \frac{a_n}{1 - a_n} - \frac{a_{n+1}}{1 - a_{n+1}}$, nên $\sum_{k=1}^n a_k = \frac{a_1}{1 - a_1} - \frac{a_{n+1}}{1 - a_{n+1}} \to \frac{a_1}{1 - a_1}$.
+
+### Bài 17 (⭐⭐⭐ — Vở OLP 2026 (P1-C10)): Dãy tăng nhanh $u_{n+1} = \frac{u_n^2(u_{n-1}+1)}{u_{n-1}}$ và giới hạn tổng
+**Đề bài**: Cho dãy $\{u_n\}$ xác định bởi $u_1 = u_2 = 1$ và $u_{n+1} = \dfrac{u_n^2(u_{n-1}+1)}{u_{n-1}}$ với mọi $n \ge 2$. Tìm $\lim_{n\to\infty} \dfrac{u_n}{u_{n+1}}$ và $\lim_{n\to\infty} \dfrac{(u_1 + u_2 + \dots + u_n)u_n}{2u_{n+1} + 1}$.
+
+> [!hint]- Hướng dẫn
+> 1. Dễ thấy $u_n \ge 1$ và $u_{n+1} = u_n^2\left(1 + \frac{1}{u_{n-1}}\right) > u_n^2$, do đó $u_n \to +\infty$ rất nhanh (với $n \ge 3$ thì $u_n \ge 2^{2^{n-3}}$).
+> 2. Suy ra $\frac{u_n}{u_{n+1}} = \frac{1}{u_n(1 + 1/u_{n-1})} \to 0$.
+> 3. Áp dụng định lý Stolz–Cesàro cho $\frac{u_1 + \dots + u_n}{u_n}$: ta có $\frac{u_n}{u_n - u_{n-1}} = \frac{1}{1 - u_{n-1}/u_n} \to 1$, nên $\lim \frac{u_1 + \dots + u_n}{u_n} = 1$.
+> 4. Chia tử và mẫu cho $u_n^2$:
+>    $$\frac{(u_1 + \dots + u_n)u_n}{2u_{n+1} + 1} = \frac{(u_1 + \dots + u_n)/u_n}{2(1 + 1/u_{n-1}) + 1/u_n^2} \to \frac{1}{2 \cdot 1 + 0} = \frac{1}{2}.$$
+
+### Bài 18 (⭐⭐⭐⭐ — Vở OLP 2026 (P1-C17)): Dãy căn lồng nhau $b_n = 2 + \sqrt{b_{n-1}} - 2\sqrt{1 + \sqrt{b_{n-1}}}$ và $\sum 2^k b_k$
+**Đề bài**: Cho dãy số dương $\{b_n\}_{n=0}^\infty$ xác định bởi $b_0 = 1$ và $b_n = 2 + \sqrt{b_{n-1}} - 2\sqrt{1 + \sqrt{b_{n-1}}}$ ($\forall n \ge 1$). Đặt $S_n = \sum_{k=0}^n 2^k b_k$. Tính $\lim_{n\to\infty} S_n$.
+
+> [!hint]- Hướng dẫn
+> 1. Nhận xét hằng đẳng thức: $b_n = \left(\sqrt{1 + \sqrt{b_{n-1}}} - 1\right)^2 \implies 1 + \sqrt{b_n} = \left(1 + \sqrt{b_{n-1}}\right)^{1/2}$.
+> 2. Quy nạp theo $n$: $1 + \sqrt{b_n} = (1 + \sqrt{b_0})^{1/2^n} = 2^{1/2^n} \implies \sqrt{b_n} = 2^{1/2^n} - 1$.
+> 3. Mặt khác $(1 + \sqrt{b_n})^2 = 1 + \sqrt{b_{n-1}} \implies b_n = \sqrt{b_{n-1}} - 2\sqrt{b_n}$, nhân với $2^n$ được sai phân rút gọn $2^n b_n = 2^n\sqrt{b_{n-1}} - 2^{n+1}\sqrt{b_n}$.
+> 4. Cộng từ $k=1$ đến $n$ rồi cộng $b_0 = 1$: $S_n = 3 - 2^{n+1}\sqrt{b_n} = 3 - 2 \cdot \frac{2^{1/2^n} - 1}{1/2^n} \to 3 - 2\ln 2$.
 
 ## 3. BẢNG PHÂN TÍCH SAI LẦM
 

@@ -43,6 +43,10 @@ study_status: todo
 | 13 | Putnam 1998 / IMC | Bất đẳng thức Opial $\int_0^a /f(x) f'(x)/\,dx \le \frac{a}{2} \int_0^a f'(x)^2\,dx$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 | 14 | IMC 2015 / Putnam | Bất đẳng thức Steffensen / Grüss cho hai hàm bị chặn | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 | 15 | Putnam 1995 | Bất đẳng thức Young dạng tích phân $\int_0^a f(x)\,dx + \int_0^b f^{-1}(y)\,dy \ge ab$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 16 | Vở OLP 2026 (P4-C5 & C16) | Bất đẳng thức tích phân lập phương $\int_0^1 f^3\,dx \le (\max f')\left(\int_0^1 f\,dx\right)^2$ | [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026]] | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 17 | Vở OLP 2026 (P4-C10) | Chặn dưới tích phân lớp hàm $L$-Lipschitz không âm với $f(-1) = f(1) = 1$ | [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026]] | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 18 | Vở OLP 2026 (P4-C14) | Đổi biến lượng giác trong BĐT tích phân: $x f(y) + y f(x) \le 1 \implies \int_0^1 f \le \frac{\pi}{4}$ | [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026]] | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 19 | Vở OLP 2026 (P4-C17) | Bất đẳng thức Hölder + tích phân từng phần: $\int_0^1 \frac{f^3}{(f')^2}\,dx \ge \frac{1}{9}\int_0^1 (1-x)^2 f\,dx$ | [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026]] | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 
@@ -290,6 +294,43 @@ $$ab \le \int_0^a f(x)\,dx + \int_0^b f^{-1}(y)\,dy.$$
 > 1. Xét trường hợp $b \le f(a)$ (trường hợp $b > f(a)$ đối xứng). Đặt $c = f^{-1}(b) \in [0, a]$.
 > 2. Đổi biến $y = f(x)$ trong tích phân thứ hai (hoặc tích phân từng phần bằng Stieltjes / diện tích hình chữ nhật $[0, c] \times [0, b]$): $\int_0^c f(x)\,dx + \int_0^{f(c)} f^{-1}(y)\,dy = c f(c) = cb$.
 > 3. Phần còn lại là $\int_c^a f(x)\,dx \ge \int_c^a f(c)\,dx = (a - c)b$ (vì $f$ tăng). Cộng lại thu được $\int_0^a f(x)\,dx + \int_0^b f^{-1}(y)\,dy \ge cb + (a-c)b = ab$. Dấu bằng $\iff b = f(a)$.
+
+
+### Bài 16 (⭐⭐⭐ — Vở OLP 2026 (P4-C5 & C16)): Bất đẳng thức tích phân lập phương $\int_0^1 f^3\,dx \le (\max f')\left(\int_0^1 f\,dx\right)^2$
+**Đề bài**: Cho $f: [0, 1] \to [0, +\infty)$ khả vi liên tục với $f(0) = 0$ và $M = \max_{x\in[0,1]} f'(x) \ge 0$. Chứng minh $\int_0^1 f^3(x)\,dx \le M\left(\int_0^1 f(x)\,dx\right)^2$. (Đặc biệt khi $0 \le f' \le 1$, ta có $\left(\int_0^1 f\right)^2 \ge \int_0^1 f^3$.)
+
+> [!hint]- Hướng dẫn
+> 1. Đặt $g(x) = M\left(\int_0^x f(t)\,dt\right)^2 - \int_0^x f^3(t)\,dt$ trên $[0, 1]$. Ta có $g(0) = 0$ và $g'(x) = f(x)\,h(x)$ với $h(x) = 2M\int_0^x f(t)\,dt - f^2(x)$.
+> 2. Kiểm tra $h(0) = 0$ và $h'(x) = 2f(x)\bigl(M - f'(x)\bigr) \ge 0$, suy ra $h(x) \ge 0$ trên $[0, 1]$.
+> 3. Do $f(x) \ge 0$ nên $g'(x) \ge 0 \implies g(1) \ge g(0) = 0$. Dấu bằng xảy ra khi $f(x) = Mx$.
+
+### Bài 17 (⭐⭐⭐ — Vở OLP 2026 (P4-C10)): Chặn dưới tích phân lớp hàm $L$-Lipschitz không âm với $f(-1) = f(1) = 1$
+**Đề bài**: Cho $f: [-1, 1] \to [0, +\infty)$ thỏa mãn $f(-1) = f(1) = 1$ và $|f(x) - f(y)| \le 2026|x - y|$ với mọi $x, y \in [-1, 1]$. Chứng minh $\int_{-1}^1 f(x)\,dx \ge \dfrac{1}{2026}$ và chỉ ra dấu bằng có đạt được hay không.
+
+> [!hint]- Hướng dẫn
+> 1. Với mọi $x \in \left[-1, -1 + \frac{1}{2026}\right]$: $f(x) \ge f(-1) - 2026(x + 1) = 1 - 2026(x + 1)$.
+> 2. Tương tự trên $\left[1 - \frac{1}{2026}, 1\right]$: $f(x) \ge 1 - 2026(1 - x)$, còn trên đoạn giữa $f(x) \ge 0$.
+> 3. Cộng tích phân trên hai đoạn biên (diện tích hai tam giác vuông): $\int_{-1}^1 f(x)\,dx \ge 2 \cdot \frac{1}{2} \cdot \frac{1}{2026} \cdot 1 = \frac{1}{2026}$.
+> 4. Dấu bằng **đạt được** tại $f(x) = \max\bigl(0,\; 1 - 2026(x+1),\; 1 - 2026(1-x)\bigr)$.
+
+### Bài 18 (⭐⭐⭐⭐ — Vở OLP 2026 (P4-C14)): Đổi biến lượng giác trong BĐT tích phân: $x f(y) + y f(x) \le 1 \implies \int_0^1 f \le \frac{\pi}{4}$
+**Đề bài**: Cho $f$ liên tục trên $[0, 1]$ thỏa mãn $x f(y) + y f(x) \le 1$ với mọi $x, y \in [0, 1]$. Chứng minh $\int_0^1 f(x)\,dx \le \dfrac{\pi}{4}$.
+
+> [!hint]- Hướng dẫn
+> 1. Chọn $x = \cos t$ và $y = \sin t$ với $t \in \left[0, \frac{\pi}{2}\right]$. Giả thiết trở thành:
+>    $$f(\sin t)\cos t + f(\cos t)\sin t \le 1.$$
+> 2. Lấy tích phân hai vế từ $0$ đến $\frac{\pi}{2}$:
+>    $$\int_0^{\pi/2} f(\sin t)\cos t\,dt + \int_0^{\pi/2} f(\cos t)\sin t\,dt \le \frac{\pi}{2}.$$
+> 3. Đổi biến $u = \sin t$ ở tích phân thứ nhất và $u = \cos t$ ở tích phân thứ hai, cả hai đều bằng $\int_0^1 f(u)\,du$. Suy ra $2\int_0^1 f(u)\,du \le \frac{\pi}{2} \implies \int_0^1 f(x)\,dx \le \frac{\pi}{4}$.
+
+### Bài 19 (⭐⭐⭐⭐ — Vở OLP 2026 (P4-C17)): Bất đẳng thức Hölder + tích phân từng phần: $\int_0^1 \frac{f^3}{(f')^2}\,dx \ge \frac{1}{9}\int_0^1 (1-x)^2 f\,dx$
+**Đề bài**: Cho $f \in C^1([0, 1])$ với $f(0) = 0$ và $f'(x) > 0$ với mọi $x \in (0, 1)$. Chứng minh rằng $\int_0^1 \dfrac{\bigl(f(x)\bigr)^3}{\bigl(f'(x)\bigr)^2}\,dx \ge \dfrac{1}{9}\int_0^1 (1 - x)^2 f(x)\,dx$.
+
+> [!hint]- Hướng dẫn
+> 1. Áp dụng bất đẳng thức Hölder với bộ mũ liên hợp $p = 3, q = \frac{3}{2}$:
+>    $$\int_0^1 (1-x)^2 f(x)\,dx = \int_0^1 \frac{f(x)}{(f'(x))^{2/3}} \cdot (1-x)^2 (f'(x))^{2/3}\,dx \le \left(\int_0^1 \frac{f^3}{(f')^2}\,dx\right)^{1/3}\left(\int_0^1 (1-x)^3 f'(x)\,dx\right)^{2/3}.$$
+> 2. Tích phân từng phần (với $f(0) = 0$): $\int_0^1 (1-x)^3 f'(x)\,dx = 3\int_0^1 (1-x)^2 f(x)\,dx$.
+> 3. Lập phương hai vế rồi chia cho $\left(\int_0^1 (1-x)^2 f(x)\,dx\right)^2 > 0$, thu ngay $\int_0^1 \frac{f^3}{(f')^2}\,dx \ge \frac{1}{9}\int_0^1 (1-x)^2 f(x)\,dx$.
 
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 

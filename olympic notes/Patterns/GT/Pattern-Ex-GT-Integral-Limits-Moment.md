@@ -41,6 +41,8 @@ study_status: todo
 | 13 | Putnam 2006 / IMC | Giới hạn bậc 1 và bậc 2 của $\int_0^1 x^n f(x)\,dx$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 | 14 | IMC 2011 / Kaczor–Nowak | Giới hạn tích phân hàm tuần hoàn (Bổ đề Fejér) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 | 15 | Putnam 1998 | Giới hạn $\lim_{n \to \infty} \int_0^1 f(x^n)\,dx$ và $\lim_{n \to \infty} \int_0^1 \frac{n f(x)}{1 + n^2 x^2}\,dx$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 16 | Vở OLP 2026 (P1-C14) | Đơn điệu của tâm khối lượng tích phân $\varphi(x) = \frac{\int_0^x t f(t)\,dt}{\int_0^x f(t)\,dt}$ | [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026]] | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 17 | Vở OLP 2026 (P4-C13) | Tiệm cận từ tích phân lũy thừa: $\lim f(x)\int_0^x f^2(t)\,dt = a \implies \lim \sqrt[3]{x}\,f(x)$ | [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026]] | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 
@@ -206,6 +208,24 @@ $$\lim_{n \to \infty} \int_0^1 f(x) g(nx)\,dx = \left(\int_0^1 f(x)\,dx\right)\l
 > $$I_n = \int_0^n \frac{f(t/n)}{1 + t^2}\,dt = \int_0^\infty \mathbf{1}_{[0, n]}(t) \frac{f(t/n)}{1 + t^2}\,dt.$$
 > 2. Vì $f$ liên tục trên $[0, 1]$ nên bị chặn $|f(x)| \le M$. Do đó hàm dưới dấu tích phân bị trội bởi $\frac{M}{1 + t^2} \in L^1(0, \infty)$.
 > 3. Khi $n \to \infty$, $\mathbf{1}_{[0, n]}(t) \frac{f(t/n)}{1+t^2} \to \frac{f(0)}{1+t^2}$ từng điểm. Theo DCT, $L = f(0)\int_0^\infty \frac{dt}{1+t^2} = \frac{\pi}{2} f(0)$.
+
+
+### Bài 16 (⭐⭐⭐ — Vở OLP 2026 (P1-C14)): Đơn điệu của tâm khối lượng tích phân $\varphi(x) = \frac{\int_0^x t f(t)\,dt}{\int_0^x f(t)\,dt}$
+**Đề bài**: Cho $f$ dương, liên tục trên $\mathbb{R}$. Đặt $\varphi(x) = \dfrac{\int_0^x t f(t)\,dt}{\int_0^x f(t)\,dt}$ ($x > 0$). Chứng minh $\varphi$ tăng trên $(0, +\infty)$, tìm $\lim_{x\to 0^+} \varphi(x)$ và tính $\lim_{n\to\infty} \sum_{i=1}^{2026}\left(\varphi\left(\frac{2025n+i}{n}\right) - \varphi\left(\frac{2025n+i-1}{n}\right)\right)$.
+
+> [!hint]- Hướng dẫn
+> 1. Đạo hàm tử số của $\varphi'(x)$ là $f(x)\int_0^x (x - t)f(t)\,dt > 0$ với mọi $x > 0$, suy ra $\varphi$ đồng biến ngặt.
+> 2. Vì $0 < t < x$ trên $(0, x)$ nên $0 < \varphi(x) < x$, theo định lý kẹp $\lim_{x\to 0^+} \varphi(x) = 0$.
+> 3. Tổng trong ý (2) rút gọn sai phân thành $\varphi\!\left(2025 + \frac{2026}{n}\right) - \varphi(2025) \xrightarrow{n\to\infty} 0$ do $\varphi$ liên tục tại $2025$.
+
+### Bài 17 (⭐⭐⭐⭐ — Vở OLP 2026 (P4-C13)): Tiệm cận từ tích phân lũy thừa: $\lim f(x)\int_0^x f^2(t)\,dt = a \implies \lim \sqrt[3]{x}\,f(x)$
+**Đề bài**: Cho $f: [0, +\infty) \to [0, +\infty)$ liên tục thỏa mãn $\lim_{x\to+\infty} f(x)\int_0^x \bigl(f(t)\bigr)^2\,dt = a \in (0, +\infty)$. Tìm $\lim_{x\to+\infty} \sqrt[3]{x}\,f(x)$.
+
+> [!hint]- Hướng dẫn
+> 1. Đặt $F(x) = \int_0^x f^2(t)\,dt$. Ta có $F'(x) = f^2(x)$ và $F'(x)F^2(x) = \left(f(x)\int_0^x f^2\right)^2 \to a^2$ khi $x \to +\infty$.
+> 2. Nhận xét $\bigl(F^3(x)\bigr)' = 3F'(x)F^2(x) \to 3a^2$. Áp dụng quy tắc L'Hôpital (dạng $\frac{\infty}{\infty}$):
+>    $$\lim_{x\to+\infty} \frac{F^3(x)}{x} = \lim_{x\to+\infty} \bigl(F^3(x)\bigr)' = 3a^2 \implies \lim_{x\to+\infty} \frac{F(x)}{\sqrt[3]{x}} = \sqrt[3]{3a^2}.$$
+> 3. Suy ra $\lim_{x\to+\infty} \sqrt[3]{x}\,f(x) = \lim_{x\to+\infty} \frac{f(x)F(x)}{F(x)/\sqrt[3]{x}} = \frac{a}{\sqrt[3]{3a^2}} = \sqrt[3]{\frac{a}{3}}$.
 
 ## 3. BẢNG PHÂN TÍCH SAI LẦM
 

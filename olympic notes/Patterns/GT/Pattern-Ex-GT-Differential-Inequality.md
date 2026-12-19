@@ -43,6 +43,9 @@ study_status: todo
 | 13 | Evans | Bất đẳng thức Gronwall cho hệ phương trình vi phân $\dot{x} = f(t, x)$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 | 14 | IMC 2017 | Bất đẳng thức vi phân bậc hai $f''(x) \ge f(x)$ trên $[0, \infty)$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 | 15 | Putnam 1996 / Berkeley | So sánh số không điểm nghiệm của $y'' + q(x)y = 0$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 16 | Vở OLP 2026 (P3-C8) | Chặn đạo hàm cấp 2: $\vert f(x)\vert  \le 1$ trên $[0, 1] \implies \exists c: \vert f''(c)\vert  \le 16$ | [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026]] | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 17 | Vở OLP 2026 (P3-C9) | Bất đẳng thức vi phân Riccati $f^2 + f' \ge -1$ và độ dài khoảng $b - a \ge \pi$ | [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026]] | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 18 | Vở OLP 2026 (P4-C6) | Tìm GTNN $\int_{-1}^1 e^x f(x)\,dx$ khi $f'' + 2f' + f \ge 1$ và $f(0) = 1$ | [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026]] | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 
@@ -266,6 +269,34 @@ study_status: todo
 > 2. Xét nghiệm $z(x) = \sin(c(x - x_0))$ của $z'' + c^2 z = 0$: trên $(x_0, x_0 + \pi/c)$ ta có $z(x) > 0$, $z(x_0) = z(x_0 + \pi/c) = 0$, $z'(x_0) = c > 0$, $z'(x_0 + \pi/c) = -c < 0$.
 > 3. Tính đạo hàm Wronskian $(y'z - yz')' = y''z - yz'' = (c^2 - q(x))yz \le 0$.
 > 4. Tích phân trên $[x_0, x_0 + \pi/c]$: $[y'z - yz']_{x_0}^{x_0+\pi/c} = c y(x_0+\pi/c) + c y(x_0) > 0$, mâu thuẫn với tích phân của hàm $\le 0$!
+
+
+### Bài 16 (⭐⭐⭐ — Vở OLP 2026 (P3-C8)): Chặn đạo hàm cấp 2: $|f(x)| \le 1$ trên $[0, 1] \implies \exists c: |f''(c)| \le 16$
+**Đề bài**: Cho $f \in C^2[0, 1]$ thỏa mãn $|f(x)| \le 1$ với mọi $x \in [0, 1]$. Chứng minh tồn tại $c \in [0, 1]$ sao cho $|f''(c)| \le 16$.
+
+> [!hint]- Hướng dẫn
+> 1. Phản chứng: giả sử $|f''(x)| > 16$ với mọi $x \in [0, 1]$. Vì $f''$ liên tục nên không đổi dấu; không mất tổng quát giả sử $f''(x) > 16$ trên $[0, 1]$.
+> 2. Khai triển Taylor quanh $x_0 = \frac{1}{2}$ tại $x = 0$ và $x = 1$:
+>    $$f(0) = f\!\left(\tfrac{1}{2}\right) - \tfrac{1}{2}f'\!\left(\tfrac{1}{2}\right) + \tfrac{1}{8}f''(\xi_1), \qquad f(1) = f\!\left(\tfrac{1}{2}\right) + \tfrac{1}{2}f'\!\left(\tfrac{1}{2}\right) + \tfrac{1}{8}f''(\xi_2).$$
+> 3. Cộng hai đẳng thức: $f(0) + f(1) - 2f\!\left(\frac{1}{2}\right) = \frac{1}{8}\bigl(f''(\xi_1) + f''(\xi_2)\bigr) > 4$, mâu thuẫn với $|f(0) + f(1) - 2f(\frac{1}{2})| \le 4$.
+
+### Bài 17 (⭐⭐⭐ — Vở OLP 2026 (P3-C9)): Bất đẳng thức vi phân Riccati $f^2 + f' \ge -1$ và độ dài khoảng $b - a \ge \pi$
+**Đề bài**: Cho $f \in C^1(a, b)$ thỏa mãn $\lim_{x\to a^+} f(x) = +\infty$, $\lim_{x\to b^-} f(x) = -\infty$ và $f^2(x) + f'(x) \ge -1$ với mọi $x \in (a, b)$. Chứng minh $b - a \ge \pi$ và chỉ ra ví dụ đạt dấu bằng.
+
+> [!hint]- Hướng dẫn
+> 1. Biến đổi bất đẳng thức: $f'(x) \ge -(1 + f^2(x)) \iff \dfrac{f'(x)}{1 + f^2(x)} \ge -1 \iff \bigl(\arctan f(x)\bigr)' \ge -1$.
+> 2. Lấy tích phân trên $[\alpha, \beta] \subset (a, b)$: $\arctan f(\beta) - \arctan f(\alpha) \ge -(\beta - \alpha)$.
+> 3. Cho $\alpha \to a^+$ và $\beta \to b^-$ thu được $-\frac{\pi}{2} - \frac{\pi}{2} \ge -(b - a) \implies b - a \ge \pi$. Dấu bằng đạt với $f(x) = \cot x$ trên $(0, \pi)$.
+
+### Bài 18 (⭐⭐⭐ — Vở OLP 2026 (P4-C6)): Tìm GTNN $\int_{-1}^1 e^x f(x)\,dx$ khi $f'' + 2f' + f \ge 1$ và $f(0) = 1$
+**Đề bài**: Cho $f \in C^2(-1, 1)$ thỏa mãn $f(0) = 1$ và $f''(x) + 2f'(x) + f(x) \ge 1$ với mọi $x \in (-1, 1)$. Tìm giá trị nhỏ nhất của $\int_{-1}^1 e^x f(x)\,dx$.
+
+> [!hint]- Hướng dẫn
+> 1. Đặt $g(x) = e^x f(x)$. Ta có $g(0) = 1$ và $g''(x) = e^x\bigl(f''(x) + 2f'(x) + f(x)\bigr) \ge e^x$ với mọi $x \in (-1, 1)$.
+> 2. Xét $h(x) = g(x) - e^x$: ta có $h(0) = 0$ và $h''(x) \ge 0$ nên $h$ lồi trên $(-1, 1)$, suy ra $h(x) \ge h(0) + h'(0)x = h'(0)x$ với mọi $x \in (-1, 1)$.
+> 3. Tích phân trên $[-1, 1]$ (số hạng lẻ $h'(0)x$ triệt tiêu):
+>    $$\int_{-1}^1 e^x f(x)\,dx = \int_{-1}^1 \bigl(e^x + h(x)\bigr)\,dx \ge \int_{-1}^1 e^x\,dx = e - e^{-1}.$$
+>    Dấu bằng đạt tại $f(x) \equiv 1$.
 
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 

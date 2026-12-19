@@ -40,6 +40,8 @@ study_status: todo
 | 10 | IMC 2017 | Hội tụ đều của dãy đa thức và bảo toàn tính đơn điệu | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 | 11 | Định lý Pólya / OLP | Dãy hàm đơn điệu hội tụ điểm về hàm liên tục | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 | 12 | Berkeley | Tính $C^\infty$ của hàm Zeta Riemann $\zeta(x) = \sum_{n=1}^\infty n^{-x}$ trên $(1, \infty)$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 13 | Vở OLP 2026 (P5-C12d) | Miền hội tụ điểm & đều của chuỗi $\sum_{n=0}^\infty \sin^2(2\pi\sqrt{n^2 + x^2})$ | [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026]] | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 14 | Vở OLP 2026 (P5-C14) | Gián đoạn của tổng chuỗi hàm sai phân $f(x) = \sum_{n=1}^\infty \frac{x}{((n-1)x+1)(nx+1)}$ | [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026]] | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 
@@ -145,6 +147,24 @@ study_status: todo
 > 1. Cố định $a > 1$. Trên $[a, \infty)$, với mọi $k \ge 1$, đặt $\varepsilon = (a - 1)/2 > 0$.
 > 2. Vì $\lim_{n\to\infty} \frac{(\ln n)^k}{n^\varepsilon} = 0$, tồn tại hằng số $C_k$ sao cho $\frac{(\ln n)^k}{n^x} \le \frac{(\ln n)^k}{n^a} \le \frac{C_k}{n^{1+\varepsilon}}$.
 > 3. Theo Weierstrass M-test, chuỗi đạo hàm cấp $k$ hội tụ đều trên $[a, \infty)$ với mọi $a > 1 \implies$ quy nạp theo $k$ suy ra $\zeta \in C^\infty(1, \infty)$.
+
+
+### Bài 13 (⭐⭐⭐ — Vở OLP 2026 (P5-C12d)): Miền hội tụ điểm & đều của chuỗi $\sum_{n=0}^\infty \sin^2(2\pi\sqrt{n^2 + x^2})$
+**Đề bài**: Tìm miền hội tụ điểm và xét tính hội tụ đều trên $[-M, M]$ và trên $\mathbb{R}$ của chuỗi hàm $\sum_{n=0}^\infty \sin^2\left(2\pi\sqrt{n^2 + x^2}\right)$.
+
+> [!hint]- Hướng dẫn
+> 1. Dùng tính tuần hoàn của $\sin^2$ với chu kỳ $\pi$:
+>    $$\sin^2\left(2\pi\sqrt{n^2 + x^2}\right) = \sin^2\left(2\pi\bigl(\sqrt{n^2 + x^2} - n\bigr)\right) = \sin^2\left(\frac{2\pi x^2}{\sqrt{n^2 + x^2} + n}\right).$$
+> 2. Do $|\sin u| \le |u|$, số hạng tổng quát bị chặn bởi $\frac{\pi^2 x^4}{n^2}$ ($n \ge 1$), suy ra chuỗi **hội tụ điểm trên toàn $\mathbb{R}$** và **hội tụ đều trên mọi đoạn $[-M, M]$** theo tiêu chuẩn Weierstrass.
+> 3. Trên toàn $\mathbb{R}$ chuỗi **không hội tụ đều** vì với $x_n$ chọn sao cho $\sqrt{n^2+x_n^2} - n = \frac{1}{4}$ thì số hạng thứ $n$ bằng $1 \not\to 0$.
+
+### Bài 14 (⭐⭐⭐ — Vở OLP 2026 (P5-C14)): Gián đoạn của tổng chuỗi hàm sai phân $f(x) = \sum_{n=1}^\infty \frac{x}{((n-1)x+1)(nx+1)}$
+**Đề bài**: Xác định tính liên tục trên $[0, +\infty)$ của hàm số $f(x) = \sum_{n=1}^\infty \dfrac{x}{\bigl((n-1)x + 1\bigr)(nx + 1)}$.
+
+> [!hint]- Hướng dẫn
+> 1. Tại $x = 0$, mọi số hạng đều bằng $0$ nên $f(0) = 0$.
+> 2. Với mọi $x > 0$, tách sai phân rút gọn: $\frac{x}{((n-1)x+1)(nx+1)} = \frac{1}{(n-1)x+1} - \frac{1}{nx+1}$. Tổng riêng thứ $N$ là $S_N(x) = 1 - \frac{1}{Nx + 1} \xrightarrow{N\to\infty} 1$.
+> 3. Vậy $f(x) = 1$ với $x > 0$ và $f(0) = 0$, suy ra $f$ liên tục trên $(0, +\infty)$ nhưng **gián đoạn tại $x = 0$** (phản ví dụ kinh điển cho hội tụ điểm không đều).
 
 ## 3. BẢNG PHÂN LOẠI KIỂU BÀI (ĐỂ NHẬN DIỆN NHANH)
 

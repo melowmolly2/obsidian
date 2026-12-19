@@ -43,6 +43,9 @@ study_status: todo
 | 13 | Putnam 1999 / Kaczor–Nowak | Định lý Abel–Dini cho chuỗi phân kỳ $\sum \frac{a_n}{S_n}$ và $\sum \frac{a_n}{S_n^2}$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 | 14 | Rudin | Định lý sắp xếp lại chuỗi của Riemann (Riemann Rearrangement) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 | 15 | IMC 2012 / Putnam | Chuỗi các số không chứa chữ số 9 (Chuỗi Kempner) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 16 | Vở OLP 2026 (P5-C1 & C2) | Chuỗi đổi dấu theo khối $\sum \frac{(-1)^{[n/3]}}{n}$ (hội tụ) vs $\sum \frac{(-1)^{[\ln n]}}{n}$ (phân kỳ) | [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026]] | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 17 | Vở OLP 2026 (P5-C5) | Tổ hợp tuyến tính dịch chỉ số: $\sum a_n$ và $\sum (a a_n + b a_{n+1} + c a_{n+2})$ cùng bản chất | [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026]] | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 18 | Vở OLP 2026 (P5-C6) | Xấp xỉ Diophantine chứng minh $\sum (\cos n)^n$ và $\sum (\sin n)^n$ phân kỳ | [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026]] | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 
@@ -244,6 +247,34 @@ study_status: todo
 > 1. Đếm số phần tử của $A$ có đúng $k$ chữ số ($k \ge 1$): chữ số đầu có $8$ cách chọn ($1..8$), mỗi chữ số trong $k-1$ vị trí sau có $9$ cách chọn ($0..8$). Vậy có đúng $8 \cdot 9^{k-1}$ số như vậy.
 > 2. Mỗi số có $k$ chữ số đều $\ge 10^{k-1}$, nên nghịch đảo của nó $\le \frac{1}{10^{k-1}}$.
 > 3. Do đó $\sum_{n \in A} \frac{1}{n} \le \sum_{k=1}^\infty 8 \cdot 9^{k-1} \cdot \frac{1}{10^{k-1}} = 8 \sum_{k=1}^\infty \left(\frac{9}{10}\right)^{k-1} = 8 \cdot 10 = 80 < \infty$.
+
+
+### Bài 16 (⭐⭐⭐ — Vở OLP 2026 (P5-C1 & C2)): Chuỗi đổi dấu theo khối $\sum \frac{(-1)^{[n/3]}}{n}$ (hội tụ) vs $\sum \frac{(-1)^{[\ln n]}}{n}$ (phân kỳ)
+**Đề bài**: Khảo sát sự hội tụ tuyệt đối và hội tụ có điều kiện của hai chuỗi: a) $\sum_{n=1}^\infty \dfrac{(-1)^{\lfloor n/3 \rfloor}}{n}$; b) $\sum_{n=1}^\infty \dfrac{(-1)^{\lfloor \ln n \rfloor}}{n}$.
+
+> [!hint]- Hướng dẫn
+> 1. **Ý a**: Dãy dấu $a_n = (-1)^{\lfloor n/3 \rfloor}$ có tổng riêng bị chặn ($|\sum_{k=1}^N a_k| \le 3$) và $\frac{1}{n} \downarrow 0$, nên chuỗi **hội tụ có điều kiện** theo tiêu chuẩn Dirichlet (không hội tụ tuyệt đối vì $\sum \frac{1}{n} = +\infty$).
+> 2. **Ý b**: Xét từng khối $e^k \le n < e^{k+1}$ nơi $\lfloor \ln n \rfloor = k$ không đổi dấu. Tổng trị tuyệt đối trên khối thứ $k$ là:
+>    $$\sum_{e^k \le n < e^{k+1}} \frac{1}{n} \approx \ln(e^{k+1}) - \ln(e^k) = 1 \not\to 0.$$
+>    Do đó dãy tổng riêng vi phạm tiêu chuẩn Cauchy $\implies$ chuỗi **phân kỳ**.
+
+### Bài 17 (⭐⭐⭐ — Vở OLP 2026 (P5-C5)): Tổ hợp tuyến tính dịch chỉ số: $\sum a_n$ và $\sum (a a_n + b a_{n+1} + c a_{n+2})$ cùng bản chất
+**Đề bài**: Cho dãy $\{a_n\}$ hội tụ về $0$ và các hằng số $a, b, c$ thỏa mãn $a + b + c \ne 0$. Chứng minh rằng hai chuỗi $\sum_{n=1}^\infty a_n$ và $\sum_{n=1}^\infty (a a_n + b a_{n+1} + c a_{n+2})$ cùng hội tụ hoặc cùng phân kỳ.
+
+> [!hint]- Hướng dẫn
+> 1. Đặt $S_n = \sum_{k=1}^n a_k$ và $T_n = \sum_{k=1}^n (a a_k + b a_{k+1} + c a_{k+2})$.
+> 2. Biểu diễn trực tiếp $T_n$ qua $S_n$:
+>    $$T_n = (a + b + c)S_n - b a_1 - c(a_1 + a_2) + b a_{n+1} + c(a_{n+1} + a_{n+2}).$$
+> 3. Vì $a_n \to 0$ nên phần dư $b a_{n+1} + c(a_{n+1} + a_{n+2}) \to 0$. Với $a + b + c \ne 0$, dãy $\{T_n\}$ có giới hạn hữu hạn khi và chỉ khi $\{S_n\}$ có giới hạn hữu hạn.
+
+### Bài 18 (⭐⭐⭐⭐ — Vở OLP 2026 (P5-C6)): Xấp xỉ Diophantine chứng minh $\sum (\cos n)^n$ và $\sum (\sin n)^n$ phân kỳ
+**Đề bài**: Nghiên cứu sự hội tụ của các chuỗi: a) $\sum_{n=1}^\infty (\cos n)^n$; b) $\sum_{n=1}^\infty (\sin n)^n$.
+
+> [!hint]- Hướng dẫn
+> 1. Theo định lý Dirichlet về xấp xỉ Diophantine cho số vô tỉ $\pi$, tồn tại vô số cặp số nguyên dương $(n, k)$ sao cho $|n - k\pi| < \frac{1}{n}$.
+> 2. Với các chỉ số $n$ như vậy: $|\cos n| = \cos|n - k\pi| \ge 1 - \frac{1}{2n^2}$, suy ra:
+>    $$|\cos n|^n \ge \left(1 - \frac{1}{2n^2}\right)^n \xrightarrow{n\to\infty} 1 \ne 0.$$
+> 3. Do số hạng tổng quát không tiến về $0$, chuỗi $\sum (\cos n)^n$ **phân kỳ**. Tương tự dùng xấp xỉ $|n - (k + \frac{1}{2})\pi| < \frac{C}{n}$ chứng minh $\sum (\sin n)^n$ cũng **phân kỳ**.
 
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 

@@ -43,6 +43,8 @@ study_status: todo
 | 13 | Berkeley | Ứng dụng Arzelà–Ascoli chứng minh tập tích phân $T(f)(x) = \int_0^x K(x, t) f(t)\,dt$ tương đối compact | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 | 14 | IMC / Rudin | Ánh xạ không co giãn toàn ánh trên không gian metric compact là đẳng cự | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 | 15 | Berkeley | Không tồn tại ánh xạ đẳng cự từ không gian compact vào tập con thực sự của nó | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 16 | Vở OLP 2026 (P6-C14) | Hai mêtric tương đương tôpô nhưng làm mất tính đầy đủ trên $\mathbb{R}$ | [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026]] | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 17 | Vở OLP 2026 (P6-C15) | Hàm liên tục đều trên $\mathbb{R}$ có tốc độ tăng không quá tuyến tính | [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026]] | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 
@@ -258,6 +260,23 @@ $$ \lim_{N \to \infty} \sup_{x \in K} \sum_{k=N}^\infty x_k^2 = 0 $$
 > [!hint]- Hướng dẫn
 > 1. Theo Bài 14, mọi ánh xạ $f: X \to X$ thỏa $d(f(x), f(y)) \ge d(x, y)$ trên không gian metric compact đều bắt buộc phải toàn ánh ($f(X) = X$).
 > 2. Do đó không thể có $f(X) \subseteq K \subsetneq X$. (Chú ý: điều này sai nếu $X$ không compact, ví dụ phép dịch $f(x) = x + 1$ đưa $[0, \infty)$ đẳng cự vào $[1, \infty) \subsetneq [0, \infty)$).
+
+
+### Bài 16 (⭐⭐⭐ — Vở OLP 2026 (P6-C14)): Hai mêtric tương đương tôpô nhưng làm mất tính đầy đủ trên $\mathbb{R}$
+**Đề bài**: Trên $\mathbb{R}$ xét $d_1(x, y) = |\arctan x - \arctan y|$ và $d_2(x, y) = |e^x - e^y|$. Chứng minh $d_1, d_2$ là các mêtric trên $\mathbb{R}$ nhưng $(\mathbb{R}, d_1)$ và $(\mathbb{R}, d_2)$ không đầy đủ.
+
+> [!hint]- Hướng dẫn
+> 1. Vì $\varphi_1(x) = \arctan x$ và $\varphi_2(x) = e^x$ đều là đơn ánh liên tục trên $\mathbb{R}$, $d_i(x, y) = |\varphi_i(x) - \varphi_i(y)|$ thỏa mãn ngay cả 3 tiên đề mêtric.
+> 2. Trong $(\mathbb{R}, d_1)$, dãy $x_n = n$ là dãy Cauchy vì $\arctan n \to \frac{\pi}{2}$, nhưng không có $x \in \mathbb{R}$ nào để $\arctan x = \frac{\pi}{2}$.
+> 3. Trong $(\mathbb{R}, d_2)$, dãy $x_n = -n$ là dãy Cauchy vì $e^{-n} \to 0$, nhưng không có $x \in \mathbb{R}$ nào để $e^x = 0$. Do đó cả hai không gian đều không đầy đủ.
+
+### Bài 17 (⭐⭐⭐ — Vở OLP 2026 (P6-C15)): Hàm liên tục đều trên $\mathbb{R}$ có tốc độ tăng không quá tuyến tính
+**Đề bài**: Cho $f: \mathbb{R} \to \mathbb{R}$ là hàm liên tục đều. Chứng minh rằng tồn tại các hằng số $\alpha, \beta \ge 0$ sao cho $|f(x)| \le \alpha|x| + \beta$ với mọi $x \in \mathbb{R}$.
+
+> [!hint]- Hướng dẫn
+> 1. Từ định nghĩa liên tục đều ứng với $\varepsilon = 1$, tồn tại $\delta > 0$ sao cho $|u - v| \le \delta \implies |f(u) - f(v)| \le 1$.
+> 2. Với $x \in \mathbb{R}$ bất kỳ, đặt $k = \lfloor |x|/\delta \rfloor$ và chia đoạn nối $0$ với $x$ thành $k$ đoạn dài $\delta$ cộng một đoạn dư có độ dài $< \delta$.
+> 3. Áp dụng bất đẳng thức tam giác qua $k + 1$ đoạn: $|f(x) - f(0)| \le k + 1 \le \frac{|x|}{\delta} + 1$. Suy ra $|f(x)| \le \frac{1}{\delta}|x| + \bigl(|f(0)| + 1\bigr)$.
 
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 

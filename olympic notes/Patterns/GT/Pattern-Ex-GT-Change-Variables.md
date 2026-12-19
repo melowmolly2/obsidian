@@ -43,6 +43,8 @@ study_status: todo
 | 13 | IMC / Putnam | Phép thế Glasser $\int_{-\infty}^\infty f\left(x - \frac{a}{x}\right)dx = \int_{-\infty}^\infty f(x)\,dx$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 | 14 | Putnam 1998 | Tích phân $\int_0^\infty \frac{\ln x}{x^2 + a^2}\,dx$ và $\int_0^\infty \frac{\ln x}{1 + x^2}\,dx$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 | 15 | IMC / Kaczor–Nowak | Tích phân logarit $\int_0^1 \frac{\ln x}{1 - x^2}\,dx$ qua chuỗi và đổi biến | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 16 | Vở OLP 2026 (P4-C1) | Tích phân phân thức lượng giác $\int_0^{\pi/2} \frac{\alpha\sin x + \beta\cos x}{\alpha\cos x + \beta\sin x}\,dx$ | [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026]] | — | ⭐⭐ | ⬜ Chưa làm |  |  |
+| 17 | Vở OLP 2026 (P4-C8) | Đối xứng $x \mapsto -x$ kết hợp hạt nhân Dirichlet: $\int_{-\pi}^\pi \frac{\sin(nx)}{(1+2026^x)\sin x}\,dx$ | [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026]] | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 
@@ -268,6 +270,25 @@ $$ I_n = \int_0^\infty \frac{dx}{1 + x^n} = \frac{\pi}{n \sin(\pi/n)} $$
 > $$J = \sum_{n=0}^\infty \int_0^1 x^n \ln x\,dx = -\sum_{n=0}^\infty \frac{1}{(n+1)^2} = -\frac{\pi^2}{6}.$$
 > 2. Tương tự $K = \sum_{n=0}^\infty (-1)^n \int_0^1 x^n \ln x\,dx = -\sum_{n=1}^\infty \frac{(-1)^{n-1}}{n^2} = -\frac{1}{2}\zeta(2) = -\frac{\pi^2}{12}$.
 > 3. Cộng lại cho ngay $\int_0^1 \frac{\ln x}{1 - x^2}\,dx = \frac{J + K}{2} = -\frac{\pi^2}{8}$.
+
+
+### Bài 16 (⭐⭐ — Vở OLP 2026 (P4-C1)): Tích phân phân thức lượng giác $\int_0^{\pi/2} \frac{\alpha\sin x + \beta\cos x}{\alpha\cos x + \beta\sin x}\,dx$
+**Đề bài**: Tính tích phân $I = \int_0^{\pi/2} \dfrac{\alpha\sin x + \beta\cos x}{\alpha\cos x + \beta\sin x}\,dx$ với $\alpha \ge \beta > 0$.
+
+> [!hint]- Hướng dẫn
+> 1. Biểu diễn tử số theo mẫu số $u(x) = \alpha\cos x + \beta\sin x$ và đạo hàm $u'(x) = -\alpha\sin x + \beta\cos x$:
+>    $$\alpha\sin x + \beta\cos x = \frac{2\alpha\beta}{\alpha^2 + \beta^2}\,u(x) + \frac{\beta^2 - \alpha^2}{\alpha^2 + \beta^2}\,u'(x).$$
+> 2. Lấy nguyên hàm trên $[0, \pi/2]$ (chú ý $u(0) = \alpha$, $u(\pi/2) = \beta$):
+>    $$I = \frac{\pi\alpha\beta}{\alpha^2 + \beta^2} + \frac{\alpha^2 - \beta^2}{\alpha^2 + \beta^2}\ln\frac{\alpha}{\beta}.$$
+
+### Bài 17 (⭐⭐⭐ — Vở OLP 2026 (P4-C8)): Đối xứng $x \mapsto -x$ kết hợp hạt nhân Dirichlet: $\int_{-\pi}^\pi \frac{\sin(nx)}{(1+2026^x)\sin x}\,dx$
+**Đề bài**: Tính tích phân $I_n = \int_{-\pi}^{\pi} \dfrac{\sin(nx)}{(1 + 2026^x)\sin x}\,dx$ với $n \in \mathbb{N}^*$.
+
+> [!hint]- Hướng dẫn
+> 1. Đổi biến $x = -t$ và dùng tính chẵn của hàm $g(x) = \frac{\sin(nx)}{\sin x}$ kết hợp $\frac{1}{1+2026^x} + \frac{1}{1+2026^{-x}} = 1$:
+>    $$I_n = \frac{1}{2}\int_{-\pi}^{\pi} \frac{\sin(nx)}{\sin x}\,dx = \int_0^{\pi} \frac{\sin(nx)}{\sin x}\,dx.$$
+> 2. Lập hệ thức truy hồi: $I_n - I_{n-2} = \int_0^\pi \frac{\sin(nx) - \sin((n-2)x)}{\sin x}\,dx = 2\int_0^\pi \cos\bigl((n-1)x\bigr)\,dx = 0$ ($\forall n \ge 3$).
+> 3. Tính trực tiếp $I_1 = \pi$ và $I_2 = \int_0^\pi 2\cos x\,dx = 0$. Vậy $I_n = \pi$ nếu $n$ lẻ và $I_n = 0$ nếu $n$ chẵn.
 
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 

@@ -41,6 +41,10 @@ study_status: todo
 | 13 | IMC 2016 / Putnam | Điều kiện $\int_0^1 f(x)\,dx = 0$ dẫn đến nghiệm $c f'(c) + k f(c) = 0$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 | 14 | Putnam 2002 / Berkeley | Định lý Darboux (Tính chất giá trị trung gian của đạo hàm) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 | 15 | IMC | Tồn tại điểm thỏa $f'(c) = \frac{f(c) - f(a)}{b - c}$ (Tích phân từng phần ngược) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 16 | Vở OLP 2026 (P2-C2) | Hàm phụ kết hợp Gudermannian: $f'(c) + \frac{1-c}{c(2-c)}\cosh(f(c)) = 0$ | [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026]] | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 17 | Vở OLP 2026 (P2-C6b) | Hàm phụ lượng giác: $f'(c) + 2\tan f(c) = 0$ trên $(0, 1)$ | [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026]] | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 18 | Vở OLP 2026 (P3-C10) | Rolle cho tích phân với thừa số lũy thừa: $2c f(c) = \int_{2026}^c f(x)\,dx$ | [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026]] | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 19 | Vở OLP 2026 (P4-C9) | Kết hợp tích phân từng phần và Rolle: $c f(c) + 2026\int_0^c f(x)\,dx = 0$ | [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026]] | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 
@@ -207,6 +211,40 @@ $$ \int_a^c f(x)\,dx = f(c). $$
 > $$h'(x) = -(f(x) - f(a)) + (b - x)f'(x).$$
 > 3. Kiểm tra hai đầu mút: $h(a) = (b - a)(f(a) - f(a)) = 0$ và $h(b) = (b - b)(f(b) - f(a)) = 0$.
 > 4. Theo Định lý Rolle, tồn tại $c \in (a, b)$ sao cho $h'(c) = 0$, tức $(b - c)f'(c) = f(c) - f(a)$.
+
+
+### Bài 16 (⭐⭐⭐⭐ — Vở OLP 2026 (P2-C2)): Hàm phụ kết hợp Gudermannian: $f'(c) + \frac{1-c}{c(2-c)}\cosh(f(c)) = 0$
+**Đề bài**: Cho $f$ liên tục trên $[0, 2]$, khả vi trên $(0, 2)$. Chứng minh rằng tồn tại $c \in (0, 2)$ sao cho $f'(c) + \dfrac{1 - c}{c(2 - c)}\cosh\bigl(f(c)\bigr) = 0$.
+
+> [!hint]- Hướng dẫn
+> 1. Tách biến phương trình vi phân liên kết: $\frac{f'(x)}{\cosh f(x)} + \frac{1-x}{x(2-x)} = 0$.
+> 2. Nguyên hàm của $\frac{1}{\cosh u}$ là $2\arctan(e^u)$, còn nguyên hàm của $\frac{1-x}{x(2-x)}$ là $\frac{1}{2}\ln\bigl(x(2-x)\bigr)$.
+> 3. Xây dựng hàm phụ $g(x) = \sqrt{x(2-x)}\,\exp\!\bigl(2\arctan(e^{f(x)})\bigr)$ trên $[0, 2]$. Ta có $g(0) = g(2) = 0$, $g$ liên tục trên $[0, 2]$ và khả vi trên $(0, 2)$.
+> 4. Áp dụng định lý Rolle cho $g$ trên $[0, 2]$ thu được $c \in (0, 2)$ thỏa $g'(c) = 0$, rút gọn ra ngay đẳng thức cần chứng minh.
+
+### Bài 17 (⭐⭐⭐ — Vở OLP 2026 (P2-C6b)): Hàm phụ lượng giác: $f'(c) + 2\tan f(c) = 0$ trên $(0, 1)$
+**Đề bài**: Cho $f: [0, 1] \to [-1, 1]$ có đạo hàm trên $[0, 1]$ và $f(0) = f(1) = 0$. Chứng minh phương trình $f'(x) + 2\tan f(x) = 0$ có ít nhất một nghiệm thuộc $(0, 1)$.
+
+> [!hint]- Hướng dẫn
+> 1. Vì $|f(x)| \le 1 < \frac{\pi}{2}$ nên $\cos f(x) > 0$ trên $[0, 1]$. Phương trình tương đương $f'(x)\cos f(x) + 2\sin f(x) = 0$.
+> 2. Nhân với thừa số tích phân $e^{2x}$ và xét hàm phụ $g(x) = e^{2x}\sin f(x)$.
+> 3. Ta có $g(0) = g(1) = 0$; theo định lý Rolle tồn tại $c \in (0, 1)$ sao cho $g'(c) = e^{2c}\cos f(c)\bigl(f'(c) + 2\tan f(c)\bigr) = 0 \implies f'(c) + 2\tan f(c) = 0$.
+
+### Bài 18 (⭐⭐⭐ — Vở OLP 2026 (P3-C10)): Rolle cho tích phân với thừa số lũy thừa: $2c f(c) = \int_{2026}^c f(x)\,dx$
+**Đề bài**: Cho $f$ liên tục trên $[2026, 2028]$ thỏa mãn $\int_{2026}^{2028} f(x)\,dx = 0$. Chứng minh tồn tại $c \in (2026, 2028)$ sao cho $2c f(c) = \int_{2026}^c f(x)\,dx$.
+
+> [!hint]- Hướng dẫn
+> 1. Đặt $F(x) = \int_{2026}^x f(t)\,dt$; khi đó $F(2026) = F(2028) = 0$ và $F'(x) = f(x)$.
+> 2. Phương trình viết lại thành $2x F'(x) - F(x) = 0$, gợi ý thừa số tích phân $x^{-1/2}$.
+> 3. Xét $g(x) = \frac{F(x)}{\sqrt{x}}$ trên $[2026, 2028]$. Do $g(2026) = g(2028) = 0$, theo Rolle tồn tại $c \in (2026, 2028)$ để $g'(c) = \frac{2c F'(c) - F(c)}{2c\sqrt{c}} = 0$.
+
+### Bài 19 (⭐⭐⭐ — Vở OLP 2026 (P4-C9)): Kết hợp tích phân từng phần và Rolle: $c f(c) + 2026\int_0^c f(x)\,dx = 0$
+**Đề bài**: Cho $f \in C[0, 1]$ thỏa mãn $\int_0^1 f(x)\,dx = \int_0^1 x f(x)\,dx$. Chứng minh tồn tại $c \in (0, 1)$ sao cho $c f(c) + 2026\int_0^c f(x)\,dx = 0$.
+
+> [!hint]- Hướng dẫn
+> 1. Đặt $F(x) = \int_0^x f(t)\,dt$. Tích phân từng phần: $\int_0^1 x f(x)\,dx = F(1) - \int_0^1 F(x)\,dx$.
+> 2. Từ giả thiết $F(1) = \int_0^1 x f(x)\,dx$ suy ra $\int_0^1 F(x)\,dx = 0$. Do $F$ liên tục nên tồn tại $d \in (0, 1)$ sao cho $F(d) = 0$.
+> 3. Xét hàm phụ $g(x) = x^{2026} F(x)$ trên $[0, d]$: $g(0) = g(d) = 0$. Áp dụng Rolle cho $g$ trên $[0, d]$ thu được $c \in (0, d) \subset (0, 1)$ thỏa $c f(c) + 2026 F(c) = 0$.
 
 ## 3. BẢNG PHÂN TÍCH SAI LẦM
 

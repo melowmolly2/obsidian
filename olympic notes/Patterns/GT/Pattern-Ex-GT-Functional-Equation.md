@@ -43,6 +43,9 @@ study_status: todo
 | 13 | IMC 2013 / Putnam | Phương trình hàm Pexider $f(x + y) = g(x) + h(y)$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 | 14 | Putnam 1996 / Aczél | Phương trình hàm lượng giác $f(x + y) + f(x - y) = 2f(x)f(y)$ (D'Alembert mở rộng) | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 | 15 | IMC | Phương trình hàm với giới hạn $\lim_{x \to 0} \frac{f(x)}{x} = 1$ | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 16 | Vở OLP 2026 (P1-C12) | Hàm tăng phân tích thành tổng hàm tiến về $0$ và hàm tuần hoàn ($\varphi(x+1)-\varphi(x)=e^{-x}$) | [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026]] | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 17 | Vở OLP 2026 (P2-C1) | Phương trình hàm co $f(x) + f(qx) = 0$ với $\vert q\vert  < 1$ và liên tục tại $0$ | [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026]] | — | ⭐⭐ | ⬜ Chưa làm |  |  |
+| 18 | Vở OLP 2026 (P2-C3a) | Vô nghiệm của phương trình hàm–vi phân $f'(x) = f(f(x))$ với $f > 0$ | [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026]] | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 
@@ -274,6 +277,33 @@ $$ f(x + y) = f(x) + f(y) + x^2y + xy^2 \quad (\forall x, y \in \mathbb{R}) $$
 > 1. Nhận xét $(x + y)^2 = x^2 + y^2 + 2xy$, nên đặt hàm phụ $g(x) = f(x) - x^2$.
 > 2. Khi đó $g(x + y) = g(x) + g(y)$ với mọi $x, y \in \mathbb{R}$, và $\lim_{x \to 0} \frac{g(x)}{x} = \lim_{x \to 0} \left(\frac{f(x)}{x} - x\right) = 1$.
 > 3. Đặc biệt $g$ liên tục tại $0$ (với $g(0) = 0$), nên $g$ liên tục trên toàn $\mathbb{R} \implies g(x) = cx$. Từ $\lim_{x \to 0} \frac{g(x)}{x} = 1 \implies c = 1$. Vậy $f(x) = x^2 + x$.
+
+
+### Bài 16 (⭐⭐⭐ — Vở OLP 2026 (P1-C12)): Hàm tăng phân tích thành tổng hàm tiến về $0$ và hàm tuần hoàn ($\varphi(x+1)-\varphi(x)=e^{-x}$)
+**Đề bài**: a) Giả sử $f(x) \to 0$ khi $x \to +\infty$, $g$ tuần hoàn trên $\mathbb{R}$ và $f + g$ tăng trên $[0, +\infty)$. Chứng minh $g$ là hằng số. b) Tìm mọi hàm $\varphi$ tăng trên $[0, +\infty)$ thỏa mãn $\varphi(x + 1) - \varphi(x) = e^{-x}$ với mọi $x \ge 0$.
+
+> [!hint]- Hướng dẫn
+> 1. **Ý a**: Gọi $T > 0$ là chu kỳ của $g$. Với mọi $x < y$ trên $[0, +\infty)$ và $n \in \mathbb{N}$, ta có $f(x+nT) + g(x) \le f(y+nT) + g(y)$ (vì $f+g$ tăng). Cho $n \to \infty$ được $g(x) \le g(y)$, nên $g$ tăng; kết hợp tính tuần hoàn $g(x) = g(x+T)$ suy ra $g$ là hằng số.
+> 2. **Ý b**: Đặt $g(x) = \varphi(x) + \frac{e^{-x}}{1 - e^{-1}}$ và $f(x) = -\frac{e^{-x}}{1 - e^{-1}}$. Khi đó $g(x+1) - g(x) = e^{-x} - e^{-x} = 0$ (tuần hoàn chu kỳ $1$), $f(x) \to 0$ và $f + g = \varphi$ tăng.
+> 3. Theo ý a, $g(x) \equiv C \implies \varphi(x) = C - \frac{e^{-x}}{1 - e^{-1}}$ ($C \in \mathbb{R}$ tùy ý).
+
+### Bài 17 (⭐⭐ — Vở OLP 2026 (P2-C1)): Phương trình hàm co $f(x) + f(qx) = 0$ với $|q| < 1$ và liên tục tại $0$
+**Đề bài**: Với $|q| < 1$, tìm tất cả các hàm $f: \mathbb{R} \to \mathbb{R}$ liên tục tại $0$ và thỏa mãn $f(x) + f(qx) = 0$ với mọi $x \in \mathbb{R}$.
+
+> [!hint]- Hướng dẫn
+> 1. Thay $x = 0$ thu được $2f(0) = 0 \implies f(0) = 0$.
+> 2. Lặp lại hệ thức $n$ lần: $f(x) = -f(qx) = (-1)^n f(q^n x)$, suy ra $|f(x)| = |f(q^n x)|$.
+> 3. Vì $|q| < 1$ nên $q^n x \to 0$ khi $n \to \infty$; do $f$ liên tục tại $0$ nên $|f(x)| = \lim_{n\to\infty} |f(q^n x)| = |f(0)| = 0$. Vậy $f(x) \equiv 0$.
+
+### Bài 18 (⭐⭐⭐⭐ — Vở OLP 2026 (P2-C3a)): Vô nghiệm của phương trình hàm–vi phân $f'(x) = f(f(x))$ với $f > 0$
+**Đề bài**: Chứng minh rằng không tồn tại hàm số $f \in C^1(\mathbb{R})$ sao cho $f(x) > 0$ và $f'(x) = f(f(x))$ với mọi $x \in \mathbb{R}$.
+
+> [!hint]- Hướng dẫn
+> 1. Giả sử tồn tại $f$ như vậy. Vì $f > 0$ nên $f'(x) = f(f(x)) > 0$, suy ra $f$ đồng biến ngặt trên $\mathbb{R}$.
+> 2. Do $f$ tăng và bị chặn dưới bởi $0$, tồn tại giới hạn hữu hạn $L = \lim_{x\to-\infty} f(x) \ge 0$.
+> 3. Nếu $\lim_{x\to-\infty} f'(x) = c > 0$, thì theo Lagrange sẽ có $f(x) \to -\infty$ khi $x \to -\infty$, vô lý. Nhưng mặt khác, vì $f$ liên tục tại $L$ nên:
+>    $$\lim_{x\to-\infty} f'(x) = \lim_{x\to-\infty} f(f(x)) = f(L) > 0,$$
+>    mâu thuẫn! Vậy không tồn tại hàm $f$ thỏa mãn.
 
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 

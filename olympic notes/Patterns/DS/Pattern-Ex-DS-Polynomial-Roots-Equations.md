@@ -42,6 +42,7 @@ study_status: todo
 | 13 | IMC 2015 | Tiêu chuẩn bất khả quy Cohn / Perron | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 | 14 | Putnam 1999 / Barbeau | Đa thức không âm trên $\mathbb{R}$ là tổng hai bình phương | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
 | 15 | IMC | Quan hệ giữa nghiệm và hệ số qua tổng lũy thừa Newton | Mục 2B (Mở rộng) | — | ⭐⭐⭐⭐ | ⬜ Chưa làm |  |  |
+| 16 | Vở OLP 2026 (P1-C18) | Chặn nghiệm đa thức hợp $P(Q(x))$ vô nghiệm thực $\implies P(2026) > 4^{2026}$ | [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026]] | — | ⭐⭐⭐ | ⬜ Chưa làm |  |  |
 
 ---
 
@@ -225,6 +226,15 @@ $$ (n - 1)\big(P'(x)\big)^2 \ge n P(x) P''(x). $$
 > 1. Theo các đồng nhất thức Newton: $s_1 + a_{n-1} = 0$, $s_2 + a_{n-1}s_1 + 2a_{n-2} = 0$, ..., tổng quát $s_k + a_{n-1}s_{k-1} + \dots + a_{n-k+1}s_1 + k a_{n-k} = 0$ với mọi $1 \le k \le n$.
 > 2. Quy nạp theo $k = 1, 2, \dots, n$: vì $s_1 = \dots = s_n = 0$, ta lần lượt suy ra $a_{n-1} = a_{n-2} = \dots = a_0 = 0$.
 > 3. Do đó $P(z) = z^n$, suy ra mọi nghiệm $z_i = 0$.
+
+
+### Bài 16 (⭐⭐⭐ — Vở OLP 2026 (P1-C18)): Chặn nghiệm đa thức hợp $P(Q(x))$ vô nghiệm thực $\implies P(2026) > 4^{2026}$
+**Đề bài**: Xét $Q(x) = x^2 + 4x + 2026$. Giả sử $P(x) = x^{2026} + a_{2025}x^{2025} + \dots + a_0$ có $2026$ nghiệm thực phân biệt và đa thức $P(Q(x))$ không có nghiệm thực. Chứng minh rằng $P(2026) > 4^{2026}$.
+
+> [!hint]- Hướng dẫn
+> 1. Viết $Q(x) = (x + 2)^2 + 2022 \ge 2022$, do đó tập giá trị của $Q$ trên $\mathbb{R}$ là $[2022, +\infty)$.
+> 2. Gọi $z_1, \dots, z_{2026} \in \mathbb{R}$ là các nghiệm của $P(x)$. Vì $P(Q(x)) = \prod_{k=1}^{2026}\bigl(Q(x) - z_k\bigr)$ vô nghiệm thực nên mọi phương trình $Q(x) = z_k$ đều vô nghiệm thực $\implies z_k < 2022$ với mọi $k$.
+> 3. Suy ra $2026 - z_k > 4$ với mọi $k$, nên $P(2026) = \prod_{k=1}^{2026}(2026 - z_k) > 4^{2026}$.
 
 ## 3. BẢNG PHÂN TÍCH SAI LẦM
 
