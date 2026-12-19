@@ -50,6 +50,9 @@
 
 ## 5.3 Multiple Access Protocols (Giao thức truy cập đa phương tiện)
 
+![[viz_mmt_aloha_throughput.png]]
+*So sánh hiệu suất kênh tối đa của Slotted ALOHA ($1/e \approx 36.8\%$) vs. Pure ALOHA ($1/2e \approx 18.4\%$) và cơ chế vùng dễ va chạm $2T$ so với $T$.*
+
 ### Phân loại
 | Loại | Giao thức | Đặc điểm |
 |------|-----------|----------|

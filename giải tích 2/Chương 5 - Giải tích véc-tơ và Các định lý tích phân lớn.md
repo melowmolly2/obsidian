@@ -45,6 +45,9 @@ $$A(D) = \oint_C x\,dy = -\oint_C y\,dx = \frac{1}{2} \oint_C (x\,dy - y\,dx)$$
 
 ## 3. Toán tử vi phân trường véc-tơ: Curl và Div
 
+![[viz_gt2_vector_fields_div_curl.png]]
+*Trực quan hóa 3 dạng trường vector cốt lõi: trường nguồn ($\mathrm{div} > 0$), trường xoáy ($\mathrm{curl} \neq 0$) và trường bảo toàn ($\vec{F} = \nabla f$).*
+
 Toán tử Nabla: $\nabla = \left\langle \frac{\partial}{\partial x}, \frac{\partial}{\partial y}, \frac{\partial}{\partial z} \right\rangle$. Cho $\mathbf{F} = \langle P, Q, R \rangle$:
 
 ### 3.1. Curl (Độ xoáy / $\text{rot}$)

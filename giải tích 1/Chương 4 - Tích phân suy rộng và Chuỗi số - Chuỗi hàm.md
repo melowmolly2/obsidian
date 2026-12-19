@@ -20,6 +20,9 @@ tags:
 
 ## 1. Tích phân suy rộng (Improper Integrals)
 
+![[viz_gt1_improper_integral_pseries.png]]
+*So sánh sự hội tụ của tích phân suy rộng $\int_1^\infty \frac{dx}{x^p}$ theo $p$ (trái) và minh họa Tiêu chuẩn Tích phân cho $p$-chuỗi $\sum \frac{1}{n^2}$ (phải).*
+
 ### 1.1. Hai loại tích phân suy rộng
 - **Loại 1 (Cận vô cực):** $\int_a^{+\infty} f(x)\,dx = \lim_{b \to +\infty} \int_a^b f(x)\,dx$ (tương tự cho $-\infty$).
   - **Tích phân mẫu ($a > 0$):** $\int_a^{+\infty} \dfrac{dx}{x^\alpha}$ hội tụ $\iff \mathbf{\alpha > 1}$, phân kỳ $\iff \alpha \le 1$.

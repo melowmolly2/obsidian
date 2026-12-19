@@ -52,6 +52,9 @@ Kết hợp nhiều ổ đĩa vật lý thành một đơn vị logic để tăn
 
 ## 3. Cây B+ (B+ Tree) & Băm động (Dynamic Hashing)
 
+![[viz_csdl_bplustree.png]]
+*Cấu trúc chỉ mục Cây B+ (B+ Tree): nút trong chỉ chứa khóa điều hướng, toàn bộ dữ liệu nằm ở các nút lá cùng độ sâu và được liên kết tuần tự để hỗ trợ truy vấn miền.*
+
 ```mermaid
 flowchart TD
     R["Root: [ 30 | 60 ]"] --> I1["Internal: [ 10 | 20 ]"]

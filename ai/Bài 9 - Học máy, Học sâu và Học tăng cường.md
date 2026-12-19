@@ -55,6 +55,9 @@ tags:
 
 ## 2. Các mô hình Học có giám sát kinh điển (AIMA Ch 19)
 
+![[viz_ai_svm_margin_mlp.png]]
+*Siêu phẳng phân tách lề cực đại của SVM cùng các Support Vectors (trái) và kiến trúc mạng nơ-ron MLP với chiều Lan truyền xuôi / Lan truyền ngược (phải).*
+
 ### 2.1. Cây quyết định (Decision Trees — ID3 / CART)
 Xây dựng cây theo chiến lược tham lam **chia để trị**: chọn thuộc tính phân tách làm **giảm bất thuần khiết (impurity)** nhiều nhất.
 - **Entropy** đo độ hỗn loạn của tập $S$ với phân phối nhãn $\{p_k\}$:

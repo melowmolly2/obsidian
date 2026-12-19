@@ -37,6 +37,9 @@ tags:
 
 ## 2. Mạng Bayes (Bayesian Networks) & D-Separation
 
+![[viz_ai_bayes_dsep.png]]
+*Ba cấu trúc cơ bản của D-separation trong Mạng Bayes: Chuỗi (Chain), Rẽ nhánh (Fork) và Hội tụ / V-structure (Collider — hiệu ứng Explaining Away).*
+
 ### 2.1. Định nghĩa & Phân phối xác suất kết hợp (Joint Distribution)
 Mạng Bayes là một **đồ thị có hướng không chu trình (DAG)**:
 - Mỗi **nút** là một biến ngẫu nhiên $X_i$.

@@ -27,6 +27,9 @@ Trước: [[Heaps_and_Priority_Queues]] | Quay lại: [[MOC_04_Trees_Heaps]]
 
 ## 1. So sánh 4 cấu trúc truy vấn đoạn
 
+![[viz_dsa_segment_tree.png]]
+*Minh họa Cây phân đoạn (Segment Tree) thực hiện truy vấn tổng đoạn $[2..5]$ trong $O(\log N)$ bằng cách chỉ lấy các nút khớp hoàn toàn.*
+
 | Tiêu chí | Fenwick Tree (BIT) | Segment Tree + Lazy | Sparse Table (RMQ) |
 | :--- | :--- | :--- | :--- |
 | **Cập nhật mảng** | Cập nhật điểm $O(\log n)$ | Cập nhật điểm & đoạn $[L, R]$ trong $O(\log n)$ | **Không hỗ trợ** (mảng tĩnh) |

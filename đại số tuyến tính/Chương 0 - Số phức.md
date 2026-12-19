@@ -62,6 +62,9 @@ Với mọi $w, z \in \mathbb{C}$ và $r \in \mathbb{R}$:
 
 ## 3. Dạng cực, Công thức Euler & Ý nghĩa hình học
 
+![[viz_dstt_complex_plane.png]]
+*Mặt phẳng phức (Argand) minh họa phép nhân số phức tương ứng với phép quay và co giãn (trái) và 6 căn bậc 6 của đơn vị trên đường tròn đơn vị (phải).*
+
 ### 3.1. Biểu diễn trên mặt phẳng phức ($\mathbb{C}$ vs $\mathbb{R}^2$)
 - Số phức $z = a + bi$ tương ứng với điểm $(a, b)$ trong mặt phẳng tọa độ (trục hoành là trục thực, trục tung là trục ảo).
 - Phép cộng hai số phức tương ứng với phép cộng vector trong $\mathbb{R}^2$.

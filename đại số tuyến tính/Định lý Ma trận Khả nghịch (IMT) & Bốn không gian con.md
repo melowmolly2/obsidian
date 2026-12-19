@@ -55,6 +55,9 @@ Cho $A$ là ma trận **vuông cấp $n$**. Khi đó, tất cả các mệnh đ�
 
 ## 2. Sơ đồ Bốn không gian con cơ bản của $A_{m\times n}$
 
+![[viz_dstt_four_subspaces.png]]
+*Sơ đồ Bốn không gian con cơ bản của Gilbert Strang: hai cặp bù trực giao $\mathrm{Row}(A) \perp \mathrm{Nul}(A)$ trong $\mathbb{R}^n$ và $\mathrm{Col}(A) \perp \mathrm{Nul}(A^T)$ trong $\mathbb{R}^m$.*
+
 Với một ma trận $A$ cỡ $m \times n$ bất kỳ có $\operatorname{rank}(A) = r$:
 
 ```mermaid

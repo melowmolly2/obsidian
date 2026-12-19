@@ -24,6 +24,9 @@ Trước: [[Binary_Trees_and_BST]] | Quay lại: [[MOC_04_Trees_Heaps]] | Tiếp
 
 ## 1. Cây AVL (Adelson-Velsky & Landis)
 
+![[viz_dsa_avl_rotations.png]]
+*Minh họa phép xoay cân bằng cây AVL: xoay đơn phải (LL → Right Rotate) và xoay kép (LR → Left Rotate con trái, rồi Right Rotate gốc).*
+
 ```mermaid
 flowchart TD
     U["Nút mất cân bằng |BF| > 1"] --> L["Lệch Trái (BF > +1)"]
@@ -145,6 +148,9 @@ $\implies$ Đường đi dài nhất (xen kẽ Đen–Đỏ) không bao giờ v�
 ---
 
 ## 3. Cây B-Tree & B+ Tree (Cấu trúc chỉ mục CSDL)
+
+![[viz_csdl_bplustree.png]]
+*Cấu trúc chỉ mục Cây B+ (B+ Tree) với danh sách liên kết hai chiều ở tầng lá giúp duyệt miền (Range Query) hiệu quả.*
 
 * **B-Tree bậc $m$ (hoặc bậc tối thiểu $t$):**
   * Mọi nút lá đều nằm ở **cùng một độ sâu** (cân bằng tuyệt đối).

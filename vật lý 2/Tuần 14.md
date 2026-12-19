@@ -12,6 +12,9 @@ $$m_e = 9{,}11\times10^{-31}\ \text{kg},\quad m_p = 1{,}673\times10^{-27}\ \text
 
 ## Chương 16 (Y&F: Chương 38): Photon và tính chất hạt của ánh sáng
 
+![[viz_vl2_quantum_photoelectric_planck.png]]
+*Đồ thị động năng cực đại $K_{\max} = hf - \phi$ trong hiệu ứng quang điện (trái) và phổ bức xạ vật đen Planck so với dự đoán cổ điển Rayleigh–Jeans (phải).*
+
 **1. Photon**
 
 $$E = hf = \frac{hc}{\lambda},\qquad p = \frac{h}{\lambda} = \frac{E}{c}$$

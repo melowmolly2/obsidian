@@ -60,6 +60,9 @@ Khi tóm tắt **hai biến phân loại**, phân biệt rõ 3 loại phân ph�
 
 ## 3. Tóm tắt dữ liệu số: Hình dạng, Trung tâm & Độ phân tán (Tuần 02)
 
+![[viz_xstk_boxplot_skewness.png]]
+*Giải phẫu Biểu đồ hộp (Boxplot, quy tắc ngoại lai $1.5 \times \mathrm{IQR}$) và thứ tự $\mathrm{Mode} < \mathrm{Median} < \mathrm{Mean}$ trong phân phối lệch phải.*
+
 ### 3.1. Mô tả 4 khía cạnh của một phân phối biến số
 1. **Hình dạng (Shape)**: đối xứng, **lệch phải** (right-skewed, đuôi kéo về phải $\implies \text{Mean} > \text{Median}$), **lệch trái** (left-skewed $\implies \text{Mean} < \text{Median}$), số đỉnh (đơn đỉnh unimodal, hai đỉnh bimodal, đều uniform).
 2. **Trung tâm (Center)**:

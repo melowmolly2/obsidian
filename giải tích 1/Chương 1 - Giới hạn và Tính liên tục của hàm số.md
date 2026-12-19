@@ -36,6 +36,9 @@ tags:
 
 ## 2. Giới hạn hàm số & Vô cùng bé tương đương
 
+![[viz_gt1_epsilon_delta_discontinuity.png]]
+*Minh họa định nghĩa giới hạn $\varepsilon\text{–}\delta$ (trái) và 3 loại điểm gián đoạn thường gặp: khử được, bước nhảy và vô cực (phải).*
+
 ### 2.1. Định nghĩa Cauchy ($\varepsilon$-$\delta$) & Heine
 $$\lim_{x \to x_0} f(x) = L \iff \forall \varepsilon > 0, \; \exists \delta > 0 : \big(0 < |x - x_0| < \delta \implies |f(x) - L| < \varepsilon\big)$$
 - **Tiêu chuẩn tồn tại giới hạn:** $\lim_{x\to x_0} f(x) = L \iff \lim_{x\to x_0^-} f(x) = \lim_{x\to x_0^+} f(x) = L$.

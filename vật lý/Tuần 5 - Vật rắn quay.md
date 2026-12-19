@@ -31,6 +31,9 @@ Xét một điểm trên vật rắn cách trục quay một khoảng $r$:
 - **Gia tốc toàn phần:** $a = \sqrt{a_{\text{tan}}^2 + a_{\text{rad}}^2} = r\sqrt{\alpha^2 + \omega^4}$.
 
 ## 4. Năng lượng quay & Mômen quán tính (`9.4`, `9.6`)
+
+![[viz_vl1_rolling_inertia.png]]
+*Phân bố vận tốc trong chuyển động lăn không trượt (trái) và so sánh gia tốc lăn xuống mặt phẳng nghiêng theo hệ số mômen quán tính $c = I/(mR^2)$ (phải).*
 - **Mômen quán tính ($I$):** Đại lượng đo **mức quán tính trong chuyển động quay** (phụ thuộc khối lượng **và sự phân bố khối lượng quanh trục quay**):
   - Hệ chất điểm rời rạc: $I = \sum_i m_i r_i^2$.
   - Vật rắn liên tục: $I = \int r^2\,dm$.

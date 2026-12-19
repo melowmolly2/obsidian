@@ -98,6 +98,9 @@ Tìm đường đi chi phí nhỏ nhất (hoặc tối ưu nghiệm) bằng chi�
 
 ## 4. Tìm kiếm cục bộ (Local Search) & Tối ưu hóa
 
+![[viz_ai_local_search_astar.png]]
+*Các điểm bẫy trong không gian trạng thái Hill Climbing (cực đại cục bộ, bình nguyên) và xác suất chấp nhận bước xấu $P = e^{\Delta E/T}$ trong Simulated Annealing.*
+
 Khi **chỉ quan tâm trạng thái đích** (như 8-Hậu, lập lịch, thiết kế mạch, TSP) mà không quan tâm đường đi tới nó, ta dùng Local Search với bộ nhớ chỉ $O(1)$.
 
 ```mermaid

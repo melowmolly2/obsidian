@@ -51,6 +51,9 @@ $$\kappa = \left\|\frac{d\mathbf{T}}{ds}\right\| = \frac{\|\mathbf{T}'(t)\|}{\|\
 
 ## 3. Khung tọa độ động Frenet - Serret & Các mặt phẳng
 
+![[viz_gt2_frenet_helix.png]]
+*Đường xoắn ốc 3D cùng tam diện trực chuẩn Frenet–Serret $(\vec{T}, \vec{N}, \vec{B})$ (trái) và đường tròn mật tiếp bán kính $R=1/\kappa$ cùng phân tích gia tốc tiếp tuyến – pháp tuyến (phải).*
+
 Tại mỗi điểm chính quy ($\mathbf{r}'(t) \neq \mathbf{0}, \kappa \neq 0$), ta xác định hệ tam diện trực chuẩn:
 1. **Véc-tơ tiếp tuyến đơn vị**:
    $$\mathbf{T}(t) = \frac{\mathbf{r}'(t)}{\|\mathbf{r}'(t)\|}$$
