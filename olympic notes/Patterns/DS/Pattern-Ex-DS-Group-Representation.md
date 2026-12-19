@@ -185,6 +185,59 @@ related:
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (FULTON–HARRIS, SERRE, BERKELEY & IMC)
+
+### Bài 11 (⭐⭐⭐ — Fulton–Harris): Bảng đặc trưng của nhóm quaternion $Q_8$ và so sánh với $D_8$
+**Đề bài**: Lập bảng đặc trưng đầy đủ của nhóm quaternion $Q_8 = \{\pm 1, \pm i, \pm j, \pm k\}$. Nhận xét gì khi so sánh với bảng đặc trưng của nhóm nhị diện $D_8$?
+
+> [!hint]- Hướng dẫn
+> 1. Các lớp liên hợp của $Q_8$: $\{1\}$, $\{-1\}$, $\{\pm i\}$, $\{\pm j\}$, $\{\pm k\}$ (5 lớp liên hợp $\implies 5$ biểu diễn bất khả quy).
+> 2. Nhóm hoán tử $Q_8' = \{1, -1\}$, nên $Q_8/Q_8' \cong \mathbb{Z}_2 \times \mathbb{Z}_2$ cho $4$ biểu diễn bậc $1$: $\chi_1 \equiv 1$, và $\chi_2, \chi_3, \chi_4$ nhận giá trị $1$ trên $\{1, -1\}$ và một lớp trong $\{\pm i, \pm j, \pm k\}$, nhận $-1$ trên hai lớp còn lại.
+> 3. Từ $\sum d_i^2 = 8 \implies d_5 = 2$. Dùng trực giao cột với lớp $\{1\}$: $\chi_5(1) = 2$, $\chi_5(-1) = -2$, $\chi_5(\pm i) = \chi_5(\pm j) = \chi_5(\pm k) = 0$.
+> 4. **Nhận xét kinh điển**: $Q_8$ và $D_8$ không đẳng cấu nhưng có **cùng hệt bảng đặc trưng** $\implies$ bảng đặc trưng không xác định duy nhất nhóm hữu hạn!
+
+### Bài 12 (⭐⭐⭐ — Serre): Quan hệ trực giao cột và kích thước tâm hóa tử
+**Đề bài**: Cho $\chi_1, \dots, \chi_r$ là tất cả các đặc trưng bất khả quy của nhóm hữu hạn $G$. Chứng minh rằng với mọi $g \in G$, $\sum_{i=1}^r |\chi_i(g)|^2 = |C_G(g)|$, và với $g, h$ không liên hợp thì $\sum_{i=1}^r \chi_i(g)\overline{\chi_i(h)} = 0$.
+
+> [!hint]- Hướng dẫn
+> 1. Lập ma trận vuông $U$ cỡ $r \times r$ với phần tử $U_{i,c} = \sqrt{\frac{|C_c|}{|G|}} \chi_i(g_c)$, trong đó $C_c$ là lớp liên hợp thứ $c$ có đại diện $g_c$.
+> 2. Quan hệ trực giao hàng cho $U U^* = I_r$. Vì $U$ là ma trận vuông, suy ra $U^* U = I_r$.
+> 3. Phần tử $(c, c')$ của $U^* U = I_r$ chính là $\frac{\sqrt{|C_c||C_{c'}|}}{|G|} \sum_{i=1}^r \overline{\chi_i(g_c)}\chi_i(g_{c'}) = \delta_{cc'}$. Khi $c = c'$, rút gọn được $\sum |\chi_i(g_c)|^2 = |G|/|C_c| = |C_G(g_c)|$.
+
+### Bài 13 (⭐⭐⭐⭐ — Fulton–Harris): Bảng đặc trưng đầy đủ của nhóm đối xứng $S_4$
+**Đề bài**: Xác định tất cả các biểu diễn bất khả quy và lập bảng đặc trưng của nhóm $S_4$.
+
+> [!hint]- Hướng dẫn
+> 1. $S_4$ có $5$ lớp liên hợp tương ứng với $5$ phân hoạch của $4$: $e$ (cỡ 1), $(12)$ (cỡ 6), $(12)(34)$ (cỡ 3), $(123)$ (cỡ 8), $(1234)$ (cỡ 6).
+> 2. Vì $S_4' = A_4$ có chỉ số $2$, có hai đặc trưng bậc $1$: tầm thường $\mathbf{1}$ và dấu $\mathrm{sgn}$.
+> 3. Qua toàn cấu $S_4 \to S_4/V_4 \cong S_3$, kéo lùi biểu diễn bất khả quy bậc $2$ của $S_3$ được $\chi_3$ bậc $2$: giá trị lần lượt là $(2, 0, 2, -1, 0)$.
+> 4. Biểu diễn hoán vị chuẩn $V_{\text{std}}$ có $\chi_4(g) = \text{fix}(g) - 1$: giá trị $(3, 1, -1, 0, -1)$. Kiểm tra $\langle \chi_4, \chi_4 \rangle = \frac{1}{24}(9 + 6 + 3 + 0 + 6) = 1 \implies$ bất khả quy.
+> 5. Nhân $\chi_5 = \mathrm{sgn} \otimes \chi_4$ cho biểu diễn bậc $3$ thứ hai: $(3, -1, -1, 0, 1)$. Kiểm tra $1^2+1^2+2^2+3^2+3^2 = 24 = |S_4|$.
+
+### Bài 14 (⭐⭐⭐⭐ — Serre / IMC): Phản ví dụ Định lý Maschke khi đặc số chia hết $|G|$
+**Đề bài**: Chứng minh rằng Định lý Maschke thất bại khi $\operatorname{char}(k) = p \mid |G|$ bằng cách chỉ ra một biểu diễn bậc $2$ của $G = \mathbb{Z}/p\mathbb{Z}$ trên $\mathbb{F}_p$ có không gian con bất biến nhưng không có phần bù bất biến.
+
+> [!hint]- Hướng dẫn
+> 1. Xét đồng cấu $\rho: \mathbb{Z}/p\mathbb{Z} \to \operatorname{GL}_2(\mathbb{F}_p)$ định nghĩa bởi $\rho(k) = \begin{pmatrix} 1 & k \\ 0 & 1 \end{pmatrix}$ (hợp lệ vì $\rho(1)^p = \begin{pmatrix} 1 & p \\ 0 & 1 \end{pmatrix} = I_2$ trong $\mathbb{F}_p$).
+> 2. Không gian con $W = \operatorname{span}(e_1)$ bất biến dưới $\rho(1)$.
+> 3. Giả sử có phần bù bất biến 1 chiều $U = \operatorname{span}(v)$ với $v = (a, b)^T$, $b \ne 0$. Khi đó $v$ phải là vector riêng của $\rho(1)$ ứng với trị riêng duy nhất $\lambda = 1$, tức là $\begin{pmatrix} a+b \\ b \end{pmatrix} = \begin{pmatrix} a \\ b \end{pmatrix} \implies b = 0$, mâu thuẫn!
+
+### Bài 15 (⭐⭐⭐ — Dummit–Foote): Hệ quả Bổ đề Schur cho nhóm Abel và số biểu diễn bậc 1
+**Đề bài**: Chứng minh: (a) Mọi biểu diễn phức bất khả quy của nhóm Abel hữu hạn $G$ đều có chiều $1$; (b) Với mọi nhóm hữu hạn $G$, số biểu diễn bậc $1$ phân biệt của $G$ bằng $[G : G']$.
+
+> [!hint]- Hướng dẫn
+> 1. (a) Với mỗi $h \in G$, vì $G$ Abel nên $\rho(h)$ giao hoán với mọi $\rho(g)$ ($g \in G$). Theo Bổ đề Schur (trên $\mathbb{C}$ đóng đại số), $\rho(h) = \lambda_h I$. Do đó mọi không gian con 1 chiều đều $G$-bất biến. Vì $\rho$ bất khả quy nên $\dim V = 1$.
+> 2. (b) Biểu diễn bậc $1$ là đồng cấu $\chi: G \to \mathbb{C}^\times$. Vì $\mathbb{C}^\times$ Abel, mọi đồng cấu như vậy đều triệt tiêu trên nhóm hoán tử $G'$, do đó cảm sinh song ánh với $\operatorname{Hom}(G/G', \mathbb{C}^\times)$. Nhóm Abel hữu hạn $G/G'$ có đúng $|G/G'| = [G:G']$ đặc trưng bậc $1$.
+
+### Bài 16 (⭐⭐⭐⭐ — Fulton–Harris): Tính bất khả quy của biểu diễn chuẩn từ tác động 2-bắc cầu
+**Đề bài**: Cho nhóm hữu hạn $G$ tác động 2-bắc cầu (2-transitive) lên tập $X$ gồm $n \ge 2$ phần tử. Xét biểu diễn hoán vị $\mathbb{C}[X]$ với đặc trưng $\pi(g) = |\operatorname{Fix}(g)|$. Chứng minh $\pi - \mathbf{1}$ là đặc trưng bất khả quy của $G$.
+
+> [!hint]- Hướng dẫn
+> 1. Ta biết $\langle \pi, \mathbf{1} \rangle = \frac{1}{|G|} \sum_{g \in G} |\operatorname{Fix}(g)| =$ số quỹ đạo của $G$ trên $X$ (Bổ đề Burnside) $= 1$ (vì $G$ tác động bắc cầu).
+> 2. Xét tác động đường chéo của $G$ lên $X \times X$: số điểm bất động của $g$ là $|\operatorname{Fix}(g)|^2 = \pi(g)^2$. Vì $G$ 2-bắc cầu, $X \times X$ có đúng $2$ quỹ đạo: đường chéo $\{(x,x)\}$ và phần ngoài đường chéo $\{(x,y) : x \ne y\}$.
+> 3. Theo Burnside, $\langle \pi, \pi \rangle = \frac{1}{|G|} \sum_{g \in G} \pi(g)^2 = 2$.
+> 4. Đặt $\chi = \pi - \mathbf{1}$ (là đặc trưng của phần bù trực giao $V_{\text{std}}$ của $\operatorname{span}(\sum e_x)$). Ta có $\langle \chi, \chi \rangle = \langle \pi, \pi \rangle - 2\langle \pi, \mathbf{1} \rangle + \langle \mathbf{1}, \mathbf{1} \rangle = 2 - 2 + 1 = 1 \implies \chi$ bất khả quy.
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Kiểu bài toán | Công cụ định lý chính | Kỹ năng biến đổi mấu chốt |

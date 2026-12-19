@@ -155,6 +155,55 @@ related:
 
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (DUMMIT–FOOTE, BERKELEY, ARTIN & PUTNAM)
+
+### Bài 11 (⭐⭐⭐ — Dummit–Foote): Nhóm Galois của $x^3 - 2$ và $x^4 - 2$ trên $\mathbb{Q}$
+**Đề bài**: Xác định trường phân rã và nhóm Galois của (a) $f(x) = x^3 - 2$ và (b) $g(x) = x^4 - 2$ trên $\mathbb{Q}$. Liệt kê toàn bộ các trường trung gian của $x^3 - 2$.
+
+> [!hint]- Hướng dẫn
+> 1. (a) Nghiệm của $x^3 - 2$ là $\alpha = \sqrt[3]{2}$, $\alpha\omega$, $\alpha\omega^2$ ($\omega = e^{2\pi i/3}$). Trường phân rã $K = \mathbb{Q}(\alpha, \omega)$ có $[K:\mathbb{Q}] = [K:\mathbb{Q}(\alpha)][\mathbb{Q}(\alpha):\mathbb{Q}] = 2 \cdot 3 = 6$. Vì $\operatorname{Gal}(K/\mathbb{Q}) \hookrightarrow S_3$ và có cấp $6$, nên $\operatorname{Gal}(K/\mathbb{Q}) \cong S_3$.
+> 2. Các nhóm con không tầm thường của $S_3$: một nhóm con cấp $3$ ($A_3$, ứng với trường cố định $\mathbb{Q}(\omega)$) và ba nhóm con cấp $2$ (ứng với $\mathbb{Q}(\sqrt[3]{2})$, $\mathbb{Q}(\omega\sqrt[3]{2})$, $\mathbb{Q}(\omega^2\sqrt[3]{2})$).
+> 3. (b) Trường phân rã của $x^4 - 2$ là $L = \mathbb{Q}(\sqrt[4]{2}, i)$ có bậc $[L:\mathbb{Q}] = 4 \cdot 2 = 8$. Xét hai tự đẳng cấu $\sigma: \sqrt[4]{2} \mapsto i\sqrt[4]{2}, i \mapsto i$ (cấp 4) và $\tau: \sqrt[4]{2} \mapsto \sqrt[4]{2}, i \mapsto -i$ (cấp 2). Kiểm tra $\tau\sigma\tau^{-1} = \sigma^{-1}$, suy ra $\operatorname{Gal}(L/\mathbb{Q}) \cong D_8$.
+
+### Bài 12 (⭐⭐⭐ — Berkeley): Nhóm Galois và trường trung gian của $x^4 + 1$
+**Đề bài**: Tìm trường phân rã $K$, nhóm Galois $\operatorname{Gal}(K/\mathbb{Q})$ và tất cả các trường trung gian của đa thức $f(x) = x^4 + 1$ trên $\mathbb{Q}$.
+
+> [!hint]- Hướng dẫn
+> 1. $f(x) = \Phi_8(x)$ bất khả quy trên $\mathbb{Q}$ (đặt $x = y+1$ dùng Eisenstein cho $p=2$). Các nghiệm là $\zeta_8^k$ với $k \in \{1,3,5,7\}$, nên $K = \mathbb{Q}(\zeta_8)$ có bậc $[K:\mathbb{Q}] = \varphi(8) = 4$.
+> 2. $\operatorname{Gal}(\mathbb{Q}(\zeta_8)/\mathbb{Q}) \cong (\mathbb{Z}/8\mathbb{Z})^\times = \{1,3,5,7\} \cong V_4 \cong \mathbb{Z}_2 \times \mathbb{Z}_2$.
+> 3. $V_4$ có đúng $3$ nhóm con cấp $2$, tương ứng $3$ trường trung gian bậc $2$ trên $\mathbb{Q}$: $\mathbb{Q}(\sqrt{2})$ (cố định bởi $\zeta_8 \mapsto \zeta_8^7$), $\mathbb{Q}(i)$ (cố định bởi $\zeta_8 \mapsto \zeta_8^5$), và $\mathbb{Q}(i\sqrt{2})$ (cố định bởi $\zeta_8 \mapsto \zeta_8^3$).
+
+### Bài 13 (⭐⭐⭐⭐ — Berkeley / Dummit–Foote): Đa thức bậc 5 không giải được bằng căn thức
+**Đề bài**: Chứng minh đa thức $f(x) = x^5 - 6x + 3 \in \mathbb{Q}[x]$ không giải được bằng căn thức trên $\mathbb{Q}$.
+
+> [!hint]- Hướng dẫn
+> 1. Theo tiêu chuẩn Eisenstein với $p = 3$, $f(x)$ bất khả quy trên $\mathbb{Q}$, nên $5 \mid |\operatorname{Gal}(f/\mathbb{Q})|$. Theo định lý Cauchy, $G = \operatorname{Gal}(f/\mathbb{Q}) \le S_5$ chứa một $5$-chu trình.
+> 2. Khảo sát hàm số $f'(x) = 5x^4 - 6 = 0 \iff x = \pm (6/5)^{1/4}$. Ta có $f(-2) = -17 < 0$, $f(-1) = 8 > 0$, $f(1) = -2 < 0$, $f(2) = 23 > 0$, nên $f$ có đúng $3$ nghiệm thực và $2$ nghiệm phức liên hợp.
+> 3. Phép liên hợp phức cảm sinh một phép chuyển vị ($2$-chu trình) trong $G$. Một nhóm con của $S_p$ ($p$ nguyên tố) chứa cả $p$-chu trình và $2$-chu trình thì bằng toàn bộ $S_p$. Vậy $G \cong S_5$, không giải được $\implies f$ không giải được bằng căn thức.
+
+### Bài 14 (⭐⭐⭐ — Artin): Nhóm Galois của mở rộng trường hữu hạn
+**Đề bài**: Chứng minh $\mathbb{F}_{p^n}/\mathbb{F}_p$ là mở rộng Galois với nhóm Galois xyclic cấp $n$, sinh bởi tự đẳng cấu Frobenius $\phi(x) = x^p$.
+
+> [!hint]- Hướng dẫn
+> 1. $\mathbb{F}_{p^n}$ là trường phân rã của đa thức tách được $x^{p^n} - x$ (vì đạo hàm $(x^{p^n} - x)' = -1 \ne 0$) trên $\mathbb{F}_p$, nên $\mathbb{F}_{p^n}/\mathbb{F}_p$ là mở rộng Galois cấp $n$.
+> 2. Trong đặc số $p$, $(a+b)^p = a^p + b^p$ và $(ab)^p = a^p b^p$, nên $\phi(x) = x^p$ là một tự đẳng cấu của $\mathbb{F}_{p^n}$ cố định $\mathbb{F}_p$ (theo định lý Fermat nhỏ).
+> 3. Nếu $\phi^k = \mathrm{id}$ với $1 \le k < n$, thì mọi phần tử $x \in \mathbb{F}_{p^n}$ là nghiệm của $x^{p^k} - x = 0$, vô lý vì đa thức này có tối đa $p^k < p^n$ nghiệm. Vậy cấp của $\phi$ đúng bằng $n$, nên $\operatorname{Gal}(\mathbb{F}_{p^n}/\mathbb{F}_p) = \langle \phi \rangle \cong \mathbb{Z}_n$.
+
+### Bài 15 (⭐⭐⭐⭐ — Putnam / Dummit–Foote): Phần tử nguyên thủy và đa thức tối tiểu
+**Đề bài**: (a) Chứng minh $\mathbb{Q}(\sqrt{2}, \sqrt{3}) = \mathbb{Q}(\sqrt{2} + \sqrt{3})$ và tìm đa thức tối tiểu của $\alpha = \sqrt{2} + \sqrt{3}$ trên $\mathbb{Q}$. (b) Tìm một phần tử nguyên thủy $\beta$ sao cho $\mathbb{Q}(\sqrt{2}, \sqrt[3]{2}) = \mathbb{Q}(\beta)$.
+
+> [!hint]- Hướng dẫn
+> 1. (a) Ta có $\alpha^2 = 5 + 2\sqrt{6} \implies \sqrt{6} \in \mathbb{Q}(\alpha)$, lại có $\alpha(\sqrt{6}) = 2\sqrt{3} + 3\sqrt{2}$, kết hợp với $\alpha = \sqrt{2}+\sqrt{3}$ suy ra $\sqrt{2}, \sqrt{3} \in \mathbb{Q}(\alpha)$. Bình phương $\alpha^2 - 5 = 2\sqrt{6}$ được $\alpha^4 - 10\alpha^2 + 1 = 0$. Vì $[\mathbb{Q}(\sqrt{2},\sqrt{3}):\mathbb{Q}] = 4$, đa thức $x^4 - 10x^2 + 1$ là đa thức tối tiểu.
+> 2. (b) Đặt $\beta = \sqrt[6]{2}$. Khi đó $\beta^3 = \sqrt{2}$ và $\beta^2 = \sqrt[3]{2}$, nên $\mathbb{Q}(\sqrt{2}, \sqrt[3]{2}) \subseteq \mathbb{Q}(\sqrt[6]{2})$. Ngược lại $\beta = \sqrt{2}/\sqrt[3]{2} \in \mathbb{Q}(\sqrt{2}, \sqrt[3]{2})$. Vậy $\mathbb{Q}(\sqrt{2}, \sqrt[3]{2}) = \mathbb{Q}(\sqrt[6]{2})$.
+
+### Bài 16 (⭐⭐⭐⭐ — Berkeley): Dựng hình bằng thước và compa (Định lý Gauss–Wantzel)
+**Đề bài**: Sử dụng lý thuyết Galois, chứng minh không thể chia ba góc $60^\circ$ (hay dựng đều $9$-giác) bằng thước và compa, trong khi $17$-giác đều thì dựng được.
+
+> [!hint]- Hướng dẫn
+> 1. Một số thực $\alpha$ dựng được bằng thước và compa chỉ khi $[\mathbb{Q}(\alpha):\mathbb{Q}]$ là lũy thừa của $2$ (và thực chất tương đương với việc trường phân rã có bậc là $2^k$).
+> 2. Chia ba góc $60^\circ$ tương đương dựng $\alpha = \cos 20^\circ$. Từ $\cos 60^\circ = 4\cos^3 20^\circ - 3\cos 20^\circ$, đặt $u = 2\cos 20^\circ$ ta được $u^3 - 3u - 1 = 0$. Đa thức này không có nghiệm hữu tỷ ($\pm 1$) nên bất khả quy bậc $3$ trên $\mathbb{Q}$. Vì $3$ không là lũy thừa của $2$, không dựng được.
+> 3. Với $17$-giác đều: $[\mathbb{Q}(\zeta_{17}):\mathbb{Q}] = \varphi(17) = 16 = 2^4$, nhóm Galois $\mathbb{Z}_{16}$ là $2$-nhóm Abel nên tồn tại tháp mở rộng bậc $2$: $\mathbb{Q} = K_0 \subset K_1 \subset K_2 \subset K_3 \subset K_4 = \mathbb{Q}(\zeta_{17})$, do đó dựng được.
+
 ## 3. BẢNG PHÂN LOẠI KIỂU BÀI (ĐỂ NHẬN DIỆN NHANH)
 
 | Kiểu bài | Đặc điểm nhận dạng | Công cụ chính | Mức độ |

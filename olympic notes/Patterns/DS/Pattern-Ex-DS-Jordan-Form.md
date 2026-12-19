@@ -194,6 +194,47 @@ Xác định số lượng và kích thước các khối Jordan của $A$.
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (PRASOLOV, BERKELEY, PUTNAM & IMC)
+
+### Bài 11 (⭐⭐⭐ — Prasolov / IMC): Điều kiện chéo hóa cho $A^k = I$ và ma trận lũy đẳng
+**Đề bài**: Chứng minh rằng trên $\mathbb{C}$: (a) Mọi ma trận thỏa mãn $A^k = I_n$ ($k \ge 1$) đều chéo hóa được; (b) Mọi ma trận thỏa mãn $A^2 = A$ đều đồng dạng với $\operatorname{diag}(I_r, 0_{n-r})$ với $r = \operatorname{tr}(A)$.
+
+> [!hint]- Hướng dẫn
+> 1. (a) Đa thức $p(x) = x^k - 1$ triệt tiêu $A$ và chỉ có các nghiệm đơn trên $\mathbb{C}$ (vì $p'(x) = kx^{k-1}$ không có nghiệm chung với $p(x)$). Do đó đa thức tối tiểu $\mu_A(x) \mid (x^k - 1)$ chỉ có nghiệm đơn $\implies$ mọi khối Jordan đều có cỡ $1 \times 1 \implies A$ chéo hóa được.
+> 2. (b) Tương tự, $x^2 - x = x(x-1)$ chỉ có nghiệm đơn $0, 1$, nên $A$ chéo hóa được với các phần tử trên đường chéo chỉ gồm $r$ số $1$ và $n-r$ số $0$. Khi đó $\operatorname{tr}(A) = r = \operatorname{rank}(A)$.
+
+### Bài 12 (⭐⭐⭐⭐ — Berkeley): Dạng Jordan của lũy thừa $J_m(0)^k$ và căn bậc hai ma trận lũy linh
+**Đề bài**: (a) Tìm dạng chuẩn Jordan của $J_m(0)^2$. (b) Chứng minh ma trận lũy linh $N = J_m(0)$ với $m \ge 2$ **không** có căn bậc hai (không tồn tại $B \in M_m(\mathbb{C})$ sao cho $B^2 = J_m(0)$).
+
+> [!hint]- Hướng dẫn
+> 1. (a) $J_m(0)$ dịch chỉ số cơ sở $e_m \mapsto e_{m-1} \mapsto \dots \mapsto e_1 \mapsto 0$. Khi bình phương, $J_m(0)^2$ tách thành hai chuỗi độc lập: chỉ số chẵn và chỉ số lẻ, có độ dài $\lceil m/2 \rceil$ và $\lfloor m/2 \rfloor$. Vậy $J_m(0)^2 \sim J_{\lceil m/2 \rceil}(0) \oplus J_{\lfloor m/2 \rfloor}(0)$.
+> 2. (b) Giả sử $B^2 = J_m(0)$. Khi đó $B^{2m} = 0$, nên $B$ lũy linh $\implies B^m = 0$. Mặt khác $\operatorname{rank}(B^2) = \operatorname{rank}(J_m(0)) = m - 1$. Nhưng với mọi ma trận lũy linh $B \in M_m(\mathbb{C})$, $\operatorname{rank}(B) \le m - 1$, nên $\operatorname{rank}(B^2) \le \max(0, m - 2)$ (hoặc trực tiếp: nếu $B$ có ít nhất 1 khối cỡ $m$ thì $B^2$ có 2 khối cỡ $\lceil m/2 \rceil, \lfloor m/2 \rfloor$, nên $\operatorname{nullity}(B^2) \ge 2 \implies \operatorname{rank}(B^2) \le m-2 < m-1$), mâu thuẫn!
+
+### Bài 13 (⭐⭐⭐⭐ — Putnam / IMC): Số chiều không gian giao hoán tử $\mathcal{C}(A)$
+**Đề bài**: Cho $A \in M_n(\mathbb{C})$ và $\mathcal{C}(A) = \{X \in M_n(\mathbb{C}) : AX = XA\}$. Chứng minh $\dim \mathcal{C}(A) \ge n$, và dấu bằng xảy ra khi và chỉ khi mỗi trị riêng của $A$ có đúng một khối Jordan (tức $\mu_A = \chi_A$).
+
+> [!hint]- Hướng dẫn
+> 1. Không mất tổng quát, đưa $A$ về dạng chuẩn Jordan $J$. Các khối ứng với trị riêng khác nhau giao hoán bằng $0$, nên bài toán quy về trường hợp $A$ chỉ có một trị riêng (dịch đi $\lambda I$, quy về $A$ lũy linh gồm các khối cỡ $n_1 \ge n_2 \ge \dots \ge n_k$ với $\sum n_i = n$).
+> 2. Một phương trình khối $J_{n_i}(0) X_{ij} = X_{ij} J_{n_j}(0)$ có không gian nghiệm chiều $\min(n_i, n_j)$ (ma trận Toeplitz tam giác trên).
+> 3. Do đó $\dim \mathcal{C}(A) = \sum_{i=1}^k \sum_{j=1}^k \min(n_i, n_j) = \sum_{i=1}^k (2i - 1)n_i \ge \sum_{i=1}^k n_i = n$. Dấu bằng xảy ra $\iff k = 1$ (đúng 1 khối cho mỗi trị riêng).
+
+### Bài 14 (⭐⭐⭐ — Hoffman–Kunze): Dạng Jordan của ma trận hạng 1
+**Đề bài**: Cho $A \in M_n(\mathbb{C})$ ($n \ge 2$) có $\operatorname{rank}(A) = 1$. Xác định tất cả các dạng chuẩn Jordan khả dĩ của $A$ theo $\operatorname{tr}(A)$.
+
+> [!hint]- Hướng dẫn
+> 1. Vì $\operatorname{rank}(A) = 1$, ta viết $A = uv^T$ ($u, v \ne 0$). Ta có $A^2 = (v^T u) A = \operatorname{tr}(A) A$.
+> 2. **Trường hợp 1**: $\operatorname{tr}(A) = c \ne 0$. Đa thức $x(x - c)$ triệt tiêu $A$ và có hai nghiệm đơn, nên $A$ chéo hóa được với dạng Jordan $\operatorname{diag}(c, 0, \dots, 0)$.
+> 3. **Trường hợp 2**: $\operatorname{tr}(A) = 0$. Khi đó $A^2 = 0$ nhưng $A \ne 0$, nên trị riêng duy nhất là $0$, $\dim \ker(A) = n - 1$ (có $n-1$ khối Jordan) và khối lớn nhất cỡ $2$. Vậy dạng Jordan là $J_2(0) \oplus 0_{n-2}$.
+
+### Bài 15 (⭐⭐⭐⭐ — IMC / Berkeley): Đặc trưng Jordan của sự hội tụ và bị chặn của dãy $A^k$
+**Đề bài**: Cho $A \in M_n(\mathbb{C})$. Tìm điều kiện cần và đủ lên các khối Jordan của $A$ để: (a) $\lim_{k \to \infty} A^k = 0$; (b) dãy $\{A^k\}_{k \ge 1}$ bị chặn.
+
+> [!hint]- Hướng dẫn
+> 1. Viết $A = P J P^{-1}$, sự hội tụ/bị chặn của $A^k$ tương đương với từng khối Jordan $J_m(\lambda)^k$.
+> 2. Với khối $J_m(\lambda) = \lambda I + N$, ta có $J_m(\lambda)^k = \sum_{j=0}^{m-1} \binom{k}{j} \lambda^{k-j} N^j$.
+> 3. (a) $\lim_{k \to \infty} \binom{k}{j} \lambda^{k-j} = 0$ với mọi $0 \le j \le m-1 \iff |\lambda| < 1$. Vậy $A^k \to 0 \iff \rho(A) = \max |\lambda_i| < 1$.
+> 4. (b) Nếu $|\lambda| > 1$ thì $|\lambda|^k \to \infty$. Nếu $|\lambda| = 1$ và $m \ge 2$ thì phần tử siêu đường chéo $k \lambda^{k-1}$ có mô-đun $k \to \infty$. Vậy $\{A^k\}$ bị chặn $\iff \rho(A) \le 1$ và mọi trị riêng có $|\lambda| = 1$ đều chỉ có các khối Jordan cỡ $1 \times 1$ (bội đại số = bội hình học).
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Dạng bài tập | Công cụ định lý chính | Kỹ thuật cốt lõi |

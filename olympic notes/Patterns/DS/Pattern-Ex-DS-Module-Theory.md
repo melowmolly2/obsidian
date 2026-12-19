@@ -198,6 +198,50 @@ $$ v_1 = (2, 0, 0, 0), \quad v_2 = (0, 2, 0, 0), \quad v_3 = (0, 0, 4, 0), \quad
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (DUMMIT–FOOTE, BERKELEY, ARTIN & HOFFMAN–KUNZE)
+
+### Bài 11 (⭐⭐⭐ — Dummit–Foote): Bổ đề Nakayama
+**Đề bài**: Cho $R$ là vành giao hoán có đơn vị, $I$ là iđêan nằm trong căn Jacobson $J(R)$ (giao tất cả các iđêan tối đại của $R$), và $M$ là $R$-module hữu hạn sinh. Chứng minh nếu $IM = M$ thì $M = 0$.
+
+> [!hint]- Hướng dẫn
+> 1. Giả sử $M \ne 0$, chọn hệ sinh tối tiểu $\{m_1, \dots, m_k\}$ của $M$ ($k \ge 1$).
+> 2. Vì $m_k \in M = IM$, tồn tại $a_1, \dots, a_k \in I$ sao cho $m_k = a_1 m_1 + \dots + a_k m_k$, suy ra $(1 - a_k) m_k = a_1 m_1 + \dots + a_{k-1} m_{k-1}$.
+> 3. Vì $a_k \in I \subseteq J(R)$, phần tử $1 - a_k$ là khả nghịch trong $R$ (nếu không, $(1 - a_k)$ nằm trong một iđêan tối đại $\mathfrak{m}$, mà $a_k \in \mathfrak{m} \implies 1 \in \mathfrak{m}$, vô lý).
+> 4. Nhân với $(1 - a_k)^{-1}$ biểu diễn được $m_k$ theo $m_1, \dots, m_{k-1}$, mâu thuẫn tính tối tiểu của $k$.
+
+### Bài 12 (⭐⭐⭐ — Berkeley): $\mathbb{Q}$ là $\mathbb{Z}$-module không xoắn nhưng không tự do
+**Đề bài**: Xét $\mathbb{Q}$ như một $\mathbb{Z}$-module. Chứng minh: (a) $\mathbb{Q}$ không có phần tử xoắn khác $0$ (torsion-free); (b) $\mathbb{Q}$ không hữu hạn sinh; (c) $\mathbb{Q}$ không phải là $\mathbb{Z}$-module tự do.
+
+> [!hint]- Hướng dẫn
+> 1. (a) Với $n \in \mathbb{Z} \setminus \{0\}$ và $q \in \mathbb{Q}$, $nq = 0 \implies q = 0$.
+> 2. (b) Nếu $\mathbb{Q} = \langle a_1/b_1, \dots, a_k/b_k \rangle_{\mathbb{Z}}$, đặt $B = b_1 \cdots b_k$ thì mọi phần tử đều có dạng $m/B$, không thể biểu diễn được $\frac{1}{2B}$ (hoặc $\frac{1}{p}$ với $p \nmid B$).
+> 3. (c) Mọi hai phần tử khác $0$ bất kỳ $a/b, c/d \in \mathbb{Q}$ đều phụ thuộc tuyến tính trên $\mathbb{Z}$ vì $(bc)(a/b) - (ad)(c/d) = 0$. Vậy nếu $\mathbb{Q}$ tự do thì hạng của nó phải bằng $1$, tức $\mathbb{Q} \cong \mathbb{Z}$, vô lý (chẳng hạn $\mathbb{Q}$ chia hết cho $2$, còn $\mathbb{Z}$ thì không).
+
+### Bài 13 (⭐⭐⭐⭐ — Dummit–Foote): Đếm số nhóm Abel hữu hạn cấp cho trước
+**Đề bài**: Có bao nhiêu nhóm Abel không đẳng cấu nhau có cấp $360$? Liệt kê tất cả các dạng nhân tử bất biến (invariant factors) tương ứng.
+
+> [!hint]- Hướng dẫn
+> 1. Phân tích thừa số nguyên tố: $360 = 2^3 \cdot 3^2 \cdot 5^1$.
+> 2. Theo Định lý cấu trúc nhóm Abel hữu hạn, số nhóm đẳng cấu ứng với $p^k$ là số phân hoạch $p(k)$. Do đó tổng số nhóm Abel cấp $360$ là $p(3) \cdot p(2) \cdot p(1) = 3 \cdot 2 \cdot 1 = 6$ nhóm.
+> 3. Các phân hoạch của $3$: $(3), (2,1), (1,1,1)$; của $2$: $(2), (1,1)$; của $1$: $(1)$. Ghép từ lớn đến bé thu được $6$ bộ nhân tử bất biến:
+> - $(360)$; $(2, 180)$; $(2, 2, 90)$; $(3, 120)$; $(6, 60)$; $(2, 6, 30)$.
+
+### Bài 14 (⭐⭐⭐⭐ — Artin / Berkeley): Dãy khớp ngắn tách được và module xạ ảnh
+**Đề bài**: Cho dãy khớp ngắn các $R$-module $0 \to A \xrightarrow{f} B \xrightarrow{g} C \to 0$. Chứng minh rằng tồn tại đồng cấu $s: C \to B$ sao cho $g \circ s = \mathrm{id}_C$ khi và chỉ khi $B = \operatorname{im}(f) \oplus \operatorname{im}(s) \cong A \oplus C$. Từ đó suy ra mọi $R$-module tự do $F$ đều là module xạ ảnh (projective).
+
+> [!hint]- Hướng dẫn
+> 1. ($\Rightarrow$) Với mọi $b \in B$, viết $b = (b - s(g(b))) + s(g(b))$. Ta có $g(b - s(g(b))) = g(b) - g(b) = 0 \implies b - s(g(b)) \in \ker(g) = \operatorname{im}(f)$. Nếu $x \in \operatorname{im}(f) \cap \operatorname{im}(s)$ thì $x = s(c)$ và $0 = g(x) = g(s(c)) = c \implies x = 0$. Vậy $B = \operatorname{im}(f) \oplus \operatorname{im}(s)$.
+> 2. ($\Leftarrow$) Nếu $B \cong A \oplus C$ tương thích với $f, g$, chọn $s(c) = (0, c)$.
+> 3. Với $F$ tự do có cơ sở $\{e_i\}$ và toàn cấu $g: B \to F$, với mỗi $e_i$ chọn $b_i \in B$ sao cho $g(b_i) = e_i$, rồi mở rộng tuyến tính thành $s: F \to B$ với $s(e_i) = b_i$. Khi đó $g \circ s = \mathrm{id}_F$.
+
+### Bài 15 (⭐⭐⭐⭐ — Hoffman–Kunze): Đếm lớp đồng dạng ma trận qua phân hoạch $F[x]$-module
+**Đề bài**: Có bao nhiêu lớp đồng dạng phân biệt của các ma trận $A \in M_6(\mathbb{C})$ có đa thức đặc trưng $\chi_A(x) = (x - 1)^4 (x - 2)^2$? Trong đó có bao nhiêu lớp có đa thức tối tiểu là $\mu_A(x) = (x - 1)^2 (x - 2)$?
+
+> [!hint]- Hướng dẫn
+> 1. Mỗi lớp đồng dạng tương ứng duy nhất với một cấu trúc $\mathbb{C}[x]$-module trên $\mathbb{C}^6$ có tích các ước sơ cấp bằng $(x-1)^4(x-2)^2$.
+> 2. Số cách chọn ước sơ cấp cho $(x-1)^4$ là $p(4) = 5$: $(4), (3,1), (2,2), (2,1,1), (1,1,1,1)$. Số cách cho $(x-2)^2$ là $p(2) = 2$: $(2), (1,1)$. Tổng cộng có $5 \times 2 = 10$ lớp đồng dạng.
+> 3. Để $\mu_A(x) = (x-1)^2(x-2)$, phần tử lớn nhất trong phân hoạch của $4$ phải bằng $2$ (có 2 phân hoạch: $(2,2)$ và $(2,1,1)$) và phân hoạch của $2$ phải có phần tử lớn nhất bằng $1$ (chỉ có $(1,1)$). Vậy có $2 \times 1 = 2$ lớp đồng dạng.
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Kiểu bài toán | Công cụ định lý chính | Kỹ năng biến đổi mấu chốt |

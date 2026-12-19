@@ -141,6 +141,50 @@ related:
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (DUMMIT–FOOTE, BERKELEY, PRASOLOV & FULTON–HARRIS)
+
+### Bài 11 (⭐⭐⭐ — Dummit–Foote): Tích tensor của $\mathbb{Z}$-module hữu hạn và $\mathbb{Q}$
+**Đề bài**: Chứng minh các đẳng cấu $\mathbb{Z}$-module sau: (a) $\mathbb{Z}/m\mathbb{Z} \otimes_{\mathbb{Z}} \mathbb{Z}/n\mathbb{Z} \cong \mathbb{Z}/d\mathbb{Z}$ với $d = \gcd(m, n)$; (b) $\mathbb{Q} \otimes_{\mathbb{Z}} (\mathbb{Z}/n\mathbb{Z}) = 0$.
+
+> [!hint]- Hướng dẫn
+> 1. (a) Xét song tuyến tính $\phi: \mathbb{Z}/m\mathbb{Z} \times \mathbb{Z}/n\mathbb{Z} \to \mathbb{Z}/d\mathbb{Z}$ định nghĩa bởi $\phi(\bar{a}, \bar{b}) = \overline{ab} \pmod d$, cảm sinh $\tilde{\phi}: \mathbb{Z}/m\mathbb{Z} \otimes \mathbb{Z}/n\mathbb{Z} \to \mathbb{Z}/d\mathbb{Z}$. Ngược lại, ánh xạ $\psi: \mathbb{Z}/d\mathbb{Z} \to \mathbb{Z}/m\mathbb{Z} \otimes \mathbb{Z}/n\mathbb{Z}$, $\psi(\bar{k}) = \bar{k} \otimes \bar{1}$ định nghĩa tốt vì $d = um + vn \implies d(\bar{1} \otimes \bar{1}) = u(\bar{m}\otimes \bar{1}) + v(\bar{1} \otimes \bar{n}) = 0$. Dễ thấy $\tilde{\phi}$ và $\psi$ là nghịch đảo của nhau.
+> 2. (b) Với mọi $q \in \mathbb{Q}$ và $\bar{a} \in \mathbb{Z}/n\mathbb{Z}$, viết $q \otimes \bar{a} = \left(n \cdot \frac{q}{n}\right) \otimes \bar{a} = \frac{q}{n} \otimes \overline{na} = \frac{q}{n} \otimes \bar{0} = 0$.
+
+### Bài 12 (⭐⭐⭐ — Berkeley): Điều kiện để một tensor là tensor thuần (pure tensor)
+**Đề bài**: Trong $V \otimes W$ với $V = W = \mathbb{R}^2$ (cơ sở $\{e_1, e_2\}$), chứng minh $t = e_1 \otimes e_1 + e_2 \otimes e_2$ không thể biểu diễn dưới dạng $u \otimes v$. Tổng quát, tìm điều kiện trên $a, b, c, d \in \mathbb{R}$ để $a(e_1\otimes e_1) + b(e_1\otimes e_2) + c(e_2\otimes e_1) + d(e_2\otimes e_2)$ là tensor thuần.
+
+> [!hint]- Hướng dẫn
+> 1. Viết $u = x_1 e_1 + x_2 e_2$ và $v = y_1 e_1 + y_2 e_2$. Khi đó $u \otimes v = x_1 y_1 (e_1\otimes e_1) + x_1 y_2 (e_1\otimes e_2) + x_2 y_1 (e_2\otimes e_1) + x_2 y_2 (e_2\otimes e_2)$.
+> 2. Đồng nhất hệ số với ma trận $M = \begin{pmatrix} a & b \\ c & d \end{pmatrix} = \begin{pmatrix} x_1 \\ x_2 \end{pmatrix} \begin{pmatrix} y_1 & y_2 \end{pmatrix}$. Điều kiện cần và đủ để $M$ phân tích được thành tích ngoài của hai vector là $\operatorname{rank}(M) \le 1 \iff ad - bc = 0$.
+> 3. Với $t = e_1\otimes e_1 + e_2\otimes e_2$, ma trận hệ số là $I_2$ có $\det(I_2) = 1 \ne 0$, nên không phải tensor thuần.
+
+### Bài 13 (⭐⭐⭐⭐ — Dummit–Foote): Mở rộng vô hướng $\mathbb{C} \otimes_{\mathbb{R}} \mathbb{C} \cong \mathbb{C} \times \mathbb{C}$
+**Đề bài**: Chứng minh $\mathbb{C} \otimes_{\mathbb{R}} \mathbb{C} \cong \mathbb{C} \times \mathbb{C}$ như các $\mathbb{R}$-đại số (từ đó thấy tích tensor của hai trường không nhất thiết là trường).
+
+> [!hint]- Hướng dẫn
+> 1. Dùng $\mathbb{C} \cong \mathbb{R}[x]/(x^2 + 1)$ và tính chất phân phối của tích tensor với vành thương:
+> $$\mathbb{C} \otimes_{\mathbb{R}} \mathbb{C} \cong \mathbb{C} \otimes_{\mathbb{R}} \mathbb{R}[x]/(x^2+1) \cong \mathbb{C}[x]/(x^2+1).$$
+> 2. Trên $\mathbb{C}$, $x^2 + 1 = (x - i)(x + i)$ phân tích thành hai nhân tử nguyên tố cùng nhau. Theo Định lý số dư Trung Hoa (CRT):
+> $$\mathbb{C}[x]/(x^2+1) \cong \mathbb{C}[x]/(x-i) \times \mathbb{C}[x]/(x+i) \cong \mathbb{C} \times \mathbb{C}.$$
+> 3. Tường minh: đồng cấu $z \otimes w \mapsto (zw, z\bar{w})$ là một đẳng cấu $\mathbb{R}$-đại số (chỉ ra phần tử lũy đẳng $e = \frac{1}{2}(1\otimes 1 - i\otimes i)$ thỏa $e^2 = e$).
+
+### Bài 14 (⭐⭐⭐⭐ — Prasolov / IMC): Vết và định thức của tích Kronecker $A \otimes B$
+**Đề bài**: Cho $A \in M_m(\mathbb{C})$ và $B \in M_n(\mathbb{C})$. Chứng minh: (a) $\operatorname{tr}(A \otimes B) = \operatorname{tr}(A)\operatorname{tr}(B)$; (b) $\det(A \otimes B) = (\det A)^n (\det B)^m$.
+
+> [!hint]- Hướng dẫn
+> 1. (a) Các phần tử đường chéo của $A \otimes B$ là $a_{ii} b_{jj}$ ($1 \le i \le m, 1 \le j \le n$), nên $\operatorname{tr}(A \otimes B) = \sum_{i,j} a_{ii} b_{jj} = \left(\sum_i a_{ii}\right)\left(\sum_j b_{jj}\right) = \operatorname{tr}(A)\operatorname{tr}(B)$.
+> 2. (b) Dùng tính chất $(A \otimes B) = (A \otimes I_n)(I_m \otimes B)$. Ma trận khối đường chéo $I_m \otimes B = \operatorname{diag}(B, \dots, B)$ ($m$ lần) có định thức $(\det B)^m$.
+> 3. Tương tự, bằng cách hoán vị đồng thời hàng và cột, $A \otimes I_n$ đồng dạng với $I_n \otimes A$, nên $\det(A \otimes I_n) = (\det A)^n$. Nhân lại thu được $\det(A \otimes B) = (\det A)^n (\det B)^m$. (Hoặc dùng tam giác hóa Schur: trị riêng của $A \otimes B$ là $\lambda_i \mu_j$).
+
+### Bài 15 (⭐⭐⭐⭐ — Fulton–Harris): Hàm tử tích tensor chỉ khớp phải (không khớp trái)
+**Đề bài**: Chứng minh hàm tử $- \otimes_{\mathbb{Z}} (\mathbb{Z}/2\mathbb{Z})$ không bảo toàn tính đơn ánh bằng cách tác động nó lên dãy khớp ngắn $0 \to \mathbb{Z} \xrightarrow{\times 2} \mathbb{Z} \to \mathbb{Z}/2\mathbb{Z} \to 0$.
+
+> [!hint]- Hướng dẫn
+> 1. Tensor hóa dãy khớp ngắn với $\mathbb{Z}/2\mathbb{Z}$ và dùng $\mathbb{Z} \otimes_{\mathbb{Z}} M \cong M$, ta thu được dãy:
+> $$\mathbb{Z}/2\mathbb{Z} \xrightarrow{f \otimes \mathrm{id}} \mathbb{Z}/2\mathbb{Z} \to \mathbb{Z}/2\mathbb{Z} \otimes_{\mathbb{Z}} \mathbb{Z}/2\mathbb{Z} \to 0.$$
+> 2. Ánh xạ đầu tiên $f \otimes \mathrm{id}$ gửi $\bar{a} \mapsto \overline{2a} = \bar{0}$, tức là ánh xạ $0$ trên $\mathbb{Z}/2\mathbb{Z} \ne 0$.
+> 3. Vì vậy $f \otimes \mathrm{id}$ không đơn ánh (mặc dù phép nhân $2: \mathbb{Z} \to \mathbb{Z}$ là đơn ánh). Hiện tượng này là động lực định nghĩa hàm tử dẫn xuất $\operatorname{Tor}_1^{\mathbb{Z}}$.
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Kiểu bài toán | Công cụ định lý chính | Kỹ năng biến đổi mấu chốt |

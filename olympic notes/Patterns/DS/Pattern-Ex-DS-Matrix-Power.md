@@ -162,6 +162,49 @@ related:
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (PUTNAM, IMC, BERKELEY & PRASOLOV)
+
+### Bài 11 (⭐⭐⭐ — Putnam): Ma trận Fibonacci và đồng nhất thức Cassini
+**Đề bài**: Cho $A = \begin{pmatrix} 1 & 1 \\ 1 & 0 \end{pmatrix}$. Chứng minh $A^n = \begin{pmatrix} F_{n+1} & F_n \\ F_n & F_{n-1} \end{pmatrix}$ với mọi $n \ge 1$ ($F_0 = 0, F_1 = 1$), từ đó suy ra: (a) $F_{n+1}F_{n-1} - F_n^2 = (-1)^n$; (b) $F_{m+n} = F_m F_{n+1} + F_{m-1} F_n$.
+
+> [!hint]- Hướng dẫn
+> 1. Quy nạp theo $n$: với $n=1$ đúng; bước quy nạp $A^{n+1} = A \cdot A^n$ cho đúng công thức truy hồi $F_{n+2} = F_{n+1} + F_n$.
+> 2. (a) Lấy định thức hai vế của $A^n$: $\det(A^n) = (\det A)^n = (-1)^n = F_{n+1}F_{n-1} - F_n^2$.
+> 3. (b) Đồng nhất phần tử $(1,2)$ của đẳng thức $A^{m+n} = A^m A^n$ (hoặc $A^{m+n-1} = A^m A^{n-1}$).
+
+### Bài 12 (⭐⭐⭐⭐ — IMC / Berkeley): Công thức Jacobi $\det(e^A) = e^{\operatorname{tr}(A)}$
+**Đề bài**: Với mọi ma trận $A \in M_n(\mathbb{C})$, định nghĩa $e^A = \sum_{k=0}^\infty \frac{A^k}{k!}$. Chứng minh: (a) chuỗi hội tụ tuyệt đối theo chuẩn ma trận; (b) $\det(e^A) = e^{\operatorname{tr}(A)}$, suy ra $e^A$ luôn khả nghịch.
+
+> [!hint]- Hướng dẫn
+> 1. (a) Dùng chuẩn nhân được $\|A^k\| \le \|A\|^k$, suy ra $\sum \frac{\|A^k\|}{k!} \le e^{\|A\|} < \infty$.
+> 2. (b) Theo phân rã Schur (hoặc dạng Jordan), tồn tại $P \in \operatorname{GL}_n(\mathbb{C})$ sao cho $T = P^{-1}AP$ là ma trận tam giác trên với đường chéo $(\lambda_1, \dots, \lambda_n)$.
+> 3. Khi đó $e^A = P e^T P^{-1}$, và $e^T$ là ma trận tam giác trên có đường chéo $(e^{\lambda_1}, \dots, e^{\lambda_n})$. Do đó $\det(e^A) = \det(e^T) = \prod_{i=1}^n e^{\lambda_i} = e^{\sum \lambda_i} = e^{\operatorname{tr}(A)} \ne 0$.
+
+### Bài 13 (⭐⭐⭐⭐ — Putnam / Prasolov): Định lý hạn chế tinh thể học trên $M_2(\mathbb{Z})$
+**Đề bài**: Cho ma trận nguyên $A \in M_2(\mathbb{Z})$ có cấp hữu hạn $m$ (tức $m$ nhỏ nhất sao cho $A^m = I_2$). Chứng minh $m \in \{1, 2, 3, 4, 6\}$.
+
+> [!hint]- Hướng dẫn
+> 1. Các trị riêng $\lambda_1, \lambda_2$ của $A$ là căn bậc $m$ của đơn vị, nên $|\lambda_1| = |\lambda_2| = 1$. Vì $A$ nguyên nên $\operatorname{tr}(A) = \lambda_1 + \lambda_2 \in \mathbb{Z}$ và $|\operatorname{tr}(A)| \le 2$.
+> 2. Vậy $\operatorname{tr}(A) \in \{-2, -1, 0, 1, 2\}$. Nếu $\det(A) = -1$ thì $\lambda_1, \lambda_2 = \pm 1 \implies A^2 = I_2$ ($m = 2$).
+> 3. Nếu $\det(A) = 1$, phương trình đặc trưng là $\lambda^2 - t\lambda + 1 = 0$ với $t \in \{-2, -1, 0, 1, 2\}$, ứng với $2\cos\theta = t \implies \theta \in \{0, \pi/3, \pi/2, 2\pi/3, \pi\}$, cho cấp tương ứng $m \in \{1, 6, 4, 3, 2\}$.
+
+### Bài 14 (⭐⭐⭐ — Berkeley): Công thức Rodrigues cho mũ ma trận phản đối xứng $3 \times 3$
+**Đề bài**: Cho vector đơn vị $u = (u_1, u_2, u_3)^T \in \mathbb{R}^3$ ($\|u\| = 1$) và ma trận phản đối xứng $K = \begin{pmatrix} 0 & -u_3 & u_2 \\ u_3 & 0 & -u_1 \\ -u_2 & u_1 & 0 \end{pmatrix}$. Chứng minh $K^3 = -K$, từ đó tính $e^{\theta K}$ theo $I, K, K^2$.
+
+> [!hint]- Hướng dẫn
+> 1. Kiểm tra trực tiếp $K v = u \times v$. Áp dụng công thức tích có hướng kép: $K^2 v = u \times (u \times v) = (u \cdot v)u - \|u\|^2 v = (uu^T - I)v$, suy ra $K^3 v = u \times ((u \cdot v)u - v) = -u \times v = -Kv \implies K^3 = -K$.
+> 2. Từ $K^{2m+1} = (-1)^m K$ và $K^{2m+2} = (-1)^m K^2$ ($m \ge 0$), tách chuỗi lũy thừa $e^{\theta K}$ thành bậc lẻ và bậc chẵn:
+> $$e^{\theta K} = I + \left(\theta - \frac{\theta^3}{3!} + \dots\right) K + \left(\frac{\theta^2}{2!} - \frac{\theta^4}{4!} + \dots\right) K^2 = I + (\sin\theta) K + (1 - \cos\theta) K^2.$$
+
+### Bài 15 (⭐⭐⭐⭐ — IMC): Lũy thừa và trạng thái dừng của ma trận Markov $2 \times 2$
+**Đề bài**: Cho ma trận ngẫu nhiên hàng $P = \begin{pmatrix} 1-a & a \\ b & 1-b \end{pmatrix}$ với $a, b \in (0, 1)$. Tính công thức tường minh cho $P^n$ và tìm giới hạn $\lim_{n \to \infty} P^n$.
+
+> [!hint]- Hướng dẫn
+> 1. Tổng hàng bằng $1$ nên $\lambda_1 = 1$ là trị riêng với vector riêng $v_1 = (1, 1)^T$.
+> 2. Từ vết $\operatorname{tr}(P) = 2 - a - b$, trị riêng thứ hai là $\lambda_2 = 1 - a - b \in (-1, 1)$ với vector riêng $v_2 = (a, -b)^T$.
+> 3. Phân tích phổ $P = \frac{1}{a+b}\begin{pmatrix} b & a \\ b & a \end{pmatrix} + \frac{1}{a+b}\begin{pmatrix} a & -a \\ -b & b \end{pmatrix} \cdot (1 - a - b)$. Hai ma trận chiếu $E_1, E_2$ thỏa $E_1^2 = E_1, E_2^2 = E_2, E_1 E_2 = 0$.
+> 4. Do đó $P^n = E_1 + (1 - a - b)^n E_2 \xrightarrow{n \to \infty} E_1 = \frac{1}{a+b}\begin{pmatrix} b & a \\ b & a \end{pmatrix}$.
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Kiểu bài toán | Phương pháp tối ưu | Kỹ thuật giải quyết mấu chốt |
