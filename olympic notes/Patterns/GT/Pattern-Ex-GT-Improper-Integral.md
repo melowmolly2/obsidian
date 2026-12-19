@@ -209,6 +209,48 @@ $$ I = \int_0^{+\infty} \frac{dx}{(1 + x^2)(1 + x^\alpha)} $$
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (PUTNAM, IMC, KACZOR–NOWAK & BERKELEY)
+
+### Bài 11 (⭐⭐⭐ — Kaczor–Nowak): Sự hội tụ của tích phân Fresnel $\int_0^\infty \sin(x^2)\,dx$ và $\int_0^\infty \cos(x^2)\,dx$
+**Đề bài**: Chứng minh tích phân suy rộng $\int_0^\infty \sin(x^2)\,dx$ hội tụ có điều kiện (hội tụ nhưng không hội tụ tuyệt đối).
+
+> [!hint]- Hướng dẫn
+> 1. **Hội tụ**: Đổi biến $t = x^2$ ($dx = \frac{dt}{2\sqrt{t}}$) trên $[1, \infty)$: $\int_1^\infty \sin(x^2)\,dx = \frac{1}{2}\int_1^\infty \frac{\sin t}{\sqrt{t}}\,dt$. Vì $\left|\int_1^A \sin t\,dt\right| \le 2$ bị chặn và $\frac{1}{\sqrt{t}} \downarrow 0$, tích phân hội tụ theo tiêu chuẩn Dirichlet.
+> 2. **Không hội tụ tuyệt đối**: $\int_1^\infty \frac{|\sin t|}{\sqrt{t}}\,dt \ge \int_1^\infty \frac{\sin^2 t}{\sqrt{t}}\,dt = \frac{1}{2}\int_1^\infty \frac{1 - \cos 2t}{\sqrt{t}}\,dt$. Mà $\int_1^\infty \frac{\cos 2t}{\sqrt{t}}\,dt$ hội tụ còn $\int_1^\infty \frac{dt}{\sqrt{t}} = +\infty$, nên tích phân phân kỳ!
+
+### Bài 12 (⭐⭐⭐ — Putnam / Berkeley): Hàm không tiến về 0 ở vô cực nhưng vẫn khả tích trên $[0, \infty)$
+**Đề bài**: Xây dựng một hàm liên tục không âm $f: [0, \infty) \to [0, \infty)$ thỏa mãn $\int_0^\infty f(x)\,dx < \infty$ nhưng $\limsup_{x \to \infty} f(x) = +\infty$. Hỏi nếu thêm giả thiết $f$ liên tục đều trên $[0, \infty)$ thì $\lim_{x \to \infty} f(x)$ có bắt buộc bằng $0$ không?
+
+> [!hint]- Hướng dẫn
+> 1. **Xây dựng**: Tại mỗi số nguyên $n \ge 1$, dựng một tam giác nhọn chiều cao $n$ và đáy rộng $\frac{2}{n^3}$ tâm tại $x = n$ (và bằng $0$ ngoài các đáy này). Diện tích tam giác thứ $n$ là $\frac{1}{2} \cdot n \cdot \frac{2}{n^3} = \frac{1}{n^2}$, nên $\int_0^\infty f(x)\,dx = \sum_{n=1}^\infty \frac{1}{n^2} = \frac{\pi^2}{6} < \infty$, nhưng $f(n) = n \to +\infty$!
+> 2. **Nếu $f$ liên tục đều (Bổ đề Barbalat)**: Bắt buộc $\lim_{x \to \infty} f(x) = 0$. Thật vậy, nếu tồn tại $x_n \to \infty$ sao cho $f(x_n) \ge \varepsilon > 0$, theo tính liên tục đều tồn tại $\delta > 0$ sao cho $f(x) \ge \varepsilon/2$ trên $[x_n - \delta, x_n + \delta]$. Trích dãy con rời nhau cho $\int_0^\infty f \ge \sum \varepsilon \delta = +\infty$, vô lý!
+
+### Bài 13 (⭐⭐⭐⭐ — Putnam 1998 / Kaczor–Nowak): Tích phân Raabe $\int_a^{a+1} \ln\Gamma(x)\,dx$ và công thức nhân đôi Legendre
+**Đề bài**: Biết $\Gamma(x)\Gamma(1-x) = \frac{\pi}{\sin(\pi x)}$ ($x \in (0, 1)$), tính tích phân suy rộng $I = \int_0^1 \ln\Gamma(x)\,dx$.
+
+> [!hint]- Hướng dẫn
+> 1. Đổi biến $x \mapsto 1 - x$: $I = \int_0^1 \ln\Gamma(1 - x)\,dx$.
+> 2. Cộng hai biểu thức: $2I = \int_0^1 \ln[\Gamma(x)\Gamma(1-x)]\,dx = \int_0^1 \ln\left(\frac{\pi}{\sin(\pi x)}\right)dx = \ln\pi - \frac{1}{\pi}\int_0^\pi \ln(\sin t)\,dt$.
+> 3. Biết tích phân Euler $\int_0^\pi \ln(\sin t)\,dt = -\pi\ln 2$, suy ra $2I = \ln\pi + \ln 2 = \ln(2\pi) \implies I = \frac{1}{2}\ln(2\pi)$.
+
+### Bài 14 (⭐⭐⭐⭐ — IMC / Berkeley): Tiêu chuẩn Abel–Dirichlet cho tích phân $\int_1^\infty \frac{\sin x}{x^\alpha + \sin x}\,dx$
+**Đề bài**: Tìm tất cả các giá trị thực $\alpha > 0$ sao cho tích phân suy rộng $I(\alpha) = \int_2^\infty \frac{\sin x}{x^\alpha + \sin x}\,dx$ hội tụ.
+
+> [!hint]- Hướng dẫn
+> 1. Khai triển tiệm cận khi $x \to \infty$:
+> $$\frac{\sin x}{x^\alpha + \sin x} = \frac{\sin x}{x^\alpha} \cdot \frac{1}{1 + \frac{\sin x}{x^\alpha}} = \frac{\sin x}{x^\alpha} - \frac{\sin^2 x}{x^{2\alpha}} + O\left(\frac{1}{x^{3\alpha}}\right).$$
+> 2. Số hạng đầu $\int_2^\infty \frac{\sin x}{x^\alpha}\,dx$ luôn hội tụ với mọi $\alpha > 0$ (Dirichlet).
+> 3. Số hạng thứ hai $-\int_2^\infty \frac{1 - \cos(2x)}{2x^{2\alpha}}\,dx$ hội tụ $\iff 2\alpha > 1 \iff \alpha > \frac{1}{2}$ (vì phần $\frac{\cos 2x}{x^{2\alpha}}$ hội tụ với mọi $\alpha > 0$, còn $\frac{1}{x^{2\alpha}}$ hội tụ $\iff 2\alpha > 1$). Số hạng dư $O(x^{-3\alpha})$ hội tụ tuyệt đối khi $\alpha > 1/3$.
+> 4. Kết luận: $I(\alpha)$ hội tụ $\iff \alpha > \frac{1}{2}$.
+
+### Bài 15 (⭐⭐⭐⭐ — Putnam): Tính tích phân $\int_0^\infty \frac{x \ln x}{(1 + x^2)^2}\,dx$ và $\int_0^\infty \frac{\ln x}{x^2 - 1}\,dx$
+**Đề bài**: Tính chính xác (a) $I_1 = \int_0^\infty \frac{x\ln x}{(1+x^2)^2}\,dx$; (b) $I_2 = \int_0^\infty \frac{\ln x}{x^2 - 1}\,dx$.
+
+> [!hint]- Hướng dẫn
+> 1. (a) Đổi biến $x = 1/t$ ($dx = -dt/t^2$): $I_1 = \int_0^\infty \frac{(1/t)(-\ln t)}{(1+1/t^2)^2} \frac{dt}{t^2} = -\int_0^\infty \frac{t\ln t}{(t^2+1)^2}\,dt = -I_1 \implies I_1 = 0$ (kiểm tra hội tụ tuyệt đối tại $0$ và $\infty$ trước!).
+> 2. (b) Tách $I_2 = \int_0^1 + \int_1^\infty$. Trong $\int_1^\infty$, đặt $x = 1/t$ thu được $\int_0^1 \frac{-\ln t}{1/t^2 - 1}\frac{dt}{t^2} = \int_0^1 \frac{\ln t}{t^2 - 1}\,dt$.
+> 3. Vậy $I_2 = 2\int_0^1 \frac{-\ln x}{1 - x^2}\,dx = 2\sum_{n=0}^\infty \int_0^1 (-x^{2n}\ln x)\,dx = 2\sum_{n=0}^\infty \frac{1}{(2n+1)^2} = 2 \cdot \frac{\pi^2}{8} = \frac{\pi^2}{4}$.
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Kiểu bài toán | Công cụ định lý chính | Kỹ năng biến đổi mấu chốt |

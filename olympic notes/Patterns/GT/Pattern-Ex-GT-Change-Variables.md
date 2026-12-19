@@ -217,6 +217,51 @@ $$ I_n = \int_0^\infty \frac{dx}{1 + x^n} = \frac{\pi}{n \sin(\pi/n)} $$
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (PUTNAM, IMC, KACZOR–NOWAK & BERKELEY)
+
+### Bài 11 (⭐⭐⭐ — Putnam 2005 A5): Tích phân kinh điển $\int_0^1 \frac{\ln(x+1)}{x^2 + 1}\,dx$
+**Đề bài**: Tính chính xác $I = \int_0^1 \frac{\ln(1 + x)}{1 + x^2}\,dx$.
+
+> [!hint]- Hướng dẫn
+> 1. Đặt $x = \tan\theta$ ($\theta \in [0, \pi/4]$), khi đó $dx = \sec^2\theta\,d\theta$ nên $I = \int_0^{\pi/4} \ln(1 + \tan\theta)\,d\theta$.
+> 2. Dùng phép đổi biến đối xứng $\theta \mapsto \frac{\pi}{4} - \theta$, chú ý $1 + \tan\left(\frac{\pi}{4} - \theta\right) = 1 + \frac{1 - \tan\theta}{1 + \tan\theta} = \frac{2}{1 + \tan\theta}$:
+> $$I = \int_0^{\pi/4} \ln\left(\frac{2}{1 + \tan\theta}\right)d\theta = \frac{\pi}{4}\ln 2 - I.$$
+> 3. Suy ra $2I = \frac{\pi}{4}\ln 2 \implies I = \frac{\pi}{8}\ln 2$.
+
+### Bài 12 (⭐⭐⭐ — Putnam 1980 A3): Đổi biến đối xứng cho $\int_0^{\pi/2} \frac{dx}{1 + (\tan x)^{\sqrt{2}}}$
+**Đề bài**: Với mọi số thực $\alpha \in \mathbb{R}$, tính $I = \int_0^{\pi/2} \frac{dx}{1 + (\tan x)^\alpha}$.
+
+> [!hint]- Hướng dẫn
+> 1. Đặt $x = \frac{\pi}{2} - t$: khi đó $\tan\left(\frac{\pi}{2} - t\right) = \cot t = \frac{1}{\tan t}$, nên:
+> $$I = \int_0^{\pi/2} \frac{dt}{1 + (\tan t)^{-\alpha}} = \int_0^{\pi/2} \frac{(\tan t)^\alpha}{1 + (\tan t)^\alpha}\,dt.$$
+> 2. Cộng hai biểu thức của $I$: $2I = \int_0^{\pi/2} 1\,dt = \frac{\pi}{2} \implies I = \frac{\pi}{4}$ (độc lập với $\alpha$!).
+
+### Bài 13 (⭐⭐⭐⭐ — IMC / Putnam): Phép thế Glasser $\int_{-\infty}^\infty f\left(x - \frac{a}{x}\right)dx = \int_{-\infty}^\infty f(x)\,dx$
+**Đề bài**: Cho $a > 0$ và $f \in L^1(\mathbb{R})$. Chứng minh $\int_{-\infty}^\infty f\left(x - \frac{a}{x}\right)\,dx = \int_{-\infty}^\infty f(u)\,du$. Áp dụng tính $\int_{-\infty}^\infty e^{-(x - 1/x)^2}\,dx$.
+
+> [!hint]- Hướng dẫn
+> 1. Tách tích phân thành hai nhánh $(-\infty, 0)$ và $(0, +\infty)$. Trên mỗi nhánh, hàm $u = x - \frac{a}{x}$ là song ánh tăng ngặt lên toàn bộ $\mathbb{R}$, với nghiệm $x_\pm(u) = \frac{u \pm \sqrt{u^2 + 4a}}{2}$.
+> 2. Tính vi phân: $x_+(u) + x_-(u) = u \implies dx_+ + dx_- = du$ (cả hai đều dương vì $x_+, x_-$ đều tăng theo $u$).
+> 3. Cộng hai nhánh: $\int_{-\infty}^\infty f(x - a/x)\,dx = \int_{-\infty}^\infty f(u)(x_+'(u) + x_-'(u))\,du = \int_{-\infty}^\infty f(u)\,du$.
+> 4. Áp dụng cho $f(u) = e^{-u^2}, a = 1$: kết quả bằng $\int_{-\infty}^\infty e^{-u^2}\,du = \sqrt{\pi}$.
+
+### Bài 14 (⭐⭐⭐⭐ — Putnam 1998): Tích phân $\int_0^\infty \frac{\ln x}{x^2 + a^2}\,dx$ và $\int_0^\infty \frac{\ln x}{1 + x^2}\,dx$
+**Đề bài**: Với $a > 0$, tính $I(a) = \int_0^\infty \frac{\ln x}{x^2 + a^2}\,dx$.
+
+> [!hint]- Hướng dẫn
+> 1. Đặt $x = \frac{a^2}{t}$ ($dx = -\frac{a^2}{t^2}dt$):
+> $$I(a) = \int_0^\infty \frac{\ln(a^2/t)}{a^4/t^2 + a^2} \frac{a^2}{t^2}\,dt = \int_0^\infty \frac{2\ln a - \ln t}{a^2 + t^2}\,dt = 2\ln a \int_0^\infty \frac{dt}{a^2 + t^2} - I(a).$$
+> 2. Suy ra $2I(a) = 2\ln a \cdot \frac{\pi}{2a} \implies I(a) = \frac{\pi \ln a}{2a}$ (khi $a = 1$, $I(1) = 0$).
+
+### Bài 15 (⭐⭐⭐⭐ — IMC / Kaczor–Nowak): Tích phân logarit $\int_0^1 \frac{\ln x}{1 - x^2}\,dx$ qua chuỗi và đổi biến
+**Đề bài**: Tính $J = \int_0^1 \frac{\ln x}{1 - x}\,dx$ và $K = \int_0^1 \frac{\ln x}{1 + x}\,dx$ dựa trên giá trị $\zeta(2) = \frac{\pi^2}{6}$.
+
+> [!hint]- Hướng dẫn
+> 1. Khai triển $\frac{1}{1-x} = \sum_{n=0}^\infty x^n$ (dương, dùng MCT hoặc tích phân từng số hạng):
+> $$J = \sum_{n=0}^\infty \int_0^1 x^n \ln x\,dx = -\sum_{n=0}^\infty \frac{1}{(n+1)^2} = -\frac{\pi^2}{6}.$$
+> 2. Tương tự $K = \sum_{n=0}^\infty (-1)^n \int_0^1 x^n \ln x\,dx = -\sum_{n=1}^\infty \frac{(-1)^{n-1}}{n^2} = -\frac{1}{2}\zeta(2) = -\frac{\pi^2}{12}$.
+> 3. Cộng lại cho ngay $\int_0^1 \frac{\ln x}{1 - x^2}\,dx = \frac{J + K}{2} = -\frac{\pi^2}{8}$.
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Kiểu bài toán | Công cụ đổi biến chính | Biến đổi mấu chốt |

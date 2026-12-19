@@ -231,6 +231,47 @@ $$ f(x) + f(y) + f(z) + 3 f\left(\frac{x+y+z}{3}\right) \ge 2 \left[ f\left(\fra
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (PUTNAM, IMC, HARDY–LITTLEWOOD–PÓLYA & BERKELEY)
+
+### Bài 11 (⭐⭐⭐ — Hardy–Littlewood–Pólya): Bất đẳng thức Hermite–Hadamard
+**Đề bài**: Cho $f: [a, b] \to \mathbb{R}$ là hàm lồi liên tục. Chứng minh:
+$$f\left(\frac{a+b}{2}\right) \le \frac{1}{b-a}\int_a^b f(x)\,dx \le \frac{f(a) + f(b)}{2}.$$
+
+> [!hint]- Hướng dẫn
+> 1. **Vế trái**: Theo Jensen (hoặc tính lồi tại hai điểm đối xứng $x$ và $a+b-x$): $f\left(\frac{a+b}{2}\right) \le \frac{f(x) + f(a+b-x)}{2}$. Tích phân hai vế trên $[a, b]$ rồi chia cho $b - a$ cho vế trái.
+> 2. **Vế phải**: Viết $x = (1-t)a + tb$ ($t \in [0, 1]$). Theo tính lồi, $f((1-t)a + tb) \le (1-t)f(a) + t f(b)$. Tích phân theo $t \in [0, 1]$ thu được $\frac{1}{b-a}\int_a^b f(x)\,dx \le \frac{1}{2}f(a) + \frac{1}{2}f(b)$.
+
+### Bài 12 (⭐⭐⭐ — Putnam): Bất đẳng thức Young và Hölder suy ra từ tính lồi của $e^x$
+**Đề bài**: Cho $p, q > 1$ thỏa $\frac{1}{p} + \frac{1}{q} = 1$. Dùng tính lồi của hàm $e^t$ chứng minh BĐT Young $ab \le \frac{a^p}{p} + \frac{b^q}{q}$ ($a, b \ge 0$), từ đó suy ra BĐT Hölder cho tổng hữu hạn.
+
+> [!hint]- Hướng dẫn
+> 1. Nếu $a = 0$ hoặc $b = 0$ thì hiển nhiên. Với $a, b > 0$, viết $ab = e^{\frac{1}{p}\ln(a^p) + \frac{1}{q}\ln(b^q)}$.
+> 2. Vì $e^t$ lồi và $\frac{1}{p} + \frac{1}{q} = 1$, theo Jensen: $ab \le \frac{1}{p}e^{\ln(a^p)} + \frac{1}{q}e^{\ln(b^q)} = \frac{a^p}{p} + \frac{b^q}{q}$.
+> 3. Để suy ra Hölder: chuẩn hóa $A = (\sum |x_i|^p)^{1/p} = 1$ và $B = (\sum |y_i|^q)^{1/q} = 1$, áp dụng Young cho từng cặp $(|x_i|, |y_i|)$ rồi cộng theo $i$ thu được $\sum |x_i y_i| \le \frac{1}{p} + \frac{1}{q} = 1$.
+
+### Bài 13 (⭐⭐⭐⭐ — IMC / Berkeley): Tính liên tục và khả vi trái–phải của hàm lồi trên khoảng mở
+**Đề bài**: Cho $f: (a, b) \to \mathbb{R}$ là hàm lồi (không giả thiết liên tục trước!). Chứng minh $f$ liên tục trên $(a, b)$ và có đạo hàm trái $f'_-(x)$, đạo hàm phải $f'_+(x)$ tại mọi điểm $x \in (a, b)$ với $f'_-(x) \le f'_+(x)$.
+
+> [!hint]- Hướng dẫn
+> 1. Với $x_1 < x_2 < x_3$ trong $(a, b)$, từ định nghĩa hàm lồi suy ra độ dốc dây cung tăng: $\frac{f(x_2)-f(x_1)}{x_2-x_1} \le \frac{f(x_3)-f(x_1)}{x_3-x_1} \le \frac{f(x_3)-f(x_2)}{x_3-x_2}$.
+> 2. Cố định $x \in (a, b)$: khi $h \to 0^+$, thương sai phân $\frac{f(x+h)-f(x)}{h}$ giảm và bị chặn dưới bởi $\frac{f(x)-f(x-\delta)}{\delta}$, nên có giới hạn hữu hạn $f'_+(x)$. Tương tự $f'_-(x)$ tồn tại hữu hạn và $f'_-(x) \le f'_+(x)$.
+> 3. Vì hai đạo hàm một phía đều hữu hạn tại mọi $x \in (a, b)$, $f$ liên tục phải và liên tục trái tại $x$, tức liên tục trên $(a, b)$.
+
+### Bài 14 (⭐⭐⭐⭐ — Putnam 2004 / IMC): Hàm lồi giữa (Midpoint Convex) + Liên tục $\implies$ Lồi
+**Đề bài**: Cho $f: [a, b] \to \mathbb{R}$ liên tục thỏa $f\left(\frac{x+y}{2}\right) \le \frac{f(x) + f(y)}{2}$ với mọi $x, y \in [a, b]$. Chứng minh $f$ là hàm lồi trên $[a, b]$.
+
+> [!hint]- Hướng dẫn
+> 1. Quy nạp theo $n$: với mọi $k \in \{0, 1, \dots, 2^n\}$, ta có $f\left(\left(1 - \frac{k}{2^n}\right)x + \frac{k}{2^n}y\right) \le \left(1 - \frac{k}{2^n}\right)f(x) + \frac{k}{2^n}f(y)$ (tức đúng cho mọi trọng số nhị phân $t = k/2^n$).
+> 2. Tập các số hữu tỷ nhị phân $\{k/2^n\}$ trù mật trong $[0, 1]$. Với mọi $t \in [0, 1]$, chọn dãy $t_m = k_m/2^{n_m} \to t$ và chuyển qua giới hạn nhờ tính liên tục của $f$.
+
+### Bài 15 (⭐⭐⭐⭐ — Putnam): Bất đẳng thức hàm log-lồi cho hàm Gamma $\Gamma(x)$
+**Đề bài**: Chứng minh hàm Gamma $\Gamma(x) = \int_0^\infty t^{x-1} e^{-t}\,dt$ là hàm log-lồi trên $(0, \infty)$ (tức $\ln\Gamma(x)$ lồi), từ đó suy ra $\Gamma\left(\frac{x+y}{2}\right)^2 \le \Gamma(x)\Gamma(y)$.
+
+> [!hint]- Hướng dẫn
+> 1. Với $x, y > 0$ và $\theta \in (0, 1)$, áp dụng BĐT Hölder với cặp số mũ $p = \frac{1}{\theta}, q = \frac{1}{1-\theta}$:
+> $$\Gamma(\theta x + (1-\theta)y) = \int_0^\infty \left(t^{x-1}e^{-t}\right)^\theta \left(t^{y-1}e^{-t}\right)^{1-\theta}\,dt \le \Gamma(x)^\theta \Gamma(y)^{1-\theta}.$$
+> 2. Lấy logarit hai vế thu được $\ln\Gamma(\theta x + (1-\theta)y) \le \theta \ln\Gamma(x) + (1-\theta)\ln\Gamma(y)$. Thay $\theta = 1/2$ cho $\Gamma\left(\frac{x+y}{2}\right)^2 \le \Gamma(x)\Gamma(y)$.
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Kiểu bài toán | Công cụ lồi chính | Dấu hiệu đặc trưng & Kỹ thuật cốt lõi |

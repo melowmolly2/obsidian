@@ -216,6 +216,50 @@ related:
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (PUTNAM, IMC, EVANS & BERKELEY)
+
+### Bài 11 (⭐⭐⭐ — Berkeley): Chặn tăng trưởng nghiệm từ $y' \le a y + b$
+**Đề bài**: Cho hàm khả vi $y: [0, \infty) \to \mathbb{R}$ thỏa mãn $y'(t) + a y(t) \le b$ với mọi $t \ge 0$ ($a > 0, b \in \mathbb{R}$). Chứng minh $y(t) \le \frac{b}{a} + \left(y(0) - \frac{b}{a}\right)e^{-at}$ và suy ra $\limsup_{t\to\infty} y(t) \le \frac{b}{a}$.
+
+> [!hint]- Hướng dẫn
+> 1. Nhân hai vế với nhân tử tích phân $e^{at} > 0$: $\frac{d}{dt}(e^{at} y(t)) \le b e^{at}$.
+> 2. Tích phân từ $0$ đến $t$: $e^{at} y(t) - y(0) \le \frac{b}{a}(e^{at} - 1)$.
+> 3. Chia hai vế cho $e^{at}$ thu được $y(t) \le \frac{b}{a} + \left(y(0) - \frac{b}{a}\right)e^{-at}$. Cho $t \to \infty$ được $\limsup y(t) \le \frac{b}{a}$.
+
+### Bài 12 (⭐⭐⭐ — Putnam 2001 / IMC): Phản chứng không tồn tại nghiệm toàn cục cho $y' \ge y^2 + 1$
+**Đề bài**: Chứng minh không tồn tại hàm khả vi $y: \mathbb{R} \to \mathbb{R}$ thỏa mãn $y'(x) \ge y(x)^2 + 1$ với mọi $x \in \mathbb{R}$.
+
+> [!hint]- Hướng dẫn
+> 1. Chia hai vế cho $y(x)^2 + 1 > 0$: $\frac{y'(x)}{1 + y(x)^2} \ge 1 \implies \frac{d}{dx}(\arctan y(x)) \ge 1$ với mọi $x \in \mathbb{R}$.
+> 2. Tích phân từ $0$ đến $x > 0$: $\arctan y(x) - \arctan y(0) \ge x$.
+> 3. Khi $x > \pi$, vế trái luôn nhỏ hơn $\frac{\pi}{2} - \left(-\frac{\pi}{2}\right) = \pi$, mâu thuẫn với vế phải $> \pi$!
+
+### Bài 13 (⭐⭐⭐⭐ — Evans): Bất đẳng thức Gronwall cho hệ phương trình vi phân $\dot{x} = f(t, x)$
+**Đề bài**: Giả sử $f: [0, T] \times \mathbb{R}^n \to \mathbb{R}^n$ thỏa mãn điều kiện Lipschitz $\|f(t, u) - f(t, v)\| \le L\|u - v\|$. Nếu $x(t), y(t)$ là hai nghiệm của $\dot{z} = f(t, z)$, chứng minh $\|x(t) - y(t)\| \le e^{Lt} \|x(0) - y(0)\|$ với mọi $t \in [0, T]$.
+
+> [!hint]- Hướng dẫn
+> 1. Đặt $w(t) = \|x(t) - y(t)\|^2 = \langle x(t) - y(t), x(t) - y(t) \rangle$.
+> 2. Lấy đạo hàm và dùng Cauchy–Schwarz + Lipschitz:
+> $$w'(t) = 2\langle x(t) - y(t), f(t, x(t)) - f(t, y(t)) \rangle \le 2L \|x(t) - y(t)\|^2 = 2L w(t).$$
+> 3. Áp dụng Gronwall vi phân: $w(t) \le e^{2Lt} w(0)$, lấy căn bậc hai thu được $\|x(t) - y(t)\| \le e^{Lt}\|x(0) - y(0)\|$. (Đặc biệt nếu $x(0)=y(0)$ thì $x \equiv y$: tính duy nhất nghiệm).
+
+### Bài 14 (⭐⭐⭐⭐ — IMC 2017): Bất đẳng thức vi phân bậc hai $f''(x) \ge f(x)$ trên $[0, \infty)$
+**Đề bài**: Cho $f \in C^2[0, \infty)$ thỏa mãn $f(x) \ge 0$, $f''(x) \ge f(x)$ với mọi $x \ge 0$, và $f$ bị chặn trên $[0, \infty)$. Chứng minh $f(x) \le f(0) e^{-x}$ với mọi $x \ge 0$.
+
+> [!hint]- Hướng dẫn
+> 1. Xét $g(x) = e^{-x}(f'(x) + f(x))$. Đạo hàm $g'(x) = e^{-x}(f''(x) - f(x)) \ge 0$, nên $g$ tăng trên $[0, \infty)$.
+> 2. Nếu tồn tại $x_0$ sao cho $g(x_0) = c > 0$, thì với $x \ge x_0$ ta có $f'(x) + f(x) \ge c e^x \implies (e^x f(x))' \ge c e^{2x} \implies e^x f(x) \ge \frac{c}{2}e^{2x} + C_1 \implies f(x) \to +\infty$, mâu thuẫn $f$ bị chặn!
+> 3. Vậy $g(x) \le 0$ với mọi $x \ge 0$, tức $f'(x) + f(x) \le 0 \implies (e^x f(x))' \le 0 \implies e^x f(x) \le f(0) \implies f(x) \le f(0)e^{-x}$.
+
+### Bài 15 (⭐⭐⭐⭐ — Putnam 1996 / Berkeley): So sánh số không điểm nghiệm của $y'' + q(x)y = 0$
+**Đề bài**: Cho $q(x) \ge c^2 > 0$ liên tục trên $[a, b]$. Chứng minh mọi nghiệm không tầm thường của $y'' + q(x)y = 0$ có ít nhất một không điểm trên mọi đoạn độ dài $\frac{\pi}{c}$.
+
+> [!hint]- Hướng dẫn
+> 1. Giả sử phản chứng tồn tại nghiệm $y(x) > 0$ trên $[x_0, x_0 + \pi/c]$.
+> 2. Xét nghiệm $z(x) = \sin(c(x - x_0))$ của $z'' + c^2 z = 0$: trên $(x_0, x_0 + \pi/c)$ ta có $z(x) > 0$, $z(x_0) = z(x_0 + \pi/c) = 0$, $z'(x_0) = c > 0$, $z'(x_0 + \pi/c) = -c < 0$.
+> 3. Tính đạo hàm Wronskian $(y'z - yz')' = y''z - yz'' = (c^2 - q(x))yz \le 0$.
+> 4. Tích phân trên $[x_0, x_0 + \pi/c]$: $[y'z - yz']_{x_0}^{x_0+\pi/c} = c y(x_0+\pi/c) + c y(x_0) > 0$, mâu thuẫn với tích phân của hàm $\le 0$!
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Kiểu bài toán | Công cụ định lý chính | Kỹ năng biến đổi mấu chốt |

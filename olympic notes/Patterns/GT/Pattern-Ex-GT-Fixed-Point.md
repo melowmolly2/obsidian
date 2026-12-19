@@ -218,6 +218,48 @@ related:
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (PUTNAM, IMC, KACZOR–NOWAK & BERKELEY)
+
+### Bài 11 (⭐⭐⭐ — Putnam / Kaczor–Nowak): Hai hàm giao hoán trên $[0, 1]$? Phản ví dụ & Trường hợp đa thức
+**Đề bài**: (a) Cho $f: [0, 1] \to [0, 1]$ liên tục và không giảm. Chứng minh $f$ có ít nhất một điểm bất động (Định lý Knaster–Tarski 1D — không cần liên tục!). (b) Cho $f, g: [0, 1] \to [0, 1]$ liên tục thỏa $f(g(x)) = g(f(x))$ và $f$ đơn điệu tăng; chứng minh tồn tại điểm bất động chung $x_0$ thỏa $f(x_0) = g(x_0) = x_0$? (Kiểm chứng khi $f$ có duy nhất điểm bất động).
+
+> [!hint]- Hướng dẫn
+> 1. (a) Đặt $S = \{x \in [0, 1] : f(x) \ge x\}$. Vì $0 \in S$ nên $S \ne \emptyset$; đặt $c = \sup S$. Với mọi $x \in S$, $x \le c \implies x \le f(x) \le f(c) \implies c \le f(c)$. Lại vì $f$ không giảm, $f(c) \le f(f(c)) \implies f(c) \in S \implies f(c) \le c$. Vậy $f(c) = c$ (không cần giả thiết liên tục!).
+> 2. (b) Nếu $f$ có **duy nhất** điểm bất động $x_0$, thì $f(g(x_0)) = g(f(x_0)) = g(x_0)$, nên $g(x_0)$ cũng là điểm bất động của $f \implies g(x_0) = x_0$. (Lưu ý: với hai hàm liên tục giao hoán bất kỳ trên $[0, 1]$, định lý Boyce–Huneke 1969 chứng minh có phản ví dụ không có điểm bất động chung!).
+
+### Bài 12 (⭐⭐⭐ — Putnam 1993 / IMC): Định lý dây cung nằm ngang (Universal Chord Theorem của Lévy)
+**Đề bài**: Cho $f \in C[0, 1]$ thỏa $f(0) = f(1)$. Chứng minh rằng với mọi số nguyên dương $n$, tồn tại $c \in [0, 1 - 1/n]$ sao cho $f(c + 1/n) = f(c)$.
+
+> [!hint]- Hướng dẫn
+> 1. Xét hàm liên tục $g(x) = f(x + 1/n) - f(x)$ trên $[0, 1 - 1/n]$.
+> 2. Lấy tổng rút gọn tại $n$ điểm chia đều $x_k = k/n$ ($k = 0, 1, \dots, n - 1$):
+> $$\sum_{k=0}^{n-1} g\left(\frac{k}{n}\right) = \sum_{k=0}^{n-1}\left(f\left(\frac{k+1}{n}\right) - f\left(\frac{k}{n}\right)\right) = f(1) - f(0) = 0.$$
+> 3. Do tổng bằng $0$, hoặc có $g(k/n) = 0$, hoặc tồn tại hai chỉ số sao cho $g(i/n) < 0 < g(j/n)$. Theo Định lý giá trị trung gian, tồn tại $c$ sao cho $g(c) = 0$.
+
+### Bài 13 (⭐⭐⭐⭐ — IMC 2014): Hàm liên tục thỏa $f(f(x)) = x$ phải đơn điệu hoặc bằng $x$
+**Đề bài**: Cho $f: \mathbb{R} \to \mathbb{R}$ liên tục thỏa $f(f(x)) = x$ với mọi $x \in \mathbb{R}$. Chứng minh hoặc $f(x) \equiv x$, hoặc $f$ giảm ngặt và có duy nhất một điểm bất động.
+
+> [!hint]- Hướng dẫn
+> 1. Vì $f(f(x)) = x$, $f$ là song ánh liên tục trên $\mathbb{R}$, nên $f$ phải đơn điệu ngặt (tăng ngặt hoặc giảm ngặt).
+> 2. **Trường hợp 1 ($f$ tăng ngặt)**: nếu tồn tại $x_0$ có $f(x_0) > x_0$ thì do $f$ tăng ngặt, $x_0 = f(f(x_0)) > f(x_0) > x_0$, vô lý! Tương tự không thể có $f(x_0) < x_0$. Vậy $f(x) \equiv x$.
+> 3. **Trường hợp 2 ($f$ giảm ngặt)**: hàm $g(x) = f(x) - x$ giảm ngặt liên tục. Lấy $a \in \mathbb{R}$ bất kỳ và đặt $b = f(a)$: ta có $g(a) = b - a$ và $g(b) = a - b = -g(a)$, nên $g(a)g(b) \le 0$. Theo Định lý giá trị trung gian, $g$ có duy nhất nghiệm $x_0 \implies f(x_0) = x_0$ duy nhất.
+
+### Bài 14 (⭐⭐⭐⭐ — Putnam 1995 / Berkeley): Ánh xạ co lặp $f^k$ có duy nhất điểm bất động
+**Đề bài**: Cho $(X, d)$ là không gian metric đầy đủ và $f: X \to X$ sao cho tồn tại số nguyên dương $m$ mà $f^m = f \circ \dots \circ f$ là ánh xạ co ($d(f^m(x), f^m(y)) \le c\,d(x,y)$ với $c < 1$). Chứng minh $f$ vẫn có duy nhất một điểm bất động (ví dụ: áp dụng cho phương trình tích phân Volterra!).
+
+> [!hint]- Hướng dẫn
+> 1. Theo nguyên lý ánh xạ co Banach, $f^m$ có duy nhất điểm bất động $x^* \in X$: $f^m(x^*) = x^*$.
+> 2. Tác động $f$ vào hai vế: $f^m(f(x^*)) = f(f^m(x^*)) = f(x^*)$, chứng tỏ $f(x^*)$ cũng là điểm bất động của $f^m$.
+> 3. Do tính duy nhất điểm bất động của $f^m$, suy ra $f(x^*) = x^*$. Mọi điểm bất động của $f$ hiển nhiên là điểm bất động của $f^m$, nên $x^*$ là duy nhất!
+
+### Bài 15 (⭐⭐⭐⭐ — IMC / Kaczor–Nowak): Không tồn tại hàm liên tục $f: [0, 1] \to [0, 1]$ có đúng chu kỳ chẵn? — Định lý Sharkovsky cơ bản (chu kỳ 3 $\implies$ mọi chu kỳ)
+**Đề bài**: Cho $f: \mathbb{R} \to \mathbb{R}$ liên tục có điểm chu kỳ $3$ ($a < b < c$ với $f(a) = b, f(b) = c, f(c) = a$). Chứng minh $f$ có ít nhất một điểm bất động trong $(b, c)$ và một điểm chu kỳ $2$ thực sự.
+
+> [!hint]- Hướng dẫn
+> 1. **Điểm bất động**: trên $[b, c]$, $f(b) = c > b$ và $f(c) = a < c$, nên $f(x) - x$ đổi dấu trên $[b, c] \implies \exists x^* \in (b, c)$ với $f(x^*) = x^*$.
+> 2. **Chu kỳ $2$**: xét $I_1 = [a, b], I_2 = [b, c]$. Ta có $f(I_1) \supseteq [b, c] = I_2$ và $f(I_2) \supseteq [a, c] \supseteq I_1 \cup I_2$.
+> 3. Do $f(I_1) \supseteq I_2$, chọn đoạn con $J_1 \subseteq I_1$ sao cho $f(J_1) = I_2$. Khi đó $f^2(J_1) = f(I_2) \supseteq I_1 \supseteq J_1$, nên $f^2$ có điểm bất động $p \in J_1 \subseteq [a, b]$. Vì $f(p) \in I_2 = [b, c]$ và $p \ne b$ (vì $f(b)=c \ne b$), suy ra $f(p) \ne p$, tức $p$ có chu kỳ đúng bằng $2$!
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Kiểu bài toán | Công cụ định lý chính | Kỹ năng biến đổi mấu chốt |

@@ -221,6 +221,53 @@ $$ f(x + y) = f(x) + f(y) + x^2y + xy^2 \quad (\forall x, y \in \mathbb{R}) $$
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (PUTNAM, IMC, KACZOR–NOWAK & ACZÉL)
+
+### Bài 11 (⭐⭐⭐ — Aczél / Kaczor–Nowak): Phương trình hàm Cauchy cộng tính trên $\mathbb{R}$ khi bị chặn một phía trên một khoảng
+**Đề bài**: Cho $f: \mathbb{R} \to \mathbb{R}$ thỏa $f(x + y) = f(x) + f(y)$ với mọi $x, y \in \mathbb{R}$ và $f(x) \ge 0$ với mọi $x \in [a, b]$ ($a < b$). Chứng minh $f(x) = c x$ với mọi $x \in \mathbb{R}$.
+
+> [!hint]- Hướng dẫn
+> 1. Đặt $g(x) = f(x) - f(1)x$: $g$ vẫn cộng tính và $g(q) = 0$ với mọi $q \in \mathbb{Q}$.
+> 2. Mọi $x \in \mathbb{R}$ đều có thể cộng thêm một số hữu tỷ $q$ để $x + q \in [a, b]$. Khi đó $g(x) = g(x + q) = f(x+q) - f(1)(x+q) \ge -|f(1)|\max(|a|, |b|) =: -M$.
+> 3. Vậy $g$ bị chặn dưới trên toàn bộ $\mathbb{R}$. Nếu tồn tại $x_0$ có $g(x_0) \ne 0$, chọn số nguyên $k$ sao cho $k g(x_0) < -M$, thì $g(k x_0) = k g(x_0) < -M$, vô lý! Suy ra $g \equiv 0 \implies f(x) = f(1)x$.
+
+### Bài 12 (⭐⭐⭐ — Putnam / Aczél): Phương trình hàm nhân tính $f(xy) = f(x)f(y)$ liên tục
+**Đề bài**: Tìm tất cả các hàm liên tục $f: (0, \infty) \to \mathbb{R}$ thỏa mãn $f(xy) = f(x)f(y)$ với mọi $x, y > 0$.
+
+> [!hint]- Hướng dẫn
+> 1. Với mọi $x > 0$: $f(x) = f(\sqrt{x})^2 \ge 0$. Nếu tồn tại $x_0 > 0$ sao cho $f(x_0) = 0$, thì với mọi $x > 0$: $f(x) = f(x_0) f(x/x_0) = 0 \implies f \equiv 0$.
+> 2. Nếu $f(x) > 0$ với mọi $x > 0$: đặt $g(t) = \ln f(e^t)$ ($t \in \mathbb{R}$). Khi đó $g$ liên tục trên $\mathbb{R}$ và $g(t + s) = g(t) + g(s)$.
+> 3. Theo phương trình Cauchy liên tục, $g(t) = c t \implies f(x) = x^c$ ($c \in \mathbb{R}$). Kết luận: $f \equiv 0$ hoặc $f(x) = x^c$.
+
+### Bài 13 (⭐⭐⭐⭐ — IMC 2013 / Putnam): Phương trình hàm Pexider $f(x + y) = g(x) + h(y)$
+**Đề bài**: Tìm tất cả các bộ ba hàm liên tục $f, g, h: \mathbb{R} \to \mathbb{R}$ thỏa mãn $f(x + y) = g(x) + h(y)$ với mọi $x, y \in \mathbb{R}$.
+
+> [!hint]- Hướng dẫn
+> 1. Đặt $y = 0$: $f(x) = g(x) + h(0) \implies g(x) = f(x) - h(0)$.
+> 2. Đặt $x = 0$: $f(y) = g(0) + h(y) \implies h(y) = f(y) - g(0)$.
+> 3. Thay vào phương trình ban đầu: $f(x + y) = f(x) + f(y) - (g(0) + h(0))$. Đặt $\tilde{f}(x) = f(x) - f(0)$ (với $f(0) = g(0) + h(0)$), ta được $\tilde{f}(x + y) = \tilde{f}(x) + \tilde{f}(y)$.
+> 4. Do liên tục, $\tilde{f}(x) = cx$. Vậy $g(x) = cx + a$, $h(y) = cy + b$, $f(x) = cx + a + b$ ($a, b, c \in \mathbb{R}$).
+
+### Bài 14 (⭐⭐⭐⭐ — Putnam 1996 / Aczél): Phương trình hàm lượng giác $f(x + y) + f(x - y) = 2f(x)f(y)$ (D'Alembert mở rộng)
+**Đề bài**: Tìm tất cả các hàm $f \in C^2(\mathbb{R})$ thỏa $f(x + y) + f(x - y) = 2f(x)f(y)$ với mọi $x, y \in \mathbb{R}$ và $f$ không đồng nhất bằng $0$.
+
+> [!hint]- Hướng dẫn
+> 1. Thay $y = 0$: $2f(x) = 2f(x)f(0) \implies f(0) = 1$ (vì $f \not\equiv 0$). Thay $x = 0$: $f(y) + f(-y) = 2f(y) \implies f$ là hàm chẵn $\implies f'(0) = 0$.
+> 2. Lấy đạo hàm cấp $2$ hai vế theo $y$: $f''(x + y) + f''(x - y) = 2f(x)f''(y)$.
+> 3. Thay $y = 0$: $2f''(x) = 2f''(0)f(x) \implies f''(x) = \lambda f(x)$ với $\lambda = f''(0)$.
+> 4. Giải ODE với $f(0) = 1, f'(0) = 0$:
+> - $\lambda = 0 \implies f(x) \equiv 1$;
+> - $\lambda = -a^2 < 0 \implies f(x) = \cos(ax)$;
+> - $\lambda = a^2 > 0 \implies f(x) = \cosh(ax)$.
+
+### Bài 15 (⭐⭐⭐⭐ — IMC): Phương trình hàm với giới hạn $\lim_{x \to 0} \frac{f(x)}{x} = 1$
+**Đề bài**: Tìm tất cả các hàm $f: \mathbb{R} \to \mathbb{R}$ thỏa mãn $f(x + y) = f(x) + f(y) + 2xy$ với mọi $x, y \in \mathbb{R}$ và $\lim_{x \to 0} \frac{f(x)}{x} = 1$.
+
+> [!hint]- Hướng dẫn
+> 1. Nhận xét $(x + y)^2 = x^2 + y^2 + 2xy$, nên đặt hàm phụ $g(x) = f(x) - x^2$.
+> 2. Khi đó $g(x + y) = g(x) + g(y)$ với mọi $x, y \in \mathbb{R}$, và $\lim_{x \to 0} \frac{g(x)}{x} = \lim_{x \to 0} \left(\frac{f(x)}{x} - x\right) = 1$.
+> 3. Đặc biệt $g$ liên tục tại $0$ (với $g(0) = 0$), nên $g$ liên tục trên toàn $\mathbb{R} \implies g(x) = cx$. Từ $\lim_{x \to 0} \frac{g(x)}{x} = 1 \implies c = 1$. Vậy $f(x) = x^2 + x$.
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Kiểu bài toán | Công cụ biến đổi chính | Kỹ năng biến đổi mấu chốt |

@@ -227,6 +227,51 @@ $$ I = \int_0^\infty \int_0^\infty \frac{\sin(xy)}{xy} e^{-(x+y)} dx dy $$
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (PUTNAM, IMC, BERKELEY & APOSTOL)
+
+### Bài 11 (⭐⭐⭐ — Apostol / Berkeley): Đổi thứ tự tích phân cho $\int_0^1 \int_x^1 e^{y^2}\,dy\,dx$ và $\int_0^1 \int_{\sqrt{y}}^1 \frac{e^x}{x}\,dx\,dy$
+**Đề bài**: Tính chính xác các tích phân lặp: (a) $I_1 = \int_0^1 \int_x^1 e^{y^2}\,dy\,dx$; (b) $I_2 = \int_0^1 \int_{\sqrt{y}}^1 \cos(x^3)\,dx\,dy$.
+
+> [!hint]- Hướng dẫn
+> 1. (a) Miền $0 \le x \le y \le 1$. Đổi thứ tự: $I_1 = \int_0^1 \left(\int_0^y dx\right) e^{y^2}\,dy = \int_0^1 y e^{y^2}\,dy = \frac{e - 1}{2}$.
+> 2. (b) Miền $0 \le y \le 1, \sqrt{y} \le x \le 1 \iff 0 \le x \le 1, 0 \le y \le x^2$. Đổi thứ tự:
+> $$I_2 = \int_0^1 \left(\int_0^{x^2} dy\right) \cos(x^3)\,dx = \int_0^1 x^2 \cos(x^3)\,dx = \frac{\sin 1}{3}.$$
+
+### Bài 12 (⭐⭐⭐ — Putnam): Tích phân lặp Cauchy rút gọn $n$ lần tích phân thành 1 lần
+**Đề bài**: Cho $f \in C[0, a]$. Chứng minh bằng đổi thứ tự tích phân (và quy nạp) công thức Cauchy:
+$$\int_0^x \int_0^{t_1} \cdots \int_0^{t_{n-1}} f(t_n)\,dt_n \cdots dt_2\,dt_1 = \frac{1}{(n-1)!} \int_0^x (x - t)^{n-1} f(t)\,dt.$$
+
+> [!hint]- Hướng dẫn
+> 1. Với $n = 2$: đổi thứ tự trên tam giác $0 \le t_2 \le t_1 \le x$: $\int_0^x \left(\int_0^{t_1} f(t_2)\,dt_2\right)dt_1 = \int_0^x f(t_2)\left(\int_{t_2}^x dt_1\right)dt_2 = \int_0^x (x - t_2) f(t_2)\,dt_2$.
+> 2. Bước quy nạp từ $n$ sang $n+1$: đổi thứ tự trên $0 \le t \le t_1 \le x$:
+> $$\int_0^x \frac{1}{(n-1)!}\left(\int_0^{t_1} (t_1 - t)^{n-1} f(t)\,dt\right)dt_1 = \frac{1}{(n-1)!}\int_0^x f(t)\left(\int_t^x (t_1 - t)^{n-1}\,dt_1\right)dt = \frac{1}{n!}\int_0^x (x - t)^n f(t)\,dt.$$
+
+### Bài 13 (⭐⭐⭐⭐ — Putnam 1998): Tích phân $\int_0^1 \int_0^1 \frac{dx\,dy}{1 - xy} = \frac{\pi^2}{6}$ qua phép xoay $45^\circ$
+**Đề bài**: Tính trực tiếp $I = \int_0^1 \int_0^1 \frac{dx\,dy}{1 - xy}$ bằng phép đổi biến xoay $u = \frac{x+y}{2}, v = \frac{x-y}{2}$ (chứng minh Calabi cho bài toán Basel!).
+
+> [!hint]- Hướng dẫn
+> 1. $x = u + v, y = u - v$ có Jacobian $|\det J| = 2$ và $1 - xy = 1 - u^2 + v^2$.
+> 2. Hình vuông $[0, 1]^2$ biến thành hình thoi đối xứng qua $v = 0$, nên tách tại $u = 1/2$:
+> $$I = 4\int_0^{1/2}\int_0^u \frac{dv\,du}{1-u^2+v^2} + 4\int_{1/2}^1\int_0^{1-u} \frac{dv\,du}{1-u^2+v^2}.$$
+> 3. Đặt $u = \sin\theta$ cho phần đầu (cho $\frac{\pi^2}{18}$) và $1 - u = \dots$ cho phần sau (cho $\frac{\pi^2}{9}$), cộng lại đúng bằng $\frac{\pi^2}{6}$! (Kiểm chứng nhanh bằng khai triển $\sum x^n y^n$ cho $\sum \frac{1}{(n+1)^2} = \frac{\pi^2}{6}$).
+
+### Bài 14 (⭐⭐⭐⭐ — IMC / Berkeley): Tích phân Dirichlet $\int_0^\infty \frac{\sin x}{x}\,dx = \frac{\pi}{2}$ bằng tích phân kép Fubini
+**Đề bài**: Viết $\frac{1}{x} = \int_0^\infty e^{-xy}\,dy$ ($x > 0$) và dùng Định lý Fubini trên $[0, R] \times [0, \infty)$ để chứng minh $\int_0^\infty \frac{\sin x}{x}\,dx = \frac{\pi}{2}$.
+
+> [!hint]- Hướng dẫn
+> 1. Trên $[0, R] \times [0, \infty)$ ($R > 0$ cố định), $|\sin x \cdot e^{-xy}| \le x e^{-xy}$ có tích phân kép hữu hạn $\int_0^R \left(\int_0^\infty x e^{-xy}dy\right)dx = R < \infty$, nên Fubini hợp lệ hoàn toàn!
+> 2. Đổi thứ tự: $\int_0^R \frac{\sin x}{x}\,dx = \int_0^\infty \left(\int_0^R e^{-xy}\sin x\,dx\right)dy = \int_0^\infty \left[\frac{1}{1+y^2} - e^{-Ry}\frac{y\sin R + \cos R}{1+y^2}\right]dy$.
+> 3. Phần thứ nhất bằng $\frac{\pi}{2}$. Phần dư bị chặn bởi $\int_0^\infty e^{-Ry} \frac{y+1}{1+y^2}\,dy \to 0$ khi $R \to \infty$ (theo DCT hoặc đánh giá trực tiếp $\le \frac{2}{R}$).
+
+### Bài 15 (⭐⭐⭐⭐ — Berkeley): Tính diện tích hình giới hạn bởi $x^{2/3} + y^{2/3} \le a^{2/3}$ (Astroid) bằng tọa độ cực suy rộng
+**Đề bài**: Tính tích phân kép (diện tích) $S = \iint_{x^{2/3} + y^{2/3} \le a^{2/3}} dx\,dy$ ($a > 0$).
+
+> [!hint]- Hướng dẫn
+> 1. Do tính đối xứng qua hai trục, $S = 4 \iint_{D_1} dx\,dy$ với $D_1 = \{x, y \ge 0 : x^{2/3} + y^{2/3} \le a^{2/3}\}$.
+> 2. Đổi biến tọa độ cực suy rộng: $x = r \cos^3\theta$, $y = r \sin^3\theta$ với $r \in [0, a]$, $\theta \in [0, \pi/2]$.
+> 3. Tính Jacobian: $J = \det\begin{pmatrix} \cos^3\theta & -3r\cos^2\theta\sin\theta \\ \sin^3\theta & 3r\sin^2\theta\cos\theta \end{pmatrix} = 3r \sin^2\theta \cos^2\theta$.
+> 4. Suy ra $S = 4 \int_0^a 3r\,dr \int_0^{\pi/2} \sin^2\theta\cos^2\theta\,d\theta = 6a^2 \cdot \frac{\pi}{16} = \frac{3\pi a^2}{8}$.
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Kiểu bài toán | Công cụ biến đổi chính | Kỹ năng biến đổi mấu chốt |

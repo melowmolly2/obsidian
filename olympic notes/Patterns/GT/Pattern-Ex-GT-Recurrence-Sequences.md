@@ -180,6 +180,54 @@ $$ x_1 = 2019, \qquad x_{n+1} = \ln(1 + x_n) - \frac{2x_n}{2 + x_n} \quad (\fora
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (PUTNAM, IMC, KACZOR–NOWAK & BERKELEY)
+
+### Bài 11 (⭐⭐⭐ — Kaczor–Nowak): Dãy trung bình số học–hình học (AGM của Gauss)
+**Đề bài**: Cho $0 < b_0 < a_0$ và định nghĩa $a_{n+1} = \frac{a_n + b_n}{2}$, $b_{n+1} = \sqrt{a_n b_n}$. Chứng minh hai dãy $\{a_n\}$ và $\{b_n\}$ cùng hội tụ về một giới hạn chung $M(a_0, b_0)$ với tốc độ hội tụ bậc hai.
+
+> [!hint]- Hướng dẫn
+> 1. Theo AM–GM, $b_n \le b_{n+1} \le a_{n+1} \le a_n$ với mọi $n \ge 0$, nên $\{a_n\}$ giảm bị chặn dưới và $\{b_n\}$ tăng bị chặn trên $\implies a_n \to A, b_n \to B$.
+> 2. Chuyển qua giới hạn ở $a_{n+1} = \frac{a_n+b_n}{2}$ được $A = \frac{A+B}{2} \implies A = B$.
+> 3. Tốc độ hội tụ bậc hai: $a_{n+1} - b_{n+1} = \frac{(\sqrt{a_n} - \sqrt{b_n})^2}{2} = \frac{(a_n - b_n)^2}{2(\sqrt{a_n} + \sqrt{b_n})^2} \le \frac{(a_n - b_n)^2}{8 b_0}$.
+
+### Bài 12 (⭐⭐⭐ — Putnam): Dãy căn lồng nhau $x_{n+1} = \sqrt{c + x_n}$
+**Đề bài**: Cho $c > 0$, $x_0 = 0$ và $x_{n+1} = \sqrt{c + x_n}$. Chứng minh $\{x_n\}$ hội tụ và tìm giới hạn theo $c$.
+
+> [!hint]- Hướng dẫn
+> 1. Đặt $L = \frac{1 + \sqrt{1 + 4c}}{2} > 0$ là nghiệm dương duy nhất của $L^2 = c + L$.
+> 2. Quy nạp $0 \le x_n < L$: $x_{n+1} = \sqrt{c + x_n} < \sqrt{c + L} = L$.
+> 3. Tính đơn điệu: $x_{n+1}^2 - x_n^2 = c + x_n - x_n^2 = (L - x_n)(x_n + L - 1) > 0$ (với $n \ge 1$), nên $\{x_n\}$ tăng ngặt bị chặn trên bởi $L$, hội tụ về nghiệm dương $L = \frac{1 + \sqrt{1 + 4c}}{2}$.
+
+### Bài 13 (⭐⭐⭐⭐ — Putnam 1990 / Kaczor–Nowak): Dãy truy hồi bậc 2 phi tuyến $x_{n+1} = \frac{1 + x_n}{x_{n-1}}$ (chu kỳ 5)
+**Đề bài**: Cho $x_1, x_2 > 0$ và $x_{n+1} = \frac{1 + x_n}{x_{n-1}}$ với mọi $n \ge 2$. Chứng minh dãy $\{x_n\}$ tuần hoàn với chu kỳ $5$.
+
+> [!hint]- Hướng dẫn
+> 1. Tính trực tiếp các số hạng đầu theo $a = x_1, b = x_2$:
+> - $x_3 = \frac{1+b}{a}$;
+> - $x_4 = \frac{1 + (1+b)/a}{b} = \frac{a + b + 1}{ab}$;
+> - $x_5 = \frac{1 + (a+b+1)/(ab)}{(1+b)/a} = \frac{(a+1)(b+1)}{b(1+b)} = \frac{a + 1}{b}$;
+> - $x_6 = \frac{1 + (a+1)/b}{(a+b+1)/(ab)} = a = x_1$, và $x_7 = \frac{1+a}{(a+1)/b} = b = x_2$.
+> 2. Vậy $x_{n+5} = x_n$ với mọi $n \ge 1$ (đây là chu trình Lyness nổi tiếng).
+
+### Bài 14 (⭐⭐⭐⭐ — IMC 2015 / Putnam): Dãy $x_{n+1} = x_n + \frac{x_n^2}{n^2}$ có hội tụ không?
+**Đề bài**: Cho $x_1 = \frac{1}{2}$ và $x_{n+1} = x_n + \frac{x_n^2}{n^2}$ ($n \ge 1$). Chứng minh dãy $\{x_n\}$ bị chặn trên (và do đó hội tụ).
+
+> [!hint]- Hướng dẫn
+> 1. Dãy dương tăng ngặt. Chia hai vế cho $x_n x_{n+1}$:
+> $$\frac{1}{x_n} - \frac{1}{x_{n+1}} = \frac{x_{n+1} - x_n}{x_n x_{n+1}} = \frac{x_n}{n^2 x_{n+1}} < \frac{1}{n^2}.$$
+> 2. Lấy tổng từ $k = 1$ đến $n - 1$:
+> $$\frac{1}{x_1} - \frac{1}{x_n} < \sum_{k=1}^{n-1} \frac{1}{k^2} < \frac{\pi^2}{6} \approx 1.645 < 2 = \frac{1}{x_1}.$$
+> 3. Do đó $\frac{1}{x_n} > 2 - \frac{\pi^2}{6} > 0 \implies x_n < \frac{6}{12 - \pi^2}$ với mọi $n$, suy ra $\{x_n\}$ hội tụ!
+
+### Bài 15 (⭐⭐⭐⭐ — Berkeley / Kaczor–Nowak): Định lý dãy dưới cộng tính (Fekete's Lemma)
+**Đề bài**: Cho dãy thực $\{a_n\}_{n \ge 1}$ thỏa mãn tính dưới cộng tính $a_{m+n} \le a_m + a_n$ với mọi $m, n \ge 1$. Chứng minh $\lim_{n \to \infty} \frac{a_n}{n}$ tồn tại và bằng $\inf_{n \ge 1} \frac{a_n}{n} \in [-\infty, +\infty)$.
+
+> [!hint]- Hướng dẫn
+> 1. Đặt $L = \inf_{k \ge 1} \frac{a_k}{k}$. Cố định $k \ge 1$ bất kỳ. Với mọi $n > k$, chia có dư $n = qk + r$ ($0 \le r < k$).
+> 2. Áp dụng tính dưới cộng tính: $a_n = a_{qk + r} \le q a_k + a_r$ (quy ước $a_0 = 0$).
+> 3. Chia hai vế cho $n = qk + r$: $\frac{a_n}{n} \le \frac{qk}{qk+r}\frac{a_k}{k} + \frac{a_r}{n}$. Cho $n \to \infty$ (giữ nguyên $k$, nên $a_r$ bị chặn): $\limsup_{n\to\infty} \frac{a_n}{n} \le \frac{a_k}{k}$.
+> 4. Lấy $\inf$ theo $k \ge 1$ được $\limsup \frac{a_n}{n} \le L \le \liminf \frac{a_n}{n} \implies \lim_{n\to\infty} \frac{a_n}{n} = L$.
+
 ## 3. BẢNG PHÂN TÍCH SAI LẦM
 
 | STT | Lỗi sai thường gặp | Nguyên nhân gốc rễ | Cách khắc phục |
