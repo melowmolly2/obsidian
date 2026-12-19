@@ -220,6 +220,50 @@ related:
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (FOLLAND, RUDIN, BERKELEY & IMC)
+
+### Bài 11 (⭐⭐⭐ — Folland): Chuỗi hội tụ nhanh theo độ đo $\implies$ hội tụ hầu khắp nơi
+**Đề bài**: Cho dãy hàm đo được $\{f_n\}$ trên $(X, \mu)$ sao cho với mọi $\varepsilon > 0$, $\sum_{n=1}^\infty \mu(\{|f_n - f| \ge \varepsilon\}) < \infty$. Chứng minh $f_n \to f$ hầu khắp nơi.
+
+> [!hint]- Hướng dẫn
+> 1. Với mỗi $k \in \mathbb{Z}_{>0}$, đặt $A_{n, k} = \{x : |f_n(x) - f(x)| \ge 1/k\}$.
+> 2. Vì $\sum_{n=1}^\infty \mu(A_{n, k}) < \infty$, theo Bổ đề Borel–Cantelli 1, tập $E_k = \limsup_{n\to\infty} A_{n, k}$ có $\mu(E_k) = 0$.
+> 3. Tập các điểm mà $f_n(x) \not\to f(x)$ chính là $E = \bigcup_{k=1}^\infty E_k$. Vì là hợp đếm được các tập độ đo $0$, $\mu(E) = 0 \implies f_n \to f$ h.k.n.
+
+### Bài 12 (⭐⭐⭐ — Berkeley): Định lý Scheffé ($f_n \to f$ h.k.n. và $\|f_n\|_1 \to \|f\|_1 \implies \|f_n - f\|_1 \to 0$)
+**Đề bài**: Cho $f_n, f \in L^1(X, \mu)$ thỏa mãn $f_n \to f$ hầu khắp nơi và $\lim_{n \to \infty} \int_X |f_n|\,d\mu = \int_X |f|\,d\mu$. Chứng minh $\lim_{n \to \infty} \int_X |f_n - f|\,d\mu = 0$.
+
+> [!hint]- Hướng dẫn
+> 1. Xét hàm không âm $g_n = |f_n| + |f| - |f_n - f| \ge 0$ (theo BĐT tam giác).
+> 2. Ta có $g_n \to 2|f|$ h.k.n. Áp dụng Bổ đề Fatou cho $g_n \ge 0$:
+> $$2\int |f| \le \liminf_{n\to\infty} \int (|f_n| + |f| - |f_n - f|) = 2\int |f| - \limsup_{n\to\infty} \int |f_n - f|.$$
+> 3. Suy ra $\limsup_{n\to\infty} \int |f_n - f| \le 0 \implies \|f_n - f\|_{L^1} \to 0$.
+
+### Bài 13 (⭐⭐⭐⭐ — Folland / Rudin): Quan hệ giữa các chế độ hội tụ trong $L^p$ trên miền hữu hạn vs vô hạn
+**Đề bài**: (a) Nếu $\mu(X) < \infty$ và $1 \le p < q \le \infty$, chứng minh $L^q(X) \subseteq L^p(X)$ và hội tụ trong $L^q \implies$ hội tụ trong $L^p$. (b) Chứng minh trên $\mathbb{R}$ (độ đo vô hạn), không có bao hàm nào giữa $L^1(\mathbb{R})$ và $L^2(\mathbb{R})$.
+
+> [!hint]- Hướng dẫn
+> 1. (a) Áp dụng BĐT Hölder cho $|f|^p \cdot 1$ với cặp số mũ liên hợp $r = \frac{q}{p} > 1$ và $r' = \frac{q}{q-p}$:
+> $$\int_X |f|^p\,d\mu \le \left(\int_X |f|^q\,d\mu\right)^{p/q} \mu(X)^{1 - p/q} \implies \|f\|_p \le \mu(X)^{\frac{1}{p} - \frac{1}{q}} \|f\|_q.$$
+> 2. (b) Trên $\mathbb{R}$: hàm $f(x) = \frac{1}{\sqrt{x}}\mathbf{1}_{(0, 1)}(x)$ thuộc $L^1(\mathbb{R}) \setminus L^2(\mathbb{R})$; ngược lại hàm $g(x) = \frac{1}{x}\mathbf{1}_{[1, \infty)}(x)$ thuộc $L^2(\mathbb{R}) \setminus L^1(\mathbb{R})$.
+
+### Bài 14 (⭐⭐⭐⭐ — Berkeley): Hội tụ theo độ đo trên không gian hữu hạn được metric hóa
+**Đề bài**: Cho $\mu(X) < \infty$. Định nghĩa $d(f, g) = \int_X \frac{|f - g|}{1 + |f - g|}\,d\mu$. Chứng minh $f_n \to f$ theo độ đo khi và chỉ khi $d(f_n, f) \to 0$.
+
+> [!hint]- Hướng dẫn
+> 1. ($\Rightarrow$) Với mọi $\varepsilon > 0$, tách miền tích phân thành $A_n = \{|f_n - f| \ge \varepsilon\}$ và $X \setminus A_n$:
+> $$d(f_n, f) \le \int_{A_n} 1\,d\mu + \int_{X \setminus A_n} \frac{\varepsilon}{1+\varepsilon}\,d\mu \le \mu(A_n) + \varepsilon\mu(X).$$
+> Vì $\mu(A_n) \to 0$, $\limsup d(f_n, f) \le \varepsilon\mu(X)$. Cho $\varepsilon \to 0^+$ được $d(f_n, f) \to 0$.
+> 2. ($\Leftarrow$) Ngược lại, trên $A_n$ ta có $\frac{|f_n-f|}{1+|f_n-f|} \ge \frac{\varepsilon}{1+\varepsilon}$ (vì $t \mapsto \frac{t}{1+t}$ tăng), nên $\frac{\varepsilon}{1+\varepsilon}\mu(A_n) \le d(f_n, f) \to 0 \implies \mu(A_n) \to 0$.
+
+### Bài 15 (⭐⭐⭐⭐ — IMC / Folland): Phản ví dụ $f_n \to 0$ trong $L^p$ nhưng không hội tụ tại bất kỳ điểm nào
+**Đề bài**: Xây dựng dãy hàm $\{f_n\}$ trên $[0, 1]$ sao cho $\|f_n\|_{L^p} \to 0$ với mọi $1 \le p < \infty$, nhưng dãy $\{f_n(x)\}$ **phân kỳ tại mọi $x \in [0, 1]$**.
+
+> [!hint]- Hướng dẫn
+> 1. Xét **dãy máy chữ (typewriter sequence)**: với mỗi $k \ge 0$ và $0 \le j < 2^k$, đặt $n = 2^k + j$ và $f_n = \mathbf{1}_{[j/2^k, (j+1)/2^k]}$.
+> 2. Ta có $\|f_n\|_{L^p}^p = \frac{1}{2^k} \to 0$ khi $n \to \infty$, nên $f_n \to 0$ trong mọi $L^p$ ($p < \infty$).
+> 3. Với mọi $x \in [0, 1]$, ở mỗi tầng $k$ có đúng 1 đoạn chứa $x$ (cho $f_n(x) = 1$) và ít nhất 1 đoạn không chứa $x$ (khi $k \ge 1$, cho $f_m(x) = 0$). Vậy $\liminf f_n(x) = 0 < 1 = \limsup f_n(x)$ tại mọi $x \in [0, 1]$!
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Kiểu bài toán | Công cụ lý thuyết cốt lõi | Kỹ năng biến đổi mấu chốt |

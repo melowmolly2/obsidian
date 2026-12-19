@@ -185,6 +185,52 @@ related:
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (PUTNAM, IMC, KACZOR–NOWAK & BERKELEY)
+
+### Bài 11 (⭐⭐⭐ — Putnam): Giới hạn tích vô hạn đưa về tổng Riemann $\lim_{n\to\infty} \left(\prod_{k=1}^n \left(1 + \frac{k}{n}\right)\right)^{1/n}$
+**Đề bài**: Tính $L = \lim_{n \to \infty} \frac{1}{n}\sqrt[n]{(n+1)(n+2)\cdots(2n)}$.
+
+> [!hint]- Hướng dẫn
+> 1. Viết lại biểu thức dưới dạng $P_n = \left(\prod_{k=1}^n \left(1 + \frac{k}{n}\right)\right)^{1/n}$.
+> 2. Lấy logarit tự nhiên: $\ln P_n = \frac{1}{n}\sum_{k=1}^n \ln\left(1 + \frac{k}{n}\right) \xrightarrow{n\to\infty} \int_0^1 \ln(1 + x)\,dx$.
+> 3. Tính tích phân: $\int_0^1 \ln(1+x)\,dx = [(1+x)\ln(1+x) - x]_0^1 = 2\ln 2 - 1 = \ln\left(\frac{4}{e}\right)$. Vậy $L = \frac{4}{e}$.
+
+### Bài 12 (⭐⭐⭐ — Kaczor–Nowak): Tổng Riemann dạng $\sum_{k=1}^n \frac{1}{\sqrt{n^2 + k^2}}$ và $\sum_{k=1}^n \sin\left(\frac{k}{n^2}\right)$
+**Đề bài**: Tính: (a) $\lim_{n\to\infty} \sum_{k=1}^n \frac{1}{\sqrt{n^2 + k^2}}$; (b) $\lim_{n\to\infty} \sum_{k=1}^n \sin\left(\frac{k}{n^2}\right)$.
+
+> [!hint]- Hướng dẫn
+> 1. (a) Rút $n$: $\frac{1}{n}\sum_{k=1}^n \frac{1}{\sqrt{1 + (k/n)^2}} \to \int_0^1 \frac{dx}{\sqrt{1 + x^2}} = \ln(1 + \sqrt{2})$.
+> 2. (b) Dùng kẹp $t - \frac{t^3}{6} \le \sin t \le t$ ($t \ge 0$): với $t = \frac{k}{n^2}$, ta có $\sum_{k=1}^n \frac{k}{n^2} = \frac{n(n+1)}{2n^2} \to \frac{1}{2}$, còn phần dư $\sum_{k=1}^n \frac{k^3}{6n^6} = O(n^{-2}) \to 0$. Vậy giới hạn bằng $\frac{1}{2}$.
+
+### Bài 13 (⭐⭐⭐⭐ — Putnam 1998 / IMC): Sai số bậc 1 của tổng Riemann (Giới hạn $n\left(\frac{1}{n}\sum_{k=1}^n f(k/n) - \int_0^1 f\right)$)
+**Đề bài**: Cho $f \in C^1[0, 1]$. Chứng minh:
+$$\lim_{n \to \infty} n\left(\frac{1}{n}\sum_{k=1}^n f\left(\frac{k}{n}\right) - \int_0^1 f(x)\,dx\right) = \frac{f(1) - f(0)}{2}.$$
+
+> [!hint]- Hướng dẫn
+> 1. Tách hiệu trên từng đoạn con $I_k = \left[\frac{k-1}{n}, \frac{k}{n}\right]$ và dùng công thức tích phân từng phần cho $\int_{I_k} \left(f(k/n) - f(x)\right)dx$:
+> $$n\sum_{k=1}^n \int_{(k-1)/n}^{k/n} \left(f\left(\frac{k}{n}\right) - f(x)\right)dx = n\sum_{k=1}^n \int_{(k-1)/n}^{k/n} \left(x - \frac{k-1}{n}\right) f'(x)\,dx.$$
+> 2. Trên $I_k$, do $f'$ liên tục đều trên $[0, 1]$, thay $f'(x) = f'(k/n) + o(1)$ đều theo $k$: tích phân $\int_{(k-1)/n}^{k/n} \left(x - \frac{k-1}{n}\right)dx = \frac{1}{2n^2}$.
+> 3. Vậy biểu thức bằng $\frac{1}{2n}\sum_{k=1}^n f'(k/n) + o(1) \to \frac{1}{2}\int_0^1 f'(x)\,dx = \frac{f(1) - f(0)}{2}$.
+
+### Bài 14 (⭐⭐⭐⭐ — IMC 2013): Tổng Riemann với hàm không liên tục hữu hạn điểm / phân hoạch không đều
+**Đề bài**: Tính giới hạn $\lim_{n \to \infty} \sum_{k=1}^n \frac{k}{n^2 + k^2 + n}$ (mẹo khử nhiễu ở mẫu trước khi đưa về tổng Riemann).
+
+> [!hint]- Hướng dẫn
+> 1. So sánh với tổng Riemann chuẩn $S_n = \sum_{k=1}^n \frac{k}{n^2 + k^2} = \frac{1}{n}\sum_{k=1}^n \frac{k/n}{1 + (k/n)^2} \to \int_0^1 \frac{x}{1+x^2}\,dx = \frac{\ln 2}{2}$.
+> 2. Đánh giá sai khác:
+> $$0 \le S_n - \sum_{k=1}^n \frac{k}{n^2 + k^2 + n} = \sum_{k=1}^n \frac{kn}{(n^2+k^2)(n^2+k^2+n)} \le \sum_{k=1}^n \frac{n^2}{n^4} = \frac{1}{n} \to 0.$$
+> 3. Suy ra giới hạn bằng $\frac{\ln 2}{2}$.
+
+### Bài 15 (⭐⭐⭐⭐ — Putnam 2002 / Kaczor–Nowak): Tổng Riemann cho tích phân suy rộng (cận vô cực hoặc kỳ dị tại 0)
+**Đề bài**: Tính $\lim_{n \to \infty} \frac{1}{n} \sum_{k=1}^n \sqrt{\frac{n}{k}}$ và kiểm tra vì sao $\frac{1}{n}\sum_{k=1}^n f(k/n) \to \int_0^1 f(x)\,dx$ vẫn đúng với hàm đơn điệu $f(x) = x^{-\alpha}$ ($0 < \alpha < 1$) dù $f$ không bị chặn tại $0$.
+
+> [!hint]- Hướng dẫn
+> 1. Với $f(x) = x^{-\alpha}$ giảm ngặt trên $(0, 1]$, trên mỗi đoạn $\left[\frac{k-1}{n}, \frac{k}{n}\right]$ ta có đánh giá kẹp tích phân:
+> $$\int_{k/n}^{(k+1)/n} x^{-\alpha}\,dx \le \frac{1}{n}\left(\frac{k}{n}\right)^{-\alpha} \le \int_{(k-1)/n}^{k/n} x^{-\alpha}\,dx \quad (k \ge 1).$$
+> 2. Cộng từ $k = 1$ đến $n$ (hoặc đến $n - 1$):
+> $$\int_{1/n}^1 x^{-\alpha}\,dx \le \frac{1}{n}\sum_{k=1}^n \left(\frac{k}{n}\right)^{-\alpha} \le \int_0^1 x^{-\alpha}\,dx + \frac{1}{n}.$$
+> 3. Cho $n \to \infty$, cả hai đầu cùng tiến về $\int_0^1 x^{-\alpha}\,dx = \frac{1}{1-\alpha}$. Với $\alpha = 1/2$, giới hạn bằng $2$.
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Kiểu bài toán | Biến đổi đại số mấu chốt | Cận và hàm số $f(x)$ |

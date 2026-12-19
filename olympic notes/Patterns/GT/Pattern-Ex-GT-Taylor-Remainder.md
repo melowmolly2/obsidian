@@ -231,6 +231,54 @@ $$ M_1^2 \le 4 M_0 M_2 $$
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (PUTNAM, IMC, KACZOR–NOWAK & BERKELEY)
+
+### Bài 11 (⭐⭐⭐ — Putnam / Berkeley): Bất đẳng thức đạo hàm cấp 2 khi $f(0) = f(1) = 0$
+**Đề bài**: Cho $f \in C^2[0, 1]$ thỏa $f(0) = f(1) = 0$ và $|f''(x)| \le M$ trên $[0, 1]$. Chứng minh $|f(x)| \le \frac{M}{2}x(1-x)$ với mọi $x \in [0, 1]$, từ đó suy ra $\left|\int_0^1 f(x)\,dx\right| \le \frac{M}{12}$.
+
+> [!hint]- Hướng dẫn
+> 1. Cố định $x \in (0, 1)$, áp dụng khai triển Taylor có dư Lagrange tại $x$ cho $f(0)$ và $f(1)$:
+> $$0 = f(0) = f(x) - x f'(x) + \frac{x^2}{2} f''(\xi_1), \qquad 0 = f(1) = f(x) + (1-x)f'(x) + \frac{(1-x)^2}{2} f''(\xi_2).$$
+> 2. Nhân phương trình đầu với $(1-x)$ và phương trình sau với $x$ rồi cộng lại để khử $f'(x)$:
+> $$f(x) = -\frac{x(1-x)}{2}\left[x f''(\xi_1) + (1-x) f''(\xi_2)\right].$$
+> 3. Lấy trị tuyệt đối: $|f(x)| \le \frac{x(1-x)}{2}(x M + (1-x)M) = \frac{M}{2}x(1-x)$. Tích phân trên $[0, 1]$ cho $\left|\int_0^1 f(x)\,dx\right| \le \frac{M}{2}\cdot\frac{1}{6} = \frac{M}{12}$.
+
+### Bài 12 (⭐⭐⭐ — Berkeley): Chứng minh $e$ là số vô tỷ bằng phần dư Lagrange của $e^1$
+**Đề bài**: Sử dụng khai triển Taylor của $e^x$ tại $x = 0$ với phần dư Lagrange, chứng minh số $e$ là số vô tỷ.
+
+> [!hint]- Hướng dẫn
+> 1. Giả sử phản chứng $e = \frac{p}{q}$ với $p, q \in \mathbb{Z}_{>0}$. Chọn $n \ge \max(q, 3)$.
+> 2. Khai triển Taylor tại $x = 1$: $e = \sum_{k=0}^n \frac{1}{k!} + \frac{e^\xi}{(n+1)!}$ với $\xi \in (0, 1)$.
+> 3. Nhân hai vế với $n!$: $n!\,e - \sum_{k=0}^n \frac{n!}{k!} = \frac{e^\xi}{n+1}$. Vế trái là số nguyên (vì $q \le n \implies q \mid n!$), trong khi vế phải thỏa $0 < \frac{e^\xi}{n+1} < \frac{3}{4} < 1$, mâu thuẫn!
+
+### Bài 13 (⭐⭐⭐⭐ — Putnam 1997 / IMC): Hàm $C^\infty$ không giải tích ($e^{-1/x^2}$) có chuỗi Taylor bằng 0
+**Đề bài**: Xét $f(x) = e^{-1/x^2}$ khi $x \ne 0$ và $f(0) = 0$. Chứng minh $f \in C^\infty(\mathbb{R})$ và $f^{(n)}(0) = 0$ với mọi $n \ge 0$ (suy ra chuỗi Taylor của $f$ tại $0$ hội tụ mọi nơi nhưng chỉ bằng $f(x)$ tại đúng $x = 0$).
+
+> [!hint]- Hướng dẫn
+> 1. Quy nạp chứng minh với $x \ne 0$, $f^{(n)}(x) = P_n(1/x) e^{-1/x^2}$ trong đó $P_n$ là một đa thức bậc $3n$.
+> 2. Đặt $t = 1/x \to \pm\infty$: với mọi đa thức $P(t)$, $\lim_{|t|\to\infty} P(t) e^{-t^2} = 0$, nên $\lim_{x\to 0} f^{(n)}(x) = 0$.
+> 3. Quy nạp theo $n$: $f^{(n+1)}(0) = \lim_{x\to 0} \frac{f^{(n)}(x) - 0}{x} = \lim_{x\to 0} \frac{1}{x} P_n(1/x) e^{-1/x^2} = 0$.
+
+### Bài 14 (⭐⭐⭐⭐ — IMC 2015 / Kaczor–Nowak): Sai số quy tắc hình thang và quy tắc Simpson từ phần dư tích phân
+**Đề bài**: Cho $f \in C^2[a, b]$. Chứng minh công thức sai số hình thang:
+$$\left|\int_a^b f(x)\,dx - \frac{b-a}{2}(f(a) + f(b))\right| \le \frac{(b-a)^3}{12} \max_{[a, b]} |f''(x)|.$$
+
+> [!hint]- Hướng dẫn
+> 1. Đặt $g(x) = \frac{1}{2}(x - a)(x - b)$, chú ý $g(a) = g(b) = 0$, $g'(x) = x - \frac{a+b}{2}$, $g''(x) = 1$, và $g(x) \le 0$ trên $[a, b]$.
+> 2. Tích phân từng phần 2 lần:
+> $$\int_a^b g(x) f''(x)\,dx = \left[g(x)f'(x) - g'(x)f(x)\right]_a^b + \int_a^b f(x)\,dx = \int_a^b f(x)\,dx - \frac{b-a}{2}(f(a) + f(b)).$$
+> 3. Lấy trị tuyệt đối và dùng $\int_a^b |g(x)|\,dx = \frac{(b-a)^3}{12}$ thu được đpcm.
+
+### Bài 15 (⭐⭐⭐⭐ — Putnam 2004): Bất đẳng thức $|f'(x)| \le \frac{2}{h}\|f\|_\infty + \frac{h}{2}\|f''\|_\infty$ và Landau trên $\mathbb{R}$
+**Đề bài**: Cho $f \in C^2(\mathbb{R})$ bị chặn cùng với $f''$: $\|f\|_\infty = M_0 < \infty$ và $\|f''\|_\infty = M_2 < \infty$. Chứng minh $\|f'\|_\infty \le \sqrt{2 M_0 M_2}$.
+
+> [!hint]- Hướng dẫn
+> 1. Với mọi $x \in \mathbb{R}$ và $h > 0$, viết hai khai triển Taylor:
+> $$f(x + h) = f(x) + h f'(x) + \frac{h^2}{2} f''(\xi_1), \qquad f(x - h) = f(x) - h f'(x) + \frac{h^2}{2} f''(\xi_2).$$
+> 2. Trừ hai phương trình và chia cho $2h$:
+> $$f'(x) = \frac{f(x+h) - f(x-h)}{2h} - \frac{h}{4}(f''(\xi_1) - f''(\xi_2)) \implies |f'(x)| \le \frac{M_0}{h} + \frac{h M_2}{2}.$$
+> 3. Nếu $M_2 = 0$, cho $h \to \infty$ được $f' \equiv 0$. Nếu $M_2 > 0$, tối ưu hóa theo $h = \sqrt{2 M_0 / M_2}$ thu được $|f'(x)| \le \sqrt{2 M_0 M_2}$.
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Dạng bài toán | Dạng phần dư tối ưu | Kỹ năng biến đổi then chốt |

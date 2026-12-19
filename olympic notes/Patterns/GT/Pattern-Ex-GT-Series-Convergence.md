@@ -195,6 +195,49 @@ related:
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (PUTNAM, RUDIN, KACZOR–NOWAK & IMC)
+
+### Bài 11 (⭐⭐⭐ — Rudin / Kaczor–Nowak): Định lý ngưng tụ Cauchy và chuỗi $\sum \frac{1}{n (\ln n)^p}$
+**Đề bài**: Cho dãy dương giảm $\{a_n\}$. Chứng minh $\sum_{n=1}^\infty a_n$ hội tụ khi và chỉ khi $\sum_{k=0}^\infty 2^k a_{2^k}$ hội tụ. Áp dụng khảo sát $\sum_{n=3}^\infty \frac{1}{n \ln n (\ln\ln n)^p}$.
+
+> [!hint]- Hướng dẫn
+> 1. Nhóm theo từng khối $[2^k, 2^{k+1} - 1]$ có $2^k$ số hạng, dùng $a_{2^{k+1}} \le a_n \le a_{2^k}$:
+> $$\frac{1}{2}\sum_{k=1}^m 2^k a_{2^k} \le \sum_{n=2}^{2^{m+1}-1} a_n \le \sum_{k=0}^m 2^k a_{2^k}.$$
+> 2. Áp dụng ngưng tụ lần 1: $2^k \frac{1}{2^k (k\ln 2) (\ln(k\ln 2))^p} \asymp \frac{1}{k (\ln k)^p}$.
+> 3. Áp dụng ngưng tụ lần 2: $2^m \frac{1}{2^m (m\ln 2)^p} \asymp \frac{1}{m^p}$. Chuỗi hội tụ $\iff p > 1$.
+
+### Bài 12 (⭐⭐⭐ — Putnam / Kaczor–Nowak): Định lý Olivier ($a_n \downarrow 0$ và $\sum a_n < \infty \implies n a_n \to 0$)
+**Đề bài**: Cho dãy dương giảm $\{a_n\}$ sao cho $\sum_{n=1}^\infty a_n$ hội tụ. Chứng minh $\lim_{n \to \infty} n a_n = 0$. Nêu phản ví dụ nếu bỏ giả thiết dãy giảm.
+
+> [!hint]- Hướng dẫn
+> 1. Theo tiêu chuẩn Cauchy cho chuỗi hội tụ, với mọi $\varepsilon > 0$ tồn tại $N$ sao cho $\sum_{k=m+1}^{2m} a_k < \varepsilon$ với mọi $m \ge N$.
+> 2. Vì $\{a_n\}$ giảm, $m a_{2m} \le \sum_{k=m+1}^{2m} a_k < \varepsilon \implies 2m a_{2m} < 2\varepsilon$. Tương tự $(2m+1)a_{2m+1} \le 3m a_{2m} < 3\varepsilon$. Vậy $n a_n \to 0$.
+> 3. **Phản ví dụ khi không giảm**: $a_n = \frac{1}{n}$ nếu $n = k^2$ (số chính phương) và $a_n = 0$ nếu ngược lại. Khi đó $\sum a_n = \sum \frac{1}{k^2} < \infty$, nhưng $n a_n = 1$ với mọi $n = k^2$.
+
+### Bài 13 (⭐⭐⭐⭐ — Putnam 1999 / Kaczor–Nowak): Định lý Abel–Dini cho chuỗi phân kỳ $\sum \frac{a_n}{S_n}$ và $\sum \frac{a_n}{S_n^2}$
+**Đề bài**: Cho dãy số dương $a_n > 0$ sao cho $\sum_{n=1}^\infty a_n = +\infty$, và đặt $S_n = a_1 + \dots + a_n$. Chứng minh: (a) $\sum_{n=1}^\infty \frac{a_n}{S_n} = +\infty$; (b) $\sum_{n=1}^\infty \frac{a_n}{S_n^2} < +\infty$.
+
+> [!hint]- Hướng dẫn
+> 1. (a) Với mọi $m > n$, $\sum_{k=n+1}^m \frac{a_k}{S_k} \ge \frac{1}{S_m}\sum_{k=n+1}^m a_k = \frac{S_m - S_n}{S_m} = 1 - \frac{S_n}{S_m}$. Do $S_m \to \infty$, với mọi $n$ chọn $m$ đủ lớn để $S_m \ge 2 S_n$, suy ra $\sum_{k=n+1}^m \frac{a_k}{S_k} \ge \frac{1}{2}$, vi phạm tiêu chuẩn Cauchy $\implies$ phân kỳ!
+> 2. (b) Với $n \ge 2$, $\frac{a_n}{S_n^2} = \frac{S_n - S_{n-1}}{S_n^2} \le \frac{S_n - S_{n-1}}{S_{n-1} S_n} = \frac{1}{S_{n-1}} - \frac{1}{S_n}$. Tổng rút gọn bị chặn bởi $\frac{1}{S_1}$, nên hội tụ!
+
+### Bài 14 (⭐⭐⭐⭐ — Rudin): Định lý sắp xếp lại chuỗi của Riemann (Riemann Rearrangement)
+**Đề bài**: Xét chuỗi điều hòa đan dấu $\sum_{n=1}^\infty \frac{(-1)^{n-1}}{n} = \ln 2$. Tính tổng mới khi sắp xếp lại theo quy luật cứ $1$ số hạng dương rồi đến $2$ số hạng âm: $1 - \frac{1}{2} - \frac{1}{4} + \frac{1}{3} - \frac{1}{6} - \frac{1}{8} + \dots$
+
+> [!hint]- Hướng dẫn
+> 1. Nhóm mỗi bộ $3$ số hạng liên tiếp: $\left(\frac{1}{2k-1} - \frac{1}{4k-2} - \frac{1}{4k}\right) = \frac{1}{2}\left(\frac{1}{2k-1} - \frac{1}{2k}\right)$.
+> 2. Tổng riêng $3N$ số hạng đầu chính là:
+> $$S_{3N} = \frac{1}{2} \sum_{k=1}^N \left(\frac{1}{2k-1} - \frac{1}{2k}\right) = \frac{1}{2} \sum_{j=1}^{2N} \frac{(-1)^{j-1}}{j} \xrightarrow{N\to\infty} \frac{1}{2}\ln 2.$$
+> 3. Vì số hạng tổng quát tiến về $0$, $S_{3N+1}$ và $S_{3N+2}$ cũng cùng hội tụ về $\frac{1}{2}\ln 2$ (bằng đúng một nửa tổng gốc!).
+
+### Bài 15 (⭐⭐⭐⭐ — IMC 2012 / Putnam): Chuỗi các số không chứa chữ số 9 (Chuỗi Kempner)
+**Đề bài**: Gọi $A$ là tập tất cả các số nguyên dương không chứa chữ số $9$ trong biểu diễn thập phân. Chứng minh chuỗi $\sum_{n \in A} \frac{1}{n}$ **hội tụ**.
+
+> [!hint]- Hướng dẫn
+> 1. Đếm số phần tử của $A$ có đúng $k$ chữ số ($k \ge 1$): chữ số đầu có $8$ cách chọn ($1..8$), mỗi chữ số trong $k-1$ vị trí sau có $9$ cách chọn ($0..8$). Vậy có đúng $8 \cdot 9^{k-1}$ số như vậy.
+> 2. Mỗi số có $k$ chữ số đều $\ge 10^{k-1}$, nên nghịch đảo của nó $\le \frac{1}{10^{k-1}}$.
+> 3. Do đó $\sum_{n \in A} \frac{1}{n} \le \sum_{k=1}^\infty 8 \cdot 9^{k-1} \cdot \frac{1}{10^{k-1}} = 8 \sum_{k=1}^\infty \left(\frac{9}{10}\right)^{k-1} = 8 \cdot 10 = 80 < \infty$.
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Kiểu bài toán | Dấu hiệu đặc trưng | Tiêu chuẩn ưu tiên áp dụng |

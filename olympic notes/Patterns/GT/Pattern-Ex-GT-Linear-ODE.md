@@ -247,6 +247,49 @@ $$ W(x) = W(x_0) \exp\left( -\int_{x_0}^x p(t) dt \right) $$
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (CODDINGTON–LEVINSON, BERKELEY, PUTNAM & IMC)
+
+### Bài 11 (⭐⭐⭐ — Berkeley): Hệ nghiệm cơ bản và Công thức Abel cho Wronskian
+**Đề bài**: Cho $y_1, y_2$ là hai nghiệm của $y'' + p(x)y' + q(x)y = 0$ trên $(a, b)$. (a) Chứng minh $W(x) = y_1 y_2' - y_1' y_2$ thỏa $W'(x) + p(x)W(x) = 0$, suy ra $W(x) = W(x_0) \exp\left(-\int_{x_0}^x p(t)\,dt\right)$. (b) Biết $y_1(x) = x$ là một nghiệm của $x^2 y'' - x(x+2)y' + (x+2)y = 0$ ($x > 0$), tìm nghiệm tổng quát.
+
+> [!hint]- Hướng dẫn
+> 1. (a) Lấy đạo hàm: $W' = y_1 y_2'' - y_1'' y_2 = y_1(-p y_2' - q y_2) - (-p y_1' - q y_1)y_2 = -p(y_1 y_2' - y_1' y_2) = -p W$. Giải ODE bậc 1 cho công thức Abel.
+> 2. (b) Chuẩn hóa $y'' - \left(1 + \frac{2}{x}\right)y' + \frac{x+2}{x^2}y = 0$, nên $p(x) = -1 - \frac{2}{x} \implies W(x) = C x^2 e^x$.
+> 3. Từ $x y_2' - y_2 = x^2 e^x \implies \left(\frac{y_2}{x}\right)' = e^x \implies y_2 = x e^x$. Nghiệm tổng quát: $y(x) = C_1 x + C_2 x e^x$.
+
+### Bài 12 (⭐⭐⭐ — Putnam): Phương trình dao động điều hòa tắt dần và tính bị chặn nghiệm
+**Đề bài**: Cho $y(t)$ là nghiệm của $y'' + a(t) y' + y = 0$ trên $[0, \infty)$ với $a(t) \ge 0$ liên tục. Chứng minh $y(t)$ và $y'(t)$ đều bị chặn trên $[0, \infty)$.
+
+> [!hint]- Hướng dẫn
+> 1. Xét hàm năng lượng Lyapunov $E(t) = \frac{1}{2}\left(y(t)^2 + y'(t)^2\right)$.
+> 2. Lấy đạo hàm: $E'(t) = y y' + y' y'' = y'(y + y'') = -a(t)(y'(t))^2 \le 0$.
+> 3. Do đó $E(t) \le E(0)$ với mọi $t \ge 0$, suy ra $|y(t)| \le \sqrt{2E(0)}$ và $|y'(t)| \le \sqrt{2E(0)}$.
+
+### Bài 13 (⭐⭐⭐⭐ — Berkeley): Nghiệm tuần hoàn duy nhất của $y' + a y = f(t)$ ($a \ne 0$)
+**Đề bài**: Cho $a \ne 0$ và $f: \mathbb{R} \to \mathbb{R}$ liên tục, tuần hoàn chu kỳ $T > 0$. Chứng minh phương trình $y' + a y = f(t)$ có duy nhất một nghiệm tuần hoàn chu kỳ $T$ và viết công thức tường minh của nó.
+
+> [!hint]- Hướng dẫn
+> 1. Nghiệm tổng quát là $y(t) = e^{-at}\left(y(0) + \int_0^t e^{as} f(s)\,ds\right)$.
+> 2. Điều kiện tuần hoàn $y(T) = y(0)$ (vì $f$ tuần hoàn $T$, điều kiện này tương đương $y(t+T) \equiv y(t)$ theo tính duy nhất nghiệm Cauchy) cho:
+> $$y(0) = e^{-aT}\left(y(0) + \int_0^T e^{as} f(s)\,ds\right) \iff y(0) = \frac{1}{e^{aT} - 1} \int_0^T e^{as} f(s)\,ds.$$
+> 3. Vì $a \ne 0$ nên $e^{aT} - 1 \ne 0$, giá trị $y(0)$ xác định duy nhất.
+
+### Bài 14 (⭐⭐⭐⭐ — IMC 2016): Tính giới hạn $\lim_{t \to \infty} y(t)$ từ $y'' + 2y' + y = f(t)$ khi $f(t) \to L$
+**Đề bài**: Cho $f \in C[0, \infty)$ thỏa $\lim_{t \to \infty} f(t) = L$. Chứng minh mọi nghiệm của phương trình $y'' + 3y' + 2y = f(t)$ đều thỏa mãn $\lim_{t \to \infty} y(t) = \frac{L}{2}$.
+
+> [!hint]- Hướng dẫn
+> 1. Phương trình đặc trưng $r^2 + 3r + 2 = (r+1)(r+2) = 0$. Đặt $z = y' + y$, phương trình trở thành $z' + 2z = f(t)$.
+> 2. Giải $z$: $z(t) = e^{-2t}\left(z(0) + \int_0^t e^{2s} f(s)\,ds\right)$. Dùng L'Hôpital (hoặc tách tích phân theo $\varepsilon$) cho $\frac{\int_0^t e^{2s}f(s)ds}{e^{2t}} \to \frac{L}{2}$, suy ra $z(t) \to \frac{L}{2}$.
+> 3. Lặp lại y hệt cho $y' + y = z(t)$: $y(t) = e^{-t}\left(y(0) + \int_0^t e^s z(s)\,ds\right) \xrightarrow{t\to\infty} \frac{L}{2}$.
+
+### Bài 15 (⭐⭐⭐⭐ — Putnam 1994 / Berkeley): Định lý tách nghiệm Sturm (Sturm Separation Theorem)
+**Đề bài**: Cho $y_1, y_2$ là hai nghiệm độc lập tuyến tính của $y'' + p(x)y' + q(x)y = 0$. Chứng minh giữa hai không điểm liên tiếp bất kỳ của $y_1$ có đúng một không điểm của $y_2$.
+
+> [!hint]- Hướng dẫn
+> 1. Gọi $a < b$ là hai không điểm liên tiếp của $y_1$ ($y_1(a) = y_1(b) = 0$ và $y_1(x) \ne 0$ trên $(a, b)$). Vì $y_1 \not\equiv 0$, $y_1'(a)$ và $y_1'(b)$ đều khác $0$ và **trái dấu nhau**.
+> 2. Theo công thức Abel, Wronskian $W(x) = y_1(x)y_2'(x) - y_1'(x)y_2(x)$ không đổi dấu trên $[a, b]$.
+> 3. Tại $a$ và $b$: $W(a) = -y_1'(a)y_2(a)$ và $W(b) = -y_1'(b)y_2(b)$ cùng dấu. Vì $y_1'(a)$ và $y_1'(b)$ trái dấu, bắt buộc $y_2(a)$ và $y_2(b)$ **trái dấu** $\implies y_2$ có ít nhất $1$ không điểm trong $(a, b)$. Nếu $y_2$ có $\ge 2$ không điểm trong $(a, b)$, đổi vai trò $y_1, y_2$ suy ra $y_1$ phải có thêm không điểm trong $(a, b)$, mâu thuẫn!
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Kiểu bài toán | Phương pháp áp dụng chính | Kỹ năng biến đổi mấu chốt |

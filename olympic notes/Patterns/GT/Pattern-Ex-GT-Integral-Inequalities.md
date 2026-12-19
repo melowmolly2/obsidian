@@ -237,6 +237,53 @@ $$ \int_a^b f(x) g(x) dx \ge \left( \int_a^b f(x)^p dx \right)^{1/p} \left( \int
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (PUTNAM, IMC, HARDY–LITTLEWOOD–PÓLYA & BERKELEY)
+
+### Bài 11 (⭐⭐⭐ — Putnam 2003 / IMC): Bất đẳng thức $\int_0^1 f(x)^2\,dx \ge 12\left(\int_0^1 x f(x)\,dx\right)^2$ khi $\int_0^1 f = 0$
+**Đề bài**: Cho $f \in C[0, 1]$ thỏa mãn $\int_0^1 f(x)\,dx = 0$. Chứng minh $\int_0^1 f(x)^2\,dx \ge 12\left(\int_0^1 x f(x)\,dx\right)^2$.
+
+> [!hint]- Hướng dẫn
+> 1. Vì $\int_0^1 f(x)\,dx = 0$, ta được quyền dịch $x$ đi một hằng số $c$ mà không đổi tích phân: $\int_0^1 x f(x)\,dx = \int_0^1 (x - c) f(x)\,dx$.
+> 2. Chọn $c = \frac{1}{2}$ để tối thiểu hóa $\int_0^1 (x - c)^2\,dx$: $\int_0^1 \left(x - \frac{1}{2}\right)^2 dx = \frac{1}{12}$.
+> 3. Áp dụng Cauchy–Schwarz:
+> $$\left(\int_0^1 x f(x)\,dx\right)^2 = \left(\int_0^1 \left(x - \frac{1}{2}\right) f(x)\,dx\right)^2 \le \left(\int_0^1 \left(x - \frac{1}{2}\right)^2 dx\right)\left(\int_0^1 f(x)^2\,dx\right) = \frac{1}{12}\int_0^1 f(x)^2\,dx.$$
+
+### Bài 12 (⭐⭐⭐ — IMC): Bất đẳng thức tích phân với đạo hàm $\left(\int_0^1 f(x)\,dx\right)^2 \le \frac{1}{3}\int_0^1 f'(x)^2\,dx$
+**Đề bài**: Cho $f \in C^1[0, 1]$ thỏa $f(0) = 0$. Chứng minh $\left(\int_0^1 f(x)\,dx\right)^2 \le \frac{1}{3}\int_0^1 f'(x)^2\,dx$ và tìm điều kiện dấu bằng.
+
+> [!hint]- Hướng dẫn
+> 1. Tích phân từng phần (dùng $f(0) = 0$):
+> $$\int_0^1 f(x)\,dx = \left[-(1-x)f(x)\right]_0^1 + \int_0^1 (1-x)f'(x)\,dx = \int_0^1 (1-x)f'(x)\,dx.$$
+> 2. Áp dụng Cauchy–Schwarz:
+> $$\left(\int_0^1 f(x)\,dx\right)^2 \le \left(\int_0^1 (1-x)^2\,dx\right)\left(\int_0^1 f'(x)^2\,dx\right) = \frac{1}{3}\int_0^1 f'(x)^2\,dx.$$
+> 3. Dấu bằng xảy ra $\iff f'(x) = c(1-x) \iff f(x) = c\left(x - \frac{x^2}{2}\right)$.
+
+### Bài 13 (⭐⭐⭐⭐ — Putnam 1998 / IMC): Bất đẳng thức Opial $\int_0^a |f(x) f'(x)|\,dx \le \frac{a}{2} \int_0^a f'(x)^2\,dx$
+**Đề bài**: Cho $f \in C^1[0, a]$ thỏa mãn $f(0) = 0$. Chứng minh $\int_0^a |f(x) f'(x)|\,dx \le \frac{a}{2}\int_0^a f'(x)^2\,dx$. (Nếu thêm $f(a) = 0$, hằng số cải thiện thành $\frac{a}{4}$!).
+
+> [!hint]- Hướng dẫn
+> 1. Đặt $g(x) = \int_0^x |f'(t)|\,dt$. Khi đó $g(0) = 0$, $g'(x) = |f'(x)|$, và $|f(x)| = \left|\int_0^x f'(t)\,dt\right| \le g(x)$.
+> 2. Ta có $\int_0^a |f(x)f'(x)|\,dx \le \int_0^a g(x) g'(x)\,dx = \frac{g(a)^2}{2}$.
+> 3. Áp dụng Cauchy–Schwarz cho $g(a) = \int_0^a 1 \cdot |f'(t)|\,dt$: $g(a)^2 \le a \int_0^a f'(t)^2\,dt$. Thay vào thu được $\frac{a}{2}\int_0^a f'(x)^2\,dx$. (Nếu $f(a)=0$, áp dụng trên $[0, a/2]$ và $[a/2, a]$ rồi cộng lại cho hằng số $\frac{a}{4}$).
+
+### Bài 14 (⭐⭐⭐⭐ — IMC 2015 / Putnam): Bất đẳng thức Steffensen / Grüss cho hai hàm bị chặn
+**Đề bài**: Cho $f, g \in C[a, b]$ thỏa mãn $m \le f(x) \le M$ và $n \le g(x) \le N$ trên $[a, b]$. Chứng minh BĐT Grüss:
+$$\left|\frac{1}{b-a}\int_a^b f(x)g(x)\,dx - \left(\frac{1}{b-a}\int_a^b f(x)\,dx\right)\left(\frac{1}{b-a}\int_a^b g(x)\,dx\right)\right| \le \frac{1}{4}(M - m)(N - n).$$
+
+> [!hint]- Hướng dẫn
+> 1. Đặt $\bar{f} = \frac{1}{b-a}\int_a^b f$, $\bar{g} = \frac{1}{b-a}\int_a^b g$. Vế trái là $\left|\frac{1}{b-a}\int_a^b (f-\bar{f})(g-\bar{g})\,dx\right|$.
+> 2. Theo Cauchy–Schwarz, biểu thức này $\le \sqrt{\operatorname{Var}(f) \cdot \operatorname{Var}(g)}$ với $\operatorname{Var}(f) = \frac{1}{b-a}\int_a^b (f - \bar{f})^2\,dx$.
+> 3. Chứng minh $\operatorname{Var}(f) \le \frac{1}{4}(M - m)^2$: thật vậy, $0 \le (M - f)(f - m) = -(f - \bar{f})^2 + (M - \bar{f})(\bar{f} - m) + (M + m - 2\bar{f})(f - \bar{f})$. Lấy trung bình tích phân thu được $\operatorname{Var}(f) \le (M - \bar{f})(\bar{f} - m) \le \frac{(M - m)^2}{4}$ (theo AM–GM). Tương tự cho $g$.
+
+### Bài 15 (⭐⭐⭐⭐ — Putnam 1995): Bất đẳng thức Young dạng tích phân $\int_0^a f(x)\,dx + \int_0^b f^{-1}(y)\,dy \ge ab$
+**Đề bài**: Cho $f: [0, \infty) \to [0, \infty)$ liên tục, tăng ngặt với $f(0) = 0$ và $\lim_{x\to\infty} f(x) = \infty$. Chứng minh với mọi $a, b \ge 0$:
+$$ab \le \int_0^a f(x)\,dx + \int_0^b f^{-1}(y)\,dy.$$
+
+> [!hint]- Hướng dẫn
+> 1. Xét trường hợp $b \le f(a)$ (trường hợp $b > f(a)$ đối xứng). Đặt $c = f^{-1}(b) \in [0, a]$.
+> 2. Đổi biến $y = f(x)$ trong tích phân thứ hai (hoặc tích phân từng phần bằng Stieltjes / diện tích hình chữ nhật $[0, c] \times [0, b]$): $\int_0^c f(x)\,dx + \int_0^{f(c)} f^{-1}(y)\,dy = c f(c) = cb$.
+> 3. Phần còn lại là $\int_c^a f(x)\,dx \ge \int_c^a f(c)\,dx = (a - c)b$ (vì $f$ tăng). Cộng lại thu được $\int_0^a f(x)\,dx + \int_0^b f^{-1}(y)\,dy \ge cb + (a-c)b = ab$. Dấu bằng $\iff b = f(a)$.
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Kiểu bài toán | Công cụ bất đẳng thức chính | Kỹ năng biến đổi mấu chốt |

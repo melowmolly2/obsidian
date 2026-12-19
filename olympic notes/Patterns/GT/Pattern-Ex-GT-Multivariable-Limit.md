@@ -187,6 +187,49 @@ related:
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (APOSTOL, BERKELEY, PUTNAM & IMC)
+
+### Bài 11 (⭐⭐⭐ — Berkeley): Hàm có giới hạn theo mọi đường thẳng nhưng không có giới hạn tại $(0, 0)$
+**Đề bài**: Khảo sát sự tồn tại giới hạn tại $(0, 0)$ của $f(x, y) = \frac{x^2 y}{x^4 + y^2}$ và $g(x, y) = \frac{x y^2}{x^2 + y^4}$ theo mọi đường thẳng $y = mx$ và theo đường cong parabol.
+
+> [!hint]- Hướng dẫn
+> 1. Với $g(x, y) = \frac{xy^2}{x^2 + y^4}$: dọc theo đường thẳng $y = mx$, $g(x, mx) = \frac{m^2 x^3}{x^2 + m^4 x^4} = \frac{m^2 x}{1 + m^4 x^2} \to 0$ (và dọc $x = 0$ bằng $0$).
+> 2. Tuy nhiên dọc theo parabol $x = y^2$: $g(y^2, y) = \frac{y^4}{y^4 + y^4} = \frac{1}{2} \ne 0$. Vậy $\lim_{(x,y)\to(0,0)} g(x,y)$ không tồn tại!
+
+### Bài 12 (⭐⭐⭐ — Apostol): Tính khả vi Fréchet vs đạo hàm riêng và đạo hàm theo hướng
+**Đề bài**: Xét $f(x, y) = \frac{x^3}{x^2 + y^2}$ nếu $(x, y) \ne (0, 0)$ và $f(0, 0) = 0$. Chứng minh: (a) $f$ liên tục tại $(0, 0)$; (b) $f$ có đạo hàm theo mọi hướng $u = (a, b)$ tại $(0, 0)$; (c) $f$ **không** khả vi tại $(0, 0)$.
+
+> [!hint]- Hướng dẫn
+> 1. (a) $|f(x, y)| \le |x| \to 0 \implies f$ liên tục tại $(0, 0)$.
+> 2. (b) Với $u = (a, b)$ ($a^2 + b^2 = 1$), $D_u f(0, 0) = \lim_{t\to 0} \frac{f(ta, tb) - 0}{t} = \frac{a^3}{a^2 + b^2} = a^3$.
+> 3. (c) Đặc biệt $f_x(0,0) = 1, f_y(0,0) = 0$. Nếu $f$ khả vi tại $(0, 0)$ thì phải có $D_u f(0,0) = \nabla f(0,0) \cdot u = a$, nhưng $a^3 \ne a$ (ví dụ với $a = b = \frac{1}{\sqrt{2}}$), nên $f$ không khả vi tại $(0, 0)$!
+
+### Bài 13 (⭐⭐⭐⭐ — Putnam / Berkeley): Đánh giá giới hạn nhiều biến bằng AM–GM trọng số
+**Đề bài**: Tìm tất cả các số thực $\alpha > 0$ sao cho giới hạn $\lim_{(x, y) \to (0, 0)} \frac{|x|^\alpha |y|^\alpha}{x^2 + y^4}$ tồn tại (bằng $0$).
+
+> [!hint]- Hướng dẫn
+> 1. **Điều kiện cần**: dọc theo đường cong $x = y^2 > 0$, biểu thức trở thành $\frac{y^{2\alpha} y^\alpha}{y^4 + y^4} = \frac{1}{2} y^{3\alpha - 4}$. Để tiến về $0$ khi $y \to 0^+$, bắt buộc $3\alpha - 4 > 0 \iff \alpha > \frac{4}{3}$.
+> 2. **Điều kiện đủ**: với $\alpha > \frac{4}{3}$, dùng AM–GM trọng số $\left(\frac{2}{3}, \frac{1}{3}\right)$:
+> $$x^2 + y^4 = \frac{1}{2}(2x^2) + \frac{1}{2}(2y^4) \ge \left(x^2\right)^{2/3}\left(y^4\right)^{1/3} = |x|^{4/3}|y|^{4/3}$$
+> (chính xác hơn theo AM–GM $a + b \ge \left(\frac{a}{2/3}\right)^{2/3}\left(\frac{b}{1/3}\right)^{1/3} = c |x|^{4/3}|y|^{4/3}$).
+> 3. Khi đó $0 \le \frac{|x|^\alpha |y|^\alpha}{x^2 + y^4} \le \frac{1}{c} |x|^{\alpha - 4/3} |y|^{\alpha - 4/3} \to 0$. Vậy $\alpha > \frac{4}{3}$.
+
+### Bài 14 (⭐⭐⭐⭐ — IMC): Phản ví dụ Định lý Schwarz ($f_{xy}(0,0) \ne f_{yx}(0,0)$)
+**Đề bài**: Cho $f(x, y) = xy \frac{x^2 - y^2}{x^2 + y^2}$ với $(x, y) \ne (0, 0)$ và $f(0, 0) = 0$. Tính $f_{xy}(0, 0)$ và $f_{yx}(0, 0)$ rồi giải thích tại sao chúng khác nhau.
+
+> [!hint]- Hướng dẫn
+> 1. Với $y \ne 0$: $f_x(0, y) = \lim_{h \to 0} \frac{f(h, y) - 0}{h} = y \frac{-y^2}{y^2} = -y$, còn $f_x(0, 0) = 0$. Suy ra $f_{xy}(0, 0) = \lim_{y\to 0} \frac{f_x(0, y) - 0}{y} = -1$.
+> 2. Vì $f(y, x) = -f(x, y)$, đổi vai trò $x, y$ cho $f_y(x, 0) = x \implies f_{yx}(0, 0) = +1 \ne -1$.
+> 3. Điều này không mâu thuẫn định lý Schwarz vì $f_{xy}$ và $f_{yx}$ không liên tục tại $(0, 0)$.
+
+### Bài 15 (⭐⭐⭐⭐ — Berkeley): Giới hạn tại vô cực của hàm đa thức hai biến $\frac{x^2 y^2}{x^4 + y^4 + x^2 + y^2}$
+**Đề bài**: Tìm tập tất cả các giá trị giới hạn (cluster points) khi $\|(x, y)\| \to \infty$ của $f(x, y) = \frac{x^2 y^2}{x^4 + y^4 + x^2 + y^2}$, từ đó kết luận giới hạn tại $\infty$ có tồn tại không.
+
+> [!hint]- Hướng dẫn
+> 1. Chặn trên: $0 \le f(x, y) \le \frac{x^2 y^2}{x^4 + y^4} \le \frac{1}{2}$ (theo AM–GM $x^4 + y^4 \ge 2x^2y^2$).
+> 2. Dọc theo tia $y = kx$ ($x \to +\infty$): $f(x, kx) = \frac{k^2 x^4}{(1 + k^4)x^4 + (1 + k^2)x^2} \to \frac{k^2}{1 + k^4}$.
+> 3. Khi $k$ chạy từ $0$ đến $1$, $\frac{k^2}{1+k^4}$ quét hết đoạn $\left[0, \frac{1}{2}\right]$. Vậy tập giới hạn là $\left[0, \frac{1}{2}\right]$ và giới hạn tại $\infty$ không tồn tại.
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Dạng bài toán | Phương pháp giải quyết chính | Kỹ năng biến đổi mấu chốt |

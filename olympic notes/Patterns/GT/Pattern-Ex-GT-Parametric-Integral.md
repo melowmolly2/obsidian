@@ -204,6 +204,53 @@ related:
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (PUTNAM, IMC, KACZOR–NOWAK & FEYNMAN)
+
+### Bài 11 (⭐⭐⭐ — Feynman / Putnam): Tích phân $I(a) = \int_0^\pi \ln(1 - 2a\cos x + a^2)\,dx$
+**Đề bài**: Tính $I(a) = \int_0^\pi \ln(1 - 2a\cos x + a^2)\,dx$ với mọi $a \in \mathbb{R} \setminus \{\pm 1\}$ bằng đạo hàm dưới dấu tích phân (hoặc mẹo nhân đôi góc).
+
+> [!hint]- Hướng dẫn
+> 1. **Cách Feynman**: Với $|a| < 1$, lấy đạo hàm theo $a$:
+> $$I'(a) = \int_0^\pi \frac{2a - 2\cos x}{1 - 2a\cos x + a^2}\,dx = \frac{1}{a}\int_0^\pi \left(1 - \frac{1 - a^2}{1 - 2a\cos x + a^2}\right)dx.$$
+> 2. Biết tích phân nhân Poisson $\int_0^\pi \frac{1 - a^2}{1 - 2a\cos x + a^2}\,dx = \pi$ (với $|a| < 1$), suy ra $I'(a) = \frac{1}{a}(\pi - \pi) = 0$. Vì $I(0) = 0$, ta có $I(a) = 0$ với mọi $|a| < 1$.
+> 3. Với $|a| > 1$, đặt $a = 1/b$ ($|b| < 1$): $\ln(1 - 2a\cos x + a^2) = 2\ln|a| + \ln(1 - 2b\cos x + b^2)$, nên $I(a) = 2\pi\ln|a| + I(b) = 2\pi\ln|a|$.
+
+### Bài 12 (⭐⭐⭐ — Putnam / Berkeley): Tích phân Gauss có dịch tần số $\int_{-\infty}^\infty e^{-x^2}\cos(tx)\,dx$
+**Đề bài**: Tính $I(t) = \int_{-\infty}^\infty e^{-x^2}\cos(tx)\,dx$ ($t \in \mathbb{R}$) bằng cách thiết lập phương trình vi phân cấp 1 cho $I(t)$.
+
+> [!hint]- Hướng dẫn
+> 1. Đạo hàm dưới dấu tích phân (hợp lệ vì $|-x e^{-x^2}\sin(tx)| \le |x|e^{-x^2} \in L^1(\mathbb{R})$):
+> $$I'(t) = -\int_{-\infty}^\infty x e^{-x^2} \sin(tx)\,dx.$$
+> 2. Tích phân từng phần với $u = \sin(tx), dv = -x e^{-x^2}dx \implies v = \frac{1}{2}e^{-x^2}$:
+> $$I'(t) = \left[\frac{1}{2}e^{-x^2}\sin(tx)\right]_{-\infty}^\infty - \frac{t}{2}\int_{-\infty}^\infty e^{-x^2}\cos(tx)\,dx = -\frac{t}{2} I(t).$$
+> 3. Giải ODE với $I(0) = \int_{-\infty}^\infty e^{-x^2}\,dx = \sqrt{\pi}$ thu được $I(t) = \sqrt{\pi}\,e^{-t^2/4}$.
+
+### Bài 13 (⭐⭐⭐⭐ — IMC / Kaczor–Nowak): Tích phân $\int_0^\infty e^{-a x^2 - b/x^2}\,dx$ ($a, b > 0$)
+**Đề bài**: Với $a, b > 0$, tính $J(a, b) = \int_0^\infty e^{-a x^2 - \frac{b}{x^2}}\,dx$.
+
+> [!hint]- Hướng dẫn
+> 1. Đổi biến $u = \sqrt{a}\,x$ đưa về $J(a, b) = \frac{1}{\sqrt{a}} F(\sqrt{ab})$ với $F(c) = \int_0^\infty e^{-u^2 - c^2/u^2}\,du$ ($c > 0$).
+> 2. Lấy đạo hàm theo $c$: $F'(c) = -2c \int_0^\infty \frac{1}{u^2} e^{-u^2 - c^2/u^2}\,du$.
+> 3. Đổi biến $v = \frac{c}{u}$ ($dv = -\frac{c}{u^2}du$): $F'(c) = -2\int_0^\infty e^{-c^2/v^2 - v^2}\,dv = -2 F(c)$.
+> 4. Giải ODE $F'(c) = -2F(c)$ với $F(0^+) = \frac{\sqrt{\pi}}{2}$ cho $F(c) = \frac{\sqrt{\pi}}{2}e^{-2c}$. Vậy $J(a, b) = \frac{1}{2}\sqrt{\frac{\pi}{a}}\,e^{-2\sqrt{ab}}$.
+
+### Bài 14 (⭐⭐⭐⭐ — Putnam 1992 / Feynman): Tích phân $\int_0^1 \frac{x^b - x^a}{\ln x}\,dx$ và mở rộng $\int_0^\infty \frac{e^{-ax} - e^{-bx}}{x}\cos(tx)\,dx$
+**Đề bài**: Với $a, b > 0$ và $t \in \mathbb{R}$, tính $K(a, b, t) = \int_0^\infty \frac{e^{-ax} - e^{-bx}}{x}\cos(tx)\,dx$.
+
+> [!hint]- Hướng dẫn
+> 1. Viết $\frac{e^{-ax} - e^{-bx}}{x} = \int_a^b e^{-ux}\,du$ và đổi thứ tự tích phân (Fubini hợp lệ vì $|e^{-ux}\cos(tx)| \le e^{-ux}$ khả tích trên $[a, b] \times [0, \infty)$):
+> $$K(a, b, t) = \int_a^b \left(\int_0^\infty e^{-ux}\cos(tx)\,dx\right)du = \int_a^b \frac{u}{u^2 + t^2}\,du.$$
+> 2. Tính tích phân cơ bản thu được $K(a, b, t) = \frac{1}{2}\ln\left(\frac{b^2 + t^2}{a^2 + t^2}\right)$.
+
+### Bài 15 (⭐⭐⭐⭐ — IMC 2014): Tích phân Ahmed / $\int_0^\infty \frac{\arctan(ax) - \arctan(bx)}{x}\,dx$
+**Đề bài**: Cho $a, b > 0$. Tính $I(a, b) = \int_0^\infty \frac{\arctan(ax) - \arctan(bx)}{x}\,dx$.
+
+> [!hint]- Hướng dẫn
+> 1. Xem $I(a, b)$ là hàm theo $a$ (cố định $b$) và lấy đạo hàm dưới dấu tích phân (hoặc viết $\arctan(ax) - \arctan(bx) = \int_b^a \frac{x}{1 + u^2 x^2}\,du$):
+> $$I(a, b) = \int_0^\infty \int_b^a \frac{1}{1 + u^2 x^2}\,du\,dx = \int_b^a \left(\int_0^\infty \frac{dx}{1 + u^2 x^2}\right)du.$$
+> 2. Tích phân trong bằng $\frac{1}{u}\left[\arctan(ux)\right]_0^\infty = \frac{\pi}{2u}$.
+> 3. Do đó $I(a, b) = \frac{\pi}{2}\int_b^a \frac{du}{u} = \frac{\pi}{2}\ln\left(\frac{a}{b}\right)$ (đây cũng là một trường hợp đặc biệt của tích phân Frullani!).
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Kiểu bài toán | Kỹ thuật chèn tham số chính | Biến đổi then chốt |

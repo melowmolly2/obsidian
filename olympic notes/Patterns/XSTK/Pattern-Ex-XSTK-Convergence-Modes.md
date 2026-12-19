@@ -156,6 +156,51 @@ related:
 
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (DURRETT, BILLINGSLEY, BERKELEY & IMC)
+
+### Bài 11 (⭐⭐⭐ — Durrett): Hội tụ theo phân phối về hằng số $\iff$ Hội tụ theo xác suất
+**Đề bài**: Chứng minh nếu $X_n \xrightarrow{d} c$ (trong đó $c \in \mathbb{R}$ là hằng số tất định), thì $X_n \xrightarrow{P} c$. Cho ví dụ chứng tỏ điều này sai nếu giới hạn $X$ không phải hằng số.
+
+> [!hint]- Hướng dẫn
+> 1. Với mọi $\varepsilon > 0$, hàm phân phối $F_c(x) = \mathbf{1}_{x \ge c}$ liên tục tại $c - \varepsilon$ và $c + \varepsilon$.
+> 2. Theo định nghĩa hội tụ theo phân phối: $F_{X_n}(c - \varepsilon) \to F_c(c - \varepsilon) = 0$ và $F_{X_n}(c + \varepsilon) \to F_c(c + \varepsilon) = 1$.
+> 3. Do đó $\mathbb{P}(|X_n - c| > \varepsilon) \le \mathbb{P}(X_n \le c - \varepsilon) + \mathbb{P}(X_n > c + \varepsilon) = F_{X_n}(c-\varepsilon) + (1 - F_{X_n}(c+\varepsilon)) \to 0 \implies X_n \xrightarrow{P} c$.
+> 4. **Phản ví dụ**: lấy $X \sim \operatorname{Bernoulli}(1/2)$ và $X_n = 1 - X$ với mọi $n$. Khi đó $X_n \stackrel{d}{=} X$ nên $X_n \xrightarrow{d} X$, nhưng $|X_n - X| = |1 - 2X| \equiv 1$, nên $X_n \not\xrightarrow{P} X$!
+
+### Bài 12 (⭐⭐⭐ — Durrett): So sánh hội tụ $L^2$, theo xác suất và hầu chắc chắn
+**Đề bài**: Cho dãy biến ngẫu nhiên độc lập $\{X_n\}$ với $\mathbb{P}(X_n = n) = \frac{1}{n^2}$ và $\mathbb{P}(X_n = 0) = 1 - \frac{1}{n^2}$. Xét sự hội tụ của $X_n$ về $0$ theo bốn chế độ: hầu chắc chắn (a.s.), theo xác suất ($P$), trong $L^1$, và trong $L^2$.
+
+> [!hint]- Hướng dẫn
+> 1. **Hầu chắc chắn (a.s.)**: $\sum_{n=1}^\infty \mathbb{P}(X_n \ne 0) = \sum_{n=1}^\infty \frac{1}{n^2} < \infty$. Theo Borel–Cantelli 1, $\mathbb{P}(X_n \ne 0 \text{ i.o.}) = 0 \implies X_n \xrightarrow{\text{a.s.}} 0$ (kéo theo $X_n \xrightarrow{P} 0$).
+> 2. **Trong $L^1$**: $\mathbb{E}[|X_n|] = n \cdot \frac{1}{n^2} = \frac{1}{n} \to 0 \implies X_n \xrightarrow{L^1} 0$.
+> 3. **Trong $L^2$**: $\mathbb{E}[X_n^2] = n^2 \cdot \frac{1}{n^2} = 1 \not\to 0 \implies X_n$ **không** hội tụ trong $L^2$!
+
+### Bài 13 (⭐⭐⭐⭐ — Billingsley): Định lý liên tục Lévy chứng minh luật Poisson từ Nhị thức
+**Đề bài**: Cho $X_n \sim \operatorname{Bin}(n, p_n)$ với $n p_n \to \lambda > 0$. Dùng hàm đặc trưng $\varphi_{X_n}(t)$ và Định lý liên tục Lévy, chứng minh $X_n \xrightarrow{d} \operatorname{Poisson}(\lambda)$.
+
+> [!hint]- Hướng dẫn
+> 1. Hàm đặc trưng của $X_n \sim \operatorname{Bin}(n, p_n)$ là $\varphi_{X_n}(t) = \left(1 - p_n + p_n e^{it}\right)^n = \left(1 + \frac{n p_n (e^{it} - 1)}{n}\right)^n$.
+> 2. Khi $n \to \infty$, vì $n p_n \to \lambda$, ta có $\varphi_{X_n}(t) \to \exp\left(\lambda(e^{it} - 1)\right)$ với mọi $t \in \mathbb{R}$.
+> 3. Nhận ra $\varphi(t) = e^{\lambda(e^{it} - 1)}$ là hàm đặc trưng của phân phối $\operatorname{Poisson}(\lambda)$ (liên tục tại $t = 0$). Theo Định lý liên tục Lévy, $X_n \xrightarrow{d} \operatorname{Poisson}(\lambda)$.
+
+### Bài 14 (⭐⭐⭐⭐ — Durrett / Berkeley): Phương pháp Delta (Delta Method) từ CLT
+**Đề bài**: Cho $X_1, X_2, \dots$ i.i.d. có $\mathbb{E}[X_1] = \mu > 0$ và $\operatorname{Var}(X_1) = \sigma^2 \in (0, \infty)$. Đặt $\bar{X}_n = \frac{1}{n}\sum_{i=1}^n X_i$. Tìm phân phối giới hạn của $\sqrt{n}(\bar{X}_n^2 - \mu^2)$ và $\sqrt{n}(\ln \bar{X}_n - \ln \mu)$ khi $n \to \infty$.
+
+> [!hint]- Hướng dẫn
+> 1. Theo CLT, $\sqrt{n}(\bar{X}_n - \mu) \xrightarrow{d} \mathcal{N}(0, \sigma^2)$, và theo LLN, $\bar{X}_n \xrightarrow{P} \mu$.
+> 2. **Với $g(x) = x^2$**: $\sqrt{n}(\bar{X}_n^2 - \mu^2) = (\bar{X}_n + \mu) \cdot \sqrt{n}(\bar{X}_n - \mu)$. Vì $\bar{X}_n + \mu \xrightarrow{P} 2\mu$, theo Định lý Slutsky, biểu thức hội tụ theo phân phối về $\mathcal{N}(0, 4\mu^2 \sigma^2)$.
+> 3. **Với $g(x) = \ln x$** (Delta Method $g'(\mu) = 1/\mu$): dùng Taylor $\ln \bar{X}_n - \ln \mu = \frac{1}{\xi_n}(\bar{X}_n - \mu)$ với $\xi_n$ giữa $\bar{X}_n$ và $\mu \implies \frac{1}{\xi_n} \xrightarrow{P} \frac{1}{\mu}$. Theo Slutsky, $\sqrt{n}(\ln\bar{X}_n - \ln\mu) \xrightarrow{d} \mathcal{N}(0, \sigma^2/\mu^2)$.
+
+### Bài 15 (⭐⭐⭐⭐ — IMC / Durrett): Luật số lớn mạnh (SLLN) với điều kiện moment bậc 4 hữu hạn
+**Đề bài**: Cho $X_1, X_2, \dots$ i.i.d. với $\mathbb{E}[X_1] = 0$ và $\mathbb{E}[X_1^4] = C < \infty$. Đặt $S_n = X_1 + \dots + X_n$. Chứng minh $\mathbb{E}[S_n^4] \le K n^2$, rồi dùng BĐT Markov và Borel–Cantelli suy ra $\frac{S_n}{n} \xrightarrow{\text{a.s.}} 0$.
+
+> [!hint]- Hướng dẫn
+> 1. Khai triển $S_n^4 = \left(\sum_{i=1}^n X_i\right)^4$: mọi số hạng chứa lũy thừa bậc $1$ của một biến độc lập (dạng $X_i^3 X_j, X_i^2 X_j X_k, X_i X_j X_k X_l$) đều có kỳ vọng bằng $0$ vì $\mathbb{E}[X_i] = 0$.
+> 2. Chỉ còn lại $n$ số hạng $X_i^4$ và $3n(n-1)$ số hạng $X_i^2 X_j^2$ ($i \ne j$), nên:
+> $$\mathbb{E}[S_n^4] = n \mathbb{E}[X_1^4] + 3n(n-1)(\mathbb{E}[X_1^2])^2 \le 3C n^2$$
+> (dùng $(\mathbb{E}[X_1^2])^2 \le \mathbb{E}[X_1^4] = C$).
+> 3. Theo BĐT Markov bậc $4$: với mọi $\varepsilon > 0$, $\mathbb{P}(|S_n/n| \ge \varepsilon) \le \frac{\mathbb{E}[S_n^4]}{\varepsilon^4 n^4} \le \frac{3C}{\varepsilon^4 n^2}$. Vì $\sum \frac{1}{n^2} < \infty$, theo Borel–Cantelli 1 suy ra $\frac{S_n}{n} \xrightarrow{\text{a.s.}} 0$.
+
 ## 3. PHÂN TÍCH SAI LẬM (Mistake Patterns)
 
 | Bài | Lỗi sai | Nguyên nhân gốc | Cách khắc phục | Đã ôn lại? |

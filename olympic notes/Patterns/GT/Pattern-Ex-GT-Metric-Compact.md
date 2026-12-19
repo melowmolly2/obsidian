@@ -211,6 +211,47 @@ $$ \lim_{N \to \infty} \sup_{x \in K} \sum_{k=N}^\infty x_k^2 = 0 $$
 >
 ---
 
+## 2B. BÀI TẬP MỞ RỘNG (RUDIN, MUNKRES, BERKELEY & IMC)
+
+### Bài 11 (⭐⭐⭐ — Rudin / Berkeley): Định lý các tập đóng lồng nhau Cantor và phản ví dụ thiếu giả thiết
+**Đề bài**: Cho $(X, d)$ là không gian metric đầy đủ và $F_1 \supseteq F_2 \supseteq \dots$ là dãy tập đóng khác rỗng có $\operatorname{diam}(F_n) \to 0$. Chứng minh $\bigcap_{n=1}^\infty F_n$ gồm đúng $1$ điểm. Nêu phản ví dụ khi bỏ giả thiết $\operatorname{diam}(F_n) \to 0$.
+
+> [!hint]- Hướng dẫn
+> 1. Chọn $x_n \in F_n$. Với $m > n$, $x_m, x_n \in F_n \implies d(x_m, x_n) \le \operatorname{diam}(F_n) \to 0$, nên $\{x_n\}$ là dãy Cauchy.
+> 2. Do $X$ đầy đủ, $x_n \to x^*$. Vì $F_n$ đóng và chứa đuôi $\{x_m\}_{m \ge n}$, ta có $x^* \in F_n$ với mọi $n \implies x^* \in \bigcap F_n$. Nếu $y^* \in \bigcap F_n$ thì $d(x^*, y^*) \le \operatorname{diam}(F_n) \to 0 \implies y^* = x^*$.
+> 3. **Phản ví dụ**: trên $\mathbb{R}$, $F_n = [n, +\infty)$ đóng, khác rỗng, lồng nhau nhưng $\operatorname{diam}(F_n) = \infty$ và $\bigcap_{n=1}^\infty F_n = \emptyset$.
+
+### Bài 12 (⭐⭐⭐ — Rudin): Tập compact $\iff$ Đầy đủ và hoàn toàn bị chặn (Totally Bounded)
+**Đề bài**: Chứng minh không gian metric $(X, d)$ là compact khi và chỉ khi $X$ đầy đủ và hoàn toàn bị chặn (mọi $\varepsilon > 0$ đều phủ được bởi hữu hạn hình cầu bán kính $\varepsilon$).
+
+> [!hint]- Hướng dẫn
+> 1. ($\Rightarrow$) Nếu $X$ compact, mọi dãy Cauchy có dãy con hội tụ nên cả dãy hội tụ ($X$ đầy đủ); phủ mở $\{B(x, \varepsilon)\}_{x \in X}$ có phủ con hữu hạn ($X$ hoàn toàn bị chặn).
+> 2. ($\Leftarrow$) Dùng tương đương compact dãy trong không gian metric: lấy dãy $\{x_n\}$ bất kỳ. Phủ $X$ bằng hữu hạn cầu bán kính $1 \implies$ có 1 cầu $B_1$ chứa vô hạn số hạng (trích dãy con 1). Tiếp tục phủ bằng cầu bán kính $1/2, 1/3, \dots$ rồi trích dãy đường chéo Cantor thu được dãy con Cauchy. Do $X$ đầy đủ, dãy con này hội tụ!
+
+### Bài 13 (⭐⭐⭐⭐ — Berkeley): Ứng dụng Arzelà–Ascoli chứng minh tập tích phân $T(f)(x) = \int_0^x K(x, t) f(t)\,dt$ tương đối compact
+**Đề bài**: Cho $K \in C([0, 1]^2)$ và tập $B = \{f \in C[0, 1] : \|f\|_\infty \le 1\}$. Chứng minh tập ảnh $T(B) = \{Tf : f \in B\}$ với $(Tf)(x) = \int_0^1 K(x, t) f(t)\,dt$ có bao đóng compact trong $(C[0, 1], \|\cdot\|_\infty)$.
+
+> [!hint]- Hướng dẫn
+> 1. **Bị chặn đều**: đặt $M = \max_{[0,1]^2} |K(x, t)|$, khi đó $|(Tf)(x)| \le \int_0^1 M \cdot 1\,dt = M$ với mọi $f \in B, x \in [0, 1]$.
+> 2. **Đồng liên tục (Equicontinuous)**: vì $K$ liên tục trên tập compact $[0, 1]^2$ nên $K$ liên tục đều. Với mọi $\varepsilon > 0$, tồn tại $\delta > 0$ sao cho $|x - y| < \delta \implies |K(x, t) - K(y, t)| < \varepsilon$ với mọi $t \in [0, 1]$.
+> 3. Khi đó $|(Tf)(x) - (Tf)(y)| \le \int_0^1 |K(x, t) - K(y, t)| |f(t)|\,dt < \varepsilon$ với mọi $f \in B$. Theo Định lý Arzelà–Ascoli, $\overline{T(B)}$ compact trong $C[0, 1]$.
+
+### Bài 14 (⭐⭐⭐⭐ — IMC / Rudin): Ánh xạ không co giãn toàn ánh trên không gian metric compact là đẳng cự
+**Đề bài**: Cho $(X, d)$ là không gian metric compact và $f: X \to X$ thỏa mãn $d(f(x), f(y)) \ge d(x, y)$ với mọi $x, y \in X$. Chứng minh $f$ là một phép đẳng cự toàn ánh (tức $d(f(x), f(y)) = d(x, y)$ và $f(X) = X$).
+
+> [!hint]- Hướng dẫn
+> 1. Cố định $x, y \in X$, xét dãy $x_n = f^n(x), y_n = f^n(y)$ và dãy điểm $(x_n, y_n)$ trong không gian compact $X \times X$.
+> 2. Trích dãy con $(x_{n_k}, y_{n_k})$ hội tụ, suy ra với mọi $\varepsilon > 0$ tồn tại $m > n$ sao cho $d(x_m, x_n) < \varepsilon$ và $d(y_m, y_n) < \varepsilon$. Đặt $k = m - n \ge 1$.
+> 3. Do $f$ không giảm khoảng cách, $d(x_k, x_0) \le d(x_m, x_n) < \varepsilon$ và $d(y_k, y_0) < \varepsilon$.
+> 4. Ta có $d(x, y) \le d(f(x), f(y)) \le d(x_k, y_k) \le d(x_k, x) + d(x, y) + d(y, y_k) < d(x, y) + 2\varepsilon$. Cho $\varepsilon \to 0^+$ suy ra $d(f(x), f(y)) = d(x, y)$. Hơn nữa $x_k \in f(X)$ tiến tùy ý gần $x$ mà $f(X)$ compact (đóng), nên $x \in f(X) \implies f$ toàn ánh!
+
+### Bài 15 (⭐⭐⭐⭐ — Berkeley): Không tồn tại ánh xạ đẳng cự từ không gian compact vào tập con thực sự của nó
+**Đề bài**: Cho $(X, d)$ compact và $K \subsetneq X$ là tập con thực sự. Có tồn tại ánh xạ liên tục $f: X \to K$ thỏa $d(f(x), f(y)) \ge d(x, y)$ không? (Hệ quả trực tiếp từ Bài 14, kèm bài toán chuẩn bị cho hình học metric).
+
+> [!hint]- Hướng dẫn
+> 1. Theo Bài 14, mọi ánh xạ $f: X \to X$ thỏa $d(f(x), f(y)) \ge d(x, y)$ trên không gian metric compact đều bắt buộc phải toàn ánh ($f(X) = X$).
+> 2. Do đó không thể có $f(X) \subseteq K \subsetneq X$. (Chú ý: điều này sai nếu $X$ không compact, ví dụ phép dịch $f(x) = x + 1$ đưa $[0, \infty)$ đẳng cự vào $[1, \infty) \subsetneq [0, \infty)$).
+
 ## 3. BẢNG PHÂN LOẠI DẠNG BÀI
 
 | Kiểu bài toán | Định lý / Công cụ áp dụng | Kỹ năng biến đổi mấu chốt |
