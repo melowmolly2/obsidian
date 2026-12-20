@@ -63,7 +63,7 @@ TRIẾT HỌC MÁC – LÊNIN
 | 4 | [[04 - Phép Biện chứng Duy vật]] | 2 nguyên lý, 3 quy luật, 6 cặp phạm trù |
 | 5 | [[05 - Lý luận Nhận thức]] | Con đường nhận thức, tiêu chuẩn thực tiễn |
 | 6 | [[06 - Chức năng Triết học Mác-Lênin]] | Thế giới quan & phương pháp luận |
-| 8 | [[08 - Hình thái Kinh tế Xã hội]] | SXVC, LLSX, QHSX, CSHT, KTTF, 5 hình thái KT–XH |
+| 8 | [[08 - Hình thái Kinh tế Xã hội]] | SXVC, LLSX, QHSX, CSHT, KTTT, 5 hình thái KT–XH |
 | 9 | [[09 - Giai cấp, Nhà nước, Cách mạng]] | Nguồn gốc giai cấp, bản chất nhà nước, cách mạng XH, dân tộc |
 | 10 | [[10 - Con người và Ý thức Xã hội]] | TTXH–YTXH, bản chất con người, tha hóa, quần chúng nhân dân |
 

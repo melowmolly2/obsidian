@@ -52,7 +52,7 @@ graph TD
     C --> C3[6 Cặp phạm trù]
 
     D --> D1[LLSX & QHSX]
-    D --> D2[CSHT & KTTF]
+    D --> D2[CSHT & KTTT]
     D --> D3[Hình thái KT–XH]
     D --> D4[Giai cấp & Nhà nước]
     D --> D5[Con người & Lịch sử]

@@ -82,7 +82,7 @@ aliases:
 
 $$\text{LLSX} \xrightarrow{\text{quyết định}} \text{QHSX} \Rightarrow \text{Phương thức sản xuất}$$
 
-$$\text{CSHT} \xrightarrow{\text{quyết định}} \text{KTTF} \quad \text{(KTTF tác động trở lại)}$$
+$$\text{CSHT} \xrightarrow{\text{quyết định}} \text{KTTT} \quad \text{(KTTT tác động trở lại)}$$
 
 ### Lực lượng sản xuất (LLSX)
 - **Người lao động** + **Tư liệu sản xuất** (công cụ LĐ + đối tượng LĐ)
@@ -126,7 +126,7 @@ $$\text{CSHT} \xrightarrow{\text{quyết định}} \text{KTTF} \quad \text{(KTTF
 | Biện chứng vs Siêu hình | Liên hệ, phát triển, mâu thuẫn | Tách rời, bất biến, không mâu thuẫn |
 | Khả tri vs Bất khả tri | Có thể nhận thức thế giới | Không thể / không thể hoàn toàn |
 | LLSX vs QHSX | Nội dung (quyết định) | Hình thức (bị quyết định) |
-| CSHT vs KTTF | Kinh tế (quyết định) | Pháp lý, chính trị, ý thức (bị quyết định) |
+| CSHT vs KTTT | Kinh tế (quyết định) | Pháp lý, chính trị, ý thức (bị quyết định) |
 | Tồn tại XH vs Ý thức XH | Điều kiện vật chất | Phản ánh TTXH (có độc lập tương đối) |
 
 ---
