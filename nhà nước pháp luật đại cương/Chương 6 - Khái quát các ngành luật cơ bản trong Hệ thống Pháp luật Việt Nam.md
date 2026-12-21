@@ -5,83 +5,278 @@ tags:
   - thl1057
   - bai-6
   - nganh-luat-vn
+updated: 2026-12-21
 ---
 
-# Bài 6 (Chương 6): Khái quát các ngành luật cơ bản tại Việt Nam
+# Bài 6 (Chương 6): Một số ngành luật trong Hệ thống Pháp luật Việt Nam
 
-> [!info] Trạng thái tài liệu trên LMS VNU
-> Theo đề cương `THL1057` trên LMS VNU, **Bài 6** gồm các mục giảng dạy:
-> - `6.1` **Luật Hiến pháp**
-> - `6.2` **Luật Hành chính và Luật Tố tụng hành chính**
-> - `6.3` **Luật Hình sự và Luật Tố tụng hình sự**
-> - `6.4` **Luật Dân sự và Luật Tố tụng dân sự**
-> - Cộng với nội dung tự học có hướng dẫn trong đề cương: **Luật Đất đai & Môi trường**, **Luật Lao động & Kinh doanh**.
+> [!info] Trạng thái đối chiếu với LMS VNU (`21/12/2026`)
+> Đã đối chiếu trực tiếp với toàn bộ **4 bộ slide bài giảng chính thức (`123` trang)** của **Bài 6** (`21/12/2026 – 27/12/2026`) trên LMS VNU (Trường Đại học Luật – ĐHQGHN):
+> - `6.2.1` **Luật Dân sự và Luật Tố tụng dân sự** (`26` slide)
+> - `6.2.2` **Luật Hiến pháp** (`23` slide)
+> - `6.2.3` **Luật Hành chính và Luật Tố tụng hành chính** (`30` slide)
+> - `6.2.4` **Luật Hình sự và Luật Tố tụng hình sự** (`44` slide)
+> - Kèm khung **tự học có hướng dẫn** trong đề cương: *Luật Lao động, Kinh doanh/Thương mại, Đất đai, Môi trường* (mục 5).
 >
-> *Lưu ý: Slide chi tiết của Bài 6 trên LMS VNU theo lịch mở khóa ngày `21/12/2026 00:00`. Phần tóm tắt dưới đây bám sát khung kiến thức chuẩn trong Đề cương `THL1057` và bộ luật hiện hành để học trước.*
+> *Lưu ý cập nhật 2025:* Các slide Bài 6 trên LMS được biên soạn từ năm 2024; với những chỗ slide nhắc tới cấp hành chính/Tòa án cũ (ví dụ `TAND quận`, `huyện M`), ghi chú đã giữ đúng học thuyết bài giảng đồng thời chú thích cập nhật **mô hình chính quyền địa phương 2 cấp** và **`TAND/VKSND khu vực`** ở [[Chương 2 - Kiểu, Hình thức Nhà nước và Bộ máy Nhà nước CHXHCN Việt Nam]] và [[Chương 3 - Nguồn gốc, Bản chất, Thuộc tính và Hệ thống Pháp luật]].
 
 ---
 
-## 1. Luật Hiến pháp
+## Bản đồ tổng quan: Luật công vs Luật tư
 
-- **Vị trí:** Ngành luật chủ đạo, nền tảng trong hệ thống pháp luật Việt Nam.
-- **Đối tượng điều chỉnh:** Các quan hệ xã hội cơ bản và quan trọng nhất về chế độ chính trị, quyền con người/quyền công dân, chế độ kinh tế – xã hội – văn hóa – giáo dục – quốc phòng, và tổ chức hoạt động của bộ máy nhà nước.
-- **Phương pháp điều chỉnh:** Chủ yếu là **xác lập (định hướng), trao quyền, bắt buộc và cấm đoán** mang tính nguyên tắc tối cao.
-- **Nguồn chủ yếu:** Hiến pháp năm 2013 (và các đạo luật về tổ chức bộ máy: Luật Tổ chức Quốc hội, Chính phủ, Chính quyền địa phương 2025, TAND, VKSND...).
+```mermaid
+flowchart LR
+    HT["Hệ thống pháp luật VN (Bài 6)"]
+    LC["Luật công<br/>(Quyền lợi công · Địa vị bất bình đẳng)"]
+    LT["Luật tư<br/>(Quyền lợi tư · Địa vị bình đẳng)"]
+
+    HT --> LC
+    HT --> LT
+    LC --> HP["Luật Hiến pháp"]
+    LC --> HC["Luật Hành chính & TTHC"]
+    LC --> HS["Luật Hình sự & TTHS"]
+    LT --> DS["Luật Dân sự & TTDS"]
+```
 
 ---
 
-## 2. Luật Hành chính & Luật Tố tụng hành chính
+## 1. Luật Hiến pháp *(23 slide)*
+
+### 1.1. Sự cần thiết, Khái niệm, Đối tượng điều chỉnh & Nguồn luật
+- **Sự cần thiết:** Quy định tổ chức và hoạt động của nhà nước nhằm **tránh sự lạm dụng quyền lực nhà nước**.
+- **Khái niệm:** Tổng thể các quy phạm pháp luật điều chỉnh **tổ chức quyền lực nhà nước** và **quyền con người, quyền và nghĩa vụ cơ bản của công dân**.
+- **Đối tượng điều chỉnh (4 nhóm):**
+  1. Nguồn gốc của quyền lực nhà nước.
+  2. Tổ chức, cách thành lập cơ quan nhà nước và mối quan hệ giữa các cơ quan.
+  3. Quyền con người, quyền và nghĩa vụ cơ bản của công dân.
+  4. Cơ sở kinh tế, xã hội *(đối với Hiến pháp một số quốc gia)*.
+- **Phương pháp điều chỉnh:** Xác lập (định hướng), trao quyền, bắt buộc và cấm đoán mang tính nguyên tắc tối cao.
+- **Nguồn luật:**
+  - Tại Việt Nam: **Hiến pháp 2013**, các đạo luật về tổ chức bộ máy nhà nước (Luật Tổ chức Quốc hội, Chính phủ, Chính quyền địa phương, TAND, VKSND...), và một số VBQPPL khác (như Nghị quyết của Quốc hội...).
+  - Ở một số quốc gia: *án lệ của tòa hiến pháp, tập quán hoàng gia...*
+
+### 1.2. Hiến pháp và lịch sử lập hiến
+- **Sơ lược lịch sử lập hiến:** Từ *Magna Carta* (Đại hiến chương) trên thế giới đến lịch sử lập hiến Việt Nam (`1946`, `1959`, `1980`, `1992`, `2013`).
+- **Khái niệm Hiến pháp:** Là **đạo luật gốc** do Quốc hội ban hành, có **giá trị pháp lý cao nhất** trong hệ thống pháp luật Việt Nam; quy định tổ chức và hoạt động của các cơ quan nhà nước, quyền con người, quyền công dân, và những vấn đề cơ bản nhất về chế độ chính trị, chính sách kinh tế – xã hội.
+
+### 1.3. Quyền con người và quyền công dân
+- **Khái niệm quyền con người (3 yếu tố theo slide):**
+  1. Những đảm bảo pháp lý toàn cầu.
+  2. Có tác dụng bảo vệ các cá nhân và các nhóm chống lại những hành động hoặc sự bỏ mặc làm tổn hại đến nhân phẩm.
+  3. Những sự được phép và sự tự do cơ bản của con người.
+- **24 nhóm quyền con người và quyền công dân trong bài giảng (Slides 13–18):**
+  1. Quyền sống
+  2. Quyền bất khả xâm phạm về thân thể
+  3. Quyền bất khả xâm phạm về đời sống riêng tư, bí mật cá nhân và gia đình; quyền bảo vệ danh dự, uy tín; bí mật thư tín, điện thoại, điện tín và thông tin riêng tư khác
+  4. Quyền có nơi ở hợp pháp của công dân và quyền bất khả xâm phạm về chỗ ở của mọi người
+  5. Quyền tự do đi lại và cư trú
+  6. Quyền tự do tín ngưỡng, tôn giáo
+  7. Quyền tự do ngôn luận, báo chí, tiếp cận thông tin, hội họp, lập hội, biểu tình
+  8. Quyền bình đẳng giới
+  9. Quyền bầu cử và ứng cử của công dân
+  10. Quyền tham gia quản lý nhà nước và xã hội của công dân
+  11. Quyền biểu quyết khi Nhà nước tổ chức trưng cầu ý dân
+  12. Quyền khiếu nại, tố cáo của mọi người
+  13. Quyền suy đoán vô tội, được xét xử công bằng; quyền bồi thường thiệt hại vật chất, tinh thần và phục hồi danh dự
+  14. Quyền sở hữu và quyền thừa kế của mọi người
+  15. Quyền tự do kinh doanh của mọi người
+  16. Quyền làm việc, lựa chọn nghề nghiệp, việc làm và nơi làm việc; được hưởng lương, chế độ nghỉ ngơi
+  17. Quyền kết hôn, ly hôn
+  18. Quyền của trẻ em, thanh niên, người cao tuổi
+  19. Quyền được bảo vệ, chăm sóc sức khỏe của mọi người
+  20. Quyền học tập của công dân
+  21. Quyền nghiên cứu khoa học – công nghệ, sáng tạo văn học – nghệ thuật và thụ hưởng lợi ích từ các hoạt động đó
+  22. Quyền hưởng thụ và tiếp cận các giá trị văn hóa của mọi người
+  23. Quyền xác định dân tộc, sử dụng ngôn ngữ mẹ đẻ, lựa chọn ngôn ngữ giao tiếp của công dân
+  24. Quyền được sống trong môi trường trong lành
+
+- **Nguyên tắc thực hiện và bảo vệ quyền con người, quyền công dân (6 nguyên tắc):**
+  1. Quyền con người, quyền công dân **chỉ có thể bị hạn chế theo quy định của luật** trong trường hợp cần thiết vì lý do: quốc phòng, an ninh quốc gia, trật tự – an toàn xã hội, đạo đức xã hội, sức khỏe của cộng đồng.
+  2. Quyền công dân không tách rời nghĩa vụ công dân.
+  3. Mọi người có nghĩa vụ tôn trọng quyền của người khác.
+  4. Công dân có trách nhiệm thực hiện nghĩa vụ đối với Nhà nước và xã hội.
+  5. Việc thực hiện quyền không được xâm phạm lợi ích quốc gia, dân tộc, quyền và lợi ích hợp pháp của người khác.
+  6. Mọi người đều bình đẳng trước pháp luật; không ai bị phân biệt đối xử trong đời sống chính trị, dân sự, kinh tế, văn hóa, xã hội.
+
+- **Ba (3) nghĩa vụ của Nhà nước đối với quyền con người, quyền công dân:**
+  - **Nghĩa vụ tôn trọng** *(cơ quan/công chức không tự ý xâm phạm, ví dụ Điều 22 Hiến pháp về chỗ ở)*
+  - **Nghĩa vụ bảo vệ** *(ngăn chặn, xử lý hành vi xâm phạm trái pháp luật từ chủ thể khác)*
+  - **Nghĩa vụ thực hiện** *(tạo điều kiện, cải thiện đời sống để người dân thụ hưởng quyền thực tế)*
+
+---
+
+## 2. Luật Hành chính & Luật Tố tụng hành chính *(30 slide)*
 
 ### 2.1. Luật Hành chính
-- **Đối tượng điều chỉnh:** Các quan hệ xã hội phát sinh trong **hoạt động quản lý hành chính nhà nước** (chấp hành – điều hành) và quan hệ xử lý vi phạm hành chính.
-- **Phương pháp điều chỉnh đặc trưng:** **Mệnh lệnh – phục tùng** (bất bình đẳng về ý chí giữa cơ quan công quyền nhân danh Nhà nước và đối tượng bị quản lý).
-- **Trọng tâm ôn tập:** Cán bộ – công chức – viên chức; Quyết định hành chính & Hành vi hành chính; Xử phạt vi phạm hành chính (nhớ 5 hình thức chính/bổ sung ở [[Chương 5 - Thực hiện pháp luật, Vi phạm pháp luật và Trách nhiệm pháp lý]]).
+- **Khái niệm & đối tượng điều chỉnh:** Tổng thể các QPPL điều chỉnh các QHXH phát sinh trong tổ chức và hoạt động hành chính của **các cơ quan nhà nước**, hoặc của **các tổ chức xã hội khi được Nhà nước trao quyền thực hiện hoạt động hành chính**.
+- **Phương pháp điều chỉnh đặc trưng:** **Mệnh lệnh – phục tùng** *(bất bình đẳng về ý chí giữa chủ thể công quyền nhân danh Nhà nước và đối tượng quản lý)*.
+  - *Phân biệt tình huống trên slide:* UBND xã ra quyết định cho phép thành lập lớp mẫu giáo tư thục $\implies$ **Hành chính**; UBND xã ký hợp đồng dịch vụ tour du lịch với công ty H $\implies$ **Dân sự**.
+- **Nguồn của Luật Hành chính:** **Văn bản quy phạm pháp luật** *(Hiến pháp, Bộ luật/Luật, Pháp lệnh UBTVQH, Nghị định Chính phủ, Quyết định Thủ tướng, Thông tư Bộ trưởng...)* và **Án lệ**.
+- **Bốn (4) nhóm nội dung cơ bản (Slide 9):**
+  1. Cơ quan hành chính.
+  2. Phương pháp hoạt động hành chính.
+  3. Công cụ hoạt động hành chính.
+  4. Kiểm soát hoạt động hành chính *(thanh tra, khiếu nại, khởi kiện vụ án hành chính...)*.
 
-### 2.2. Luật Tố tụng hành chính
-- **Mục đích:** Giải quyết các **khiếu kiện hành chính** (công dân/tổ chức khởi kiện quyết định hành chính, hành vi hành chính trái pháp luật của cơ quan/người có thẩm quyền ra Tòa án).
+#### Trọng tâm: Xử phạt vi phạm hành chính (Slides 10–16)
+- **Khái niệm:** Hoạt động của các chủ thể có thẩm quyền, căn cứ vào quy định pháp luật hiện hành, quyết định áp dụng các biện pháp xử phạt hành chính và biện pháp cưỡng chế hành chính khác (khi cần thiết) đối với cá nhân, tổ chức vi phạm hành chính.
+- **Hình thức xử phạt:**
+  - *Trong slide Bài 6:* Chính = **Cảnh cáo, Phạt tiền** *(mỗi VPHC chỉ chịu 01 hình thức xử phạt chính)*; Bổ sung = **Tước quyền sử dụng giấy phép/chứng chỉ hành nghề**, **Tịch thu tang vật, phương tiện** *(người nước ngoài vi phạm còn có thể bị **Trục xuất**)*.
+  - *Đối chiếu slide Bài 5 (`05b`):* Ghi đủ **5 hình thức từ `a`–`đ`**, trong đó `c)` tước giấy phép/đình chỉ hoạt động có thời hạn, `d)` tịch thu tang vật/phương tiện và `đ)` trục xuất có thể là **chính hoặc bổ sung** (xem [[Chương 5 - Thực hiện pháp luật, Vi phạm pháp luật và Trách nhiệm pháp lý]]).
+- **Năm (5) nhóm biện pháp khắc phục hậu quả:**
+  1. Buộc khôi phục tình trạng ban đầu hoặc buộc tháo dỡ công trình xây dựng trái phép.
+  2. Buộc thực hiện biện pháp khắc phục tình trạng ô nhiễm môi trường, lây lan dịch bệnh.
+  3. Buộc đưa ra khỏi lãnh thổ Việt Nam hoặc buộc tái xuất hàng hóa, vật phẩm, phương tiện.
+  4. Buộc tiêu hủy vật phẩm gây hại cho sức khỏe con người, vật nuôi, cây trồng, văn hóa phẩm độc hại.
+  5. Các biện pháp khác do Chính phủ quy định.
+- **Thẩm quyền xử phạt (nhóm tiêu biểu):** Chủ tịch UBND các cấp, Công an, Hải quan, Kiểm lâm, Thuế vụ, Quản lý thị trường, Thanh tra chuyên ngành...
+- **2 thủ tục xử phạt:** **Thủ tục phạt đơn giản** và **Thủ tục phạt thông thường** *(có lập biên bản)*.
+- **3 nguyên tắc xử phạt hành chính:** **Pháp chế — Công minh — Nhanh chóng kịp thời**.
+
+### 2.2. Luật Tố tụng hành chính (TTHC)
+- **Khái niệm:** Quy định các hành vi tố tụng của **Tòa án, Viện kiểm sát, bên khởi kiện, bên bị kiện** và những người tham gia tố tụng khác trong quá trình Tòa án giải quyết vụ án hành chính.
+- **Vụ án hành chính:** Vụ án phát sinh tại Tòa hành chính có thẩm quyền do cá nhân, cơ quan nhà nước, tổ chức khởi kiện ra trước Tòa án yêu cầu bảo vệ quyền, lợi ích hợp pháp của mình.
+- **Hai (2) khái niệm đối tượng xét xử trọng tâm:**
+  - **Quyết định hành chính (QĐHC):** Văn bản do cơ quan hành chính NN/tổ chức khác hoặc người có thẩm quyền ban hành, quyết định về một **vấn đề cụ thể** trong quản lý hành chính, áp dụng **một lần** đối với một hoặc một số đối tượng cụ thể.
+  - **Hành vi hành chính (HVHC):** Hành vi của cơ quan hành chính NN/tổ chức khác hoặc người có thẩm quyền **thực hiện hoặc không thực hiện** nhiệm vụ, công vụ theo quy định của pháp luật.
+- **4 nhóm khiếu kiện thuộc thẩm quyền xét xử của Tòa án (Slide 24):**
+  1. Khiếu kiện QĐHC, HVHC *(**trừ** QĐHC/HVHC thuộc phạm vi bí mật nhà nước về quốc phòng, an ninh, ngoại giao theo danh mục Chính phủ quy định, và QĐHC/HVHC **mang tính nội bộ** của cơ quan, tổ chức)*.
+  2. Khiếu kiện về **danh sách cử tri** bầu cử đại biểu Quốc hội, đại biểu HĐND.
+  3. Khiếu kiện **quyết định kỷ luật buộc thôi việc** công chức giữ chức vụ từ Tổng Cục trưởng và tương đương trở xuống.
+  4. Khiếu kiện quyết định giải quyết khiếu nại về **quyết định xử lý vụ việc cạnh tranh**.
+- **Thời hiệu khởi kiện:** **`01 năm`** kể từ ngày nhận được hoặc biết được QĐHC, HVHC, quyết định kỷ luật buộc thôi việc.
+- **Các cấp/thủ tục xử hành chính (Slide 27):** `Sơ thẩm → Phúc thẩm → Giám đốc thẩm → Tái thẩm`.
+  - *Lưu ý cập nhật 2025:* Slide 25 minh họa tình huống năm 2007 (`TAND quận`); theo mô hình tổ chức 2025 hiện hành, cấp sơ thẩm cơ sở đã chuyển sang **`TAND khu vực`**.
+- **5 quyền hạn của Tòa án sơ thẩm (Slides 29–30):**
+  1. Bác yêu cầu khởi kiện nếu không có căn cứ pháp luật.
+  2. Chấp nhận một phần/toàn bộ yêu cầu: **tuyên hủy** một phần/toàn bộ QĐHC trái pháp luật và QĐ giải quyết khiếu nại liên quan; buộc thực hiện nhiệm vụ, công vụ; kiến nghị cách xử lý.
+  3. **Tuyên bố HVHC là trái pháp luật**, hủy QĐ giải quyết khiếu nại liên quan và buộc chấm dứt HVHC trái pháp luật.
+  4. Buộc cơ quan, tổ chức **bồi thường thiệt hại**, khôi phục quyền, lợi ích hợp pháp bị xâm phạm.
+  5. **Kiến nghị** với cơ quan nhà nước/người đứng đầu có thẩm quyền.
 
 ---
 
-## 3. Luật Hình sự & Luật Tố tụng hình sự
+## 3. Luật Hình sự & Luật Tố tụng hình sự *(44 slide)*
 
-### 3.1. Luật Hình sự
-- **Đối tượng điều chỉnh:** Quan hệ xã hội phát sinh giữa **Nhà nước** và **người hoặc pháp nhân thương mại phạm tội**.
-- **Phương pháp điều chỉnh:** **Quyền uy (Mệnh lệnh – phục tùng)** nghiêm khắc nhất.
-- **Hai khái niệm trụ cột:**
-  1. **Tội phạm:** Hành vi nguy hiểm cho xã hội được quy định trong Bộ luật Hình sự, do người có NLTNHS hoặc pháp nhân thương mại thực hiện một cách cố ý hoặc vô ý, xâm phạm các khách thể được BLHS bảo vệ.
-     - *Phân loại theo tính chất và mức độ nguy hiểm (4 loại):* **Ít nghiêm trọng** (mức cao nhất của khung đến 03 năm tù), **Nghiêm trọng** (trên 03 năm đến 07 năm tù), **Rất nghiêm trọng** (trên 07 năm đến 15 năm tù), **Đặc biệt nghiêm trọng** (trên 15 năm đến 20 năm, chung thân hoặc tử hình).
-  2. **Hình phạt:** Biện pháp cưỡng chế nghiêm khắc nhất của Nhà nước do Tòa án quyết định áp dụng (9 hình phạt chính + hình phạt bổ sung đã tổng hợp ở Bài 5).
-- **Tuổi chịu trách nhiệm hình sự:**
-  - Từ đủ **16 tuổi trở lên**: Chịu TNHS về **mọi tội phạm** (trừ trường hợp BLHS có quy định khác).
-  - Từ đủ **14 tuổi đến dưới 16 tuổi**: Chỉ chịu TNHS về **tội phạm rất nghiêm trọng hoặc đặc biệt nghiêm trọng** thuộc danh mục các tội nghiêm trọng nhất được liệt kê tại khoản 2 Điều 12 BLHS (như giết người, cố ý gây thương tích, hiếp dâm, cướp tài sản...).
+### 3.1. Những vấn đề chung về Luật Hình sự
+- **Định nghĩa:** Một ngành luật độc lập gồm hệ thống QPPL do Nhà nước ban hành nhằm xác định những hành vi nguy hiểm cho xã hội bị coi là **tội phạm**, quy định **hình phạt** áp dụng với tội phạm và những vấn đề liên quan đến tội phạm và trách nhiệm hình sự (TNHS).
+- **Đối tượng điều chỉnh:** Quan hệ xã hội phát sinh giữa **Nhà nước** và **người phạm tội / pháp nhân thương mại phạm tội** *(lưu ý: quan hệ bồi thường thiệt hại giữa A và B là quan hệ dân sự, không thuộc Luật Hình sự)*.
+- **Phương pháp điều chỉnh:** **Mệnh lệnh – phục tùng** *(quyền uy nghiêm khắc nhất của Nhà nước)*.
+- **Nguồn của Luật Hình sự (2 tầng — Slide 9):**
+  - **Nguồn quy định tội phạm:** **Chỉ Bộ luật Hình sự (BLHS)** quy định trực tiếp về tội phạm và hình phạt.
+  - **Nguồn luật hình sự trên thực tế:** Các điều ước quốc tế, VBQPPL, tập quán, án lệ được Tòa án và cơ quan nhà nước có thẩm quyền áp dụng khi giải quyết vụ việc hình sự.
 
-### 3.2. Luật Tố tụng hình sự
-- **Các giai đoạn tố tụng:** Khởi tố $\to$ Điều tra $\to$ Truy tố $\to$ Xét xử (Sơ thẩm, Phúc thẩm) $\to$ Thi hành án hình sự *(cùng thủ tục đặc biệt Giám đốc thẩm, Tái thẩm)*.
-- **Nguyên tắc suy đoán vô tội:** Người bị buộc tội được coi là **không có tội** cho đến khi được chứng minh theo trình tự luật định và có **bản án kết tội của Tòa án đã có hiệu lực pháp luật**.
+### 3.2. Tội phạm, Cấu thành tội phạm & Các trường hợp loại trừ
+- **4 dấu hiệu nhận diện tội phạm (Slides 10–14):**
+  1. **Hành vi nguy hiểm cho xã hội** *(pháp luật điều chỉnh hành vi, **không điều chỉnh suy nghĩ**; thể hiện bằng hành động hoặc không hành động)*.
+  2. **Tính trái pháp luật**, xâm phạm các QHXH được Luật Hình sự bảo vệ.
+  3. **Có lỗi** *(khi thực hiện hành vi, chủ thể có thể nhận thức hành vi/hậu quả và điều khiển được hành vi)*.
+  4. **Đủ năng lực TNHS và đủ tuổi chịu TNHS** *(cá nhân)* hoặc do **pháp nhân thương mại** thực hiện *(vì lợi ích của pháp nhân, có sự chỉ đạo hoặc chấp thuận của pháp nhân đó)*.
+- **Phân loại 4 nhóm tội phạm** *(căn cứ mức cao nhất của khung hình phạt — Slide 16)*:
+  | Loại tội phạm | Mức độ nguy hại | Mức cao nhất của khung hình phạt |
+  | :--- | :--- | :--- |
+  | **Ít nghiêm trọng** | Không lớn | Đến **03 năm tù** |
+  | **Nghiêm trọng** | Lớn | Trên 03 năm đến **07 năm tù** |
+  | **Rất nghiêm trọng** | Rất lớn | Trên 07 năm đến **15 năm tù** |
+  | **Đặc biệt nghiêm trọng** | Đặc biệt lớn | **Trên 15 năm tù**, tù chung thân hoặc tử hình |
+- **4 yếu tố cấu thành tội phạm (Slides 17–33):**
+  - **Chủ thể:** Cá nhân *(đạt độ tuổi + có khả năng nhận thức, điều khiển hành vi)* hoặc **pháp nhân thương mại**.
+    - Từ đủ **16 tuổi trở lên:** chịu TNHS về **mọi tội phạm**.
+    - Từ đủ **14 tuổi đến dưới 16 tuổi:** chịu TNHS về **tội phạm rất nghiêm trọng do cố ý hoặc tội phạm đặc biệt nghiêm trọng** *(theo danh mục liệt kê tại khoản 2 Điều 12 BLHS 2015)*.
+  - **Khách thể:** Quan hệ xã hội bị hành vi phạm tội xâm phạm được LHS bảo vệ *(chủ quyền quốc gia, tính mạng, sức khỏe, tài sản, danh dự, nhân phẩm...)*.
+  - **Mặt chủ quan:** **Lỗi** *(4 loại: cố ý trực tiếp, cố ý gián tiếp, vô ý vì quá tự tin, vô ý do cẩu thả)*, **Động cơ** *(động lực bên trong thúc đẩy)*, **Mục đích** *(kết quả cuối cùng mong đạt tới)*.
+  - **Mặt khách quan:** **Hành vi** (hành động/không hành động), **Hậu quả** (thiệt hại vật chất/tinh thần), **Mối quan hệ nhân quả trực tiếp**, cùng thời gian, địa điểm, phương tiện...
+- **Các giai đoạn phạm tội, tự ý nửa chừng chấm dứt & đồng phạm (Slide 34):**
+  - **3 giai đoạn phạm tội:** `Chuẩn bị phạm tội` $\to$ `Phạm tội chưa đạt` $\to$ `Tội phạm hoàn thành`.
+  - **Tự ý nửa chừng chấm dứt việc phạm tội:** Tự mình không thực hiện tội phạm đến cùng tuy không có gì ngăn cản.
+  - **Đồng phạm:** Trường hợp có **hai người trở lên cố ý cùng thực hiện một tội phạm do cố ý**.
+- **7 trường hợp loại trừ trách nhiệm hình sự (Slide 35):**
+  1. Sự kiện bất ngờ.
+  2. Tình trạng không có năng lực TNHS.
+  3. Phòng vệ chính đáng.
+  4. Tình thế cấp thiết.
+  5. **Gây thiệt hại trong khi bắt giữ người phạm tội** *(mục bổ sung trong Bài 6 so với danh sách 6 trường hợp ở slide Bài 5)*.
+  6. Rủi ro trong nghiên cứu, thử nghiệm, áp dụng tiến bộ khoa học kỹ thuật và công nghệ.
+  7. Thi hành mệnh lệnh của người chỉ huy hoặc cấp trên.
+
+### 3.3. Hình phạt (Điều 30 BLHS 2015 — Slides 36–40)
+- **Định nghĩa:** Biện pháp cưỡng chế nghiêm khắc nhất của Nhà nước, do BLHS quy định và do **Tòa án quyết định áp dụng** đối với người hoặc pháp nhân thương mại phạm tội nhằm tước bỏ hoặc hạn chế quyền, lợi ích của chủ thể đó.
+- **Hệ thống hình phạt** *(sắp xếp theo mức độ nghiêm khắc)*:
+  | Chủ thể | Hình phạt chính *(tuyên độc lập; mỗi tội chỉ 01 HP chính)* | Hình phạt bổ sung *(không tuyên độc lập; tuyên kèm HP chính)* |
+  | :--- | :--- | :--- |
+  | **Cá nhân phạm tội** | **7 loại:** Cảnh cáo; Phạt tiền; Cải tạo không giam giữ; Trục xuất; Tù có thời hạn; Tù chung thân; Tử hình. | **7 loại:** Cấm đảm nhiệm chức vụ, cấm hành nghề/làm công việc nhất định; Cấm cư trú; Quản chế; Tước một số quyền công dân; Tịch thu tài sản; Phạt tiền *(khi không là HP chính)*; Trục xuất *(khi không là HP chính)*. |
+  | **Pháp nhân thương mại** | **3 loại:** Phạt tiền; Đình chỉ hoạt động có thời hạn; Đình chỉ hoạt động vĩnh viễn. | **3 loại:** Cấm kinh doanh, cấm hoạt động trong một số lĩnh vực nhất định; Cấm huy động vốn; Phạt tiền *(khi không là HP chính)*. |
+
+  > *Lưu ý tránh nhầm số đếm:* Cá nhân có **7** HP chính, pháp nhân thương mại có **3** HP chính; chỉ khi **gộp chung** cả hai nhóm chủ thể (trừ `Phạt tiền` trùng nhau) mới gọi là **9 loại hình phạt chính** như ghi chú ở [[Chương 5 - Thực hiện pháp luật, Vi phạm pháp luật và Trách nhiệm pháp lý]].
+
+### 3.4. Luật Tố tụng hình sự (Slides 41–44)
+- **Khái niệm:** Tổng hợp QPPL điều chỉnh các QHXH phát sinh trong hoạt động khởi tố, điều tra, truy tố, xét xử và thi hành án hình sự.
+- **3 nhóm chủ thể của tố tụng hình sự:**
+  1. **Cơ quan có thẩm quyền tiến hành tố tụng:** Cơ quan điều tra, Viện kiểm sát, Tòa án *(và cơ quan được giao nhiệm vụ tiến hành một số hoạt động điều tra)*.
+  2. **Người có thẩm quyền tiến hành tố tụng:** Người tiến hành tố tụng và người được giao tiến hành một số hoạt động điều tra.
+  3. **Người tham gia tố tụng (3 tiểu nhóm):** (a) có quyền và lợi ích trong vụ án; (b) để bảo vệ quyền và lợi ích của chủ thể khác; (c) theo nghĩa vụ.
+- **7 bước thủ tục giải quyết vụ án hình sự (Slide 44):**
+  `1. Khởi tố` $\to$ `2. Điều tra` $\to$ `3. Truy tố` $\to$ `4. Xét xử sơ thẩm` $\to$ `5. Xét xử phúc thẩm` $\to$ `6. Thi hành bản án và quyết định có hiệu lực pháp luật` $\to$ `7. Xét lại bản án/QĐ có hiệu lực theo trình tự giám đốc thẩm, tái thẩm`.
+- **Nguyên tắc suy đoán vô tội** *(liên hệ Điều 31 HP 2013 & Bài 6 Phần 1)*: Người bị buộc tội được coi là không có tội cho đến khi được chứng minh theo trình tự luật định và có bản án kết tội của Tòa án đã có hiệu lực pháp luật.
 
 ---
 
-## 4. Luật Dân sự & Luật Tố tụng dân sự
+## 4. Luật Dân sự & Luật Tố tụng dân sự *(26 slide)*
 
 ### 4.1. Luật Dân sự
-- **Đối tượng điều chỉnh:** Quan hệ **tài sản** và quan hệ **nhân thân** hình thành trên cơ sở **bình đẳng, tự do ý chí, độc lập về tài sản và tự chịu trách nhiệm**.
-- **Phương pháp điều chỉnh đặc trưng:** **Bình đẳng, thỏa thuận, tự định đoạt**.
-- **Ba chế định nền tảng:**
-  1. **Quyền sở hữu & quyền khác đối với tài sản:** Chiếm hữu, sử dụng, định đoạt.
-  2. **Nghĩa vụ và Hợp đồng dân sự:** Giao kết hợp đồng, thực hiện nghĩa vụ, bồi thường thiệt hại trong và ngoài hợp đồng.
-  3. **Thừa kế:** **Thừa kế theo di chúc** (ưu tiên hàng đầu nếu di chúc hợp pháp) và **Thừa kế theo pháp luật** (Hàng 1: Vợ, chồng, cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi, con đẻ, con nuôi của người chết).
-- **Mức độ năng lực hành vi dân sự của cá nhân (BLDS 2015):**
+- **Khái niệm & phân biệt Luật tư vs Luật công (Slides 4–8):**
+  - **Luật Dân sự (Luật tư):** Tổng hợp các QPPL điều chỉnh các **quyền lợi tư** (*quan hệ nhân thân* và *quan hệ tài sản*) giữa các chủ thể **bình đẳng với nhau về địa vị pháp lý**.
+  - **Các ngành luật công** *(Hiến pháp, Hành chính, Hình sự...)*: Điều chỉnh quan hệ giữa Nhà nước và công dân liên quan đến **quyền lợi công**, giữa các chủ thể **không bình đẳng** về địa vị pháp lý.
+  - *Ví dụ phân biệt:* Vượt đèn đỏ bị CSGT xử phạt $\implies$ **Luật Hành chính**; vượt đèn đỏ đâm hỏng xe người khác bị yêu cầu bồi thường $\implies$ **Luật Dân sự**.
+- **Phương pháp điều chỉnh (Slides 9–10):**
+  1. **Xuất phát từ đặc trưng quyền lợi tư:** **Tự định đoạt, tự do ý chí, tự chịu trách nhiệm** (*được làm tất cả những gì luật không cấm*). Tuy nhiên, **tự định đoạt CÓ GIỚI HẠN**:
+     - Không vi phạm điều cấm của luật;
+     - Không trái đạo đức xã hội;
+     - Không xâm phạm lợi ích quốc gia, dân tộc, lợi ích công cộng, quyền và lợi ích hợp pháp của người khác.
+  2. **Phương pháp "mặc định":** Luật dân sự được áp dụng khi các bên không có tuyên bố ý chí cụ thể, không có thỏa thuận hoặc thỏa thuận không rõ ràng; đồng thời là nền tảng chung khi luật chuyên ngành *(thương mại, lao động...)* không có quy định cụ thể.
+- **5 nguyên tắc cơ bản của Luật Dân sự (Slide 11):**
+  1. Nguyên tắc **bình đẳng**.
+  2. Nguyên tắc **tự do, tự nguyện cam kết, thỏa thuận**.
+  3. Nguyên tắc **thiện chí, trung thực**.
+  4. Nguyên tắc **không xâm phạm lợi ích quốc gia, dân tộc, lợi ích công cộng, quyền và lợi ích hợp pháp của người khác** *(và không vi phạm điều cấm của luật, không trái đạo đức xã hội)*.
+  5. Nguyên tắc **tự chịu trách nhiệm**.
+- **4 nhóm chế định cơ bản của Luật Dân sự (Slide 12):**
+  1. **Những quy định chung:** Chủ thể của Luật Dân sự, Giao dịch dân sự, Đại diện, Thời hạn, Thời hiệu.
+  2. **Tài sản:** Quyền sở hữu (chiếm hữu, sử dụng, định đoạt) và các quyền khác đối với tài sản.
+  3. **Nghĩa vụ:** Hợp đồng, bồi thường thiệt hại trong và ngoài hợp đồng...
+  4. **Thừa kế:** Thừa kế theo di chúc và thừa kế theo pháp luật *(Hàng thừa kế thứ nhất: vợ, chồng, cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi, con đẻ, con nuôi của người chết)*.
+- **Mức độ năng lực hành vi dân sự của cá nhân (BLDS 2015 — bổ sung tra cứu):**
   - Dưới **6 tuổi**: Giao dịch do người đại diện theo pháp luật xác lập.
-  - Từ đủ **6 đến dưới 15 tuổi**: Cần người đại diện đồng ý (trừ giao dịch phục vụ nhu cầu sinh hoạt hằng ngày).
-  - Từ đủ **15 đến dưới 18 tuổi**: Tự mình xác lập giao dịch (trừ bất động sản, động sản phải đăng ký...).
-  - Từ đủ **18 tuổi trở lên**: Có NLHVDS đầy đủ (trừ trường hợp bị Tòa án tuyên mất, hạn chế NLHVDS hoặc có khó khăn trong nhận thức, làm chủ hành vi).
+  - Từ đủ **6 đến dưới 15 tuổi**: Cần người đại diện đồng ý *(trừ giao dịch phục vụ nhu cầu sinh hoạt hằng ngày)*.
+  - Từ đủ **15 đến dưới 18 tuổi**: Tự mình xác lập giao dịch *(trừ bất động sản, động sản phải đăng ký...)*.
+  - Từ đủ **18 tuổi trở lên**: NLHVDS đầy đủ *(trừ khi Tòa án tuyên mất, hạn chế NLHVDS hoặc khó khăn trong nhận thức, làm chủ hành vi)*.
 
-### 4.2. Luật Tố tụng dân sự
-- Giải quyết tranh chấp dân sự, hôn nhân gia đình, kinh doanh thương mại, lao động tại Tòa án theo nguyên tắc **quyền tự định đoạt của đương sự**, nghĩa vụ chứng minh thuộc về đương sự, và hòa giải.
+### 4.2. Luật Tố tụng dân sự (Slides 13–26)
+- **Khái niệm Tố quyền:** Quyền **cầu viện đến cơ quan tư pháp (Tòa án)** xin can thiệp để bảo vệ quyền dân sự của mình — hình thức văn minh thay thế bạo lực. Khi chủ thể thực hiện tố quyền (khởi kiện), quá trình **tố tụng dân sự** được khởi động.
+- **Khái niệm Luật TTDS:** Tổng hợp các QPPL điều chỉnh các quan hệ phát sinh trong quá trình giải quyết **vụ việc dân sự** tại Tòa án *(và thi hành án dân sự)*.
+- **Phân biệt Vụ án dân sự vs Việc dân sự (Slides 18–20):**
+  | Loại | Dấu hiệu cốt lõi | Ví dụ tiêu biểu trên slide |
+  | :--- | :--- | :--- |
+  | **Vụ án dân sự** | **Có tranh chấp** | Tranh chấp hợp đồng, thừa kế, bồi thường thiệt hại ngoài hợp đồng *(đào móng làm nứt tường nhà hàng xóm)* |
+  | **Việc dân sự** | **Không có tranh chấp** | Yêu cầu tuyên mất/hạn chế NLHVDS, tuyên mất tích hoặc đã chết *(thủy thủ mất tích 3 năm)*, yêu cầu công nhận thuận tình ly hôn |
+- **3 nhóm đối tượng điều chỉnh của Luật TTDS (Slides 21–23):**
+  1. Quan hệ giữa Tòa án, Viện kiểm sát với **đương sự**.
+  2. Quan hệ giữa **Tòa án với Viện kiểm sát**.
+  3. Quan hệ giữa Tòa án, Viện kiểm sát với **những người tham gia tố tụng khác**.
+- **2 phương pháp điều chỉnh của Luật TTDS (Slide 24):** Kết hợp **Phương pháp mệnh lệnh** *(quyền lực tư pháp)* và **Phương pháp tôn trọng quyền tự định đoạt của các đương sự**.
+- **4 nguyên tắc đặc trưng của Luật TTDS (Slide 25):**
+  1. Nguyên tắc quyền yêu cầu Tòa án bảo vệ quyền và lợi ích hợp pháp (**tố quyền**).
+  2. Nguyên tắc quyền quyết định và **tự định đoạt của các đương sự**.
+  3. Nguyên tắc **cung cấp chứng cứ và chứng minh** trong tố tụng dân sự.
+  4. Nguyên tắc **hòa giải**.
+- **7 giai đoạn tố tụng dân sự (Slide 26):**
+  `Khởi kiện` $\to$ `Thụ lý vụ án` $\to$ `Chuẩn bị xét xử sơ thẩm` $\to$ `Phiên tòa sơ thẩm` $\to$ `Xét xử phúc thẩm` $\to$ `Giám đốc thẩm, tái thẩm` $\to$ `Thi hành án dân sự`.
 
 ---
 
 ## 5. Khung kiến thức tự học trong Đề cương: Lao động, Kinh doanh, Đất đai & Môi trường
+
+*(Lưu ý: Bài giảng chính trên LMS Bài 6 tập trung vào 4 ngành luật tại mục 1–4. Bảng dưới đây là phần tóm tắt tự học có hướng dẫn trong đề cương `THL1057`.)*
 
 | Ngành luật | Đối tượng điều chỉnh | Điểm cần nhớ cho câu hỏi trắc nghiệm |
 | :--- | :--- | :--- |

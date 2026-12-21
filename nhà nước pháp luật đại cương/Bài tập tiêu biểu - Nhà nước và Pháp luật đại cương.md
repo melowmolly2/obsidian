@@ -10,7 +10,7 @@ tags:
 # Bài tập tiêu biểu — Nhà nước và Pháp luật đại cương (`VNU.THL1057`)
 
 > [!info] Hướng dẫn luyện tập chuẩn VNU LMS (Cập nhật Luật 2025)
-> Bộ 10 bài tập dưới đây tổng hợp các dạng câu hỏi cốt lõi bám sát **Bài 1 – Bài 6 LMS VNU**, bao gồm các tình huống trực tiếp từ slide giảng dạy (`chó cắn ngoài phố vs chó trong rừng`, `loại trừ lỗi`, `15 loại VBQPPL 2025`, `Bộ máy nhà nước 2 cấp ĐP`). Hãy tự trả lời trước khi mở khung đáp án.
+> Bộ 13 bài tập dưới đây tổng hợp các dạng câu hỏi cốt lõi bám sát **Bài 1 – Bài 6 LMS VNU**, bao gồm các tình huống trực tiếp từ slide giảng dạy (`chó cắn ngoài phố vs chó trong rừng`, `loại trừ lỗi/TNHS`, `15 loại VBQPPL 2025`, `Bộ máy nhà nước 2 cấp ĐP`, và `4 ngành luật Bài 6`). Hãy tự trả lời trước khi mở khung đáp án.
 
 ---
 
@@ -164,6 +164,57 @@ Hỏi: Tình huống nào là **Sự kiện pháp lý**? Nếu có, một sự k
 >   - `đ)` Trục xuất *(chính hoặc bổ sung)*
 > 1. **KHÔNG.** Theo nguyên tắc xử phạt hành chính, đối với mỗi hành vi VPHC chỉ được áp dụng **01 hình thức xử phạt chính** (`Cảnh cáo` hoặc `Phạt tiền`, không áp dụng cả hai cho một lỗi).
 > 2. **KHÔNG.** Theo bảng kỷ luật slide 41 (`05b`), **Viên chức không giữ chức vụ quản lý** chỉ có 3 hình thức kỷ luật: **Khiển trách, Cảnh cáo, Buộc thôi việc** (không có Giáng chức hay Hạ bậc lương).
+
+---
+
+### Bài 11
+**Nội dung (Bài 6.2.2 & 6.2.3 LMS — Hiến pháp & Hành chính):**
+1. Xét 2 tình huống từ slide Bài 6 Hành chính:
+   - *(a)* UBND xã N ra quyết định cho phép bà N (giáo viên nghỉ hưu) thành lập lớp mẫu giáo tư thục "Sao Mai".
+   - *(b)* UBND xã N ký hợp đồng dịch vụ tour du lịch hè đi Quảng Ninh với Công ty du lịch H.
+   
+   Tình huống nào thuộc **Luật Hành chính**, tình huống nào thuộc **Luật Dân sự**? Giải thích theo phương pháp điều chỉnh và cặp khái niệm **Luật công / Luật tư**.
+2. Theo slide Luật Hành chính (`6.2.3`), **thời hiệu khởi kiện** đối với quyết định hành chính, hành vi hành chính, quyết định kỷ luật buộc thôi việc là bao lâu? Những nhóm QĐHC/HVHC nào **không thuộc** thẩm quyền xét xử của Tòa án hành chính?
+
+> [!success]- Đáp án Bài 11
+> 1. **Phân loại:**
+>    - **(a) Thuộc Luật Hành chính (Luật công):** UBND xã thực hiện quyền lực quản lý hành chính nhà nước theo phương pháp **mệnh lệnh – phục tùng** (quan hệ công quyền, địa vị pháp lý không bình đẳng).
+>    - **(b) Thuộc Luật Dân sự (Luật tư):** UBND xã tham gia giao dịch hợp đồng dịch vụ **bình đẳng về địa vị pháp lý** với doanh nghiệp theo phương pháp **tự do ý chí, thỏa thuận, tự chịu trách nhiệm**.
+> 2. **Thời hiệu khởi kiện TTHC:** **`01 năm`** kể từ ngày nhận được hoặc biết được QĐHC, HVHC, quyết định kỷ luật buộc thôi việc.
+>    - **Các trường hợp loại trừ thẩm quyền xét xử hành chính:** QĐHC/HVHC thuộc phạm vi **bí mật nhà nước** trong các lĩnh vực quốc phòng, an ninh, ngoại giao (theo danh mục do Chính phủ quy định) và QĐHC/HVHC **mang tính nội bộ** của cơ quan, tổ chức.
+
+---
+
+### Bài 12
+**Nội dung (Bài 6.2.4 LMS — Hình sự & Tố tụng hình sự):**
+1. Anh K cho rằng: *"Trong Luật Hình sự Việt Nam, án lệ và tập quán đều có thể được dùng làm căn cứ để quy định một hành vi mới là tội phạm."* Nhận định này đúng hay sai theo slide Bài 6?
+2. Kể đủ **7 trường hợp loại trừ trách nhiệm hình sự** theo slide `6.2.4` (điểm nào bổ sung so với slide Bài 5?) và phân biệt **số lượng hình phạt chính/bổ sung** giữa **cá nhân** và **pháp nhân thương mại** phạm tội.
+3. Sắp xếp đúng thứ tự **7 bước thủ tục giải quyết vụ án hình sự**.
+
+> [!success]- Đáp án Bài 12
+> 1. **SAI.** Slide Bài 6 (`6.2.4`, tr.9) tách rõ 2 tầng nguồn: **Chỉ Bộ luật Hình sự (BLHS)** là nguồn quy định trực tiếp về tội phạm và hình phạt; còn ĐƯQT, VBQPPL, tập quán, án lệ là **nguồn luật hình sự trên thực tế** được Tòa án/CQNN áp dụng khi giải quyết vụ việc.
+> 2. **7 trường hợp loại trừ TNHS:** (1) Sự kiện bất ngờ; (2) Tình trạng không có năng lực TNHS; (3) Phòng vệ chính đáng; (4) Tình thế cấp thiết; (5) **Gây thiệt hại trong khi bắt giữ người phạm tội** *(bổ sung so với 6 trường hợp ở slide Bài 5)*; (6) Rủi ro trong nghiên cứu, thử nghiệm, áp dụng tiến bộ KH&CN; (7) Thi hành mệnh lệnh của người chỉ huy hoặc cấp trên.
+>    - **Hệ thống hình phạt:** **Cá nhân** có **7** hình phạt chính + **7** hình phạt bổ sung; **Pháp nhân thương mại** có **3** hình phạt chính + **3** hình phạt bổ sung *(chỉ khi gộp chung 2 chủ thể mới tính là 9 loại hình phạt chính do trùng "Phạt tiền")*.
+> 3. **7 bước TTHS:** `1. Khởi tố` $\to$ `2. Điều tra` $\to$ `3. Truy tố` $\to$ `4. Xét xử sơ thẩm` $\to$ `5. Xét xử phúc thẩm` $\to$ `6. Thi hành bản án và quyết định có hiệu lực pháp luật` $\to$ `7. Xét lại bản án/QĐ có hiệu lực theo trình tự giám đốc thẩm, tái thẩm`.
+
+---
+
+### Bài 13
+**Nội dung (Bài 6.2.1 LMS — Dân sự & Tố tụng dân sự):**
+1. Xác định từng trường hợp sau là **Vụ án dân sự** hay **Việc dân sự** (dựa trên ví dụ trực tiếp từ slide `6.2.1`):
+   - *(a)* Người thân của thủy thủ A (mất tích 3 năm sau tai nạn tàu biển) làm đơn yêu cầu Tòa án tuyên bố anh A đã chết để phân chia tài sản.
+   - *(b)* Ông Sơn đào móng làm nứt tường nhà ông Nam, không chịu sửa chữa; ông Nam khởi kiện yêu cầu bồi thường 50 triệu đồng sửa nhà và chi phí thuê nhà.
+2. Tại sao nói **phương pháp điều chỉnh của Luật Dân sự** vừa có tính **"tự định đoạt có giới hạn"**, vừa có tính **"mặc định"**? Luật **Tố tụng dân sự** sử dụng những phương pháp điều chỉnh nào?
+
+> [!success]- Đáp án Bài 13
+> 1. **Phân loại:**
+>    - **(a) Việc dân sự** (*không có tranh chấp*, người thân chỉ yêu cầu Tòa án xác nhận sự kiện pháp lý).
+>    - **(b) Vụ án dân sự** (*có tranh chấp* về bồi thường thiệt hại ngoài hợp đồng giữa ông Nam và ông Sơn).
+> 2. **Phương pháp điều chỉnh:**
+>    - **Luật Dân sự:**
+>      - *Tự định đoạt có giới hạn:* Các bên tự do thỏa thuận, được làm điều luật không cấm nhưng **không** được vi phạm điều cấm của luật, **không** trái đạo đức xã hội, **không** xâm phạm lợi ích quốc gia/dân tộc/công cộng/quyền và lợi ích hợp pháp của người khác.
+>      - *Phương pháp "mặc định":* Áp dụng khi các bên không có tuyên bố ý chí cụ thể, không có thỏa thuận hoặc thỏa thuận không rõ ràng; và làm nền tảng khi luật chuyên ngành *(thương mại, lao động...)* không quy định cụ thể.
+>    - **Luật Tố tụng dân sự:** Kết hợp **2 phương pháp**: **Phương pháp mệnh lệnh** và **Phương pháp tôn trọng quyền tự định đoạt của các đương sự**.
 
 ---
 

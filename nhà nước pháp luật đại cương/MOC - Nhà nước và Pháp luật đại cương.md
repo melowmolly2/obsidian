@@ -8,7 +8,7 @@ tags:
 course_code: THL1057
 credits: 2
 prereq: PHI1004
-updated: 2026-12-16
+updated: 2026-12-21
 ---
 
 # Nhà nước và Pháp luật đại cương (`VNU.THL1057`)
@@ -36,7 +36,7 @@ flowchart TD
   B5["Chương 5: YTPL, VHPL, VPPL & TNPL"]
   B6["Chương 6: Các ngành luật cơ bản VN"]
   ON["Sổ tay ôn thi & Bẫy trắc nghiệm"]
-  BT["Bài tập tiêu biểu (10 bài có đáp án)"]
+  BT["Bài tập tiêu biểu (13 bài có đáp án)"]
 
   MOC --> P1
   MOC --> P2
@@ -62,13 +62,13 @@ flowchart TD
 | **Phần II: Pháp luật** | **Bài 3** | [[Chương 3 - Nguồn gốc, Bản chất, Thuộc tính và Hệ thống Pháp luật]] | Chủ thể quan phương vs phi quan phương, 4 thuộc tính, **5 nguồn PL ở VN** (gồm Án lệ & **Lẽ công bằng**), **15 loại VBQPPL** theo **Luật 64 & 87/2025/QH15**, 6 chức năng PL. |
 | **Phần II: Pháp luật** | **Bài 4** | [[Chương 4 - Quy phạm pháp luật và Quan hệ pháp luật]] | 7 đặc điểm & 3 bộ phận QPPL, phân loại QPPL (nội dung/thủ tục; điều chỉnh/bảo vệ/chuyên môn), 6 đặc điểm QHPL, `01 Sự kiện PL = 01 hoặc nhiều QHPL`, 4 hình thức THPL. |
 | **Phần II: Pháp luật** | **Bài 5** | [[Chương 5 - Thực hiện pháp luật, Vi phạm pháp luật và Trách nhiệm pháp lý]] | **Ý thức PL** (Tâm lý PL vs Tư tưởng PL), **Văn hóa PL** (5 thành tố), 4 hình thức THPL, 3 dấu hiệu VPPL, **6 trường hợp loại trừ lỗi**, Động cơ vs Mục đích, 4 loại TNPL chi tiết. |
-| **Phần III: Ngành luật** | **Bài 6** *(Mở khóa 21/12/2026)* | [[Chương 6 - Khái quát các ngành luật cơ bản trong Hệ thống Pháp luật Việt Nam]] | Hiến pháp, Hành chính & TTHC, Hình sự & TTHS, Dân sự & TTDS, Đất đai & Môi trường, Lao động & Kinh doanh *(khung đề cương; cập nhật tiếp khi LMS mở Bài 6)*. |
-| **Tổng ôn** | Ôn tập cuối kỳ | [[Sổ tay ôn thi - Nhà nước và Pháp luật đại cương]] | Bảng tra nhanh 15 VBQPPL (2025), sơ đồ bộ máy 2 cấp ĐP, so sánh YTPL vs VHPL, và 10 bẫy trắc nghiệm `THL1057`. |
-| **Luyện tập** | Thực hành | [[Bài tập tiêu biểu - Nhà nước và Pháp luật đại cương]] | 10 bài tình huống & thứ bậc VBQPPL cập nhật theo Luật 2025 kèm đáp án chi tiết. |
+| **Phần III: Ngành luật** | **Bài 6** | [[Chương 6 - Khái quát các ngành luật cơ bản trong Hệ thống Pháp luật Việt Nam]] | Đối chiếu 100% 4 bộ slide LMS (`123` trang): **Luật công vs Luật tư**, Hiến pháp (24 nhóm quyền, 3 nghĩa vụ NN), Hành chính & TTHC (xử phạt, thời hiệu 1 năm, 4 cấp), Hình sự & TTHS (2 tầng nguồn, 7 loại trừ TNHS, 7+3 HP, 7 bước), Dân sự & TTDS (PP mặc định, 4 chế định, Vụ án vs Việc dân sự, 7 giai đoạn) + mục tự học đề cương. |
+| **Tổng ôn** | Ôn tập cuối kỳ | [[Sổ tay ôn thi - Nhà nước và Pháp luật đại cương]] | Bảng tra nhanh 15 VBQPPL (2025), sơ đồ bộ máy 2 cấp ĐP, so sánh YTPL vs VHPL, bảng 4 ngành luật Bài 6 và 14 bẫy trắc nghiệm `THL1057`. |
+| **Luyện tập** | Thực hành | [[Bài tập tiêu biểu - Nhà nước và Pháp luật đại cương]] | 13 bài tình huống & trắc nghiệm (cập nhật Luật 2025 và đủ Bài 6) kèm đáp án chi tiết. |
 
 ---
 
 ## Trạng thái đồng bộ với LMS VNU
 
-- **Đã đối chiếu hoàn chỉnh (100% slide & đính chính đang mở):** Đề cương `THL1057`, `Bài 1`, `Bài 2` (bao gồm file cập nhật Bộ máy nhà nước 2025), `Bài 3` (bao gồm Đính chính Luật `64/2025/QH15` và `87/2025/QH15` ngày `26/9/2025`), `Bài 4`, `Bài 5` (YTPL, VHPL, VPPL, TNPL).
-- **Đang chờ lịch mở trên LMS:** Tài liệu `Bài 6` (lịch mở khóa: `21/12/2026 00:00`) và mục `Dạng thức đề thi trắc nghiệm cuối kỳ` (lịch mở khóa: `28/12/2026 00:00`).
+- **Đã đối chiếu hoàn chỉnh (100% slide & đính chính đang mở):** Đề cương `THL1057`, `Bài 1`, `Bài 2` (bao gồm file cập nhật Bộ máy nhà nước 2025), `Bài 3` (bao gồm Đính chính Luật `64/2025/QH15` và `87/2025/QH15` ngày `26/9/2025`), `Bài 4`, `Bài 5` (YTPL, VHPL, VPPL, TNPL), và **`Bài 6`** (đối chiếu đủ 4 bộ slide PDF `6.2.1`–`6.2.4` tổng `123` trang, mở khóa từ `21/12/2026`).
+- **Đang chờ lịch mở trên LMS:** Mục `Dạng thức đề thi trắc nghiệm cuối kỳ` (lịch mở khóa: `28/12/2026 00:00`).

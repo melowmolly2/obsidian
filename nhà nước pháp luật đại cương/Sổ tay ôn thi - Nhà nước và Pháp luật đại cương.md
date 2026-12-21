@@ -10,7 +10,7 @@ tags:
 # Sổ tay ôn thi cuối kỳ — `VNU.THL1057` (Cập nhật LMS 2025–2026)
 
 > [!tip] Dùng trước ngày thi trắc nghiệm (`60%` điểm tổng kết)
-> Trang này cô đọng toàn bộ bảng so sánh, con số bắt buộc nhớ và **10 cái bẫy kinh điển của `THL1057`**, đã cập nhật theo **Luật 64/2025/QH15**, **Luật 87/2025/QH15** và mô hình **Bộ máy nhà nước 2025** trên LMS VNU.
+> Trang này cô đọng toàn bộ bảng so sánh, con số bắt buộc nhớ và **14 cái bẫy kinh điển của `THL1057`** (gồm cả 4 bộ slide **Bài 6** mở ngày `21/12/2026`), đã cập nhật theo **Luật 64/2025/QH15**, **Luật 87/2025/QH15** và mô hình **Bộ máy nhà nước 2025** trên LMS VNU.
 
 ---
 
@@ -65,9 +65,17 @@ tags:
 - **Vô ý vì quá tự tin:** Thấy trước hậu quả + **Tin sẽ tránh được**.
 - **Vô ý do cẩu thả:** **Không thấy trước** (dù phải thấy và có thể thấy).
 
+### 3.4. So sánh 4 ngành luật trụ cột trong Bài 6 (LMS `6.2.1`–`6.2.4`)
+| Ngành luật | Nhóm | Đối tượng điều chỉnh | Phương pháp điều chỉnh | Trọng tâm tố tụng / Mốc số bắt buộc nhớ |
+| :--- | :---: | :--- | :--- | :--- |
+| **Hiến pháp** | **Luật công** | Tổ chức quyền lực NN; quyền con người, quyền/nghĩa vụ công dân; cơ sở KT-XH. | Xác lập, trao quyền, bắt buộc, cấm đoán tối cao. | **24** nhóm quyền; **3** nghĩa vụ NN (*Tôn trọng, Bảo vệ, Thực hiện*); hạn chế quyền **chỉ theo luật**. |
+| **Hành chính & TTHC** | **Luật công** | Hoạt động hành chính của CQNN (và TCXH được trao quyền); khiếu kiện hành chính. | Mệnh lệnh – phục tùng. | Nguồn: VBQPPL + **Án lệ**; **3** nguyên tắc xử phạt; thời hiệu khởi kiện TTHC: **`01 năm`**; **4** cấp (`ST→PT→GĐT→TT`). |
+| **Hình sự & TTHS** | **Luật công** | Quan hệ giữa **Nhà nước** và người / PNTM phạm tội. | Mệnh lệnh – phục tùng (nghiêm khắc nhất). | **Chỉ BLHS** quy định tội phạm; **7** loại trừ TNHS; Cá nhân: **7** HP chính + **7** bổ sung; PNTM: **3** chính + **3** bổ sung; **7** bước TTHS. |
+| **Dân sự & TTDS** | **Luật tư** | Quan hệ **nhân thân** & **tài sản** bình đẳng về địa vị pháp lý. | Tự định đoạt (*có giới hạn*), tự do ý chí, **PP "mặc định"** *(TTDS kết hợp mệnh lệnh + tự định đoạt)*. | **4** chế định; **5** nguyên tắc LDS; **Vụ án** (có tranh chấp) vs **Việc** (không tranh chấp); **4** nguyên tắc & **7** giai đoạn TTDS. |
+
 ---
 
-## 4. Top 10 bẫy trắc nghiệm kinh điển của `THL1057`
+## 4. Top 14 bẫy trắc nghiệm kinh điển của `THL1057`
 
 1. **Bẫy "Nhà nước pháp quyền là một kiểu nhà nước":** **SAI!** Theo GS.TS Nguyễn Duy Quý (Bài 1 LMS), NNPQ là **một phương thức tổ chức quyền lực nhà nước tiến bộ**, không phải một kiểu nhà nước tách rời khỏi 4 kiểu nhà nước lịch sử.
 2. **Bẫy "Tổ chức xã hội ban hành pháp luật":** **SAI!** Chỉ Nhà nước mới ban hành pháp luật bắt buộc chung; tổ chức xã hội chỉ ban hành điều lệ/quy chế nội bộ.
@@ -79,6 +87,10 @@ tags:
 8. **Bẫy "Trẻ sơ sinh chưa có năng lực pháp luật":** **SAI!** Trẻ sơ sinh **đã có Năng lực pháp luật** từ khi sinh ra (nhận thừa kế, quyền được khai sinh...), chỉ **chưa có Năng lực hành vi**.
 9. **Bẫy "Gây thiệt hại = Có lỗi = Vi phạm pháp luật":** **SAI!** Nếu rơi vào **6 trường hợp loại trừ** (Sự kiện bất ngờ, Phòng vệ chính đáng, Tình thế cấp thiết, Thi hành mệnh lệnh cấp trên, Rủi ro nghiên cứu KH&CN, Không có NLTN hình sự) thì **không bị coi là có lỗi / không phải VPPL**.
 10. **Bẫy "Kỷ luật viên chức có Hạ bậc lương / Giáng chức":** **SAI!** Theo slide `05b`: Viên chức **không** có hình thức Hạ bậc lương hay Giáng chức; Công chức không giữ chức vụ LĐ/QL có **Hạ bậc lương**, còn Công chức LĐ/QL mới có **Giáng chức, Cách chức**.
+11. **Bẫy "Quyền con người có thể bị hạn chế bằng Nghị định/Thông tư":** **SAI!** Theo slide Bài 6.2.2, quyền con người, quyền công dân **chỉ có thể bị hạn chế theo quy định của luật** (do Quốc hội ban hành) vì lý do quốc phòng, an ninh, trật tự an toàn XH, đạo đức XH, sức khỏe cộng đồng.
+12. **Bẫy "Án lệ, tập quán quy định tội phạm hình sự":** **SAI!** Theo slide Bài 6.2.4, **chỉ Bộ luật Hình sự** mới quy định trực tiếp về tội phạm và hình phạt; ĐƯQT/tập quán/án lệ chỉ là nguồn thực tế áp dụng khi giải quyết vụ việc.
+13. **Bẫy "Luật TTDS chỉ dùng phương pháp bình đẳng/tự định đoạt":** **SAI!** Theo slide Bài 6.2.1 (p.24), Luật TTDS **kết hợp 2 phương pháp**: **mệnh lệnh** và **tôn trọng quyền tự định đoạt của đương sự**.
+14. **Bẫy "Mọi yêu cầu ra Tòa dân sự đều là Vụ án dân sự":** **SAI!** Yêu cầu **có tranh chấp** là **Vụ án dân sự** (hợp đồng, thừa kế, BTTH...); yêu cầu **không có tranh chấp** (tuyên mất tích/đã chết, công nhận thuận tình ly hôn, tuyên mất NLHVDS...) là **Việc dân sự**.
 
 ---
 
