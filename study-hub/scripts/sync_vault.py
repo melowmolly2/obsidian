@@ -12,7 +12,7 @@ VAULT_ROOT = PROJECT_ROOT.parent
 OUT_DIR = PROJECT_ROOT / "public" / "vault-data"
 NOTES_OUT_DIR = OUT_DIR / "notes"
 
-# Curated non-philosophy university courses (explicitly excluding Triết học, KTCT, CNXHKH, LSĐ)
+# All curated university courses — STEM/CS/Law first, Lý luận chính trị at the end
 COURSES = [
     {
         "id": "dai-so-tuyen-tinh",
@@ -164,6 +164,56 @@ COURSES = [
         "accent": "amber",
         "description": "Nguồn gốc & bản chất Nhà nước, Hình thức & Bộ máy Nhà nước VN, VBQPPL, Cấu trúc QPPL, Quan hệ PL, Thực hiện/Vi phạm PL & Các ngành luật VN.",
         "sources": [("nhà nước pháp luật đại cương", "")],
+        "exclude_files": set(),
+    },
+    {
+        "id": "triet-hoc-mac-lenin",
+        "title": "Triết học Mác - Lênin",
+        "code": "PHI1006",
+        "category": "Lý luận chính trị",
+        "accent": "rose",
+        "description": "Khái luận Triết học, Chủ nghĩa duy vật biện chứng, Phép biện chứng duy vật, Lý luận nhận thức, Chủ nghĩa duy vật lịch sử & Ngân hàng trắc nghiệm/tự luận.",
+        "sources": [("triết học", "")],
+        "exclude_files": {"OnTap_TracNghiem_Raw.md"},
+    },
+    {
+        "id": "kinh-te-chinh-tri",
+        "title": "Kinh tế chính trị Mác - Lênin",
+        "code": "PEC1008",
+        "category": "Lý luận chính trị",
+        "accent": "amber",
+        "description": "Đối tượng/Phương pháp KTCT, Hàng hóa & Thị trường, Giá trị thặng dư, Cạnh tranh & Độc quyền, KTTT định hướng XHCN, CNH-HĐH & Hội nhập KTQT.",
+        "sources": [("kinh tế chính trị", "")],
+        "exclude_files": set(),
+    },
+    {
+        "id": "chu-nghia-xa-hoi-khoa-hoc",
+        "title": "Chủ nghĩa xã hội khoa học",
+        "code": "PHI1002",
+        "category": "Lý luận chính trị",
+        "accent": "orange",
+        "description": "Nhập môn CNXHKH, Sứ mệnh lịch sử giai cấp công nhân, Thời kỳ quá độ, Dân chủ & Nhà nước XHCN, Cơ cấu xã hội–giai cấp, Dân tộc–Tôn giáo & Gia đình.",
+        "sources": [("chủ nghĩa xã hội khoa học", "")],
+        "exclude_files": set(),
+    },
+    {
+        "id": "lich-su-dang",
+        "title": "Lịch sử Đảng Cộng sản Việt Nam",
+        "code": "HIS1001",
+        "category": "Lý luận chính trị",
+        "accent": "indigo",
+        "description": "Đảng ra đời & Giành chính quyền (1930–1945), Kháng chiến & Thống nhất (1945–1975), Quá độ CNXH & Đổi mới (1975–Nay) cùng bộ câu hỏi ôn thi.",
+        "sources": [("lịch sử đảng", "")],
+        "exclude_files": set(),
+    },
+    {
+        "id": "tu-tuong-ho-chi-minh",
+        "title": "Tư tưởng Hồ Chí Minh",
+        "code": "POL1001",
+        "category": "Lý luận chính trị",
+        "accent": "violet",
+        "description": "Cơ sở hình thành TTHCM, Độc lập dân tộc & CNXH, Đảng CSVN & Nhà nước của dân/do dân/vì dân, Đại đoàn kết, Văn hóa – Đạo đức – Con người.",
+        "sources": [("tư tưởng hồ chí minh", "")],
         "exclude_files": set(),
     },
 ]
@@ -555,8 +605,8 @@ def main():
         })
 
     catalog = {
-        "generatedAt": "2026-12-15",
-        "excludedCategories": ["Triết học Mác–Lênin", "Kinh tế chính trị", "Chủ nghĩa xã hội khoa học", "Lịch sử Đảng"],
+        "generatedAt": "2026-12-22",
+        "excludedCategories": [],
         "totalNotes": len(notes),
         "totalPracticeCards": len(practice_cards),
         "courses": catalog_courses,
@@ -564,7 +614,7 @@ def main():
     (OUT_DIR / "catalog.json").write_text(json.dumps(catalog, ensure_ascii=False), encoding="utf-8")
     (OUT_DIR / "practice-vault.json").write_text(json.dumps(practice_cards, ensure_ascii=False), encoding="utf-8")
 
-    print(f"Synced {len(notes)} notes across {len(catalog_courses)} non-philosophy courses.")
+    print(f"Synced {len(notes)} notes across {len(catalog_courses)} courses.")
     print(f"Extracted {len(practice_cards)} interactive vault exercise cards.")
     for c in catalog_courses:
         print(f"  - {c['title']} ({c['code']}): {c['noteCount']} notes")

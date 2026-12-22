@@ -264,7 +264,7 @@ export function App() {
               <div className="lg:col-span-8">
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-600/10 text-teal-700 dark:text-teal-300 text-xs font-semibold mb-4">
                   <Sparkles className="w-3.5 h-3.5" />
-                  Đồng bộ trực tiếp từ Vault Obsidian · Không gồm các môn Triết học / Chính trị
+                  Đồng bộ trực tiếp từ Vault Obsidian · Đầy đủ các môn Chuyên ngành & Lý luận chính trị
                 </div>
                 <h1 className="font-editorial text-3xl sm:text-4xl font-bold tracking-tight mb-3">
                   Học tập có hệ thống, tra cứu công thức & luyện bài tập tương tác

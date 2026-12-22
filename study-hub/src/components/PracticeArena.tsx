@@ -184,7 +184,7 @@ export function PracticeArena({
               }}
               className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-page)] px-3.5 py-2 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-teal-500/40"
             >
-              <option value="all">Tất cả môn (không Triết học)</option>
+              <option value="all">Tất cả môn học</option>
               {courses.map((c) => (
                 <option key={c.id} value={c.id}>
                   {c.title} ({c.code})
