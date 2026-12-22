@@ -18,6 +18,36 @@ tags:
 
 ---
 
+## 0. Hàm số nền tảng, Biến đổi đồ thị & Hàm Hyperbolic
+
+### 0.1. Phân loại hàm số & Kiểm tra đường thẳng
+- **Miền xác định ($D$) & Đối miền / Miền giá trị:** Hàm $f: D \to Y$ thỏa mãn **Kiểm tra đường thẳng đứng (Vertical Line Test)** — mọi đường thẳng đứng $x = c$ cắt đồ thị tại **tối đa 1 điểm**.
+- **Đơn ánh (Injective / One-to-One):** $f(x_1) = f(x_2) \implies x_1 = x_2$. Thỏa mãn **Kiểm tra đường thẳng ngang (Horizontal Line Test)** — mọi đường ngang $y = c$ cắt đồ thị tại tối đa 1 điểm.
+- **Toàn ánh (Surjective):** $\forall y \in Y, \; \exists x \in D : f(x) = y$.
+- **Song ánh (Bijective):** Vừa đơn ánh vừa toàn ánh $\iff$ **tồn tại hàm ngược $f^{-1}$** (đồ thị $f^{-1}$ đối xứng với $f$ qua đường phân giác $y = x$).
+- **Chẵn / Lẻ:** $f(-x) = f(x)$ (chẵn, đối xứng trục $Oy$); $f(-x) = -f(x)$ (lẻ, đối xứng gốc $O$).
+
+### 0.2. Quy tắc biến đổi đồ thị từ $y = f(x)$ ($c > 0$)
+| Phép biến đổi | Biểu thức | Tác động lên đồ thị |
+|---|---|---|
+| **Tịnh tiến dọc / ngang** | $f(x) \pm c$ / $f(x \pm c)$ | Lên/xuống $c$ đơn vị / Trái ($+$) hoặc Phải ($-$) $c$ đơn vị |
+| **Co dãn dọc / ngang** | $c\,f(x)$ / $f(cx)$ | Dãn dọc hệ số $c$ / Co ngang hệ số $1/c$ |
+| **Đối xứng trục** | $-f(x)$ / $f(-x)$ | Đối xứng qua $Ox$ / Đối xứng qua $Oy$ |
+
+### 0.3. Hàm Hyperbolic & Hằng đẳng thức cơ bản
+$$\sinh x = \frac{e^x - e^{-x}}{2}, \qquad \cosh x = \frac{e^x + e^{-x}}{2}, \qquad \tanh x = \frac{\sinh x}{\cosh x} = \frac{e^x - e^{-x}}{e^x + e^{-x}}$$
+$$\operatorname{csch} x = \frac{1}{\sinh x}, \qquad \operatorname{sech} x = \frac{1}{\cosh x}, \qquad \coth x = \frac{\cosh x}{\sinh x}$$
+- **Hằng đẳng thức cốt lõi:**
+  - $\cosh^2 x - \sinh^2 x = 1$; $\quad 1 - \tanh^2 x = \operatorname{sech}^2 x$; $\quad \coth^2 x - 1 = \operatorname{csch}^2 x$.
+  - $\sinh(x \pm y) = \sinh x \cosh y \pm \cosh x \sinh y$; $\quad \cosh(x \pm y) = \cosh x \cosh y \pm \sinh x \sinh y$.
+  - $\sinh 2x = 2\sinh x \cosh x$; $\quad \cosh 2x = \cosh^2 x + \sinh^2 x = 2\cosh^2 x - 1 = 1 + 2\sinh^2 x$.
+- **Biểu diễn logarit của hàm Hyperbolic ngược:**
+  - $\operatorname{arsinh} x = \ln\!\left(x + \sqrt{x^2 + 1}\right)$ ($\forall x \in \mathbb{R}$).
+  - $\operatorname{arcosh} x = \ln\!\left(x + \sqrt{x^2 - 1}\right)$ ($x \ge 1$).
+  - $\operatorname{artanh} x = \dfrac{1}{2}\ln\!\left(\dfrac{1 + x}{1 - x}\right)$ ($|x| < 1$).
+
+---
+
 ## 1. Tập số thực $\mathbb{R}$ & Giới hạn dãy số
 
 ### 1.1. Cận trên đúng ($\sup$) & Cận dưới đúng ($\inf$)

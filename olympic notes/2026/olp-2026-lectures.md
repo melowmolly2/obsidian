@@ -5,9 +5,9 @@ folder: "2026"
 
 # OLP 2026 - Bài Giảng & Bài Tập (2 Đợt + Trước Đợt 1)
 
-> **Nguồn**: `olympic notes/2026/pdf_sources/` (69 file PDF gốc; đã xóa 87 bản sao `file_N.pdf`)  
+> **Nguồn**: `olympic notes/2026/pdf_sources/` (75 file PDF gốc; đã xóa 87 bản sao `file_N.pdf`)  
 > **Năm**: 2026 (học kỳ hiện tại)  
-> **Cấu trúc**: 3 giai đoạn - Trước đợt 1, Đợt 1, Đợt 2  
+> **Cấu trúc**: 3 giai đoạn - Trước đợt 1, Đợt 1, Đợt 2 (toàn bộ PDF đã gom về `pdf_sources/`)  
 > **Môn**: Đại số & Giải tích  
 > **Giảng viên**: Nguyễn Bích Vân (Đại số), Phan Văn Tín / Nguyễn Bích Vân (Giải tích)
 
@@ -15,11 +15,11 @@ folder: "2026"
 
 ## 📋 Tổng Quan 3 Giai Đoạn
 
-| Giai đoạn | Thư mục gốc | Số file PDF | Nội dung chính |
-|-----------|-------------|-------------|----------------|
-| **Trước Đợt 1** | `Trước đợt 1/` | ~15 | Giải tích cơ bản: Liên tục, Đạo hàm, Tích phân (tuần 1-6) |
-| **Đợt 1** | `Đợt 1/` | ~25 | Đại số nâng cao: Ma trận, Hệ PT, Vector, GT/VT riêng, Tổ hợp + Giải tích: Dãy, Hàm, Vi phân, Tích phân |
-| **Đợt 2** | `Đợt 2/` | ~47 | Đại số: Đa thức, Tổ hợp, Lý thuyết ma trận + Giải tích: Chuỗi, Dãy hàm, Chuỗi hàm, Metric space, Cesàro-Stolz |
+| Giai đoạn | Vị trí lưu | Số file PDF | Nội dung chính |
+|-----------|------------|-------------|----------------|
+| **Trước Đợt 1** | `pdf_sources/` *(nhóm Pre-batch)* | ~15 | Giải tích cơ bản: Liên tục, Đạo hàm, Tích phân (tuần 1-6) |
+| **Đợt 1** | `pdf_sources/` *(nhóm Batch 1)* | ~25 | Đại số nâng cao: Ma trận, Hệ PT, Vector, GT/VT riêng, Tổ hợp + Giải tích: Dãy, Hàm, Vi phân, Tích phân |
+| **Đợt 2 & Bổ sung** | `pdf_sources/` *(nhóm Batch 2 + Đề xuất)* | ~35 | Đại số: Đa thức, Tổ hợp, Lý thuyết ma trận + Giải tích: Chuỗi, Dãy hàm, Chuỗi hàm, Metric space, Cesàro-Stolz, Đề xuất UET 2026 |
 
 ---
 
@@ -111,6 +111,16 @@ folder: "2026"
 | `Giải tích trên lớp tuần 5 (Chuỗi số, dãy hàm và chuối hàm).pdf` | Series, function sequences (classwork) |
 | `Giải tích trên lớp tuần 6 (Không gian metric) .pdf` | Metric space (classwork) |
 | `bài tập về nhà tết giải tích (1).pdf` | Holiday assignment |
+
+#### Tài liệu Bổ sung, Đề xuất & Hành chính 2026 (`pdf_sources/`)
+| File | Nội dung |
+|------|----------|
+| `Giải tích - Đề xuất OLP SV 2026 UET (bản tổng hợp 4 trang).pdf` | Đề đề xuất Giải tích OLP SV 2026 UET (tổng hợp) |
+| `Giải tích - Đề xuất OLP SV 2026 UET (Phan Văn Tín).pdf` | Đề đề xuất Giải tích OLP SV 2026 UET (thầy Phan Văn Tín) |
+| `Giải tích - Tuyển tập 20 bài phép tính vi phân 1 biến (bản 7 trang).pdf` | Tuyển tập 20 bài phép tính vi phân 1 biến |
+| `Đại số - đáp án đề thi thừ 2.pdf` | Đáp án đề thi thử số 2 môn Đại số |
+| `Đại số btvn tuần 3 (bản sửa).pdf` | BTVN Đại số tuần 3 (bản chỉnh sửa) |
+| `Danh sách SBD - Giải tích UET 2026.pdf`, `Danh sách SBD - Đại số UET 2026.pdf` | Danh sách số báo danh đội tuyển UET 2026 |
 
 ---
 
@@ -251,7 +261,7 @@ Tuần 9-11: Làm đề OLP 2009-2023 (12 năm)
 ```
 olympic notes/2026/
 ├── olp-2026-lectures.md              ← THIS FILE (index)
-├── pdf_sources/                       ← 69 file PDF gốc (đã xóa 87 bản sao file_N.pdf)
+├── pdf_sources/                       ← 75 file PDF gốc (đã xóa 87 bản sao file_N.pdf)
 │   ├── [Pre-batch] Giải tích tuần 1-6, BTVN, Trên lớp
 │   ├── [Batch 1] Đại số bài giảng tuần 1-7, BTVN, Trên lớp
 │   ├── [Batch 1] Giải tích BTVN tuần 1-7, Trên lớp, Đáp án thi thử
@@ -275,4 +285,4 @@ olympic notes/2026/
 
 ---
 
-*Updated: 2026-12-11 | 69 PDF sources in pdf_sources/ | 18 files parsed | Index for OLP 2026 lectures & exercises*
+*Updated: 2026-12-22 | 75 PDF sources in pdf_sources/ | 18 files parsed | Index for OLP 2026 lectures & exercises*

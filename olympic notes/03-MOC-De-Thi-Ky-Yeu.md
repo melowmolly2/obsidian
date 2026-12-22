@@ -26,6 +26,9 @@ Xem chi tiết: [[ky-yeu-olp|Kỷ Yếu OLP Index]]
 
 | Năm | Kỷ yếu chính thức | Trạng thái |
 |-----|-------------------|------------|
+| 2026 | Đề chính thức Bảng A (ĐS + GT) & Vòng 1 UET → [[olp-2026-2027-portal-updates]] | ✅ Tóm tắt đề |
+| 2025 | *(Đã có trên UET Portal — chưa tải PDF về `pdf_sources/`)* | ⏳ Chờ tải |
+| 2024 | *(Đã có trên UET Portal — chưa tải PDF về `pdf_sources/`)* | ⏳ Chờ tải |
 | 2023 | `OTSV2023_Ky_yeu.pdf` *(BTC chỉ phát hành đáp án)* | ✅ Parsed |
 | 2022 | `OTSV2022_Ky_yeu.pdf` | ✅ Parsed |
 | 2021 | *(Không thi do COVID)* | — |
@@ -118,6 +121,7 @@ Link: [[ky yeu + de chinh thuc/ky-yeu-olp#{năm}]]
 ## 🔗 CROSS-LINKS
 
 - [[ky-yeu-olp]] — Index chi tiết 12 kỷ yếu + cheatsheet
+- [[olp-2026-2027-portal-updates]] — Đề chính thức OLP 2026 (Bảng A) & Đề Vòng 1 UET
 - [[sach-de-thi]] — Đề thi 1993-2005 + 2006-2011 (bổ sung)
 - [[olp-2026-lectures]] — Bài giảng 2026 để ôn lý thuyết trước khi làm đề
 - [[olympic notes/tong hop bai giang/README]] — Lý thuyết cốt lõi

@@ -119,6 +119,7 @@ $$
   - *Iterative Deepening + Transposition Table* (Zobrist Hashing lưu trạng thái đã tính).
   - *Move Ordering* (ăn quân MVV-LVA, Killer Move, History Heuristic).
   - *Quiescence Search* (tìm kiếm yên tĩnh — giải quyết *Horizon Effect* bằng cách không dừng ở thế đang ăn quân dở).
+  - *Forward Pruning & Null-Move Pruning:* cắt tỉa sớm các nhánh có vẻ quá yếu ngay từ đầu; với *Null-Move*, giả sử ta "bỏ lượt" (không đi) rồi tìm kiếm nông hơn — nếu đối thủ đi hai nước liên tiếp vẫn không thể kéo giá trị xuống dưới $\beta$, ta cắt tỉa nhánh hiện tại *(lưu ý tránh dùng trong thế cờ tàn dễ dính Zugzwang)*.
 
 ### 4. Trò chơi ngẫu nhiên (Stochastic Games) — Expectiminimax
 Với trò chơi có xúc xắc (Backgammon): thêm **nút Ngẫu nhiên (CHANCE)** xen giữa các lượt MAX/MIN. Giá trị nút CHANCE là **kỳ vọng**:

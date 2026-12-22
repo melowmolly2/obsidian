@@ -20,13 +20,23 @@ Quay lại: [[MOC - Đại số tuyến tính]] | Trước: [[Chương 3 - Đị
 
 ### 1.1. Không gian vector (10 tiên đề)
 Một tập hợp $V \neq \emptyset$ cùng hai phép toán cộng ($\mathbf{u}+\mathbf{v}$) và nhân vô hướng ($c\mathbf{u}$) là một **không gian vector** nếu đóng kín dưới 2 phép toán đó và thỏa mãn 8 tiên đề đại số (giao hoán, kết hợp, phần tử không $\mathbf{0}$, phần tử đối $-\mathbf{u}$, phân phối, đơn vị $1\mathbf{u}=\mathbf{u}$).
-- Các ví dụ kinh điển: $\mathbb{R}^n$, $\mathbb{P}_n$ (đa thức bậc $\le n$), $C[a,b]$ (hàm liên tục trên $[a,b]$), $\mathbb{S}$ (tập các dãy vô hạn $\{y_k\}$ — tín hiệu rời rạc).
+- Các ví dụ kinh điển: $\mathbb{R}^n$, $\mathbb{P}_n$ (đa thức bậc $\le n$), $C[a,b]$ (hàm liên tục trên $[a,b]$), $\mathbb{S}$ (tập các dãy vô hạn $\{y_k\}$ — tín hiệu rời rạc), và các họ không gian hàm tổng quát: $\mathcal{F}(S)$ (mọi hàm trên $S$), $\mathcal{P}$ (mọi đa thức), $\mathcal{C}$ (hàm liên tục), $\mathcal{D}$ (hàm khả vi), $\mathcal{B}$ (hàm bị chặn), $\mathcal{J}$ (hàm khả tích).
 
 ### 1.2. Không gian con (Subspace) — 3 điều kiện kiểm tra
 Tập con $H \subseteq V$ là một **không gian con** của $V$ khi và chỉ khi thỏa mãn **3 điều kiện**:
 1. Chứa vector không: $\mathbf{0} \in H$.
 2. Đóng với phép cộng: $\forall \mathbf{u}, \mathbf{v} \in H \implies \mathbf{u} + \mathbf{v} \in H$.
 3. Đóng với phép nhân vô hướng: $\forall \mathbf{u} \in H, \forall c \in \mathbb{R} \implies c\mathbf{u} \in H$.
+
+### 1.3. Tổng không gian con, Tổng trực tiếp ($M \oplus N$) & Phép chiếu tổng quát
+- **Tổng hai không gian con:** $M + N = \{\mathbf{m} + \mathbf{n} \mid \mathbf{m} \in M, \; \mathbf{n} \in N\}$ là không gian con nhỏ nhất chứa cả $M$ và $N$.
+- **Công thức số chiều (Grassmann):**
+  $$\dim(M + N) = \dim M + \dim N - \dim(M \cap N)$$
+- **Tổng trực tiếp ($V = M \oplus N$):** Khi $V = M + N$ và $M \cap N = \{\mathbf{0}\}$. Khi đó mọi $\mathbf{v} \in V$ biểu diễn **duy nhất** dưới dạng $\mathbf{v} = \mathbf{m} + \mathbf{n}$ ($\mathbf{m} \in M, \mathbf{n} \in N$), và $\dim V = \dim M + \dim N$.
+- **Phép chiếu tổng quát (Projection / Idempotent Operator):**
+  - Toán tử tuyến tính $E: V \to V$ là một **phép chiếu** $\iff$ $E$ **lũy đẳng**: $E^2 = E$.
+  - Khi $E^2 = E$, không gian phân rã thành tổng trực tiếp $V = \operatorname{ran}(E) \oplus \ker(E)$, và $I - E$ cũng là phép chiếu (chiếu lên $\ker(E)$ song song với $\operatorname{ran}(E)$).
+  - Ký hiệu $E_{MN}$ là phép chiếu lên $M$ dọc theo (song song với) $N$ khi $V = M \oplus N$ (khi $M \perp N$, $E_{MN}$ trở thành **phép chiếu trực giao** ở Chương 6).
 
 > [!tip] Mẹo kiểm tra nhanh không gian con
 > - **Cách loại nhanh**: Kiểm tra $\mathbf{0} \in H$ trước! Mặt phẳng/đường thẳng **không đi qua gốc tọa độ** $\implies$ **KHÔNG** phải không gian con.

@@ -71,6 +71,7 @@ Với mọi hằng số $a, b, c$ và biến ngẫu nhiên $X, Y$:
 | **Đều rời rạc** | $\text{Unif}\{1,\dots,m\}$ | $\frac{1}{m}$ ($k=1,\dots,m$) | $\frac{m+1}{2}$ | $\frac{m^2-1}{12}$ | Gieo 1 xúc xắc cân đối |
 | **Bernoulli** | $\text{Bern}(p)$ | $p^k(1-p)^{1-k}$ ($k\in\{0,1\}$) | $p$ | $p(1-p)$ | 1 phép thử Thành công / Thất bại |
 | **Nhị thức** | $\text{Binom}(n, p)$ | $\binom{n}{k} p^k (1-p)^{n-k}$ ($0 \le k \le n$) | $np$ | $np(1-p)$ | Số lần thành công trong $n$ phép thử **độc lập** (hoặc rút **có hoàn lại**) |
+| **Hình học** | $\text{Geom}(p)$ | $(1-p)^{k-1} p$ ($k = 1, 2, \dots$) | $\frac{1}{p}$ | $\frac{1-p}{p^2}$ | Số phép thử Bernoulli độc lập cho tới lần **thành công đầu tiên** *(không nhớ)* |
 | **Siêu bội** | $\text{Hypergeom}(N, K, n)$ | $\frac{\binom{K}{k}\binom{N-K}{n-k}}{\binom{N}{n}}$ | $n\frac{K}{N}$ | $n\frac{K}{N}\left(1-\frac{K}{N}\right)\frac{N-n}{N-1}$ | Rút $n$ vật **KHÔNG hoàn lại** từ tổng $N$ vật ($K$ vật loại 1) |
 | **Poisson** | $\text{Pois}(\lambda)$ | $\frac{e^{-\lambda}\lambda^k}{k!}$ ($k = 0, 1, 2, \dots$) | $\lambda$ | $\lambda$ | Số sự kiện hiếm xảy ra trong một khoảng thời gian/không gian cố định |
 
@@ -86,6 +87,10 @@ Với mọi hằng số $a, b, c$ và biến ngẫu nhiên $X, Y$:
 | **Chuẩn (Normal)** | $\mathcal{N}(\mu, \sigma^2)$ | $\frac{1}{\sigma\sqrt{2\pi}} \exp\left(-\frac{(x-\mu)^2}{2\sigma^2}\right)$ | $\mu$ | $\sigma^2$ |
 
 - **Phân phối Mũ $\operatorname{Exp}(\lambda)$**: Mô hình hóa **thời gian chờ** giữa các sự kiện Poisson (tốc độ $\lambda > 0$). Hàm phân phối tích lũy $F_X(x) = 1 - e^{-\lambda x}$ ($x \ge 0$), suy ra xác suất đuôi phải rất gọn: $P(X > x) = e^{-\lambda x}$, và độ lệch chuẩn $\operatorname{SD}(X) = \frac{1}{\lambda} = E(X)$. *(Lưu ý: `np.random.default_rng().exponential(scale)` và `scipy.stats.expon(scale=1/lambda)` dùng tham số `scale` $= \frac{1}{\lambda}$ là kỳ vọng, không phải $\lambda$!)*.
+  - *Mối liên hệ Poisson – Mũ:* Nếu số sự kiện trong khoảng $[0, t]$ tuân theo $N(t) \sim \operatorname{Pois}(\lambda t)$, thì thời gian chờ $T$ tới sự kiện đầu tiên thỏa $P(T > t) = P(N(t) = 0) = e^{-\lambda t} \implies F_T(t) = 1 - e^{-\lambda t} \implies T \sim \operatorname{Exp}(\lambda)$ (và có tính chất **không nhớ**: $P(T > s + t \mid T > s) = P(T > t)$).
+- **Tổng hai BNN độc lập — Phép tích chập (Convolution):** Cho $X, Y$ độc lập và $Z = X + Y$:
+  - *Rời rạc:* $P(Z = z) = \sum_{x} P(X = x)\,P(Y = z - x)$.
+  - *Liên tục:* $f_Z(z) = (f_X * f_Y)(z) = \int_{-\infty}^{\infty} f_X(x)\,f_Y(z - x)\,dx$.
 - **Giới thiệu phân phối $\chi^2_k$ và $t_k$**: Dùng làm phân phối tham chiếu cho thống kê mẫu trong suy diễn ở Chương 5–6 ($\chi^2_k$ lệch phải trên $(0, \infty)$ là tổng bình phương $k$ biến chuẩn tắc độc lập; $t_k$ đối xứng quanh $0$ với đuôi dày hơn chuẩn tắc, hội tụ về $\mathcal{N}(0,1)$ khi $k \to \infty$).
 
 - **Chuẩn hóa (Standardization)**: Nếu $X \sim \mathcal{N}(\mu, \sigma^2)$ thì:
@@ -106,10 +111,13 @@ Với mọi hằng số $a, b, c$ và biến ngẫu nhiên $X, Y$:
 - **Chebyshev** (cho $X$ bất kỳ có $\mu, \sigma^2$ hữu hạn, $k > 0$):
   $$P(|X - \mu| \ge k\sigma) \le \frac{1}{k^2} \iff P(|X - \mu| < k\sigma) \ge 1 - \frac{1}{k^2}$$
 
-### 4.2. Luật số lớn yếu (Weak Law of Large Numbers — WLLN)
+### 4.2. Luật số lớn yếu (WLLN) & Luật số lớn mạnh (SLLN)
 Với $X_1, \dots, X_n$ i.i.d. có $E(X_i) = \mu$, $\operatorname{Var}(X_i) = \sigma^2 < \infty$:
-$$\forall \varepsilon > 0, \quad \lim_{n \to \infty} P(|\bar{X}_n - \mu| \ge \varepsilon) = 0$$
-*(Khi cỡ mẫu $n$ tăng, trung bình mẫu $\bar{X}_n$ hội tụ theo xác suất về kỳ vọng thật $\mu$).*
+- **Luật số lớn yếu (WLLN — Hội tụ theo xác suất):**
+  $$\forall \varepsilon > 0, \quad \lim_{n \to \infty} P(|\bar{X}_n - \mu| \ge \varepsilon) = 0$$
+- **Luật số lớn mạnh (SLLN — Hội tụ hầu chắc chắn):**
+  $$P\!\left(\lim_{n \to \infty} \bar{X}_n = \mu\right) = 1$$
+  *(SLLN mạnh hơn WLLN: khẳng định với xác suất $1$, bản thân dãy $\bar{X}_n$ hội tụ điểm về $\mu$).*
 
 ### 4.3. Định lý giới hạn trung tâm (Central Limit Theorem — CLT)
 Với $X_1, \dots, X_n$ i.i.d. có $E(X_i) = \mu$ và $\operatorname{Var}(X_i) = \sigma^2 \in (0, \infty)$ (bất kể phân phối gốc $X_i$ là gì, miễn $n$ đủ lớn, thường $n \ge 30$):

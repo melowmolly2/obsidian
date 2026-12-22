@@ -44,6 +44,23 @@ flowchart LR
 - **Thỏa được (Satisfiable):** đúng trong *ít nhất một* mô hình.
 - **Không thỏa được (Unsatisfiable / Mâu thuẫn):** sai trong *mọi* mô hình (vd: $P \land \neg P$).
 - **Định lý suy diễn (Deduction Theorem):** $KB \models \alpha \iff (KB \land \neg \alpha)$ **không thỏa được** (nền tảng của *chứng minh bác bỏ*).
+- **Tiên đề (Axiom), Lý thuyết (Theory) & Chứng minh (Proof):** Tập các câu khởi đầu được thừa nhận đúng là *Axioms*; tập tất cả hệ quả suy diễn được từ tập tiên đề tạo thành *Theory*; một *Proof* là dãy hữu hạn các câu mà mỗi câu hoặc là tiên đề hoặc rút ra từ các câu trước qua luật suy diễn hợp lệ.
+
+#### Bảng 15 quy tắc suy diễn chuẩn (Mệnh đề & Vị từ)
+| Nhóm | Quy tắc | Dạng suy diễn |
+|---|---|---|
+| **Mệnh đề** | **Modus Ponens (MP)** | $\dfrac{P \Rightarrow Q,\; P}{Q}$ |
+| | **Modus Tollens (MT)** | $\dfrac{P \Rightarrow Q,\; \neg Q}{\neg P}$ |
+| | **Tam đoạn luận giả định (HS)** | $\dfrac{P \Rightarrow Q,\; Q \Rightarrow R}{P \Rightarrow R}$ |
+| | **Tam đoạn luận tuyển (DS)** | $\dfrac{P \lor Q,\; \neg P}{Q}$ |
+| | **Cộng (Addition)** / **Rút gọn (Simplification)** | $\dfrac{P}{P \lor Q}$ $\quad/\quad$ $\dfrac{P \land Q}{P}$ |
+| | **Hội (Conjunction)** | $\dfrac{P,\; Q}{P \land Q}$ |
+| | **Phân giải (Resolution)** | $\dfrac{P \lor Q,\; \neg P \lor R}{Q \lor R}$ |
+| | **Song đề xây dựng (CD)** | $\dfrac{(P \Rightarrow Q) \land (R \Rightarrow S),\; P \lor R}{Q \lor S}$ |
+| | **Song đề phá hủy (DD)** | $\dfrac{(P \Rightarrow Q) \land (R \Rightarrow S),\; \neg Q \lor \neg S}{\neg P \lor \neg R}$ |
+| | **Phản chứng (Reductio ad Absurdum — RAA)** | $\dfrac{P \Rightarrow \text{False}}{\neg P}$ |
+| **Vị từ (FOL)** | **Khử lượng từ phổ quát (UI)** / **Tổng quát hóa phổ quát (UG)** | $\dfrac{\forall x\,P(x)}{P(c)}$ $\quad/\quad$ $\dfrac{P(c)\text{ (với }c\text{ tùy ý)}}{\forall x\,P(x)}$ |
+| | **Khử lượng từ tồn tại (EI)** / **Tổng quát hóa tồn tại (EG)** | $\dfrac{\exists x\,P(x)}{P(k)\text{ (}k\text{ hằng mới)}}$ $\quad/\quad$ $\dfrac{P(c)}{\exists x\,P(x)}$ |
 
 ### 2.2. Dạng chuẩn hội CNF (Conjunctive Normal Form)
 Mọi câu mệnh đề đều chuyển tương đương được thành **hội ($\land$) của các câu tuyển (clauses)**, trong đó mỗi câu là tuyển ($\lor$) của các *literal* ($P$ hoặc $\neg P$).

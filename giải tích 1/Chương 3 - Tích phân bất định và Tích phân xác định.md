@@ -59,19 +59,42 @@ $$\int_a^b f(x)\,dx = \lim_{\max \Delta x_i \to 0} \sum_{i=1}^n f(c_i)\Delta x_i
 3. **Tính chất đối xứng trên $[-a, a]$:**
    - $f$ **chẵn** $\implies \int_{-a}^a f(x)\,dx = 2\int_0^a f(x)\,dx$.
    - $f$ **lẻ** $\implies \int_{-a}^a f(x)\,dx = 0$.
+4. **Đạo hàm dưới dấu tích phân (Quy tắc Leibniz cho tích phân phụ thuộc tham số):**
+   Nếu $f(x, t)$ và $\frac{\partial f}{\partial t}(x, t)$ liên tục, cận $a(t), b(t)$ khả vi:
+   $$\frac{d}{dt}\int_{a(t)}^{b(t)} f(x, t)\,dx = f\big(b(t), t\big)b'(t) - f\big(a(t), t\big)a'(t) + \int_{a(t)}^{b(t)} \frac{\partial f}{\partial t}(x, t)\,dx$$
+
+### 2.3. Xấp xỉ Tích phân số & Đánh giá Sai số
+Chia $[a, b]$ thành $n$ đoạn đều nhau $\Delta x = \dfrac{b - a}{n}$, các mốc $x_i = a + i\Delta x$ ($i = 0, \dots, n$) và trung điểm $\bar{x}_i = \dfrac{x_{i-1} + x_i}{2}$:
+
+| Quy tắc | Công thức xấp xỉ | Chặn sai số ($|f''| \le K$ hoặc $|f^{(4)}| \le K$) |
+|---|---|---|
+| **Trung điểm ($M_n$)** | $\Delta x \big[f(\bar{x}_1) + f(\bar{x}_2) + \dots + f(\bar{x}_n)\big]$ | $|E_M| \le \dfrac{K(b-a)^3}{24n^2}$ |
+| **Hình thang ($T_n$)** | $\dfrac{\Delta x}{2}\big[f(x_0) + 2f(x_1) + \dots + 2f(x_{n-1}) + f(x_n)\big]$ | $|E_T| \le \dfrac{K(b-a)^3}{12n^2}$ |
+| **Simpson ($S_n$, $n$ chẵn)** | $\dfrac{\Delta x}{3}\big[f(x_0) + 4f(x_1) + 2f(x_2) + 4f(x_3) + \dots + 4f(x_{n-1}) + f(x_n)\big]$ | $|E_S| \le \dfrac{K(b-a)^5}{180n^4}$ |
 
 ---
 
-## 3. Ứng dụng hình học của Tích phân xác định
+## 3. Ứng dụng hình học, vật lý & xác suất của Tích phân xác định
 
 | Đại lượng cần tính | Công thức |
 |---|---|
-| **Diện tích hình phẳng** giới hạn bởi $y = f(x), y = g(x)$ trên $[a, b]$ | $S = \int_a^b \|f(x) - g(x)\|\,dx$ |
+| **Diện tích hình phẳng** giới hạn bởi $y = f(x), y = g(x)$ trên $[a, b]$ | $S = \int_a^b |f(x) - g(x)|\,dx$ |
 | **Diện tích trong tọa độ cực** $r = r(\theta)$, $\theta \in [\alpha, \beta]$ | $S = \dfrac{1}{2}\int_\alpha^\beta r^2(\theta)\,d\theta$ |
 | **Thể tích vật thể tròn xoay** quanh trục $Ox$ | $V_x = \pi \int_a^b \big[f(x)\big]^2\,dx$ *(phương pháp đĩa/vành khăn)* |
-| **Thể tích tròn xoay** quanh trục $Oy$ (bằng $y = f(x)$) | $V_y = 2\pi \int_a^b x \|f(x)\|\,dx$ *(phương pháp vỏ trụ)* |
+| **Thể tích tròn xoay** quanh trục $Oy$ (bằng $y = f(x)$) | $V_y = 2\pi \int_a^b x |f(x)|\,dx$ *(phương pháp vỏ trụ)* |
 | **Độ dài đường cong** $y = f(x)$ khả vi liên tục trên $[a, b]$ | $L = \int_a^b \sqrt{1 + \big[f'(x)\big]^2}\,dx$ |
 | **Độ dài đường cong tham số** $(x(t), y(t))$, $t \in [t_1, t_2]$ | $L = \int_{t_1}^{t_2} \sqrt{\big[x'(t)\big]^2 + \big[y'(t)\big]^2}\,dt$ |
+| **Giá trị trung bình hàm số** trên $[a, b]$ | $f_{\text{ave}} = \dfrac{1}{b - a}\int_a^b f(x)\,dx$ |
+
+### 3.1. Quay quanh đường xiên (Định lý Pappus–Guldin) & Ứng dụng thực tế
+- **Trọng tâm miền phẳng** $(\bar{x}, \bar{y})$ giới hạn bởi $y = f(x) \ge 0$ trên $[a, b]$ (diện tích $A = \int_a^b f(x)\,dx$):
+  $$\bar{x} = \frac{1}{A}\int_a^b x f(x)\,dx, \qquad \bar{y} = \frac{1}{A}\int_a^b \frac{1}{2}\big[f(x)\big]^2\,dx$$
+- **Định lý Pappus–Guldin:** Khi quay miền phẳng diện tích $A$ quanh đường thẳng $d$ không cắt miền (khoảng cách từ trọng tâm $G(\bar{x}, \bar{y})$ đến $d$ là $R = d(G, d)$):
+  $$V = 2\pi R \cdot A$$
+- **Ứng dụng Vật lý & Xác suất:**
+  - *Công cơ học:* $W = \int_a^b F(x)\,dx$ (Định luật Hooke: $F(x) = kx$).
+  - *Áp lực thủy tĩnh* lên bản phẳng thẳng đứng: $F = \int_a^b \rho g \cdot h(y) \cdot w(y)\,dy$ (với $h(y)$ là độ sâu, $w(y)$ là bề rộng lát cắt).
+  - *Xác suất liên tục:* Hàm mật độ $f(x) \ge 0$ thỏa $\int_{-\infty}^{\infty} f(x)\,dx = 1$; Kỳ vọng $\mu = \int_{-\infty}^{\infty} x f(x)\,dx$; Trung vị $m$ thỏa $\int_{-\infty}^{m} f(x)\,dx = \frac{1}{2}$.
 
 ---
 

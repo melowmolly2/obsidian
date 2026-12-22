@@ -25,6 +25,14 @@ $$f'(x_0) = \lim_{h \to 0} \frac{f(x_0 + h) - f(x_0)}{h} = \lim_{x \to x_0} \fra
 - **Khả vi $\implies$ Liên tục**, nhưng **ngược lại KHÔNG đúng** (vd $f(x) = |x|$ liên tục tại $0$ nhưng không khả vi tại $0$ vì $f'_-(0) = -1 \neq f'_+(0) = +1$).
 - **Vi phân cấp 1:** $dy = f'(x)\,dx$ (ứng dụng tính gần đúng $f(x_0 + \Delta x) \approx f(x_0) + f'(x_0)\Delta x$).
 - **Đạo hàm hàm ngược:** $(f^{-1})'(y_0) = \dfrac{1}{f'(x_0)}$ với $y_0 = f(x_0)$ và $f'(x_0) \neq 0$.
+- **Bảng đạo hàm Lượng giác ngược & Hyperbolic (hay ra thi):**
+  | Hàm $f(x)$ | Đạo hàm $f'(x)$ | Hàm $g(x)$ | Đạo hàm $g'(x)$ |
+  |---|---|---|---|
+  | $\arcsin x$ | $\dfrac{1}{\sqrt{1 - x^2}}$ | $\sinh x$ / $\cosh x$ | $\cosh x$ / $\sinh x$ |
+  | $\arccos x$ | $-\dfrac{1}{\sqrt{1 - x^2}}$ | $\tanh x$ / $\coth x$ | $\operatorname{sech}^2 x$ / $-\operatorname{csch}^2 x$ |
+  | $\arctan x$ | $\dfrac{1}{1 + x^2}$ | $\operatorname{arsinh} x$ | $\dfrac{1}{\sqrt{x^2 + 1}}$ |
+  | $\operatorname{arccot} x$ | $-\dfrac{1}{1 + x^2}$ | $\operatorname{arcosh} x$ ($x > 1$) | $\dfrac{1}{\sqrt{x^2 - 1}}$ |
+  | $\operatorname{arcsec} x$ | $\dfrac{1}{|x|\sqrt{x^2 - 1}}$ | $\operatorname{artanh} x$ ($|x| < 1$) | $\dfrac{1}{1 - x^2}$ |
 - **Đạo hàm hàm cho bởi tham số** $x = x(t), \; y = y(t)$:
   $$y'_x = \frac{y'_t}{x'_t}, \qquad y''_{xx} = \frac{(y'_x)'_t}{x'_t} = \frac{x'_t y''_t - x''_t y'_t}{(x'_t)^3}$$
 
@@ -68,17 +76,18 @@ $$f(x) = \sum_{k=0}^n \frac{f^{(k)}(x_0)}{k!}(x - x_0)^k + R_n(x)$$
 - **Phần dư Peano** (dùng để **tính giới hạn**): $R_n(x) = o\big((x - x_0)^n\big)$ khi $x \to x_0$.
 - **Phần dư Lagrange** (dùng để **đánh giá sai số tính gần đúng**): $R_n(x) = \dfrac{f^{(n+1)}(c)}{(n+1)!}(x - x_0)^{n+1}$ với $c$ nằm giữa $x_0$ và $x$.
 
-### 6 Khai triển Maclaurin ($x_0 = 0$) bắt buộc thuộc
+### 7 Khai triển Maclaurin ($x_0 = 0$) bắt buộc thuộc
 1. $e^x = 1 + x + \dfrac{x^2}{2!} + \dfrac{x^3}{3!} + \dots + \dfrac{x^n}{n!} + o(x^n)$
 2. $\sin x = x - \dfrac{x^3}{3!} + \dfrac{x^5}{5!} - \dots + o(x^{2n})$
 3. $\cos x = 1 - \dfrac{x^2}{2!} + \dfrac{x^4}{4!} - \dots + o(x^{2n+1})$
 4. $\ln(1 + x) = x - \dfrac{x^2}{2} + \dfrac{x^3}{3} - \dots + (-1)^{n-1}\dfrac{x^n}{n} + o(x^n)$
 5. $\dfrac{1}{1 - x} = 1 + x + x^2 + x^3 + \dots + x^n + o(x^n)$
 6. $(1 + x)^\alpha = 1 + \alpha x + \dfrac{\alpha(\alpha - 1)}{2!}x^2 + \dots + o(x^2)$
+7. $\arctan x = x - \dfrac{x^3}{3} + \dfrac{x^5}{5} - \dots + (-1)^n \dfrac{x^{2n+1}}{2n+1} + o(x^{2n+2})$ ($|x| \le 1$)
 
 ---
 
-## 4. Khảo sát hàm số, Cực trị & Tiệm cận
+## 4. Khảo sát hàm số, Cực trị, Tiệm cận & Phương pháp Newton
 
 - **Điểm tới hạn (Critical points):** điểm tại đó $f'(x) = 0$ hoặc $f'(x)$ không tồn tại.
 - **Điều kiện đủ cực trị:**
@@ -87,6 +96,10 @@ $$f(x) = \sum_{k=0}^n \frac{f^{(k)}(x_0)}{k!}(x - x_0)^k + R_n(x)$$
 - **Tính lồi & Điểm uốn:** $f''(x) > 0$ $\to$ đồ thị **lõm (ngửa lên / convex)**; $f''(x)$ đổi dấu khi qua $x_0$ $\to$ **Điểm uốn**.
 - **Tiệm cận xiên ($y = ax + b$ khi $x \to \pm\infty$):**
   $$a = \lim_{x\to\pm\infty} \frac{f(x)}{x}, \qquad b = \lim_{x\to\pm\infty} \big(f(x) - ax\big)$$
+- **Phương pháp xấp xỉ Newton (Newton's Method)** tìm nghiệm gần đúng của $f(x) = 0$:
+  Xuất phát từ giá trị đoán ban đầu $x_1$ gần nghiệm (với $f'(x_n) \neq 0$), lặp theo giao điểm tiếp tuyến với trục $Ox$:
+  $$x_{n+1} = x_n - \frac{f(x_n)}{f'(x_n)}$$
+  *(Thất bại hoặc phân kỳ nếu chọn $x_1$ tại điểm có $f'(x_n) \approx 0$ hoặc rơi vào chu kỳ dao động).*
 
 ---
 

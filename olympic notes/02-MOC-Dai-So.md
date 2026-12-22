@@ -89,7 +89,7 @@ related:
 ### Bài giảng khóa 2026 (Theo tuần)
 ```dataviewjs
 const files = app.vault.getFiles()
-  .filter(f => f.path.startsWith("obsidian/olympic notes/2026/pdf_sources/") && f.extension === "pdf")
+  .filter(f => f.path.startsWith("olympic notes/2026/pdf_sources/") && f.extension === "pdf")
   .filter(f => {
     const n = f.name.toLowerCase();
     const isDS = n.includes("đại số") || n.includes("dai so") || n.includes("-ds");
@@ -103,7 +103,7 @@ dv.list(files.map(f => dv.fileLink(f.path, false, f.basename)));
 ### Bài tập & Đáp án 2026
 ```dataviewjs
 const files = app.vault.getFiles()
-  .filter(f => f.path.startsWith("obsidian/olympic notes/2026/pdf_sources/") && f.extension === "pdf")
+  .filter(f => f.path.startsWith("olympic notes/2026/pdf_sources/") && f.extension === "pdf")
   .filter(f => {
     const n = f.name.toLowerCase();
     const isDS = n.includes("đại số") || n.includes("dai so") || n.includes("-ds");
@@ -116,7 +116,7 @@ dv.list(files.map(f => dv.fileLink(f.path, false, f.basename)));
 
 ### Tổng hợp bài giảng cũ
 ```dataview
-LIST FROM "obsidian/olympic notes/tong hop bai giang"
+LIST FROM "olympic notes/tong hop bai giang"
 WHERE contains(lower(file.name), "dai so") OR contains(lower(file.name), "dai 2006") OR contains(lower(file.name), "ma tran") OR contains(lower(file.name), "khong gian") OR contains(lower(file.name), "da thuc") OR contains(lower(file.name), "to hop") OR contains(lower(file.name), "caley")
 SORT file.name ASC
 ```
@@ -199,6 +199,12 @@ related:
 | **Lý thuyết Galois** | [[Pattern-DS-Galois-Theory]] | [[Pattern-Ex-DS-Galois-Theory]] | Cao học / Chuyên ngành |
 | **Biểu diễn nhóm** | [[Pattern-DS-Group-Representation]] | [[Pattern-Ex-DS-Group-Representation]] | Cao học / Chuyên ngành |
 | **Tích Tensor** | [[Pattern-DS-Tensor-Product]] | [[Pattern-Ex-DS-Tensor-Product]] | Cao học / Chuyên ngành |
+
+---
+
+## 🔗 LIÊN KẾT MÔN HỌC NỀN TẢNG TRONG VAULT
+
+- **Đại số tuyến tính:** [[MOC - Đại số tuyến tính]] · [[Sổ tay ôn thi - Đại số tuyến tính]]
 
 ---
 

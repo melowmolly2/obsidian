@@ -126,6 +126,33 @@ $$\mathbf{x}_k = c_1 \lambda_1^k \mathbf{v}_1 + c_2 \lambda_2^k \mathbf{v}_2 + \
 
 ---
 
+## 6. Lý thuyết phổ tổng quát & Hệ PTVP tuyến tính (Mở rộng — Erdman Ch.11–15)
+
+### 6.1. Định lý Ánh xạ Phổ, Đa thức cực tiểu & Cayley–Hamilton
+- **Định lý Ánh xạ Phổ (Spectral Mapping Theorem):** Với mọi đa thức $p(x)$ và phổ $\sigma(T)$ (tập các giá trị riêng của toán tử $T$):
+  $$\sigma\big(p(T)\big) = p\big(\sigma(T)\big) = \{p(\lambda) \mid \lambda \in \sigma(T)\}$$
+- **Định lý Cayley–Hamilton:** Mọi ma trận vuông $A$ (hoặc toán tử $T$) đều là nghiệm của chính đa thức đặc trưng $p_A(\lambda) = \det(A - \lambda I)$ của nó:
+  $$p_A(A) = O$$
+- **Đa thức cực tiểu (Minimal Polynomial) $m_T(\lambda)$:** Là đa thức monic (hệ số bậc cao nhất $= 1$) bậc nhỏ nhất sao cho $m_T(T) = O$.
+  - $m_T(\lambda)$ luôn là ước của $p_T(\lambda)$ và có cùng tập nghiệm (trị riêng) với $p_T(\lambda)$.
+  - **Tiêu chuẩn chéo hóa qua $m_T$:** $T$ chéo hóa được (trên $\mathbb{C}$ hoặc trường chứa đủ nghiệm) $\iff m_T(\lambda)$ phân tích thành tích các nhân tử bậc nhất **phân biệt** (không có nghiệm bội).
+
+### 6.2. Tam giác hóa, Toán tử lũy linh & Phân tích $T = D + N$
+- **Tam giác hóa (Triangularization):** Trên $\mathbb{C}$ (hoặc khi $p_T(\lambda)$ có đủ nghiệm thực), mọi toán tử $T$ đều đồng dạng với một ma trận tam giác trên.
+- **Toán tử lũy linh (Nilpotent):** $N$ là lũy linh nếu tồn tại $k \ge 1$ sao cho $N^k = O$. Mọi giá trị riêng của toán tử lũy linh đều bằng $0$.
+- **Không gian riêng tổng quát & Phân tích Jordan–Chevalley ($T = D + N$):**
+  - Với mỗi trị riêng phân biệt $\lambda_j$ (bội đại số $r_j$), **không gian riêng tổng quát** là $W_j = \ker(T - \lambda_j I)^{r_j}$, và $V = W_1 \oplus \dots \oplus W_k$.
+  - **Định lý phân tích $T = D + N$:** Mọi toán tử $T$ trên không gian phức hữu hạn chiều đều phân tích **duy nhất** thành $T = D + N$, trong đó $D$ **chéo hóa được** ($D = \sum \lambda_j E_j$ với $E_j$ là phép chiếu lên $W_j$), $N$ **lũy linh**, và **$DN = ND$**.
+
+### 6.3. Hệ phương trình vi phân $\dfrac{d\mathbf{u}}{dt} = A\mathbf{u}$ & Hàm mũ ma trận $e^{At}$
+- **Hàm mũ ma trận:** $e^{At} = \sum_{k=0}^\infty \dfrac{t^k}{k!}A^k$. Nghiệm duy nhất của bài toán giá trị ban đầu $\mathbf{u}'(t) = A\mathbf{u}(t), \; \mathbf{u}(0) = \mathbf{u}_0$ là:
+  $$\mathbf{u}(t) = e^{At}\mathbf{u}_0$$
+- **Cách tính $e^{At}$:**
+  - Nếu $A = PDP^{-1}$ chéo hóa được: $e^{At} = P\,\operatorname{diag}(e^{\lambda_1 t}, \dots, e^{\lambda_n t})\,P^{-1}$.
+  - Tổng quát với $A = D + N$ ($DN = ND$): $e^{At} = e^{Dt} e^{Nt}$, trong đó $e^{Nt} = I + tN + \dots + \frac{t^{k-1}}{(k-1)!}N^{k-1}$ là **tổng hữu hạn** vì $N^k = O$.
+
+---
+
 ## ⚠️ Lỗi thường gặp cần tránh
 1. **Lấy nhầm cột của $P$ theo thứ tự không khớp với đường chéo $D$**: Cột $j$ của $P$ phải là vector riêng ứng với phần tử $d_{jj}$ của $D$.
 2. **Dấu trong $(P-I)\mathbf{q} = \mathbf{0}$**: Khi tìm trạng thái dừng cho Chuỗi Markov, sau khi giải được vector riêng $\mathbf{v}$ của $\lambda = 1$, **phải chia cho tổng các thành phần** để tổng bằng $1$ (không phải chia cho độ dài Euclid $\|\mathbf{v}\|$!).

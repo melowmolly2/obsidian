@@ -99,6 +99,22 @@ flowchart LR
   - *Chứng minh bằng nguyên lý Pigeonhole:* Giả sử có DFA với $k$ trạng thái nhận $L$. Xét các xâu $0^1, 0^2, \dots, 0^{k+1}$: có $k+1$ xâu mà chỉ có $k$ trạng thái nên tồn tại $i \neq j$ sao cho khi đọc $0^i$ và $0^j$, máy dừng ở cùng một trạng thái $s$. Đọc tiếp $1^i$ thì cả $0^i 1^i \in L$ và $0^j 1^i \notin L$ đều đi đến cùng 1 trạng thái $\implies$ **Mâu thuẫn**!
 - Để nhận dạng $\{0^n 1^n\}$, ta cần sức mạnh bộ nhớ ngăn xếp $\implies$ **Máy đẩy xuống (Pushdown Automaton — PDA)** (nhận dạng Văn phạm phi ngữ cảnh Loại 2).
 
+### 3.3. Automat đẩy xuống (Pushdown Automaton — PDA)
+Mở rộng NFA bằng cách gắn thêm một **ngăn xếp (Stack — LIFO)** có dung lượng vô hạn để nhớ số lần xuất hiện hoặc cấu trúc lồng nhau:
+- **Định nghĩa hình thức (bộ 7 thành phần):** $M = (Q, \Sigma, \Gamma, \delta, q_0, Z_0, F)$ trong đó:
+  - $Q$: tập hữu hạn trạng thái; $q_0 \in Q$: trạng thái khởi đầu; $F \subseteq Q$: tập trạng thái kết thúc.
+  - $\Sigma$: bảng chữ cái đầu vào; $\Gamma$: bảng chữ cái ngăn xếp; $Z_0 \in \Gamma$: ký hiệu đáy ngăn xếp ban đầu.
+  - $\delta: Q \times (\Sigma \cup \{\lambda\}) \times \Gamma \to \mathcal{P}_{\text{hữu hạn}}(Q \times \Gamma^*)$: hàm chuyển trạng thái. Bước chuyển $(p, \gamma) \in \delta(q, a, X)$ nghĩa là ở trạng thái $q$, đọc ký tự vào $a$ (hoặc $\lambda$-chuyển không đọc), lấy $X$ ở đỉnh stack ra (*pop*), chuyển sang $p$ và đẩy chuỗi $\gamma$ vào đỉnh stack (*push*; nếu $\gamma = \lambda$ thì chỉ pop).
+- **Hai tiêu chí chấp nhận chuỗi $w$ (tương đương về sức mạnh ngôn ngữ):**
+  1. **Theo trạng thái kết thúc ($N_F$):** sau khi đọc hết $w$, máy dừng ở $q \in F$ (stack bất kỳ).
+  2. **Theo ngăn xếp rỗng ($N_\emptyset$):** sau khi đọc hết $w$, stack hoàn toàn rỗng (trạng thái bất kỳ).
+- **Ví dụ nhanh — PDA nhận dạng $L = \{0^n 1^n \mid n \ge 0\}$:**
+  1. Ở trạng thái $q_0$: mỗi khi đọc `0`, **push** `0` vào stack (giữ nguyên $q_0$).
+  2. Gặp ký tự `1` đầu tiên (và đỉnh stack là `0`): **pop** `0` và chuyển sang trạng thái $q_1$.
+  3. Ở trạng thái $q_1$: mỗi khi đọc `1` và đỉnh stack là `0`, **pop** `0`.
+  4. Khi đọc hết chuỗi và đỉnh stack còn lại đúng $Z_0$: $\lambda$-chuyển sang trạng thái kết thúc $q_f \in F$ (chấp nhận).
+- **Mối liên hệ Chomsky:** Lớp ngôn ngữ nhận dạng bởi **NPDA** (PDA không đơn định) trùng khớp hoàn toàn với lớp **Ngôn ngữ phi ngữ cảnh (CFL — Loại 2)**; lưu ý khác với FA, **DPDA yếu hơn hẳn NPDA** (ví dụ ngôn ngữ đối xứng $\{w w^R\}$ cần NPDA để đoán điểm giữa).
+
 ---
 
 ## 4. Máy Turing & Lý thuyết Khả tính (Tuần 15)

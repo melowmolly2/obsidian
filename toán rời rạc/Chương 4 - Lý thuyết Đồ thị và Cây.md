@@ -29,6 +29,11 @@ tags:
 - **Đẳng cấu đồ thị (Graph Isomorphism):** cùng số đỉnh, cùng số cạnh, cùng dãy bậc đỉnh, cùng số chu trình độ dài $k$ và bảo toàn quan hệ kề qua một song ánh.
 - **Đếm đường đi bằng Ma trận kề $A$:** phần tử hàng $i$, cột $j$ của ma trận lũy thừa **$A^k$** chính là **số đường đi có độ dài đúng bằng $k$** từ đỉnh $i$ tới đỉnh $j$.
 - **Đỉnh khớp (Cut vertex / Articulation point) & Cầu (Bridge / Cut edge):** đỉnh (hoặc cạnh) mà khi xóa đi sẽ làm **tăng số thành phần liên thông** của đồ thị. Đồ thị có hướng chia thành **Liên thông mạnh** (mọi cặp $u, v$ đi tới được nhau) và **Liên thông yếu** (đồ thị vô hướng nền liên thông).
+- **Nhát cắt & Độ liên thông (Vertex/Edge Connectivity — Định lý Whitney):**
+  - **Độ liên thông đỉnh $\kappa(G)$:** số đỉnh ít nhất cần xóa để $G$ mất liên thông (hoặc còn 1 đỉnh; quy ước $\kappa(K_n) = n - 1$). Đồ thị gọi là **$k$-liên thông** nếu $\kappa(G) \ge k$.
+  - **Độ liên thông cạnh $\lambda(G)$:** số cạnh ít nhất cần xóa để $G$ mất liên thông (kích thước nhát cắt cạnh nhỏ nhất).
+  - **Bất đẳng thức Whitney:** với mọi đồ thị đơn không tầm thường $G$ có bậc nhỏ nhất $\delta(G)$:
+    $$\kappa(G) \le \lambda(G) \le \delta(G)$$
 
 ---
 
@@ -60,6 +65,10 @@ tags:
 Gán màu cho mỗi đỉnh sao cho hai đỉnh kề nhau luôn khác màu; số màu ít nhất cần dùng là **Sắc số $\chi(G)$**:
 - Đồ thị 2 phía không rỗng: $\chi(G) = 2$; Chu trình lẻ $C_{2k+1}$: $\chi = 3$; Đồ thị đầy đủ $K_n$: $\chi = n$.
 - **Định lý 4 màu (Four Color Theorem):** Mọi đồ thị phẳng đều tô được bằng **tối đa 4 màu** ($\chi(G) \le 4$).
+- **Định lý Brooks (Chặn trên theo bậc lớn nhất $\Delta(G)$):** Với mọi đồ thị đơn liên thông $G$, luôn có $\chi(G) \le \Delta(G) + 1$. Đặc biệt, nếu $G$ **không phải** đồ thị đầy đủ $K_n$ và **không phải** chu trình lẻ $C_{2k+1}$, thì:
+  $$\chi(G) \le \Delta(G)$$
+- **Đồ thị đối ngẫu (Dual Graph $G^*$):** Cho biểu diễn phẳng của đồ thị $G$ chia mặt phẳng thành các miền (kể cả miền ngoài). Đặt **mỗi miền thành 1 đỉnh** của $G^*$, nối 2 đỉnh của $G^*$ bằng 1 cạnh nếu 2 miền tương ứng chung một cạnh biên.
+  - *Ứng dụng:* Bài toán **tô màu bản đồ** (hai nước chung biên giới khác màu) quy về đúng bài toán **tô màu đỉnh** trên đồ thị đối ngẫu $G^*$ (vốn cũng là một đồ thị phẳng).
 
 ---
 

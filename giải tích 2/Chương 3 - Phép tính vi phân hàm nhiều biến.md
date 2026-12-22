@@ -97,6 +97,11 @@ $$D_{\mathbf{u}}f(x_0, y_0) = \nabla f(x_0, y_0) \cdot \mathbf{u} = f_x(x_0, y_0
   - Nếu $D > 0$ và $A < 0$: Hàm đạt **Cực đại địa phương** tại $(a,b)$.
   - Nếu $D < 0$: Điểm $(a,b)$ là **Điểm yên ngựa (Saddle Point)** (không là cực trị).
   - Nếu $D = 0$: **Chưa có kết luận** (cần dùng khai triển Taylor hoặc xét lân cận).
+- **Mở rộng hàm $n \ge 3$ biến — Tiêu chuẩn Sylvester cho Ma trận Hessian $H(\mathbf{x}_0) = [f_{x_i x_j}(\mathbf{x}_0)]$:**
+  Tính các định thức con chính góc trên trái $\Delta_1, \Delta_2, \dots, \Delta_n$ của $H(\mathbf{x}_0)$:
+  - $\Delta_k > 0$ ($\forall k = 1, \dots, n$) $\implies H$ xác định dương $\implies$ **Cực tiểu địa phương**.
+  - $(-1)^k \Delta_k > 0$ ($\forall k = 1, \dots, n$, tức $\Delta_1 < 0, \Delta_2 > 0, \Delta_3 < 0, \dots$) $\implies H$ xác định âm $\implies$ **Cực đại địa phương**.
+  - Trái dấu khác hai trường hợp trên (với $\Delta_n \neq 0$) $\implies$ **Điểm yên ngựa**.
 
 ### 5.2. Giá trị lớn nhất & nhỏ nhất trên tập đóng và bị chặn $D$
 1. Tìm điểm tới hạn nằm **bên trong** $D$ và tính giá trị của $f$.

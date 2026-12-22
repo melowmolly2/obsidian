@@ -30,6 +30,7 @@ related:
 | `sach & de thi/` | Sách bài tập + đề thi 1993-2011 | [[sach-de-thi]] | **Luyện tập sâu thực chiến** |
 | `ky yeu + de chinh thuc/` | Kỷ yếu + đề chính thức 2009-2023 | [[ky-yeu-olp]] | **Chuẩn đề thi thực tế** |
 | `2026/` | Khóa học năm 2026 (3 đợt) + Cập nhật Portal 2026–2027 | [[olp-2026-lectures]] · [[olp-2026-2027-portal-updates]] · [[Bai-Tap-Viet-Tay-Giai-Tich-OLP-2026]] | **Lộ trình học & Đề mới 2026–2027** |
+| `2027/` | Tài liệu ôn tập đợt 2026–2027 (4 PDF) | [[olp-2027-materials]] | **Bài tập & chuẩn bị mùa 2027** |
 | `Patterns/` | 55 bộ Pattern (35 cốt lõi OLP SV + 20 nâng cao) | [[INDEX-Patterns]] | **Hệ thống dạng bài & kỹ thuật** |
 
 ---
@@ -93,7 +94,8 @@ Giải tích: Văn Phú Quốc, Đoàn Chí, Titu, Berkeley
 - ✅ `tong hop bai giang/` - 19 PDFs → [[olympic notes/tong hop bai giang/README|README.md]] index
 - ✅ `ky yeu + de chinh thuc/` - 12 PDFs → [[ky-yeu-olp]] index
 - ✅ `sach & de thi/` - 14 PDFs → [[sach-de-thi]] index
-- ✅ `2026/` - 69 PDFs gốc → [[olp-2026-lectures]] index
+- ✅ `2026/` - 75 PDFs gốc → [[olp-2026-lectures]] · [[olp-2026-2027-portal-updates]] index
+- ✅ `2027/` - 4 PDFs gốc → [[olp-2027-materials]] index
 - ✅ `Patterns/` - 55 bộ Pattern (35 GT + 19 DS + 1 XSTK) → [[INDEX-Patterns]]
 
 

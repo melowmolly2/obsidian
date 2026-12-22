@@ -75,6 +75,13 @@ $$\hat{y} = b_0 + b_1 x_1 + b_2 x_2 + b_3 (x_1 x_2) = b_0 + b_2 x_2 + (b_1 + b_3
 - **Quy trình đánh giá chuẩn**: Chia dữ liệu thành **Train** (khớp tham số) / **Validation** (chọn mô hình, bậc đa thức, ngưỡng) / **Test** (đánh giá cuối cùng duy nhất 1 lần).
 - **Thước đo hồi quy ngoài mẫu (RMSE)**:
   $$\operatorname{RMSE} = \sqrt{\frac{1}{m}\sum_{i=1}^m (y_i - \hat{y}_i)^2}$$
+- **Đánh đổi Độ chệch – Phương sai (Bias–Variance Tradeoff):**
+  $$\mathbb{E}\big[(Y - \hat{f}(x))^2\big] = \big[\operatorname{Bias}(\hat{f}(x))\big]^2 + \operatorname{Var}(\hat{f}(x)) + \sigma_\varepsilon^2$$
+  - Mô hình quá đơn giản $\implies$ **Bias cao, Variance thấp** (*Underfitting*). Mô hình quá phức tạp $\implies$ **Bias thấp, Variance cao** (*Overfitting*).
+- **Kiểm định chéo $k$-fold Cross-Validation ($k$-fold CV):** Chia tập huấn luyện thành $k$ phần đều nhau (thường $k = 5$ hoặc $10$); lặp $k$ lần lấy $1$ phần làm validation và $k-1$ phần để huấn luyện, rồi lấy trung bình sai số $\text{CV}_{(k)} = \frac{1}{k}\sum_{j=1}^k \text{MSE}_j$.
+- **Điều chuẩn (Regularization — chống Overfitting bằng phạt độ lớn hệ số $\lambda \ge 0$):**
+  - **Ridge ($L_2$):** tối thiểu hóa $\sum (y_i - \hat{y}_i)^2 + \lambda \sum_{j=1}^p \beta_j^2$ $\implies$ co nhỏ hệ số nhưng **không triệt tiêu về đúng $0$**.
+  - **Lasso ($L_1$):** tối thiểu hóa $\sum (y_i - \hat{y}_i)^2 + \lambda \sum_{j=1}^p |\beta_j|$ $\implies$ có thể ép một số $\beta_j = 0$, đồng thời thực hiện **chọn đặc trưng (feature selection)**.
 
 ---
 
@@ -89,6 +96,8 @@ $$\hat{p}(\mathbf{x}) = \frac{1}{1 + e^{-(b_0 + b_1 x_1 + \dots + b_p x_p)}}$$
 Biến đổi ngược (**Logit / Log-odds**):
 $$\ln\left(\frac{\hat{p}}{1 - \hat{p}}\right) = b_0 + b_1 x_1 + \dots + b_p x_p$$
 - **Diễn giải hệ số $b_j$**: Khi $x_j$ tăng 1 đơn vị (giữ các biến khác cố định), log-odds tăng thêm $b_j$, nghĩa là **odds $\frac{\hat{p}}{1-\hat{p}}$ được NHÂN thêm $e^{b_j}$ lần**! *(Lưu ý: $b_j$ không phải mức tăng trực tiếp của xác suất $p$).*
+- **Ước lượng tham số bằng Hợp lý cực đại (MLE) / Binary Cross-Entropy (Log-Loss):** Vì hàm mất mát phi tuyến không có nghiệm đóng như OLS, ta tìm $\boldsymbol{\beta}$ cực đại hóa log-likelihood (tương đương cực tiểu hóa hàm mất mát Binary Cross-Entropy bằng Gradient Descent / Newton–Raphson):
+  $$\mathcal{L}_{\text{BCE}}(\boldsymbol{\beta}) = -\frac{1}{n}\sum_{i=1}^n \Big[y_i \ln \hat{p}_i + (1 - y_i)\ln(1 - \hat{p}_i)\Big]$$
 
 ### 4.2. Ma trận nhầm lẫn (Confusion Matrix) & 4 thước đo phân loại
 Khi áp dụng ngưỡng phân loại (ví dụ dự đoán lớp $1$ nếu $\hat{p} \ge \tau$, mặc định $\tau = 0.5$):

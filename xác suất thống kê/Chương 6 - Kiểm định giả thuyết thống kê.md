@@ -36,8 +36,16 @@ Quay lại: [[MOC - Xác suất thống kê]] | Trước: [[Chương 5 - Phân p
 
 ### 1.2. Kiểm định hoán vị (Permutation Test) cho 2 nhóm
 Khi so sánh 2 nhóm (như ví dụ y tá *Kristen Gilbert*: ca trực có Gilbert vs không có Gilbert) mà không muốn giả định phân phối chuẩn:
-- Dưới $H_0$: nhãn nhóm không ảnh hưởng kết quả (các kết quả có thể hoán đổi tự do).
-- **Thuật toán**: Trộn ngẫu nhiên nhãn nhóm giữ nguyên kích thước $(n_1, n_2)$, tính hiệu thống kê $\hat{\Delta}^*$, lặp lại $B$ lần $\implies$ p-value là tỷ lệ lần $|\hat{\Delta}^*| \ge |\hat{\Delta}_{\text{quan sát}}|$ (cho kiểm định 2 phía).
+- **Điều kiện nền tảng — Tính hoán đổi được (Exchangeability):** Dưới $H_0$, phân phối đồng thời của dữ liệu bất biến khi hoán vị nhãn nhóm (nhãn nhóm không ảnh hưởng kết quả).
+- **Hai chế độ thực hiện:**
+  - *Exact Permutation Test:* Liệt kê toàn bộ $\binom{n_1+n_2}{n_1}$ cách chia nhóm khi cỡ mẫu nhỏ $\implies$ ra p-value chính xác tuyệt đối.
+  - *Monte Carlo Permutation Test:* Trộn ngẫu nhiên nhãn nhóm giữ nguyên kích thước $(n_1, n_2)$ lặp lại $B$ lần ($B \ge 1000$) $\implies \text{p-value} = \frac{1 + \#\{|\hat{\Delta}^*| \ge |\hat{\Delta}_{\text{obs}}|\}}{1 + B}$.
+- **So sánh Permutation Test vs Bootstrap:**
+  | Tiêu chí | Permutation Test | Bootstrap |
+  |---|---|---|
+  | **Cơ chế lấy mẫu** | Trộn nhãn **không hoàn lại** | Rút mẫu **có hoàn lại** từ mẫu gốc |
+  | **Mục đích chính** | **Kiểm định giả thuyết** (mô phỏng phân phối dưới $H_0$) | **Ước lượng $SE$ & dựng Khoảng tin cậy** (mô phỏng phân phối mẫu quanh $\hat{\theta}$) |
+  | **Giả định** | Exchangeability dưới $H_0$ | Mẫu gốc đại diện, các quan sát độc lập |
 
 ---
 
@@ -60,8 +68,11 @@ Khi so sánh 2 nhóm (như ví dụ y tá *Kristen Gilbert*: ca trực có Gilbe
 - **2 tỷ lệ ($H_0: p_1 = p_2$)**: Tính tỷ lệ gộp $\hat{p}_{\text{gộp}} = \frac{x_1 + x_2}{n_1 + n_2}$:
   $$Z = \frac{\hat{p}_1 - \hat{p}_2}{\sqrt{\hat{p}_{\text{gộp}}(1-\hat{p}_{\text{gộp}})\left(\frac{1}{n_1} + \frac{1}{n_2}\right)}} \sim \mathcal{N}(0, 1)$$
 
-### 2.3. Kiểm định $F$ so sánh hai phương sai (Tuần 11 — Phần mở rộng)
-Lấy hai mẫu độc lập cỡ $n_1, n_2$ từ **hai tổng thể chuẩn** để kiểm định $H_0: \sigma_1^2 = \sigma_2^2$:
+### 2.3. Kiểm định $\chi^2$ (1 phương sai) & Kiểm định $F$ (2 phương sai)
+- **Kiểm định $\chi^2$ cho phương sai 1 mẫu ($H_0: \sigma^2 = \sigma_0^2$, tổng thể chuẩn):**
+  $$\chi^2 = \frac{(n - 1)S^2}{\sigma_0^2} \;\sim\; \chi^2_{n-1} \quad (\text{khi } H_0 \text{ đúng})$$
+  - Hai phía ($H_A: \sigma^2 \neq \sigma_0^2$): bác bỏ $H_0$ nếu $\chi^2 < \chi^2_{1-\alpha/2,\,n-1}$ hoặc $\chi^2 > \chi^2_{\alpha/2,\,n-1}$.
+- **Kiểm định $F$ so sánh hai phương sai ($H_0: \sigma_1^2 = \sigma_2^2$, hai tổng thể chuẩn độc lập):**
 $$F = \frac{S_1^2}{S_2^2} \;\sim\; F_{n_1 - 1,\, n_2 - 1} \quad (\text{khi } H_0 \text{ đúng})$$
 - Với $H_A: \sigma_1^2 \neq \sigma_2^2$: bác bỏ $H_0$ khi $f < f_{1-\alpha/2,\,\nu_1,\nu_2}$ hoặc $f > f_{\alpha/2,\,\nu_1,\nu_2}$, hay $\text{p-value} = 2\min\{P(F \le f), P(F \ge f)\} \le \alpha$.
 - *(Cảnh báo: Kiểm định $F$ rất nhạy với việc vi phạm giả định phân phối chuẩn!).*

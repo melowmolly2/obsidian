@@ -92,7 +92,7 @@ related:
 ### Bài giảng khóa 2026 (Theo tuần)
 ```dataviewjs
 const files = app.vault.getFiles()
-  .filter(f => f.path.startsWith("obsidian/olympic notes/2026/pdf_sources/") && f.extension === "pdf")
+  .filter(f => f.path.startsWith("olympic notes/2026/pdf_sources/") && f.extension === "pdf")
   .filter(f => {
     const n = f.name.toLowerCase();
     const isGT = n.includes("giải tích") || n.includes("giai tich") || n.includes("-gt");
@@ -106,7 +106,7 @@ dv.list(files.map(f => dv.fileLink(f.path, false, f.basename)));
 ### Bài tập & Đáp án 2026
 ```dataviewjs
 const files = app.vault.getFiles()
-  .filter(f => f.path.startsWith("obsidian/olympic notes/2026/pdf_sources/") && f.extension === "pdf")
+  .filter(f => f.path.startsWith("olympic notes/2026/pdf_sources/") && f.extension === "pdf")
   .filter(f => {
     const n = f.name.toLowerCase();
     const isGT = n.includes("giải tích") || n.includes("giai tich") || n.includes("-gt");
@@ -119,7 +119,7 @@ dv.list(files.map(f => dv.fileLink(f.path, false, f.basename)));
 
 ### Tổng hợp bài giảng cũ
 ```dataview
-LIST FROM "obsidian/olympic notes/tong hop bai giang"
+LIST FROM "olympic notes/tong hop bai giang"
 WHERE contains(lower(file.name), "giai tich") OR contains(lower(file.name), "dao ham") OR contains(lower(file.name), "tich phan") OR contains(lower(file.name), "chuoi") OR contains(lower(file.name), "ham so") OR contains(lower(file.name), "limit")
 SORT file.name ASC
 ```
@@ -214,6 +214,13 @@ related:
 | **Hình học vi phân** | [[Pattern-GT-Differential-Geometry]] | [[Pattern-Ex-GT-Differential-Geometry]] | Cao học / Chuyên ngành |
 | **Phân tích tiệm cận nâng cao** | [[Pattern-GT-Asymptotic-Expansion]] | [[Pattern-Ex-GT-Asymptotic-Expansion]] | Cao học / IMC |
 | **Xác suất nâng cao** | [[Pattern-GT-Probability]] | [[Pattern-Ex-GT-Probability]] | Chuyên ngành / Cao học |
+
+---
+
+## 🔗 LIÊN KẾT MÔN HỌC NỀN TẢNG TRONG VAULT
+
+- **Giải tích 1:** [[MOC - Giải tích 1]] · [[Sổ tay ôn thi - Giải tích 1]]
+- **Giải tích 2:** [[MOC - Giải tích 2]] · [[Sổ tay ôn thi - Giải tích 2]]
 
 ---
 

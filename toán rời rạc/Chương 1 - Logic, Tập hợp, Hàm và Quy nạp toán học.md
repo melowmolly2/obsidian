@@ -41,6 +41,12 @@ tags:
   - **Chứng minh phản chứng (Contradiction):** giả sử $p$ đúng và $\neg q$ đúng, suy ra điều vô lý $r \land \neg r$.
   - **Chứng minh rỗng (Vacuous proof):** chỉ ra $p$ luôn **Sai**, khi đó $p \Rightarrow q$ nghiễm nhiên **Đúng**.
   - **Chứng minh tầm thường (Trivial proof):** chỉ ra $q$ luôn **Đúng**, khi đó $p \Rightarrow q$ luôn **Đúng** bất chấp $p$.
+  - **Chứng minh phân trường hợp (Proof by Cases / Exhaustion):** chia giả thiết thành tập hợp đầy đủ các trường hợp $p_1 \lor p_2 \lor \dots \lor p_n$ và chứng minh từng kéo theo $p_i \Rightarrow q$. *(Trường hợp đặc biệt: **Chứng minh vét cạn — Exhaustive proof** khi số trường hợp hữu hạn nhỏ, kiểm tra từng giá trị một).*
+  - **Chứng minh tồn tại (Existence proof — $\exists x\, P(x)$):**
+    - *Kiến thiết (Constructive):* chỉ ra tường minh một phần tử $a$ thỏa mãn $P(a)$.
+    - *Phi kiến thiết (Non-constructive):* chứng minh có tồn tại $a$ mà không chỉ đích danh (ví dụ dùng phản chứng hoặc xét hai khả năng như bài toán $\sqrt{2}^{\sqrt{2}}$ hữu tỷ hay vô tỷ).
+  - **Chứng minh duy nhất (Uniqueness proof — $\exists! x\, P(x)$):** gồm 2 bước: (1) *Tồn tại* ít nhất một $x$ thỏa $P(x)$, và (2) *Duy nhất*: giả sử $P(x) \land P(y)$ rồi suy ra $x = y$ (hoặc $y \ne x \Rightarrow \neg P(y)$).
+  - **Chứng minh bằng Phản ví dụ (Counterexample):** để bác bỏ mệnh đề lượng từ phổ quát $\forall x\, P(x)$, chỉ cần tìm **đúng một** phần tử $c$ sao cho $P(c)$ sai.
 - **Quy nạp yếu (Weak Induction):** chứng minh $P(n)$ đúng với mọi $n \ge n_0$:
   1. *Bước cơ sở:* kiểm tra $P(n_0)$ đúng.
   2. *Bước quy nạp:* giả sử $P(k)$ đúng (với $k \ge n_0$), chứng minh $P(k+1)$ đúng.

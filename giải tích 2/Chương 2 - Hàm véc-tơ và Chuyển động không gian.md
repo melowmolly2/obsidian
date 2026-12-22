@@ -74,6 +74,12 @@ Tại mỗi điểm chính quy ($\mathbf{r}'(t) \neq \mathbf{0}, \kappa \neq 0$)
 - Tâm cong: $C = P_0 + \rho \mathbf{N}$.
 - Nằm hoàn toàn trong mặt phẳng mật tiếp.
 
+### Độ xoắn $\tau$ (Torsion) & Hệ công thức Frenet–Serret đầy đủ
+Độ xoắn $\tau$ đo tốc độ đường cong bị "xoắn" ra khỏi mặt phẳng mật tiếp (đường cong phẳng có $\tau \equiv 0$):
+$$\tau(t) = \frac{(\mathbf{r}'(t) \times \mathbf{r}''(t)) \cdot \mathbf{r}'''(t)}{\|\mathbf{r}'(t) \times \mathbf{r}''(t)\|^2}$$
+**Hệ 3 công thức Frenet–Serret** (đạo hàm theo độ dài cung $s$):
+$$\begin{cases} \dfrac{d\mathbf{T}}{ds} = \kappa \mathbf{N} \\[6pt] \dfrac{d\mathbf{N}}{ds} = -\kappa \mathbf{T} + \tau \mathbf{B} \\[6pt] \dfrac{d\mathbf{B}}{ds} = -\tau \mathbf{N} \end{cases} \quad \Longleftrightarrow \quad \begin{bmatrix} \mathbf{T}' \\ \mathbf{N}' \\ \mathbf{B}' \end{bmatrix} = \begin{bmatrix} 0 & \kappa & 0 \\ -\kappa & 0 & \tau \\ 0 & -\tau & 0 \end{bmatrix} \begin{bmatrix} \mathbf{T} \\ \mathbf{N} \\ \mathbf{B} \end{bmatrix}$$
+
 ---
 
 ## 4. Chuyển động trong không gian: Vận tốc và Gia tốc

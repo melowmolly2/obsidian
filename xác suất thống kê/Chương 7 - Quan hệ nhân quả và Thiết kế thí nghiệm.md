@@ -39,6 +39,7 @@ Với mỗi cá thể $i$, xét can thiệp nhị phân $Z_i \in \{0, 1\}$ ($1$:
 | **ATE** (Average Treatment Effect) | $\operatorname{ATE} = E[Y(1) - Y(0)]$ | Tác động can thiệp trung bình trên **toàn bộ tổng thể** |
 | **ATT** (Average Treatment Effect on the Treated) | $\operatorname{ATT} = E[Y(1) - Y(0) \mid Z = 1]$ | Tác động trung bình trên **nhóm thực tế được can thiệp** |
 | **ATC** (Average Treatment Effect on the Controls) | $\operatorname{ATC} = E[Y(1) - Y(0) \mid Z = 0]$ | Tác động trung bình trên **nhóm đối chứng** |
+| **CATE** (Conditional ATE) | $\operatorname{CATE}(x) = E[Y(1) - Y(0) \mid X = x]$ | Tác động trung bình **theo từng phân nhóm** có đặc trưng $X = x$ *(hiệu ứng không đồng nhất)* |
 
 ### 1.4. Ba giả định để suy luận nhân quả từ dữ liệu
 Để đồng nhất hiệu ứng nhân quả với số liệu quan sát, cần 3 giả định nền tảng:
@@ -94,6 +95,8 @@ Khi không thể can thiệp ngẫu nhiên (vì đạo đức hoặc chi phí, v
   $$OR = \frac{a/b}{c/d} = \frac{ad}{bc}$$
   *(Khi bệnh hiếm, $OR \approx RR$).*
 
-### 3.3. Thí nghiệm tự nhiên & Theo thời gian
+### 3.3. Kỹ thuật khử nhiễu quan sát, Thí nghiệm tự nhiên & Theo thời gian
+- **Phân tầng (Stratification / Subclassification):** Chia mẫu thành các tầng đồng nhất theo biến nhiễu $X$, ước lượng hiệu ứng trong từng tầng rồi lấy trung bình có trọng số theo kích thước tầng (khắc phục Nghịch lý Simpson).
+- **Ghép cặp (Matching):** Ghép mỗi cá thể được can thiệp ($Z=1$) với một hoặc nhiều cá thể đối chứng ($Z=0$) có đặc trưng nền $X$ (hoặc *Propensity Score* $e(x) = P(Z=1 \mid X=x)$) tương đồng nhất để so sánh trực tiếp.
 - **Thí nghiệm tự nhiên (Natural Experiment)**: Tận dụng cú sốc chính sách / quy định ngẫu nhiên tự nhiên tạo nhóm đối chứng hợp lệ.
 - **Khác biệt trong khác biệt (Difference-in-Differences — DiD)**: So sánh mức thay đổi trước–sau của nhóm can thiệp trừ đi mức thay đổi trước–sau của nhóm đối chứng (giả định xu hướng song song).

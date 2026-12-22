@@ -29,18 +29,21 @@ tags:
 1. **Định lý Fermat nhỏ & Euler:** Nếu $p$ nguyên tố và $p \nmid a$, thì:
    $$a^{p - 1} \equiv 1 \pmod p \qquad (\text{tổng quát: } a^p \equiv a \pmod p)$$
    *(Mở rộng Euler: nếu $\gcd(a, m) = 1$ thì $a^{\varphi(m)} \equiv 1 \pmod m$).*
-2. **Phương trình đồng dư tuyến tính & Định lý Phần dư Trung Hoa (CRT):**
+2. **Định lý Wilson (Điều kiện cần và đủ cho số nguyên tố):** Số nguyên $p > 1$ là số nguyên tố khi và chỉ khi:
+   $$(p - 1)! \equiv -1 \pmod p$$
+   *(Hệ quả thực dụng: rút gọn nhanh $(p - 2)! \equiv 1 \pmod p$ và $(p - 3)! \equiv \frac{p - 1}{2} \pmod p$ với $p$ nguyên tố lẻ).*
+3. **Phương trình đồng dư tuyến tính & Định lý Phần dư Trung Hoa (CRT):**
    - Phương trình $ax \equiv b \pmod m$ có nghiệm khi và chỉ khi $d = \gcd(a, m) \mid b$ (lúc đó có đúng $d$ nghiệm phân biệt theo modulo $m$).
    - **CRT:** Cho hệ đồng dư $x \equiv a_i \pmod{m_i}$ ($i = 1, \dots, k$) với các $m_i$ **đôi một nguyên tố cùng nhau**. Đặt $M = m_1 m_2 \dots m_k$ và $M_i = M / m_i$. Nghiệm duy nhất theo modulo $M$ là:
      $$x \equiv \sum_{i=1}^k a_i M_i y_i \pmod M \qquad \text{với } y_i = M_i^{-1} \bmod m_i$$
-3. **Căn nguyên thủy & Lô-ga-rít rời rạc:**
+4. **Căn nguyên thủy & Lô-ga-rít rời rạc:**
    - Số $r$ là **căn nguyên thủy** modulo $p$ ($p$ nguyên tố) nếu mọi phần tử khác $0$ trong $\mathbb{Z}_p$ đều viết được dưới dạng lũy thừa $r^k \bmod p$.
    - **Lô-ga-rít rời rạc:** cho $r^e \equiv a \pmod p$, tìm $e = \log_r a \pmod p$ rất khó tính trong thời gian đa thức $\implies$ cơ sở an toàn cho **Giao thức trao đổi khóa Diffie–Hellman** (Alice gửi $g^a \bmod p$, Bob gửi $g^b \bmod p$, khóa chung là $g^{ab} \bmod p$).
-4. **Hệ mật mã khóa công khai RSA:**
+5. **Hệ mật mã khóa công khai RSA:**
    - *Sinh khóa:* Chọn 2 số nguyên tố lớn $p, q$; đặt $n = pq$, $\varphi(n) = (p-1)(q-1)$; chọn $e$ sao cho $\gcd(e, \varphi(n)) = 1$; tính khóa bí mật $d = e^{-1} \bmod \varphi(n)$. **Khóa công khai:** $(n, e)$; **Khóa bí mật:** $(n, d)$.
    - *Mã hóa thông điệp $M \in [0, n-1]$:* $C = M^e \bmod n$.
    - *Giải mã:* $M = C^d \bmod n$ (nhờ $M^{ed} \equiv M \pmod n$; tính nhanh bằng **lũy thừa nhị phân modulo**).
-5. **Ứng dụng đồng dư & Độ tăng hàm ($O, \Omega, \Theta$):**
+6. **Ứng dụng đồng dư & Độ tăng hàm ($O, \Omega, \Theta$):**
    - *Hàm băm:* $h(k) = k \bmod m$; *Bộ sinh số giả ngẫu nhiên đồng dư tuyến tính:* $x_{n+1} = (a x_n + c) \bmod m$.
    - *Ký hiệu tiệm cận:* $O(g)$ (chặn trên), $\Omega(g)$ (chặn dưới), $\Theta(g)$ (chặt hai phía: $O \cap \Omega$); phân biệt lớp bài toán giải được trong thời gian đa thức (**P**) và kiểm chứng được trong thời gian đa thức (**NP**).
 

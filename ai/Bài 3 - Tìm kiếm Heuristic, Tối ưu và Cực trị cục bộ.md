@@ -65,6 +65,7 @@ $$f(n') = g(n') + h(n') = g(n) + c(n,a,n') + h(n') \ge g(n) + h(n) = f(n)$$
   - Nếu $h$ chỉ *admissible* mà *không consistent* trên Graph Search: cần cho phép cập nhật lại cha / đưa nút từ `closed` trở lại `open` nếu tìm được $g(n)$ nhỏ hơn!
 - **Tính đầy đủ:** Có, miễn là mọi chi phí bước $\ge \epsilon > 0$ và nhân tố rẽ nhánh hữu hạn (do chỉ có hữu hạn nút có $f(n) \le C^*$).
 - **Tối ưu hiệu quả (Optimally Efficient):** Không một thuật toán tối ưu nào khác cùng thông tin $h$ có thể mở rộng ít nút hơn $A^*$ (trừ các nút hòa có $f(n) = C^*$).
+- **Phá vỡ hòa (Tie-breaking trong $A^*$):** Khi nhiều nút trong `frontier` có cùng giá trị $f(n)$, ưu tiên mở nút có **$h(n)$ nhỏ hơn** (tức **$g(n)$ lớn hơn**, gần đích hơn) hoặc cộng nhiễu rất nhỏ vào $h(n)$ để tránh mở rộng dàn trải trên vùng đồng mức $f$.
 
 ### 2.4. Cách thiết kế & so sánh Heuristic
 - **Dominance (Tính trội):** Nếu $h_2(n) \ge h_1(n)$ với mọi $n$ và cả hai đều admissible, thì **$h_2$ trội hơn $h_1$** ($h_2$ *dominates* $h_1$) $\implies A^*$ dùng $h_2$ luôn mở rộng **ít hoặc bằng** số nút so với $h_1$.

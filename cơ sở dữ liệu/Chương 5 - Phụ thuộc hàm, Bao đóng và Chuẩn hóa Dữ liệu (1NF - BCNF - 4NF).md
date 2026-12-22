@@ -45,7 +45,7 @@ $$t_1[X] = t_2[X] \implies t_1[Y] = t_2[Y]$$
 
 ---
 
-## 2. Ba thuật toán cốt lõi trên Phụ thuộc hàm
+## 2. Bốn thuật toán cốt lõi trên Phụ thuộc hàm
 
 ### 2.1. Thuật toán tìm Bao đóng tập thuộc tính ($X^+$ theo $F$)
 Để kiểm tra $X \to Y \in F^+$ hay kiểm tra $X$ có phải Siêu khóa ($X^+ = R$) không:
@@ -59,7 +59,12 @@ until result không tăng thêm nữa
 return result
 ```
 
-### 2.2. Thuật toán tìm TẤT CẢ Khóa dự tuyển (Candidate Keys) — Mẹo L–R–LR–N
+### 2.2. Kiểm tra Tương đương hai tập Phụ thuộc hàm ($F \equiv G$)
+Hai tập phụ thuộc hàm $F$ và $G$ tương đương ($F^+ = G^+$) khi và chỉ khi **$F$ phủ $G$** và **$G$ phủ $F$**:
+1. Với mọi $(X \to Y) \in G$: kiểm tra $Y \subseteq X^+_F$ (nếu đúng hết $\implies F$ phủ $G$).
+2. Với mọi $(X \to Y) \in F$: kiểm tra $Y \subseteq X^+_G$ (nếu đúng hết $\implies G$ phủ $F$).
+
+### 2.3. Thuật toán tìm TẤT CẢ Khóa dự tuyển (Candidate Keys) — Mẹo L–R–LR–N
 
 > [!tip] Phương pháp phân loại 4 nhóm thuộc tính giải siêu nhanh khi đi thi!
 > Chia tất cả thuộc tính của $R$ thành 4 tập dựa trên tập phụ thuộc hàm $F$:
@@ -73,7 +78,7 @@ return result
 > 2. Nếu $K_0^+ = R \implies$ **$K_0$ là khóa dự tuyển DUY NHẤT!** (Dừng ngay!).
 > 3. Nếu $K_0^+ \neq R$: lần lượt ghép thêm từng tập con tăng dần kích thước từ **$LR$** (tổ hợp 1 phần tử, rồi 2 phần tử...) vào $K_0$, kiểm tra $(K_0 \cup S)^+ = R$. **Nhớ tính tối tiểu:** nếu tập $K$ đã là khóa, không xét các tập cha chứa $K$ nữa!
 
-### 2.3. Thuật toán tìm Phủ tối thiểu (Canonical / Minimal Cover $F_c$)
+### 2.4. Thuật toán tìm Phủ tối thiểu (Canonical / Minimal Cover $F_c$)
 Phủ tối thiểu $F_c$ tương đương với $F$ nhưng gọn sạch nhất (không dư thuộc tính, không dư luật), gồm **đúng 3 bước theo thứ tự**:
 1. **Bước 1 (Tách vế phải thành 1 thuộc tính):** thay mọi $X \to A_1 A_2 \dots A_k$ thành $k$ phụ thuộc hàm đơn $X \to A_1, \dots, X \to A_k$.
 2. **Bước 2 (Loại thuộc tính dư thừa ở Vế Trái):** với mỗi $X \to A$ mà $|X| \ge 2$ và từng thuộc tính $B \in X$:
@@ -140,6 +145,11 @@ Một thuộc tính được gọi là **Thuộc tính khóa (Prime attribute)**
 > - **BCNF** loại bỏ **100% dư thừa dữ liệu do FD**, nhưng đôi khi không bảo toàn được một phụ thuộc hàm (buộc phải `JOIN` để kiểm tra ràng buộc đó).
 > - **3NF** luôn tồn tại phân rã vừa **Lossless** vừa **Dependency Preserving** (chấp nhận một ít dư thừa nhỏ hiếm gặp ở thuộc tính khóa).
 > - **Phi chuẩn hóa (Denormalization):** trong hệ thống đọc nhiều/báo cáo, người ta có thể cố tình gộp lại bảng hoặc lưu sẵn cột suy dẫn (vd `TongTien` trong `DonHang`) để tránh `JOIN` nhiều bảng — đổi lấy việc phải dùng Trigger/Transaction để giữ đồng bộ!
+
+### Góc nhìn liên môn: Toán rời rạc & Đại số tuyến tính trong Chuẩn hóa
+- **Logic mệnh đề & Horn-SAT:** Mỗi FD $A_1 A_2 \dots A_k \to B$ tương ứng với một mệnh đề Horn $A_1 \land A_2 \land \dots \land A_k \implies B$; thuật toán tính bao đóng $X^+_F$ thực chất là **lan truyền đơn vị (Unit Propagation / Forward Chaining)** trong thời gian tuyến tính.
+- **Siêu đồ thị có hướng (Directed Hypergraph):** Mỗi FD là một siêu cạnh nối tập đỉnh vế trái đến vế phải; tìm $X^+$ là bài toán tìm tập đỉnh đến được từ $X$.
+- **Tương tự Không gian sinh (Span) & Cơ sở (Basis) trong ĐSTT:** Bao đóng $F^+$ đóng vai trò như $\operatorname{Span}(F)$, còn Phủ tối thiểu $F_c$ tương tự như một **cơ sở tối giản** sinh ra cùng không gian phụ thuộc $F^+$ mà không chứa phần tử dư thừa.
 
 ---
 

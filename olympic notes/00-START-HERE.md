@@ -96,7 +96,7 @@ flowchart TD
 
 ### Embed trang cụ thể vào note
 ```markdown
-![[olympic notes/2026/Trước đợt 1/Giải tích tuần 1 (Tính liên tục của hàm số).pdf#page=5]]
+![[olympic notes/2026/pdf_sources/Giải tích tuần 1 (Tính liên tục của hàm số).pdf#page=5]]
 ```
 
 ### Mở PDF song song (2 màn hình)

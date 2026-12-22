@@ -37,10 +37,15 @@ tags:
 - **Expected Risk vs Empirical Risk Minimization (ERM):**
   - Mục tiêu lý tưởng là cực tiểu hóa **lỗi tổng quát hóa (Expected Risk)** trên phân phối thực chưa biết $p(x, y)$.
   - Do không tính trực tiếp được $p(x, y)$, pha huấn luyện dùng **ERM**: cực tiểu hóa mất mát trung bình trên tập dữ liệu hữu hạn, chọn hàm $f \in \mathcal{F}$ (trong đó độ giàu biểu diễn của $\mathcal{F}$ gọi là **Capacity**).
-- **4 tính chất toán học của MLE:** *Tính nhất quán (Consistency)*, *Tính chuẩn tiệm cận*, *Tính hiệu quả*, và **Tính bất biến (Invariance)** — chính tính bất biến giúp Deep Learning xếp chồng hàng trăm lớp phi tuyến mà mục tiêu MLE vẫn giữ nguyên ý nghĩa như một phép tái tham số hóa phân phối đầu ra.
-- **Double Descent & No Free Lunch:**
+- **4 tính chất toán học của MLE:** *Tính nhất quán (Consistency)*, *Tính chuẩn tiệm cận*, *Tính hiệu quả* (**đạt cận dưới Cramér–Rao** về phương sai nhỏ nhất trong lớp các ước lượng không chệch tiệm cận), và **Tính bất biến (Invariance)** — chính tính bất biến giúp Deep Learning xếp chồng hàng trăm lớp phi tuyến mà mục tiêu MLE vẫn giữ nguyên ý nghĩa như một phép tái tham số hóa phân phối đầu ra.
+- **Double Descent, No Free Lunch & Dao cạo Occam:**
   - Học máy cổ điển tuân theo đường cong đánh đổi **Bias–Variance** hình chữ U; còn **Deep Learning** thể hiện đường cong **Double Descent** (khi qua ngưỡng quá tham số hóa *over-parameterization*, sai số test lại giảm bền vững!).
   - **Định lý No Free Lunch:** Không tồn tại một thuật toán học máy đơn lẻ nào vượt trội mọi thuật toán khác trên tất cả mọi bài toán.
+  - **Nguyên lý Dao cạo Occam (Occam's Razor):** Giữa các giả thuyết giải thích dữ liệu tốt ngang nhau, ưu tiên giả thuyết **đơn giản nhất** (ít tham số / capacity thấp hơn) để tăng khả năng tổng quát hóa.
+- **Lấy mẫu mất cân bằng & Thước đo phân lớp đa lớp:**
+  - *Xử lý dữ liệu mất cân bằng (Imbalanced Data):* Undersampling, Oversampling và **SMOTE** (tạo mẫu tổng hợp cho lớp thiểu số bằng nội suy tuyến tính giữa các láng giềng gần nhất $k$-NN).
+  - *Thước đo ưu tiên khi mất cân bằng:* **PR-AUC** (diện tích dưới đường cong Precision–Recall) phản ánh sát hơn ROC-AUC khi lớp dương rất hiếm.
+  - *Gộp chỉ số cho phân lớp đa lớp:* **Macro-average** (trung bình đều qua mọi lớp — coi trọng lớp hiếm), **Micro-average** (gộp tổng $TP, FP, FN$ toàn cục — bị chi phối bởi lớp lớn), **Weighted-average** (trung bình có trọng số theo kích thước lớp).
 
 ### Đánh đổi Bias–Variance, Overfitting & Model Selection
 - **Underfitting (High Bias):** mô hình quá đơn giản $\implies$ sai số cao trên cả tập huấn luyện lẫn tập kiểm thử.

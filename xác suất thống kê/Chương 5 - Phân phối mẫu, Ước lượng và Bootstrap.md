@@ -64,7 +64,18 @@ $$\text{Ước lượng điểm} \;\pm\; (\text{Hệ số tới hạn}) \times (
 Khi mẫu ngẫu nhiên độc lập thỏa điều kiện xấp xỉ chuẩn ($n\hat{p} \ge 5$ và $n(1-\hat{p}) \ge 5$, nhiều sách lấy $\ge 10$):
 $$\hat{p} \pm z_{\alpha/2}\sqrt{\frac{\hat{p}(1-\hat{p})}{n}}$$
 
-### 2.3. Chọn cỡ mẫu $n$ để biên sai số không vượt quá $ME$
+### 2.3. Khoảng tin cậy cho 2 mẫu & Phương sai
+| Tham số | Điều kiện | Công thức CI $100(1-\alpha)\%$ |
+|---|---|---|
+| **Hiệu 2 trung bình $\mu_1 - \mu_2$ (biết $\sigma_1, \sigma_2$)** | 2 mẫu độc lập, chuẩn / mẫu lớn | $(\bar{x}_1 - \bar{x}_2) \pm z_{\alpha/2}\sqrt{\dfrac{\sigma_1^2}{n_1} + \dfrac{\sigma_2^2}{n_2}}$ |
+| **Hiệu 2 trung bình — Pooled $t$** | Độc lập, chuẩn, giả định $\sigma_1 = \sigma_2$ | $(\bar{x}_1 - \bar{x}_2) \pm t_{\alpha/2,\,n_1+n_2-2}\,S_p\sqrt{\dfrac{1}{n_1}+\dfrac{1}{n_2}}$, $\;S_p^2 = \dfrac{(n_1-1)s_1^2+(n_2-1)s_2^2}{n_1+n_2-2}$ |
+| **Hiệu 2 trung bình — Welch $t$** | Độc lập, không cần $\sigma_1 = \sigma_2$ | $(\bar{x}_1 - \bar{x}_2) \pm t_{\alpha/2,\,\nu}\sqrt{\dfrac{s_1^2}{n_1} + \dfrac{s_2^2}{n_2}}$ ($\nu$: công thức Welch–Satterthwaite) |
+| **2 mẫu ghép cặp $\mu_D$** | $D_i = X_{1i} - X_{2i}$ chuẩn | $\bar{d} \pm t_{\alpha/2,\,n-1}\dfrac{s_D}{\sqrt{n}}$ |
+| **Hiệu 2 tỷ lệ $p_1 - p_2$** | 2 mẫu độc lập, $n_i\hat{p}_i, n_i(1-\hat{p}_i) \ge 5$ | $(\hat{p}_1 - \hat{p}_2) \pm z_{\alpha/2}\sqrt{\dfrac{\hat{p}_1(1-\hat{p}_1)}{n_1} + \dfrac{\hat{p}_2(1-\hat{p}_2)}{n_2}}$ |
+| **Phương sai 1 mẫu $\sigma^2$** | Tổng thể chuẩn $\mathcal{N}(\mu, \sigma^2)$ | $\left[\dfrac{(n-1)s^2}{\chi^2_{\alpha/2,\,n-1}}, \; \dfrac{(n-1)s^2}{\chi^2_{1-\alpha/2,\,n-1}}\right]$ |
+| **Tỷ số 2 phương sai $\dfrac{\sigma_1^2}{\sigma_2^2}$** | 2 tổng thể chuẩn độc lập | $\left[\dfrac{s_1^2/s_2^2}{F_{\alpha/2,\,n_1-1,\,n_2-1}}, \; \dfrac{s_1^2}{s_2^2}\,F_{\alpha/2,\,n_2-1,\,n_1-1}\right]$ |
+
+### 2.4. Chọn cỡ mẫu $n$ để biên sai số không vượt quá $ME$
 - Cho trung bình $\mu$ (biết trước ước lượng $\sigma$):
   $$n \ge \left(\frac{z_{\alpha/2}\,\sigma}{ME}\right)^2$$
 - Cho tỷ lệ $p$ (nếu chưa có ước lượng sơ bộ $\hat{p}$, lấy trường hợp bảo thủ nhất $\hat{p} = 0.5$):

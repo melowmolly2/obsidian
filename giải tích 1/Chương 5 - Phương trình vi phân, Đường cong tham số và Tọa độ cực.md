@@ -47,6 +47,15 @@ tags:
    $$y' + P(x)y = Q(x)$$
    - Nhân hai vế với **thừa số tích phân** $\mu(x) = e^{\int P(x)\,dx}$:
      $$(\mu(x)y)' = \mu(x)Q(x) \implies y = \frac{1}{\mu(x)}\left(\int \mu(x)Q(x)\,dx + C\right)$$
+3. **PTVP Bernoulli:**
+   $$y' + P(x)y = Q(x)y^\alpha \qquad (\alpha \neq 0, 1)$$
+   - Chia hai vế cho $y^\alpha$ rồi đặt $z = y^{1-\alpha} \implies z' = (1-\alpha)y^{-\alpha}y'$, đưa về PTVP tuyến tính cấp 1 theo $z$:
+     $$z' + (1-\alpha)P(x)z = (1-\alpha)Q(x)$$
+   - *(Lưu ý kiểm tra nghiệm tầm thường $y \equiv 0$ khi $\alpha > 0$).*
+4. **PTVP đẳng cấp cấp 1:**
+   $$y' = f\!\left(\frac{y}{x}\right)$$
+   - Đặt $u = \dfrac{y}{x} \implies y = ux \implies y' = u'x + u$, đưa về PTVP tách biến:
+     $$x\frac{du}{dx} = f(u) - u \implies \int \frac{du}{f(u) - u} = \ln|x| + C$$
 
 ---
 

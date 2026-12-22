@@ -37,6 +37,15 @@ Cho $A = [a_{ij}]$ cỡ $m \times n$ và $B = [b_{ij}]$ cỡ $n \times p$. Tích
   *(Tổng quát: $(A_1 A_2 \dots A_k)^T = A_k^T \dots A_2^T A_1^T$ — **đảo ngược thứ tự!**).*
 - **Ma trận đối xứng**: $A$ vuông thỏa $A^T = A$. (Chú ý $A^TA$ và $AA^T$ luôn đối xứng với mọi ma trận $A$).
 
+### 1.4. Vết ma trận ($\operatorname{tr}$) & Giao hoán tử ($[A, B]$)
+- **Vết (Trace)** của ma trận vuông $A = [a_{ij}]$ cấp $n$: tổng các phần tử trên đường chéo chính:
+  $$\operatorname{tr}(A) = \sum_{i=1}^n a_{ii}$$
+  - Tính chất: tuyến tính $\operatorname{tr}(\alpha A + \beta B) = \alpha\operatorname{tr}(A) + \beta\operatorname{tr}(B)$; bất biến hoán vị vòng $\operatorname{tr}(AB) = \operatorname{tr}(BA)$ (suy ra $\operatorname{tr}(P^{-1}AP) = \operatorname{tr}(A)$); $\operatorname{tr}(A^T) = \operatorname{tr}(A)$; tổng các giá trị riêng $\operatorname{tr}(A) = \sum \lambda_i$.
+- **Giao hoán tử (Commutator)** của hai ma trận vuông $A, B$:
+  $$[A, B] = AB - BA$$
+  - Hai ma trận giao hoán $\iff [A, B] = O$.
+  - Tính chất: phản đối xứng $[A, B] = -[B, A]$; vết của mọi giao hoán tử luôn bằng $0$: $\operatorname{tr}([A, B]) = 0$ (hệ quả: không tồn tại cặp ma trận hữu hạn chiều nào thỏa $AB - BA = I_n$!).
+
 ---
 
 ## 2. Ma trận nghịch đảo & Ma trận sơ cấp (2.2)

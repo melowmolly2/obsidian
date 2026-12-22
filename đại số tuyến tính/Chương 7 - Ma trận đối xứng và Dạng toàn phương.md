@@ -70,6 +70,15 @@ Cho $Q(\mathbf{x}) = \mathbf{x}^T A \mathbf{x}$ ($A$ đối xứng):
 | **Nửa xác định âm** (Negative semidefinite) | $Q(\mathbf{x}) \le 0$ | Tất cả $\lambda_i \le 0$ |
 | **Không xác định dấu** (Indefinite) | $Q(\mathbf{x})$ nhận cả giá trị dương và âm | Có ít nhất một $\lambda > 0$ và ít nhất một $\lambda < 0$ |
 
+### 2.4. Tiêu chuẩn Sylvester & Ứng dụng Ma trận Hessian trong Tối ưu hóa
+- **Tiêu chuẩn Sylvester (Định thức con chính góc trên trái $\Delta_k = \det(A_{k\times k})$):**
+  - $A$ **xác định dương** $\iff \Delta_k > 0$ với mọi $k = 1, 2, \dots, n$.
+  - $A$ **xác định âm** $\iff (-1)^k \Delta_k > 0$ với mọi $k = 1, 2, \dots, n$ (tức $\Delta_1 < 0, \Delta_2 > 0, \Delta_3 < 0, \dots$).
+- **Ứng dụng tối ưu hàm nhiều biến (Ma trận Hessian):** Tại điểm dừng $\mathbf{x}_0$ ($\nabla f(\mathbf{x}_0) = \mathbf{0}$), xét ma trận Hessian đối xứng $H_f(\mathbf{x}_0) = \left[\frac{\partial^2 f}{\partial x_i \partial x_j}(\mathbf{x}_0)\right]$:
+  - $H_f(\mathbf{x}_0)$ xác định dương $\implies$ **Cực tiểu địa phương**.
+  - $H_f(\mathbf{x}_0)$ xác định âm $\implies$ **Cực đại địa phương**.
+  - $H_f(\mathbf{x}_0)$ không xác định dấu $\implies$ **Điểm yên ngựa (Saddle point)**.
+
 ---
 
 ## 3. Phân tích giá trị kỳ dị — SVD (7.3)
@@ -129,6 +138,21 @@ Với $A$ vuông $n \times n$, bổ sung vào [[Định lý Ma trận Khả ngh�
 ## 4. Ứng dụng: PCA & Eigenfaces (7.4)
 - **Ma trận hiệp phương sai mẫu**: Cho $N$ điểm dữ liệu đã trừ trung bình (mean-centered) xếp thành các cột của ma trận $B_{p \times N}$, ma trận hiệp phương sai là $S = \frac{1}{N-1} B B^T$ (đối xứng, nửa xác định dương).
 - **Phân tích thành phần chính (PCA)**: Chéo hóa trực giao $S = P D P^T$ ($\lambda_1 \ge \lambda_2 \ge \dots \ge \lambda_p$). Các cột của $P$ là các **thành phần chính** (hướng có phương sai dữ liệu lớn nhất), giữ lại $k \ll p$ thành phần đầu để **giảm chiều dữ liệu** (ứng dụng nén ảnh đa kênh vệ tinh Landsat, nhận diện khuôn mặt **Eigenfaces**).
+
+---
+
+## 5. Toán tử liên hợp trên Không gian tích trong phức (Mở rộng — Erdman Ch.20, 22)
+
+Trên không gian phức $\mathbb{C}^n$ với tích trong chuẩn $\langle \mathbf{u}, \mathbf{v} \rangle = \mathbf{v}^* \mathbf{u}$ (ký hiệu $A^* = \overline{A}^T$ là **chuyển vị liên hợp**):
+- **Toán tử liên hợp (Adjoint) $T^*$:** Là toán tử duy nhất thỏa $\langle T\mathbf{u}, \mathbf{v} \rangle = \langle \mathbf{u}, T^*\mathbf{v} \rangle$ với mọi $\mathbf{u}, \mathbf{v}$.
+- **Bốn lớp toán tử / ma trận quan trọng:**
+  | Lớp toán tử / ma trận | Điều kiện định nghĩa | Tính chất phổ cốt lõi |
+  |---|---|---|
+  | **Hermitian / Tự liên hợp** | $T^* = T$ ($A^* = A$) | Mọi trị riêng đều **thực**; vector riêng ứng với trị riêng khác nhau **trực giao** |
+  | **Unita (Unitary) / Đẳng cự** | $U^*U = UU^* = I$ ($\|U\mathbf{x}\| = \|\mathbf{x}\|$) | Mọi trị riêng có mô-đun $|\lambda| = 1$; bảo toàn chuẩn và góc |
+  | **Chuẩn (Normal)** | $T^*T = TT^*$ | **Chéo hóa unita được** ($A = UDU^*$, Định lý Phổ phức) |
+  | **Toán tử dương (Positive)** | $T^* = T$ và $\langle T\mathbf{x}, \mathbf{x} \rangle \ge 0$ ($\forall \mathbf{x}$) | Mọi trị riêng $\lambda_i \ge 0$; tồn tại duy nhất căn bậc hai dương $\sqrt{T}$ |
+- **Liên hệ 4 không gian con (tổng quát phức):** $\ker(T) = \big(\operatorname{ran}(T^*)\big)^\perp$ và $\ker(T^*) = \big(\operatorname{ran}(T)\big)^\perp$.
 
 ---
 

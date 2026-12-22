@@ -149,7 +149,7 @@ Tuần 9-11: Làm đề OLP 2009-2023 (12 năm)
 ### Bài giảng theo tuần
 ```dataviewjs
 const files = app.vault.getFiles()
-  .filter(f => f.path.startsWith("obsidian/olympic notes/2026/pdf_sources/") && f.extension === "pdf")
+  .filter(f => f.path.startsWith("olympic notes/2026/pdf_sources/") && f.extension === "pdf")
   .filter(f => {
     const n = f.name.toLowerCase();
     return n.includes("tuần") || n.includes("tuan");
@@ -161,7 +161,7 @@ dv.list(files.map(f => dv.fileLink(f.path, false, f.basename)));
 ### Bài tập về nhà
 ```dataviewjs
 const files = app.vault.getFiles()
-  .filter(f => f.path.startsWith("obsidian/olympic notes/2026/pdf_sources/") && f.extension === "pdf")
+  .filter(f => f.path.startsWith("olympic notes/2026/pdf_sources/") && f.extension === "pdf")
   .filter(f => {
     const n = f.name.toLowerCase();
     return n.includes("btvn") || n.includes("bài tập") || n.includes("baitap");
@@ -173,7 +173,7 @@ dv.list(files.map(f => dv.fileLink(f.path, false, f.basename)));
 ### Đáp án thi thử
 ```dataviewjs
 const files = app.vault.getFiles()
-  .filter(f => f.path.startsWith("obsidian/olympic notes/2026/pdf_sources/") && f.extension === "pdf")
+  .filter(f => f.path.startsWith("olympic notes/2026/pdf_sources/") && f.extension === "pdf")
   .filter(f => {
     const n = f.name.toLowerCase();
     return n.includes("đáp án") || n.includes("dap an");
