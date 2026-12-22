@@ -12,3 +12,8 @@ desktop.ini
 # Optional: uncomment to ignore future large video files
 # *.mp4
 # *.mov
+
+# Study Hub build & dependencies
+study-hub/node_modules/
+study-hub/dist/
+study-hub/public/vault-data/

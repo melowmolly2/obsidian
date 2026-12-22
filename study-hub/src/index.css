@@ -1,0 +1,166 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@layer base {
+  :root {
+    --bg-page: #faf8f4;
+    --bg-surface: #ffffff;
+    --bg-muted: #f2efe8;
+    --text-main: #1b1d21;
+    --text-muted: #5a606b;
+    --border-subtle: #e5e0d5;
+    --accent-brand: #0f766e;
+  }
+
+  .dark {
+    --bg-page: #0d1117;
+    --bg-surface: #151b23;
+    --bg-muted: #1d2530;
+    --text-main: #e6edf3;
+    --text-muted: #939da8;
+    --border-subtle: #27313d;
+    --accent-brand: #2dd4bf;
+  }
+
+  html {
+    font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-main);
+    scroll-behavior: smooth;
+  }
+
+  code, pre {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+  }
+}
+
+.font-editorial {
+  font-family: 'Newsreader', 'Be Vietnam Pro', Georgia, serif;
+}
+
+/* Prose refinement for academic Obsidian notes */
+.obsidian-prose {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--text-main);
+}
+
+.obsidian-prose h1 {
+  font-family: 'Newsreader', 'Be Vietnam Pro', Georgia, serif;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-top: 0.25rem;
+  margin-bottom: 1.25rem;
+  letter-spacing: -0.02em;
+}
+
+.obsidian-prose h2 {
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.35;
+  margin-top: 2rem;
+  margin-bottom: 0.85rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.obsidian-prose h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-top: 1.5rem;
+  margin-bottom: 0.6rem;
+}
+
+.obsidian-prose p {
+  margin-top: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.obsidian-prose ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin: 0.65rem 0;
+}
+
+.obsidian-prose ol {
+  list-style-type: decimal;
+  padding-left: 1.5rem;
+  margin: 0.65rem 0;
+}
+
+.obsidian-prose li {
+  margin: 0.3rem 0;
+}
+
+.obsidian-prose a {
+  color: var(--accent-brand);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.obsidian-prose a:hover {
+  opacity: 0.82;
+}
+
+.obsidian-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.15rem 0;
+  font-size: 0.92rem;
+  display: block;
+  overflow-x: auto;
+}
+
+.obsidian-prose th,
+.obsidian-prose td {
+  border: 1px solid var(--border-subtle);
+  padding: 0.55rem 0.8rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.obsidian-prose th {
+  background-color: var(--bg-muted);
+  font-weight: 600;
+}
+
+.obsidian-prose pre {
+  background-color: #161b22;
+  color: #e6edf3;
+  border-radius: 0.75rem;
+  padding: 1rem 1.15rem;
+  overflow-x: auto;
+  margin: 1rem 0;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.obsidian-prose :not(pre) > code {
+  background-color: var(--bg-muted);
+  padding: 0.14rem 0.4rem;
+  border-radius: 0.35rem;
+  font-size: 0.88em;
+}
+
+.obsidian-prose blockquote {
+  border-left: 3px solid var(--accent-brand);
+  padding: 0.25rem 1rem;
+  margin: 0.9rem 0;
+  color: var(--text-muted);
+  background-color: color-mix(in srgb, var(--bg-muted) 55%, transparent);
+  border-radius: 0 0.5rem 0.5rem 0;
+}
+
+.obsidian-prose hr {
+  border: 0;
+  border-top: 1px solid var(--border-subtle);
+  margin: 1.75rem 0;
+}
+
+.obsidian-prose .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.5rem 0;
+}

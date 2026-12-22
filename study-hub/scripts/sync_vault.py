@@ -1,0 +1,574 @@
+import json
+import os
+import re
+import sys
+import unicodedata
+from pathlib import Path
+
+sys.stdout.reconfigure(encoding="utf-8")
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+VAULT_ROOT = PROJECT_ROOT.parent
+OUT_DIR = PROJECT_ROOT / "public" / "vault-data"
+NOTES_OUT_DIR = OUT_DIR / "notes"
+
+# Curated non-philosophy university courses (explicitly excluding Triết học, KTCT, CNXHKH, LSĐ)
+COURSES = [
+    {
+        "id": "dai-so-tuyen-tinh",
+        "title": "Đại số tuyến tính",
+        "code": "MAT1093",
+        "category": "Toán nền tảng",
+        "accent": "indigo",
+        "description": "Số phức, Hệ phương trình tuyến tính, Ma trận, Định thức, Không gian vector, Trị riêng, Trực giao & Dạng toàn phương.",
+        "sources": [("đại số tuyến tính", "")],
+        "exclude_files": set(),
+    },
+    {
+        "id": "giai-tich-1",
+        "title": "Giải tích 1",
+        "code": "MAT1041",
+        "category": "Toán nền tảng",
+        "accent": "teal",
+        "description": "Giới hạn dãy số & hàm số, Liên tục, Đạo hàm & Khai triển Taylor, Tích phân bất định/xác định, Tích phân suy rộng & Chuỗi.",
+        "sources": [("giải tích 1", "")],
+        "exclude_files": set(),
+    },
+    {
+        "id": "giai-tich-2",
+        "title": "Giải tích 2",
+        "code": "MAT1042",
+        "category": "Toán nền tảng",
+        "accent": "sky",
+        "description": "Hình học không gian, Hàm vector, Vi phân hàm nhiều biến, Tích phân bội, Giải tích vector & Phương trình vi phân cấp 2.",
+        "sources": [("giải tích 2", "")],
+        "exclude_files": set(),
+    },
+    {
+        "id": "xac-suat-thong-ke",
+        "title": "Xác suất thống kê",
+        "code": "MAT1052",
+        "category": "Toán & Dữ liệu",
+        "accent": "emerald",
+        "description": "EDA, Hồi quy mô tả, Xác suất & Bayes, Phân phối & CLT, Khoảng tin cậy, Kiểm định giả thuyết, Suy luận nhân quả & Logistic.",
+        "sources": [("xác suất thống kê", "")],
+        "exclude_files": set(),
+    },
+    {
+        "id": "toan-roi-rac",
+        "title": "Toán học rời rạc",
+        "code": "MAT1057",
+        "category": "Toán nền tảng",
+        "accent": "violet",
+        "description": "Logic & Chứng minh, Đại số Bool & Mạch số, Số học & RSA, Quy nạp & Đếm nâng cao, Đồ thị/Phẳng/Cây & Văn phạm – Automat – Máy Turing.",
+        "sources": [("toán rời rạc", "")],
+        "exclude_files": set(),
+    },
+    {
+        "id": "tri-tue-nhan-tao",
+        "title": "Trí tuệ nhân tạo",
+        "code": "INT3401",
+        "category": "Khoa học máy tính",
+        "accent": "amber",
+        "description": "Tác nhân thông minh, Tìm kiếm mù/Heuristic/A*, CSP, Minimax/Alpha-Beta/MCTS, FOL, Mạng Bayes, Logic mờ, ML/DL/RL & Đạo đức AI.",
+        "sources": [("ai", ""), ("on tap btl ttnt", "BTL Cờ tướng")],
+        "exclude_files": {"Untitled.md", "xx.md"},
+    },
+    {
+        "id": "mang-may-tinh",
+        "title": "Mạng máy tính",
+        "code": "INT2213",
+        "category": "Hệ thống & Mạng",
+        "accent": "cyan",
+        "description": "Kiến trúc Internet, Lớp Ứng dụng (HTTP/DNS/Socket), Giao vận (UDP/RDT/TCP), Lớp Mạng (IP/NAT/SDN), Liên kết, Không dây & An ninh.",
+        "sources": [("mạng máy tính", "Tổng hợp"), ("mmt", "Chi tiết Top-Down")],
+        "exclude_files": set(),
+    },
+    {
+        "id": "tu-duy-tinh-toan",
+        "title": "Tư duy tính toán (Python)",
+        "code": "COM1050",
+        "category": "Lập trình nền tảng",
+        "accent": "emerald",
+        "description": "4 trụ cột CT, AI-assisted Programming, Rẽ nhánh & Trace/Watch, Code Coverage, List/Tuple/Dict/Set, Tìm kiếm/Sắp xếp, Python OOP (W8A), Đệ quy, Ngoại lệ & Tệp.",
+        "sources": [("tư duy tính toán", "")],
+        "exclude_files": set(),
+    },
+    {
+        "id": "nhap-mon-lap-trinh",
+        "title": "Nhập môn Lập trình (C++/Python)",
+        "code": "INT1008",
+        "category": "Lập trình nền tảng",
+        "accent": "teal",
+        "description": "Biểu diễn nhị phân & IEEE 754, Rẽ nhánh & Vòng lặp, Hàm & Đệ quy, Mảng/Xâu, Con trỏ & Cấp phát động, Struct & Thao tác tệp.",
+        "sources": [("nhập môn lập trình", "")],
+        "exclude_files": set(),
+    },
+    {
+        "id": "lap-trinh-nang-cao",
+        "title": "Lập trình nâng cao (Java OOP)",
+        "code": "INT2204",
+        "category": "Công nghệ phần mềm",
+        "accent": "orange",
+        "description": "Java OOP, Kế thừa & Đa hình, Generics, Exception & I/O, Design Patterns, Đa luồng, Unit Testing, MVC & Lập trình mạng.",
+        "sources": [("ltnc", "")],
+        "exclude_files": set(),
+    },
+    {
+        "id": "ctdl-giai-thuat",
+        "title": "Cấu trúc dữ liệu & Giải thuật (DSA)",
+        "code": "INT2210",
+        "category": "Khoa học máy tính",
+        "accent": "rose",
+        "description": "Độ phức tạp, CTDL tuyến tính, Hash Table, BST/AVL/Heap/Segment Tree, Đồ thị, Quy hoạch động, KMP & Ngân hàng bài tập LeetCode.",
+        "sources": [("DSA", "")],
+        "exclude_files": set(),
+        "exclude_dirs": {"99_Templates"},
+    },
+    {
+        "id": "co-so-du-lieu",
+        "title": "Cơ sở dữ liệu",
+        "code": "INT2211",
+        "category": "Hệ thống & Dữ liệu",
+        "accent": "sky",
+        "description": "ANSI-SPARC, ER/EER, Đại số & Phép tính quan hệ, SQL nâng cao & Window Functions, Chuẩn hóa 1NF–BCNF–4NF, B+ Tree, Join I/O, ACID, ARIES & CAP.",
+        "sources": [("cơ sở dữ liệu", "")],
+        "exclude_files": set(),
+    },
+    {
+        "id": "toan-olympic",
+        "title": "Toán Olympic Sinh viên (OLP)",
+        "code": "OLP",
+        "category": "Toán nâng cao",
+        "accent": "violet",
+        "description": "55 bộ Pattern Giải tích & Đại số, Dãy số, Tích phân, Chuỗi, Ma trận, Đa thức, Đề thi Kỷ yếu 2009–2023 và Lộ trình khóa 2026.",
+        "sources": [("olympic notes", "")],
+        "exclude_files": set(),
+        "exclude_dirs": {"Templates"},
+    },
+    {
+        "id": "vat-ly-dai-cuong",
+        "title": "Vật lý đại cương",
+        "code": "PHY1100",
+        "category": "Khoa học tự nhiên",
+        "accent": "teal",
+        "description": "Cơ học (Động học, Động lực học, Công & Năng lượng) và Điện – Từ học (Trường tĩnh điện, Từ trường, Cảm ứng & Mạch điện).",
+        "sources": [("vật lý", "Vật lý 1"), ("vật lý 2", "Vật lý 2")],
+        "exclude_files": {"ctcn.md"},
+    },
+    {
+        "id": "nha-nuoc-phap-luat-dai-cuong",
+        "title": "Nhà nước và Pháp luật đại cương",
+        "code": "THL1057",
+        "category": "Pháp luật & Đại cương",
+        "accent": "amber",
+        "description": "Nguồn gốc & bản chất Nhà nước, Hình thức & Bộ máy Nhà nước VN, VBQPPL, Cấu trúc QPPL, Quan hệ PL, Thực hiện/Vi phạm PL & Các ngành luật VN.",
+        "sources": [("nhà nước pháp luật đại cương", "")],
+        "exclude_files": set(),
+    },
+]
+
+
+def slugify(text: str) -> str:
+    text = text.replace("đ", "d").replace("Đ", "D")
+    nfkd = unicodedata.normalize("NFKD", text)
+    ascii_str = "".join(ch for ch in nfkd if not unicodedata.combining(ch))
+    ascii_str = re.sub(r"[^a-zA-Z0-9]+", "-", ascii_str).strip("-").lower()
+    return ascii_str or "note"
+
+
+def parse_frontmatter(raw: str):
+    tags = []
+    meta = {}
+    body = raw
+    if raw.startswith("---\n") or raw.startswith("---\r\n"):
+        parts = re.split(r"\r?\n---\r?\n", raw, maxsplit=1)
+        if len(parts) == 2:
+            fm_text, body = parts
+            in_tags = False
+            for line in fm_text.splitlines()[1:]:
+                s = line.strip()
+                if s.startswith("tags:"):
+                    in_tags = True
+                    rest = s[5:].strip()
+                    if rest.startswith("[") and rest.endswith("]"):
+                        tags.extend([t.strip().strip("'\"") for t in rest[1:-1].split(",") if t.strip()])
+                        in_tags = False
+                elif in_tags and s.startswith("- "):
+                    tags.append(s[2:].strip().strip("'\""))
+                elif ":" in s:
+                    in_tags = False
+                    k, v = s.split(":", 1)
+                    meta[k.strip()] = v.strip().strip("'\"")
+    return meta, tags, body.strip()
+
+
+def extract_title(body: str, fallback: str) -> str:
+    for line in body.splitlines():
+        s = line.strip()
+        if s.startswith("# "):
+            return s[2:].strip()
+    return fallback
+
+
+def extract_headings(body: str):
+    headings = []
+    in_fence = False
+    for line in body.splitlines():
+        s = line.strip()
+        if s.startswith("```"):
+            in_fence = not in_fence
+            continue
+        if in_fence:
+            continue
+        m = re.match(r"^(#{1,3})\s+(.+)$", s)
+        if m:
+            level = len(m.group(1))
+            text = re.sub(r"[`*_\[\]]", "", m.group(2)).strip()
+            headings.append({"level": level, "text": text, "id": slugify(text)})
+    return headings
+
+
+def note_sort_key(item):
+    fn = item["filename"].lower()
+    group = item["group"].lower()
+    group_pri = 0 if group in ("chính", "tổng hợp") else 1
+    is_moc = 0 if ("moc" in fn or "master_map" in fn or "mục lục" in fn or "00 -" in fn or "00-" in fn) else 1
+    is_cheat = 3 if ("sổ tay" in fn or "cheat" in fn or "công thức" in fn) else 1
+    is_ex = 2 if ("bài tập" in fn or "câu hỏi" in fn or "đề thi" in fn) else 1
+    nums = [int(x) for x in re.findall(r"\d+", fn)]
+    first_num = nums[0] if nums else 999
+    second_num = nums[1] if len(nums) > 1 else 0
+    return (group_pri, group, is_moc, is_ex if is_ex == 2 else 1, is_cheat, first_num, second_num, fn)
+
+
+def classify_note_kind(filename: str, rel_path: str) -> str:
+    low = (filename + " " + rel_path).lower()
+    if "moc" in low or "mục lục" in low or "00 -" in low:
+        return "moc"
+    if "bài tập" in low or "câu hỏi" in low or "đề thi" in low or "questions" in low:
+        return "practice"
+    if "sổ tay" in low or "cheat" in low or "công thức" in low:
+        return "cheatsheet"
+    return "lesson"
+
+
+def extract_practice_cards(note_record, body: str, resolve_fn):
+    cards = []
+    cid = note_record["courseId"]
+    nid = note_record["id"]
+    ntitle = note_record["title"]
+
+    # Pattern 1: Bài tập tiêu biểu & Olympic Pattern-Ex ("### Bài X ... \n ... \n > [!success|hint]- ...")
+    if "Bài tập tiêu biểu" in note_record["filename"] or note_record["filename"].startswith("Pattern-Ex-"):
+        sections = re.split(r"(?=^###\s+Bài\s+\d+)", body, flags=re.MULTILINE)
+        for sec in sections:
+            m = re.match(r"^###\s+(Bài\s+\d+[^\n]*)\n([\s\S]+)$", sec.strip())
+            if not m:
+                continue
+            title = m.group(1).strip()
+            rest = m.group(2).strip()
+            ans_match = re.search(r">\s*\[!(?:success|hint)\]-[^\n]*\n([\s\S]+?)(?:\n---|\Z)", rest)
+            if ans_match:
+                prompt_md = rest[: ans_match.start()].strip()
+                ans_lines = [re.sub(r"^>\s?", "", l) for l in ans_match.group(1).splitlines()]
+                answer_md = "\n".join(ans_lines).strip()
+                cards.append({
+                    "id": f"{cid}:{nid}:{slugify(title)}",
+                    "courseId": cid,
+                    "noteId": nid,
+                    "sourceTitle": ntitle,
+                    "title": title,
+                    "prompt": resolve_fn(prompt_md, cid, note_record["sourceRoot"]),
+                    "answer": resolve_fn(answer_md, cid, note_record["sourceRoot"]),
+                    "hasAnswer": True,
+                })
+
+    # Pattern 1b: DSA 04_Problem_Bank (Prompt = intro + pattern cues, Answer = approach + C++/Python code)
+    if "04_Problem_Bank" in note_record["relSrc"]:
+        sec2 = re.search(r"(?=^##\s+2\.)", body, flags=re.MULTILINE)
+        if sec2:
+            prompt_md = body[: sec2.start()].strip()
+            answer_md = body[sec2.start():].strip()
+            # Drop H1 title from prompt to avoid duplication
+            prompt_md = re.sub(r"^#\s+[^\n]+\n+", "", prompt_md).strip()
+            cards.append({
+                "id": f"{cid}:{nid}:prob",
+                "courseId": cid,
+                "noteId": nid,
+                "sourceTitle": ntitle,
+                "title": ntitle,
+                "prompt": resolve_fn(prompt_md, cid, note_record["sourceRoot"]),
+                "answer": resolve_fn(answer_md, cid, note_record["sourceRoot"]),
+                "hasAnswer": True,
+            })
+
+    # Pattern 2: MMT callout pairs (> [!question] ... \n > [!success]- ...)
+    q_pattern = re.compile(
+        r">\s*\[!question\]\s*([^\n]*)\n((?:>[^\n]*\n)*)\s*(?:>\s*\n)?\s*>\s*\[!success\]-[^\n]*\n((?:>[^\n]*(?:\n|$))*)",
+        re.MULTILINE,
+    )
+    for idx, m in enumerate(q_pattern.finditer(body), 1):
+        q_title = m.group(1).strip() or f"Câu hỏi {idx}"
+        q_body = "\n".join(re.sub(r"^>\s?", "", l) for l in m.group(2).splitlines()).strip()
+        a_body = "\n".join(re.sub(r"^>\s?", "", l) for l in m.group(3).splitlines()).strip()
+        cards.append({
+            "id": f"{cid}:{nid}:q{idx}",
+            "courseId": cid,
+            "noteId": nid,
+            "sourceTitle": ntitle,
+            "title": q_title,
+            "prompt": resolve_fn(q_body, cid, note_record["sourceRoot"]),
+            "answer": resolve_fn(a_body, cid, note_record["sourceRoot"]),
+            "hasAnswer": True,
+        })
+
+    # Pattern 3: Quick self-check sections ("### Câu hỏi tự kiểm tra...")
+    sc_match = re.search(
+        r"^###\s+(?:Câu hỏi tự kiểm tra[^\n]*|Bài tập tự kiểm tra[^\n]*)\n([\s\S]+?)(?:\n##\s|\Z)",
+        body,
+        flags=re.MULTILINE,
+    )
+    if sc_match:
+        block = sc_match.group(1).strip()
+        items = re.findall(r"(?m)^\d+\.\s+([\s\S]+?)(?=^\d+\.\s+|\Z)", block)
+        for idx, item in enumerate(items, 1):
+            cards.append({
+                "id": f"{cid}:{nid}:sc{idx}",
+                "courseId": cid,
+                "noteId": nid,
+                "sourceTitle": ntitle,
+                "title": f"{ntitle} — Tự kiểm tra #{idx}",
+                "prompt": resolve_fn(item.strip(), cid, note_record["sourceRoot"]),
+                "answer": f"Xem lại phần lý thuyết trong bài **[{ntitle}](#/note/{cid}/{nid})** để tự đối chiếu lời giải và công thức.",
+                "hasAnswer": False,
+            })
+
+    return cards
+
+
+def main():
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    NOTES_OUT_DIR.mkdir(parents=True, exist_ok=True)
+
+    # First pass: collect all notes & build lookup tables for wikilink resolution
+    notes = []
+    by_rel_vault = {}
+    by_rel_source = {}
+    by_stem = {}
+
+    for course in COURSES:
+        cid = course["id"]
+        used_ids = set()
+        for src_rel, group_label in course["sources"]:
+            src_dir = VAULT_ROOT / src_rel
+            if not src_dir.exists():
+                print("WARNING missing source:", src_dir)
+                continue
+            exclude_dirs = course.get("exclude_dirs", set())
+            for dp, dirnames, filenames in os.walk(src_dir):
+                dirnames[:] = [d for d in dirnames if d not in exclude_dirs]
+                for fn in sorted(filenames):
+                    if not fn.endswith(".md"):
+                        continue
+                    if fn in course["exclude_files"]:
+                        continue
+                    full_path = Path(dp) / fn
+                    raw = full_path.read_text(encoding="utf-8", errors="replace")
+                    if not raw.strip():
+                        continue
+                    meta, tags, body = parse_frontmatter(raw)
+                    stem = full_path.stem
+                    title = extract_title(body, stem)
+                    rel_vault = full_path.relative_to(VAULT_ROOT).as_posix()
+                    rel_src = full_path.relative_to(src_dir).as_posix()
+
+                    base_id = slugify(rel_src[:-3])
+                    nid = base_id
+                    k = 2
+                    while nid in used_ids:
+                        nid = f"{base_id}-{k}"
+                        k += 1
+                    used_ids.add(nid)
+
+                    rec = {
+                        "id": nid,
+                        "courseId": cid,
+                        "group": group_label or (Path(rel_src).parent.as_posix() if Path(rel_src).parent.as_posix() != "." else "Chính"),
+                        "title": title,
+                        "filename": fn,
+                        "stem": stem,
+                        "relVault": rel_vault,
+                        "relSrc": rel_src,
+                        "sourceRoot": src_rel,
+                        "kind": classify_note_kind(fn, rel_src),
+                        "tags": tags,
+                        "headings": extract_headings(body),
+                        "body": body,
+                        "wordCount": len(re.findall(r"\w+", body)),
+                    }
+                    notes.append(rec)
+
+                    for key in (rel_vault, rel_vault[:-3]):
+                        by_rel_vault[key.lower()] = (cid, nid, title)
+                    for key in (rel_src, rel_src[:-3]):
+                        by_rel_source[(cid, key.lower())] = (cid, nid, title)
+                    by_stem.setdefault((cid, stem.lower()), (cid, nid, title))
+                    by_stem.setdefault(("GLOBAL", stem.lower()), (cid, nid, title))
+
+    def resolve_wikilink(target_raw: str, current_cid: str, current_src_root: str):
+        # Split alias & heading (handles both | and escaped \| inside Markdown tables)
+        if "|" in target_raw:
+            path_part, alias = re.split(r"\\?\|", target_raw, maxsplit=1)
+        else:
+            path_part, alias = target_raw, None
+
+        path_part = path_part.split("#", 1)[0].strip()
+        if not path_part:
+            return None, alias or target_raw
+
+        # Handle non-md files (pdf, images, mp4)
+        lower_p = path_part.lower()
+        if any(lower_p.endswith(ext) for ext in (".pdf", ".mp4", ".srt", ".png", ".jpg", ".jpeg")):
+            label = alias or Path(path_part).name
+            return f"pdf:{label}", f"📄 {label}"
+
+        norm = path_part.replace("\\", "/").lstrip("./")
+        while norm.startswith("../"):
+            norm = norm[3:]
+        norm_low = norm.lower()
+        stem_low = Path(norm).stem.lower()
+
+        hit = (
+            by_rel_source.get((current_cid, norm_low))
+            or by_rel_vault.get(norm_low)
+            or by_rel_vault.get((current_src_root + "/" + norm).lower())
+            or by_stem.get((current_cid, stem_low))
+            or by_stem.get(("GLOBAL", stem_low))
+        )
+        if hit:
+            tcid, tnid, ttitle = hit
+            return f"#/note/{tcid}/{tnid}", (alias or ttitle)
+        return None, (alias or Path(path_part).name)
+
+    def transform_markdown(md_text: str, current_cid: str, current_src_root: str):
+        def repl_normal(m):
+            inner = m.group(1) or m.group(2)
+            href, label = resolve_wikilink(inner, current_cid, current_src_root)
+            if href and href.startswith("pdf:"):
+                return f"`{label}`"
+            if href:
+                return f"[{label}]({href})"
+            return f"**{label}**"
+
+        def repl_mermaid(m):
+            inner = m.group(1) or m.group(2)
+            _, label = resolve_wikilink(inner, current_cid, current_src_root)
+            return label
+
+        # Transform line-by-line so fenced code blocks (especially Mermaid) keep plain labels
+        out_lines = []
+        in_fence = False
+        in_mermaid = False
+        for line in md_text.splitlines():
+            s = line.strip()
+            if s.startswith("```"):
+                if not in_fence:
+                    in_fence = True
+                    in_mermaid = s.startswith("```mermaid")
+                else:
+                    in_fence = False
+                    in_mermaid = False
+                out_lines.append(line)
+                continue
+            if in_mermaid:
+                out_lines.append(re.sub(r"!\[\[([^\]]+)\]\]|\[\[([^\]]+)\]\]", repl_mermaid, line))
+            elif in_fence:
+                out_lines.append(line)
+            else:
+                out_lines.append(re.sub(r"!\[\[([^\]]+)\]\]|\[\[([^\]]+)\]\]", repl_normal, line))
+        return "\n".join(out_lines)
+
+    # Sort notes within each course cleanly
+    course_notes_map = {c["id"]: [] for c in COURSES}
+    for n in notes:
+        course_notes_map[n["courseId"]].append(n)
+    for cid in course_notes_map:
+        course_notes_map[cid].sort(key=note_sort_key)
+
+    practice_cards = []
+    catalog_courses = []
+
+    for course in COURSES:
+        cid = course["id"]
+        c_dir = NOTES_OUT_DIR / cid
+        c_dir.mkdir(parents=True, exist_ok=True)
+        c_notes = course_notes_map[cid]
+
+        note_summaries = []
+        for idx, n in enumerate(c_notes):
+            prev_n = c_notes[idx - 1] if idx > 0 else None
+            next_n = c_notes[idx + 1] if idx + 1 < len(c_notes) else None
+
+            rendered_body = transform_markdown(n["body"], cid, n["sourceRoot"])
+            cards = extract_practice_cards(n, n["body"], transform_markdown)
+            practice_cards.extend(cards)
+
+            # Plain snippet for client-side search
+            snippet_src = re.sub(r"```[\s\S]*?```", " ", n["body"])
+            snippet_src = re.sub(r"[#>*`$|\[\]]", " ", snippet_src)
+            snippet = " ".join(snippet_src.split())[:220]
+
+            note_payload = {
+                "id": n["id"],
+                "courseId": cid,
+                "courseTitle": course["title"],
+                "group": n["group"],
+                "title": n["title"],
+                "filename": n["filename"],
+                "kind": n["kind"],
+                "tags": n["tags"],
+                "headings": n["headings"],
+                "wordCount": n["wordCount"],
+                "readMinutes": max(1, round(n["wordCount"] / 200)),
+                "prev": {"id": prev_n["id"], "title": prev_n["title"]} if prev_n else None,
+                "next": {"id": next_n["id"], "title": next_n["title"]} if next_n else None,
+                "body": rendered_body,
+            }
+            (c_dir / f"{n['id']}.json").write_text(json.dumps(note_payload, ensure_ascii=False), encoding="utf-8")
+
+            note_summaries.append({
+                "id": n["id"],
+                "courseId": cid,
+                "group": n["group"],
+                "title": n["title"],
+                "kind": n["kind"],
+                "tags": n["tags"],
+                "readMinutes": note_payload["readMinutes"],
+                "snippet": snippet,
+            })
+
+        catalog_courses.append({
+            **{k: course[k] for k in ("id", "title", "code", "category", "accent", "description")},
+            "noteCount": len(note_summaries),
+            "notes": note_summaries,
+        })
+
+    catalog = {
+        "generatedAt": "2026-12-15",
+        "excludedCategories": ["Triết học Mác–Lênin", "Kinh tế chính trị", "Chủ nghĩa xã hội khoa học", "Lịch sử Đảng"],
+        "totalNotes": len(notes),
+        "totalPracticeCards": len(practice_cards),
+        "courses": catalog_courses,
+    }
+    (OUT_DIR / "catalog.json").write_text(json.dumps(catalog, ensure_ascii=False), encoding="utf-8")
+    (OUT_DIR / "practice-vault.json").write_text(json.dumps(practice_cards, ensure_ascii=False), encoding="utf-8")
+
+    print(f"Synced {len(notes)} notes across {len(catalog_courses)} non-philosophy courses.")
+    print(f"Extracted {len(practice_cards)} interactive vault exercise cards.")
+    for c in catalog_courses:
+        print(f"  - {c['title']} ({c['code']}): {c['noteCount']} notes")
+
+
+if __name__ == "__main__":
+    main()

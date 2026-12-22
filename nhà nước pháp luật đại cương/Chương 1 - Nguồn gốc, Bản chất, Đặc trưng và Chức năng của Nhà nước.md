@@ -9,8 +9,8 @@ tags:
 
 # Bài 1 (Chương 1): Khái quát về Nhà nước & Nhà nước pháp quyền XHCN Việt Nam
 
-> [!abstract] Mục tiêu theo LMS VNU (`Bài 1`)
-> Nắm vững khái niệm, bản chất 2 mặt, 5 đặc trưng và 4 vai trò của Nhà nước; hiểu đúng bản chất **Nhà nước pháp quyền ("Rule of law")**, 5 đặc trưng của Nhà nước pháp quyền, tiến trình xây dựng NNPQ ở Việt Nam từ `1945` đến **Nghị quyết 27-NQ/TW (`09/11/2022`)**, cùng 7 đặc điểm và các nhóm giải pháp hoàn thiện NNPQ XHCN Việt Nam hiện nay.
+> [!abstract] Mục tiêu theo LMS VNU (`Bài 1` — đã đối chiếu slide + 4 video)
+> Nắm vững khái niệm, bản chất 2 mặt, 5 đặc trưng và 4 vai trò (gồm vai trò kinh tế 2 chiều) của Nhà nước; hiểu đúng bản chất **Nhà nước pháp quyền ("Rule of law")**, 5 đặc trưng phổ quát, tiến trình xây dựng NNPQ ở Việt Nam từ `1945` đến **Nghị quyết 27-NQ/TW (`09/11/2022`)**, cùng **8 đặc trưng theo NQ 27-NQ/TW** *(tách riêng Hệ thống pháp luật tốt)* và các nhóm giải pháp hoàn thiện NNPQ XHCN Việt Nam hiện nay.
 
 ---
 
@@ -25,9 +25,12 @@ Bất kỳ nhà nước nào cũng đồng thời mang hai thuộc tính thống
 
 1. **Tính giai cấp:**
    - Nhà nước là bộ máy trấn áp đặc biệt của giai cấp thống trị về **kinh tế**, giữ địa vị thống trị về **chính trị** và chi phối về **tư tưởng**; bảo vệ lợi ích trước hết cho giai cấp cầm quyền.
+   - *3 câu hỏi nhận diện (`Video 1`):* **Do ai lập ra?** — **Ai thực sự nắm quyền lực nhà nước?** — **Bảo vệ lợi ích của ai?**
+   - *Ví dụ kinh điển:* Chế định **"Bát nghị"** thời phong kiến (đặc quyền pháp lý bảo vệ hoàng tộc; giết người thuộc hoàng tộc bị xử nặng hơn hẳn thường dân).
 2. **Tính xã hội:**
    - Nhà nước đại diện cho lợi ích chung của xã hội để giải quyết các công việc công cộng (pháp luật, hạ tầng, đê điều, an sinh, trật tự công cộng, phòng chống thiên tai/dịch bệnh).
-   - **Xu hướng ngày nay:** Tính xã hội ngày càng mở rộng (nhà nước kiến tạo, phúc lợi, bảo vệ môi trường, quyền con người), nhưng tính giai cấp vẫn không mất đi chừng nào nhà nước còn tồn tại.
+   - *Ví dụ có ngay từ nhà nước cổ xưa (`Video 1`):* Truyền thuyết **Sơn Tinh – Thủy Tinh** (đắp đê trị thủy sông Hồng) và **Thánh Gióng** (chống giặc ngoại xâm).
+   - **Xu hướng ngày nay:** Tính xã hội ngày càng mở rộng (ưu tiên **nhóm yếu thế** tiếp cận dịch vụ công/pháp lý, **tạo hành lang pháp lý thúc đẩy phát triển**, bảo vệ môi trường, quyền con người), nhưng tính giai cấp vẫn không mất đi chừng nào nhà nước còn tồn tại.
 
 ---
 
@@ -35,11 +38,11 @@ Bất kỳ nhà nước nào cũng đồng thời mang hai thuộc tính thống
 
 | Đặc trưng | Nội dung cốt lõi | So sánh nhanh với Tổ chức xã hội (Đoàn thể, Hội nghề nghiệp...) |
 | :--- | :--- | :--- |
-| **1. Thiết lập quyền lực công cộng đặc biệt** | Tách rời khỏi dân cư, giao cho lớp người chuyên nghiệp (công chức, quân đội, cảnh sát, nhà tù, tòa án...) có sức mạnh cưỡng chế độc quyền. | Tổ chức xã hội không có bộ máy cưỡng chế vũ trang chuyên nghiệp; chủ yếu dựa vào tự nguyện và kỷ luật nội bộ. |
-| **2. Phân chia dân cư theo đơn vị hành chính - lãnh thổ** | Quản lý mọi công dân theo địa bàn cư trú (tỉnh, thành phố, xã, phường, đặc khu...), không phụ thuộc huyết thống hay nghề nghiệp. | Tổ chức xã hội tập hợp hội viên theo nghề nghiệp, sở thích, giới tính, tôn giáo hoặc mục đích riêng. |
+| **1. Thiết lập quyền lực công cộng đặc biệt** | Tách rời khỏi dân cư, giao cho lớp người chuyên nghiệp (công chức, quân đội, cảnh sát, nhà tù, tòa án...) có sức mạnh cưỡng chế độc quyền. *("Đặc biệt" vì thời công xã nguyên thủy vẫn có cưỡng chế nhưng hòa tan trong xã hội; Nhà nước tách rời thành bộ máy chuyên trách.)* | Tổ chức xã hội không có bộ máy cưỡng chế vũ trang chuyên nghiệp; chủ yếu dựa vào tự nguyện và kỷ luật nội bộ. |
+| **2. Phân chia dân cư theo đơn vị hành chính - lãnh thổ** | Quản lý mọi công dân theo địa bàn cư trú (**cập nhật 2025: tỉnh/TP trực thuộc TW và xã/phường/đặc khu** — video cũ còn nhắc *huyện*), không phụ thuộc huyết thống hay nghề nghiệp. | Tổ chức xã hội tập hợp hội viên theo nghề nghiệp, sở thích, giới tính, tôn giáo hoặc mục đích riêng. |
 | **3. Có chủ quyền quốc gia** | Quyền tối cao về đối nội và độc lập về đối ngoại trong phạm vi lãnh thổ quốc gia. | Tổ chức xã hội không có chủ quyền quốc gia, phải hoạt động trong khuôn khổ pháp luật của Nhà nước. |
-| **4. Ban hành pháp luật và quản lý XH bằng pháp luật** | Chỉ Nhà nước mới có quyền đặt ra/thừa nhận quy tắc xử sự chung có hiệu lực **bắt buộc đối với mọi chủ thể** trên toàn lãnh thổ. | Tổ chức xã hội chỉ ban hành điều lệ/quy chế nội bộ áp dụng cho hội viên. |
-| **5. Quy định và thu các loại thuế bắt buộc** | Đặt ra thuế và thu bắt buộc để nuôi bộ máy, đầu tư công và tái phân phối thu nhập. | Tổ chức xã hội hoạt động bằng hội phí tự nguyện hoặc tài trợ. |
+| **4. Ban hành pháp luật và quản lý XH bằng pháp luật** | Chỉ Nhà nước mới có quyền đặt ra/thừa nhận quy tắc xử sự chung có hiệu lực **bắt buộc đối với mọi chủ thể** trên toàn lãnh thổ (VD: quy định của **Bộ GD&ĐT**). | Tổ chức xã hội (VD: **Hội Sinh viên, Đoàn TNCS HCM**) chỉ ban hành điều lệ/quy chế nội bộ áp dụng cho hội viên; không xử phạt vi phạm hành chính/hình sự. |
+| **5. Quy định và thu các loại thuế bắt buộc** | Đặt ra thuế và thu bắt buộc (khác nhau theo đối tượng) nhằm nuôi bộ máy không trực tiếp sản xuất vật chất, đầu tư công và tái phân phối thu nhập. | Tổ chức xã hội hoạt động bằng đoàn phí/hội phí thu đều, mức nhỏ mang tính tự nguyện hoặc tài trợ. |
 
 ---
 
@@ -47,7 +50,7 @@ Bất kỳ nhà nước nào cũng đồng thời mang hai thuộc tính thống
 
 Theo tài liệu giảng dạy VNU LMS, vai trò của Nhà nước thể hiện trên **4 phương diện**:
 1. **Bảo vệ trật tự xã hội và an ninh quốc gia** (ổn định chính trị, bảo vệ chủ quyền, phòng chống tội phạm).
-2. **Điều tiết và phát triển kinh tế** (xây dựng thể chế, chính sách tài khóa – tiền tệ, khắc phục khuyết tật thị trường).
+2. **Điều tiết và phát triển kinh tế** (xây dựng thể chế, chính sách tài khóa – tiền tệ, khắc phục khuyết tật thị trường). *Lưu ý (`Video 1`):* Vai trò này mang **tính 2 chiều** — Nhà nước có thể **thúc đẩy** phát triển **hoặc kìm hãm** kinh tế nếu chính sách, pháp luật lạc hậu, trái quy luật khách quan.
 3. **Quản lý và giải quyết các vấn đề xã hội** (giáo dục, y tế, an sinh, giảm nghèo, bảo vệ môi trường).
 4. **Thúc đẩy dân chủ, bảo vệ quyền con người, quyền công dân** và mở rộng hợp tác quốc tế.
 
@@ -87,22 +90,27 @@ flowchart LR
 - **1945 – Hiến pháp 1946:** Tư tưởng pháp quyền Hồ Chí Minh (*"Thần linh pháp quyền"*, *"Trăm điều phải có thần linh pháp quyền"*, xây dựng Hiến pháp dân chủ đầu tiên).
 - **Năm 1994:** Hội nghị giữa nhiệm kỳ khóa VII của Đảng lần đầu tiên chính thức đưa khái niệm **Nhà nước pháp quyền Việt Nam** vào văn kiện.
 - **Hiến pháp 2013:** Quy định tại Điều 2: *"Nhà nước CHXHCN Việt Nam là Nhà nước pháp quyền XHCN của Nhân dân, do Nhân dân, vì Nhân dân"*, lần đầu bổ sung nguyên tắc **"kiểm soát giữa các cơ quan nhà nước"** bên cạnh phân công, phối hợp.
-- **Ngày 09/11/2022:** Ban Chấp hành Trung ương ban hành **Nghị quyết số 27-NQ/TW** về tiếp tục xây dựng và hoàn thiện Nhà nước pháp quyền XHCN Việt Nam trong giai đoạn mới.
+- **Ngày 09/11/2022:** Ban Chấp hành Trung ương ban hành **Nghị quyết số 27-NQ/TW** về tiếp tục xây dựng và hoàn thiện Nhà nước pháp quyền XHCN Việt Nam trong giai đoạn mới *(lưu ý: `Video 4` có lỗi đọc/ASR "19/11/2002", mốc đúng là **`09/11/2022`**)*.
 
-### 5.2. Bảy (7) Đặc điểm của Nhà nước pháp quyền XHCN Việt Nam
-1. **Do Nhân dân lao động làm chủ** — quyền lực nhà nước thuộc về Nhân dân (dân chủ trực tiếp và dân chủ đại diện).
-2. **Quản lý xã hội bằng Hiến pháp và pháp luật**, đặt Hiến pháp ở vị trí tối cao; bảo đảm tính thống nhất, minh bạch của hệ thống pháp luật.
-3. **Quyền con người, quyền công dân** là trung tâm của mọi chính sách, pháp luật; gắn liền quyền với nghĩa vụ công dân.
-4. **Quyền lực nhà nước là thống nhất**, có sự phân công rành mạch, phối hợp chặt chẽ và **kiểm soát** giữa các cơ quan lập pháp, hành pháp, tư pháp.
-5. **Tôn trọng và thực hiện đầy đủ các điều ước quốc tế** mà Cộng hòa XHCN Việt Nam ký kết hoặc gia nhập.
+### 5.2. Tám (8) Đặc trưng của Nhà nước pháp quyền XHCN Việt Nam (Nghị quyết 27-NQ/TW — `Video 3`)
+1. **Do Nhân dân làm chủ** — quyền lực nhà nước thuộc về Nhân dân (dân chủ trực tiếp và dân chủ đại diện).
+2. **Quản lý xã hội bằng Hiến pháp và pháp luật**, đặt Hiến pháp và pháp luật ở vị trí tối thượng.
+3. **Quyền con người, quyền công dân** được công nhận, tôn trọng, bảo vệ và bảo đảm; gắn liền quyền với nghĩa vụ công dân.
+   - *Phân biệt 3 tầng hành động (`Video 3`):* **Tôn trọng** (ghi nhận trong HP/PL) — **Bảo đảm** (tạo điều kiện thực thi thực chất như tổ chức bầu cử, tuyên truyền) — **Bảo vệ** (xử lý hành vi xâm phạm qua công an/tòa án).
+4. **Hệ thống pháp luật tốt** *(tách thành đặc trưng độc lập trong `Video 3`)*: dân chủ, công bằng, nhân đạo, đầy đủ, thống nhất, đồng bộ, kịp thời, khả thi, công khai, minh bạch, ổn định, dễ tiếp cận, nhất quán và được thực thi nghiêm minh.
+   - *Câu hỏi bản chất:* *"Tuân thủ pháp luật thật nghiêm đã đủ tạo nên NNPQ chưa?"* $\implies$ **Chưa!** Nếu bản thân pháp luật bất công, vô nhân đạo, chỉ bảo vệ nhóm nhỏ thì thực thi nghiêm vẫn không phải NNPQ *(VD tính nhân đạo: người vùng cao chưa từng thấy đèn đỏ xuống thành phố vượt đèn đỏ → không miễn nhưng xử lý nương nhẹ hơn)*.
+5. **Quyền lực nhà nước là thống nhất**, có sự phân công rành mạch, phối hợp chặt chẽ và **kiểm soát** giữa các cơ quan lập pháp, hành pháp, tư pháp.
 6. **Hệ thống tư pháp độc lập**, công bằng, nghiêm minh, lấy bảo vệ công lý, quyền con người làm trọng tâm.
-7. **Đảng Cộng sản Việt Nam lãnh đạo**, đồng thời Đảng hoạt động trong khuôn khổ Hiến pháp và pháp luật; phát huy vai trò giám sát của Mặt trận Tổ quốc và Nhân dân.
+7. **Tôn trọng và thực hiện đầy đủ các điều ước quốc tế** mà CHXHCN Việt Nam là thành viên.
+8. **Đảng Cộng sản Việt Nam lãnh đạo**, đồng thời Đảng hoạt động trong khuôn khổ Hiến pháp và pháp luật; phát huy vai trò giám sát của Mặt trận Tổ quốc và Nhân dân.
 
-### 5.3. Nhóm giải pháp hoàn thiện theo NQ 27-NQ/TW & slide VNU
+*(3 lý do tất yếu xây dựng NNPQ XHCN VN theo `Video 3`: **kinh tế**, **xã hội**, và **xu hướng quốc tế**.)*
+
+### 5.3. Nhóm giải pháp hoàn thiện theo NQ 27-NQ/TW & `Video 4`
 - Đẩy mạnh tuyên truyền, nâng cao **ý thức thượng tôn Hiến pháp và pháp luật** trong cán bộ, đảng viên và nhân dân.
-- Tiếp tục đổi mới tổ chức và hoạt động của Quốc hội, Chính phủ, Tòa án, Viện kiểm sát; xây dựng nền hành chính phục vụ, **tinh gọn, hiệu lực, hiệu quả**.
+- Tiếp tục đổi mới từng nhánh quyền lực: **Quốc hội** (chuẩn xác bầu cử ĐBQH, cung cấp đủ thông tin, tăng cường tiếp xúc cử tri); **Hành chính** (giảm đầu mối, nâng trình độ CNTT/ngoại ngữ cho công chức, cơ chế một cửa, xử lý hồ sơ trực tuyến); **Tư pháp** (bảo đảm **Thẩm phán và Hội thẩm nhân dân** xét xử độc lập, chỉ tuân theo pháp luật — không chịu tác động từ người thân hay mệnh lệnh cấp trên).
 - Hoàn thiện hệ thống pháp luật đầy đủ, kịp thời, đồng bộ, thống nhất, khả thi, công khai, minh bạch.
-- Bảo đảm **độc lập của Tòa án theo thẩm quyền xét xử**; siết chặt cơ chế **kiểm soát quyền lực**, phòng chống tham nhũng, tiêu cực.
+- Siết chặt cơ chế **kiểm soát quyền lực**, phòng chống tham nhũng, tiêu cực.
 
 ---
 

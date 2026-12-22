@@ -5,13 +5,13 @@ tags:
   - thl1057
   - bai-6
   - nganh-luat-vn
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 # Bài 6 (Chương 6): Một số ngành luật trong Hệ thống Pháp luật Việt Nam
 
 > [!info] Trạng thái đối chiếu với LMS VNU (`21/12/2026`)
-> Đã đối chiếu trực tiếp với toàn bộ **4 bộ slide bài giảng chính thức (`123` trang)** của **Bài 6** (`21/12/2026 – 27/12/2026`) trên LMS VNU (Trường Đại học Luật – ĐHQGHN):
+> Đã đối chiếu trực tiếp với toàn bộ **4 bộ slide bài giảng chính thức (`123` trang)** và **bản bóc băng toàn bộ 12 video (`02:38:40`)** của **Bài 6** (`21/12/2026 – 27/12/2026`) trên LMS VNU (Trường Đại học Luật – ĐHQGHN):
 > - `6.2.1` **Luật Dân sự và Luật Tố tụng dân sự** (`26` slide)
 > - `6.2.2` **Luật Hiến pháp** (`23` slide)
 > - `6.2.3` **Luật Hành chính và Luật Tố tụng hành chính** (`30` slide)
@@ -56,8 +56,8 @@ flowchart LR
   - Ở một số quốc gia: *án lệ của tòa hiến pháp, tập quán hoàng gia...*
 
 ### 1.2. Hiến pháp và lịch sử lập hiến
-- **Sơ lược lịch sử lập hiến:** Từ *Magna Carta* (Đại hiến chương) trên thế giới đến lịch sử lập hiến Việt Nam (`1946`, `1959`, `1980`, `1992`, `2013`).
-- **Khái niệm Hiến pháp:** Là **đạo luật gốc** do Quốc hội ban hành, có **giá trị pháp lý cao nhất** trong hệ thống pháp luật Việt Nam; quy định tổ chức và hoạt động của các cơ quan nhà nước, quyền con người, quyền công dân, và những vấn đề cơ bản nhất về chế độ chính trị, chính sách kinh tế – xã hội.
+- **Sơ lược lịch sử lập hiến:** Từ *Magna Carta* (Đại hiến chương) trên thế giới đến bối cảnh **5 bản Hiến pháp Việt Nam (`Video 4`)**: `1946` (ra đời VNDCCH sau CMT8) $\to$ `1959` (hòa bình miền Bắc, đấu tranh thống nhất) $\to$ `1980` (đất nước thống nhất) $\to$ `1992` (tư duy Đổi mới) $\to$ `2013` (hiện hành). *(Lưu ý `Video 3`: Ở Anh không có HP thành văn, **tập quán hoàng gia** là nguồn Luật Hiến pháp.)*
+- **Khái niệm Hiến pháp (`Video 4` chọn đáp án đúng):** Trong 3 phương án *(1) Văn bản pháp luật / (2) Tuyên ngôn chính trị / (3) Hệ thống pháp luật* $\implies$ đáp án là **(1) Văn bản pháp luật** (*đạo luật gốc* do Quốc hội ban hành, **giá trị pháp lý cao nhất** trong hệ thống pháp luật VN).
 
 ### 1.3. Quyền con người và quyền công dân
 - **Khái niệm quyền con người (3 yếu tố theo slide):**
@@ -90,18 +90,21 @@ flowchart LR
   23. Quyền xác định dân tộc, sử dụng ngôn ngữ mẹ đẻ, lựa chọn ngôn ngữ giao tiếp của công dân
   24. Quyền được sống trong môi trường trong lành
 
+- **Phân biệt chủ thể trong 24 nhóm quyền (`Video 4`):**
+  - Quyền của **"mọi người"** (*quyền con người*): bất khả xâm phạm chỗ ở, khiếu nại/tố cáo, sở hữu, thừa kế, tự do kinh doanh, chăm sóc sức khỏe, NCKH, văn hóa...
+  - Quyền của **"công dân"**: có nơi ở hợp pháp, bầu cử/ứng cử, tham gia QLNN, biểu quyết trưng cầu ý dân, làm việc/hưởng lương/nghỉ ngơi, học tập, xác định dân tộc/ngôn ngữ...
 - **Nguyên tắc thực hiện và bảo vệ quyền con người, quyền công dân (6 nguyên tắc):**
-  1. Quyền con người, quyền công dân **chỉ có thể bị hạn chế theo quy định của luật** trong trường hợp cần thiết vì lý do: quốc phòng, an ninh quốc gia, trật tự – an toàn xã hội, đạo đức xã hội, sức khỏe của cộng đồng.
+  1. Quyền con người, quyền công dân **chỉ có thể bị hạn chế theo quy định của luật** (*do **Quốc hội** ban hành — tuyệt đối KHÔNG bằng Nghị định/Thông tư*) trong trường hợp cần thiết vì lý do: quốc phòng, an ninh quốc gia, trật tự – an toàn xã hội, đạo đức xã hội, sức khỏe của cộng đồng.
   2. Quyền công dân không tách rời nghĩa vụ công dân.
   3. Mọi người có nghĩa vụ tôn trọng quyền của người khác.
   4. Công dân có trách nhiệm thực hiện nghĩa vụ đối với Nhà nước và xã hội.
   5. Việc thực hiện quyền không được xâm phạm lợi ích quốc gia, dân tộc, quyền và lợi ích hợp pháp của người khác.
   6. Mọi người đều bình đẳng trước pháp luật; không ai bị phân biệt đối xử trong đời sống chính trị, dân sự, kinh tế, văn hóa, xã hội.
 
-- **Ba (3) nghĩa vụ của Nhà nước đối với quyền con người, quyền công dân:**
-  - **Nghĩa vụ tôn trọng** *(cơ quan/công chức không tự ý xâm phạm, ví dụ Điều 22 Hiến pháp về chỗ ở)*
-  - **Nghĩa vụ bảo vệ** *(ngăn chặn, xử lý hành vi xâm phạm trái pháp luật từ chủ thể khác)*
-  - **Nghĩa vụ thực hiện** *(tạo điều kiện, cải thiện đời sống để người dân thụ hưởng quyền thực tế)*
+- **Ba (3) nghĩa vụ của Nhà nước đối với quyền con người, quyền công dân (`Video 4`, minh họa Đ.22 HP 2013):**
+  - **Nghĩa vụ tôn trọng** *(thụ động — kiềm chế, không tự ý xâm phạm nhà ở người dân; khám xét phải có lệnh theo luật)*
+  - **Nghĩa vụ bảo vệ** *(chủ động — ngăn chặn, xử phạt người đột nhập trái phép từ bên thứ ba)*
+  - **Nghĩa vụ thực hiện** *(chủ động — tạo cơ chế, cải tạo khu nhà chật hẹp/chung cư cũ để người dân thụ hưởng quyền thực tế)*
 
 ---
 
@@ -112,16 +115,17 @@ flowchart LR
 - **Phương pháp điều chỉnh đặc trưng:** **Mệnh lệnh – phục tùng** *(bất bình đẳng về ý chí giữa chủ thể công quyền nhân danh Nhà nước và đối tượng quản lý)*.
   - *Phân biệt tình huống trên slide:* UBND xã ra quyết định cho phép thành lập lớp mẫu giáo tư thục $\implies$ **Hành chính**; UBND xã ký hợp đồng dịch vụ tour du lịch với công ty H $\implies$ **Dân sự**.
 - **Nguồn của Luật Hành chính:** **Văn bản quy phạm pháp luật** *(Hiến pháp, Bộ luật/Luật, Pháp lệnh UBTVQH, Nghị định Chính phủ, Quyết định Thủ tướng, Thông tư Bộ trưởng...)* và **Án lệ**.
-- **Bốn (4) nhóm nội dung cơ bản (Slide 9):**
+- **Năm (5) nhóm nội dung cơ bản (Slide 9 + bổ sung `Video 5`):**
   1. Cơ quan hành chính.
-  2. Phương pháp hoạt động hành chính.
-  3. Công cụ hoạt động hành chính.
-  4. Kiểm soát hoạt động hành chính *(thanh tra, khiếu nại, khởi kiện vụ án hành chính...)*.
+  2. **Công vụ và Công chức** *(bổ sung ở `Video 5`: công chức = con người, công vụ = công việc)*.
+  3. Phương pháp hoạt động hành chính *(thuyết phục vs cưỡng chế; hành chính vs kinh tế)*.
+  4. Công cụ hoạt động hành chính *(quan trọng nhất là **quyết định hành chính**)*.
+  5. Kiểm soát hoạt động hành chính: **2 cơ chế** — *kiểm soát bên trong* (thanh tra, kiểm toán, giám sát của QH/HĐND) và *kiểm soát bên ngoài* (khiếu nại, tố cáo của công dân, báo chí).
 
-#### Trọng tâm: Xử phạt vi phạm hành chính (Slides 10–16)
+#### Trọng tâm: Xử phạt vi phạm hành chính (Slides 10–16 & `Video 5`)
 - **Khái niệm:** Hoạt động của các chủ thể có thẩm quyền, căn cứ vào quy định pháp luật hiện hành, quyết định áp dụng các biện pháp xử phạt hành chính và biện pháp cưỡng chế hành chính khác (khi cần thiết) đối với cá nhân, tổ chức vi phạm hành chính.
 - **Hình thức xử phạt:**
-  - *Trong slide Bài 6:* Chính = **Cảnh cáo, Phạt tiền** *(mỗi VPHC chỉ chịu 01 hình thức xử phạt chính)*; Bổ sung = **Tước quyền sử dụng giấy phép/chứng chỉ hành nghề**, **Tịch thu tang vật, phương tiện** *(người nước ngoài vi phạm còn có thể bị **Trục xuất**)*.
+  - *Trong slide Bài 6:* Chính = **Cảnh cáo, Phạt tiền** *(mỗi VPHC chỉ chịu 01 hình thức xử phạt chính)*; Bổ sung = **Tước quyền sử dụng giấy phép/chứng chỉ hành nghề**, **Tịch thu tang vật, phương tiện** *(người nước ngoài vi phạm còn có thể bị **Trục xuất** — lưu ý `Video 5` đọc liền sau biện pháp khắc phục hậu quả, nhưng chuẩn luật XLVPHC: **Trục xuất là hình thức xử phạt**, còn buộc đưa ra khỏi lãnh thổ VN/tái xuất mới là khắc phục hậu quả!)*.
   - *Đối chiếu slide Bài 5 (`05b`):* Ghi đủ **5 hình thức từ `a`–`đ`**, trong đó `c)` tước giấy phép/đình chỉ hoạt động có thời hạn, `d)` tịch thu tang vật/phương tiện và `đ)` trục xuất có thể là **chính hoặc bổ sung** (xem [[Chương 5 - Thực hiện pháp luật, Vi phạm pháp luật và Trách nhiệm pháp lý]]).
 - **Năm (5) nhóm biện pháp khắc phục hậu quả:**
   1. Buộc khôi phục tình trạng ban đầu hoặc buộc tháo dỡ công trình xây dựng trái phép.
@@ -129,9 +133,9 @@ flowchart LR
   3. Buộc đưa ra khỏi lãnh thổ Việt Nam hoặc buộc tái xuất hàng hóa, vật phẩm, phương tiện.
   4. Buộc tiêu hủy vật phẩm gây hại cho sức khỏe con người, vật nuôi, cây trồng, văn hóa phẩm độc hại.
   5. Các biện pháp khác do Chính phủ quy định.
-- **Thẩm quyền xử phạt (nhóm tiêu biểu):** Chủ tịch UBND các cấp, Công an, Hải quan, Kiểm lâm, Thuế vụ, Quản lý thị trường, Thanh tra chuyên ngành...
-- **2 thủ tục xử phạt:** **Thủ tục phạt đơn giản** và **Thủ tục phạt thông thường** *(có lập biên bản)*.
-- **3 nguyên tắc xử phạt hành chính:** **Pháp chế — Công minh — Nhanh chóng kịp thời**.
+- **Thẩm quyền xử phạt (nhóm tiêu biểu):** Chủ tịch UBND các cấp *(cập nhật 2025: tỉnh & xã/phường/đặc khu)*, Công an, Hải quan, Kiểm lâm, Thuế vụ, Quản lý thị trường, Thanh tra chuyên ngành...
+- **2 thủ tục xử phạt (điểm khác duy nhất):** **Thủ tục phạt đơn giản** (**không lập biên bản**) vs **Thủ tục phạt thông thường** (**bắt buộc lập biên bản** trước khi ra QĐ phạt).
+- **Nguyên tắc xử phạt hành chính (`Video 5`):** **Pháp chế — Công minh — Nhanh chóng kịp thời** *(thời hạn ra QĐ phạt thông thường chỉ **`7 ngày`** kể từ khi lập biên bản)*, cộng thêm **nhân đạo**, **tôn trọng danh dự, nhân phẩm** (*nam khám nam, nữ khám nữ*), và **một hành vi chỉ bị phạt 1 lần** *(nhiều hành vi thì phạt từng hành vi)*.
 
 ### 2.2. Luật Tố tụng hành chính (TTHC)
 - **Khái niệm:** Quy định các hành vi tố tụng của **Tòa án, Viện kiểm sát, bên khởi kiện, bên bị kiện** và những người tham gia tố tụng khác trong quá trình Tòa án giải quyết vụ án hành chính.
@@ -139,13 +143,16 @@ flowchart LR
 - **Hai (2) khái niệm đối tượng xét xử trọng tâm:**
   - **Quyết định hành chính (QĐHC):** Văn bản do cơ quan hành chính NN/tổ chức khác hoặc người có thẩm quyền ban hành, quyết định về một **vấn đề cụ thể** trong quản lý hành chính, áp dụng **một lần** đối với một hoặc một số đối tượng cụ thể.
   - **Hành vi hành chính (HVHC):** Hành vi của cơ quan hành chính NN/tổ chức khác hoặc người có thẩm quyền **thực hiện hoặc không thực hiện** nhiệm vụ, công vụ theo quy định của pháp luật.
-- **4 nhóm khiếu kiện thuộc thẩm quyền xét xử của Tòa án (Slide 24):**
+- **4 nhóm khiếu kiện thuộc thẩm quyền xét xử của Tòa án (Slide 24 — kỹ thuật luật theo hướng *loại trừ*, phạm vi rất rộng):**
   1. Khiếu kiện QĐHC, HVHC *(**trừ** QĐHC/HVHC thuộc phạm vi bí mật nhà nước về quốc phòng, an ninh, ngoại giao theo danh mục Chính phủ quy định, và QĐHC/HVHC **mang tính nội bộ** của cơ quan, tổ chức)*.
   2. Khiếu kiện về **danh sách cử tri** bầu cử đại biểu Quốc hội, đại biểu HĐND.
   3. Khiếu kiện **quyết định kỷ luật buộc thôi việc** công chức giữ chức vụ từ Tổng Cục trưởng và tương đương trở xuống.
   4. Khiếu kiện quyết định giải quyết khiếu nại về **quyết định xử lý vụ việc cạnh tranh**.
+- **Đáp án tình huống (`Video 6`):**
+  - *Anh A kiện Chi cục trưởng/Cục trưởng Hải quan:* **Được khởi kiện**; đối tượng kiện là **QĐ của Chi cục trưởng Chi cục Hải quan** $\implies$ vụ án hành chính.
+  - *Ông Chương kiện UBND thị xã Vĩnh Châu:* Minh họa đủ **5 quyền hạn của Tòa sơ thẩm** *(lưu ý: Tòa chỉ **kiến nghị** xử lý người làm sai chứ không tự kỷ luật trực tiếp; cập nhật 2025 đã bỏ cấp thị xã/huyện)*.
 - **Thời hiệu khởi kiện:** **`01 năm`** kể từ ngày nhận được hoặc biết được QĐHC, HVHC, quyết định kỷ luật buộc thôi việc.
-- **Các cấp/thủ tục xử hành chính (Slide 27):** `Sơ thẩm → Phúc thẩm → Giám đốc thẩm → Tái thẩm`.
+- **2 cấp xét xử & 2 thủ tục xét lại đặc biệt (`Video 2, 6, 12`):** `Sơ thẩm → Phúc thẩm` *(Việt Nam chỉ có **2 cấp xét xử**)*; còn **Giám đốc thẩm** *(phát hiện **vi phạm PL nghiêm trọng / áp dụng sai luật**)* và **Tái thẩm** *(phát hiện **tình tiết mới** làm thay đổi cơ bản vụ án)* là **thủ tục xét lại bản án/QĐ đã có hiệu lực**, **không phải cấp xét xử**.
   - *Lưu ý cập nhật 2025:* Slide 25 minh họa tình huống năm 2007 (`TAND quận`); theo mô hình tổ chức 2025 hiện hành, cấp sơ thẩm cơ sở đã chuyển sang **`TAND khu vực`**.
 - **5 quyền hạn của Tòa án sơ thẩm (Slides 29–30):**
   1. Bác yêu cầu khởi kiện nếu không có căn cứ pháp luật.
@@ -165,13 +172,19 @@ flowchart LR
 - **Nguồn của Luật Hình sự (2 tầng — Slide 9):**
   - **Nguồn quy định tội phạm:** **Chỉ Bộ luật Hình sự (BLHS)** quy định trực tiếp về tội phạm và hình phạt.
   - **Nguồn luật hình sự trên thực tế:** Các điều ước quốc tế, VBQPPL, tập quán, án lệ được Tòa án và cơ quan nhà nước có thẩm quyền áp dụng khi giải quyết vụ việc hình sự.
+- **6 nguyên tắc của Luật Hình sự (`Video 7`):**
+  - *3 nguyên tắc chung:* **Pháp chế**; **Bình đẳng trước pháp luật**; **Nhân đạo**.
+  - *3 nguyên tắc đặc thù:* **Nguyên tắc hành vi** *(không xử lý suy nghĩ)*; **Nguyên tắc có lỗi**; **Nguyên tắc phân hóa TNHS**.
 
 ### 3.2. Tội phạm, Cấu thành tội phạm & Các trường hợp loại trừ
-- **4 dấu hiệu nhận diện tội phạm (Slides 10–14):**
+- **4 dấu hiệu nhận diện tội phạm (Slides 10–14 & `Video 8`):**
   1. **Hành vi nguy hiểm cho xã hội** *(pháp luật điều chỉnh hành vi, **không điều chỉnh suy nghĩ**; thể hiện bằng hành động hoặc không hành động)*.
+     - *Khoản 2 Điều 8 BLHS:* Hành vi tuy có dấu hiệu tội phạm nhưng mức độ nguy hiểm **không đáng kể** $\implies$ **không phải tội phạm**, xử lý bằng biện pháp khác.
   2. **Tính trái pháp luật**, xâm phạm các QHXH được Luật Hình sự bảo vệ.
   3. **Có lỗi** *(khi thực hiện hành vi, chủ thể có thể nhận thức hành vi/hậu quả và điều khiển được hành vi)*.
+     - *Đáp án vụ tên trộm hái dừa (`Video 8`):* **KHÔNG có tội phạm** dù cô gái tử vong, vì **thiếu dấu hiệu LỖI** (không thể thấy trước chuỗi nhân quả rơi dừa $\to$ cắn lưỡi $\to$ chết).
   4. **Đủ năng lực TNHS và đủ tuổi chịu TNHS** *(cá nhân)* hoặc do **pháp nhân thương mại** thực hiện *(vì lợi ích của pháp nhân, có sự chỉ đạo hoặc chấp thuận của pháp nhân đó)*.
+- **Phân biệt (`Video 9`):** **4 dấu hiệu tội phạm** dùng để *nhận biết có phải tội phạm hay không*; **4 yếu tố cấu thành tội phạm (CTTP)** dùng để *định tội và đánh giá tính chất, mức độ nguy hiểm*.
 - **Phân loại 4 nhóm tội phạm** *(căn cứ mức cao nhất của khung hình phạt — Slide 16)*:
   | Loại tội phạm | Mức độ nguy hại | Mức cao nhất của khung hình phạt |
   | :--- | :--- | :--- |
@@ -179,44 +192,50 @@ flowchart LR
   | **Nghiêm trọng** | Lớn | Trên 03 năm đến **07 năm tù** |
   | **Rất nghiêm trọng** | Rất lớn | Trên 07 năm đến **15 năm tù** |
   | **Đặc biệt nghiêm trọng** | Đặc biệt lớn | **Trên 15 năm tù**, tù chung thân hoặc tử hình |
-- **4 yếu tố cấu thành tội phạm (Slides 17–33):**
+- **4 yếu tố cấu thành tội phạm (Slides 17–33 & `Video 9`):**
   - **Chủ thể:** Cá nhân *(đạt độ tuổi + có khả năng nhận thức, điều khiển hành vi)* hoặc **pháp nhân thương mại**.
-    - Từ đủ **16 tuổi trở lên:** chịu TNHS về **mọi tội phạm**.
-    - Từ đủ **14 tuổi đến dưới 16 tuổi:** chịu TNHS về **tội phạm rất nghiêm trọng do cố ý hoặc tội phạm đặc biệt nghiêm trọng** *(theo danh mục liệt kê tại khoản 2 Điều 12 BLHS 2015)*.
+    - *Bẫy tuổi chịu TNHS:* Nhiều sinh viên nhầm mốc **18 tuổi**! Đúng luật: từ đủ **16 tuổi trở lên** chịu TNHS về **mọi tội phạm**; từ đủ **14 tuổi đến dưới 16 tuổi** chịu TNHS về **tội phạm rất nghiêm trọng do cố ý hoặc tội phạm đặc biệt nghiêm trọng** *(theo danh mục khoản 2 Điều 12 BLHS 2015)*.
   - **Khách thể:** Quan hệ xã hội bị hành vi phạm tội xâm phạm được LHS bảo vệ *(chủ quyền quốc gia, tính mạng, sức khỏe, tài sản, danh dự, nhân phẩm...)*.
-  - **Mặt chủ quan:** **Lỗi** *(4 loại: cố ý trực tiếp, cố ý gián tiếp, vô ý vì quá tự tin, vô ý do cẩu thả)*, **Động cơ** *(động lực bên trong thúc đẩy)*, **Mục đích** *(kết quả cuối cùng mong đạt tới)*.
-  - **Mặt khách quan:** **Hành vi** (hành động/không hành động), **Hậu quả** (thiệt hại vật chất/tinh thần), **Mối quan hệ nhân quả trực tiếp**, cùng thời gian, địa điểm, phương tiện...
-- **Các giai đoạn phạm tội, tự ý nửa chừng chấm dứt & đồng phạm (Slide 34):**
+  - **Mặt chủ quan:** **Lỗi** (**bắt buộc**; 4 loại: cố ý trực tiếp, cố ý gián tiếp, vô ý vì quá tự tin, vô ý do cẩu thả), **Động cơ** *(động lực bên trong thúc đẩy)*, **Mục đích** *(kết quả cuối cùng mong đạt tới)*.
+  - **Mặt khách quan:** **Hành vi** (**bắt buộc**; hành động/không hành động), **Hậu quả** (**tùy tội** — *VD: tội hiếp dâm hậu quả không phải dấu hiệu định tội; tội vứt bỏ con mới đẻ hậu quả là dấu hiệu định tội*), **Mối quan hệ nhân quả trực tiếp**, cùng thời gian, địa điểm, phương tiện...
+    - *Đáp án vụ A đâm B bị uốn ván chết / bị xe tải C đâm trên đường cấp cứu (`Video 9`):* **A KHÔNG chịu trách nhiệm về cái chết của B** (chỉ chịu về hành vi gây thương tích) do đứt gãy mối quan hệ nhân quả trực tiếp.
+- **Các giai đoạn phạm tội, tự ý nửa chừng chấm dứt & đồng phạm (Slide 34 & `Video 10`):**
   - **3 giai đoạn phạm tội:** `Chuẩn bị phạm tội` $\to$ `Phạm tội chưa đạt` $\to$ `Tội phạm hoàn thành`.
-  - **Tự ý nửa chừng chấm dứt việc phạm tội:** Tự mình không thực hiện tội phạm đến cùng tuy không có gì ngăn cản.
-  - **Đồng phạm:** Trường hợp có **hai người trở lên cố ý cùng thực hiện một tội phạm do cố ý**.
-- **7 trường hợp loại trừ trách nhiệm hình sự (Slide 35):**
+    - **BẪY CỰC GẮT (`Video 10`):** Các giai đoạn này **CHỈ tồn tại ở tội phạm có lỗi CỐ Ý TRỰC TIẾP** — tội vô ý **KHÔNG có** giai đoạn chuẩn bị hay chưa đạt!
+  - **Tự ý nửa chừng chấm dứt việc phạm tội:** Tự mình không thực hiện tội phạm đến cùng tuy không có gì ngăn cản *(miễn TNHS về tội định phạm, trừ khi hành vi đã cấu thành tội khác)*.
+  - **Đồng phạm (Điều 17 BLHS):** Có **hai người trở lên cố ý cùng thực hiện một tội phạm do cố ý**, gồm **4 vai trò**: *Người thực hành*, *Người tổ chức (chủ mưu/cầm đầu)*, *Người xúi giục*, *Người giúp sức*. *(Phạm tội có tổ chức = đồng phạm có câu kết chặt chẽ.)* **Bẫy thi:** Người đồng phạm **không chịu TNHS về hành vi vượt quá của người thực hành**.
+- **7 trường hợp loại trừ trách nhiệm hình sự (Slide 35 & `Video 10`):**
   1. Sự kiện bất ngờ.
   2. Tình trạng không có năng lực TNHS.
-  3. Phòng vệ chính đáng.
-  4. Tình thế cấp thiết.
-  5. **Gây thiệt hại trong khi bắt giữ người phạm tội** *(mục bổ sung trong Bài 6 so với danh sách 6 trường hợp ở slide Bài 5)*.
-  6. Rủi ro trong nghiên cứu, thử nghiệm, áp dụng tiến bộ khoa học kỹ thuật và công nghệ.
-  7. Thi hành mệnh lệnh của người chỉ huy hoặc cấp trên.
+  3. Phòng vệ chính đáng *(VD vượt quá: trộm đã bị khống chế hoàn toàn nhưng chủ nhà hô cả làng đánh chết → vẫn chịu TNHS)*.
+  4. Tình thế cấp thiết *(thiệt hại gây ra phải **nhỏ hơn** thiệt hại cần ngăn ngừa — VD: xả lũ cứu đập)*.
+  5. **Gây thiệt hại trong khi bắt giữ người phạm tội** *(mục bổ sung trong Bài 6 so với danh sách 6 trường hợp trên slide Bài 5)*.
+  6. Rủi ro trong nghiên cứu, thử nghiệm, áp dụng tiến bộ KH-KT-CN *(đã tuân thủ đúng quy trình, quy phạm, biện pháp phòng ngừa)*.
+  7. Thi hành mệnh lệnh của người chỉ huy hoặc cấp trên *(chỉ trong **lực lượng vũ trang** thực hiện nhiệm vụ QP–AN, đã báo cáo đầy đủ nhưng cấp trên vẫn ép; **3 ngoại lệ KHÔNG được loại trừ**: tội phá hoại hòa bình/gây chiến tranh xâm lược, tội chống loài người, tội phạm chiến tranh)*.
 
-### 3.3. Hình phạt (Điều 30 BLHS 2015 — Slides 36–40)
-- **Định nghĩa:** Biện pháp cưỡng chế nghiêm khắc nhất của Nhà nước, do BLHS quy định và do **Tòa án quyết định áp dụng** đối với người hoặc pháp nhân thương mại phạm tội nhằm tước bỏ hoặc hạn chế quyền, lợi ích của chủ thể đó.
+### 3.3. Hình phạt (Điều 30 BLHS 2015 — Slides 36–40 & `Video 11`)
+- **Định nghĩa & 3 đặc điểm:** Biện pháp cưỡng chế nghiêm khắc nhất của Nhà nước, do BLHS quy định và **chỉ duy nhất Tòa án** quyết định áp dụng đối với người hoặc pháp nhân thương mại phạm tội. Để lại **án tích**; **không có tính nhục hình**; tuân theo **nguyên tắc cá thể hóa** *(không áp dụng cho người thân, **không cho chịu tội thay kể cả tự nguyện**)*.
 - **Hệ thống hình phạt** *(sắp xếp theo mức độ nghiêm khắc)*:
   | Chủ thể | Hình phạt chính *(tuyên độc lập; mỗi tội chỉ 01 HP chính)* | Hình phạt bổ sung *(không tuyên độc lập; tuyên kèm HP chính)* |
   | :--- | :--- | :--- |
   | **Cá nhân phạm tội** | **7 loại:** Cảnh cáo; Phạt tiền; Cải tạo không giam giữ; Trục xuất; Tù có thời hạn; Tù chung thân; Tử hình. | **7 loại:** Cấm đảm nhiệm chức vụ, cấm hành nghề/làm công việc nhất định; Cấm cư trú; Quản chế; Tước một số quyền công dân; Tịch thu tài sản; Phạt tiền *(khi không là HP chính)*; Trục xuất *(khi không là HP chính)*. |
-  | **Pháp nhân thương mại** | **3 loại:** Phạt tiền; Đình chỉ hoạt động có thời hạn; Đình chỉ hoạt động vĩnh viễn. | **3 loại:** Cấm kinh doanh, cấm hoạt động trong một số lĩnh vực nhất định; Cấm huy động vốn; Phạt tiền *(khi không là HP chính)*. |
+  | **Pháp nhân thương mại** *(Đ.75 BLDS 2015)* | **3 loại:** Phạt tiền (**≥ 50 triệu đồng**, Đ.77 BLHS); Đình chỉ hoạt động có thời hạn *(Đ.78 — **khắc phục được hậu quả**)*; Đình chỉ hoạt động vĩnh viễn *(Đ.79 — **không khắc phục được**)*. | **3 loại:** Cấm kinh doanh, cấm hoạt động trong một số lĩnh vực nhất định; Cấm huy động vốn; Phạt tiền *(khi không là HP chính)*. |
 
   > *Lưu ý tránh nhầm số đếm:* Cá nhân có **7** HP chính, pháp nhân thương mại có **3** HP chính; chỉ khi **gộp chung** cả hai nhóm chủ thể (trừ `Phạt tiền` trùng nhau) mới gọi là **9 loại hình phạt chính** như ghi chú ở [[Chương 5 - Thực hiện pháp luật, Vi phạm pháp luật và Trách nhiệm pháp lý]].
 
-### 3.4. Luật Tố tụng hình sự (Slides 41–44)
+### 3.4. Luật Tố tụng hình sự (Slides 41–44 & `Video 12`)
 - **Khái niệm:** Tổng hợp QPPL điều chỉnh các QHXH phát sinh trong hoạt động khởi tố, điều tra, truy tố, xét xử và thi hành án hình sự.
 - **3 nhóm chủ thể của tố tụng hình sự:**
-  1. **Cơ quan có thẩm quyền tiến hành tố tụng:** Cơ quan điều tra, Viện kiểm sát, Tòa án *(và cơ quan được giao nhiệm vụ tiến hành một số hoạt động điều tra)*.
+  1. **Cơ quan có thẩm quyền tiến hành tố tụng:** Cơ quan điều tra *(cập nhật 01/3/2025: bỏ Công an cấp huyện)*, Viện kiểm sát, Tòa án *(và cơ quan được giao nhiệm vụ tiến hành một số hoạt động điều tra: Bộ đội biên phòng, Hải quan, Kiểm lâm, Cảnh sát biển, Kiểm ngư...)*.
   2. **Người có thẩm quyền tiến hành tố tụng:** Người tiến hành tố tụng và người được giao tiến hành một số hoạt động điều tra.
   3. **Người tham gia tố tụng (3 tiểu nhóm):** (a) có quyền và lợi ích trong vụ án; (b) để bảo vệ quyền và lợi ích của chủ thể khác; (c) theo nghĩa vụ.
+- **Chi tiết các giai đoạn trọng tâm (`Video 12`):**
+  - **6 căn cứ khởi tố vụ án hình sự (Đ.143 BLTTHS 2015):** (1) Tố giác cá nhân; (2) Tin báo cơ quan/tổ chức/cá nhân; (3) Tin báo trên báo chí/truyền thông; (4) Kiến nghị khởi tố của CQNN; (5) Cơ quan tiến hành TT trực tiếp phát hiện; (6) Người phạm tội tự thú.
+  - **Khởi tố theo yêu cầu bị hại (Đ.155 BLTTHS 2015):** Áp dụng cho khoản 1 các điều liệt kê; rút yêu cầu thì đình chỉ vụ án và không được yêu cầu lại *(trừ bị ép buộc)*. *Lưu ý sửa luật:* `Video 12` còn đọc cả **Đ.226 BLHS** (xâm phạm quyền SHCN), nhưng **Luật `02/2021/QH15` đã bãi bỏ Đ.226 khỏi Đ.155 BLTTHS** (chỉ còn 9 điều).
+  - **Truy tố — 3 quyết định của VKS:** (1) Truy tố bằng **bản cáo trạng** (Đ.243 BLTTHS); (2) Trả hồ sơ điều tra bổ sung; (3) Đình chỉ / tạm đình chỉ vụ án.
+  - **Thi hành án (Đ.364 BLTTHS 2015):** **Chánh án Tòa án đã xét xử sơ thẩm** (hoặc cùng cấp) ra QĐ thi hành án, giao cơ quan thi hành án hình sự thực hiện. *(Lưu ý: `Video 12` đọc nhầm thành "Đ.364 BLHS", "Đ.115", "Đ.563" — đúng là **Đ.364, Đ.155, Đ.163 BLTTHS 2015**.)*
 - **7 bước thủ tục giải quyết vụ án hình sự (Slide 44):**
-  `1. Khởi tố` $\to$ `2. Điều tra` $\to$ `3. Truy tố` $\to$ `4. Xét xử sơ thẩm` $\to$ `5. Xét xử phúc thẩm` $\to$ `6. Thi hành bản án và quyết định có hiệu lực pháp luật` $\to$ `7. Xét lại bản án/QĐ có hiệu lực theo trình tự giám đốc thẩm, tái thẩm`.
+  `1. Khởi tố` $\to$ `2. Điều tra` $\to$ `3. Truy tố` $\to$ `4. Xét xử sơ thẩm` $\to$ `5. Xét xử phúc thẩm` $\to$ `6. Thi hành bản án và quyết định có hiệu lực pháp luật` $\to$ `7. Xét lại bản án/QĐ có hiệu lực theo trình tự giám đốc thẩm, tái thẩm` *(không phải vụ nào cũng qua bước 5 & 7)*.
 - **Nguyên tắc suy đoán vô tội** *(liên hệ Điều 31 HP 2013 & Bài 6 Phần 1)*: Người bị buộc tội được coi là không có tội cho đến khi được chứng minh theo trình tự luật định và có bản án kết tội của Tòa án đã có hiệu lực pháp luật.
 
 ---
@@ -234,14 +253,14 @@ flowchart LR
      - Không trái đạo đức xã hội;
      - Không xâm phạm lợi ích quốc gia, dân tộc, lợi ích công cộng, quyền và lợi ích hợp pháp của người khác.
   2. **Phương pháp "mặc định":** Luật dân sự được áp dụng khi các bên không có tuyên bố ý chí cụ thể, không có thỏa thuận hoặc thỏa thuận không rõ ràng; đồng thời là nền tảng chung khi luật chuyên ngành *(thương mại, lao động...)* không có quy định cụ thể.
-- **5 nguyên tắc cơ bản của Luật Dân sự (Slide 11):**
+- **5 nguyên tắc cơ bản của Luật Dân sự (Slide 11 / Đ.3 BLDS 2015):** *(Lưu ý: `Video 1` tách thành **6 nguyên tắc** do tách riêng *"không vi phạm điều cấm của luật, không trái đạo đức xã hội"* thành nguyên tắc thứ 3)*:
   1. Nguyên tắc **bình đẳng**.
   2. Nguyên tắc **tự do, tự nguyện cam kết, thỏa thuận**.
   3. Nguyên tắc **thiện chí, trung thực**.
   4. Nguyên tắc **không xâm phạm lợi ích quốc gia, dân tộc, lợi ích công cộng, quyền và lợi ích hợp pháp của người khác** *(và không vi phạm điều cấm của luật, không trái đạo đức xã hội)*.
   5. Nguyên tắc **tự chịu trách nhiệm**.
 - **4 nhóm chế định cơ bản của Luật Dân sự (Slide 12):**
-  1. **Những quy định chung:** Chủ thể của Luật Dân sự, Giao dịch dân sự, Đại diện, Thời hạn, Thời hiệu.
+  1. **Những quy định chung:** Chủ thể của Luật Dân sự, **Giao dịch dân sự** *(gồm **hợp đồng** và **hành vi pháp lý đơn phương** như lập di chúc — `Video 1`)*, Đại diện, Thời hạn, Thời hiệu.
   2. **Tài sản:** Quyền sở hữu (chiếm hữu, sử dụng, định đoạt) và các quyền khác đối với tài sản.
   3. **Nghĩa vụ:** Hợp đồng, bồi thường thiệt hại trong và ngoài hợp đồng...
   4. **Thừa kế:** Thừa kế theo di chúc và thừa kế theo pháp luật *(Hàng thừa kế thứ nhất: vợ, chồng, cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi, con đẻ, con nuôi của người chết)*.
@@ -264,10 +283,10 @@ flowchart LR
   2. Quan hệ giữa **Tòa án với Viện kiểm sát**.
   3. Quan hệ giữa Tòa án, Viện kiểm sát với **những người tham gia tố tụng khác**.
 - **2 phương pháp điều chỉnh của Luật TTDS (Slide 24):** Kết hợp **Phương pháp mệnh lệnh** *(quyền lực tư pháp)* và **Phương pháp tôn trọng quyền tự định đoạt của các đương sự**.
-- **4 nguyên tắc đặc trưng của Luật TTDS (Slide 25):**
+- **4 nguyên tắc đặc trưng của Luật TTDS (Slide 25 & `Video 2`):**
   1. Nguyên tắc quyền yêu cầu Tòa án bảo vệ quyền và lợi ích hợp pháp (**tố quyền**).
   2. Nguyên tắc quyền quyết định và **tự định đoạt của các đương sự**.
-  3. Nguyên tắc **cung cấp chứng cứ và chứng minh** trong tố tụng dân sự.
+  3. Nguyên tắc **cung cấp chứng cứ và chứng minh** trong tố tụng dân sự *(**bẫy thi:** nghĩa vụ cung cấp chứng cứ thuộc về **các đương sự**; Tòa án chỉ thu thập trong trường hợp luật định!)*.
   4. Nguyên tắc **hòa giải**.
 - **7 giai đoạn tố tụng dân sự (Slide 26):**
   `Khởi kiện` $\to$ `Thụ lý vụ án` $\to$ `Chuẩn bị xét xử sơ thẩm` $\to$ `Phiên tòa sơ thẩm` $\to$ `Xét xử phúc thẩm` $\to$ `Giám đốc thẩm, tái thẩm` $\to$ `Thi hành án dân sự`.

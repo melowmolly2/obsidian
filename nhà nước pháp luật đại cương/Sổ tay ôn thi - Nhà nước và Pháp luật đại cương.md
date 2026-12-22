@@ -10,7 +10,9 @@ tags:
 # Sổ tay ôn thi cuối kỳ — `VNU.THL1057` (Cập nhật LMS 2025–2026)
 
 > [!tip] Dùng trước ngày thi trắc nghiệm (`60%` điểm tổng kết)
-> Trang này cô đọng toàn bộ bảng so sánh, con số bắt buộc nhớ và **14 cái bẫy kinh điển của `THL1057`** (gồm cả 4 bộ slide **Bài 6** mở ngày `21/12/2026`), đã cập nhật theo **Luật 64/2025/QH15**, **Luật 87/2025/QH15** và mô hình **Bộ máy nhà nước 2025** trên LMS VNU.
+> Trang này cô đọng toàn bộ bảng so sánh, con số bắt buộc nhớ và **20 cái bẫy kinh điển của `THL1057`** (tổng hợp từ slide, đính chính **Luật 64 & 87/2025/QH15**, mô hình **Bộ máy nhà nước 2025**, và **bản bóc băng 37 video** trên LMS VNU).
+>
+> **3 điều kiện dự thi cuối kỳ (`00 - Video 1`):** Hoàn thành bài kiểm tra từng bài trên LMS $\cdot$ Làm bài giữa kỳ (`30%`) trên máy tính $\cdot$ Tổng điểm chuyên cần (`10%`) + giữa kỳ (`30%`) đạt từ **điểm `D`** trở lên.
 
 ---
 
@@ -36,11 +38,12 @@ tags:
 
 ---
 
-## 2. Sơ đồ Bộ máy Nhà nước 2025 (Nhớ bằng 3 con số)
+## 2. Sơ đồ Bộ máy Nhà nước 2025 (Nhớ bằng con số)
 
-- **Chính quyền địa phương: `2` cấp** $\implies$ `Cấp tỉnh` (`HĐND`, `UBND`) $\longrightarrow$ `Cấp xã / phường / đặc khu` (`HĐND`, `UBND`). **(Bỏ cấp huyện!)**
-- **Hệ thống Tòa án & Viện kiểm sát: `3` cấp** $\implies$ `Tối cao` $\longrightarrow$ `Cấp tỉnh` $\longrightarrow$ **`Cấp khu vực`** (cùng hệ thống quân sự).
-- **Quốc hội vs Chính phủ vs Tòa án:** Quốc hội = quyền lực cao nhất, lập hiến/lập pháp; Chính phủ = cơ quan hành chính cao nhất, thực hiện quyền hành pháp; TAND = thực hiện quyền tư pháp.
+- **Chính quyền địa phương: `2` cấp (hiệu lực `01/07/2025`)** $\implies$ **`34` ĐVHC cấp tỉnh** (`28` tỉnh + `6` TP trực thuộc TW: *Hà Nội, Hải Phòng, Huế, Đà Nẵng, Cần Thơ, TP.HCM*) $\longrightarrow$ **Cấp xã / phường / `13` đặc khu**. **(Bỏ cấp huyện!)**
+- **Hệ thống Tòa án & Viện kiểm sát: `3` cấp** $\implies$ `Tối cao` $\longrightarrow$ `Cấp tỉnh` $\longrightarrow$ **`Cấp khu vực`** (cùng hệ thống quân sự + **Tòa án chuyên biệt tại Trung tâm tài chính quốc tế**).
+- **2 thiết chế hiến định độc lập (HP 2013):** **Hội đồng Bầu cử quốc gia** & **Kiểm toán Nhà nước**.
+- **NNPQ XHCN VN (`NQ 27-NQ/TW`, `09/11/2022`):** **`8` đặc trưng** (tách riêng *Hệ thống pháp luật tốt*).
 
 ---
 
@@ -75,7 +78,7 @@ tags:
 
 ---
 
-## 4. Top 14 bẫy trắc nghiệm kinh điển của `THL1057`
+## 4. Top 20 bẫy trắc nghiệm kinh điển của `THL1057`
 
 1. **Bẫy "Nhà nước pháp quyền là một kiểu nhà nước":** **SAI!** Theo GS.TS Nguyễn Duy Quý (Bài 1 LMS), NNPQ là **một phương thức tổ chức quyền lực nhà nước tiến bộ**, không phải một kiểu nhà nước tách rời khỏi 4 kiểu nhà nước lịch sử.
 2. **Bẫy "Tổ chức xã hội ban hành pháp luật":** **SAI!** Chỉ Nhà nước mới ban hành pháp luật bắt buộc chung; tổ chức xã hội chỉ ban hành điều lệ/quy chế nội bộ.
@@ -91,6 +94,12 @@ tags:
 12. **Bẫy "Án lệ, tập quán quy định tội phạm hình sự":** **SAI!** Theo slide Bài 6.2.4, **chỉ Bộ luật Hình sự** mới quy định trực tiếp về tội phạm và hình phạt; ĐƯQT/tập quán/án lệ chỉ là nguồn thực tế áp dụng khi giải quyết vụ việc.
 13. **Bẫy "Luật TTDS chỉ dùng phương pháp bình đẳng/tự định đoạt":** **SAI!** Theo slide Bài 6.2.1 (p.24), Luật TTDS **kết hợp 2 phương pháp**: **mệnh lệnh** và **tôn trọng quyền tự định đoạt của đương sự**.
 14. **Bẫy "Mọi yêu cầu ra Tòa dân sự đều là Vụ án dân sự":** **SAI!** Yêu cầu **có tranh chấp** là **Vụ án dân sự** (hợp đồng, thừa kế, BTTH...); yêu cầu **không có tranh chấp** (tuyên mất tích/đã chết, công nhận thuận tình ly hôn, tuyên mất NLHVDS...) là **Việc dân sự**.
+15. **Bẫy chữ "tất cả" về lỗi & TNPL (`00 - Video 3`):** **SAI!** (a) Chủ sở hữu/người chiếm hữu **nguồn nguy hiểm cao độ** phải bồi thường thiệt hại **kể cả khi KHÔNG có lỗi** (**Điều 601 BLDS 2015**); (b) Không phải mọi VPPL đều phải chịu TNPL *(miễn TNPL, hết thời hiệu truy cứu)*.
+16. **Bẫy "Bộ máy nhà nước bao gồm Đảng, Mặt trận Tổ quốc, Đoàn, Hội":** **SAI!** (`Bài 2 - Video 1`) Những tổ chức đó thuộc *hệ thống chính trị*; **BMNN chỉ gồm các cơ quan nhà nước** mang quyền lực nhà nước.
+17. **Bẫy "Lẽ công bằng áp dụng chung cho cả Hình sự, Hành chính":** **SAI!** (`Bài 3 - Video 2`) **Lẽ công bằng CHỈ áp dụng trong lĩnh vực Dân sự**. Thứ bậc khi xung đột: **`Hiến pháp > Điều ước quốc tế > VBQPPL trong nước khác`**.
+18. **Bẫy "Tội vô ý có giai đoạn chuẩn bị/chưa đạt & Tuổi chịu TNHS là 18":** **SAI!** (`Bài 6 - Video 9, 10`) Các giai đoạn `chuẩn bị → chưa đạt → hoàn thành` **CHỈ có ở tội lỗi CỐ Ý TRỰC TIẾP**; tuổi chịu TNHS về mọi tội phạm là **từ đủ `16` tuổi** *(không phải 18)*.
+19. **Bẫy "Giám đốc thẩm / Tái thẩm là cấp xét xử thứ 3, 4" & "Chủ thể phi quan phương":** **SAI!** (`Bài 6 - Video 12`, `Bài 3 - Video 1`) Việt Nam chỉ có **`2` cấp xét xử** (*Sơ thẩm & Phúc thẩm*); GĐT (*sai luật*) và Tái thẩm (*tình tiết mới*) chỉ là **thủ tục xét lại đặc biệt**. *Chủ thể phi quan phương* (FIFA, giáo hội, *Người phán xử*) tạo ra "luật phi quan phương", không phải pháp luật.
+20. **Bẫy "Học theo video cũ trên LMS về cấp huyện / TAND huyện / Điều 226 BLHS":** **SAI!** (`Bài 2 Video Hình thức NN`, `Bài 6 Video 5–6, 11–12`) Các video này quay trước cải cách 2025 (và `Đ.226 BLHS` đã bị bỏ khỏi diện khởi tố theo yêu cầu bị hại ở Đ.155 BLTTHS từ **Luật `02/2021/QH15`**). Luôn ưu tiên quy định mới nhất năm 2025!
 
 ---
 

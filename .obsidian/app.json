@@ -1,5 +1,6 @@
 {
   "userIgnoreFilters": [
-    "_Archive/"
+    "_Archive/",
+    "study-hub/"
   ]
 }

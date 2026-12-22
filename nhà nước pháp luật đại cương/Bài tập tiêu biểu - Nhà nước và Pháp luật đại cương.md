@@ -10,7 +10,7 @@ tags:
 # Bài tập tiêu biểu — Nhà nước và Pháp luật đại cương (`VNU.THL1057`)
 
 > [!info] Hướng dẫn luyện tập chuẩn VNU LMS (Cập nhật Luật 2025)
-> Bộ 13 bài tập dưới đây tổng hợp các dạng câu hỏi cốt lõi bám sát **Bài 1 – Bài 6 LMS VNU**, bao gồm các tình huống trực tiếp từ slide giảng dạy (`chó cắn ngoài phố vs chó trong rừng`, `loại trừ lỗi/TNHS`, `15 loại VBQPPL 2025`, `Bộ máy nhà nước 2 cấp ĐP`, và `4 ngành luật Bài 6`). Hãy tự trả lời trước khi mở khung đáp án.
+> Bộ **16 bài tập** dưới đây tổng hợp các dạng câu hỏi cốt lõi bám sát **Bài 1 – Bài 6 LMS VNU** (gồm slide, văn bản cập nhật 2025 và **lời giải tình huống từ 37 video bài giảng**). Hãy tự trả lời trước khi mở khung đáp án.
 
 ---
 
@@ -215,6 +215,59 @@ Hỏi: Tình huống nào là **Sự kiện pháp lý**? Nếu có, một sự k
 >      - *Tự định đoạt có giới hạn:* Các bên tự do thỏa thuận, được làm điều luật không cấm nhưng **không** được vi phạm điều cấm của luật, **không** trái đạo đức xã hội, **không** xâm phạm lợi ích quốc gia/dân tộc/công cộng/quyền và lợi ích hợp pháp của người khác.
 >      - *Phương pháp "mặc định":* Áp dụng khi các bên không có tuyên bố ý chí cụ thể, không có thỏa thuận hoặc thỏa thuận không rõ ràng; và làm nền tảng khi luật chuyên ngành *(thương mại, lao động...)* không quy định cụ thể.
 >    - **Luật Tố tụng dân sự:** Kết hợp **2 phương pháp**: **Phương pháp mệnh lệnh** và **Phương pháp tôn trọng quyền tự định đoạt của các đương sự**.
+
+---
+
+### Bài 14
+**Nội dung (Đáp án tình huống từ `Bài 6 - Video 8 & Video 9`):**
+1. **Tình huống "Tên trộm hái dừa":** Đêm trăng, tên trộm leo lên ngọn dừa hái trộm; dưới gốc cây có đôi tình nhân đang hôn nhau. Chủ vườn phát hiện quát lớn khiến tên trộm giật mình làm rơi trái dừa trúng đầu chàng trai, khiến chàng trai cắn vào lưỡi cô gái làm cô gái tử vong. Hỏi: **Có tội phạm xảy ra hay không?** Giải thích.
+2. **Tình huống "Nhân quả trực tiếp":**
+   - *(a)* A đâm B bị thương nhẹ; sau đó do không cẩn thận, B bị nhiễm trùng uốn ván rồi chết.
+   - *(b)* A gây tai nạn giao thông làm B bị thương; trên đường đi cấp cứu, B bị xe tải của C đâm tử vong.
+   
+   A có phải chịu trách nhiệm hình sự **về cái chết của B** không?
+
+> [!success]- Đáp án Bài 14
+> 1. **KHÔNG có tội phạm xảy ra** (dù hậu quả chết người rất nghiêm trọng). Lý do: **Thiếu dấu hiệu LỖI** — cả chủ vườn và tên trộm đều không thể nhận thức hay thấy trước chuỗi nhân quả bất ngờ *(quát → giật mình → rơi dừa → trúng đầu → cắn lưỡi → tử vong)*. Muốn là tội phạm phải thỏa mãn đầy đủ **4 dấu hiệu**.
+> 2. **KHÔNG (ở cả hai trường hợp a và b).** A **chỉ chịu trách nhiệm về hành vi gây thương tích**, **không** chịu trách nhiệm về cái chết của B vì **mối quan hệ nhân quả trực tiếp bị đứt gãy** (nguyên nhân trực tiếp làm B chết ở *a* là nhiễm trùng uốn ván; ở *b* là cú đâm của xe tải C).
+
+---
+
+### Bài 15
+**Nội dung (Tổng hợp 4 yếu tố CTTP & Đồng phạm từ `Bài 6 - Video 9 & Video 10`):**
+1. **Vụ án M (43 tuổi) tại Hoàng Mai, Hà Nội:** Ngày 15/7/2020, M (vợ anh H, không bệnh thần kinh, chưa tiền án, làm ruộng) ghen tuông nên đến nhà chị T, xin bế cháu S (con riêng của anh H với chị T) xuống bếp rồi dùng kim khâu lốp dài 7 cm đâm vào thóp đầu cháu S, lấy mũ đậy lại; cháu S tử vong. Hãy phân tích đầy đủ **4 yếu tố cấu thành tội phạm** (Chủ thể, Khách thể, Mặt chủ quan, Mặt khách quan).
+2. *(Câu hỏi phụ `Video 10`)*:
+   - Các giai đoạn phạm tội (`chuẩn bị → chưa đạt → hoàn thành`) có tồn tại ở **tội phạm do vô ý** không?
+   - Trong vụ án **đồng phạm**, nếu người thực hành tự ý thực hiện thêm hành vi vượt quá thỏa thuận chung, những người đồng phạm khác có phải chịu TNHS về hành vi vượt quá đó không?
+
+> [!success]- Đáp án Bài 15
+> 1. **Phân tích 4 yếu tố CTTP của M:**
+>    - **Chủ thể:** M (43 tuổi, không mắc bệnh thần kinh, đủ năng lực TNHS; chưa tiền án, làm ruộng).
+>    - **Khách thể:** **Tính mạng của con người** (quyền sống của cháu S được pháp luật hình sự bảo vệ).
+>    - **Mặt chủ quan:** Lỗi **cố ý trực tiếp**; **Động cơ** = *ghen tuông*; **Mục đích** = *giết người để trả thù*.
+>    - **Mặt khách quan:** *Hành vi* = dùng kim khâu lốp dài 7 cm đâm vào thóp đầu cháu S; *Hậu quả* = cháu S tử vong; *Mối quan hệ nhân quả* = trực tiếp; *Thời gian* = 15/7/2020; *Địa điểm* = nhà chị T (Hoàng Mai, Hà Nội); *Công cụ* = kim khâu lốp dài 7 cm.
+> 2. **Trả lời câu hỏi phụ:**
+>    - **KHÔNG.** Các giai đoạn phạm tội (`chuẩn bị → chưa đạt → hoàn thành`) **chỉ tồn tại ở tội phạm có lỗi CỐ Ý TRỰC TIẾP** (tội vô ý chỉ có tội hoàn thành).
+>    - **KHÔNG.** Theo nguyên tắc đồng phạm (Đ.17 BLHS), người đồng phạm **không chịu TNHS về hành vi vượt quá của người thực hành**.
+
+---
+
+### Bài 16
+**Nội dung (Nhận định Đúng / Sai tổng hợp các bẫy từ 37 video `THL1057`):**
+1. *"Tất cả trường hợp bồi thường thiệt hại dân sự đều bắt buộc phải có lỗi của chủ thể gây thiệt hại."*
+2. *"Lẽ công bằng có thể được Tòa án vận dụng để giải quyết vụ án hình sự khi chưa có điều luật rõ ràng."*
+3. *"Giám đốc thẩm và Tái thẩm là cấp xét xử thứ 3 và thứ 4 trong hệ thống Tòa án Việt Nam."*
+4. *"Theo quy định hiện hành (sau Luật số `02/2021/QH15`), Điều 226 BLHS (xâm phạm quyền sở hữu công nghiệp) vẫn nằm trong danh sách tội chỉ khởi tố theo yêu cầu bị hại tại Điều 155 BLTTHS."*
+5. *"Theo cập nhật năm 2025 (Video 2 Bài 2), Việt Nam có 34 đơn vị hành chính cấp tỉnh và 13 đặc khu thuộc cấp xã; đồng thời có 2 thiết chế hiến định độc lập là Hội đồng Bầu cử quốc gia và Kiểm toán Nhà nước."*
+6. *"Chủ thể phi quan phương trong Bài 3 dùng để chỉ công dân, doanh nghiệp tham gia góp ý, phản biện dự thảo luật."*
+
+> [!success]- Đáp án Bài 16
+> 1. **SAI.** Ngoại lệ kinh điển tại **Điều 601 BLDS 2015**: chủ sở hữu, người chiếm hữu **nguồn nguy hiểm cao độ** phải bồi thường thiệt hại **kể cả khi KHÔNG có lỗi** *(trừ trường hợp thiệt hại hoàn toàn do lỗi cố ý của người bị thiệt hại hoặc bất khả kháng/tình thế cấp thiết)*.
+> 2. **SAI.** Theo `Bài 3 - Video 2`, **Lẽ công bằng CHỈ áp dụng trong lĩnh vực Dân sự** *(không áp dụng trong Hình sự, Hành chính)*.
+> 3. **SAI.** Việt Nam chỉ có **`2` cấp xét xử** (*Sơ thẩm* và *Phúc thẩm*). **Giám đốc thẩm** (*sai luật nghiêm trọng*) và **Tái thẩm** (*tình tiết mới*) là **thủ tục xét lại đặc biệt** đối với bản án/quyết định đã có hiệu lực.
+> 4. **SAI.** Dù video quay cũ (`Bài 6 - Video 12`) vẫn đọc tên Điều 226, **Luật `02/2021/QH15`** đã **bãi bỏ Điều 226 BLHS** khỏi diện khởi tố theo yêu cầu bị hại tại khoản 1 Điều 155 BLTTHS 2015 (chỉ còn 9 điều).
+> 5. **ĐÚNG.** Theo cập nhật năm 2025 (`Bài 2 - Video 2`, NQ `203/2025`, Luật `72/2025`): **`34` ĐVHC cấp tỉnh** (`28` tỉnh + `6` TP trực thuộc TW), **`13` đặc khu**, và **2 thiết chế hiến định độc lập** là *Hội đồng Bầu cử quốc gia* + *Kiểm toán Nhà nước*.
+> 6. **SAI.** Theo `Bài 3 - Video 1`, **chủ thể phi quan phương** là chủ thể không chính danh *(hiệp hội thể thao FIFA, giáo hội, thậm chí xã hội đen)* tạo ra *"luật phi quan phương"* có chế tài nhưng **không phải pháp luật**; chỉ **chủ thể quan phương** (Nhà nước) mới tạo ra pháp luật.
 
 ---
 

@@ -19,15 +19,18 @@ tags:
 
 ### 1.1. Khái niệm & Chủ thể tham gia đời sống pháp luật
 - **Pháp luật** là hệ thống các quy tắc xử sự chung do Nhà nước ban hành hoặc thừa nhận, được bảo đảm thực hiện bằng quyền lực nhà nước, nhằm điều chỉnh các quan hệ xã hội.
-- Trong khoa học pháp lý (slide VNU), người ta phân biệt hai nhóm chủ thể tác động đến pháp luật:
-  - **Chủ thể quan phương (chính thức):** Các cơ quan nhà nước, người có thẩm quyền ban hành/áp dụng pháp luật (Quốc hội, Chính phủ, Tòa án...).
-  - **Chủ thể phi quan phương:** Công dân, tổ chức xã hội, doanh nghiệp, giới nghiên cứu... tham gia đề xuất, phản biện và thực hiện pháp luật.
+- Trong khoa học pháp lý (`Bài 3 - Video 1`), cần phân biệt **3 lớp quy tắc** theo chủ thể tạo ra:
+  - **Tập quán thông thường:** Không có chế tài cưỡng chế *(VD: cúng ông Táo bằng cá chép — cúng cá khác cũng không bị phạt)*.
+  - **"Luật" do chủ thể phi quan phương tạo ra:** Có quy tắc và chế tài ấn định trước nhưng **không chính danh**, không nhân danh quyền lực nhà nước *(VD: **luật bóng đá FIFA**, **luật giáo hội** tước danh vị Đại đức/Hòa thượng, thậm chí **luật rừng/xã hội đen** như phim *Người phán xử*)*.
+  - **Pháp luật do chủ thể quan phương tạo ra:** Chính danh, do **cơ quan nhà nước có thẩm quyền** ban hành hoặc thừa nhận và bảo đảm bằng quyền lực nhà nước.
 
-### 1.2. Bốn (4) Thuộc tính cơ bản của Pháp luật (Slide `Bài 3`)
-1. **Tính quy phạm phổ biến (tính bắt buộc chung):** Pháp luật là thước đo hành vi áp dụng chung cho mọi cá nhân, tổ chức trong phạm vi lãnh thổ hoặc nhóm đối tượng tương ứng, lặp đi lặp lại nhiều lần.
-2. **Tính xác định chặt chẽ về mặt hình thức:** Nội dung pháp luật phải được thể hiện bằng ngôn ngữ chuẩn xác, rõ ràng, một nghĩa, dưới các hình thức nguồn xác định (điều, khoản, điểm của VBQPPL...).
-3. **Tính được bảo đảm thực hiện bằng Nhà nước:** Nhà nước sử dụng từ tuyên truyền, thuyết phục đến sức mạnh **cưỡng chế nhà nước** để bảo đảm pháp luật được thi hành nghiêm chỉnh.
-4. **Tính hệ thống (thống nhất, đồng bộ):** Các quy phạm pháp luật không tồn tại rời rạc mà liên kết chặt chẽ, thứ bậc rõ ràng, không mâu thuẫn chồng chéo.
+### 1.2. Thuộc tính cơ bản của Pháp luật (2 góc tiếp cận — `Video 1`)
+- *Quan điểm Mác-xít:* **Tính giai cấp** và **Tính xã hội** (như 2 mặt của một đồng xu).
+- *Quan điểm hiện đại (4 thuộc tính cốt lõi trên slide):*
+  1. **Tính quy phạm phổ biến (tính bắt buộc chung):** Thước đo hành vi áp dụng chung cho mọi cá nhân, tổ chức trong phạm vi lãnh thổ hoặc nhóm đối tượng tương ứng, lặp đi lặp lại nhiều lần.
+  2. **Tính xác định chặt chẽ về mặt hình thức:** Thể hiện bằng ngôn ngữ chuẩn xác, rõ ràng, một nghĩa, dưới các hình thức nguồn xác định (điều, khoản, điểm của VBQPPL...).
+  3. **Tính quyền lực (được bảo đảm thực hiện bằng Nhà nước):** Nhà nước dùng từ tuyên truyền, thuyết phục đến sức mạnh **cưỡng chế nhà nước** để bảo đảm thi hành nghiêm chỉnh.
+  4. **Tính hệ thống (thống nhất, đồng bộ):** Các QPPL liên kết chặt chẽ, có **thứ bậc rõ ràng** *(khi xung đột quy định, văn bản bậc cao hơn thắng văn bản bậc thấp hơn)*.
 
 ---
 
@@ -37,11 +40,11 @@ Theo slide `03b` VNU LMS, hệ thống nguồn pháp luật Việt Nam hiện na
 
 | Loại nguồn | Khái niệm & Vai trò | Lưu ý chuẩn LMS VNU |
 | :--- | :--- | :--- |
-| **1. Luật viết (VBQPPL)** | Nguồn chủ yếu và quan trọng nhất; văn bản có chứa quy phạm pháp luật do cơ quan/người có thẩm quyền ban hành. | Phải thỏa mãn bộ ba: **Đúng hình thức – Đúng trình tự – Đúng thủ tục**. |
-| **2. Phong tục, tập quán** | Quy tắc xử sự hình thành tự phát trong cộng đồng, được Nhà nước thừa nhận áp dụng khi luật không quy định (Điều 5 BLDS 2015). | Không được trái với các nguyên tắc cơ bản của pháp luật dân sự. |
-| **3. Án lệ** | Những lập luận, phán quyết trong bản án, quyết định đã có hiệu lực của Tòa án về một vụ việc cụ thể được Hội đồng Thẩm phán TANDTC lựa chọn, Chánh án TANDTC công bố. | Cơ sở pháp lý: **Nghị quyết `04/2019/NQ-HĐTP`** ngày 18/6/2019. |
-| **4. Điều ước quốc tế** | Thỏa thuận quốc tế được ký kết giữa Nhà nước/Chính phủ CHXHCN Việt Nam với quốc gia hoặc tổ chức quốc tế (Luật Điều ước quốc tế 2016). | Trường hợp VBQPPL (trừ Hiến pháp) có quy định khác ĐƯQT mà VN là thành viên thì ưu tiên áp dụng ĐƯQT. |
-| **5. Lẽ công bằng** | Được xác định trên cơ sở lẽ phải được mọi người trong xã hội thừa nhận, phù hợp với nguyên tắc nhân đạo, không thiên vị và sự bình đẳng về quyền, nghĩa vụ (Điều 6 BLDS 2015). | Chỉ áp dụng khi không có quy định pháp luật, không có thỏa thuận, không có tập quán và không thể áp dụng tương tự pháp luật. |
+| **1. Luật viết (VBQPPL)** | Nguồn chủ yếu và quan trọng nhất; văn bản có chứa quy phạm pháp luật do cơ quan/người có thẩm quyền ban hành. | Phải thỏa mãn bộ ba: **Đúng hình thức – Đúng trình tự – Đúng thủ tục**. *Phân biệt cùng tên gọi (`Video 2`):* **QĐ Thủ tướng thành lập trường ĐH / bổ nhiệm** = VB áp dụng PL (*KHÔNG phải VBQPPL*); **QĐ Thủ tướng quy định chế độ GV vùng sâu, vùng xa** = **LÀ VBQPPL**. |
+| **2. Phong tục, tập quán** | Quy tắc xử sự hình thành tự phát trong cộng đồng, được Nhà nước thừa nhận áp dụng khi luật không quy định (Điều 5 BLDS 2015). | Là nguồn **bổ trợ**; chỉ trở thành nguồn luật khi **mang tính luật lệ** (có quy tắc chung và chế tài) và không trái nguyên tắc cơ bản của PL dân sự. |
+| **3. Án lệ** | Những lập luận, phán quyết trong bản án, quyết định đã có hiệu lực của Tòa án về một vụ việc cụ thể được Hội đồng Thẩm phán TANDTC lựa chọn, Chánh án TANDTC công bố. | Cơ sở pháp lý: **Nghị quyết `04/2019/NQ-HĐTP`** ngày 18/6/2019 *(công bố **toàn bộ bản án** đã có hiệu lực để đối chiếu tình tiết tương tự)*. |
+| **4. Điều ước quốc tế** | Thỏa thuận quốc tế được ký kết giữa Nhà nước/Chính phủ CHXHCN Việt Nam với quốc gia hoặc tổ chức quốc tế (Luật Điều ước quốc tế 2016). | **Thứ bậc khi xung đột (`Video 2`):** **`Hiến pháp > Điều ước quốc tế > các VBQPPL trong nước khác`**. |
+| **5. Lẽ công bằng** | Được xác định trên cơ sở lẽ phải được mọi người trong xã hội thừa nhận, phù hợp nguyên tắc nhân đạo, không thiên vị, bình đẳng (Điều 6 BLDS 2015). | **BẪY THI (`Video 2`):** **Lẽ công bằng CHỈ áp dụng trong lĩnh vực Dân sự** *(không áp dụng hình sự, hành chính)* khi chưa có luật, thỏa thuận, tập quán hay tương tự PL. *VD: chia quyền nuôi con vì lợi ích đứa trẻ, không "cưa đôi".* |
 
 > *(Ghi chú lý luận chung: Trên thế giới, ngoài tập quán pháp, tiền lệ pháp/án lệ và văn bản QPPL còn có **học thuyết pháp lý**, **lẽ công bằng**, **luật tôn giáo** — trong đó VN hiện ghi nhận đủ 5 loại nguồn kể trên).*
 
@@ -88,15 +91,15 @@ $$\text{Quy phạm pháp luật} \longrightarrow \text{Chế định pháp luậ
 
 ---
 
-## 5. Sáu (6) Chức năng của Pháp luật (Slide `03b` VNU)
+## 5. Sáu (6) Chức năng của Pháp luật (Slide `03b` & `Video 3` VNU)
 
-Không chỉ dừng ở 3 chức năng kinh điển (Điều chỉnh, Bảo vệ, Giáo dục), tài liệu LMS VNU chỉ rõ **6 chức năng của pháp luật**:
-1. **Chức năng điều chỉnh các quan hệ xã hội** (ghi nhận, thiết lập, định hướng hành vi hợp pháp).
-2. **Chức năng định chuẩn và định giá trị** (tạo thước đo cái đúng – sai, hợp pháp – bất hợp pháp).
-3. **Chức năng bảo vệ** (ngăn chặn, xử lý vi phạm và bảo vệ quyền, lợi ích hợp pháp).
-4. **Chức năng đánh giá** (căn cứ pháp lý để cơ quan có thẩm quyền và xã hội đánh giá tính hợp pháp của hành vi).
-5. **Chức năng giáo dục và thông tin** (truyền tải thông điệp chuẩn mực, hình thành ý thức tôn trọng pháp luật).
-6. **Chức năng gìn giữ hòa bình, trật tự xã hội, ngăn ngừa và giải quyết xung đột.**
+Không chỉ dừng ở 3 chức năng kinh điển (Điều chỉnh, Bảo vệ, Giáo dục), tài liệu LMS VNU chỉ rõ **6 chức năng của pháp luật** kèm ví dụ minh họa trực tiếp:
+1. **Chức năng điều chỉnh các quan hệ xã hội:** *VD: Nghị định 100 phạt nặng nồng độ cồn làm xã hội giảm hẳn ép uống rượu bia.*
+2. **Chức năng định chuẩn và định giá trị:** *VD: Thấy người gặp tai nạn có điều kiện phải giúp đỡ; chuẩn mực một vợ một chồng, bình đẳng (xóa bỏ "năm thê bảy thiếp").*
+3. **Chức năng bảo vệ:** *VD: Bảo vệ quyền phản kháng trong giới hạn (**phòng vệ chính đáng**); bảo vệ tính mạng, tài sản, HN&GĐ.*
+4. **Chức năng đánh giá (phân định đúng/sai khách quan):** *VD: Ông bố gia trưởng ép con gái 12–13 tuổi lấy chồng hoặc đánh vợ — tự cho là đúng nhưng pháp luật khẳng định là **sai**.*
+5. **Chức năng giáo dục và thông tin:** *VD: Đọc luật để biết khái niệm tài sản/bất động sản (BLDS), ngạch bậc cơ quan điều tra, thẩm phán.* *(Lưu ý: `Video 3` còn nhắc ngạch cũ sơ/trung/cao cấp theo Luật TCTAND 2014; từ 2025 đã đổi theo Luật TCTAND 2024.)*
+6. **Chức năng gìn giữ hòa bình, trật tự xã hội, ngăn ngừa và giải quyết xung đột:** *VD: Hai xe tông nhau trên đường — gọi công an giải quyết bằng ngôn ngữ pháp lý thay vì dùng vũ lực.*
 
 ---
 
