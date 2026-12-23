@@ -19,6 +19,13 @@ tags:
 
 ← Trước đó: [[Bài 3 - Tìm kiếm Heuristic, Tối ưu và Cực trị cục bộ]] | Tiếp theo → [[Bài 5 - Logic mệnh đề và Logic vị từ cấp một (FOL)]]
 
+
+<!-- YT_VIDEO_LINKS_START -->
+> [!info] Video bài giảng trực quan (3b1b Style — YouTube)
+> - **Tập 5: Nghệ Thuật Loại Trừ — CSP, Lan Truyền Ràng Buộc AC-3 & Backtracking | AI Toàn Tập** — [Xem Tiếng Việt (05:11)](https://www.youtube.com/watch?v=-AoZveBql_Q&list=PLT_1Y6ImWzt0) | [Watch English (05:18)](https://www.youtube.com/watch?v=VWQlUDUS4R0&list=PLeLQHlDzIN00)
+> - **Tập 6: Đọc Vị Đối Thủ — Minimax, Cắt Tỉa Alpha-Beta, Expectiminimax & MCTS | AI Toàn Tập** — [Xem Tiếng Việt (05:10)](https://www.youtube.com/watch?v=uzpRz0SE_ME&list=PLT_1Y6ImWzt0) | [Watch English (05:09)](https://www.youtube.com/watch?v=6QHeCYRdmQ0&list=PLeLQHlDzIN00)
+> - Trọn bộ 18 tập: [[Video bài giảng - Trí tuệ nhân tạo (3b1b Style)]] | [Playlist VI](https://www.youtube.com/playlist?list=PLT_1Y6ImWzt0) | [Playlist EN](https://www.youtube.com/playlist?list=PLeLQHlDzIN00)
+<!-- YT_VIDEO_LINKS_END -->
 ---
 
 ## Phần A — Bài toán thỏa mãn ràng buộc (CSP — AIMA Ch 5)

@@ -20,6 +20,13 @@ tags:
 
 ← Trước đó: [[Bài 6 - Hệ luật suy diễn, Prolog và Tri thức cấu trúc]] | Tiếp theo → [[Bài 8 - Logic mờ và Lập luận xấp xỉ]]
 
+
+<!-- YT_VIDEO_LINKS_START -->
+> [!info] Video bài giảng trực quan (3b1b Style — YouTube)
+> - **Tập 10: Hình Học Xác Suất — Mạng Bayes, D-Separation, Khử Biến & MCMC | AI Toàn Tập** — [Xem Tiếng Việt (04:37)](https://www.youtube.com/watch?v=mTiIbubpLkc&list=PLT_1Y6ImWzt0) | [Watch English (04:17)](https://www.youtube.com/watch?v=Muirbr2o2UQ&list=PLeLQHlDzIN00)
+> - **Tập 11: Dự Báo & Quyết Định — HMM, Viterbi, VPI, MDP & Phương Trình Bellman | AI Toàn Tập** — [Xem Tiếng Việt (04:49)](https://www.youtube.com/watch?v=48ZqMg1zgQY&list=PLT_1Y6ImWzt0) | [Watch English (05:01)](https://www.youtube.com/watch?v=F52IjYJy4Ds&list=PLeLQHlDzIN00)
+> - Trọn bộ 18 tập: [[Video bài giảng - Trí tuệ nhân tạo (3b1b Style)]] | [Playlist VI](https://www.youtube.com/playlist?list=PLT_1Y6ImWzt0) | [Playlist EN](https://www.youtube.com/playlist?list=PLeLQHlDzIN00)
+<!-- YT_VIDEO_LINKS_END -->
 ---
 
 ## 1. Xác suất & Định lý Bayes (ĐMT Ch 10 + AIMA Ch 12)

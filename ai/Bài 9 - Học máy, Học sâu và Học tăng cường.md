@@ -19,6 +19,16 @@ tags:
 
 ← Trước đó: [[Bài 8 - Logic mờ và Lập luận xấp xỉ]] | Tiếp theo → [[Bài 10 - Đạo đức, An toàn AI và Ứng dụng (NLP - Vision - Robotics)]]
 
+
+<!-- YT_VIDEO_LINKS_START -->
+> [!info] Video bài giảng trực quan (3b1b Style — YouTube)
+> - **Tập 13: Nền Tảng Học Máy — ERM, MLE, Bias-Variance, Cây Quyết Định & MAP = L2 | AI Toàn Tập** — [Xem Tiếng Việt (04:39)](https://www.youtube.com/watch?v=KEyge5_5NOs&list=PLT_1Y6ImWzt0) | [Watch English (04:39)](https://www.youtube.com/watch?v=X5MKwKM3vxw&list=PLeLQHlDzIN00)
+> - **Tập 14: Naive Bayes vs SVM — Bẫy Xác Suất 0, Làm Trơn Add-α, Lề Cực Đại & Kernel | AI Toàn Tập** — [Xem Tiếng Việt (04:04)](https://www.youtube.com/watch?v=dgeYb1e5RKk&list=PLT_1Y6ImWzt0) | [Watch English (04:17)](https://www.youtube.com/watch?v=HIQtx8eqrrw&list=PLeLQHlDzIN00)
+> - **Tập 15: Mạng Nơ-ron & Backprop — Suy Biến Tuyến Tính, Reverse-Mode AD & MLP | AI Toàn Tập** — [Xem Tiếng Việt (04:12)](https://www.youtube.com/watch?v=5PpkPi_ELzM&list=PLT_1Y6ImWzt0) | [Watch English (04:34)](https://www.youtube.com/watch?v=Utjh1viDmyU&list=PLeLQHlDzIN00)
+> - **Tập 16: Kiến Trúc Học Sâu — CNN, RNN/LSTM, Transformer, Self-Attention & BERT/GPT | AI Toàn Tập** — [Xem Tiếng Việt (03:54)](https://www.youtube.com/watch?v=NfCDNl3VFW0&list=PLT_1Y6ImWzt0) | [Watch English (04:16)](https://www.youtube.com/watch?v=iWADn5NUVUw&list=PLeLQHlDzIN00)
+> - **Tập 17: Học Tăng Cường — TD, Q-Learning vs SARSA (Cliff Walking), DQN & IRL | AI Toàn Tập** — [Xem Tiếng Việt (04:21)](https://www.youtube.com/watch?v=v9ChZw-yQOA&list=PLT_1Y6ImWzt0) | [Watch English (04:18)](https://www.youtube.com/watch?v=s6qMZrUhZh8&list=PLeLQHlDzIN00)
+> - Trọn bộ 18 tập: [[Video bài giảng - Trí tuệ nhân tạo (3b1b Style)]] | [Playlist VI](https://www.youtube.com/playlist?list=PLT_1Y6ImWzt0) | [Playlist EN](https://www.youtube.com/playlist?list=PLeLQHlDzIN00)
+<!-- YT_VIDEO_LINKS_END -->
 ---
 
 ## 1. Phân loại Học máy & Khung lý thuyết đánh giá (AIMA Ch 19)

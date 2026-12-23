@@ -18,6 +18,13 @@ tags:
 
 ← Trước đó: [[Bài 4 - Bài toán thỏa mãn ràng buộc (CSP) và Tìm kiếm đối kháng]] | Tiếp theo → [[Bài 6 - Hệ luật suy diễn, Prolog và Tri thức cấu trúc]]
 
+
+<!-- YT_VIDEO_LINKS_START -->
+> [!info] Video bài giảng trực quan (3b1b Style — YouTube)
+> - **Tập 7: Cỗ Máy Chứng Minh — Logic Mệnh Đề, Dạng Chuẩn CNF, Phân Giải & DPLL | AI Toàn Tập** — [Xem Tiếng Việt (04:43)](https://www.youtube.com/watch?v=y6pfFyrJz3U&list=PLT_1Y6ImWzt0) | [Watch English (04:54)](https://www.youtube.com/watch?v=cRRtimXc6rw&list=PLeLQHlDzIN00)
+> - **Tập 8: Thế Giới Đối Tượng — Logic Vị Từ (FOL), Skolem Hóa, Hợp Nhất MGU & Phân Giải | AI Toàn Tập** — [Xem Tiếng Việt (05:13)](https://www.youtube.com/watch?v=4XepkV9EmL8&list=PLT_1Y6ImWzt0) | [Watch English (05:28)](https://www.youtube.com/watch?v=B_IeXIJRJes&list=PLeLQHlDzIN00)
+> - Trọn bộ 18 tập: [[Video bài giảng - Trí tuệ nhân tạo (3b1b Style)]] | [Playlist VI](https://www.youtube.com/playlist?list=PLT_1Y6ImWzt0) | [Playlist EN](https://www.youtube.com/playlist?list=PLeLQHlDzIN00)
+<!-- YT_VIDEO_LINKS_END -->
 ---
 
 ## 1. Khung tác nhân tri thức & Khái niệm nền tảng

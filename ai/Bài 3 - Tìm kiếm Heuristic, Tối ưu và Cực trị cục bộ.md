@@ -18,6 +18,13 @@ tags:
 
 ← Trước đó: [[Bài 2 - Tìm kiếm mù và Đồ thị VÀ-HOẶC]] | Tiếp theo → [[Bài 4 - Bài toán thỏa mãn ràng buộc (CSP) và Tìm kiếm đối kháng]]
 
+
+<!-- YT_VIDEO_LINKS_START -->
+> [!info] Video bài giảng trực quan (3b1b Style — YouTube)
+> - **Tập 3: La Bàn A* — Tìm Kiếm Heuristic, Admissible, Consistent, IDA* & Nhánh Cận | AI Toàn Tập** — [Xem Tiếng Việt (07:17)](https://www.youtube.com/watch?v=MsPiWRH699A&list=PLT_1Y6ImWzt0) | [Watch English (07:17)](https://www.youtube.com/watch?v=0-Cu6jYigXQ&list=PLeLQHlDzIN00)
+> - **Tập 4: Thoát Khỏi Thung Lũng Cục Bộ — Hill Climbing, Simulated Annealing & GA | AI Toàn Tập** — [Xem Tiếng Việt (05:20)](https://www.youtube.com/watch?v=vZku1y0jeG0&list=PLT_1Y6ImWzt0) | [Watch English (05:50)](https://www.youtube.com/watch?v=dmMjXJ0Cp74&list=PLeLQHlDzIN00)
+> - Trọn bộ 18 tập: [[Video bài giảng - Trí tuệ nhân tạo (3b1b Style)]] | [Playlist VI](https://www.youtube.com/playlist?list=PLT_1Y6ImWzt0) | [Playlist EN](https://www.youtube.com/playlist?list=PLeLQHlDzIN00)
+<!-- YT_VIDEO_LINKS_END -->
 ---
 
 ## 1. Hàm đánh giá Heuristic & Tìm kiếm tốt nhất-đầu tiên

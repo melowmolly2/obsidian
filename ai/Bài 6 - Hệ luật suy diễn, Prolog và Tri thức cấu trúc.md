@@ -19,6 +19,12 @@ tags:
 
 ← Trước đó: [[Bài 5 - Logic mệnh đề và Logic vị từ cấp một (FOL)]] | Tiếp theo → [[Bài 7 - Tri thức không chắc chắn, Mạng Bayes và Lý thuyết quyết định]]
 
+
+<!-- YT_VIDEO_LINKS_START -->
+> [!info] Video bài giảng trực quan (3b1b Style — YouTube)
+> - **Tập 9: Hệ Luật & Thế Giới Thực — Mệnh Đề Horn, Rete, Prolog, MYCIN & PDDL | AI Toàn Tập** — [Xem Tiếng Việt (05:24)](https://www.youtube.com/watch?v=z6ZulTzQXZc&list=PLT_1Y6ImWzt0) | [Watch English (05:18)](https://www.youtube.com/watch?v=TyxlpjMTep0&list=PLeLQHlDzIN00)
+> - Trọn bộ 18 tập: [[Video bài giảng - Trí tuệ nhân tạo (3b1b Style)]] | [Playlist VI](https://www.youtube.com/playlist?list=PLT_1Y6ImWzt0) | [Playlist EN](https://www.youtube.com/playlist?list=PLeLQHlDzIN00)
+<!-- YT_VIDEO_LINKS_END -->
 ---
 
 ## 1. Câu Horn & Hệ luật Nếu–Thì (ĐMT Ch 5 & Ch 7 + AIMA Ch 9)

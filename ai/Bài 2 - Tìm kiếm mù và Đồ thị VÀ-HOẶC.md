@@ -17,6 +17,12 @@ tags:
 
 ← Trước đó: [[Bài 1 - Nhập môn TTNT và Tác nhân thông minh]] | Tiếp theo → [[Bài 3 - Tìm kiếm Heuristic, Tối ưu và Cực trị cục bộ]]
 
+
+<!-- YT_VIDEO_LINKS_START -->
+> [!info] Video bài giảng trực quan (3b1b Style — YouTube)
+> - **Tập 2: Đi Trong Bóng Tối — Tìm Kiếm Mù (BFS, UCS, DFS, IDS, 2 Chiều & AND/OR) | AI Toàn Tập** — [Xem Tiếng Việt (08:15)](https://www.youtube.com/watch?v=uzhnezMqqro&list=PLT_1Y6ImWzt0) | [Watch English (08:11)](https://www.youtube.com/watch?v=s1du4WXFdO0&list=PLeLQHlDzIN00)
+> - Trọn bộ 18 tập: [[Video bài giảng - Trí tuệ nhân tạo (3b1b Style)]] | [Playlist VI](https://www.youtube.com/playlist?list=PLT_1Y6ImWzt0) | [Playlist EN](https://www.youtube.com/playlist?list=PLeLQHlDzIN00)
+<!-- YT_VIDEO_LINKS_END -->
 ---
 
 ## 1. Mô hình hóa bài toán tìm kiếm

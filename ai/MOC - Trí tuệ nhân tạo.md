@@ -13,6 +13,12 @@ tags:
 > 1. **Giáo trình Trí tuệ nhân tạo — PGS.TS. Đinh Mạnh Tường (VNU-UET)** (`tri_tue_nhan_tao_dinh_manh_tuong (3).pdf`, 11 chương): chuẩn hóa ký hiệu, thuật toán và dạng bài thi truyền thống tại UET (Tìm kiếm mù, Đồ thị VÀ/HOẶC, Branch & Bound, Leo đồi/SA/GA, Minimax/Alpha–Beta, Logic mệnh đề & FOL, Hệ luật `For_chain`/`Rete`/Prolog, Logic mặc định/CWA/Circumscription, Lưới ngữ nghĩa/Frames, Mạng Bayes $\pi/\lambda$ & Likelihood Weighting, Lý thuyết quyết định & Logic mờ Mamdani/Sugeno/Khử mờ).
 > 2. **Artificial Intelligence: A Modern Approach, 4th Edition (AIMA 4e — Russell & Norvig)** (29 chương): khung tác nhân thông minh (PEAS, 7 thuộc tính môi trường), IDA*/RBFS/SMA*, CSP (AC-3, MRV/LCV, Min-Conflicts), MCTS/UCT, PDDL/Graphplan, Exact/Approximate Bayesian Inference, HMM/Kalman/DBN, MDP/POMDP, Game Theory, Machine Learning / Deep Learning / Reinforcement Learning, NLP / Vision / Robotics và AI Safety & Alignment.
 
+
+<!-- YT_VIDEO_LINKS_START -->
+> [!info] Video bài giảng hoạt hình toán học (18 Tập | 3b1b Style)
+> - Trang tổng hợp 36 video song ngữ: [[Video bài giảng - Trí tuệ nhân tạo (3b1b Style)]]
+> - YouTube Playlists: [Tiếng Việt (18 Tập)](https://www.youtube.com/playlist?list=PLT_1Y6ImWzt0) | [English (18 Episodes)](https://www.youtube.com/playlist?list=PLeLQHlDzIN00)
+<!-- YT_VIDEO_LINKS_END -->
 ---
 
 ## Bản đồ tổng thể môn học
