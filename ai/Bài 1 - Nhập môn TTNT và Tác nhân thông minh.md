@@ -17,9 +17,13 @@ tags:
 
 
 <!-- YT_VIDEO_LINKS_START -->
-> [!info] Video bài giảng trực quan (3b1b Style — YouTube)
-> - **Tập 1: Thế Nào Là Thông Minh? — Tác Nhân Thông Minh, PEAS & 7 Trục Môi Trường | AI Toàn Tập** — [Xem Tiếng Việt (08:52)](https://www.youtube.com/watch?v=r2BwT184SIk&list=PLT_1Y6ImWzt0) | [Watch English (09:17)](https://www.youtube.com/watch?v=L7Fr2Jpkc-Q&list=PLeLQHlDzIN00)
-> - Trọn bộ 18 tập: [[Video bài giảng - Trí tuệ nhân tạo (3b1b Style)]] | [Playlist VI](https://www.youtube.com/playlist?list=PLT_1Y6ImWzt0) | [Playlist EN](https://www.youtube.com/playlist?list=PLeLQHlDzIN00)
+> [!info]+ Video (VI — 08:52): Tập 1: Thế Nào Là Thông Minh? — Tác Nhân Thông Minh, PEAS & 7 Trục Môi Trường
+> ![Tập 1: Thế Nào Là Thông Minh? — Tác Nhân Thông Minh, PEAS & 7 Trục Môi Trường](https://www.youtube.com/watch?v=r2BwT184SIk)
+
+> [!info]- Video (EN — 09:17): EP01: What Is Intelligence? — Intelligent Agents, PEAS & 7 Environment Axes
+> ![EP01: What Is Intelligence? — Intelligent Agents, PEAS & 7 Environment Axes](https://www.youtube.com/watch?v=L7Fr2Jpkc-Q)
+
+> Trọn bộ 18 tập: [[Video bài giảng - Trí tuệ nhân tạo (3b1b Style)]] | [Playlist VI](https://www.youtube.com/playlist?list=PLT_1Y6ImWzt0) | [Playlist EN](https://www.youtube.com/playlist?list=PLeLQHlDzIN00)
 <!-- YT_VIDEO_LINKS_END -->
 ---
 

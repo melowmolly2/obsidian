@@ -20,10 +20,19 @@ tags:
 
 
 <!-- YT_VIDEO_LINKS_START -->
-> [!info] Video bài giảng trực quan (3b1b Style — YouTube)
-> - **Tập 3: La Bàn A* — Tìm Kiếm Heuristic, Admissible, Consistent, IDA* & Nhánh Cận | AI Toàn Tập** — [Xem Tiếng Việt (07:17)](https://www.youtube.com/watch?v=MsPiWRH699A&list=PLT_1Y6ImWzt0) | [Watch English (07:17)](https://www.youtube.com/watch?v=0-Cu6jYigXQ&list=PLeLQHlDzIN00)
-> - **Tập 4: Thoát Khỏi Thung Lũng Cục Bộ — Hill Climbing, Simulated Annealing & GA | AI Toàn Tập** — [Xem Tiếng Việt (05:20)](https://www.youtube.com/watch?v=vZku1y0jeG0&list=PLT_1Y6ImWzt0) | [Watch English (05:50)](https://www.youtube.com/watch?v=dmMjXJ0Cp74&list=PLeLQHlDzIN00)
-> - Trọn bộ 18 tập: [[Video bài giảng - Trí tuệ nhân tạo (3b1b Style)]] | [Playlist VI](https://www.youtube.com/playlist?list=PLT_1Y6ImWzt0) | [Playlist EN](https://www.youtube.com/playlist?list=PLeLQHlDzIN00)
+> [!info]+ Video (VI — 07:17): Tập 3: La Bàn A* — Tìm Kiếm Heuristic, Admissible, Consistent, IDA* & Nhánh Cận
+> ![Tập 3: La Bàn A* — Tìm Kiếm Heuristic, Admissible, Consistent, IDA* & Nhánh Cận](https://www.youtube.com/watch?v=MsPiWRH699A)
+
+> [!info]- Video (EN — 07:17): EP03: The A* Compass — Heuristic Search, Admissibility, IDA* & Branch & Bound
+> ![EP03: The A* Compass — Heuristic Search, Admissibility, IDA* & Branch & Bound](https://www.youtube.com/watch?v=0-Cu6jYigXQ)
+
+> [!info]+ Video (VI — 05:20): Tập 4: Thoát Khỏi Thung Lũng Cục Bộ — Hill Climbing, Simulated Annealing & GA
+> ![Tập 4: Thoát Khỏi Thung Lũng Cục Bộ — Hill Climbing, Simulated Annealing & GA](https://www.youtube.com/watch?v=vZku1y0jeG0)
+
+> [!info]- Video (EN — 05:50): EP04: Escaping Local Valleys — Hill Climbing, Simulated Annealing & GA
+> ![EP04: Escaping Local Valleys — Hill Climbing, Simulated Annealing & GA](https://www.youtube.com/watch?v=dmMjXJ0Cp74)
+
+> Trọn bộ 18 tập: [[Video bài giảng - Trí tuệ nhân tạo (3b1b Style)]] | [Playlist VI](https://www.youtube.com/playlist?list=PLT_1Y6ImWzt0) | [Playlist EN](https://www.youtube.com/playlist?list=PLeLQHlDzIN00)
 <!-- YT_VIDEO_LINKS_END -->
 ---
 

@@ -21,10 +21,19 @@ tags:
 
 
 <!-- YT_VIDEO_LINKS_START -->
-> [!info] Video bài giảng trực quan (3b1b Style — YouTube)
-> - **Tập 5: Nghệ Thuật Loại Trừ — CSP, Lan Truyền Ràng Buộc AC-3 & Backtracking | AI Toàn Tập** — [Xem Tiếng Việt (05:11)](https://www.youtube.com/watch?v=-AoZveBql_Q&list=PLT_1Y6ImWzt0) | [Watch English (05:18)](https://www.youtube.com/watch?v=VWQlUDUS4R0&list=PLeLQHlDzIN00)
-> - **Tập 6: Đọc Vị Đối Thủ — Minimax, Cắt Tỉa Alpha-Beta, Expectiminimax & MCTS | AI Toàn Tập** — [Xem Tiếng Việt (05:10)](https://www.youtube.com/watch?v=uzpRz0SE_ME&list=PLT_1Y6ImWzt0) | [Watch English (05:09)](https://www.youtube.com/watch?v=6QHeCYRdmQ0&list=PLeLQHlDzIN00)
-> - Trọn bộ 18 tập: [[Video bài giảng - Trí tuệ nhân tạo (3b1b Style)]] | [Playlist VI](https://www.youtube.com/playlist?list=PLT_1Y6ImWzt0) | [Playlist EN](https://www.youtube.com/playlist?list=PLeLQHlDzIN00)
+> [!info]+ Video (VI — 05:11): Tập 5: Nghệ Thuật Loại Trừ — CSP, Lan Truyền Ràng Buộc AC-3 & Backtracking
+> ![Tập 5: Nghệ Thuật Loại Trừ — CSP, Lan Truyền Ràng Buộc AC-3 & Backtracking](https://www.youtube.com/watch?v=-AoZveBql_Q)
+
+> [!info]- Video (EN — 05:18): EP05: The Art of Elimination — CSP, AC-3 Arc Consistency & Backtracking
+> ![EP05: The Art of Elimination — CSP, AC-3 Arc Consistency & Backtracking](https://www.youtube.com/watch?v=VWQlUDUS4R0)
+
+> [!info]+ Video (VI — 05:10): Tập 6: Đọc Vị Đối Thủ — Minimax, Cắt Tỉa Alpha-Beta, Expectiminimax & MCTS
+> ![Tập 6: Đọc Vị Đối Thủ — Minimax, Cắt Tỉa Alpha-Beta, Expectiminimax & MCTS](https://www.youtube.com/watch?v=uzpRz0SE_ME)
+
+> [!info]- Video (EN — 05:09): EP06: Reading the Opponent — Minimax, Alpha-Beta Pruning, Expectiminimax & MCTS
+> ![EP06: Reading the Opponent — Minimax, Alpha-Beta Pruning, Expectiminimax & MCTS](https://www.youtube.com/watch?v=6QHeCYRdmQ0)
+
+> Trọn bộ 18 tập: [[Video bài giảng - Trí tuệ nhân tạo (3b1b Style)]] | [Playlist VI](https://www.youtube.com/playlist?list=PLT_1Y6ImWzt0) | [Playlist EN](https://www.youtube.com/playlist?list=PLeLQHlDzIN00)
 <!-- YT_VIDEO_LINKS_END -->
 ---
 

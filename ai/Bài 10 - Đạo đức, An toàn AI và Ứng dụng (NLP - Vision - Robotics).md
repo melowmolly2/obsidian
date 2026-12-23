@@ -19,10 +19,19 @@ tags:
 
 
 <!-- YT_VIDEO_LINKS_START -->
-> [!info] Video bài giảng trực quan (3b1b Style — YouTube)
-> - **Tập 16: Kiến Trúc Học Sâu — CNN, RNN/LSTM, Transformer, Self-Attention & BERT/GPT | AI Toàn Tập** — [Xem Tiếng Việt (03:54)](https://www.youtube.com/watch?v=NfCDNl3VFW0&list=PLT_1Y6ImWzt0) | [Watch English (04:16)](https://www.youtube.com/watch?v=iWADn5NUVUw&list=PLeLQHlDzIN00)
-> - **Tập 18 (Tập Kết): Robotics, Triết Học, Đạo Đức AI & Bản Đồ Toàn Khóa | AI Toàn Tập** — [Xem Tiếng Việt (04:27)](https://www.youtube.com/watch?v=oc2KO6i9wSw&list=PLT_1Y6ImWzt0) | [Watch English (04:27)](https://www.youtube.com/watch?v=IkC5K93ry8Y&list=PLeLQHlDzIN00)
-> - Trọn bộ 18 tập: [[Video bài giảng - Trí tuệ nhân tạo (3b1b Style)]] | [Playlist VI](https://www.youtube.com/playlist?list=PLT_1Y6ImWzt0) | [Playlist EN](https://www.youtube.com/playlist?list=PLeLQHlDzIN00)
+> [!info]+ Video (VI — 03:54): Tập 16: Kiến Trúc Học Sâu — CNN, RNN/LSTM, Transformer, Self-Attention & BERT/GPT
+> ![Tập 16: Kiến Trúc Học Sâu — CNN, RNN/LSTM, Transformer, Self-Attention & BERT/GPT](https://www.youtube.com/watch?v=NfCDNl3VFW0)
+
+> [!info]- Video (EN — 04:16): EP16: Deep Learning Architectures — CNN, LSTM, Transformer, Attention & BERT/GPT
+> ![EP16: Deep Learning Architectures — CNN, LSTM, Transformer, Attention & BERT/GPT](https://www.youtube.com/watch?v=iWADn5NUVUw)
+
+> [!info]+ Video (VI — 04:27): Tập 18 (Tập Kết): Robotics, Triết Học, Đạo Đức AI & Bản Đồ Toàn Khóa
+> ![Tập 18 (Tập Kết): Robotics, Triết Học, Đạo Đức AI & Bản Đồ Toàn Khóa](https://www.youtube.com/watch?v=oc2KO6i9wSw)
+
+> [!info]- Video (EN — 04:27): EP18 (Finale): Robotics, AI Philosophy, Ethics, Safety & Full Course Map
+> ![EP18 (Finale): Robotics, AI Philosophy, Ethics, Safety & Full Course Map](https://www.youtube.com/watch?v=IkC5K93ry8Y)
+
+> Trọn bộ 18 tập: [[Video bài giảng - Trí tuệ nhân tạo (3b1b Style)]] | [Playlist VI](https://www.youtube.com/playlist?list=PLT_1Y6ImWzt0) | [Playlist EN](https://www.youtube.com/playlist?list=PLeLQHlDzIN00)
 <!-- YT_VIDEO_LINKS_END -->
 ---
 

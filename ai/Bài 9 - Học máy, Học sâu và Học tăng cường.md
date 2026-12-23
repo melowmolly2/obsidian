@@ -21,13 +21,37 @@ tags:
 
 
 <!-- YT_VIDEO_LINKS_START -->
-> [!info] Video bài giảng trực quan (3b1b Style — YouTube)
-> - **Tập 13: Nền Tảng Học Máy — ERM, MLE, Bias-Variance, Cây Quyết Định & MAP = L2 | AI Toàn Tập** — [Xem Tiếng Việt (04:39)](https://www.youtube.com/watch?v=KEyge5_5NOs&list=PLT_1Y6ImWzt0) | [Watch English (04:39)](https://www.youtube.com/watch?v=X5MKwKM3vxw&list=PLeLQHlDzIN00)
-> - **Tập 14: Naive Bayes vs SVM — Bẫy Xác Suất 0, Làm Trơn Add-α, Lề Cực Đại & Kernel | AI Toàn Tập** — [Xem Tiếng Việt (04:04)](https://www.youtube.com/watch?v=dgeYb1e5RKk&list=PLT_1Y6ImWzt0) | [Watch English (04:17)](https://www.youtube.com/watch?v=HIQtx8eqrrw&list=PLeLQHlDzIN00)
-> - **Tập 15: Mạng Nơ-ron & Backprop — Suy Biến Tuyến Tính, Reverse-Mode AD & MLP | AI Toàn Tập** — [Xem Tiếng Việt (04:12)](https://www.youtube.com/watch?v=5PpkPi_ELzM&list=PLT_1Y6ImWzt0) | [Watch English (04:34)](https://www.youtube.com/watch?v=Utjh1viDmyU&list=PLeLQHlDzIN00)
-> - **Tập 16: Kiến Trúc Học Sâu — CNN, RNN/LSTM, Transformer, Self-Attention & BERT/GPT | AI Toàn Tập** — [Xem Tiếng Việt (03:54)](https://www.youtube.com/watch?v=NfCDNl3VFW0&list=PLT_1Y6ImWzt0) | [Watch English (04:16)](https://www.youtube.com/watch?v=iWADn5NUVUw&list=PLeLQHlDzIN00)
-> - **Tập 17: Học Tăng Cường — TD, Q-Learning vs SARSA (Cliff Walking), DQN & IRL | AI Toàn Tập** — [Xem Tiếng Việt (04:21)](https://www.youtube.com/watch?v=v9ChZw-yQOA&list=PLT_1Y6ImWzt0) | [Watch English (04:18)](https://www.youtube.com/watch?v=s6qMZrUhZh8&list=PLeLQHlDzIN00)
-> - Trọn bộ 18 tập: [[Video bài giảng - Trí tuệ nhân tạo (3b1b Style)]] | [Playlist VI](https://www.youtube.com/playlist?list=PLT_1Y6ImWzt0) | [Playlist EN](https://www.youtube.com/playlist?list=PLeLQHlDzIN00)
+> [!info]- Video (VI — 04:39): Tập 13: Nền Tảng Học Máy — ERM, MLE, Bias-Variance, Cây Quyết Định & MAP = L2
+> ![Tập 13: Nền Tảng Học Máy — ERM, MLE, Bias-Variance, Cây Quyết Định & MAP = L2](https://www.youtube.com/watch?v=KEyge5_5NOs)
+
+> [!info]- Video (EN — 04:39): EP13: Machine Learning Foundations — ERM, MLE, Bias-Variance, Trees & MAP = L2
+> ![EP13: Machine Learning Foundations — ERM, MLE, Bias-Variance, Trees & MAP = L2](https://www.youtube.com/watch?v=X5MKwKM3vxw)
+
+> [!info]- Video (VI — 04:04): Tập 14: Naive Bayes vs SVM — Bẫy Xác Suất 0, Làm Trơn Add-α, Lề Cực Đại & Kernel
+> ![Tập 14: Naive Bayes vs SVM — Bẫy Xác Suất 0, Làm Trơn Add-α, Lề Cực Đại & Kernel](https://www.youtube.com/watch?v=dgeYb1e5RKk)
+
+> [!info]- Video (EN — 04:17): EP14: Naive Bayes vs. SVM — Zero-Prob Trap, Add-α Smoothing, Max Margin & Kernels
+> ![EP14: Naive Bayes vs. SVM — Zero-Prob Trap, Add-α Smoothing, Max Margin & Kernels](https://www.youtube.com/watch?v=HIQtx8eqrrw)
+
+> [!info]- Video (VI — 04:12): Tập 15: Mạng Nơ-ron & Backprop — Suy Biến Tuyến Tính, Reverse-Mode AD & MLP
+> ![Tập 15: Mạng Nơ-ron & Backprop — Suy Biến Tuyến Tính, Reverse-Mode AD & MLP](https://www.youtube.com/watch?v=5PpkPi_ELzM)
+
+> [!info]- Video (EN — 04:34): EP15: Neural Nets & Backprop — Linear Collapse, Reverse-Mode AD & MLP
+> ![EP15: Neural Nets & Backprop — Linear Collapse, Reverse-Mode AD & MLP](https://www.youtube.com/watch?v=Utjh1viDmyU)
+
+> [!info]- Video (VI — 03:54): Tập 16: Kiến Trúc Học Sâu — CNN, RNN/LSTM, Transformer, Self-Attention & BERT/GPT
+> ![Tập 16: Kiến Trúc Học Sâu — CNN, RNN/LSTM, Transformer, Self-Attention & BERT/GPT](https://www.youtube.com/watch?v=NfCDNl3VFW0)
+
+> [!info]- Video (EN — 04:16): EP16: Deep Learning Architectures — CNN, LSTM, Transformer, Attention & BERT/GPT
+> ![EP16: Deep Learning Architectures — CNN, LSTM, Transformer, Attention & BERT/GPT](https://www.youtube.com/watch?v=iWADn5NUVUw)
+
+> [!info]- Video (VI — 04:21): Tập 17: Học Tăng Cường — TD, Q-Learning vs SARSA (Cliff Walking), DQN & IRL
+> ![Tập 17: Học Tăng Cường — TD, Q-Learning vs SARSA (Cliff Walking), DQN & IRL](https://www.youtube.com/watch?v=v9ChZw-yQOA)
+
+> [!info]- Video (EN — 04:18): EP17: Reinforcement Learning — TD, Q-Learning vs. SARSA (Cliff Walking) & DQN
+> ![EP17: Reinforcement Learning — TD, Q-Learning vs. SARSA (Cliff Walking) & DQN](https://www.youtube.com/watch?v=s6qMZrUhZh8)
+
+> Trọn bộ 18 tập: [[Video bài giảng - Trí tuệ nhân tạo (3b1b Style)]] | [Playlist VI](https://www.youtube.com/playlist?list=PLT_1Y6ImWzt0) | [Playlist EN](https://www.youtube.com/playlist?list=PLeLQHlDzIN00)
 <!-- YT_VIDEO_LINKS_END -->
 ---
 

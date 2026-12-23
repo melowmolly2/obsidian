@@ -20,10 +20,19 @@ tags:
 
 
 <!-- YT_VIDEO_LINKS_START -->
-> [!info] Video bài giảng trực quan (3b1b Style — YouTube)
-> - **Tập 7: Cỗ Máy Chứng Minh — Logic Mệnh Đề, Dạng Chuẩn CNF, Phân Giải & DPLL | AI Toàn Tập** — [Xem Tiếng Việt (04:43)](https://www.youtube.com/watch?v=y6pfFyrJz3U&list=PLT_1Y6ImWzt0) | [Watch English (04:54)](https://www.youtube.com/watch?v=cRRtimXc6rw&list=PLeLQHlDzIN00)
-> - **Tập 8: Thế Giới Đối Tượng — Logic Vị Từ (FOL), Skolem Hóa, Hợp Nhất MGU & Phân Giải | AI Toàn Tập** — [Xem Tiếng Việt (05:13)](https://www.youtube.com/watch?v=4XepkV9EmL8&list=PLT_1Y6ImWzt0) | [Watch English (05:28)](https://www.youtube.com/watch?v=B_IeXIJRJes&list=PLeLQHlDzIN00)
-> - Trọn bộ 18 tập: [[Video bài giảng - Trí tuệ nhân tạo (3b1b Style)]] | [Playlist VI](https://www.youtube.com/playlist?list=PLT_1Y6ImWzt0) | [Playlist EN](https://www.youtube.com/playlist?list=PLeLQHlDzIN00)
+> [!info]+ Video (VI — 04:43): Tập 7: Cỗ Máy Chứng Minh — Logic Mệnh Đề, Dạng Chuẩn CNF, Phân Giải & DPLL
+> ![Tập 7: Cỗ Máy Chứng Minh — Logic Mệnh Đề, Dạng Chuẩn CNF, Phân Giải & DPLL](https://www.youtube.com/watch?v=y6pfFyrJz3U)
+
+> [!info]- Video (EN — 04:54): EP07: The Proof Machine — Propositional Logic, CNF, Resolution, DPLL & WalkSAT
+> ![EP07: The Proof Machine — Propositional Logic, CNF, Resolution, DPLL & WalkSAT](https://www.youtube.com/watch?v=cRRtimXc6rw)
+
+> [!info]+ Video (VI — 05:13): Tập 8: Thế Giới Đối Tượng — Logic Vị Từ (FOL), Skolem Hóa, Hợp Nhất MGU & Phân Giải
+> ![Tập 8: Thế Giới Đối Tượng — Logic Vị Từ (FOL), Skolem Hóa, Hợp Nhất MGU & Phân Giải](https://www.youtube.com/watch?v=4XepkV9EmL8)
+
+> [!info]- Video (EN — 05:28): EP08: World of Objects — First-Order Logic (FOL), Skolemization, MGU & Resolution
+> ![EP08: World of Objects — First-Order Logic (FOL), Skolemization, MGU & Resolution](https://www.youtube.com/watch?v=B_IeXIJRJes)
+
+> Trọn bộ 18 tập: [[Video bài giảng - Trí tuệ nhân tạo (3b1b Style)]] | [Playlist VI](https://www.youtube.com/playlist?list=PLT_1Y6ImWzt0) | [Playlist EN](https://www.youtube.com/playlist?list=PLeLQHlDzIN00)
 <!-- YT_VIDEO_LINKS_END -->
 ---
 

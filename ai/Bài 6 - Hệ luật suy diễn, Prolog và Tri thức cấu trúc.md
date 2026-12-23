@@ -21,9 +21,13 @@ tags:
 
 
 <!-- YT_VIDEO_LINKS_START -->
-> [!info] Video bài giảng trực quan (3b1b Style — YouTube)
-> - **Tập 9: Hệ Luật & Thế Giới Thực — Mệnh Đề Horn, Rete, Prolog, MYCIN & PDDL | AI Toàn Tập** — [Xem Tiếng Việt (05:24)](https://www.youtube.com/watch?v=z6ZulTzQXZc&list=PLT_1Y6ImWzt0) | [Watch English (05:18)](https://www.youtube.com/watch?v=TyxlpjMTep0&list=PLeLQHlDzIN00)
-> - Trọn bộ 18 tập: [[Video bài giảng - Trí tuệ nhân tạo (3b1b Style)]] | [Playlist VI](https://www.youtube.com/playlist?list=PLT_1Y6ImWzt0) | [Playlist EN](https://www.youtube.com/playlist?list=PLeLQHlDzIN00)
+> [!info]+ Video (VI — 05:24): Tập 9: Hệ Luật & Thế Giới Thực — Mệnh Đề Horn, Rete, Prolog, MYCIN & PDDL
+> ![Tập 9: Hệ Luật & Thế Giới Thực — Mệnh Đề Horn, Rete, Prolog, MYCIN & PDDL](https://www.youtube.com/watch?v=z6ZulTzQXZc)
+
+> [!info]- Video (EN — 05:18): EP09: Rules & The Real World — Horn Clauses, Rete, Prolog, MYCIN & PDDL
+> ![EP09: Rules & The Real World — Horn Clauses, Rete, Prolog, MYCIN & PDDL](https://www.youtube.com/watch?v=TyxlpjMTep0)
+
+> Trọn bộ 18 tập: [[Video bài giảng - Trí tuệ nhân tạo (3b1b Style)]] | [Playlist VI](https://www.youtube.com/playlist?list=PLT_1Y6ImWzt0) | [Playlist EN](https://www.youtube.com/playlist?list=PLeLQHlDzIN00)
 <!-- YT_VIDEO_LINKS_END -->
 ---
 

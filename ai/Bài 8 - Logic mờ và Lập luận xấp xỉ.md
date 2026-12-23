@@ -21,9 +21,13 @@ tags:
 
 
 <!-- YT_VIDEO_LINKS_START -->
-> [!info] Video bài giảng trực quan (3b1b Style — YouTube)
-> - **Tập 12: Logic Mờ — Tập Mờ, T-Norm, Mamdani, GMP & Khử Mờ Trọng Tâm (COG) | AI Toàn Tập** — [Xem Tiếng Việt (04:52)](https://www.youtube.com/watch?v=iuGXZwHuRPo&list=PLT_1Y6ImWzt0) | [Watch English (04:40)](https://www.youtube.com/watch?v=5ooW1xNEIaw&list=PLeLQHlDzIN00)
-> - Trọn bộ 18 tập: [[Video bài giảng - Trí tuệ nhân tạo (3b1b Style)]] | [Playlist VI](https://www.youtube.com/playlist?list=PLT_1Y6ImWzt0) | [Playlist EN](https://www.youtube.com/playlist?list=PLeLQHlDzIN00)
+> [!info]+ Video (VI — 04:52): Tập 12: Logic Mờ — Tập Mờ, T-Norm, Mamdani, GMP & Khử Mờ Trọng Tâm (COG)
+> ![Tập 12: Logic Mờ — Tập Mờ, T-Norm, Mamdani, GMP & Khử Mờ Trọng Tâm (COG)](https://www.youtube.com/watch?v=iuGXZwHuRPo)
+
+> [!info]- Video (EN — 04:40): EP12: Fuzzy Logic — Fuzzy Sets, T-Norms, Mamdani, GMP & Center of Gravity
+> ![EP12: Fuzzy Logic — Fuzzy Sets, T-Norms, Mamdani, GMP & Center of Gravity](https://www.youtube.com/watch?v=5ooW1xNEIaw)
+
+> Trọn bộ 18 tập: [[Video bài giảng - Trí tuệ nhân tạo (3b1b Style)]] | [Playlist VI](https://www.youtube.com/playlist?list=PLT_1Y6ImWzt0) | [Playlist EN](https://www.youtube.com/playlist?list=PLeLQHlDzIN00)
 <!-- YT_VIDEO_LINKS_END -->
 ---
 
