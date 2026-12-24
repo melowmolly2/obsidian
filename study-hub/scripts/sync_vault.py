@@ -1,9 +1,11 @@
 import json
 import os
 import re
+import shutil
 import sys
 import unicodedata
 from pathlib import Path
+from urllib.parse import quote
 
 sys.stdout.reconfigure(encoding="utf-8")
 
@@ -11,6 +13,8 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 VAULT_ROOT = PROJECT_ROOT.parent
 OUT_DIR = PROJECT_ROOT / "public" / "vault-data"
 NOTES_OUT_DIR = OUT_DIR / "notes"
+ASSETS_OUT_DIR = OUT_DIR / "assets"
+IMAGE_EXTS = (".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg")
 
 # All curated university courses — STEM/CS/Law first, Lý luận chính trị at the end
 COURSES = [
@@ -400,6 +404,41 @@ def extract_practice_cards(note_record, body: str, resolve_fn):
 def main():
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     NOTES_OUT_DIR.mkdir(parents=True, exist_ok=True)
+    if ASSETS_OUT_DIR.exists():
+        shutil.rmtree(ASSETS_OUT_DIR)
+    ASSETS_OUT_DIR.mkdir(parents=True, exist_ok=True)
+
+    # Index all image assets across the vault (preferring Assets/ on basename collision)
+    img_by_rel = {}
+    img_by_name = {}
+    skip_asset_dirs = {".git", ".obsidian", ".trash", "study-hub", "node_modules", ".agents"}
+    for dp, dirnames, filenames in os.walk(VAULT_ROOT):
+        dirnames[:] = [d for d in dirnames if d not in skip_asset_dirs]
+        for fn in filenames:
+            if fn.lower().endswith(IMAGE_EXTS):
+                fp = Path(dp) / fn
+                rel = fp.relative_to(VAULT_ROOT).as_posix().lower()
+                img_by_rel[rel] = fp
+                key = fn.lower()
+                if key not in img_by_name or rel.startswith("assets/"):
+                    img_by_name[key] = fp
+
+    copied_images = {}
+
+    def stage_image(src_path: Path) -> str:
+        key = str(src_path.resolve()).lower()
+        if key in copied_images:
+            return copied_images[key]
+        dest_name = src_path.name
+        dest_path = ASSETS_OUT_DIR / dest_name
+        if dest_path.exists() and dest_path.stat().st_size != src_path.stat().st_size:
+            stem = slugify(src_path.parent.name) + "-" + src_path.stem
+            dest_name = f"{stem}{src_path.suffix}"
+            dest_path = ASSETS_OUT_DIR / dest_name
+        shutil.copy2(src_path, dest_path)
+        rel_url = "./vault-data/assets/" + quote(dest_name)
+        copied_images[key] = rel_url
+        return rel_url
 
     # First pass: collect all notes & build lookup tables for wikilink resolution
     notes = []
@@ -477,9 +516,27 @@ def main():
         if not path_part:
             return None, alias or target_raw
 
-        # Handle non-md files (pdf, images, mp4)
+        # Handle image embeds (.png, .jpg, .jpeg, .gif, .webp, .svg)
         lower_p = path_part.lower()
-        if any(lower_p.endswith(ext) for ext in (".pdf", ".mp4", ".srt", ".png", ".jpg", ".jpeg")):
+        if lower_p.endswith(IMAGE_EXTS):
+            norm_img = path_part.replace("\\", "/").lstrip("./")
+            while norm_img.startswith("../"):
+                norm_img = norm_img[3:]
+            img_hit = (
+                img_by_rel.get(norm_img.lower())
+                or img_by_rel.get((current_src_root + "/" + norm_img).lower())
+                or img_by_name.get(Path(norm_img).name.lower())
+            )
+            clean_alias = alias.strip() if alias else None
+            if clean_alias and re.fullmatch(r"\d+(?:x\d+)?", clean_alias):
+                clean_alias = None
+            alt_text = clean_alias or Path(norm_img).stem
+            if img_hit:
+                return f"img:{stage_image(img_hit)}", alt_text
+            return f"pdf:{Path(path_part).name}", f"🖼️ {Path(path_part).name}"
+
+        # Handle non-md binary files (pdf, mp4, srt)
+        if any(lower_p.endswith(ext) for ext in (".pdf", ".mp4", ".srt")):
             label = alias or Path(path_part).name
             return f"pdf:{label}", f"📄 {label}"
 
@@ -505,6 +562,8 @@ def main():
         def repl_normal(m):
             inner = m.group(1) or m.group(2)
             href, label = resolve_wikilink(inner, current_cid, current_src_root)
+            if href and href.startswith("img:"):
+                return f"![{label}]({href[4:]})"
             if href and href.startswith("pdf:"):
                 return f"`{label}`"
             if href:
