@@ -43,8 +43,54 @@ function slugifyHeading(raw: string): string {
     .toLowerCase();
 }
 
-function splitCallouts(markdown: string): Segment[] {
+function stripHtmlComments(markdown: string): string {
   const lines = markdown.split(/\r?\n/);
+  const out: string[] = [];
+  let inFence = false;
+  for (const line of lines) {
+    if (line.trim().startsWith('```')) {
+      inFence = !inFence;
+      out.push(line);
+      continue;
+    }
+    if (!inFence) {
+      const cleaned = line.replace(/<!--[\s\S]*?-->/g, '');
+      if (cleaned.trim() === '' && line.trim() !== '') continue;
+      out.push(cleaned);
+    } else {
+      out.push(line);
+    }
+  }
+  return out.join('\n');
+}
+
+function extractYouTubeEmbedUrl(src?: string): string | null {
+  if (!src) return null;
+  try {
+    const url = new URL(src);
+    const host = url.hostname.replace(/^www\./, '').toLowerCase();
+    let videoId: string | null = null;
+    if (host === 'youtu.be') {
+      videoId = url.pathname.split('/').filter(Boolean)[0] || null;
+    } else if (host === 'youtube.com' || host === 'm.youtube.com' || host === 'youtube-nocookie.com') {
+      if (url.pathname === '/watch') {
+        videoId = url.searchParams.get('v');
+      } else if (url.pathname.startsWith('/embed/') || url.pathname.startsWith('/shorts/')) {
+        videoId = url.pathname.split('/').filter(Boolean)[1] || null;
+      }
+    }
+    if (!videoId || !/^[a-zA-Z0-9_-]{6,20}$/.test(videoId)) return null;
+    const startRaw = url.searchParams.get('start') || url.searchParams.get('t');
+    const startSec = startRaw ? parseInt(startRaw.replace(/s$/i, ''), 10) : NaN;
+    const params = !Number.isNaN(startSec) && startSec > 0 ? `?start=${startSec}` : '';
+    return `https://www.youtube.com/embed/${videoId}${params}`;
+  } catch {
+    return null;
+  }
+}
+
+function splitCallouts(markdown: string): Segment[] {
+  const lines = stripHtmlComments(markdown).split(/\r?\n/);
   const segments: Segment[] = [];
   let buffer: string[] = [];
   let inFence = false;
@@ -183,6 +229,25 @@ function MarkdownChunk({
         h3: ({ children }) => {
           const id = slugifyHeading(String(children));
           return <h3 id={id}>{children}</h3>;
+        },
+        img: ({ src, alt }) => {
+          const embedUrl = extractYouTubeEmbedUrl(src);
+          if (embedUrl) {
+            return (
+              <span className="my-3 block aspect-video w-full overflow-hidden rounded-lg border border-[var(--border-subtle)] bg-black">
+                <iframe
+                  src={embedUrl}
+                  title={alt || 'YouTube video'}
+                  className="h-full w-full border-0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerPolicy="strict-origin-when-cross-origin"
+                  allowFullScreen
+                  loading="lazy"
+                />
+              </span>
+            );
+          }
+          return <img src={src} alt={alt || ''} className="max-w-full rounded-lg" loading="lazy" />;
         },
         a: ({ href, children }) => {
           const isInternal = href?.startsWith('#/note/');
