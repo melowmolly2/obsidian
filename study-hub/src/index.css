@@ -1,72 +1,178 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *, [data-theme="dark"], [data-theme="dark"] *));
 @import "katex/dist/katex.min.css";
 
+/* ==========================================================================
+   Unified Design System — Phạm Thiên Minh (melowmolly2.github.io)
+   Clean, technical, dark-first terminal developer aesthetic
+   ========================================================================== */
+
 @layer base {
-  :root {
-    --bg-page: #faf8f4;
-    --bg-surface: #ffffff;
-    --bg-muted: #f2efe8;
-    --text-main: #1b1d21;
-    --text-muted: #5a606b;
-    --border-subtle: #e5e0d5;
-    --accent-brand: #0f766e;
+  :root,
+  [data-theme="dark"] {
+    color-scheme: dark;
+    --bg-base: #0a0e14;
+    --bg-surface: #0f1520;
+    --bg-elevated: #151e2d;
+    --bg-code: #0c1119;
+    --border-subtle: #1e2a3a;
+    --border-strong: #2e4159;
+
+    --text-primary: #e6edf3;
+    --text-secondary: #9fb0c3;
+    --text-muted: #768a9e;
+
+    --accent: #58a6ff;
+    --accent-hover: #79b8ff;
+    --accent-soft: rgba(88, 166, 255, 0.12);
+    --accent-border: rgba(88, 166, 255, 0.38);
+    --accent-contrast: #06111f;
+
+    --cyan: #56d4dd;
+    --green: #3fb950;
+    --amber: #d29922;
+    --purple: #b392f0;
+    --grid-line: rgba(88, 166, 255, 0.045);
+
+    /* Legacy Study Hub variable aliases */
+    --bg-page: var(--bg-base);
+    --bg-muted: var(--bg-elevated);
+    --text-main: var(--text-primary);
+    --accent-brand: var(--accent);
   }
 
-  .dark {
-    --bg-page: #0d1117;
-    --bg-surface: #151b23;
-    --bg-muted: #1d2530;
-    --text-main: #e6edf3;
-    --text-muted: #939da8;
-    --border-subtle: #27313d;
-    --accent-brand: #2dd4bf;
+  [data-theme="light"] {
+    color-scheme: light;
+    --bg-base: #f6f8fb;
+    --bg-surface: #ffffff;
+    --bg-elevated: #edf2f8;
+    --bg-code: #f0f4f9;
+    --border-subtle: #d5dfec;
+    --border-strong: #b4c4d8;
+
+    --text-primary: #0f172a;
+    --text-secondary: #334155;
+    --text-muted: #516277;
+
+    --accent: #0969da;
+    --accent-hover: #0550ae;
+    --accent-soft: rgba(9, 105, 218, 0.09);
+    --accent-border: rgba(9, 105, 218, 0.32);
+    --accent-contrast: #ffffff;
+
+    --cyan: #0b7a85;
+    --green: #1a7f37;
+    --amber: #9a6700;
+    --purple: #6639ba;
+    --grid-line: rgba(9, 105, 218, 0.05);
+
+    /* Legacy Study Hub variable aliases */
+    --bg-page: var(--bg-base);
+    --bg-muted: var(--bg-elevated);
+    --text-main: var(--text-primary);
+    --accent-brand: var(--accent);
   }
 
   html {
-    font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
-    background-color: var(--bg-page);
-    color: var(--text-main);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--bg-base);
+    color: var(--text-primary);
     scroll-behavior: smooth;
   }
 
-  code, pre {
-    font-family: 'JetBrains Mono', ui-monospace, monospace;
+  body {
+    background-color: var(--bg-base);
+    color: var(--text-primary);
+    background-image:
+      linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+    background-size: 40px 40px;
+    background-position: top center;
+  }
+
+  code,
+  pre,
+  kbd,
+  .font-mono {
+    font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace;
   }
 }
 
 .font-editorial {
-  font-family: 'Newsreader', 'Be Vietnam Pro', Georgia, serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  letter-spacing: -0.025em;
+}
+
+/* Terminal Brand Prompt (matching melowmolly2.github.io) */
+.brand-prompt {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.12rem;
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  white-space: nowrap;
+}
+
+.prompt-user {
+  color: var(--accent);
+}
+
+.prompt-sep {
+  color: var(--text-muted);
+}
+
+.prompt-path {
+  color: var(--cyan);
+}
+
+.prompt-cursor {
+  display: inline-block;
+  width: 0.5rem;
+  height: 1.05em;
+  margin-left: 0.22rem;
+  background-color: var(--accent);
+  vertical-align: -0.15em;
+  opacity: 0.85;
+  animation: blink-cursor 1.3s steps(2, start) infinite;
+}
+
+@keyframes blink-cursor {
+  to {
+    opacity: 0;
+  }
 }
 
 /* Prose refinement for academic Obsidian notes */
 .obsidian-prose {
-  font-size: 1rem;
+  font-size: 0.985rem;
   line-height: 1.75;
-  color: var(--text-main);
+  color: var(--text-primary);
 }
 
 .obsidian-prose h1 {
-  font-family: 'Newsreader', 'Be Vietnam Pro', Georgia, serif;
-  font-size: 2rem;
+  font-size: 1.9rem;
   font-weight: 700;
   line-height: 1.25;
   margin-top: 0.25rem;
   margin-bottom: 1.25rem;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.025em;
 }
 
 .obsidian-prose h2 {
-  font-size: 1.375rem;
+  font-size: 1.35rem;
   font-weight: 700;
   line-height: 1.35;
   margin-top: 2rem;
   margin-bottom: 0.85rem;
   padding-bottom: 0.4rem;
   border-bottom: 1px solid var(--border-subtle);
+  letter-spacing: -0.015em;
 }
 
 .obsidian-prose h3 {
-  font-size: 1.125rem;
+  font-size: 1.1rem;
   font-weight: 600;
   margin-top: 1.5rem;
   margin-bottom: 0.6rem;
@@ -94,21 +200,21 @@
 }
 
 .obsidian-prose a {
-  color: var(--accent-brand);
+  color: var(--accent);
   font-weight: 500;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 
 .obsidian-prose a:hover {
-  opacity: 0.82;
+  color: var(--accent-hover);
 }
 
 .obsidian-prose table {
   width: 100%;
   border-collapse: collapse;
   margin: 1.15rem 0;
-  font-size: 0.92rem;
+  font-size: 0.9rem;
   display: block;
   overflow-x: auto;
 }
@@ -122,35 +228,37 @@
 }
 
 .obsidian-prose th {
-  background-color: var(--bg-muted);
+  background-color: var(--bg-elevated);
   font-weight: 600;
 }
 
 .obsidian-prose pre {
-  background-color: #161b22;
-  color: #e6edf3;
-  border-radius: 0.75rem;
-  padding: 1rem 1.15rem;
+  background-color: var(--bg-code);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 6px;
+  padding: 0.95rem 1.1rem;
   overflow-x: auto;
   margin: 1rem 0;
-  font-size: 0.875rem;
+  font-size: 0.86rem;
   line-height: 1.6;
 }
 
 .obsidian-prose :not(pre) > code {
-  background-color: var(--bg-muted);
-  padding: 0.14rem 0.4rem;
-  border-radius: 0.35rem;
-  font-size: 0.88em;
+  background-color: var(--bg-code);
+  border: 1px solid var(--border-subtle);
+  padding: 0.1rem 0.38rem;
+  border-radius: 4px;
+  font-size: 0.87em;
 }
 
 .obsidian-prose blockquote {
-  border-left: 3px solid var(--accent-brand);
-  padding: 0.25rem 1rem;
+  border-left: 3px solid var(--accent);
+  padding: 0.35rem 1rem;
   margin: 0.9rem 0;
-  color: var(--text-muted);
-  background-color: color-mix(in srgb, var(--bg-muted) 55%, transparent);
-  border-radius: 0 0.5rem 0.5rem 0;
+  color: var(--text-secondary);
+  background-color: var(--accent-soft);
+  border-radius: 0 6px 6px 0;
 }
 
 .obsidian-prose hr {
@@ -172,12 +280,12 @@
 }
 
 .obsidian-highlight {
-  background-color: rgba(250, 204, 21, 0.35);
+  background-color: rgba(210, 153, 34, 0.28);
   color: inherit;
   padding: 0.05rem 0.25rem;
-  border-radius: 0.25rem;
+  border-radius: 4px;
 }
 
-.dark .obsidian-highlight {
-  background-color: rgba(250, 204, 21, 0.22);
+[data-theme="dark"] .obsidian-highlight {
+  background-color: rgba(210, 153, 34, 0.22);
 }

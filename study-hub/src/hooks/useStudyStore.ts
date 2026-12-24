@@ -10,9 +10,10 @@ interface StudyState {
 }
 
 const STORAGE_KEY = 'uet_obsidian_study_hub_v1';
+const SHARED_THEME_KEY = 'melowmolly_theme';
 
 const DEFAULT_STATE: StudyState = {
-  dark: false,
+  dark: true,
   completedNotes: {},
   quizBestScores: {},
   cardStatus: {},
@@ -21,21 +22,28 @@ const DEFAULT_STATE: StudyState = {
 export function useStudyStore() {
   const [state, setState] = useState<StudyState>(() => {
     try {
+      const sharedTheme = localStorage.getItem(SHARED_THEME_KEY);
       const raw = localStorage.getItem(STORAGE_KEY);
-      if (!raw) return DEFAULT_STATE;
-      return { ...DEFAULT_STATE, ...JSON.parse(raw) };
+      const parsed = raw ? { ...DEFAULT_STATE, ...JSON.parse(raw) } : { ...DEFAULT_STATE };
+      if (sharedTheme === 'light' || sharedTheme === 'dark') {
+        parsed.dark = sharedTheme === 'dark';
+      }
+      return parsed;
     } catch {
       return DEFAULT_STATE;
     }
   });
 
   useEffect(() => {
+    const theme = state.dark ? 'dark' : 'light';
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      localStorage.setItem(SHARED_THEME_KEY, theme);
     } catch {
       // Ignore storage quota errors
     }
     const root = document.documentElement;
+    root.setAttribute('data-theme', theme);
     if (state.dark) root.classList.add('dark');
     else root.classList.remove('dark');
   }, [state]);

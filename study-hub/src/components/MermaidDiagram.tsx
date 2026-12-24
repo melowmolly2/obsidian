@@ -17,7 +17,7 @@ export function MermaidDiagram({ chart, dark }: MermaidDiagramProps) {
       startOnLoad: false,
       theme: dark ? 'dark' : 'neutral',
       securityLevel: 'loose',
-      fontFamily: 'Be Vietnam Pro, sans-serif',
+      fontFamily: 'Inter, sans-serif',
     });
 
     mermaid

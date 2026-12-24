@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" rx="16" fill="#0f766e" />
-  <path d="M32 16L10 26.5L32 37L54 26.5L32 16Z" fill="#ffffff" />
-  <path d="M18 32.5V43C18 46.5 24.3 49.5 32 49.5C39.7 49.5 46 46.5 46 43V32.5L32 39.2L18 32.5Z" fill="#ccfbf1" />
-  <path d="M51 28V41" stroke="#ffffff" stroke-width="3" stroke-linecap="round" />
-  <circle cx="51" cy="43" r="2.5" fill="#99f6e4" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="minh@cachyos terminal icon">
+  <rect width="64" height="64" rx="12" fill="#0a0e14" />
+  <rect x="2" y="2" width="60" height="60" rx="10" fill="none" stroke="#1e2a3a" stroke-width="2" />
+  <path d="M16 22 L28 32 L16 42" fill="none" stroke="#58a6ff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="33" y="38" width="16" height="4.5" rx="2" fill="#56d4dd" />
 </svg>

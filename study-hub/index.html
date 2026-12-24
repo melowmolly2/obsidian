@@ -1,31 +1,40 @@
 <!doctype html>
-<html lang="vi">
+<html lang="vi" data-theme="dark" class="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>VNU-UET Study Hub — Kho Học Liệu Từ Obsidian</title>
+    <title>Obsidian Study Hub (/obsidian) — Phạm Thiên Minh (melowmolly)</title>
     <meta
       name="description"
-      content="Kho học liệu đại học đồng bộ từ Obsidian Vault với đầy đủ công thức LaTeX, sơ đồ Mermaid, hình ảnh trực quan và bài tập luyện tập tương tác."
+      content="Kho học liệu đại học VNU-UET đồng bộ từ Obsidian Vault của Phạm Thiên Minh (melowmolly): Toán, AI, Mạng máy tính, DSA, CSDL, Java OOP với LaTeX, Mermaid và bài tập tương tác."
     />
-    <meta name="theme-color" content="#0f766e" />
+    <meta name="theme-color" content="#0a0e14" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="VNU-UET Study Hub — Kho Học Liệu Từ Obsidian" />
+    <meta property="og:site_name" content="Phạm Thiên Minh — melowmolly" />
+    <meta property="og:title" content="Obsidian Study Hub (/obsidian) — Phạm Thiên Minh" />
     <meta
       property="og:description"
-      content="Kho học liệu 20 môn học đại học đồng bộ từ Obsidian Vault: Toán, AI, Mạng máy tính, DSA, CSDL, Java OOP và chế độ luyện tập tự chấm điểm."
+      content="Kho học liệu 20 môn học đại học đồng bộ từ Obsidian Vault với LaTeX, Mermaid, hình ảnh trực quan và chế độ luyện tập tự chấm điểm."
     />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <script>
-      try {
-        var s = JSON.parse(localStorage.getItem('uet_obsidian_study_hub_v1') || '{}');
-        if (s && s.dark) document.documentElement.classList.add('dark');
-      } catch (e) {}
+      (function () {
+        try {
+          var t = localStorage.getItem('melowmolly_theme');
+          if (t !== 'light' && t !== 'dark') {
+            var legacy = JSON.parse(localStorage.getItem('uet_obsidian_study_hub_v1') || '{}');
+            t = legacy && legacy.dark === false ? 'light' : 'dark';
+          }
+          document.documentElement.setAttribute('data-theme', t);
+          if (t === 'dark') document.documentElement.classList.add('dark');
+          else document.documentElement.classList.remove('dark');
+        } catch (e) {}
+      })();
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
   </head>
