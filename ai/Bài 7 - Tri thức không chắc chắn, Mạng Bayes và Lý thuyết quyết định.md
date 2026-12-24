@@ -127,6 +127,13 @@ Trạng thái ẩn $X_t$ chỉ phụ thuộc $X_{t-1}$ (**Giả thiết Markov b
 | **3. Smoothing (Làm trơn):** $P(X_k \mid e_{1:t})$ | Ước lượng quá khứ ($0 \le k < t$) | Forward–Backward algorithm: $\alpha \, \mathbf{f}_{1:k} \odot \mathbf{b}_{k+1:t}$ |
 | **4. Most Likely Explanation:** $\arg\max_{x_{1:t}} P(x_{1:t} \mid e_{1:t})$ | Tìm **chuỗi trạng thái có xác suất cao nhất** | **Thuật toán Viterbi** (Quy hoạch động: thay $\sum$ bằng $\max$) |
 
+- **Particle Filtering (Lọc hạt — Suy diễn xấp xỉ cho HMM):**
+  - Khi không gian trạng thái $|\mathcal{X}|$ rất lớn (ví dụ định vị robot hoặc bài toán *Ghostbusters* trong CS 188), thuật toán Forward chính xác tốn $O(|\mathcal{X}|^2)$ mỗi bước trở nên quá chậm.
+  - Thay vì lưu toàn bộ phân phối $P(X_t \mid e_{1:t})$, ta biểu diễn niềm tin bằng một **tập $N$ hạt (particles)** $\{x_t^{(1)}, \dots, x_t^{(N)}\}$ (với $N \ll |\mathcal{X}|$); phân phối xấp xỉ chính là tần suất xuất hiện của các hạt.
+  - **Chu trình 3 bước tại mỗi thời điểm $t$:**
+    1. **Elapse Time (Lan truyền trạng thái):** đẩy từng hạt sang bước kế tiếp bằng cách lấy mẫu từ mô hình chuyển $x_t^{(i)} \sim P(X_t \mid x_{t-1}^{(i)})$.
+    2. **Weight by Observation (Gán trọng số theo bằng chứng $e_t$):** gán trọng số $w^{(i)} = P(e_t \mid x_t^{(i)})$ cho từng hạt *(nếu tổng trọng số bằng $0$, khởi tạo lại tập hạt đều trên không gian trạng thái để tránh suy biến)*.
+    3. **Resampling (Lấy mẫu lại):** rút lại đúng $N$ hạt mới (có hoàn lại) từ tập hạt hiện tại với xác suất tỷ lệ thuận với $w^{(i)}$ $\implies$ các hạt ở vùng phù hợp với quan sát $e_t$ được nhân bản, vùng sai bị loại bỏ.
 - **Kalman Filter:** tổng quát hóa HMM sang không gian trạng thái **liên tục** với nhiễu phân phối **Gaussian** tuyến tính.
 - **Dynamic Bayesian Network (DBN):** tổng quát hóa HMM khi trạng thái ở bước $t$ được biểu diễn *Factored* bằng nhiều biến ngẫu nhiên thay vì 1 biến đơn lẻ.
 

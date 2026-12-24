@@ -106,8 +106,16 @@ Xây dựng cây theo chiến lược tham lam **chia để trị**: chọn thu�
 - **Chống Overfitting cho cây:** **$\chi^2$-Pruning / Cost-complexity pruning** (cắt tỉa cành không đóng góp ý nghĩa thống kê), giới hạn độ sâu `max_depth`.
 
 ### 2.2. Mô hình tuyến tính, k-NN, SVM & Ensemble
+- **Perceptron (Phân lớp tuyến tính trực tuyến — Binary & Multi-Class):**
+  - *Binary Perceptron ($y \in \{-1, +1\}$):* dự đoán $\hat{y} = \operatorname{sign}(\mathbf{w}^\top \mathbf{f}(x))$. Nếu đoán đúng thì giữ nguyên; nếu đoán sai ($\hat{y} \ne y^*$), cập nhật trọng số:
+    $$\mathbf{w} \leftarrow \mathbf{w} + y^* \, \mathbf{f}(x)$$
+  - *Multi-Class Perceptron:* mỗi lớp $y$ giữ một vector trọng số $\mathbf{w}_y$; dự đoán $\hat{y} = \arg\max_y \mathbf{w}_y^\top \mathbf{f}(x)$. Khi đoán sai ($\hat{y} \ne y^*$), cộng đặc trưng cho lớp đúng và trừ ở lớp đoán nhầm:
+    $$\mathbf{w}_{y^*} \leftarrow \mathbf{w}_{y^*} + \mathbf{f}(x), \qquad \mathbf{w}_{\hat{y}} \leftarrow \mathbf{w}_{\hat{y}} - \mathbf{f}(x)$$
+  - *Tính chất & hạn chế:* chắc chắn hội tụ sau hữu hạn bước nếu dữ liệu **tách được tuyến tính** (*linearly separable*); nhưng sẽ dao động không dừng (*thrashing*) nếu dữ liệu nhiễu/không tách tuyến tính và chỉ dừng ở biên bất kỳ (không tối ưu hóa margin như SVM, không trả về xác suất như Logistic Regression).
 - **Linear Regression:** $\hat{y} = \mathbf{w}^\top \mathbf{x} + b$, tối thiểu hóa MSE $\sum (y_i - \hat{y}_i)^2$ (nghiệm giải tích Normal Equation hoặc **Gradient Descent**: $\mathbf{w} \leftarrow \mathbf{w} - \eta \nabla_{\mathbf{w}} \text{Loss}$).
-- **Logistic Regression (Phân lớp nhị phân):** $\hat{p} = \sigma(\mathbf{w}^\top \mathbf{x} + b) = \dfrac{1}{1 + e^{-(\mathbf{w}^\top \mathbf{x} + b)}}$, tối thiểu hóa **Binary Cross-Entropy**.
+- **Logistic Regression (Nhị phân & Đa lớp Softmax):**
+  - *Nhị phân:* $\hat{p} = \sigma(\mathbf{w}^\top \mathbf{x} + b) = \dfrac{1}{1 + e^{-(\mathbf{w}^\top \mathbf{x} + b)}}$, tối thiểu hóa **Binary Cross-Entropy**.
+  - *Đa lớp (Multi-Class / Softmax Regression):* $P(y = k \mid \mathbf{x}) = \dfrac{e^{\mathbf{w}_k^\top \mathbf{x}}}{\sum_j e^{\mathbf{w}_j^\top \mathbf{x}}}$, tối thiểu hóa **Categorical Cross-Entropy** (vừa trả về phân phối xác suất chuẩn hóa vừa có bài toán tối ưu lồi).
 - **$k$-Nearest Neighbors ($k$-NN):** học lười (*non-parametric / lazy learning*), phân lớp theo đa số $k$ điểm gần nhất (nhạy cảm với thang đo $\to$ cần chuẩn hóa đặc trưng và chịu lời nguyền số chiều *Curse of Dimensionality*).
 - **Support Vector Machine (SVM):** tìm siêu phẳng tối đa hóa **biên (margin)** $\dfrac{2}{\|\mathbf{w}\|}$ giữa các lớp; kết hợp **Kernel Trick** ($K(\mathbf{x}_i, \mathbf{x}_j) = \phi(\mathbf{x}_i)^\top \phi(\mathbf{x}_j)$, như RBF / Polynomial) để phân tách phi tuyến.
 - **Ensemble Learning (Học kết hợp):**
@@ -275,7 +283,12 @@ $$
   - **$\varepsilon$-greedy:** xác suất $\varepsilon$ chọn ngẫu nhiên, $1-\varepsilon$ chọn $\arg\max_a Q(s, a)$.
   - **Exploration function $f(u, n)$:** cộng thưởng khám phá cho cặp $(s, a)$ ít lần thử $n < N_e$.
 - **Mở rộng quy mô lớn:**
-  - **Function Approximation & Deep Q-Network (DQN):** xấp xỉ $Q_\theta(s, a)$ bằng mạng nơ-ron (kèm Experience Replay & Target Network).
+  - **Feature-Based Approximate Q-Learning (Xấp xỉ tuyến tính theo đặc trưng):** Thay vì lưu bảng $Q(s, a)$ cho từng trạng thái, biểu diễn $Q$ là tổ hợp tuyến tính của $n$ hàm đặc trưng $f_i(s, a)$:
+    $$Q_{\mathbf{w}}(s, a) = \sum_{i=1}^n w_i f_i(s, a)$$
+    Với mỗi trải nghiệm $(s, a, r, s')$, tính sai số TD và cập nhật từng trọng số (bản chất là bước Gradient Descent trên $\frac{1}{2}\text{difference}^2$):
+    $$\text{difference} = \Big(r + \gamma \max_{a'} Q_{\mathbf{w}}(s', a')\Big) - Q_{\mathbf{w}}(s, a), \qquad w_i \leftarrow w_i + \alpha \cdot \text{difference} \cdot f_i(s, a)$$
+    *(Giúp tổng quát hóa kiến thức sang các trạng thái chưa từng gặp chỉ với vài chục trọng số thay vì hàng triệu trạng thái!)*
+  - **Deep Q-Network (DQN):** thay xấp xỉ tuyến tính bằng mạng nơ-ron $Q_\theta(s, a)$ (kèm Experience Replay & Target Network).
   - **Policy Search / Policy Gradient (REINFORCE / PPO):** tối ưu trực tiếp tham số $\theta$ của chính sách $\pi_\theta(a \mid s)$ theo kỳ vọng thưởng (xử lý được không gian hành động liên tục).
   - **Inverse Reinforcement Learning (IRL):** quan sát chuyên gia hành động để *suy ngược ra hàm phần thưởng $R$* mà chuyên gia đang tối ưu!
 

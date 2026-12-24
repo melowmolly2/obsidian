@@ -137,14 +137,19 @@ $$
   - *Quiescence Search* (tìm kiếm yên tĩnh — giải quyết *Horizon Effect* bằng cách không dừng ở thế đang ăn quân dở).
   - *Forward Pruning & Null-Move Pruning:* cắt tỉa sớm các nhánh có vẻ quá yếu ngay từ đầu; với *Null-Move*, giả sử ta "bỏ lượt" (không đi) rồi tìm kiếm nông hơn — nếu đối thủ đi hai nước liên tiếp vẫn không thể kéo giá trị xuống dưới $\beta$, ta cắt tỉa nhánh hiện tại *(lưu ý tránh dùng trong thế cờ tàn dễ dính Zugzwang)*.
 
-### 4. Trò chơi ngẫu nhiên (Stochastic Games) — Expectiminimax
-Với trò chơi có xúc xắc (Backgammon): thêm **nút Ngẫu nhiên (CHANCE)** xen giữa các lượt MAX/MIN. Giá trị nút CHANCE là **kỳ vọng**:
+### 4. Trò chơi ngẫu nhiên (Expectimax / Expectiminimax) & Trò chơi tổng quát (General Games)
+- **Expectimax & Expectiminimax:** Với trò chơi có yếu tố ngẫu nhiên (xúc xắc trong Backgammon) hoặc đối thủ không tối ưu/hành động theo phân phối xác suất (Expectimax — chỉ gồm nút MAX và CHANCE): thêm **nút Ngẫu nhiên (CHANCE)** xen giữa các lượt. Giá trị nút CHANCE là **kỳ vọng**:
 
 $$
 \text{Expectiminimax}(s) = \sum_{r} P(r) \cdot \text{Expectiminimax}(\text{Result}(s, r))
 $$
 
-*(Lưu ý: $\alpha$-$\beta$ chuẩn không cắt trực tiếp được qua nút CHANCE trừ khi biết trước giới hạn chặt $[U_{\min}, U_{\max}]$ của hàm utility).*
+*(Lưu ý: $\alpha$-$\beta$ chuẩn không cắt trực tiếp được qua nút CHANCE trừ khi biết trước giới hạn chặt $[U_{\min}, U_{\max}]$ của hàm utility; ngoài ra Expectimax **nhạy cảm với biến đổi phi tuyến của hàm utility**, khác với Minimax chỉ cần thứ tự tương đối).*
+- **Trò chơi tổng quát nhiều người chơi (General Games — Non-zero-sum / Multi-agent):**
+  - Tổng quát hóa Minimax khi có $k \ge 2$ người chơi và tổng điểm **không nhất thiết bằng 0** (không còn thuần đối kháng).
+  - Mỗi trạng thái lá lưu một **vector lợi ích** $\mathbf{u} = (u_1, u_2, \dots, u_k)$ thay vì một số vô hướng.
+  - Tại lượt của người chơi $i$, tác nhân chọn nhánh con tối đa hóa thành phần $u_i$ của chính mình (cả vector của nhánh đó được truyền ngược lên trên).
+  - *Hệ quả:* có thể tự nhiên xuất hiện hành vi **hợp tác hoặc liên minh tạm thời** giữa các tác nhân; và **không áp dụng được cắt tỉa $\alpha$-$\beta$** vì lợi ích của người chơi này tăng không đồng nghĩa lợi ích của người kia giảm.
 
 ### 5. Monte Carlo Tree Search (MCTS) & UCT
 Giải pháp thay thế Minimax cho trò chơi có **nhân tố rẽ nhánh cực lớn** (Cờ vây Go $b \approx 250$) hoặc khó viết hàm đánh giá tĩnh $\text{Eval}(s)$:
