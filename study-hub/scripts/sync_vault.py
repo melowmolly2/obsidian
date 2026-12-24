@@ -355,7 +355,12 @@ def extract_practice_cards(note_record, body: str, resolve_fn):
         })
 
     # Pattern 1: Bài tập tiêu biểu & Olympic Pattern-Ex ("### Bài X ... \n ... \n > [!success|hint]- ...")
-    if "bài tập tiêu biểu" in fname_low or note_record["filename"].startswith("Pattern-Ex-"):
+    is_featured_ex = (
+        "bài tập tiêu biểu" in fname_low
+        or "bài tập tiêu biểu" in ntitle.lower()
+        or "bài tập tuần" in fname_low
+    )
+    if is_featured_ex or note_record["filename"].startswith("Pattern-Ex-"):
         sections = re.split(r"(?=^###\s+Bài\s+\d+)", body, flags=re.MULTILINE)
         for sec in sections:
             m = re.match(r"^###\s+(Bài\s+\d+[^\n]*)\n([\s\S]+)$", sec.strip())
@@ -373,7 +378,7 @@ def extract_practice_cards(note_record, body: str, resolve_fn):
                 ans_lines = [re.sub(r"^>\s?", "", l) for l in ans_match.group(1).splitlines()]
                 answer_md = "\n".join(ans_lines).strip()
                 add_card(f"{cid}:{nid}:{slugify(title)}", title, prompt_md, answer_md, bool(answer_md))
-            elif "bài tập tiêu biểu" in fname_low and len(rest) > 60:
+            elif is_featured_ex and len(rest) > 60:
                 # Vật lý đại cương weekly worked examples ("### Bài X: ... \n **Dạng:** ... \n <derivation>")
                 rest_clean = re.split(r"\n##\s+|\n---\s*\n", rest, maxsplit=1)[0].strip()
                 lines = [l for l in rest_clean.splitlines() if l.strip()]
@@ -471,6 +476,29 @@ def extract_practice_cards(note_record, body: str, resolve_fn):
             q_head = m.group(1).strip()
             a_body = m.group(2).strip()
             add_card(f"{cid}:{nid}:essay{idx}", q_head, q_head, a_body, True)
+
+    # Pattern 8: Sample exam notes ("Đề thi mẫu" with "## Bài N ...")
+    if not cards and "đề thi mẫu" in fname_low:
+        sections = re.split(r"(?=^##\s+Bài\s+\d+)", body, flags=re.MULTILINE)
+        for idx, sec in enumerate(sections, 1):
+            m = re.match(r"^##\s+(Bài\s+\d+[^\n]*)\n([\s\S]+)$", sec.strip())
+            if not m:
+                continue
+            title = m.group(1).strip()
+            rest = m.group(2).strip()
+            ans_split = re.search(r"^###\s+Bài làm:?\s*$", rest, flags=re.MULTILINE)
+            if ans_split:
+                p_md = rest[: ans_split.start()].strip()
+                a_md = rest[ans_split.end():].strip()
+                add_card(f"{cid}:{nid}:exam{idx}", f"{title} — {ntitle}", p_md, a_md, bool(a_md))
+            else:
+                add_card(
+                    f"{cid}:{nid}:exam{idx}",
+                    f"{title} — {ntitle}",
+                    rest,
+                    f"Đề luyện tự giải — xem đầy đủ ngữ cảnh và ghi chú trong bài **[{ntitle}](#/note/{cid}/{nid})**.",
+                    False,
+                )
 
     return cards
 
