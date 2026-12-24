@@ -153,11 +153,22 @@ export function App() {
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
         e.preventDefault();
         setSearchOpen((v) => !v);
+        return;
+      }
+      if (route.view !== 'note' || e.ctrlKey || e.metaKey || e.altKey) return;
+      const tag = (e.target as HTMLElement | null)?.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+      if (e.key === '[') {
+        e.preventDefault();
+        toggleDesktopSidebar();
+      } else if (e.key === ']') {
+        e.preventDefault();
+        toggleDesktopToc();
       }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, []);
+  }, [route.view, toggleDesktopSidebar, toggleDesktopToc]);
 
   const navigateHome = useCallback(() => {
     window.location.hash = '#/';
@@ -554,7 +565,9 @@ export function App() {
           <aside
             className={`${
               sidebarOpen ? 'fixed top-[62px] bottom-0 left-0 z-40 w-80 shadow-2xl pt-4' : 'hidden'
-            } lg:block lg:w-76 shrink-0 border-r border-[var(--border-subtle)] bg-[var(--bg-surface)] lg:bg-[var(--bg-base)]/60 overflow-y-auto max-h-[calc(100vh-62px)] lg:sticky lg:top-[62px] p-4`}
+            } ${
+              desktopSidebarHidden ? 'lg:hidden' : 'lg:block'
+            } lg:w-76 shrink-0 border-r border-[var(--border-subtle)] bg-[var(--bg-surface)] lg:bg-[var(--bg-base)]/60 overflow-y-auto max-h-[calc(100vh-62px)] lg:sticky lg:top-[62px] p-4`}
           >
             {activeCourse && (
               <>
@@ -638,10 +651,23 @@ export function App() {
                 </button>
               </div>
             ) : (
-              <div className="max-w-3xl mx-auto">
+              <div className={`${desktopSidebarHidden ? 'max-w-4xl' : 'max-w-3xl'} mx-auto transition-all`}>
                 {/* Meta bar */}
                 <div className="flex flex-wrap items-center justify-between gap-3 mb-5 pb-4 border-b border-[var(--border-subtle)]">
                   <div className="flex flex-wrap items-center gap-2 text-xs font-mono">
+                    <button
+                      onClick={toggleDesktopSidebar}
+                      className="hidden lg:inline-flex items-center gap-1.5 px-2 py-1 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:border-[var(--border-strong)] cursor-pointer transition-colors"
+                      title={desktopSidebarHidden ? 'Hiện mục lục môn học ([)' : 'Ẩn mục lục môn học ([)'}
+                      aria-label={desktopSidebarHidden ? 'Hiện mục lục môn học' : 'Ẩn mục lục môn học'}
+                    >
+                      {desktopSidebarHidden ? (
+                        <PanelLeftOpen className="w-3.5 h-3.5" />
+                      ) : (
+                        <PanelLeftClose className="w-3.5 h-3.5" />
+                      )}
+                      <span>{desktopSidebarHidden ? 'sidebar' : 'hide'}</span>
+                    </button>
                     <span className="px-2 py-0.5 rounded bg-[var(--accent-soft)] text-[var(--accent)] border border-[var(--accent-border)]">
                       {activeNote.courseTitle}
                     </span>
@@ -653,26 +679,44 @@ export function App() {
                     </span>
                   </div>
 
-                  <button
-                    onClick={() => toggleNoteDone(activeNote.courseId, activeNote.id)}
-                    className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-mono font-medium border cursor-pointer transition-colors ${
-                      isNoteDone(activeNote.courseId, activeNote.id)
-                        ? 'bg-emerald-500/12 border-emerald-500/40 text-emerald-700 dark:text-emerald-300'
-                        : 'border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:border-[var(--border-strong)]'
-                    }`}
-                  >
-                    {isNoteDone(activeNote.courseId, activeNote.id) ? (
-                      <>
-                        <CheckCircle2 className="w-3.5 h-3.5" />
-                        done
-                      </>
-                    ) : (
-                      <>
-                        <Circle className="w-3.5 h-3.5" />
-                        mark done
-                      </>
+                  <div className="flex items-center gap-1.5">
+                    {activeNote.headings.length > 0 && (
+                      <button
+                        onClick={toggleDesktopToc}
+                        className="hidden xl:inline-flex items-center gap-1 px-2 py-1.5 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-surface)] text-xs font-mono text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:border-[var(--border-strong)] cursor-pointer transition-colors"
+                        title={desktopTocHidden ? 'Hiện mục lục bài (])' : 'Ẩn mục lục bài (])'}
+                        aria-label={desktopTocHidden ? 'Hiện mục lục bài' : 'Ẩn mục lục bài'}
+                      >
+                        {desktopTocHidden ? (
+                          <PanelRightOpen className="w-3.5 h-3.5" />
+                        ) : (
+                          <PanelRightClose className="w-3.5 h-3.5" />
+                        )}
+                        <span>toc</span>
+                      </button>
                     )}
-                  </button>
+
+                    <button
+                      onClick={() => toggleNoteDone(activeNote.courseId, activeNote.id)}
+                      className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-mono font-medium border cursor-pointer transition-colors ${
+                        isNoteDone(activeNote.courseId, activeNote.id)
+                          ? 'bg-emerald-500/12 border-emerald-500/40 text-emerald-700 dark:text-emerald-300'
+                          : 'border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:border-[var(--border-strong)]'
+                      }`}
+                    >
+                      {isNoteDone(activeNote.courseId, activeNote.id) ? (
+                        <>
+                          <CheckCircle2 className="w-3.5 h-3.5" />
+                          done
+                        </>
+                      ) : (
+                        <>
+                          <Circle className="w-3.5 h-3.5" />
+                          mark done
+                        </>
+                      )}
+                    </button>
+                  </div>
                 </div>
 
                 {/* Article body */}
@@ -718,7 +762,7 @@ export function App() {
           </main>
 
           {/* Right TOC Rail */}
-          {activeNote && activeNote.headings.length > 0 && (
+          {activeNote && activeNote.headings.length > 0 && !desktopTocHidden && (
             <aside className="hidden xl:block w-64 shrink-0 p-5 sticky top-[62px] max-h-[calc(100vh-62px)] overflow-y-auto">
               <div className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[var(--text-muted)] mb-3">
                 On this page
