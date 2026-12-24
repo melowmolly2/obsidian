@@ -4,6 +4,7 @@ import re
 import shutil
 import sys
 import unicodedata
+from datetime import datetime
 from pathlib import Path
 from urllib.parse import quote, unquote
 
@@ -688,7 +689,7 @@ def main():
         })
 
     catalog = {
-        "generatedAt": "2026-12-22",
+        "generatedAt": datetime.now().strftime("%Y-%m-%d"),
         "excludedCategories": [],
         "totalNotes": len(notes),
         "totalPracticeCards": len(practice_cards),

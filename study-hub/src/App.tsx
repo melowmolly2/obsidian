@@ -65,10 +65,12 @@ const KIND_LABELS: Record<NoteSummary['kind'], string> = {
 
 export function App() {
   const [catalog, setCatalog] = useState<VaultCatalog | null>(null);
+  const [catalogError, setCatalogError] = useState<string | null>(null);
   const [vaultCards, setVaultCards] = useState<VaultPracticeCard[]>([]);
   const [route, setRoute] = useState<RouteView>(() => parseHash());
   const [activeNote, setActiveNote] = useState<NoteDetail | null>(null);
   const [loadingNote, setLoadingNote] = useState(false);
+  const [noteError, setNoteError] = useState<string | null>(null);
   const [categoryFilter, setCategoryFilter] = useState<string>('all');
   const [searchOpen, setSearchOpen] = useState(false);
   const [sidebarOpen, setSidebarOpen] = useState(false);

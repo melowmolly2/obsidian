@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { Suspense, lazy, useEffect, useState } from 'react';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import remarkMath from 'remark-math';
@@ -8,12 +8,17 @@ import {
   BookOpen,
   CheckCircle2,
   ChevronDown,
+  Database,
   HelpCircle,
   Info,
   Lightbulb,
   Sparkles,
+  X,
 } from 'lucide-react';
-import { MermaidDiagram } from './MermaidDiagram';
+
+const MermaidDiagram = lazy(() =>
+  import('./MermaidDiagram').then((m) => ({ default: m.MermaidDiagram }))
+);
 
 interface ObsidianMarkdownProps {
   content: string;
@@ -32,6 +37,16 @@ type Segment =
       body: string;
     };
 
+function extractNodeText(node: React.ReactNode): string {
+  if (node == null || typeof node === 'boolean') return '';
+  if (typeof node === 'string' || typeof node === 'number') return String(node);
+  if (Array.isArray(node)) return node.map(extractNodeText).join('');
+  if (React.isValidElement<{ children?: React.ReactNode }>(node)) {
+    return extractNodeText(node.props.children);
+  }
+  return '';
+}
+
 function slugifyHeading(raw: string): string {
   return raw
     .replace(/đ/g, 'd')
@@ -41,6 +56,52 @@ function slugifyHeading(raw: string): string {
     .replace(/[^a-zA-Z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '')
     .toLowerCase();
+}
+
+/**
+ * Lightweight remark plugin to convert Obsidian ==highlighted text== into <mark>.
+ * Automatically ignores fenced code blocks and inline code because it only transforms text nodes.
+ */
+function remarkObsidianHighlight() {
+  type MdastNode = {
+    type: string;
+    value?: string;
+    children?: MdastNode[];
+    data?: Record<string, unknown>;
+  };
+
+  const transformNode = (node: MdastNode) => {
+    if (!node.children || node.type === 'code' || node.type === 'inlineCode') return;
+    const nextChildren: MdastNode[] = [];
+    for (const child of node.children) {
+      if (child.type === 'text' && child.value && child.value.includes('==')) {
+        const parts = child.value.split(/(==[^=\n]+==)/g);
+        for (const part of parts) {
+          if (!part) continue;
+          if (part.startsWith('==') && part.endsWith('==') && part.length > 4) {
+            nextChildren.push({
+              type: 'obsidianHighlight',
+              data: {
+                hName: 'mark',
+                hProperties: { className: 'obsidian-highlight' },
+              },
+              children: [{ type: 'text', value: part.slice(2, -2) }],
+            });
+          } else {
+            nextChildren.push({ type: 'text', value: part });
+          }
+        }
+      } else {
+        transformNode(child);
+        nextChildren.push(child);
+      }
+    }
+    node.children = nextChildren;
+  };
+
+  return (tree: MdastNode) => {
+    transformNode(tree);
+  };
 }
 
 function stripHtmlComments(markdown: string): string {
@@ -204,30 +265,35 @@ const CALLOUT_STYLES: Record<
   },
 };
 
+const REMARK_PLUGINS = [remarkGfm, remarkMath, remarkObsidianHighlight];
+const REHYPE_PLUGINS = [rehypeKatex];
+
 function MarkdownChunk({
   text,
   dark,
   onNavigateHref,
+  onPreviewImage,
 }: {
   text: string;
   dark: boolean;
   onNavigateHref?: (href: string) => void;
+  onPreviewImage?: (img: { src: string; alt: string }) => void;
 }) {
   return (
     <ReactMarkdown
-      remarkPlugins={[remarkGfm, remarkMath]}
-      rehypePlugins={[rehypeKatex]}
+      remarkPlugins={REMARK_PLUGINS}
+      rehypePlugins={REHYPE_PLUGINS}
       components={{
         h1: ({ children }) => {
-          const id = slugifyHeading(String(children));
+          const id = slugifyHeading(extractNodeText(children));
           return <h1 id={id}>{children}</h1>;
         },
         h2: ({ children }) => {
-          const id = slugifyHeading(String(children));
+          const id = slugifyHeading(extractNodeText(children));
           return <h2 id={id}>{children}</h2>;
         },
         h3: ({ children }) => {
-          const id = slugifyHeading(String(children));
+          const id = slugifyHeading(extractNodeText(children));
           return <h3 id={id}>{children}</h3>;
         },
         img: ({ src, alt }) => {
@@ -247,7 +313,15 @@ function MarkdownChunk({
               </span>
             );
           }
-          return <img src={src} alt={alt || ''} className="max-w-full rounded-lg" loading="lazy" />;
+          return (
+            <img
+              src={src}
+              alt={alt || ''}
+              className="my-3 max-w-full rounded-lg border border-[var(--border-subtle)] cursor-zoom-in hover:opacity-95 transition-opacity"
+              loading="lazy"
+              onClick={() => src && onPreviewImage?.({ src, alt: alt || '' })}
+            />
+          );
         },
         a: ({ href, children }) => {
           const isInternal = href?.startsWith('#/note/');
@@ -267,13 +341,47 @@ function MarkdownChunk({
             </a>
           );
         },
-        code: ({ className, children, ...props }) => {
-          const match = /language-(\w+)/.exec(className || '');
-          const lang = match?.[1]?.toLowerCase();
-          const codeStr = String(children).replace(/\n$/, '');
+        pre: ({ children }) => {
+          const child = React.Children.only(children) as React.ReactElement<{
+            className?: string;
+            children?: React.ReactNode;
+          }>;
+          const cls = child?.props?.className || '';
+          const lang = /language-(\w+)/.exec(cls)?.[1]?.toLowerCase();
+          const codeStr = String(child?.props?.children ?? '').replace(/\n$/, '');
+
           if (lang === 'mermaid') {
-            return <MermaidDiagram chart={codeStr} dark={dark} />;
+            return (
+              <Suspense
+                fallback={
+                  <div className="my-5 p-4 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] text-xs text-[var(--text-muted)] text-center">
+                    Đang vẽ sơ đồ Mermaid...
+                  </div>
+                }
+              >
+                <MermaidDiagram chart={codeStr} dark={dark} />
+              </Suspense>
+            );
           }
+
+          if (lang === 'dataview' || lang === 'dataviewjs') {
+            return (
+              <details className="my-4 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-muted)]/60 px-4 py-2.5 text-xs text-[var(--text-muted)]">
+                <summary className="cursor-pointer list-none flex items-center justify-between font-medium">
+                  <span className="flex items-center gap-2">
+                    <Database className="w-3.5 h-3.5 text-[var(--accent-brand)]" />
+                    Khối truy vấn động Obsidian ({lang}) — chỉ tự chạy trong ứng dụng Obsidian
+                  </span>
+                  <ChevronDown className="w-3.5 h-3.5" />
+                </summary>
+                <pre className="mt-2.5 mb-0 text-[11px]">{codeStr}</pre>
+              </details>
+            );
+          }
+
+          return <pre>{children}</pre>;
+        },
+        code: ({ className, children, ...props }) => {
           if (!className) {
             return <code {...props}>{children}</code>;
           }
@@ -293,7 +401,7 @@ function MarkdownChunk({
 function InlineMarkdown({ text }: { text: string }) {
   return (
     <span className="[&_p]:inline [&_p]:m-0">
-      <ReactMarkdown remarkPlugins={[remarkGfm, remarkMath]} rehypePlugins={[rehypeKatex]}>
+      <ReactMarkdown remarkPlugins={REMARK_PLUGINS} rehypePlugins={REHYPE_PLUGINS}>
         {text}
       </ReactMarkdown>
     </span>
@@ -302,62 +410,106 @@ function InlineMarkdown({ text }: { text: string }) {
 
 export function ObsidianMarkdown({ content, dark, onNavigateHref }: ObsidianMarkdownProps) {
   const segments = splitCallouts(content);
+  const [lightbox, setLightbox] = useState<{ src: string; alt: string } | null>(null);
+
+  useEffect(() => {
+    if (!lightbox) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setLightbox(null);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [lightbox]);
 
   return (
-    <div className="obsidian-prose">
-      {segments.map((seg, idx) => {
-        if (seg.type === 'markdown') {
-          return (
-            <MarkdownChunk
-              key={idx}
-              text={seg.text}
-              dark={dark}
-              onNavigateHref={onNavigateHref}
-            />
-          );
-        }
+    <>
+      <div className="obsidian-prose">
+        {segments.map((seg, idx) => {
+          if (seg.type === 'markdown') {
+            return (
+              <MarkdownChunk
+                key={idx}
+                text={seg.text}
+                dark={dark}
+                onNavigateHref={onNavigateHref}
+                onPreviewImage={setLightbox}
+              />
+            );
+          }
 
-        const style = CALLOUT_STYLES[seg.kind] || CALLOUT_STYLES.note;
-        const Icon = style.Icon;
+          const style = CALLOUT_STYLES[seg.kind] || CALLOUT_STYLES.note;
+          const Icon = style.Icon;
 
-        if (seg.collapsible) {
-          return (
-            <details
-              key={idx}
-              open={seg.defaultOpen}
-              className={`my-4 rounded-xl border ${style.border} ${style.bg} px-4 py-3 group`}
-            >
-              <summary
-                className={`cursor-pointer list-none flex items-center justify-between font-semibold text-sm ${style.titleColor}`}
+          if (seg.collapsible) {
+            return (
+              <details
+                key={idx}
+                open={seg.defaultOpen}
+                className={`my-4 rounded-xl border ${style.border} ${style.bg} px-4 py-3 group`}
               >
-                <span className="flex items-center gap-2">
-                  <Icon className="w-4 h-4 shrink-0" />
-                  <InlineMarkdown text={seg.title} />
-                </span>
-                <ChevronDown className="w-4 h-4 transition-transform group-open:rotate-180" />
-              </summary>
-              <div className="mt-3 pt-2 border-t border-[var(--border-subtle)] text-[0.95rem]">
-                <MarkdownChunk text={seg.body} dark={dark} onNavigateHref={onNavigateHref} />
-              </div>
-            </details>
-          );
-        }
+                <summary
+                  className={`cursor-pointer list-none flex items-center justify-between font-semibold text-sm ${style.titleColor}`}
+                >
+                  <span className="flex items-center gap-2">
+                    <Icon className="w-4 h-4 shrink-0" />
+                    <InlineMarkdown text={seg.title} />
+                  </span>
+                  <ChevronDown className="w-4 h-4 transition-transform group-open:rotate-180" />
+                </summary>
+                <div className="mt-3 pt-2 border-t border-[var(--border-subtle)] text-[0.95rem]">
+                  <MarkdownChunk
+                    text={seg.body}
+                    dark={dark}
+                    onNavigateHref={onNavigateHref}
+                    onPreviewImage={setLightbox}
+                  />
+                </div>
+              </details>
+            );
+          }
 
-        return (
-          <div
-            key={idx}
-            className={`my-4 rounded-xl border ${style.border} ${style.bg} px-4 py-3.5`}
+          return (
+            <div
+              key={idx}
+              className={`my-4 rounded-xl border ${style.border} ${style.bg} px-4 py-3.5`}
+            >
+              <div className={`flex items-center gap-2 font-semibold text-sm mb-1.5 ${style.titleColor}`}>
+                <Icon className="w-4 h-4 shrink-0" />
+                <InlineMarkdown text={seg.title} />
+              </div>
+              <div className="text-[0.95rem]">
+                <MarkdownChunk
+                  text={seg.body}
+                  dark={dark}
+                  onNavigateHref={onNavigateHref}
+                  onPreviewImage={setLightbox}
+                />
+              </div>
+            </div>
+          );
+        })}
+      </div>
+
+      {lightbox && (
+        <div
+          className="fixed inset-0 z-50 bg-black/80 backdrop-blur-xs flex items-center justify-center p-4 cursor-zoom-out"
+          onClick={() => setLightbox(null)}
+        >
+          <button
+            onClick={() => setLightbox(null)}
+            className="fixed top-4 right-4 p-2 rounded-full bg-black/60 text-white hover:bg-black/80 cursor-pointer"
+            aria-label="Đóng ảnh phóng to"
           >
-            <div className={`flex items-center gap-2 font-semibold text-sm mb-1.5 ${style.titleColor}`}>
-              <Icon className="w-4 h-4 shrink-0" />
-              <InlineMarkdown text={seg.title} />
-            </div>
-            <div className="text-[0.95rem]">
-              <MarkdownChunk text={seg.body} dark={dark} onNavigateHref={onNavigateHref} />
-            </div>
-          </div>
-        );
-      })}
-    </div>
+            <X className="w-5 h-5" />
+          </button>
+          <img
+            src={lightbox.src}
+            alt={lightbox.alt}
+            className="max-h-[90vh] max-w-[92vw] rounded-xl shadow-2xl object-contain"
+            onClick={(e) => e.stopPropagation()}
+          />
+        </div>
+      )}
+    </>
   );
 }

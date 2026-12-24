@@ -164,3 +164,20 @@
   overflow-y: hidden;
   padding: 0.5rem 0;
 }
+
+.obsidian-prose h1,
+.obsidian-prose h2,
+.obsidian-prose h3 {
+  scroll-margin-top: 5rem;
+}
+
+.obsidian-highlight {
+  background-color: rgba(250, 204, 21, 0.35);
+  color: inherit;
+  padding: 0.05rem 0.25rem;
+  border-radius: 0.25rem;
+}
+
+.dark .obsidian-highlight {
+  background-color: rgba(250, 204, 21, 0.22);
+}

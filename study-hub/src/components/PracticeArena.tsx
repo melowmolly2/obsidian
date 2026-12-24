@@ -59,8 +59,22 @@ export function PracticeArena({
   const [visibleLimit, setVisibleLimit] = useState<number>(24);
 
   useEffect(() => {
-    setSelectedCourse(initialCourseId || 'all');
-  }, [initialCourseId]);
+    const nextCourse = initialCourseId || 'all';
+    setSelectedCourse(nextCourse);
+    if (nextCourse !== 'all') {
+      const hasMcq = CURATED_QUIZZES.some((q) => q.courseId === nextCourse);
+      const hasVault = vaultCards.some((c) => c.courseId === nextCourse);
+      if (!hasMcq && hasVault) setMode('vault');
+    }
+  }, [initialCourseId, vaultCards]);
+
+  useEffect(() => {
+    if (selectedCourse !== 'all' && mode === 'mcq') {
+      const hasMcq = CURATED_QUIZZES.some((q) => q.courseId === selectedCourse);
+      const hasVault = vaultCards.some((c) => c.courseId === selectedCourse);
+      if (!hasMcq && hasVault) setMode('vault');
+    }
+  }, [selectedCourse, vaultCards, mode]);
 
   useEffect(() => {
     setVisibleLimit(24);

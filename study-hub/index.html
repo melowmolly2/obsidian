@@ -4,6 +4,12 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>VNU-UET Study Hub — Kho Học Liệu Từ Obsidian</title>
+    <script>
+      try {
+        var s = JSON.parse(localStorage.getItem('uet_obsidian_study_hub_v1') || '{}');
+        if (s && s.dark) document.documentElement.classList.add('dark');
+      } catch (e) {}
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
