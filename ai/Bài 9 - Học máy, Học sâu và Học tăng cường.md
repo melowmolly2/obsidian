@@ -158,26 +158,32 @@ Xây dựng cây theo chiến lược tham lam **chia để trị**: chọn thu�
   - **Bagging & Random Forest:** huấn luyện nhiều cây độc lập trên các mẫu Bootstrap + chọn ngẫu nhiên tập con đặc trưng tại mỗi nút tách $\implies$ **giảm Variance**.
   - **Boosting (AdaBoost / Gradient Boosting / XGBoost):** huấn luyện tuần tự, mô hình sau tập trung sửa lỗi của mô hình trước $\implies$ **giảm Bias**.
 
-### 2.3. Phân lớp Naive Bayes & So sánh với SVM (SVM $n$ lớp)
+### 2.3. Học Bayes, Phân lớp Naive Bayes & So sánh với SVM (UET `2026_Slide2_BayesML.pdf`)
+
+#### Lý thuyết quyết định Bayes (*Bayesian Decision Theory*) & MAP vs ML
+- **Định lý Bayes:** $P(h \mid d) = \dfrac{P(d \mid h)\,P(h)}{P(d)}$ (gồm *prior* $P(h)$, *likelihood* $P(d \mid h)$, *evidence* $P(d)$, *posterior* $P(h \mid d)$).
+  - *Ví dụ xét nghiệm ung thư kinh điển:* $P(\text{cancer}) = 0{,}008$, $P(\oplus \mid \text{cancer}) = 0{,}98$ (TP), $P(\ominus \mid \neg\text{cancer}) = 0{,}97$ (TN). Khi có kết quả dương tính $\oplus$: $P(\text{cancer} \mid \oplus) \propto 0{,}98 \times 0{,}008 = 0{,}00784$, còn $P(\neg\text{cancer} \mid \oplus) \propto 0{,}03 \times 0{,}992 = 0{,}02976 \implies h_{\text{MAP}} = \neg\text{cancer}$ (chỉ $\approx 20{,}8\%$ mắc bệnh dù test chính xác $98\%$!).
+- **Tối ưu theo hàm mất mát 0–1:** Tổn thất kỳ vọng khi chọn $x$ là $\sum_{x^*} L(x, x^*) P(x^* \mid e)$. Với hàm mất mát $0\text{–}1$ ($L(x, x^*)=0$ nếu $x=x^*$, ngược lại $=1$), tổn thất kỳ vọng bằng $1 - P(x \mid e)$ $\implies$ chọn giả thuyết **MAP** ($h_{\text{MAP}} = \arg\max_h P(h \mid d)$) là tối ưu về mặt lý thuyết quyết định. Nếu các giả thuyết đồng xác suất tiên nghiệm thì MAP suy về **ML** ($h_{\text{ML}} = \arg\max_h P(d \mid h)$).
 
 #### Phân lớp Naive Bayes (Categorical & Multinomial)
 Dựa trên định lý Bayes và **giả thiết độc lập có điều kiện ("ngây thơ")** giữa các đặc trưng khi biết nhãn lớp $c$:
 $$P(c \mid \mathbf{x}) = \frac{P(c) P(\mathbf{x} \mid c)}{P(\mathbf{x})} \propto P(c) \prod_{j} P(x_j \mid c)$$
-*(Do $P(\mathbf{x})$ giống nhau với mọi lớp $c$, khi phân lớp chỉ cần so sánh tử số).*
+*(Do $P(\mathbf{x})$ giống nhau với mọi lớp $c$, khi phân lớp chỉ cần so sánh tử số. Các ví dụ bảng kinh điển trong slide: **Play Tennis** 14 ngày và **Buys Computer** 14 dòng).*
 
-1. **Categorical Naive Bayes** *(dữ liệu bảng thuộc tính rời rạc — vd: chẩn đoán bệnh từ triệu chứng)*:
+1. **Categorical Naive Bayes** *(dữ liệu bảng thuộc tính rời rạc — vd: Play Tennis, Buys Computer, chẩn đoán bệnh)*:
    - Tiên nghiệm: $P(c) = \dfrac{\text{count}(c)}{N}$.
-   - Khả năng (likelihood) cho thuộc tính thứ $j$ có $|V_j|$ giá trị khác nhau:
-     $$P(x_j = v \mid c) = \frac{\text{count}(x_j = v, c) + \alpha}{\text{count}(c) + \alpha |V_j|}$$
-     *(Nếu không làm trơn thì $\alpha = 0$; khi có một cặp $(x_j = v, c)$ xuất hiện $0$ lần sẽ kéo cả tích xác suất về $0$ $\implies$ cần dùng làm trơn Laplace $\alpha = 1$).*
+   - **Làm trơn Laplace tổng quát ($P_{\text{LAP}, k}$):** Với $k$ là độ mạnh của tiên nghiệm đều ($k = 0$ là ước lượng ML; $k = 1$ là Add-1 Laplace):
+     $$P_{\text{LAP}, k}(x) = \frac{c(x) + k}{N + k|X|}, \qquad P_{\text{LAP}, k}(x_j = v \mid c) = \frac{\text{count}(x_j = v, c) + k}{\text{count}(c) + k |V_j|}$$
+     *(Nếu không làm trơn $k = 0$, chỉ một cặp $(x_j = v, c)$ xuất hiện $0$ lần sẽ kéo cả tích xác suất về $0$).*
 2. **Multinomial Naive Bayes** *(phân loại văn bản: Spam/Ham, phân tích cảm xúc)*:
-   - Biểu diễn văn bản theo **túi từ (*Bag-of-Words*)**: $\mathbf{x} = [x_1, x_2, \dots, x_V]$ với $V$ là kích thước từ điển (*vocabulary*) và $x_i$ là số lần từ $w_i$ xuất hiện trong văn bản.
+   - Biểu diễn văn bản theo **túi từ (*Bag-of-Words*)** (ngoài ra NLP còn dùng **TF-IDF / m-idf**, **n-grams**, nhãn từ loại **POS**): $\mathbf{x} = [x_1, x_2, \dots, x_V]$ với $V$ là kích thước từ điển (*vocabulary*) và $x_i$ là số lần từ $w_i$ xuất hiện trong văn bản.
    - **Làm trơn Laplace / Add-$\alpha$ Smoothing** (tránh xác suất $0$ cho từ chưa thấy trong lớp $c$):
      $$P(w_i \mid c) = \frac{\text{count}(w_i, c) + \alpha}{\sum_{w \in V} \text{count}(w, c) + \alpha V}$$
      *(Add-1 Laplace Smoothing ứng với $\alpha = 1$; chú ý mẫu số cộng $\alpha \cdot V$ chứ không phải $\alpha$).*
    - **Chống tràn dưới (*Numerical Underflow*) bằng Log-xác suất:** Khi văn bản dài, tích nhiều xác suất nhỏ dễ tràn về $0$ trên dấu phẩy động $\implies$ lấy $\log$ hai vế (đồng biến):
      $$\hat{c} = \arg\max_{c} \left( \log P(c) + \sum_{i=1}^{V} x_i \log P(w_i \mid c) \right)$$
    - *Lưu ý cài đặt Python/NumPy:* Khởi tạo ma trận đếm cần truyền tuple kích thước `np.zeros((len(X), len(word_idx)), dtype=np.int32)` (tránh lỗi `np.zeros(m, n)` hiểu nhầm `n` là `dtype`) và ưu tiên ma trận thưa khi $V$ lớn.
+   - *Tài liệu & Đường link tham khảo (Slide BayesML):* [Tom Mitchell — Generative & Discriminative Classifiers: Naive Bayes & Logistic Regression](https://www.cs.cmu.edu/~tom/mlbook/NBayesLogReg.pdf), [Text Classification with Naive Bayes in NumPy](https://julianstier.com/posts/2021/01/text-classification-with-naive-bayes-in-numpy/), [CMU Naive Bayes](http://www-2.cs.cmu.edu/afs/cs/project/theo-11/www/naive-bayes.html), [Demo BoW Tag Cloud (PrezTags)](http://chir.ag/projects/preztags/).
 
 #### So sánh SVM vs Naive Bayes & Mở rộng SVM cho $n$ lớp
 

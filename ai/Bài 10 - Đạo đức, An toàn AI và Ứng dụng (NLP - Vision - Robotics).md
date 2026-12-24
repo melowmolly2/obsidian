@@ -66,9 +66,9 @@ tags:
 
 ---
 
-## 3. Đạo đức & An toàn AI (AIMA Ch 29 & [[ai ethics]])
+## 3. Đạo đức & An toàn AI (AIMA Ch 29 & Slide UET 2026)
 
-> [!note] Ba trụ cột ứng dụng AI (Slide bài giảng — [[ai ethics]])
+> [!note] Ba trụ cột ứng dụng AI (Slide bài giảng Đạo đức AI)
 > Một hệ thống AI bền vững và có trách nhiệm phải đứng trên 3 trụ cột cân bằng:
 > 1. **Technology** (Công nghệ — chính xác, hiệu quả)
 > 2. **Ethics** (Đạo đức — công bằng, minh bạch, tôn trọng quyền riêng tư & an toàn)
@@ -90,22 +90,37 @@ Trong mô hình chuẩn (*Standard Model*), tác nhân tối ưu hóa **một h�
 | **Autonomy & Weapons** | Vũ khí tự hành sát thương (**LAWS**), thao túng dư luận bằng Deepfake / thuật toán gợi ý | Quy ước cấm vũ khí tự hành không có giám sát con người (*Human-in-the-loop*), gắn nhãn nội dung AI |
 
 ### 3.3. Cập nhật theo bài giảng Đạo đức AI UET 2026 (TS. Nguyễn Văn Vinh — `Enthics AI 2026_ver3.pdf`)
-- **Nguyên tắc sử dụng AI an toàn theo tiêu chuẩn 3C:** **Clarity** (rõ ràng) — **Control** (kiểm soát) — **Critical thinking** (tư duy phản biện); dùng AI có hiểu biết (tiết kiệm điện/nước/chi phí tính toán) và coi AI là công cụ hỗ trợ, không quyết định thay con người.
-- **Khung pháp lý Việt Nam mới nhất (2024–2026):**
-  - **Luật Dữ liệu** (ban hành `30/11/2024`, hiệu lực `01/07/2025`).
-  - **Luật Bảo vệ dữ liệu cá nhân** (ban hành `26/06/2025`, hiệu lực `01/01/2026`).
-  - **Luật Trí tuệ nhân tạo** (ban hành `10/12/2025`, hiệu lực `01/03/2026`).
-- **3 đặc tính AAI của AI Agents:** **Autonomy** (tự trị $\to$ *Responsible AI*), **Adaptability** (thích nghi $\to$ *Secure AI*), **Interaction** (tương tác $\to$ *Well-being AI*).
+- **Nguyên tắc sử dụng AI an toàn theo tiêu chuẩn 3C:** **Clarity** (rõ ràng) — **Control** (kiểm soát) — **Critical thinking** (tư duy phản biện); dùng AI có hiểu biết (tiết kiệm điện/nước/chi phí tính toán — vd: [nói "cảm ơn" với ChatGPT tốn hàng triệu USD tiền điện](https://thanhnien.vn/nguoi-dung-noi-cam-on-chatgpt-openai-ton-10-trieu-usd-tien-dien-185250422085417497.htm)) và coi AI là công cụ hỗ trợ, không quyết định thay con người.
+- **Khung pháp lý & nguyên tắc tại Việt Nam (2024–2026):**
+  - *Các nguyên tắc sử dụng AI có trách nhiệm* (2024).
+  - **[Luật Dữ liệu](https://vanban.chinhphu.vn/?pageid=27160&docid=212488&classid=1&orggroupid=1)** (ban hành `30/11/2024`, hiệu lực `01/07/2025`).
+  - **[Luật Bảo vệ dữ liệu cá nhân](https://chinhphu.vn/?pageid=27160&docid=214590&classid=1&typegroupid=3)** (ban hành `26/06/2025`, hiệu lực `01/01/2026`).
+  - **[Luật Trí tuệ nhân tạo số 134/2025/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=216334&classid=1&typegroupid=3)** (ban hành `10/12/2025`, hiệu lực `01/03/2026`).
+- **3 đặc tính AAI của AI Agents & Tự cải thiện đệ quy (RSI):**
+  - **AAI:** **Autonomy** (tự trị $\to$ *Responsible AI*), **Adaptability** (thích nghi $\to$ *Secure AI*), **Interaction** (tương tác $\to$ *Well-being AI*).
+  - **Recursive Self-Improvement (RSI):** Vòng lặp 6 bước AI tự đánh giá, tự thiết kế kiến trúc/thuật toán mới và tự huấn luyện thế hệ mạnh hơn liên tục — tạo rủi ro mất kiểm soát nếu thiếu giám sát và căn chỉnh.
 - **AI Ethics vs Responsible AI & Nguyên lý ART:**
   - **AI Ethics:** Chuẩn mực giá trị (*"Cái gì đúng/sai?"* — Code of Ethics). **Responsible AI:** Thực thi kỹ thuật & quản trị vòng đời SDLC/MLOps (*"Đo lường, kiểm thử, vận hành an toàn thế nào?"* — XAI, Bias Testing, Audit).
   - Tiếp cận **RRI** (*Responsible Research and Innovation*) gắn với **Responsible by Design** theo bộ **Nguyên lý ART**: **A**ccountability (giải trình) — **R**esponsibility (trách nhiệm đạo đức & pháp lý) — **T**ransparency (minh bạch & khả năng giải thích).
-- **4 lớp quản trị tồn tại song song:** (1) Nguyên tắc đạo đức tự nguyện (*OECD AI Principles 05/2024, UNESCO 2021*) $\to$ (2) Khung rủi ro vận hành (*NIST AI RMF 1.0*) $\to$ (3) Tiêu chuẩn chứng nhận (*ISO/IEC 42001:2023*) $\to$ (4) Luật bắt buộc (*EU AI Act, Luật AI Việt Nam*).
-- **Vận hành & Căn chỉnh mới:** Theo dõi hiện tượng **AI Model Drift** (dữ liệu thực tế trôi lệch làm suy giảm chất lượng mô hình) và kỹ thuật **Constitutional AI (CAI)** gồm 2 pha: *(1) Pha Supervised Learning (SL)* — mô hình tự phê bình & chỉnh sửa câu trả lời theo bộ nguyên tắc "hiến pháp" rồi fine-tune trên bản đã sửa; *(2) Pha RLAIF* — dùng chính AI đánh giá cặp phản hồi dựa trên hiến pháp để huấn luyện Preference Model và tối ưu bằng RL thay cho nhãn thủ công.
-- **6 nhóm nguyên tắc đạo đức AI tổng hợp (Ryan & Stahl, 2020):** *(1) Minh bạch (Transparency), (2) Công bằng & Không thiên vị (Justice & Fairness), (3) Không gây hại (Non-maleficence), (4) Trách nhiệm (Responsibility), (5) Quyền riêng tư (Privacy), (6) Hướng thiện / Tự chủ / Bền vững (Beneficence, Autonomy & Sustainability)*.
+- **4 lớp quản trị tồn tại song song:** (1) Nguyên tắc đạo đức tự nguyện (*OECD AI Principles 05/2024, UNESCO 2021*, [Asilomar AI Principles](https://futureoflife.org/ai-principles/), danh mục toàn cầu [AlgorithmWatch](https://inventory.algorithmwatch.org/)) $\to$ (2) Khung rủi ro vận hành (*NIST AI RMF 1.0 + GenAI Profile*) $\to$ (3) Tiêu chuẩn chứng nhận (*ISO/IEC 42001:2023 AIMS*) $\to$ (4) Luật bắt buộc (*EU AI Act, Luật Trí tuệ nhân tạo VN*).
+- **Vận hành, Căn chỉnh & Sáng kiến mở:**
+  - Theo dõi **AI Model Drift** (dữ liệu thực tế trôi lệch làm suy giảm chất lượng mô hình).
+  - **Constitutional AI (CAI)** ([Anthropic arXiv:2212.08073](https://arxiv.org/abs/2212.08073) | [Tổng quan Ultralytics](https://www.ultralytics.com/blog/constitutional-ai-aims-to-align-ai-models-with-human-values)) gồm 2 pha: *(1) Pha Supervised Learning (SL)* — mô hình tự phê bình & chỉnh sửa câu trả lời theo bộ nguyên tắc "hiến pháp" rồi fine-tune trên bản đã sửa; *(2) Pha RLAIF* — dùng chính AI đánh giá cặp phản hồi dựa trên hiến pháp để huấn luyện Preference Model và tối ưu bằng RL thay cho nhãn thủ công.
+  - **Liên minh & công cụ an toàn mở:** **AI Alliance** (12/2023, có FPT Software tham gia) và **Meta Purple Llama** (07/12/2023).
+- **7 nhóm nguyên tắc đạo đức AI tổng hợp (M. Ryan & B.C. Stahl, 2020):**
+  1. **Transparency** *(Transparency, Explainability, Explicability, Understandability, Interpretability, Communication, Disclosure, Showing)*.
+  2. **Justice & Fairness** *(Justice, Fairness, Consistency, Inclusion, Equality, Equity, Non-bias, Non-discrimination, Diversity, Accessibility, Reversibility, Remedy, Redress)*.
+  3. **Non-maleficence** *(Non-maleficence, Security, Safety, Harm, Protection, Precaution, Prevention, Integrity, Non-subversion)*.
+  4. **Responsibility** *(Responsibility, Accountability, Liability, Acting with integrity)*.
+  5. **Privacy** *(Privacy, GDPR 2018, Privacy-by-design, Personal/Private Info)*.
+  6. **Beneficence** *(Benefits, Beneficence, Well-being, Peace, Social Good, Common Good)*.
+  7. **Solidarity** *(Solidarity, Social Security, Cohesion — đoàn kết và an sinh xã hội)*.
 - **Các sự cố thực tế điển hình cần nhớ để dẫn chứng:**
-  - *Gender Shades (2018):* Hệ thống nhận diện khuôn mặt thương mại có tỷ lệ sai lệch dưới $1\%$ với nam da sáng nhưng lên tới $> 34\%$ với nữ da sẫm do thiên kiến tập dữ liệu huấn luyện.
-  - *Xe tự hành Uber (2018):* Hệ thống phân loại đối tượng liên tục đổi nhãn (người đi bộ $\leftrightarrow$ xe đạp $\leftrightarrow$ vật thể lạ) dẫn đến tai nạn chết người tại Arizona — bài học về độ tin cậy & giám sát con người.
-  - *IBM Watson for Oncology:* Gợi ý phác đồ điều trị ung thư không an toàn do huấn luyện chủ yếu trên ca giả lập thay vì dữ liệu bệnh nhân thực tế đa dạng.
+  - *Gender Shades (2018, Joy Buolamwini & Timnit Gebru):* Hệ thống nhận diện khuôn mặt thương mại có tỷ lệ sai lệch dưới $1\%$ với nam da sáng nhưng lên tới $20\%\text{–}34\%$ với nữ da sẫm do thiên kiến tập dữ liệu huấn luyện.
+  - *[Nhận dạng giọng nói (ASR) thiên kiến chủng tộc](https://thanhnien.vn/cong-nghe-nhan-dang-giong-noi-bi-to-phan-biet-chung-toc-post939058.html):* Các hệ thống ASR thương mại lớn có tỷ lệ lỗi cao gấp đôi với người nói da màu so với người da trắng.
+  - *[Xe tự hành Uber (2018)](https://www.nytimes.com/2018/03/19/technology/uber-driverless-fatality.html):* Hệ thống phân loại đối tượng liên tục đổi nhãn (người đi bộ $\leftrightarrow$ xe đạp $\leftrightarrow$ vật thể lạ) dẫn đến tai nạn chết người tại Arizona — bài học về độ tin cậy & giám sát con người.
+  - *[IBM Watson for Oncology (2017–2019)](https://paulvanderlaken.com/2017/09/12/ibms-watson-for-oncology-a-biased-and-unproven-recommendation-system-in-cancer-treatment/):* Gợi ý phác đồ điều trị ung thư không an toàn do huấn luyện chủ yếu trên ca giả lập thay vì dữ liệu bệnh nhân thực tế đa dạng.
+  - *Tài liệu đọc thêm:* [AI Ethics Introduction (Business of Data)](https://business-of-data.com/long-reads/ai-ethics-introduction/).
 
 ### 3.4. Đạo đức AI cho Chatbot LLM & Tư vấn (Ví dụ: Chatbot tuyển sinh đại học)
 Với hệ thống hỏi đáp dùng mô hình ngôn ngữ lớn (LLM) trong bối cảnh nhạy cảm như tuyển sinh/giáo dục, cần phân tích sát **5 khía cạnh cốt lõi**:
@@ -125,7 +140,7 @@ Ngoài 5 khía cạnh trên (đặc biệt là *ảo giác*, *quyền riêng tư
 
 ## Liên kết & Tự kiểm tra
 
-- Ghi chú liên quan: [[ai ethics]], [[Lecture 1]]
+- Ghi chú liên quan: [[Lecture 1]]
 - Tiếp theo → [[Sổ tay ôn thi - Trí tuệ nhân tạo]]
 
 ### Câu hỏi tự kiểm tra nhanh
