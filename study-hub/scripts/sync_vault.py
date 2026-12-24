@@ -326,9 +326,36 @@ def extract_practice_cards(note_record, body: str, resolve_fn):
     cid = note_record["courseId"]
     nid = note_record["id"]
     ntitle = note_record["title"]
+    fname_low = note_record["filename"].lower()
+    seen_ids = set()
+
+    def add_card(card_id: str, title: str, prompt_md: str, answer_md: str, has_answer: bool = True):
+        if card_id in seen_ids:
+            suffix = 2
+            while f"{card_id}-{suffix}" in seen_ids:
+                suffix += 1
+            card_id = f"{card_id}-{suffix}"
+        seen_ids.add(card_id)
+        p_clean = prompt_md.strip()
+        a_clean = answer_md.strip()
+        if not p_clean:
+            p_clean = title
+        if not a_clean:
+            has_answer = False
+            a_clean = f"Chưa có lời giải chi tiết trong note gốc — xem thêm tại **[{ntitle}](#/note/{cid}/{nid})**."
+        cards.append({
+            "id": card_id,
+            "courseId": cid,
+            "noteId": nid,
+            "sourceTitle": ntitle,
+            "title": title,
+            "prompt": resolve_fn(p_clean, cid, note_record["sourceRoot"]),
+            "answer": resolve_fn(a_clean, cid, note_record["sourceRoot"]),
+            "hasAnswer": has_answer,
+        })
 
     # Pattern 1: Bài tập tiêu biểu & Olympic Pattern-Ex ("### Bài X ... \n ... \n > [!success|hint]- ...")
-    if "Bài tập tiêu biểu" in note_record["filename"] or note_record["filename"].startswith("Pattern-Ex-"):
+    if "bài tập tiêu biểu" in fname_low or note_record["filename"].startswith("Pattern-Ex-"):
         sections = re.split(r"(?=^###\s+Bài\s+\d+)", body, flags=re.MULTILINE)
         for sec in sections:
             m = re.match(r"^###\s+(Bài\s+\d+[^\n]*)\n([\s\S]+)$", sec.strip())
@@ -339,18 +366,25 @@ def extract_practice_cards(note_record, body: str, resolve_fn):
             ans_match = re.search(r">\s*\[!(?:success|hint)\]-[^\n]*\n([\s\S]+?)(?:\n---|\Z)", rest)
             if ans_match:
                 prompt_md = rest[: ans_match.start()].strip()
+                if not prompt_md:
+                    # Fallback: extract problem statement embedded in heading after "Bài X:"
+                    stripped = re.sub(r"^Bài\s+\d+(?:\.\d+)?\s*[:.\-—–]?\s*", "", title).strip()
+                    prompt_md = stripped or title
                 ans_lines = [re.sub(r"^>\s?", "", l) for l in ans_match.group(1).splitlines()]
                 answer_md = "\n".join(ans_lines).strip()
-                cards.append({
-                    "id": f"{cid}:{nid}:{slugify(title)}",
-                    "courseId": cid,
-                    "noteId": nid,
-                    "sourceTitle": ntitle,
-                    "title": title,
-                    "prompt": resolve_fn(prompt_md, cid, note_record["sourceRoot"]),
-                    "answer": resolve_fn(answer_md, cid, note_record["sourceRoot"]),
-                    "hasAnswer": True,
-                })
+                add_card(f"{cid}:{nid}:{slugify(title)}", title, prompt_md, answer_md, bool(answer_md))
+            elif "bài tập tiêu biểu" in fname_low and len(rest) > 60:
+                # Vật lý đại cương weekly worked examples ("### Bài X: ... \n **Dạng:** ... \n <derivation>")
+                rest_clean = re.split(r"\n##\s+|\n---\s*\n", rest, maxsplit=1)[0].strip()
+                lines = [l for l in rest_clean.splitlines() if l.strip()]
+                if len(lines) >= 2:
+                    if lines[0].startswith("**Dạng") or lines[0].startswith("Dạng"):
+                        prompt_md = f"**{title}**\n\n{lines[0]}"
+                        answer_md = "\n".join(lines[1:]).strip()
+                    else:
+                        prompt_md = title
+                        answer_md = rest_clean
+                    add_card(f"{cid}:{nid}:{slugify(title)}", title, prompt_md, answer_md, True)
 
     # Pattern 1b: DSA 04_Problem_Bank (Prompt = intro + pattern cues, Answer = approach + C++/Python code)
     if "04_Problem_Bank" in note_record["relSrc"]:
@@ -358,18 +392,8 @@ def extract_practice_cards(note_record, body: str, resolve_fn):
         if sec2:
             prompt_md = body[: sec2.start()].strip()
             answer_md = body[sec2.start():].strip()
-            # Drop H1 title from prompt to avoid duplication
             prompt_md = re.sub(r"^#\s+[^\n]+\n+", "", prompt_md).strip()
-            cards.append({
-                "id": f"{cid}:{nid}:prob",
-                "courseId": cid,
-                "noteId": nid,
-                "sourceTitle": ntitle,
-                "title": ntitle,
-                "prompt": resolve_fn(prompt_md, cid, note_record["sourceRoot"]),
-                "answer": resolve_fn(answer_md, cid, note_record["sourceRoot"]),
-                "hasAnswer": True,
-            })
+            add_card(f"{cid}:{nid}:prob", ntitle, prompt_md, answer_md, True)
 
     # Pattern 2: MMT callout pairs (> [!question] ... \n > [!success]- ...)
     q_pattern = re.compile(
@@ -380,16 +404,7 @@ def extract_practice_cards(note_record, body: str, resolve_fn):
         q_title = m.group(1).strip() or f"Câu hỏi {idx}"
         q_body = "\n".join(re.sub(r"^>\s?", "", l) for l in m.group(2).splitlines()).strip()
         a_body = "\n".join(re.sub(r"^>\s?", "", l) for l in m.group(3).splitlines()).strip()
-        cards.append({
-            "id": f"{cid}:{nid}:q{idx}",
-            "courseId": cid,
-            "noteId": nid,
-            "sourceTitle": ntitle,
-            "title": q_title,
-            "prompt": resolve_fn(q_body, cid, note_record["sourceRoot"]),
-            "answer": resolve_fn(a_body, cid, note_record["sourceRoot"]),
-            "hasAnswer": True,
-        })
+        add_card(f"{cid}:{nid}:q{idx}", q_title, q_body, a_body, bool(a_body))
 
     # Pattern 3: Quick self-check sections ("### Câu hỏi tự kiểm tra...")
     sc_match = re.search(
@@ -401,16 +416,61 @@ def extract_practice_cards(note_record, body: str, resolve_fn):
         block = sc_match.group(1).strip()
         items = re.findall(r"(?m)^\d+\.\s+([\s\S]+?)(?=^\d+\.\s+|\Z)", block)
         for idx, item in enumerate(items, 1):
-            cards.append({
-                "id": f"{cid}:{nid}:sc{idx}",
-                "courseId": cid,
-                "noteId": nid,
-                "sourceTitle": ntitle,
-                "title": f"{ntitle} — Tự kiểm tra #{idx}",
-                "prompt": resolve_fn(item.strip(), cid, note_record["sourceRoot"]),
-                "answer": f"Xem lại phần lý thuyết trong bài **[{ntitle}](#/note/{cid}/{nid})** để tự đối chiếu lời giải và công thức.",
-                "hasAnswer": False,
-            })
+            add_card(
+                f"{cid}:{nid}:sc{idx}",
+                f"{ntitle} — Tự kiểm tra #{idx}",
+                item.strip(),
+                f"Xem lại phần lý thuyết trong bài **[{ntitle}](#/note/{cid}/{nid})** để tự đối chiếu lời giải và công thức.",
+                False,
+            )
+
+    # Pattern 4: Bold question + collapsible > [!success|hint]- answer (Triết học Mác-Lênin banks & mock exams)
+    if not cards:
+        bold_q_pattern = re.compile(
+            r"(?m)^(\*\*(?:Câu|A|B|C|Bài)\s*\d+[^*\n]*\*\*[^\n]*(?:\n(?!>\s*\[!|---|##)[^\n]*)*)\n+>\s*\[!(?:success|hint)\]-[^\n]*\n((?:>[^\n]*(?:\n|$))*)"
+        )
+        for idx, m in enumerate(bold_q_pattern.finditer(body), 1):
+            q_raw = m.group(1).strip()
+            a_raw = "\n".join(re.sub(r"^>\s?", "", l) for l in m.group(2).splitlines()).strip()
+            if not a_raw:
+                continue
+            tm = re.match(r"\*\*([^*]+)\*\*", q_raw)
+            q_label = tm.group(1).strip().rstrip(".:") if tm else f"Câu {idx}"
+            add_card(f"{cid}:{nid}:bq{idx}", f"{q_label} — {ntitle}", q_raw, a_raw, True)
+
+    # Pattern 5: Bold MCQ + "- **Đáp án đúng:**" block (Lịch sử Đảng question banks)
+    if not cards:
+        lsd_pattern = re.compile(
+            r"(?m)^(\*\*Câu\s+\d+[:.\s][^\n]+\n(?:[A-D]\.\s+[^\n]+\n)+)\s*(-\s+\*\*Đáp án đúng:\*\*[^\n]+(?:\n-\s+\*Giải thích:\*[^\n]+)?)"
+        )
+        for idx, m in enumerate(lsd_pattern.finditer(body), 1):
+            q_raw = m.group(1).strip()
+            a_raw = m.group(2).strip()
+            tm = re.match(r"\*\*(Câu\s+\d+)", q_raw)
+            q_label = tm.group(1) if tm else f"Câu {idx}"
+            add_card(f"{cid}:{nid}:mcq{idx}", f"{q_label} — {ntitle}", q_raw, a_raw, True)
+
+    # Pattern 6: > [!faq] Câu X: ... callouts (Kinh tế chính trị chapter review Q&A)
+    faq_pattern = re.compile(
+        r"(?m)^>\s*\[!faq\]-?\s*(Câu\s*\d+[^\n]*)\n((?:>[^\n]*(?:\n|$))*)"
+    )
+    for idx, m in enumerate(faq_pattern.finditer(body), 1):
+        q_head = m.group(1).strip()
+        a_raw = "\n".join(re.sub(r"^>\s?", "", l) for l in m.group(2).splitlines()).strip()
+        if not a_raw:
+            continue
+        add_card(f"{cid}:{nid}:faq{idx}", q_head, q_head, a_raw, True)
+
+    # Pattern 7: "## CÂU X: ..." detailed essay answer sheets (CNXHKH 9 câu hỏi ôn tập)
+    if not cards and "đáp án chi tiết" in fname_low:
+        sections = re.split(r"(?=^##\s+(?:CÂU|Câu)\s+\d+[:.\s])", body, flags=re.MULTILINE)
+        for idx, sec in enumerate(sections, 1):
+            m = re.match(r"^##\s+((?:CÂU|Câu)\s+\d+[:.\s][^\n]+)\n([\s\S]+)$", sec.strip())
+            if not m:
+                continue
+            q_head = m.group(1).strip()
+            a_body = m.group(2).strip()
+            add_card(f"{cid}:{nid}:essay{idx}", q_head, q_head, a_body, True)
 
     return cards
 
