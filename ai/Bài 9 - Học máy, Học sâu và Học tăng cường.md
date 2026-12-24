@@ -91,7 +91,7 @@ tags:
   - Học máy cổ điển tuân theo đường cong đánh đổi **Bias–Variance** hình chữ U; còn **Deep Learning** thể hiện đường cong **Double Descent** (khi vượt ngưỡng nội suy sang vùng quá tham số hóa *over-parameterization*, sai số test lại giảm bền vững).
   - **Định lý No Free Lunch:** Không tồn tại một thuật toán học máy đơn lẻ nào vượt trội mọi thuật toán khác trên tất cả mọi bài toán.
   - **Nguyên lý Dao cạo Occam (Occam's Razor):** Giữa các giả thuyết giải thích dữ liệu tốt ngang nhau, ưu tiên giả thuyết **đơn giản nhất** (ít tham số / capacity thấp hơn) để tăng khả năng tổng quát hóa.
-- **Vòng đời dự án ML & Tài nguyên:** Theo Chip Huyen (*Designing Machine Learning Systems*): Xác định bài toán $\to$ Kỹ thuật dữ liệu $\to$ Phát triển mô hình $\to$ Triển khai $\to$ Giám sát & học liên tục $\to$ Đánh giá tác động kinh doanh. Nguồn dữ liệu chuẩn: UCI ML Repository, LDC, PennTree Bank, [Kaggle](https://www.kaggle.com/). Tham khảo thêm: [Machine Learning cơ bản](http://machinelearningcoban.com/), [Thống kê dữ liệu sinh ra mỗi ngày](https://explodingtopics.com/blog/data-generated-per-day).
+- **Vòng đời dự án ML & Tài nguyên:** Theo Chip Huyen (*Designing Machine Learning Systems*): Xác định bài toán $\to$ Kỹ thuật dữ liệu $\to$ Phát triển mô hình $\to$ Triển khai $\to$ Giám sát & học liên tục $\to$ Đánh giá tác động kinh doanh. Nguồn dữ liệu chuẩn: UCI ML Repository, LDC, PennTree Bank, [Kaggle](https://www.kaggle.com/). Tham khảo thêm: [Machine Learning cơ bản](http://machinelearningcoban.com/), [Thống kê dữ liệu sinh ra mỗi ngày](https://explodingtopics.com/blog/data-generated-per-day) *(~363 triệu TB/ngày $\approx 0{,}36$ ZB/ngày theo tốc độ IDC 2023, dự báo lên ~1,08 ZB/ngày năm 2028; **92,9% là dữ liệu phi cấu trúc**; các trung tâm dữ liệu tiêu thụ ~415 TWh điện năm 2024 và dự báo tăng lên ~945 TWh năm 2030)*.
 
 ### 1.2. Đánh giá hiệu năng học máy (UET `2023_Slide3-Danh_gia_hieu_nang.pdf`)
 - **Phân loại đánh giá:** **Đánh giá thực nghiệm (*Experimental*)** (chạy trên tập dữ liệu thực — phổ biến nhất) vs **Đánh giá phân tích (*Analytical*)** (chứng minh lý thuyết). Phân biệt rõ **Phương pháp đánh giá** (cách chia/lấy mẫu dữ liệu) và **Độ đo đánh giá** (công thức tính điểm).
@@ -182,7 +182,15 @@ $$P(c \mid \mathbf{x}) = \frac{P(c) P(\mathbf{x} \mid c)}{P(\mathbf{x})} \propto
      *(Add-1 Laplace Smoothing ứng với $\alpha = 1$; chú ý mẫu số cộng $\alpha \cdot V$ chứ không phải $\alpha$).*
    - **Chống tràn dưới (*Numerical Underflow*) bằng Log-xác suất:** Khi văn bản dài, tích nhiều xác suất nhỏ dễ tràn về $0$ trên dấu phẩy động $\implies$ lấy $\log$ hai vế (đồng biến):
      $$\hat{c} = \arg\max_{c} \left( \log P(c) + \sum_{i=1}^{V} x_i \log P(w_i \mid c) \right)$$
-   - *Lưu ý cài đặt Python/NumPy:* Khởi tạo ma trận đếm cần truyền tuple kích thước `np.zeros((len(X), len(word_idx)), dtype=np.int32)` (tránh lỗi `np.zeros(m, n)` hiểu nhầm `n` là `dtype`) và ưu tiên ma trận thưa khi $V$ lớn.
+   - *Lưu ý cài đặt & tối ưu thực nghiệm (Julian Stier — 20 Newsgroups):*
+     - Bỏ qua mẫu số $P(\mathbf{x})$ chỉ hợp lệ khi lấy $\arg\max$ để chọn nhãn; nếu cần **phân phối xác suất hậu nghiệm chuẩn hóa** thực sự thì phải chia lại cho tổng $P(\mathbf{x}) = \sum_c P(c) P(\mathbf{x} \mid c)$.
+     - Khởi tạo ma trận đếm cần truyền tuple kích thước `np.zeros((len(X), len(word_idx)), dtype=np.int32)` (tránh lỗi `np.zeros(m, n)` hiểu nhầm `n` là `dtype`) và ưu tiên ma trận thưa khi $V$ lớn.
+     - Trên tập 20 Newsgroups, `MultinomialNB` cơ bản đạt ~77,28%; khi kết hợp **TF-IDF + bigram `(1, 2)` + giảm hệ số làm trơn $\alpha = 0{,}1$**, độ chính xác tăng lên **81,78%**.
+3. **Gaussian Naive Bayes (GNB)** *(đặc trưng liên tục $x_j \in \mathbb{R}$)*:
+   - Giả sử mỗi đặc trưng $x_j$ trong lớp $c$ tuân theo phân phối chuẩn $P(x_j \mid c) = \mathcal{N}(x_j \mid \mu_{jc}, \sigma_{jc}^2)$, với $\mu_{jc}, \sigma_{jc}^2$ ước lượng bằng trung bình và phương sai mẫu của lớp $c$.
+   - **Liên hệ Generative (Naive Bayes) vs Discriminative (Logistic Regression) *(Tom Mitchell)*:**
+     - Khi GNB dùng chung phương sai giữa các lớp ($\sigma_{j0} = \sigma_{j1}$), xác suất hậu nghiệm $P(c \mid \mathbf{x})$ có **cùng dạng hàm logistic** tuyến tính với Logistic Regression.
+     - **Đánh đổi hội tụ vs sai số tiệm cận (Ng & Jordan):** Naive Bayes (Generative) hội tụ nhanh hơn rất nhiều khi **dữ liệu ít** ($O(\log d)$ mẫu) nhưng có **sai số tiệm cận lớn hơn** nếu giả thiết độc lập có điều kiện bị vi phạm; ngược lại, Logistic Regression (Discriminative) cần nhiều mẫu hơn ($O(d)$ mẫu) để hội tụ nhưng đạt **sai số tiệm cận thấp hơn** khi dữ liệu lớn.
    - *Tài liệu & Đường link tham khảo (Slide BayesML):* [Tom Mitchell — Generative & Discriminative Classifiers: Naive Bayes & Logistic Regression](https://www.cs.cmu.edu/~tom/mlbook/NBayesLogReg.pdf), [Text Classification with Naive Bayes in NumPy](https://julianstier.com/posts/2021/01/text-classification-with-naive-bayes-in-numpy/), [CMU Naive Bayes](http://www-2.cs.cmu.edu/afs/cs/project/theo-11/www/naive-bayes.html), [Demo BoW Tag Cloud (PrezTags)](http://chir.ag/projects/preztags/).
 
 #### So sánh SVM vs Naive Bayes & Mở rộng SVM cho $n$ lớp

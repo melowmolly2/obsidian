@@ -152,6 +152,7 @@ Trong AIMA 4e, cách chương trình tác nhân biểu diễn một trạng thá
 ## Liên kết & Tự kiểm tra
 
 - Ghi chú bài giảng liên quan: [[Lecture 1]], [[Lecture 2 - Solving problems by searching uniformed or blind search strategies]]
+- Tài liệu & liên kết slide Bài 1: [AIMA (Russell & Norvig)](http://aima.cs.berkeley.edu/) | [Stanford CS221](https://stanford-cs221.github.io/autumn2023/) | [QĐ 1671/QĐ-TTg (Chiến lược AI đến 2030, tầm nhìn 2045)](https://chinhphu.vn/?pageid=27160&docid=219354) | [Tượng đài Alan Turing (Wikipedia)](https://en.wikipedia.org/wiki/File:Alan_Turing_Memorial_Closer.jpg)
 - Tiếp theo: [[Bài 2 - Tìm kiếm mù và Đồ thị VÀ-HOẶC]]
 
 ### Câu hỏi tự kiểm tra nhanh

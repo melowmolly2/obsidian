@@ -177,6 +177,7 @@ function Solvable(u):
 ## Liên kết & Tự kiểm tra
 
 - Ghi chú bài giảng & sách liên quan: [[Lecture 2 - Solving problems by searching uniformed or blind search strategies]], [[sách/Chương 1|Sách - Chương 1: Tìm kiếm mù]]
+- Tài liệu & minh họa slide Bài 2: [OpenAI — Learning to Reason with LLMs (o1)](https://openai.com/index/learning-to-reason-with-llms/) | [GIF minh họa thuật toán Dijkstra (Wikipedia)](https://en.wikipedia.org/wiki/File:Dijkstras_progress_animation.gif)
 - Tiếp theo: [[Bài 3 - Tìm kiếm Heuristic, Tối ưu và Cực trị cục bộ]]
 
 ### Câu hỏi tự kiểm tra nhanh

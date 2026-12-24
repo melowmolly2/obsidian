@@ -31,7 +31,9 @@ Quan hệ bao hàm: Artificial Intelligence ⊃ Machine Learning ⊃ Deep Learni
     - Là AI Agent tự hành mã nguồn mở, điều khiển máy tính qua các ứng dụng nhắn tin (WhatsApp, Telegram, Zalo, Slack, Discord).
     - Biến "trợ lý ảo" thành "nhân viên ảo".
     - Đạt 100.000 sao trên GitHub ngày 30/1/2026 (trong ~3 tuần).
-- **Quy mô kinh tế & Việt Nam:** Thị trường AI dự báo đóng góp khoảng 13 nghìn tỷ USD cho kinh tế toàn cầu vào năm 2030. Tại Việt Nam có VinAI, FPT.AI, QACI, Viettel-AI, Zalo.AI cùng các chương trình AI4Life, AI4VN và **Quyết định số 1671/QĐ-TTg** (28/08/2026) phê duyệt *Chiến lược quốc gia về AI đến năm 2030, tầm nhìn đến năm 2045*.
+- **Quy mô kinh tế & Việt Nam:** Thị trường AI dự báo đóng góp khoảng 13 nghìn tỷ USD cho kinh tế toàn cầu vào năm 2030. Tại Việt Nam có VinAI, FPT.AI, QACI, Viettel-AI, Zalo.AI cùng các chương trình AI4Life, AI4VN và **Quyết định số 1671/QĐ-TTg** (28/08/2026) phê duyệt *Chiến lược quốc gia về AI đến năm 2030, tầm nhìn đến năm 2045*:
+    - *Mục tiêu đến 2030:* thuộc **top 3 Đông Nam Á** về R&D AI; quy mô kinh tế AI đạt **~6% GDP**; xuất khẩu sản phẩm/giải pháp AI đạt **~5 tỷ USD**; đào tạo **10.000 chuyên gia** và **50.000 nhân lực** đại học trở lên; tổng đầu tư **1–1,5% GDP/năm**; phát triển tối thiểu **8 mô hình AI tiếng Việt**, **5 nền tảng AI dùng chung** và **10 thương hiệu AI** cạnh tranh khu vực/quốc tế.
+    - *Tầm nhìn đến 2045:* thuộc **top 10 châu Á** về năng lực nghiên cứu, phát triển và làm chủ AI.
 
 AI đang tác động tới trí tưởng tượng của công chúng, kinh tế và chính trị.
 

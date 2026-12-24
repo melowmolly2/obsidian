@@ -90,6 +90,11 @@ $$f(n') = g(n') + h(n') = g(n) + c(n,a,n') + h(n') \ge g(n) + h(n) = f(n)$$
 - **Phương pháp tạo heuristic:**
   - **Relaxed Problem (Bài toán nới lỏng):** bỏ bớt điều kiện ràng buộc của bài toán gốc; chi phí nghiệm tối ưu của bài toán nới lỏng là một heuristic admissible (và consistent!) cho bài toán gốc.
   - **Pattern Databases (PDB):** giải chính xác bài toán con (chỉ xét một tập con quân cờ/ô) rồi lưu vào bảng tra cứu; **Disjoint Pattern Databases** có thể *cộng* lại mà vẫn admissible.
+- **Chọn nhanh heuristic trên lưới 2D & đồng nhất thang đo (*scale*):**
+  - *4 hướng (lên/xuống/trái/phải):* **Manhattan** $h = D \cdot (|dx| + |dy|)$.
+  - *8 hướng (thêm đường chéo chi phí $D_2$):* **Diagonal / Octile** $h = D(|dx| + |dy|) + (D_2 - 2D)\min(|dx|, |dy|)$ (với $D_2 = D$ là *Chebyshev*, $D_2 = \sqrt{2}D$ là *Octile*).
+  - *Di chuyển mọi hướng tự do:* **Euclidean** $h = D\sqrt{dx^2 + dy^2}$.
+  - *Lưu ý thang đo:* $h(n)$ và $g(n)$ **phải cùng đơn vị/thang đo**; nếu $h$ nhân quá nhỏ ($h \ll h^*$), $A^*$ mở rộng dàn trải gần như Dijkstra; nếu $h$ lớn hơn $h^*$, $A^*$ chạy nhanh hơn nhưng mất tính tối ưu.
 
 ---
 

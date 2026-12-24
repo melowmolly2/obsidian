@@ -32,7 +32,9 @@ Môi trường được phân loại theo 5 tiêu chí:
 
 Slide ghi 8-puzzle có "362,800 trạng thái". Con số đúng là $9! = 362,880$, trong đó chỉ một nửa, tức $9!/2 = 181,440$, là đạt tới được. Với 15-puzzle là khoảng $10^{12}$ và 24-puzzle là khoảng $10^{25}$.
 
-- **Liên hệ tìm kiếm & suy luận hiện đại (OpenAI o1, 12/09/2024):** Mô hình suy luận dùng học tăng cường (RL) để tạo chuỗi suy nghĩ nội bộ (*Chain of Thought*) trước khi trả lời; hiệu năng cải thiện ổn định khi tăng cả *train-time compute* lẫn *test-time compute* (đạt top AIME 2024, Codeforces và vượt chuẩn tiến sĩ trên GPQA Diamond). Tham khảo: [Learning to reason with LLMs (OpenAI)](https://openai.com/index/learning-to-reason-with-llms/).
+- **Liên hệ tìm kiếm & suy luận hiện đại (OpenAI o1, 12/09/2024):** Mô hình suy luận dùng học tăng cường (RL) để tạo chuỗi suy nghĩ nội bộ (*Chain of Thought*) trước khi trả lời; hiệu năng cải thiện ổn định khi tăng cả *train-time compute* lẫn *test-time compute*.
+    - *Kết quả nổi bật:* trên **AIME 2024**, GPT-4o giải được 12% (`1.8/15`), còn o1 đạt **74% (`pass@1`)**, **83% (`consensus@64`)** và **93%** khi *re-ranking* 1000 mẫu; trên **Codeforces** đạt **89th percentile** (Elo 1673; bản chuyên code đạt 1807 / 93rd percentile); vượt chuẩn tiến sĩ trên **GPQA Diamond** (`77.3%` pass@1).
+    - *An toàn & Ẩn CoT:* suy luận theo quy tắc an toàn trong CoT giúp chống *jailbreak* mạnh hơn (**StrongREJECT** tăng từ `0.220` lên `0.840`) và giảm từ chối nhầm (*over-refusal*). OpenAI **ẩn CoT thô** (chỉ hiện bản tóm tắt) để giữ CoT trung thực cho **CoT monitoring** (phát hiện lệch căn chỉnh / *reward hacking*). Tham khảo: [Learning to reason with LLMs (OpenAI)](https://openai.com/index/learning-to-reason-with-llms/).
 
 ## 2. Không gian trạng thái và cây tìm kiếm
 
