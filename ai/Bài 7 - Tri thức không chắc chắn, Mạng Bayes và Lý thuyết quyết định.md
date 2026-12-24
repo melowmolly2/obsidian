@@ -171,11 +171,17 @@ $$
 
 ## 6. Quyết định tuần tự — MDP, POMDP & Lý thuyết trò chơi (AIMA Ch 16–17)
 
-### 6.1. Quá trình quyết định Markov (MDP)
-Môi trường tuần tự, ngẫu nhiên, quan sát đầy đủ đặc tả bởi bộ $\langle S, A, P(s' \mid s, a), R(s, a, s'), \gamma \rangle$:
-- Hệ số chiết khấu (Discount factor) $\gamma \in [0, 1)$.
+### 6.1. Quá trình quyết định Markov (MDP — UET `2026_MDPs 1 & 2.pdf`)
+Môi trường tuần tự, ngẫu nhiên, quan sát đầy đủ đặc tả bởi bộ $\langle S, A, T(s, a, s'), R(s, a, s'), \gamma \rangle$ (trong đó $T(s, a, s') = P(s' \mid s, a)$ là hàm chuyển trạng thái), kèm trạng thái đầu $s_0$ và các trạng thái kết thúc (*terminal states*):
+- **Bối cảnh Deep RL hiện đại (2015–2026):** Atari DQN (Mnih et al. 2015) $\to$ AlphaGo (Silver et al. 2016) $\to$ RLHF/ChatGPT (Ouyang et al. 2022) $\to$ **DeepSeek-R1 & RLVR** (Guo et al. 2025). **Giải Turing 2024** trao cho [Andrew Barto](https://awards.acm.org/award-recipients/barto_9471663) và [Richard Sutton](https://awards.acm.org/award-recipients/sutton_0160594) cho nền tảng Học tăng cường. Phân tích gần đây của Jared Kaplan ([Anthropic, 04/12/2026](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)) chỉ ra 3 hạn chế nếu chỉ dùng *pretraining loss* để kiểm soát tốc độ phát triển AI: (1) bỏ qua bước nhảy năng lực lớn từ RL (đo bằng chỉ số ECI), (2) dễ bị *Goodhart* / tối ưu đối phó, và (3) giới hạn pretraining sẽ thúc đẩy các phòng lab đẩy mạnh RL vốn có rủi ro lệch căn chỉnh (*misalignment*) cao hơn.
+- **Tiện ích của chuỗi & Định lý Ưu tiên dừng (*Stationary Preferences*):** Nếu ưu tiên giữa hai chuỗi phần thưởng không đổi khi dịch thời gian ($[r_0, r_1, \dots] \succ [r'_0, r'_1, \dots] \implies [r, r_0, r_1, \dots] \succ [r, r'_0, r'_1, \dots]$), thì hàm tiện ích chỉ có thể là **cộng tuyến tính** ($\sum R_t$) hoặc **cộng chiết khấu** ($\sum \gamma^t R_t$).
+- **3 cách tránh tiện ích vô hạn trong MDP vô hạn bước:**
+  1. **Finite horizon (Tầm nhìn hữu hạn $N$ bước):** dừng sau $N$ bước $\implies$ chính sách tối ưu trở thành **không dừng (*nonstationary*)** (phụ thuộc số bước còn lại).
+  2. **Discounting ($0 < \gamma < 1$):** đảm bảo chuỗi hội tụ tuyệt đối với cận $|G_t| \le \dfrac{R_{\max}}{1-\gamma}$.
+  3. **Absorbing state (Trạng thái hấp thụ):** mọi chính sách đều chắc chắn kết thúc tại một trạng thái terminal có phần thưởng $0$.
+- **Hệ số chiết khấu (Discount factor):** $\gamma \in [0, 1)$.
 - **Chính sách (Policy):**
-  - *Tất định:* $\pi: S \to A$ (ánh xạ mỗi trạng thái sang một hành động).
+  - *Tất định:* $\pi: S \to A$ (ánh xạ mỗi trạng thái sang một hành động; chính sách tối ưu $\pi^*$ định nghĩa một *reflex agent* tối ưu).
   - *Ngẫu nhiên (dừng — stationary stochastic policy):* $\pi(a \mid s) = \mathbb{P}_{\pi}(A_t = a \mid S_t = s)$.
 - **Lợi ích chiết khấu (Discounted Return) & Hàm giá trị:**
   - $G_t = \sum_{k=0}^{\infty} \gamma^k R_{t+k+1}$ (khi $|R_t| \le R_{\max}$ và $\gamma \in [0, 1)$, chuỗi hội tụ tuyệt đối và $|G_t| \le \dfrac{R_{\max}}{1 - \gamma}$).
@@ -217,13 +223,23 @@ $$
 *(Hoặc với phần thưởng chỉ phụ thuộc trạng thái $R(s)$ trong AIMA: $U(s) = R(s) + \gamma \max_{a} \sum_{s'} P(s' \mid s, a) U(s')$).*
 Và chính sách tối ưu: $\pi^*(s) = \arg\max_{a} \sum_{s'} P(s' \mid s, a)\big[R(s,a,s') + \gamma U(s')\big]$.
 
-#### Hai thuật toán giải MDP khi đã biết mô hình $(P, R)$
-1. **Value Iteration (Lặp giá trị):** khởi tạo $U_0(s) = 0$; lặp cập nhật đồng bộ theo Bellman:
-   $$U_{i+1}(s) \leftarrow R(s) + \gamma \max_{a \in A(s)} \sum_{s'} P(s' \mid s, a) U_i(s')$$
-   Hội tụ duy nhất về $U^*$ vì toán tử Bellman là ánh xạ co (*contraction*) với hệ số $\gamma$.
-2. **Policy Iteration (Lặp chính sách):** xen kẽ 2 bước:
-   - *Policy Evaluation:* với $\pi_i$ cố định, giải hệ phương trình tuyến tính $U^{\pi_i}(s) = R(s) + \gamma \sum_{s'} P(s' \mid s, \pi_i(s)) U^{\pi_i}(s')$ (tốn $O(|S|^3)$ hoặc lặp gần đúng — Modified Policy Iteration).
-   - *Policy Improvement:* cập nhật tham lam $\pi_{i+1}(s) \leftarrow \arg\max_a \sum_{s'} P(s' \mid s, a) U^{\pi_i}(s')$. Dừng khi chính sách không đổi!
+#### Hai thuật toán giải MDP khi đã biết mô hình $(T, R)$ & Trích xuất chính sách
+1. **Value Iteration (Lặp giá trị — Time-limited values $V_k$):** khởi tạo $V_0(s) = 0$; lặp cập nhật đồng bộ theo phương trình tối ưu Bellman:
+   $$V_{k+1}(s) \leftarrow \max_{a \in A(s)} \sum_{s'} T(s, a, s')\big[ R(s, a, s') + \gamma V_k(s') \big]$$
+   - **Độ phức tạp & Hội tụ:** Tốn $O(|S|^2 |A|)$ mỗi vòng lặp (có thể dùng cập nhật *in-place* để hội tụ nhanh hơn). Do toán tử Bellman là ánh xạ co hệ số $\gamma$, sai số giảm mũ: $|V_k(s) - V_{k+1}(s)| \le \gamma^k \max |R| \implies V_k \to V^*$.
+   - **3 nhược điểm của Value Iteration:** chậm ($O(|S|^2 |A|)$ mỗi vòng), hành động $\max$ ít thay đổi giữa các vòng, và **chính sách tối ưu $\pi^*$ thường hội tụ rất lâu trước khi giá trị $V_k$ hội tụ**.
+2. **Trích xuất chính sách (*Policy Extraction*):**
+   - **Từ $V^*(s)$:** phải làm *1-step lookahead* (mini-expectimax) và **cần biết $T, R$**: $\pi^*(s) = \arg\max_a \sum_{s'} T(s, a, s')\big[R(s, a, s') + \gamma V^*(s')\big]$.
+   - **Từ $Q^*(s, a)$:** tầm thường, **không cần $T, R$**: $\pi^*(s) = \arg\max_a Q^*(s, a)$ *(đây là lý do Q-Learning học $Q$ thay vì $V$)*.
+3. **Policy Iteration (Lặp chính sách):** xen kẽ 2 bước đến khi $\pi_{i+1} = \pi_i$:
+   - *Policy Evaluation:* với $\pi_i$ cố định, tính $V^{\pi_i}(s)$ bằng lặp cố định ($O(|S|^2)$ mỗi vòng — không có $\max_a$) hoặc giải hệ phương trình tuyến tính ($O(|S|^3)$).
+   - *Policy Improvement:* cập nhật tham lam $\pi_{i+1}(s) \leftarrow \arg\max_a \sum_{s'} T(s, a, s')\big[R(s, a, s') + \gamma V^{\pi_i}(s')\big]$.
+   - **Hội tụ:** Cải thiện đơn điệu ($V^{\pi_{i+1}}(s) \ge V^{\pi_i}(s)$ mọi $s$); khi đạt điểm bất động thì thỏa Bellman tối ưu; vì số chính sách hữu hạn ($|A|^{|S|}$) nên dừng sau hữu hạn vòng (thường rất ít vòng so với VI).
+
+#### Hai ví dụ kinh điển của slide MDP 2026 & Lộ trình sang RL
+- **Grid World (Lưới $4 \times 3$, ô thưởng $+1$ và phạt $-1$):** Hành động có nhiễu: $80\%$ đi đúng hướng chọn, $10\%$ lệch trái, $10\%$ lệch phải (đụng tường thì đứng yên). Ảnh hưởng của *living reward* $r$: khi $r$ rất âm (vd $-2$) tác nhân chấp nhận lao vào $-1$ để kết thúc sớm; khi $r \approx -0{,}03$ đi an toàn tới $+1$; khi $r > 0$ tác nhân cố tình né cả hai ô terminal để sống mãi.
+- **Racing MDP (3 trạng thái: `Cool`, `Warm`, `Overheated`; 2 hành động: `Slow`, `Fast`):** Ở `Cool`, đi `Slow` sang `Cool` ($p=1$, $+1$), đi `Fast` sang `Cool`/`Warm` ($0{,}5/0{,}5$, $+2$); ở `Warm`, đi `Slow` sang `Cool`/`Warm` ($0{,}5/0{,}5$, $+1$), đi `Fast` sang `Overheated` ($p=1$, $-10$). Minh họa rõ Policy Iteration hội tụ chỉ sau vài bước ($\pi_0 \to \pi_1 \to \pi_2 \to \pi_3$) trong khi Value Iteration cần tới hàng chục vòng ($V_{91}$).
+- **Lộ trình chuyển sang Học tăng cường (Shiyu Zhao, 2025 — *Mathematical Foundations of RL*):** Khi **không biết $T$ và $R$**, đi từ Bellman / VI / PI $\to$ Monte Carlo $\to$ Stochastic Approximation $\to$ Temporal-Difference (TD) $\to$ Value Function Methods / Deep RL $\to$ Policy Gradient $\to$ Actor-Critic $\to$ **PPO / GRPO** (dùng để huấn luyện LLM suy luận).
 
 ### 6.2. POMDP & Multi-Armed Bandits & Game Theory
 - **POMDP (Partially Observable MDP):** trạng thái thật bị ẩn $\implies$ tác nhân duy trì **Belief State $b(s)$** (phân phối xác suất trên các trạng thái) và cập nhật $b'$ qua lọc Bayes; thực chất là MDP trên không gian liên tục các belief states.

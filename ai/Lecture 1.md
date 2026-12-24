@@ -17,19 +17,21 @@
 
 ## 2. Vì sao học AI
 
-Quan hệ bao hàm: Artificial Intelligence ⊃ Machine Learning ⊃ Deep Learning / Generative AI.
+Quan hệ bao hàm: Artificial Intelligence ⊃ Machine Learning ⊃ Deep Learning ⊃ Generative AI.
+
+**4 làn sóng phát triển AI:** $\text{Perception AI} \to \text{Generative AI} \to \text{Agentic AI} \to \text{Physical AI}$.
 
 **Một số cột mốc nổi bật:**
 
 - **AlphaGo:** tháng 3/2016 thắng kỳ thủ cờ vây Lee Sedol (Hàn Quốc) với tỉ số 4-1. Năm 2017, **AlphaGo Zero** thắng AlphaGo gốc với tỉ số 100-0.
-- **ImageNet:** lỗi phân loại ảnh của hệ thống tốt nhất giảm từ 26% (2011) xuống 3.1% (2016), thấp hơn con người.
-- **ChatGPT:** OpenAI ra mắt tháng 11/2022, dựa trên GPT-3 (kiến trúc transformer, 175 tỷ tham số, ngữ cảnh 2048 token). Theo slide, đạt 10 triệu người dùng sau 40 ngày.
-- **DeepSeek-R1:** ra mắt ngày 23/1/2025, là mô hình suy luận mã nguồn mở, tương tự o1 của OpenAI.
-- **OpenClaw (2025-2026):**
+- **ImageNet:** lỗi phân loại ảnh của hệ thống tốt nhất giảm từ 26% (2011) xuống 3.1% (2016), thấp hơn con người (top-1 đạt 90.2% với Meta Pseudo Labels + EfficientNet-L2).
+- **ChatGPT:** OpenAI ra mắt tháng 11/2022, dựa trên GPT-3 (kiến trúc transformer, 175 tỷ tham số, ngữ cảnh 2048 token). Đạt 10 triệu người dùng sau 40 ngày và 100 triệu sau 2 tháng.
+- **DeepSeek-R1:** ra mắt ngày 23/1/2025, mở ra làn sóng mô hình suy luận (reasoning LLMs: Qwen 3, Gemini 3, GPT 5.2, Claude Opus 4.6) và được đánh giá qua các chuẩn mới như *Humanity's Last Exam*.
+- **OpenClaw (2025-2026, Peter Steinberger):**
     - Là AI Agent tự hành mã nguồn mở, điều khiển máy tính qua các ứng dụng nhắn tin (WhatsApp, Telegram, Zalo, Slack, Discord).
     - Biến "trợ lý ảo" thành "nhân viên ảo".
-    - Đạt 100.000 sao trên GitHub ngày 30/1/2026.
-- **Ở Việt Nam:** VinAI, FPT.AI, Viettel-AI, Zalo.AI. Các chương trình AI4Life, AI4VN. Slide cũng nhắc Chiến lược quốc gia về AI đến 2030, tầm nhìn 2045.
+    - Đạt 100.000 sao trên GitHub ngày 30/1/2026 (trong ~3 tuần).
+- **Quy mô kinh tế & Việt Nam:** Thị trường AI dự báo đóng góp khoảng 13 nghìn tỷ USD cho kinh tế toàn cầu vào năm 2030. Tại Việt Nam có VinAI, FPT.AI, QACI, Viettel-AI, Zalo.AI cùng các chương trình AI4Life, AI4VN và **Quyết định số 1671/QĐ-TTg** (28/08/2026) phê duyệt *Chiến lược quốc gia về AI đến năm 2030, tầm nhìn đến năm 2045*.
 
 AI đang tác động tới trí tưởng tượng của công chúng, kinh tế và chính trị.
 
@@ -160,9 +162,15 @@ Ba nguyên nhân khiến giai đoạn đầu thất bại, hay được hỏi: t
 
 ## Mẹo ôn thi
 
-- Học thuộc **bốn cách nhìn về AI** và **bốn năng lực cần có để qua Turing Test**.
-- Nhớ các cột mốc: AlphaGo (2016), ImageNet (26% $\to$ 3.1%), ChatGPT (11/2022), DeepSeek-R1 (1/2025).
+- Học thuộc **bốn cách nhìn về AI**, **4 làn sóng AI** và **bốn năng lực cần có để qua Turing Test**.
+- Nhớ các cột mốc: AlphaGo (2016), ImageNet (26% $\to$ 3.1%), ChatGPT (11/2022), DeepSeek-R1 (1/2025), OpenClaw (1/2026), Quyết định 1671/QĐ-TTg (28/08/2026).
 - Nắm rõ chính sách dùng AI sinh văn bản và cách tính điểm của môn.
+
+## Tài liệu & Đường link tham khảo (Slide Bài 1)
+
+- Giáo trình AIMA (Russell & Norvig): [aima.cs.berkeley.edu](http://aima.cs.berkeley.edu/)
+- Bài giảng Stanford CS221: [stanford-cs221.github.io/autumn2023](https://stanford-cs221.github.io/autumn2023/)
+- Quyết định số 1671/QĐ-TTg (Chiến lược quốc gia về AI đến 2030, tầm nhìn 2045): [chinhphu.vn (docid=219354)](https://chinhphu.vn/?pageid=27160&docid=219354)
 
 
 

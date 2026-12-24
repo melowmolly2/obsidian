@@ -151,7 +151,7 @@ Trong AIMA 4e, cách chương trình tác nhân biểu diễn một trạng thá
 
 ## Liên kết & Tự kiểm tra
 
-- Ghi chú bài giảng liên quan: [[Lecture 1]], [[Lecture 2 - Solving problems by searching uniformed or blind search strategies]], [[ai ethics]]
+- Ghi chú bài giảng liên quan: [[Lecture 1]], [[Lecture 2 - Solving problems by searching uniformed or blind search strategies]]
 - Tiếp theo: [[Bài 2 - Tìm kiếm mù và Đồ thị VÀ-HOẶC]]
 
 ### Câu hỏi tự kiểm tra nhanh

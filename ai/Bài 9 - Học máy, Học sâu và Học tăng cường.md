@@ -66,20 +66,56 @@ tags:
 | **Unsupervised Learning** *(Không giám sát)* | Chỉ có $\mathbf{x}_i$, không nhãn | Tìm cấu trúc ẩn trong dữ liệu | Phân cụm ($k$-means), Giảm chiều (PCA), Phát hiện bất thường |
 | **Reinforcement Learning** *(Học tăng cường)* | Trạng thái $s_t$, hành động $a_t$, phần thưởng $r_t$ | Học chính sách $\pi^*(s)$ tối đa hóa tổng thưởng chiết khấu | Chơi game (AlphaGo), Điều khiển robot, Xe tự hành |
 
-### 1.1. Định nghĩa chuẩn & Khung rủi ro thống kê (UET `2026_Slides7_ML_basic.pdf`)
+### 1.1. Định nghĩa chuẩn, Kiến trúc ML & Khung rủi ro thống kê (UET `2026_Slides7_ML_basic.pdf`)
 - **Định nghĩa Tom Mitchell (1997):** Một chương trình học từ **kinh nghiệm $E$** đối với **lớp tác vụ $T$** và **thước đo hiệu năng $P$**, nếu hiệu năng tại $T$ (đo bằng $P$) tăng lên theo $E$.
+- **Kiến trúc hệ thống ML & Biểu diễn dữ liệu:** Gồm 2 pha tách biệt: **Learning** (tập huấn luyện $\to$ thuật toán học $\to$ mô hình $f$) và **Inference** (dữ liệu mới $\to$ mô hình $f \to$ dự đoán). Ma trận dữ liệu có kích thước $n \times (d+1)$ (1 đầu ra) hoặc $n \times (d+m)$ ($m$ đầu ra), với $n$ mẫu và $d$ đặc trưng (*raw*, *preprocessed* hoặc *hand-engineered* như **BoW**, **HoG**).
+- **3 thành phần của thuật toán ML:** (1) **Họ hàm giả thuyết $\mathcal{F}$** (độ giàu biểu diễn gọi là **Capacity**, vd phân cấp $F_{\text{const}} \subset F_{\text{linear}} \subset F_{\text{polynomial}}$), (2) **Hàm mất mát $L$**, (3) **Thuật toán tối ưu hóa**.
 - **Expected Risk vs Empirical Risk Minimization (ERM):**
-  - Mục tiêu lý tưởng là cực tiểu hóa **lỗi tổng quát hóa (Expected Risk)** trên phân phối thực chưa biết $p(x, y)$.
-  - Do không tính trực tiếp được $p(x, y)$, pha huấn luyện dùng **ERM**: cực tiểu hóa mất mát trung bình trên tập dữ liệu hữu hạn, chọn hàm $f \in \mathcal{F}$ (trong đó độ giàu biểu diễn của $\mathcal{F}$ gọi là **Capacity**).
-- **4 tính chất toán học của MLE:** *Tính nhất quán (Consistency)*, *Tính chuẩn tiệm cận*, *Tính hiệu quả* (**đạt cận dưới Cramér–Rao** về phương sai nhỏ nhất trong lớp các ước lượng không chệch tiệm cận), và **Tính bất biến (Invariance)** — chính tính bất biến giúp Deep Learning xếp chồng hàng trăm lớp phi tuyến mà mục tiêu MLE vẫn giữ nguyên ý nghĩa như một phép tái tham số hóa phân phối đầu ra.
+  - Mục tiêu lý tưởng là cực tiểu hóa **lỗi tổng quát hóa (Expected Risk)** $R(f) = \mathbb{E}_{(x,y)\sim p}[L(f(x), y)]$ trên phân phối thực chưa biết $p(x, y)$.
+  - Do không biết $p(x, y)$, pha huấn luyện dùng **ERM**: cực tiểu hóa mất mát trung bình $\hat{R}(f, D) = \frac{1}{n}\sum_{i=1}^n L(f(x_i), y_i)$ trên tập dữ liệu hữu hạn.
+- **Liên hệ KL Divergence $\leftrightarrow$ NLL $\leftrightarrow$ MLE:**
+  $$D_{\text{KL}}\big(p_{\text{data}} \| p_{\text{model}}\big) = \mathbb{E}_{x \sim p_{\text{data}}}\!\left[\log \frac{p_{\text{data}}(x)}{p_{\text{model}}(x)}\right] = -H(p_{\text{data}}) - \mathbb{E}_{x \sim p_{\text{data}}}\big[\log p_{\text{model}}(x)\big]$$
+  Vì $-H(p_{\text{data}})$ là hằng số theo tham số mô hình, cực tiểu hóa KL Divergence tương đương cực tiểu hóa **Negative Log-Likelihood (NLL)** (ERM với log-loss), và tương đương **Maximum Likelihood Estimation (MLE)**.
+- **4 tính chất toán học của MLE:** *Tính nhất quán (Consistency)*, *Tính chuẩn tiệm cận (Asymptotic Normality)*, *Tính hiệu quả (Efficiency)* (**đạt cận dưới Cramér–Rao** về phương sai nhỏ nhất trong lớp ước lượng không chệch tiệm cận), và **Tính bất biến (Invariance)** — tính chất quan trọng nhất cho Deep Learning vì cho phép xếp chồng nhiều lớp phi tuyến mà mục tiêu MLE vẫn bảo toàn ý nghĩa như một phép tái tham số hóa phân phối đầu ra.
+- **Bảng phân biệt Siêu tham số (*Hyperparameters*) vs Tham số học được (*Learned Parameters*):**
+
+| Mô hình | Siêu tham số (chọn trước khi học) | Tham số học được (từ dữ liệu) |
+|---|---|---|
+| **Logistic Regression** | Độ mạnh điều chuẩn $\lambda$, learning rate $\eta$ | Vector trọng số $\mathbf{w}$, hệ số chệch $b$ |
+| **Linear / Kernel SVM** | Hệ số phạt $C$, loại kernel & tham số kernel ($\gamma$, bậc $d$) | Trọng số $\mathbf{w}, b$ (hoặc hệ số Lagrange $\alpha_i$, support vectors) |
+| **Neural Network (MLP)** | Số tầng ẩn, số nơ-ron, hàm kích hoạt, $\eta$, batch size, dropout | Ma trận trọng số $\mathbf{W}^{(l)}$, vector bias $\mathbf{b}^{(l)}$ |
+| **Decision Tree** | Độ sâu tối đa `max_depth`, số mẫu tối thiểu để tách, tiêu chí tách | Thuộc tính tách & ngưỡng chia tại từng nút trong cây |
+| **$k$-NN** | Số láng giềng $k$, độ đo khoảng cách (Euclid, Manhattan...) | Không có tham số học tường minh (*non-parametric / lazy*) |
+
 - **Double Descent, No Free Lunch & Dao cạo Occam:**
-  - Học máy cổ điển tuân theo đường cong đánh đổi **Bias–Variance** hình chữ U; còn **Deep Learning** thể hiện đường cong **Double Descent** (khi qua ngưỡng quá tham số hóa *over-parameterization*, sai số test lại giảm bền vững!).
+  - Học máy cổ điển tuân theo đường cong đánh đổi **Bias–Variance** hình chữ U; còn **Deep Learning** thể hiện đường cong **Double Descent** (khi vượt ngưỡng nội suy sang vùng quá tham số hóa *over-parameterization*, sai số test lại giảm bền vững).
   - **Định lý No Free Lunch:** Không tồn tại một thuật toán học máy đơn lẻ nào vượt trội mọi thuật toán khác trên tất cả mọi bài toán.
   - **Nguyên lý Dao cạo Occam (Occam's Razor):** Giữa các giả thuyết giải thích dữ liệu tốt ngang nhau, ưu tiên giả thuyết **đơn giản nhất** (ít tham số / capacity thấp hơn) để tăng khả năng tổng quát hóa.
-- **Lấy mẫu mất cân bằng & Thước đo phân lớp đa lớp:**
-  - *Xử lý dữ liệu mất cân bằng (Imbalanced Data):* Undersampling, Oversampling và **SMOTE** (tạo mẫu tổng hợp cho lớp thiểu số bằng nội suy tuyến tính giữa các láng giềng gần nhất $k$-NN).
-  - *Thước đo ưu tiên khi mất cân bằng:* **PR-AUC** (diện tích dưới đường cong Precision–Recall) phản ánh sát hơn ROC-AUC khi lớp dương rất hiếm.
-  - *Gộp chỉ số cho phân lớp đa lớp:* **Macro-average** (trung bình đều qua mọi lớp — coi trọng lớp hiếm), **Micro-average** (gộp tổng $TP, FP, FN$ toàn cục — bị chi phối bởi lớp lớn), **Weighted-average** (trung bình có trọng số theo kích thước lớp).
+- **Vòng đời dự án ML & Tài nguyên:** Theo Chip Huyen (*Designing Machine Learning Systems*): Xác định bài toán $\to$ Kỹ thuật dữ liệu $\to$ Phát triển mô hình $\to$ Triển khai $\to$ Giám sát & học liên tục $\to$ Đánh giá tác động kinh doanh. Nguồn dữ liệu chuẩn: UCI ML Repository, LDC, PennTree Bank, [Kaggle](https://www.kaggle.com/). Tham khảo thêm: [Machine Learning cơ bản](http://machinelearningcoban.com/), [Thống kê dữ liệu sinh ra mỗi ngày](https://explodingtopics.com/blog/data-generated-per-day).
+
+### 1.2. Đánh giá hiệu năng học máy (UET `2023_Slide3-Danh_gia_hieu_nang.pdf`)
+- **Phân loại đánh giá:** **Đánh giá thực nghiệm (*Experimental*)** (chạy trên tập dữ liệu thực — phổ biến nhất) vs **Đánh giá phân tích (*Analytical*)** (chứng minh lý thuyết). Phân biệt rõ **Phương pháp đánh giá** (cách chia/lấy mẫu dữ liệu) và **Độ đo đánh giá** (công thức tính điểm).
+- **Các yếu tố ảnh hưởng đến hiệu năng:** phân bố lớp (cân bằng vs mất cân bằng), chi phí phân loại sai (*misclassification cost*), kích thước tập huấn luyện (*train*), tập tối ưu (*validation*) và tập kiểm thử (*test*).
+- **6 phương pháp lấy mẫu đánh giá:**
+
+| Phương pháp | Cơ chế chia tập | Đặc điểm & Khi nào dùng |
+|---|---|---|
+| **Hold-out** | Chia cố định (vd $2/3$ train, $1/3$ test) | Nhanh, dùng khi tập dữ liệu $D$ **lớn** |
+| **Stratified sampling** | Chia giữ nguyên tỷ lệ phân bố các lớp | Dùng khi dữ liệu **mất cân bằng hoặc nhỏ**; **không áp dụng cho hồi quy** |
+| **Repeated hold-out** | Lặp hold-out nhiều lần rồi lấy trung bình | Giảm phương sai so với 1 lần, nhưng các tập test vẫn giao nhau |
+| **$k$-fold Cross-Validation** | Chia $D$ thành $k$ phần bằng nhau ($k=5$ hoặc $10$), mỗi lần giữ 1 phần làm test (thường kết hợp *stratified*) | Mọi mẫu đều được kiểm thử đúng 1 lần; phù hợp dữ liệu **vừa và nhỏ** |
+| **Leave-One-Out CV (LOOCV)** | $k = |D|$ (mỗi lần chừa đúng 1 mẫu làm test) | Không ngẫu nhiên hóa, **không phân tầng được**, chi phí tính toán rất cao; dùng khi $D$ **rất nhỏ** |
+| **Bootstrap sampling** | Rút ngẫu nhiên **có hoàn lại** $n$ lần từ $n$ mẫu làm train; phần còn lại làm test | Xác suất một mẫu không được chọn vào train là $(1 - 1/n)^n \approx e^{-1} \approx \mathbf{36{,}8\%}$ (tập train chứa $\approx \mathbf{63{,}2\%}$ mẫu phân biệt); dùng khi $D$ **rất nhỏ** |
+
+- **6 tiêu chí đánh giá mô hình:** (1) **Accuracy** (Phân lớp dùng hàm chỉ thị đúng/sai; Hồi quy dùng **MAE** $= \dfrac{1}{|D_{\text{test}}|}\sum_{x \in D_{\text{test}}} |d(x) - o(x)|$), (2) **Efficiency** (tốc độ huấn luyện & suy luận), (3) **Robustness** (ổn định trước nhiễu/dữ liệu thiếu), (4) **Scalability** (khả năng mở rộng với dữ liệu lớn), (5) **Interpretability** (khả năng giải thích), (6) **Complexity** (độ phức tạp mô hình — gắn với Dao cạo Occam).
+- **Ma trận nhầm lẫn (*Confusion Matrix / Contingency Table*) & Các độ đo phân lớp:**
+  Với từng lớp $i$, đếm 4 đại lượng: $TP_i$ (dương đúng), $FP_i$ (dương giả), $TN_i$ (âm đúng), $FN_i$ (âm giả):
+  $$\text{Precision}_i = \frac{TP_i}{TP_i + FP_i}, \qquad \text{Recall}_i = \frac{TP_i}{TP_i + FN_i}, \qquad F_{1,i} = \frac{2 \cdot \text{Precision}_i \cdot \text{Recall}_i}{\text{Precision}_i + \text{Recall}_i}$$
+  - **Macro-averaging** (trung bình đều theo số lớp $K$ — coi trọng ngang nhau cả lớp hiếm):
+    $$P_{\text{macro}} = \frac{1}{K}\sum_{i=1}^K P_i, \qquad R_{\text{macro}} = \frac{1}{K}\sum_{i=1}^K R_i$$
+  - **Micro-averaging** (gộp tổng $TP, FP, FN$ toàn cục trước khi chia — bị chi phối bởi lớp nhiều mẫu):
+    $$P_{\text{micro}} = \frac{\sum_{i=1}^K TP_i}{\sum_{i=1}^K (TP_i + FP_i)}, \qquad R_{\text{micro}} = \frac{\sum_{i=1}^K TP_i}{\sum_{i=1}^K (TP_i + FN_i)}$$
+  - *Xử lý mất cân bằng & độ đo mở rộng:* Undersampling, Oversampling, **SMOTE** (nội suy tuyến tính giữa $k$-NN lớp thiểu số); ưu tiên **PR-AUC** hơn ROC-AUC khi lớp dương rất hiếm; có thể dùng **Weighted-average** (trọng số theo kích thước lớp).
 
 ### Đánh đổi Bias–Variance, Overfitting & Model Selection
 - **Underfitting (High Bias):** mô hình quá đơn giản $\implies$ sai số cao trên cả tập huấn luyện lẫn tập kiểm thử.

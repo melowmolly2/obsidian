@@ -80,11 +80,10 @@ flowchart TD
 > Các file bạn đã ghi chú trước đó vẫn được giữ nguyên vẹn và liên kết trực tiếp tại đây để tiện đối chiếu slide lớp và BTL Cờ tướng:
 > - **Slide & Lecture notes (INT3401E — VNU-UET):**
 >   - [[Lecture 1]] — Giới thiệu môn học & tổng quan AI
->   - [[Lecture 2 - Solving problems by searching uniformed or blind search strategies]] — Tìm kiếm mù (kèm [[Bai 2-Tim kiem mu (1).pdf]])
+>   - [[Lecture 2 - Solving problems by searching uniformed or blind search strategies]] — Tìm kiếm mù
 >   - [[Lecture 3]] — Tìm kiếm Heuristic & $A^*$
 >   - [[Lecture 5]] — Tri thức & Knowledge Graph
 >   - [[C4]] — Tóm tắt Chương 4 Tìm kiếm có đối thủ
->   - [[ai ethics]] — Trụ cột ứng dụng AI
 > - **Ghi chú giáo trình gốc (`ai/sách/`):**
 >   - [[sách/Chương 1|Sách - Chương 1: Tìm kiếm mù]]
 >   - [[sách/Chương 2|Sách - Chương 2: Tìm kiếm kinh nghiệm]]

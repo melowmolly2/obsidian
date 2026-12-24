@@ -20,14 +20,19 @@ Môi trường được phân loại theo 5 tiêu chí:
 - tĩnh hay động;
 - rời rạc hay liên tục.
 
-**Ví dụ 8-puzzle:**
+**Các ví dụ mô hình hóa bài toán tìm kiếm trong slide:**
 
-- Trạng thái: vị trí các ô số.
-- Hành động: dịch ô trống trái, phải, lên, xuống.
-- Kiểm tra đích: trạng thái có khớp trạng thái đích không.
-- Chi phí: 1 cho mỗi bước đi.
+- **Bài toán đong nước (Water Jug):** 3 bình dung tích 3l, 5l, 9l (ban đầu rỗng hoặc tùy đề), mục tiêu đong đúng 7l. Trạng thái là bộ 3 lượng nước $(x, y, z)$; hành động là đổ đầy, đổ hết hoặc rót từ bình này sang bình khác.
+- **Nông dân – Cải – Dê – Sói:** đưa cả 4 qua sông sao cho không để Sói ở riêng với Dê, hay Dê ở riêng với Cải khi không có Nông dân.
+- **Ví dụ 8-puzzle:**
+    - Trạng thái: vị trí các ô số.
+    - Hành động: dịch ô trống trái, phải, lên, xuống.
+    - Kiểm tra đích: trạng thái có khớp trạng thái đích không.
+    - Chi phí: 1 cho mỗi bước đi.
 
 Slide ghi 8-puzzle có "362,800 trạng thái". Con số đúng là $9! = 362,880$, trong đó chỉ một nửa, tức $9!/2 = 181,440$, là đạt tới được. Với 15-puzzle là khoảng $10^{12}$ và 24-puzzle là khoảng $10^{25}$.
+
+- **Liên hệ tìm kiếm & suy luận hiện đại (OpenAI o1, 12/09/2024):** Mô hình suy luận dùng học tăng cường (RL) để tạo chuỗi suy nghĩ nội bộ (*Chain of Thought*) trước khi trả lời; hiệu năng cải thiện ổn định khi tăng cả *train-time compute* lẫn *test-time compute* (đạt top AIME 2024, Codeforces và vượt chuẩn tiến sĩ trên GPQA Diamond). Tham khảo: [Learning to reason with LLMs (OpenAI)](https://openai.com/index/learning-to-reason-with-llms/).
 
 ## 2. Không gian trạng thái và cây tìm kiếm
 
@@ -131,5 +136,3 @@ Ba tham số:
 - **IDS** thường là lựa chọn tốt khi không gian lớn và chưa biết độ sâu nghiệm.
 - Slide có bài tập "Find path from A to K" (BFS và DFS) và câu hỏi "When will BFS outperform DFS?". Nên tự làm hai bài này.
 - Ví dụ UCS trong slide: thứ tự mở rộng là $(S, p, d, b, e, a, r, f, e, G)$.
-
-Nếu muốn, mình có thể làm thêm bộ câu hỏi trắc nghiệm hoặc flashcard để ôn phần này. 

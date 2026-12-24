@@ -176,7 +176,7 @@ function Solvable(u):
 
 ## Liên kết & Tự kiểm tra
 
-- Ghi chú bài giảng & sách liên quan: [[Lecture 2 - Solving problems by searching uniformed or blind search strategies]], [[sách/Chương 1|Sách - Chương 1: Tìm kiếm mù]], [[Bai 2-Tim kiem mu (1).pdf]]
+- Ghi chú bài giảng & sách liên quan: [[Lecture 2 - Solving problems by searching uniformed or blind search strategies]], [[sách/Chương 1|Sách - Chương 1: Tìm kiếm mù]]
 - Tiếp theo: [[Bài 3 - Tìm kiếm Heuristic, Tối ưu và Cực trị cục bộ]]
 
 ### Câu hỏi tự kiểm tra nhanh

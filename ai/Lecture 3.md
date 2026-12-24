@@ -163,4 +163,6 @@ Mình tự giải, bạn nên đối chiếu lại với đáp án của thầy:
 - Hill-climbing là DFS có sắp xếp con. Beam search là BFS có cắt tỉa theo độ rộng $k$.
 - Cần biết tính tay $h_1$, $h_2$ cho 8-puzzle và chạy A* trên đồ thị nhỏ như bài tập cuối.
 
-Nếu muốn, mình có thể tạo bộ trắc nghiệm hoặc flashcard cho tuần 3.
+## Tài liệu & Đường link tham khảo (Slide Bài 3)
+
+- So sánh trực quan A*, Greedy Best-First và Dijkstra (Amit Patel — Stanford): [A* Comparison](http://theory.stanford.edu/~amitp/GameProgramming/AStarComparison.html)
