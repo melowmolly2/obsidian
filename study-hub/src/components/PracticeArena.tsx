@@ -86,8 +86,50 @@ export function PracticeArena({
     return () => clearInterval(t);
   }, [timerRunning, mode]);
 
+  const courseCounts = useMemo(() => {
+    const map: Record<string, { mcq: number; vault: number }> = {};
+    for (const c of courses) map[c.id] = { mcq: 0, vault: 0 };
+    for (const q of CURATED_QUIZZES) {
+      if (!map[q.courseId]) map[q.courseId] = { mcq: 0, vault: 0 };
+      map[q.courseId].mcq++;
+    }
+    for (const v of vaultCards) {
+      if (!map[v.courseId]) map[v.courseId] = { mcq: 0, vault: 0 };
+      map[v.courseId].vault++;
+    }
+    return map;
+  }, [courses, vaultCards]);
+
+  const interleaveByCourse = <T extends { courseId: string }>(items: T[]): T[] => {
+    const buckets = new Map<string, T[]>();
+    for (const item of items) {
+      const list = buckets.get(item.courseId);
+      if (list) list.push(item);
+      else buckets.set(item.courseId, [item]);
+    }
+    const orderedKeys = courses.map((c) => c.id).filter((id) => buckets.has(id));
+    for (const k of buckets.keys()) {
+      if (!orderedKeys.includes(k)) orderedKeys.push(k);
+    }
+    const result: T[] = [];
+    let idx = 0;
+    let added = true;
+    while (added) {
+      added = false;
+      for (const k of orderedKeys) {
+        const list = buckets.get(k)!;
+        if (idx < list.length) {
+          result.push(list[idx]);
+          added = true;
+        }
+      }
+      idx++;
+    }
+    return result;
+  };
+
   const filteredQuizzes: QuizQuestion[] = useMemo(() => {
-    return CURATED_QUIZZES.filter((q) => {
+    const list = CURATED_QUIZZES.filter((q) => {
       if (selectedCourse !== 'all' && q.courseId !== selectedCourse) return false;
       if (mcqDifficulty !== 'all' && q.difficulty !== mcqDifficulty) return false;
       if (onlyWrongMode) {
@@ -96,7 +138,8 @@ export function PracticeArena({
       }
       return true;
     });
-  }, [selectedCourse, mcqDifficulty, onlyWrongMode, answers]);
+    return selectedCourse === 'all' ? interleaveByCourse(list) : list;
+  }, [selectedCourse, mcqDifficulty, onlyWrongMode, answers, courses]);
 
   const mcqStats = useMemo(() => {
     const base = CURATED_QUIZZES.filter(
@@ -123,7 +166,7 @@ export function PracticeArena({
   }, [mcqStats, selectedCourse, onSaveQuizScore]);
 
   const filteredVaultCards = useMemo(() => {
-    return vaultCards.filter((c) => {
+    const list = vaultCards.filter((c) => {
       if (selectedCourse !== 'all' && c.courseId !== selectedCourse) return false;
       const st = cardStatus[c.id];
       if (cardFilter === 'unseen') return !st;
@@ -131,7 +174,8 @@ export function PracticeArena({
       if (cardFilter === 'mastered') return st === 'mastered';
       return true;
     });
-  }, [vaultCards, selectedCourse, cardFilter, cardStatus]);
+    return selectedCourse === 'all' ? interleaveByCourse(list) : list;
+  }, [vaultCards, selectedCourse, cardFilter, cardStatus, courses]);
 
   const courseNameMap = useMemo(() => {
     const m: Record<string, string> = {};
@@ -198,12 +242,17 @@ export function PracticeArena({
               }}
               className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-page)] px-3.5 py-2 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-teal-500/40"
             >
-              <option value="all">Tất cả môn học</option>
-              {courses.map((c) => (
-                <option key={c.id} value={c.id}>
-                  {c.title} ({c.code})
-                </option>
-              ))}
+              <option value="all">
+                Tất cả môn học ({CURATED_QUIZZES.length} MCQ · {vaultCards.length} thẻ)
+              </option>
+              {courses.map((c) => {
+                const cnt = courseCounts[c.id] || { mcq: 0, vault: 0 };
+                return (
+                  <option key={c.id} value={c.id}>
+                    {c.title} ({c.code}) — {cnt.mcq} MCQ · {cnt.vault} thẻ
+                  </option>
+                );
+              })}
             </select>
           </div>
         </div>

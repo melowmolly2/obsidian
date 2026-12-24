@@ -665,4 +665,719 @@ export const CURATED_QUIZZES: QuizQuestion[] = [
     explanation:
       'Vì đã ngắt nguồn nên **điện tích $Q$ không đổi**. Khi khoảng cách $d$ tăng gấp đôi, điện dung $C = \\frac{\\varepsilon_0 A}{d}$ giảm một nửa. Dùng công thức $U = \\frac{Q^2}{2C}$ thấy $C$ giảm $2$ lần $\\implies U$ **tăng gấp đôi** (chính tay ta phải tốn công dương kéo 2 bản tụ hút nhau ra xa!).',
   },
+
+  // ================= GIẢI TÍCH 1 =================
+  {
+    id: 'gt1-1',
+    courseId: 'giai-tich-1',
+    topic: 'Giới hạn & Vô cùng bé tương đương',
+    difficulty: 'Cơ bản',
+    question:
+      'Khi tính giới hạn $\\lim_{x \\to 0} \\frac{\\tan x - \\sin x}{x^3}$, vì sao **không được** thay trực tiếp $\\tan x \\sim x$ và $\\sin x \\sim x$ ở tử số?',
+    options: [
+      'Vì $\\tan x$ không liên tục tại $x = 0$',
+      'Vì thay VCB tương đương trong **hiệu bị triệt tiêu bậc chính** ($x - x = 0$) sẽ làm mất số hạng bậc $x^3$ thực sự',
+      'Vì $\\sin x$ không phải vô cùng bé khi $x \\to 0$',
+      'Vì quy tắc VCB chỉ áp dụng cho giới hạn khi $x \\to \\infty$',
+    ],
+    correctIndex: 1,
+    explanation:
+      'VCB tương đương chỉ thay an toàn trong **tích/thương**. Với hiệu bị triệt tiêu bậc chính phải khai triển Taylor đến bậc $3$: $\\tan x = x + \\frac{x^3}{3} + o(x^3)$, $\\sin x = x - \\frac{x^3}{6} + o(x^3) \\implies L = \\frac{1}{3} + \\frac{1}{6} = \\frac{1}{2}$.',
+  },
+  {
+    id: 'gt1-2',
+    courseId: 'giai-tich-1',
+    topic: 'Tích phân suy rộng loại 1',
+    difficulty: 'Trung bình',
+    question:
+      'Tích phân suy rộng $\\int_1^{+\\infty} \\frac{dx}{x^p}$ hội tụ khi và chỉ khi:',
+    options: ['$p > 0$', '$p \\ge 1$', '$p > 1$', '$p < 1$'],
+    correctIndex: 2,
+    explanation:
+      'Với $p = 1$, $\\int_1^\\infty \\frac{dx}{x} = [\\ln x]_1^\\infty = +\\infty$ (phân kỳ). Tích phân loại 1 trên $[1, +\\infty)$ hội tụ khi và chỉ khi **$p > 1$** (ngược với tích phân suy rộng loại 2 trên $(0, 1]$ hội tụ khi $p < 1$).',
+  },
+  {
+    id: 'gt1-3',
+    courseId: 'giai-tich-1',
+    topic: 'Chuỗi số dương — Điều kiện cần',
+    difficulty: 'Cơ bản',
+    question:
+      'Cho chuỗi số $\\sum_{n=1}^{\\infty} u_n$. Nếu $\\lim_{n \\to \\infty} u_n = 0$ thì ta có thể kết luận gì?',
+    options: [
+      'Chuỗi chắc chắn hội tụ',
+      'Chuỗi chắc chắn phân kỳ',
+      '**Chưa đủ kết luận** — cần kiểm tra thêm tiêu chuẩn hội tụ (ví dụ $\\sum \\frac{1}{n}$ phân kỳ dù $\\frac{1}{n} \\to 0$)',
+      'Chuỗi hội tụ tuyệt đối',
+    ],
+    correctIndex: 2,
+    explanation:
+      '$\\lim u_n = 0$ chỉ là **điều kiện cần**, không phải điều kiện đủ để chuỗi hội tụ. Chuỗi điều hòa $\\sum \\frac{1}{n}$ là phản ví dụ kinh điển.',
+  },
+  {
+    id: 'gt1-4',
+    courseId: 'giai-tich-1',
+    topic: 'Chuỗi lũy thừa & Bán kính hội tụ',
+    difficulty: 'Vận dụng',
+    question:
+      'Bán kính hội tụ $R$ của chuỗi lũy thừa $\\sum_{n=1}^{\\infty} \\frac{x^n}{n \\cdot 2^n}$ bằng bao nhiêu?',
+    options: ['$R = \\frac{1}{2}$', '$R = 1$', '$R = 2$', '$R = +\\infty$'],
+    correctIndex: 2,
+    explanation:
+      'Áp dụng công thức D\'Alembert: $R = \\lim_{n\\to\\infty} \\left|\\frac{a_n}{a_{n+1}}\\right| = \\lim_{n\\to\\infty} \\frac{(n+1)2^{n+1}}{n \\cdot 2^n} = 2$.',
+  },
+
+  // ================= TOÁN HỌC RỜI RẠC =================
+  {
+    id: 'trr-1',
+    courseId: 'toan-roi-rac',
+    topic: 'Logic mệnh đề — Phép kéo theo',
+    difficulty: 'Cơ bản',
+    question:
+      'Mệnh đề kéo theo $p \\to q$ **tương đương logic** với biểu thức nào dưới đây?',
+    options: ['$\\neg p \\land q$', '$\\neg p \\lor q$', '$p \\lor \\neg q$', '$\\neg q \\land p$'],
+    correctIndex: 1,
+    explanation:
+      '$p \\to q$ chỉ sai khi $p$ đúng và $q$ sai — hoàn toàn trùng bảng chân trị với **$\\neg p \\lor q$** (và cũng tương đương mệnh đề phản đảo $\\neg q \\to \\neg p$).',
+  },
+  {
+    id: 'trr-2',
+    courseId: 'toan-roi-rac',
+    topic: 'Tổ hợp — Chia kẹo Euler (Stars & Bars)',
+    difficulty: 'Trung bình',
+    question:
+      'Số nghiệm **nguyên không âm** của phương trình $x_1 + x_2 + x_3 = 10$ bằng:',
+    options: ['$C(10, 3) = 120$', '$C(12, 2) = 66$', '$C(9, 2) = 36$', '$3^{10}$'],
+    correctIndex: 1,
+    explanation:
+      'Theo bài toán chia kẹo Euler, số nghiệm nguyên không âm của $x_1 + \\dots + x_k = n$ là $C(n + k - 1, k - 1) = C(10 + 3 - 1, 2) = C(12, 2) = 66$.',
+  },
+  {
+    id: 'trr-3',
+    courseId: 'toan-roi-rac',
+    topic: 'Lý thuyết đồ thị — Chu trình Euler',
+    difficulty: 'Trung bình',
+    question:
+      'Một đa đồ thị **vô hướng liên thông** có **chu trình Euler** (đi qua mỗi cạnh đúng $1$ lần và quay về đỉnh xuất phát) khi và chỉ khi:',
+    options: [
+      'Mọi đỉnh đều có bậc lẻ',
+      'Mọi đỉnh đều có **bậc chẵn**',
+      'Có đúng $2$ đỉnh bậc lẻ',
+      'Số cạnh bằng số đỉnh trừ $1$',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Định lý Euler: Đồ thị vô hướng liên thông có **chu trình Euler** $\\iff$ mọi đỉnh có bậc chẵn; có **đường đi Euler** (không khép kín) $\\iff$ có đúng $2$ đỉnh bậc lẻ.',
+  },
+  {
+    id: 'trr-4',
+    courseId: 'toan-roi-rac',
+    topic: 'Định lý nhỏ Fermat & Đồng dư',
+    difficulty: 'Vận dụng',
+    question:
+      'Số dư của $2^{100}$ khi chia cho số nguyên tố $11$ là bao nhiêu?',
+    options: ['$1$', '$2$', '$4$', '$10$'],
+    correctIndex: 0,
+    explanation:
+      'Vì $11$ là số nguyên tố và $\\gcd(2, 11) = 1$, theo Định lý nhỏ Fermat ta có $2^{10} \\equiv 1 \\pmod{11}$. Suy ra $2^{100} = (2^{10})^{10} \\equiv 1^{10} = 1 \\pmod{11}$.',
+  },
+
+  // ================= TƯ DUY TÍNH TOÁN (PYTHON) =================
+  {
+    id: 'tdtt-1',
+    courseId: 'tu-duy-tinh-toan',
+    topic: 'Mutable vs Immutable trong Python',
+    difficulty: 'Cơ bản',
+    question:
+      'Kiểu dữ liệu nào sau đây trong Python là **bất biến (immutable)** và có thể làm khóa (`key`) trong `dict`?',
+    options: ['`list`', '`dict`', '`tuple` (chỉ chứa phần tử bất biến)', '`set`'],
+    correctIndex: 2,
+    explanation:
+      '`list`, `dict`, `set` là kiểu khả biến (mutable) nên không hashable. `tuple` (khi mọi phần tử bên trong đều bất biến như `int`, `str`) là **immutable** và dùng được làm khóa trong `dict`.',
+  },
+  {
+    id: 'tdtt-2',
+    courseId: 'tu-duy-tinh-toan',
+    topic: 'Tham chiếu & Sao chép List',
+    difficulty: 'Trung bình',
+    question:
+      'Kết quả in ra của đoạn mã Python `a = [1, 2]; b = a; b.append(3); print(a)` là gì?',
+    options: ['`[1, 2]`', '`[1, 2, 3]`', '`[3, 1, 2]`', 'Báo lỗi `TypeError`'],
+    correctIndex: 1,
+    explanation:
+      'Phép gán `b = a` chỉ tạo thêm một **tham chiếu** trỏ cùng đối tượng `list` trong bộ nhớ (aliasing). Muốn sao chép độc lập phải dùng `a.copy()` hoặc `a[:]`.',
+  },
+  {
+    id: 'tdtt-3',
+    courseId: 'tu-duy-tinh-toan',
+    topic: 'Độ phức tạp tra cứu `in`',
+    difficulty: 'Trung bình',
+    question:
+      'Kiểm tra phần tử `x in container` với kích thước $n$ có độ phức tạp trung bình trên `list` so với `set`/`dict` lần lượt là:',
+    options: [
+      '$O(1)$ và $O(n)$',
+      '$O(\\log n)$ và $O(1)$',
+      '$O(n)$ và $O(1)$',
+      '$O(n)$ và $O(n)$',
+    ],
+    correctIndex: 2,
+    explanation:
+      '`list` phải duyệt tuần tự $O(n)$, trong khi `set` và `dict` dùng **bảng băm (hash table)** nên kiểm tra thành viên trung bình chỉ tốn **$O(1)$**.',
+  },
+  {
+    id: 'tdtt-4',
+    courseId: 'tu-duy-tinh-toan',
+    topic: 'Chia để trị — Tìm kiếm nhị phân',
+    difficulty: 'Cơ bản',
+    question:
+      'Điều kiện tiên quyết để áp dụng **Tìm kiếm nhị phân (Binary Search)** trên một danh sách Python là gì?',
+    options: [
+      'Danh sách có độ dài là lũy thừa của $2$',
+      'Danh sách đã được **sắp xếp có thứ tự** (tăng hoặc giảm)',
+      'Danh sách không chứa số âm',
+      'Danh sách chỉ chứa kiểu `int`',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Binary Search loại bỏ một nửa không gian tìm kiếm sau mỗi lần so sánh ở phần tử giữa, do đó danh sách bắt buộc phải có **tính đơn điệu (đã sắp xếp)**.',
+  },
+
+  // ================= NHẬP MÔN LẬP TRÌNH (C++/PYTHON) =================
+  {
+    id: 'nmlt-1',
+    courseId: 'nhap-mon-lap-trinh',
+    topic: 'Truyền tham trị vs Truyền tham chiếu (C++)',
+    difficulty: 'Cơ bản',
+    question:
+      'Trong C++, để hàm `void swapVal(int &a, int &b)` có thể **thay đổi trực tiếp** giá trị của hai biến truyền vào từ `main()`, ký hiệu `&` mang ý nghĩa gì?',
+    options: [
+      'Truyền tham trị (pass by value)',
+      'Truyền tham chiếu (pass by reference)',
+      'Phép toán AND theo bit',
+      'Khai báo mảng tĩnh',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Dấu `&` trong danh sách tham số C++ khai báo **tham chiếu (reference)**, giúp hàm thao tác trực tiếp trên vùng nhớ của biến gốc thay vì bản sao.',
+  },
+  {
+    id: 'nmlt-2',
+    courseId: 'nhap-mon-lap-trinh',
+    topic: 'Tràn số nguyên (Integer Overflow)',
+    difficulty: 'Trung bình',
+    question:
+      'Với `int a = 100000, b = 100000;` (kiểu `int` 32-bit có dấu), vì sao `long long c = a * b;` vẫn cho kết quả sai?',
+    options: [
+      'Vì `long long` không chứa được $10^{10}$',
+      'Vì phép nhân `a * b` được thực hiện ở kiểu **`int` 32-bit bị tràn trước**, rồi mới ép sang `long long`',
+      'Vì C++ không hỗ trợ nhân hai biến `int`',
+      'Vì thiếu thư viện `<cmath>`',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Kiểu `int` 32-bit tối đa chỉ đạt $\\approx 2.14 \\times 10^9 < 10^{10}$. Cần ép kiểu trước khi nhân: `1LL * a * b` hoặc `(long long)a * b`.',
+  },
+  {
+    id: 'nmlt-3',
+    courseId: 'nhap-mon-lap-trinh',
+    topic: 'Đệ quy & Base Case',
+    difficulty: 'Cơ bản',
+    question:
+      'Điều gì xảy ra nếu một hàm đệ quy trong C++ **thiếu điều kiện dừng (base case)** hợp lệ?',
+    options: [
+      'Trình biên dịch tự động thêm `return 0;`',
+      'Hàm chạy đúng 1 lần rồi thoát',
+      'Gây tràn bộ nhớ ngăn xếp (**Stack Overflow**) và chương trình bị crash',
+      'Chương trình chuyển sang chạy vòng lặp `while`',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Mỗi lời gọi đệ quy cấp phát một stack frame mới trên Call Stack. Không có base case (hoặc không tiến về base case) sẽ làm cạn bộ nhớ stack dẫn đến **Stack Overflow**.',
+  },
+  {
+    id: 'nmlt-4',
+    courseId: 'nhap-mon-lap-trinh',
+    topic: 'Con trỏ & Bộ nhớ động C++',
+    difficulty: 'Trung bình',
+    question:
+      'Nếu cấp phát mảng động bằng `int* p = new int[100];` trong C++, câu lệnh giải phóng bộ nhớ đúng chuẩn là:',
+    options: ['`free(p);`', '`delete p;`', '`delete[] p;`', '`p = nullptr;`'],
+    correctIndex: 2,
+    explanation:
+      'Bộ nhớ cấp phát bằng `new[]` bắt buộc phải giải phóng tương ứng bằng **`delete[] p;`** (dùng `delete p` là Undefined Behavior; chỉ gán `nullptr` mà không `delete[]` gây memory leak).',
+  },
+
+  // ================= CƠ SỞ DỮ LIỆU =================
+  {
+    id: 'csdl-1',
+    courseId: 'co-so-du-lieu',
+    topic: 'SQL — WHERE vs HAVING',
+    difficulty: 'Cơ bản',
+    question:
+      'Trong truy vấn SQL có `GROUP BY`, điểm khác biệt cốt lõi giữa mệnh đề `WHERE` và `HAVING` là gì?',
+    options: [
+      '`WHERE` và `HAVING` hoàn toàn giống nhau',
+      '`WHERE` lọc **từng bản ghi trước khi gom nhóm**; `HAVING` lọc **trên các nhóm sau `GROUP BY`** (dùng được hàm gộp `COUNT`, `SUM`, `AVG`...)',
+      '`HAVING` luôn chạy trước `FROM`',
+      '`WHERE` chỉ dùng cho kiểu số còn `HAVING` dùng cho chuỗi',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Thứ tự thực thi logic SQL: `FROM` → `WHERE` (lọc dòng) → `GROUP BY` → `HAVING` (lọc nhóm theo điều kiện hàm gộp) → `SELECT` → `ORDER BY`.',
+  },
+  {
+    id: 'csdl-2',
+    courseId: 'co-so-du-lieu',
+    topic: 'Chuẩn hóa lược đồ (2NF / 3NF / BCNF)',
+    difficulty: 'Trung bình',
+    question:
+      'Một lược đồ quan hệ ở dạng chuẩn **BCNF (Boyce–Codd Normal Form)** yêu cầu mọi phụ thuộc hàm không tầm thường $X \\to Y$ phải thỏa mãn điều kiện nào?',
+    options: [
+      '$Y$ là thuộc tính khóa',
+      '$X$ phải là một **siêu khóa (superkey)** của lược đồ',
+      'Lược đồ chỉ có đúng $1$ khóa dự tuyển',
+      'Không có thuộc tính nào nhận giá trị `NULL`',
+    ],
+    correctIndex: 1,
+    explanation:
+      'BCNF chặt hơn 3NF: với mọi phụ thuộc hàm không tầm thường $X \\to Y$, vế trái **$X$ bắt buộc là siêu khóa** (loại bỏ triệt để dị thường cập nhật do phụ thuộc hàm gây ra).',
+  },
+  {
+    id: 'csdl-3',
+    courseId: 'co-so-du-lieu',
+    topic: 'Giao dịch & Tính chất ACID',
+    difficulty: 'Cơ bản',
+    question:
+      'Trong 4 tính chất **ACID** của giao dịch cơ sở dữ liệu, chữ **A (Atomicity — Tính nguyên tố)** đảm bảo điều gì?',
+    options: [
+      'Dữ liệu sau khi `COMMIT` không bị mất kể cả khi mất điện',
+      'Mọi thao tác trong giao dịch hoặc **thực hiện trọn vẹn tất cả**, hoặc **hủy bỏ hoàn toàn (`ROLLBACK`)** — không có trạng thái dở dang',
+      'Nhiều giao dịch đồng thời không nhìn thấy dữ liệu rác của nhau',
+      'Tốc độ truy vấn luôn đạt $O(1)$',
+    ],
+    correctIndex: 1,
+    explanation:
+      '**Atomicity** là nguyên tắc "all-or-nothing" (tất cả hoặc không gì cả). Mất điện vẫn giữ dữ liệu là **Durability (D)**; cô lập giao dịch đồng thời là **Isolation (I)**.',
+  },
+  {
+    id: 'csdl-4',
+    courseId: 'co-so-du-lieu',
+    topic: 'Chỉ mục B+ Tree',
+    difficulty: 'Vận dụng',
+    question:
+      'Vì sao các hệ quản trị CSDL quan hệ (MySQL InnoDB, PostgreSQL) ưu tiên dùng **B+ Tree** làm cấu trúc chỉ mục mặc định thay vì Hash Index?',
+    options: [
+      'B+ Tree tốn ít RAM hơn mọi cấu trúc khác',
+      'B+ Tree hỗ trợ tốt cả **truy vấn bằng (`=`)** lẫn **truy vấn khoảng (`BETWEEN`, `<`, `>`, `ORDER BY`)** nhờ các nút lá liên kết tuần tự',
+      'Hash Index không thể tìm kiếm bằng (`=`)',
+      'B+ Tree không cần cập nhật khi `INSERT`',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Hash Index chỉ mạnh cho phép so sánh bằng (`=`), còn **B+ Tree** giữ khóa có thứ tự và nối các nút lá thành danh sách liên kết giúp quét khoảng (*range scan*) và `ORDER BY` cực nhanh.',
+  },
+
+  // ================= NHÀ NƯỚC & PHÁP LUẬT ĐẠI CƯƠNG =================
+  {
+    id: 'nnpl-1',
+    courseId: 'nha-nuoc-phap-luat-dai-cuong',
+    topic: 'Cấu trúc quy phạm pháp luật',
+    difficulty: 'Cơ bản',
+    question:
+      'Một quy phạm pháp luật đầy đủ theo lý luận chung gồm **3 bộ phận** nào?',
+    options: [
+      'Mở đầu – Nội dung – Kết luận',
+      '**Giả định – Quy định – Chế tài**',
+      'Chủ thể – Khách thể – Nội dung',
+      'Hiến pháp – Luật – Nghị định',
+    ],
+    correctIndex: 1,
+    explanation:
+      '3 bộ phận kinh điển của quy phạm pháp luật: **Giả định** (ai, hoàn cảnh nào?), **Quy định** (được/phải/cấm làm gì?), **Chế tài** (hậu quả pháp lý nếu vi phạm).',
+  },
+  {
+    id: 'nnpl-2',
+    courseId: 'nha-nuoc-phap-luat-dai-cuong',
+    topic: 'Thứ bậc hiệu lực văn bản QPPL',
+    difficulty: 'Cơ bản',
+    question:
+      'Trong hệ thống pháp luật Việt Nam, văn bản nào có **hiệu lực pháp lý cao nhất**?',
+    options: ['Bộ luật Dân sự', 'Nghị định của Chính phủ', '**Hiến pháp**', 'Thông tư của Bộ trưởng'],
+    correctIndex: 2,
+    explanation:
+      'Hiến pháp là đạo luật cơ bản của nước CHXHCN Việt Nam, có hiệu lực pháp lý cao nhất; mọi văn bản pháp luật khác phải phù hợp và không được trái với Hiến pháp.',
+  },
+  {
+    id: 'nnpl-3',
+    courseId: 'nha-nuoc-phap-luat-dai-cuong',
+    topic: 'Bộ máy Nhà nước CHXHCN Việt Nam',
+    difficulty: 'Trung bình',
+    question:
+      'Theo Hiến pháp 2013, cơ quan nào là **cơ quan đại biểu cao nhất của Nhân dân, cơ quan quyền lực nhà nước cao nhất** của nước CHXHCN Việt Nam?',
+    options: ['Chính phủ', '**Quốc hội**', 'Tòa án nhân dân tối cao', 'Chủ tịch nước'],
+    correctIndex: 1,
+    explanation:
+      'Điều 69 Hiến pháp 2013 quy định **Quốc hội** thực hiện quyền lập hiến, quyền lập pháp, quyết định các vấn đề quan trọng của đất nước và giám sát tối cao.',
+  },
+  {
+    id: 'nnpl-4',
+    courseId: 'nha-nuoc-phap-luat-dai-cuong',
+    topic: 'Cấu thành vi phạm pháp luật',
+    difficulty: 'Trung bình',
+    question:
+      'Yếu tố nào sau đây thuộc **mặt chủ quan** của vi phạm pháp luật?',
+    options: [
+      'Hành vi trái pháp luật và hậu quả thiệt hại',
+      '**Lỗi** (cố ý hoặc vô ý), động cơ và mục đích vi phạm',
+      'Quan hệ xã hội được pháp luật bảo vệ bị xâm hại',
+      'Độ tuổi và năng lực trách nhiệm pháp lý của chủ thể',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Mặt chủ quan phản ánh trạng thái tâm lý bên trong của người vi phạm gồm **Lỗi** (bắt buộc phải có), động cơ và mục đích.',
+  },
+
+  // ================= TRIẾT HỌC MÁC - LÊNIN =================
+  {
+    id: 'triet-1',
+    courseId: 'triet-hoc-mac-lenin',
+    topic: 'Vấn đề cơ bản của Triết học',
+    difficulty: 'Cơ bản',
+    question:
+      'Theo Ph. Ăngghen, vấn đề cơ bản lớn của mọi triết học là mối quan hệ giữa:',
+    options: [
+      'Kinh tế và chính trị',
+      '**Tư duy và tồn tại** (giữa ý thức và vật chất)',
+      'Cá nhân và xã hội',
+      'Lý luận và thực tiễn',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Vấn đề cơ bản của triết học có 2 mặt: mặt thứ nhất (bản thể luận: vật chất hay ý thức có trước?) phân định duy vật/duy tâm; mặt thứ hai (nhận thức luận: con người có nhận thức được thế giới không?) phân định khả tri/bất khả tri.',
+  },
+  {
+    id: 'triet-2',
+    courseId: 'triet-hoc-mac-lenin',
+    topic: 'Phép biện chứng duy vật — 3 Quy luật cơ bản',
+    difficulty: 'Trung bình',
+    question:
+      'Trong 3 quy luật cơ bản của phép biện chứng duy vật, quy luật nào chỉ ra **nguồn gốc và động lực** bên trong của sự vận động, phát triển?',
+    options: [
+      'Quy luật lượng – chất',
+      '**Quy luật thống nhất và đấu tranh của các mặt đối lập** (quy luật mâu thuẫn)',
+      'Quy luật phủ định của phủ định',
+      'Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Lượng–chất chỉ ra **cách thức**; Mâu thuẫn (thống nhất & đấu tranh các mặt đối lập) là hạt nhân chỉ ra **nguồn gốc, động lực**; Phủ định của phủ định chỉ ra **khuynh hướng** (đường xoáy ốc).',
+  },
+  {
+    id: 'triet-3',
+    courseId: 'triet-hoc-mac-lenin',
+    topic: 'Quy luật Lượng – Chất',
+    difficulty: 'Cơ bản',
+    question:
+      'Trong quy luật lượng – chất, phạm trù **"Độ"** dùng để chỉ:',
+    options: [
+      'Thời điểm chất cũ chuyển hóa thành chất mới',
+      'Khoảng giới hạn mà ở đó sự thay đổi về lượng **chưa làm thay đổi căn bản về chất** của sự vật',
+      'Bước chuyển hóa đột ngột của sự vật',
+      'Tổng số các thuộc tính của sự vật',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Trong giới hạn **Độ**, lượng đổi nhưng chất chưa đổi (ví dụ nước từ $0^\\circ\\text{C}$ đến $100^\\circ\\text{C}$ vẫn ở thể lỏng). Khi chạm **Điểm nút** sẽ diễn ra **Bước nhảy** làm thay đổi chất.',
+  },
+  {
+    id: 'triet-4',
+    courseId: 'triet-hoc-mac-lenin',
+    topic: 'Chủ nghĩa duy vật lịch sử — Tồn tại xã hội',
+    difficulty: 'Trung bình',
+    question:
+      'Trong các yếu tố của **Tồn tại xã hội**, yếu tố nào giữ vai trò **quyết định nhất**?',
+    options: [
+      'Điều kiện tự nhiên – hoàn cảnh địa lý',
+      'Dân số và mật độ dân cư',
+      '**Phương thức sản xuất vật chất**',
+      'Hệ tư tưởng chính trị',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Tồn tại xã hội gồm 3 yếu tố cơ bản (phương thức sản xuất vật chất, điều kiện tự nhiên, dân số), trong đó **phương thức sản xuất vật chất** giữ vai trò quyết định nhất đến sự vận động của đời sống xã hội.',
+  },
+
+  // ================= KINH TẾ CHÍNH TRỊ MÁC - LÊNIN =================
+  {
+    id: 'ktct-1',
+    courseId: 'kinh-te-chinh-tri',
+    topic: 'Hàng hóa & Hai thuộc tính',
+    difficulty: 'Cơ bản',
+    question:
+      'Hai thuộc tính cơ bản của hàng hóa theo C. Mác là gì?',
+    options: [
+      'Giá cả và lợi nhuận',
+      '**Giá trị sử dụng** và **Giá trị**',
+      'Cung và cầu',
+      'Tư bản bất biến và tư bản khả biến',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Mọi hàng hóa đều thống nhất hai thuộc tính: **Giá trị sử dụng** (do lao động cụ thể tạo ra) và **Giá trị** (do lao động trừu tượng kết tinh, được đo bằng thời gian lao động xã hội cần thiết).',
+  },
+  {
+    id: 'ktct-2',
+    courseId: 'kinh-te-chinh-tri',
+    topic: 'Hàng hóa sức lao động & Giá trị thặng dư',
+    difficulty: 'Trung bình',
+    question:
+      'Trong công thức cấu tạo giá trị hàng hóa $W = c + v + m$, bộ phận nào trực tiếp tạo ra **giá trị thặng dư ($m$)**?',
+    options: [
+      'Tư bản bất biến ($c$ — máy móc, nguyên liệu)',
+      '**Tư bản khả biến ($v$ — sức lao động của công nhân)**',
+      'Chi phí lưu thông hàng hóa',
+      'Tư bản cố định khấu hao',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Tư bản bất biến $c$ chỉ bảo tồn và chuyển dần giá trị vào sản phẩm mới; chỉ **tư bản khả biến $v$** (sức lao động) mới tạo ra giá trị mới lớn hơn giá trị bản thân nó ($v + m$).',
+  },
+  {
+    id: 'ktct-3',
+    courseId: 'kinh-te-chinh-tri',
+    topic: 'Tỷ suất giá trị thặng dư',
+    difficulty: 'Trung bình',
+    question:
+      'Công thức tính **tỷ suất giá trị thặng dư ($m\'$)** phản ánh trình độ bóc lột của nhà tư bản là:',
+    options: [
+      '$m\' = \\frac{m}{c + v} \\times 100\\%$',
+      '$m\' = \\frac{m}{v} \\times 100\\%$',
+      '$m\' = \\frac{m}{c} \\times 100\\%$',
+      '$m\' = \\frac{c}{v} \\times 100\\%$',
+    ],
+    correctIndex: 1,
+    explanation:
+      '**$m\' = \\frac{m}{v} \\times 100\\%$** là tỷ suất giá trị thặng dư (đo trình độ bóc lột); còn $p\' = \\frac{m}{c + v} \\times 100\\%$ là **tỷ suất lợi nhuận** (đo hiệu quả đầu tư toàn bộ tư bản).',
+  },
+  {
+    id: 'ktct-4',
+    courseId: 'kinh-te-chinh-tri',
+    topic: 'Phương pháp sản xuất giá trị thặng dư',
+    difficulty: 'Trung bình',
+    question:
+      'Sản xuất **giá trị thặng dư tương đối** thu được bằng cách nào?',
+    options: [
+      'Kéo dài ngày lao động vượt quá thời gian lao động tất yếu',
+      'Tăng cường độ lao động của công nhân',
+      '**Rút ngắn thời gian lao động tất yếu** nhờ tăng năng suất lao động xã hội (giữ nguyên độ dài ngày lao động)',
+      'Giảm trực tiếp tiền lương danh nghĩa xuống dưới giá trị sức lao động',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Kéo dài ngày lao động hoặc tăng cường độ lao động là giá trị thặng dư **tuyệt đối**; còn tăng năng suất lao động xã hội làm giảm giá trị tư liệu sinh hoạt → rút ngắn thời gian lao động tất yếu là giá trị thặng dư **tương đối**.',
+  },
+
+  // ================= CHỦ NGHĨA XÃ HỘI KHOA HỌC =================
+  {
+    id: 'cnxhkh-1',
+    courseId: 'chu-nghia-xa-hoi-khoa-hoc',
+    topic: 'Sứ mệnh lịch sử của giai cấp công nhân',
+    difficulty: 'Cơ bản',
+    question:
+      'Nhân tố **chủ quan quan trọng nhất** để giai cấp công nhân thực hiện thắng lợi sứ mệnh lịch sử của mình là:',
+    options: [
+      'Số lượng công nhân chiếm đa số dân số',
+      '**Đảng Cộng sản** — đội tiên phong chính trị lãnh đạo phong trào công nhân',
+      'Thu nhập bình quân đầu người cao',
+      'Sự hỗ trợ tài chính từ nước ngoài',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Đảng Cộng sản là nhân tố chủ quan quan trọng nhất, đại biểu trung thành cho lợi ích của giai cấp công nhân và nhân dân lao động, trực tiếp đề ra đường lối và tổ chức lãnh đạo cách mạng.',
+  },
+  {
+    id: 'cnxhkh-2',
+    courseId: 'chu-nghia-xa-hoi-khoa-hoc',
+    topic: 'Thời kỳ quá độ lên CNXH ở Việt Nam',
+    difficulty: 'Trung bình',
+    question:
+      'Đặc điểm nổi bật của con đường quá độ lên CNXH ở Việt Nam là "bỏ qua chế độ tư bản chủ nghĩa", nghĩa là:',
+    options: [
+      'Phủ định sạch trơn mọi thành tựu của chủ nghĩa tư bản',
+      'Bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng TBCN, nhưng **tiếp thu, kế thừa những thành tựu nhân loại đã đạt được dưới chế độ TBCN** (đặc biệt về KH-CN và quản lý)',
+      'Không phát triển kinh tế thị trường',
+      'Xóa bỏ ngay lập tức mọi thành phần kinh tế tư nhân',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Đại hội IX của Đảng khẳng định "bỏ qua chế độ TBCN" là bỏ qua sự thống trị của QHSX và KTTT TBCN, đồng thời kế thừa thành tựu khoa học – công nghệ, quản lý để phát triển nhanh lực lượng sản xuất.',
+  },
+  {
+    id: 'cnxhkh-3',
+    courseId: 'chu-nghia-xa-hoi-khoa-hoc',
+    topic: 'Cương lĩnh dân tộc của chủ nghĩa Mác – Lênin',
+    difficulty: 'Cơ bản',
+    question:
+      'Ba nguyên tắc cơ bản trong **Cương lĩnh dân tộc** của V.I. Lênin là:',
+    options: [
+      'Độc lập – Tự do – Hạnh phúc',
+      '**Các dân tộc hoàn toàn bình đẳng; các dân tộc được quyền tự quyết; liên hiệp công nhân tất cả các dân tộc**',
+      'Đoàn kết – Bình đẳng – Tôn trọng tôn giáo',
+      'Tự do tín ngưỡng – Bình đẳng giới – Toàn cầu hóa',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Ba nội dung cốt lõi của Cương lĩnh dân tộc Lênin: (1) Bình đẳng dân tộc, (2) Quyền dân tộc tự quyết, (3) Liên hiệp công nhân tất cả các dân tộc (nguyên tắc chủ yếu, liên kết chặt chẽ giải phóng dân tộc với giải phóng giai cấp).',
+  },
+  {
+    id: 'cnxhkh-4',
+    courseId: 'chu-nghia-xa-hoi-khoa-hoc',
+    topic: 'Liên minh giai cấp trong thời kỳ quá độ',
+    difficulty: 'Trung bình',
+    question:
+      'Trong liên minh giai cấp, tầng lớp (công nhân – nông dân – trí thức) ở Việt Nam hiện nay, nội dung nào giữ vai trò **cơ bản, quyết định nhất**?',
+    options: [
+      'Liên minh về văn hóa – xã hội',
+      'Liên minh về chính trị',
+      '**Liên minh về kinh tế**',
+      'Liên minh về đối ngoại',
+    ],
+    correctIndex: 2,
+    explanation:
+      'Liên minh về **kinh tế** là nội dung cơ bản, quyết định nhất — tạo cơ sở vật chất – kỹ thuật vững chắc để gắn kết lợi ích của công nhân, nông dân và đội ngũ trí thức.',
+  },
+
+  // ================= LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM =================
+  {
+    id: 'lsd-1',
+    courseId: 'lich-su-dang',
+    topic: 'Nguyễn Ái Quốc & Sự ra đời của Đảng',
+    difficulty: 'Cơ bản',
+    question:
+      'Sự kiện nào đánh dấu bước ngoặt quyết định đưa Nguyễn Ái Quốc từ người yêu nước trở thành người cộng sản, tìm ra con đường cứu nước đúng đắn cho dân tộc Việt Nam?',
+    options: [
+      'Gửi Bản yêu sách của nhân dân An Nam tới Hội nghị Vécxây (6/1919)',
+      'Đọc **Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa** của V.I. Lênin (7/1920)',
+      'Thành lập Hội Việt Nam Cách mạng Thanh niên (6/1925)',
+      'Xuất bản tác phẩm Đường Kách mệnh (1927)',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Tháng 7/1920, khi đọc Luận cương của Lênin trên báo *L\'Humanité*, Nguyễn Ái Quốc đã khẳng định con đường cứu nước duy nhất đúng là **cách mạng vô sản**.',
+  },
+  {
+    id: 'lsd-2',
+    courseId: 'lich-su-dang',
+    topic: 'Cương lĩnh chính trị đầu tiên (2/1930)',
+    difficulty: 'Trung bình',
+    question:
+      'Trong **Cương lĩnh chính trị đầu tiên** (2/1930) do Nguyễn Ái Quốc soạn thảo, nhiệm vụ nào được đặt lên **hàng đầu**?',
+    options: [
+      'Đánh đổ địa chủ phong kiến chia ruộng đất trước',
+      '**Đánh đổ đế quốc chủ nghĩa Pháp và bọn phong kiến, làm cho nước Nam được hoàn toàn độc lập** (chống đế quốc giải phóng dân tộc lên hàng đầu)',
+      'Xây dựng ngay nền công nghiệp nặng',
+      'Đấu tranh nghị trường đòi quyền dân sinh',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Cương lĩnh tháng 2/1930 xác định đúng mâu thuẫn chủ yếu của xã hội thuộc địa nửa phong kiến nên đặt **nhiệm vụ chống đế quốc, giải phóng dân tộc lên hàng đầu**.',
+  },
+  {
+    id: 'lsd-3',
+    courseId: 'lich-su-dang',
+    topic: 'Bảo vệ chính quyền cách mạng (1945–1946)',
+    difficulty: 'Trung bình',
+    question:
+      'Bản Chỉ thị mang tính cương lĩnh hành động đầu tiên của BCH Trung ương Đảng sau Cách mạng Tháng Tám 1945 (ngày 25/11/1945) có tên là gì?',
+    options: [
+      'Chỉ thị "Nhật – Pháp bắn nhau và hành động của chúng ta"',
+      '**Chỉ thị "Kháng chiến kiến quốc"**',
+      'Lời kêu gọi Toàn quốc kháng chiến',
+      'Đề cương về Văn hóa Việt Nam',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Chỉ thị **Kháng chiến kiến quốc** (25/11/1945) xác định kẻ thù chính là thực dân Pháp xâm lược và đề ra 4 nhiệm vụ cấp bách: củng cố chính quyền, chống thực dân Pháp, bài trừ nội phản, cải thiện đời sống nhân dân.',
+  },
+  {
+    id: 'lsd-4',
+    courseId: 'lich-su-dang',
+    topic: 'Đường lối Đổi mới — Đại hội VI (12/1986)',
+    difficulty: 'Cơ bản',
+    question:
+      'Đại hội nào của Đảng Cộng sản Việt Nam khởi xướng **đường lối Đổi mới toàn diện đất nước**, chuyển từ cơ chế tập trung quan liêu bao cấp sang nền kinh tế hàng hóa nhiều thành phần?',
+    options: ['Đại hội IV (1976)', 'Đại hội V (1982)', '**Đại hội VI (12/1986)**', 'Đại hội VII (1991)'],
+    correctIndex: 2,
+    explanation:
+      'Đại hội VI (12/1986) với tinh thần *"nhìn thẳng vào sự thật, đánh giá đúng sự thật, nói rõ sự thật"* đã mở ra thời kỳ Đổi mới toàn diện ở Việt Nam.',
+  },
+
+  // ================= TƯ TƯỞNG HỒ CHÍ MINH =================
+  {
+    id: 'tthcm-1',
+    courseId: 'tu-tuong-ho-chi-minh',
+    topic: 'Cơ sở lý luận hình thành TTHCM',
+    difficulty: 'Cơ bản',
+    question:
+      'Trong các cơ sở lý luận hình thành Tư tưởng Hồ Chí Minh, yếu tố nào giữ vai trò **quyết định bản chất cách mạng và khoa học**?',
+    options: [
+      'Giá trị truyền thống tốt đẹp của dân tộc Việt Nam',
+      'Tinh hoa văn hóa nhân loại (Nho giáo, Phật giáo, văn hóa phương Tây)',
+      '**Chủ nghĩa Mác – Lênin**',
+      'Kinh nghiệm thực tiễn hoạt động quốc tế',
+    ],
+    correctIndex: 2,
+    explanation:
+      '**Chủ nghĩa Mác – Lênin** là cơ sở thế giới quan và phương pháp luận quyết định bản chất khoa học, cách mạng của Tư tưởng Hồ Chí Minh.',
+  },
+  {
+    id: 'tthcm-2',
+    courseId: 'tu-tuong-ho-chi-minh',
+    topic: 'Độc lập dân tộc gắn liền với CNXH',
+    difficulty: 'Cơ bản',
+    question:
+      'Luận điểm sáng tạo nổi bật của Hồ Chí Minh về mối quan hệ giữa cách mạng giải phóng dân tộc ở thuộc địa với cách mạng vô sản ở chính quốc là:',
+    options: [
+      'Cách mạng thuộc địa hoàn toàn phụ thuộc vào thắng lợi của cách mạng chính quốc',
+      'Cách mạng giải phóng dân tộc cần **chủ động, sáng tạo** và **có khả năng giành thắng lợi trước** cách mạng vô sản ở chính quốc',
+      'Chỉ tiến hành cách mạng khi chính quốc giúp đỡ vũ khí',
+      'Hai cuộc cách mạng không có bất kỳ mối liên hệ nào',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Hồ Chí Minh ví chủ nghĩa đế quốc như *"con đỉa có hai vòi"* và khẳng định cách mạng thuộc địa có tính chủ động, có thể nổ ra và giành thắng lợi trước cách mạng ở chính quốc (thực tiễn Cách mạng Tháng Tám 1945 đã chứng minh).',
+  },
+  {
+    id: 'tthcm-3',
+    courseId: 'tu-tuong-ho-chi-minh',
+    topic: 'Tư tưởng về Nhà nước của dân, do dân, vì dân',
+    difficulty: 'Trung bình',
+    question:
+      'Theo Hồ Chí Minh, **bản chất giai cấp công nhân** của Nhà nước ta thống nhất chặt chẽ với tính chất nào sau đây?',
+    options: [
+      'Tính quý tộc và tính hành chính',
+      '**Tính nhân dân và tính dân tộc**',
+      'Tính tam quyền phân lập tuyệt đối',
+      'Tính đa nguyên chính trị',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Nhà nước mang bản chất giai cấp công nhân (do Đảng lãnh đạo, định hướng XHCN) đồng thời thống nhất hài hòa với **tính nhân dân rộng rãi và tính dân tộc sâu sắc**.',
+  },
+  {
+    id: 'tthcm-4',
+    courseId: 'tu-tuong-ho-chi-minh',
+    topic: 'Tư tưởng về Đạo đức cách mạng',
+    difficulty: 'Cơ bản',
+    question:
+      'Trong tư tưởng đạo đức Hồ Chí Minh, chuẩn mực nào được Người coi là phẩm chất đạo đức bao trùm, nền tảng của người cách mạng đối với bản thân?',
+    options: [
+      '**Cần, Kiệm, Liêm, Chính, Chí công vô tư**',
+      'Tam cương, ngũ thường',
+      'Nhân, Lễ, Nghĩa, Trí, Tín',
+      'Tự do, Bình đẳng, Bác ái',
+    ],
+    correctIndex: 0,
+    explanation:
+      'Hồ Chí Minh kế thừa và đổi mới nội hàm các khái niệm truyền thống thành chuẩn mực đạo đức cách mạng cốt lõi: **Cần, Kiệm, Liêm, Chính, Chí công vô tư**.',
+  },
 ];
