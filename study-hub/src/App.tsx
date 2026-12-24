@@ -89,12 +89,19 @@ export function App() {
 
   useEffect(() => {
     Promise.all([
-      fetch('./vault-data/catalog.json').then((r) => r.json()),
-      fetch('./vault-data/practice-vault.json').then((r) => r.json()),
-    ]).then(([cat, cards]) => {
-      setCatalog(cat);
-      setVaultCards(cards);
-    });
+      fetch('./vault-data/catalog.json').then((r) => {
+        if (!r.ok) throw new Error('Không thể tải mục lục học liệu');
+        return r.json();
+      }),
+      fetch('./vault-data/practice-vault.json').then((r) => (r.ok ? r.json() : [])),
+    ])
+      .then(([cat, cards]) => {
+        setCatalog(cat);
+        setVaultCards(cards);
+      })
+      .catch((err) => {
+        setCatalogError(err instanceof Error ? err.message : 'Lỗi tải dữ liệu');
+      });
   }, []);
 
   useEffect(() => {
@@ -133,20 +140,29 @@ export function App() {
   useEffect(() => {
     if (route.view !== 'note') {
       setActiveNote(null);
+      setNoteError(null);
       return;
     }
     let active = true;
     setLoadingNote(true);
+    setNoteError(null);
     fetch(`./vault-data/notes/${route.courseId}/${route.noteId}.json`)
-      .then((r) => r.json())
+      .then((r) => {
+        if (!r.ok) throw new Error('Không tìm thấy bài học này trong vault.');
+        return r.json();
+      })
       .then((data: NoteDetail) => {
         if (active) {
           setActiveNote(data);
           setLoadingNote(false);
         }
       })
-      .catch(() => {
-        if (active) setLoadingNote(false);
+      .catch((err) => {
+        if (active) {
+          setActiveNote(null);
+          setNoteError(err instanceof Error ? err.message : 'Không thể tải bài học.');
+          setLoadingNote(false);
+        }
       });
     return () => {
       active = false;
@@ -177,6 +193,20 @@ export function App() {
     if (!catalog) return ['all'];
     return ['all', ...Array.from(new Set(catalog.courses.map((c) => c.category)))];
   }, [catalog]);
+
+  if (catalogError) {
+    return (
+      <div className="min-h-screen flex flex-col items-center justify-center gap-3 px-4 text-center">
+        <p className="text-sm font-medium text-rose-600 dark:text-rose-400">{catalogError}</p>
+        <button
+          onClick={() => window.location.reload()}
+          className="px-4 py-2 rounded-xl bg-teal-700 text-white text-xs font-semibold cursor-pointer hover:bg-teal-600"
+        >
+          Tải lại trang
+        </button>
+      </div>
+    );
+  }
 
   if (!catalog) {
     return (
@@ -339,9 +369,11 @@ export function App() {
                 </button>
               ))}
             </div>
-            <div className="text-xs text-[var(--text-muted)]">
-              Đã lọc bỏ: {catalog.excludedCategories.join(', ')}
-            </div>
+            {catalog.excludedCategories.length > 0 && (
+              <div className="text-xs text-[var(--text-muted)]">
+                Đã lọc bỏ: {catalog.excludedCategories.join(', ')}
+              </div>
+            )}
           </div>
 
           {/* Course grid */}
@@ -432,10 +464,18 @@ export function App() {
       {/* VIEW 2: NOTE READER */}
       {route.view === 'note' && (
         <div className="flex-1 max-w-7xl w-full mx-auto flex relative">
+          {/* Mobile sidebar backdrop */}
+          {sidebarOpen && (
+            <div
+              className="fixed inset-0 top-15 z-30 bg-black/40 lg:hidden"
+              onClick={() => setSidebarOpen(false)}
+            />
+          )}
+
           {/* Left Course Sidebar */}
           <aside
             className={`${
-              sidebarOpen ? 'fixed inset-y-0 left-0 z-40 w-80 shadow-2xl pt-4' : 'hidden'
+              sidebarOpen ? 'fixed top-15 bottom-0 left-0 z-40 w-80 shadow-2xl pt-4' : 'hidden'
             } lg:block lg:w-76 shrink-0 border-r border-[var(--border-subtle)] bg-[var(--bg-surface)] lg:bg-transparent overflow-y-auto max-h-[calc(100vh-3.75rem)] lg:sticky lg:top-15 p-4`}
           >
             {activeCourse && (
@@ -500,9 +540,22 @@ export function App() {
 
           {/* Main Reading Pane */}
           <main className="flex-1 min-w-0 px-4 sm:px-8 lg:px-10 py-8">
-            {loadingNote || !activeNote ? (
+            {loadingNote ? (
               <div className="py-16 text-center text-sm text-[var(--text-muted)]">
                 Đang tải bài học...
+              </div>
+            ) : noteError || !activeNote ? (
+              <div className="py-16 text-center space-y-3">
+                <p className="text-sm font-medium text-rose-600 dark:text-rose-400">
+                  {noteError || 'Không tìm thấy bài học.'}
+                </p>
+                <button
+                  onClick={navigateHome}
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-teal-700 text-white text-xs font-semibold cursor-pointer hover:bg-teal-600"
+                >
+                  <ArrowLeft className="w-3.5 h-3.5" />
+                  Quay lại trang chủ
+                </button>
               </div>
             ) : (
               <div className="max-w-3xl mx-auto">
