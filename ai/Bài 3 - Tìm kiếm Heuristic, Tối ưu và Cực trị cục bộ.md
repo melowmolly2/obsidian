@@ -174,6 +174,7 @@ Khi biến trạng thái $\mathbf{x} \in \mathbb{R}^n$:
 ## Liên kết & Tự kiểm tra
 
 - Ghi chú bài giảng & sách liên quan: [[Lecture 3]], [[sách/Chương 2|Sách - Chương 2: Tìm kiếm kinh nghiệm]]
+- Tài liệu & minh họa slide Bài 3: [So sánh A* (Amit Patel — Stanford)](http://theory.stanford.edu/~amitp/GameProgramming/AStarComparison.html) | [GIF minh họa A* (Wikipedia)](https://en.wikipedia.org/wiki/File:Astar_progress_animation.gif) | [GIF minh họa Weighted A* với $\epsilon = 5$ (Wikipedia)](https://en.wikipedia.org/wiki/File:Weighted_A_star_with_eps_5.gif)
 - Trước đó: [[Bài 2 - Tìm kiếm mù và Đồ thị VÀ-HOẶC]] | Tiếp theo: [[Bài 4 - Bài toán thỏa mãn ràng buộc (CSP) và Tìm kiếm đối kháng]]
 
 ### Câu hỏi tự kiểm tra nhanh
