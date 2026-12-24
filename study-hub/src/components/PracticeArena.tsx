@@ -172,7 +172,7 @@ export function PracticeArena({
       </div>
 
       {/* Header */}
-      <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-6 mb-6 shadow-xs">
+      <div className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-6 mb-6 shadow-xs">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div>
             <div className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[var(--accent-brand)] mb-1.5">
@@ -214,7 +214,7 @@ export function PracticeArena({
             onClick={() => setMode('mcq')}
             className={`px-4 py-2 rounded-xl text-sm font-semibold transition-all cursor-pointer inline-flex items-center gap-2 ${
               mode === 'mcq'
-                ? 'bg-teal-700 text-white shadow-xs'
+                ? 'bg-[var(--accent)] text-[var(--accent-contrast)] shadow-xs'
                 : 'bg-[var(--bg-muted)] text-[var(--text-muted)] hover:text-[var(--text-main)]'
             }`}
           >
@@ -226,7 +226,7 @@ export function PracticeArena({
             onClick={() => setMode('vault')}
             className={`px-4 py-2 rounded-xl text-sm font-semibold transition-all cursor-pointer inline-flex items-center gap-2 ${
               mode === 'vault'
-                ? 'bg-teal-700 text-white shadow-xs'
+                ? 'bg-[var(--accent)] text-[var(--accent-contrast)] shadow-xs'
                 : 'bg-[var(--bg-muted)] text-[var(--text-muted)] hover:text-[var(--text-main)]'
             }`}
           >
@@ -240,7 +240,7 @@ export function PracticeArena({
       {mode === 'mcq' && (
         <div className="space-y-5">
           {/* Scoreboard + Filters */}
-          <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 flex flex-wrap items-center justify-between gap-4">
+          <div className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 flex flex-wrap items-center justify-between gap-4">
             <div className="flex flex-wrap items-center gap-4">
               <div className="flex items-center gap-2">
                 <Trophy className="w-5 h-5 text-amber-500" />
@@ -292,7 +292,7 @@ export function PracticeArena({
           </div>
 
           {filteredQuizzes.length === 0 ? (
-            <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-10 text-center text-[var(--text-muted)]">
+            <div className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-10 text-center text-[var(--text-muted)]">
               <HelpCircle className="w-8 h-8 mx-auto mb-2 opacity-60" />
               <p className="font-medium">
                 {onlyWrongMode
@@ -309,7 +309,7 @@ export function PracticeArena({
               return (
                 <div
                   key={q.id}
-                  className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 sm:p-6 shadow-xs"
+                  className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 sm:p-6 shadow-xs"
                 >
                   <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
                     <div className="flex flex-wrap items-center gap-2 text-xs">
@@ -413,7 +413,7 @@ export function PracticeArena({
       {/* MODE 2: VAULT ESSAY & SELF-CHECK PRACTICE CARDS */}
       {mode === 'vault' && (
         <div className="space-y-5">
-          <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 flex flex-wrap items-center justify-between gap-3">
+          <div className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 flex flex-wrap items-center justify-between gap-3">
             <div className="flex flex-wrap items-center gap-2 text-xs font-semibold">
               {(
                 [
@@ -428,7 +428,7 @@ export function PracticeArena({
                   onClick={() => setCardFilter(key)}
                   className={`px-3 py-1.5 rounded-lg cursor-pointer transition-colors ${
                     cardFilter === key
-                      ? 'bg-teal-700 text-white'
+                      ? 'bg-[var(--accent)] text-[var(--accent-contrast)]'
                       : 'bg-[var(--bg-muted)] text-[var(--text-muted)] hover:text-[var(--text-main)]'
                   }`}
                 >
@@ -442,7 +442,7 @@ export function PracticeArena({
           </div>
 
           {filteredVaultCards.length === 0 ? (
-            <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-10 text-center text-[var(--text-muted)]">
+            <div className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-10 text-center text-[var(--text-muted)]">
               Không có thẻ bài tập nào khớp bộ lọc. Hãy chọn môn học hoặc bộ lọc khác!
             </div>
           ) : (
@@ -454,7 +454,7 @@ export function PracticeArena({
                 return (
                   <div
                     key={card.id}
-                    className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 sm:p-6 shadow-xs"
+                    className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 sm:p-6 shadow-xs"
                   >
                     <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
                       <div className="flex flex-wrap items-center gap-2 text-xs">

@@ -86,7 +86,7 @@ export function SearchModal({ open, courses, onClose, onSelectNote }: SearchModa
       onClick={onClose}
     >
       <div
-        className="w-full max-w-2xl rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] shadow-2xl overflow-hidden"
+        className="w-full max-w-2xl rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] shadow-2xl overflow-hidden"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-center gap-3 px-4 py-3.5 border-b border-[var(--border-subtle)]">

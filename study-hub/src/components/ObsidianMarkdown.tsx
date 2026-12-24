@@ -533,9 +533,9 @@ export function ObsidianMarkdown({ content, dark, onNavigateHref }: ObsidianMark
             <div className="flex items-center gap-1.5">
               <button
                 onClick={() => setInvertColors((v) => !v)}
-                className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg cursor-pointer transition-colors ${
+                className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md cursor-pointer transition-colors ${
                   invertColors
-                    ? 'bg-teal-600 text-white'
+                    ? 'bg-[var(--accent)] text-[var(--accent-contrast)]'
                     : 'bg-white/10 hover:bg-white/20 text-white'
                 }`}
                 title="Đảo màu nền tối cho sơ đồ nền trắng"
@@ -545,9 +545,9 @@ export function ObsidianMarkdown({ content, dark, onNavigateHref }: ObsidianMark
               </button>
               <button
                 onClick={() => setZoomFull((v) => !v)}
-                className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg cursor-pointer transition-colors ${
+                className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md cursor-pointer transition-colors ${
                   zoomFull
-                    ? 'bg-teal-600 text-white'
+                    ? 'bg-[var(--accent)] text-[var(--accent-contrast)]'
                     : 'bg-white/10 hover:bg-white/20 text-white'
                 }`}
                 title={zoomFull ? 'Thu vừa màn hình' : 'Phóng to kích thước thật (100%)'}

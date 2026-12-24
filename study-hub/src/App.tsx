@@ -7,13 +7,9 @@ import {
   Circle,
   Compass,
   FileText,
-  GraduationCap,
   Layers,
   Menu,
-  Moon,
   Search,
-  Sparkles,
-  Sun,
   Target,
   X,
 } from 'lucide-react';
@@ -45,15 +41,15 @@ function parseHash(): RouteView {
 }
 
 const ACCENT_BADGES: Record<string, string> = {
-  indigo: 'bg-indigo-500/12 text-indigo-700 dark:text-indigo-300 border-indigo-500/25',
-  sky: 'bg-sky-500/12 text-sky-700 dark:text-sky-300 border-sky-500/25',
-  emerald: 'bg-emerald-500/12 text-emerald-700 dark:text-emerald-300 border-emerald-500/25',
-  amber: 'bg-amber-500/12 text-amber-700 dark:text-amber-300 border-amber-500/25',
-  cyan: 'bg-cyan-500/12 text-cyan-700 dark:text-cyan-300 border-cyan-500/25',
-  orange: 'bg-orange-500/12 text-orange-700 dark:text-orange-300 border-orange-500/25',
-  rose: 'bg-rose-500/12 text-rose-700 dark:text-rose-300 border-rose-500/25',
-  violet: 'bg-violet-500/12 text-violet-700 dark:text-violet-300 border-violet-500/25',
-  teal: 'bg-teal-500/12 text-teal-700 dark:text-teal-300 border-teal-500/25',
+  indigo: 'bg-sky-500/10 text-sky-700 dark:text-sky-300 border-sky-500/30',
+  sky: 'bg-sky-500/10 text-sky-700 dark:text-sky-300 border-sky-500/30',
+  emerald: 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border-emerald-500/30',
+  amber: 'bg-amber-500/10 text-amber-700 dark:text-amber-300 border-amber-500/30',
+  cyan: 'bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 border-cyan-500/30',
+  orange: 'bg-orange-500/10 text-orange-700 dark:text-orange-300 border-orange-500/30',
+  rose: 'bg-rose-500/10 text-rose-700 dark:text-rose-300 border-rose-500/30',
+  violet: 'bg-violet-500/10 text-violet-700 dark:text-violet-300 border-violet-500/30',
+  teal: 'bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 border-cyan-500/30',
 };
 
 const KIND_LABELS: Record<NoteSummary['kind'], string> = {
@@ -197,10 +193,10 @@ export function App() {
   if (catalogError) {
     return (
       <div className="min-h-screen flex flex-col items-center justify-center gap-3 px-4 text-center">
-        <p className="text-sm font-medium text-rose-600 dark:text-rose-400">{catalogError}</p>
+        <p className="text-sm font-medium text-rose-500 dark:text-rose-400">{catalogError}</p>
         <button
           onClick={() => window.location.reload()}
-          className="px-4 py-2 rounded-xl bg-teal-700 text-white text-xs font-semibold cursor-pointer hover:bg-teal-600"
+          className="px-4 py-2 rounded-md bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-semibold cursor-pointer hover:opacity-90"
         >
           Tải lại trang
         </button>
@@ -210,22 +206,22 @@ export function App() {
 
   if (!catalog) {
     return (
-      <div className="min-h-screen flex items-center justify-center text-sm text-[var(--text-muted)]">
-        Đang tải dữ liệu học tập từ Vault Obsidian...
+      <div className="min-h-screen flex items-center justify-center font-mono text-xs text-[var(--text-muted)]">
+        loading vault-data/catalog.json...
       </div>
     );
   }
 
   return (
     <div className="min-h-screen flex flex-col">
-      {/* Top Navbar */}
-      <header className="sticky top-0 z-30 border-b border-[var(--border-subtle)] bg-[var(--bg-surface)]/90 backdrop-blur-md">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 h-15 flex items-center justify-between gap-3">
-          <div className="flex items-center gap-3">
+      {/* Top Navbar — unified with melowmolly2.github.io */}
+      <header className="sticky top-0 z-30 h-[62px] border-b border-[var(--border-subtle)] bg-[var(--bg-base)]/88 backdrop-blur-md">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 h-full flex items-center justify-between gap-3">
+          <div className="flex items-center gap-2.5 min-w-0">
             {route.view === 'note' && (
               <button
                 onClick={() => setSidebarOpen((v) => !v)}
-                className="lg:hidden p-2 rounded-lg border border-[var(--border-subtle)] hover:bg-[var(--bg-muted)] cursor-pointer"
+                className="lg:hidden h-[34px] w-[34px] inline-flex items-center justify-center rounded-md border border-[var(--border-subtle)] bg-[var(--bg-surface)] hover:border-[var(--border-strong)] hover:bg-[var(--bg-elevated)] cursor-pointer"
                 aria-label="Mở mục lục môn học"
               >
                 {sidebarOpen ? <X className="w-4 h-4" /> : <Menu className="w-4 h-4" />}
@@ -234,30 +230,57 @@ export function App() {
 
             <button
               onClick={navigateHome}
-              className="flex items-center gap-2.5 text-left cursor-pointer group"
+              className="brand-prompt cursor-pointer"
+              aria-label="Obsidian Study Hub Home"
             >
-              <div className="w-8 h-8 rounded-lg bg-teal-700 text-white flex items-center justify-center shadow-xs group-hover:bg-teal-600 transition-colors">
-                <GraduationCap className="w-4 h-4" />
-              </div>
-              <div>
-                <div className="text-sm font-bold leading-tight tracking-tight">
-                  UET Obsidian Study Hub
-                </div>
-                <div className="text-[11px] text-[var(--text-muted)] hidden sm:block">
-                  Kho học liệu & Luyện tập tự chủ
-                </div>
-              </div>
+              <span className="prompt-user">minh</span>
+              <span className="prompt-sep">@</span>
+              <span>cachyos</span>
+              <span className="prompt-sep">:</span>
+              <span className="prompt-path">~/obsidian</span>
+              <span className="prompt-sep">$</span>
+              <span className="prompt-cursor" aria-hidden="true" />
             </button>
           </div>
 
-          <div className="flex items-center gap-2">
+          {/* Cross-site nav matching melowmolly2.github.io */}
+          <nav className="hidden md:flex items-center gap-1" aria-label="Primary">
+            <a
+              href="https://melowmolly2.github.io/"
+              className="px-2.5 py-1.5 rounded-md text-[0.86rem] font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-[var(--bg-surface)] transition-colors"
+            >
+              Home
+            </a>
+            <a
+              href="https://melowmolly2.github.io/garden/"
+              className="px-2.5 py-1.5 rounded-md text-[0.86rem] font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-[var(--bg-surface)] transition-colors"
+            >
+              /garden
+            </a>
+            <a
+              href="https://melowmolly2.github.io/uses/"
+              className="px-2.5 py-1.5 rounded-md text-[0.86rem] font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-[var(--bg-surface)] transition-colors"
+            >
+              /uses
+            </a>
+            <button
+              onClick={navigateHome}
+              aria-current={route.view !== 'practice' ? 'page' : undefined}
+              className="px-2.5 py-1.5 rounded-md font-mono text-[0.82rem] font-medium text-[var(--accent)] bg-[var(--accent-soft)] border border-[var(--accent-border)] cursor-pointer"
+            >
+              /obsidian
+            </button>
+          </nav>
+
+          {/* Header actions */}
+          <div className="flex items-center gap-1.5 shrink-0">
             <button
               onClick={() => setSearchOpen(true)}
-              className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-page)] text-xs text-[var(--text-muted)] hover:text-[var(--text-main)] cursor-pointer transition-colors"
+              className="inline-flex items-center gap-2 h-[34px] px-2.5 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-surface)] text-xs text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:border-[var(--border-strong)] hover:bg-[var(--bg-elevated)] cursor-pointer transition-colors"
             >
               <Search className="w-3.5 h-3.5" />
-              <span className="hidden sm:inline">Tìm nhanh ghi chú...</span>
-              <kbd className="hidden md:inline px-1.5 py-0.5 rounded bg-[var(--bg-muted)] text-[10px] font-mono">
+              <span className="hidden sm:inline font-mono text-[0.78rem]">search</span>
+              <kbd className="hidden md:inline px-1.5 py-0.5 rounded border border-[var(--border-strong)] bg-[var(--bg-elevated)] text-[10px] font-mono text-[var(--text-secondary)]">
                 Ctrl K
               </kbd>
             </button>
@@ -266,22 +289,22 @@ export function App() {
               onClick={() =>
                 navigatePractice(route.view === 'note' ? route.courseId : 'all')
               }
-              className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold cursor-pointer transition-colors ${
+              className={`inline-flex items-center gap-1.5 h-[34px] px-2.5 rounded-md text-xs font-mono font-medium border cursor-pointer transition-colors ${
                 route.view === 'practice'
-                  ? 'bg-teal-700 text-white'
-                  : 'bg-teal-600/12 text-teal-700 dark:text-teal-300 hover:bg-teal-600/20'
+                  ? 'bg-[var(--accent)] text-[var(--accent-contrast)] border-[var(--accent)]'
+                  : 'bg-[var(--accent-soft)] text-[var(--accent)] border-[var(--accent-border)] hover:brightness-110'
               }`}
             >
               <Target className="w-3.5 h-3.5" />
-              <span>Làm bài tập</span>
+              <span>practice</span>
             </button>
 
             <button
               onClick={toggleDark}
-              className="p-2 rounded-xl border border-[var(--border-subtle)] hover:bg-[var(--bg-muted)] cursor-pointer transition-colors"
-              aria-label="Đổi giao diện Sáng / Tối"
+              className="inline-flex items-center justify-center h-[34px] px-2.5 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:border-[var(--border-strong)] hover:bg-[var(--bg-elevated)] font-mono text-xs cursor-pointer transition-colors"
+              aria-label={dark ? 'Switch to light theme' : 'Switch to dark theme'}
             >
-              {dark ? <Sun className="w-4 h-4 text-amber-400" /> : <Moon className="w-4 h-4" />}
+              {dark ? 'dark' : 'light'}
             </button>
           </div>
         </div>
@@ -291,62 +314,73 @@ export function App() {
       {route.view === 'home' && (
         <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-10">
           {/* Hero */}
-          <section className="rounded-3xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-6 sm:p-9 mb-8 shadow-xs">
+          <section className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-6 sm:p-8 mb-8">
             <div className="grid lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-8">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-600/10 text-teal-700 dark:text-teal-300 text-xs font-semibold mb-4">
-                  <Sparkles className="w-3.5 h-3.5" />
-                  Đồng bộ trực tiếp từ Vault Obsidian · Đầy đủ các môn Chuyên ngành & Lý luận chính trị
+                <div className="flex items-center gap-2 font-mono text-xs text-[var(--text-muted)] mb-3">
+                  <a
+                    href="https://melowmolly2.github.io/"
+                    className="text-[var(--accent)] hover:underline"
+                  >
+                    ~/melowmolly
+                  </a>
+                  <span>/</span>
+                  <span className="text-[var(--cyan)]">obsidian</span>
+                  <span className="hidden sm:inline">·</span>
+                  <span className="hidden sm:inline">VNU-UET CS (K70)</span>
                 </div>
-                <h1 className="font-editorial text-3xl sm:text-4xl font-bold tracking-tight mb-3">
-                  Học tập có hệ thống, tra cứu công thức & luyện bài tập tương tác
+                <h1 className="font-editorial text-2xl sm:text-4xl font-bold tracking-tight mb-3 text-[var(--text-primary)]">
+                  Obsidian Study Hub
                 </h1>
-                <p className="text-[var(--text-muted)] text-sm sm:text-base max-w-2xl leading-relaxed">
-                  Toàn bộ bài giảng Toán, Xác suất Thống kê, Trí tuệ nhân tạo, Mạng máy tính, Lập trình Java và Vật lý
-                  được chuyển hóa thành tài liệu web đầy đủ công thức LaTeX, sơ đồ Mermaid và chế độ làm bài tập chấm điểm tức thì.
+                <p className="text-[var(--text-secondary)] text-sm sm:text-[0.96rem] max-w-2xl leading-relaxed">
+                  Kho học liệu đại học đồng bộ trực tiếp từ Obsidian Vault — Toán nền tảng, Xác suất Thống kê,
+                  Trí tuệ nhân tạo, Mạng máy tính, DSA, CSDL, Java OOP và Lý luận chính trị với đầy đủ LaTeX,
+                  sơ đồ Mermaid và chế độ luyện tập tự chấm điểm.
                 </p>
 
-                <div className="flex flex-wrap gap-3 mt-6">
+                <div className="flex flex-wrap gap-2.5 mt-6">
                   <button
                     onClick={() => navigatePractice('xac-suat-thong-ke')}
-                    className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-teal-700 hover:bg-teal-600 text-white text-sm font-semibold cursor-pointer transition-colors"
+                    className="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--accent-contrast)] text-xs sm:text-sm font-semibold cursor-pointer transition-colors"
                   >
                     <Target className="w-4 h-4" />
-                    Luyện tập Xác suất thống kê ngay
+                    Luyện tập Xác suất thống kê
                   </button>
                   <button
                     onClick={() => navigatePractice('all')}
-                    className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-[var(--border-subtle)] hover:bg-[var(--bg-muted)] text-sm font-semibold cursor-pointer transition-colors"
+                    className="inline-flex items-center gap-2 px-4 py-2 rounded-md border border-[var(--border-strong)] bg-[var(--bg-elevated)] hover:border-[var(--accent-border)] text-xs sm:text-sm font-medium text-[var(--text-primary)] cursor-pointer transition-colors"
                   >
-                    <Compass className="w-4 h-4" />
-                    Kho tổng hợp {CURATED_QUIZZES.length + catalog.totalPracticeCards} câu luyện tập
+                    <Compass className="w-4 h-4 text-[var(--accent)]" />
+                    Kho {CURATED_QUIZZES.length + catalog.totalPracticeCards} bài luyện tập
                   </button>
                 </div>
               </div>
 
               {/* Stats panel */}
               <div className="lg:col-span-4 grid grid-cols-2 gap-3">
-                <div className="rounded-2xl bg-[var(--bg-page)] border border-[var(--border-subtle)] p-4">
-                  <div className="text-2xl font-bold text-[var(--accent-brand)]">
+                <div className="rounded-md bg-[var(--bg-base)] border border-[var(--border-subtle)] p-4">
+                  <div className="font-mono text-2xl font-bold text-[var(--accent)]">
                     {catalog.courses.length}
                   </div>
-                  <div className="text-xs text-[var(--text-muted)] mt-0.5">Môn học chuyên ngành</div>
+                  <div className="text-xs text-[var(--text-muted)] mt-1">Môn học</div>
                 </div>
-                <div className="rounded-2xl bg-[var(--bg-page)] border border-[var(--border-subtle)] p-4">
-                  <div className="text-2xl font-bold">{catalog.totalNotes}</div>
-                  <div className="text-xs text-[var(--text-muted)] mt-0.5">Bài học & Sổ tay</div>
+                <div className="rounded-md bg-[var(--bg-base)] border border-[var(--border-subtle)] p-4">
+                  <div className="font-mono text-2xl font-bold text-[var(--cyan)]">
+                    {catalog.totalNotes}
+                  </div>
+                  <div className="text-xs text-[var(--text-muted)] mt-1">Bài học & Sổ tay</div>
                 </div>
-                <div className="rounded-2xl bg-[var(--bg-page)] border border-[var(--border-subtle)] p-4">
-                  <div className="text-2xl font-bold text-amber-600 dark:text-amber-400">
+                <div className="rounded-md bg-[var(--bg-base)] border border-[var(--border-subtle)] p-4">
+                  <div className="font-mono text-2xl font-bold text-[var(--amber)]">
                     {CURATED_QUIZZES.length + catalog.totalPracticeCards}
                   </div>
-                  <div className="text-xs text-[var(--text-muted)] mt-0.5">Bài tập tương tác</div>
+                  <div className="text-xs text-[var(--text-muted)] mt-1">Bài tập tương tác</div>
                 </div>
-                <div className="rounded-2xl bg-[var(--bg-page)] border border-[var(--border-subtle)] p-4">
-                  <div className="text-2xl font-bold text-emerald-600 dark:text-emerald-400">
+                <div className="rounded-md bg-[var(--bg-base)] border border-[var(--border-subtle)] p-4">
+                  <div className="font-mono text-2xl font-bold text-[var(--green)]">
                     {totalCompletedCount}
                   </div>
-                  <div className="text-xs text-[var(--text-muted)] mt-0.5">Bài bạn đã học xong</div>
+                  <div className="text-xs text-[var(--text-muted)] mt-1">Bài đã học xong</div>
                 </div>
               </div>
             </div>
@@ -354,30 +388,30 @@ export function App() {
 
           {/* Category filter */}
           <div className="flex flex-wrap items-center justify-between gap-3 mb-6">
-            <div className="flex flex-wrap items-center gap-2">
+            <div className="flex flex-wrap items-center gap-1.5">
               {categories.map((cat) => (
                 <button
                   key={cat}
                   onClick={() => setCategoryFilter(cat)}
-                  className={`px-3.5 py-1.5 rounded-xl text-xs font-semibold cursor-pointer transition-colors ${
+                  className={`px-3 py-1.5 rounded-md text-xs font-mono font-medium border cursor-pointer transition-colors ${
                     categoryFilter === cat
-                      ? 'bg-teal-700 text-white'
-                      : 'bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--text-muted)] hover:text-[var(--text-main)]'
+                      ? 'bg-[var(--accent-soft)] text-[var(--accent)] border-[var(--accent-border)]'
+                      : 'bg-[var(--bg-surface)] border-[var(--border-subtle)] text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:border-[var(--border-strong)]'
                   }`}
                 >
-                  {cat === 'all' ? 'Tất cả lĩnh vực' : cat}
+                  {cat === 'all' ? 'all' : cat}
                 </button>
               ))}
             </div>
             {catalog.excludedCategories.length > 0 && (
-              <div className="text-xs text-[var(--text-muted)]">
-                Đã lọc bỏ: {catalog.excludedCategories.join(', ')}
+              <div className="text-xs font-mono text-[var(--text-muted)]">
+                excluded: {catalog.excludedCategories.join(', ')}
               </div>
             )}
           </div>
 
           {/* Course grid */}
-          <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-5">
+          <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-4">
             {catalog.courses
               .filter((c) => categoryFilter === 'all' || c.category === categoryFilter)
               .map((course) => {
@@ -393,36 +427,38 @@ export function App() {
                 return (
                   <article
                     key={course.id}
-                    className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 flex flex-col justify-between shadow-xs hover:border-teal-500/50 transition-colors"
+                    className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 flex flex-col justify-between hover:border-[var(--border-strong)] transition-colors"
                   >
                     <div>
                       <div className="flex items-center justify-between gap-2 mb-3">
                         <span
-                          className={`text-[11px] font-semibold px-2.5 py-0.5 rounded-full border ${
-                            ACCENT_BADGES[course.accent] || ACCENT_BADGES.teal
+                          className={`font-mono text-[11px] font-medium px-2 py-0.5 rounded border ${
+                            ACCENT_BADGES[course.accent] || ACCENT_BADGES.sky
                           }`}
                         >
-                          {course.category} · {course.code}
+                          {course.code} · {course.category}
                         </span>
-                        <span className="text-xs text-[var(--text-muted)] font-medium">
-                          {course.noteCount} bài
+                        <span className="font-mono text-xs text-[var(--text-muted)]">
+                          {course.noteCount} notes
                         </span>
                       </div>
 
-                      <h2 className="text-lg font-bold mb-1.5">{course.title}</h2>
-                      <p className="text-xs text-[var(--text-muted)] leading-relaxed mb-4">
+                      <h2 className="text-[1.05rem] font-bold mb-1.5 text-[var(--text-primary)]">
+                        {course.title}
+                      </h2>
+                      <p className="text-xs text-[var(--text-secondary)] leading-relaxed mb-4">
                         {course.description}
                       </p>
 
                       {/* Progress bar */}
                       <div className="mb-4">
-                        <div className="flex items-center justify-between text-[11px] text-[var(--text-muted)] mb-1">
-                          <span>Tiến độ đọc: {doneInCourse}/{course.noteCount}</span>
+                        <div className="flex items-center justify-between font-mono text-[11px] text-[var(--text-muted)] mb-1">
+                          <span>progress {doneInCourse}/{course.noteCount}</span>
                           <span>{pct}%</span>
                         </div>
-                        <div className="h-1.5 rounded-full bg-[var(--bg-muted)] overflow-hidden">
+                        <div className="h-1.5 rounded-sm bg-[var(--bg-elevated)] overflow-hidden">
                           <div
-                            className="h-full bg-teal-600 transition-all duration-300"
+                            className="h-full bg-[var(--accent)] transition-all duration-300"
                             style={{ width: `${pct}%` }}
                           />
                         </div>
@@ -433,7 +469,7 @@ export function App() {
                       {firstNote && (
                         <button
                           onClick={() => navigateNote(course.id, firstNote.id)}
-                          className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[var(--bg-muted)] hover:bg-teal-600/15 hover:text-teal-700 dark:hover:text-teal-300 text-xs font-semibold cursor-pointer transition-colors"
+                          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-[var(--bg-elevated)] border border-[var(--border-subtle)] hover:border-[var(--accent-border)] hover:text-[var(--accent)] text-xs font-medium cursor-pointer transition-colors"
                         >
                           <BookOpen className="w-3.5 h-3.5" />
                           Vào học lý thuyết
@@ -443,12 +479,12 @@ export function App() {
                       {(quizCount > 0 || cardCount > 0) && (
                         <button
                           onClick={() => navigatePractice(course.id)}
-                          className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border border-[var(--border-subtle)] hover:border-teal-500/50 text-xs font-semibold cursor-pointer transition-colors"
+                          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md border border-[var(--border-subtle)] hover:border-[var(--accent-border)] text-xs font-mono font-medium text-[var(--text-secondary)] hover:text-[var(--accent)] cursor-pointer transition-colors"
                         >
-                          <Target className="w-3.5 h-3.5 text-[var(--accent-brand)]" />
+                          <Target className="w-3.5 h-3.5 text-[var(--accent)]" />
                           <span>
                             {best
-                              ? `Quiz: ${best.score}/${best.total}`
+                              ? `Quiz ${best.score}/${best.total}`
                               : `Luyện tập (${quizCount + cardCount})`}
                           </span>
                         </button>
@@ -467,7 +503,7 @@ export function App() {
           {/* Mobile sidebar backdrop */}
           {sidebarOpen && (
             <div
-              className="fixed inset-0 top-15 z-30 bg-black/40 lg:hidden"
+              className="fixed inset-0 top-[62px] z-30 bg-black/50 lg:hidden"
               onClick={() => setSidebarOpen(false)}
             />
           )}
@@ -475,34 +511,36 @@ export function App() {
           {/* Left Course Sidebar */}
           <aside
             className={`${
-              sidebarOpen ? 'fixed top-15 bottom-0 left-0 z-40 w-80 shadow-2xl pt-4' : 'hidden'
-            } lg:block lg:w-76 shrink-0 border-r border-[var(--border-subtle)] bg-[var(--bg-surface)] lg:bg-transparent overflow-y-auto max-h-[calc(100vh-3.75rem)] lg:sticky lg:top-15 p-4`}
+              sidebarOpen ? 'fixed top-[62px] bottom-0 left-0 z-40 w-80 shadow-2xl pt-4' : 'hidden'
+            } lg:block lg:w-76 shrink-0 border-r border-[var(--border-subtle)] bg-[var(--bg-surface)] lg:bg-[var(--bg-base)]/60 overflow-y-auto max-h-[calc(100vh-62px)] lg:sticky lg:top-[62px] p-4`}
           >
             {activeCourse && (
               <>
                 <div className="flex items-center justify-between gap-2 mb-4">
                   <button
                     onClick={navigateHome}
-                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--text-muted)] hover:text-[var(--text-main)] cursor-pointer"
+                    className="inline-flex items-center gap-1.5 font-mono text-xs text-[var(--text-muted)] hover:text-[var(--text-primary)] cursor-pointer"
                   >
                     <ArrowLeft className="w-3.5 h-3.5" />
-                    Tất cả môn học
+                    cd ..
                   </button>
                   <button
                     onClick={() => navigatePractice(activeCourse.id)}
-                    className="text-xs font-semibold text-[var(--accent-brand)] hover:underline cursor-pointer"
+                    className="font-mono text-xs text-[var(--accent)] hover:underline cursor-pointer"
                   >
-                    Bài tập môn này
+                    practice →
                   </button>
                 </div>
 
-                <div className="font-bold text-sm mb-3 px-1">{activeCourse.title}</div>
+                <div className="font-bold text-sm mb-3 px-1 text-[var(--text-primary)]">
+                  {activeCourse.title}
+                </div>
 
                 <div className="space-y-4">
                   {groupedCourseNotes.map(([groupName, groupItems]) => (
                     <div key={groupName}>
                       {groupedCourseNotes.length > 1 && (
-                        <div className="px-2 text-[11px] font-semibold uppercase tracking-wider text-[var(--text-muted)] mb-1.5 flex items-center gap-1.5">
+                        <div className="px-2 font-mono text-[11px] font-semibold uppercase tracking-wider text-[var(--text-muted)] mb-1.5 flex items-center gap-1.5">
                           <Layers className="w-3 h-3" />
                           {groupName}
                         </div>
@@ -515,14 +553,14 @@ export function App() {
                             <button
                               key={n.id}
                               onClick={() => navigateNote(activeCourse.id, n.id)}
-                              className={`w-full text-left px-2.5 py-2 rounded-xl text-xs transition-colors flex items-start gap-2 cursor-pointer ${
+                              className={`w-full text-left px-2.5 py-2 rounded-md text-xs transition-colors flex items-start gap-2 cursor-pointer border ${
                                 isCurrent
-                                  ? 'bg-teal-600/14 text-teal-800 dark:text-teal-200 font-semibold'
-                                  : 'text-[var(--text-muted)] hover:bg-[var(--bg-muted)] hover:text-[var(--text-main)]'
+                                  ? 'bg-[var(--accent-soft)] text-[var(--accent)] border-[var(--accent-border)] font-semibold'
+                                  : 'border-transparent text-[var(--text-secondary)] hover:bg-[var(--bg-surface)] hover:text-[var(--text-primary)]'
                               }`}
                             >
                               {done ? (
-                                <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0 mt-0.5" />
+                                <CheckCircle2 className="w-3.5 h-3.5 text-[var(--green)] shrink-0 mt-0.5" />
                               ) : (
                                 <FileText className="w-3.5 h-3.5 shrink-0 mt-0.5 opacity-60" />
                               )}
@@ -541,17 +579,17 @@ export function App() {
           {/* Main Reading Pane */}
           <main className="flex-1 min-w-0 px-4 sm:px-8 lg:px-10 py-8">
             {loadingNote ? (
-              <div className="py-16 text-center text-sm text-[var(--text-muted)]">
-                Đang tải bài học...
+              <div className="py-16 text-center font-mono text-xs text-[var(--text-muted)]">
+                loading note...
               </div>
             ) : noteError || !activeNote ? (
               <div className="py-16 text-center space-y-3">
-                <p className="text-sm font-medium text-rose-600 dark:text-rose-400">
+                <p className="text-sm font-medium text-rose-500 dark:text-rose-400">
                   {noteError || 'Không tìm thấy bài học.'}
                 </p>
                 <button
                   onClick={navigateHome}
-                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-teal-700 text-white text-xs font-semibold cursor-pointer hover:bg-teal-600"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-semibold cursor-pointer hover:bg-[var(--accent-hover)]"
                 >
                   <ArrowLeft className="w-3.5 h-3.5" />
                   Quay lại trang chủ
@@ -561,35 +599,35 @@ export function App() {
               <div className="max-w-3xl mx-auto">
                 {/* Meta bar */}
                 <div className="flex flex-wrap items-center justify-between gap-3 mb-5 pb-4 border-b border-[var(--border-subtle)]">
-                  <div className="flex flex-wrap items-center gap-2 text-xs">
-                    <span className="px-2.5 py-0.5 rounded-full font-semibold bg-teal-600/12 text-teal-700 dark:text-teal-300">
+                  <div className="flex flex-wrap items-center gap-2 text-xs font-mono">
+                    <span className="px-2 py-0.5 rounded bg-[var(--accent-soft)] text-[var(--accent)] border border-[var(--accent-border)]">
                       {activeNote.courseTitle}
                     </span>
-                    <span className="px-2.5 py-0.5 rounded-full bg-[var(--bg-muted)] text-[var(--text-muted)] font-medium">
+                    <span className="px-2 py-0.5 rounded bg-[var(--bg-elevated)] text-[var(--text-secondary)] border border-[var(--border-subtle)]">
                       {KIND_LABELS[activeNote.kind]}
                     </span>
                     <span className="text-[var(--text-muted)]">
-                      ~{activeNote.readMinutes} phút đọc
+                      ~{activeNote.readMinutes}m read
                     </span>
                   </div>
 
                   <button
                     onClick={() => toggleNoteDone(activeNote.courseId, activeNote.id)}
-                    className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold border cursor-pointer transition-colors ${
+                    className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-mono font-medium border cursor-pointer transition-colors ${
                       isNoteDone(activeNote.courseId, activeNote.id)
-                        ? 'bg-emerald-500/15 border-emerald-500/40 text-emerald-700 dark:text-emerald-300'
-                        : 'border-[var(--border-subtle)] text-[var(--text-muted)] hover:text-[var(--text-main)]'
+                        ? 'bg-emerald-500/12 border-emerald-500/40 text-emerald-700 dark:text-emerald-300'
+                        : 'border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:border-[var(--border-strong)]'
                     }`}
                   >
                     {isNoteDone(activeNote.courseId, activeNote.id) ? (
                       <>
-                        <CheckCircle2 className="w-4 h-4" />
-                        Đã học xong
+                        <CheckCircle2 className="w-3.5 h-3.5" />
+                        done
                       </>
                     ) : (
                       <>
-                        <Circle className="w-4 h-4" />
-                        Đánh dấu đã học
+                        <Circle className="w-3.5 h-3.5" />
+                        mark done
                       </>
                     )}
                   </button>
@@ -610,10 +648,10 @@ export function App() {
                   {activeNote.prev ? (
                     <button
                       onClick={() => navigateNote(activeNote.courseId, activeNote.prev!.id)}
-                      className="text-left rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 hover:border-teal-500/50 cursor-pointer transition-colors"
+                      className="text-left rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 hover:border-[var(--accent-border)] cursor-pointer transition-colors"
                     >
-                      <div className="text-[11px] text-[var(--text-muted)] flex items-center gap-1 mb-1">
-                        <ArrowLeft className="w-3 h-3" /> Bài trước
+                      <div className="font-mono text-[11px] text-[var(--text-muted)] flex items-center gap-1 mb-1">
+                        <ArrowLeft className="w-3 h-3" /> prev
                       </div>
                       <div className="text-sm font-semibold line-clamp-1">{activeNote.prev.title}</div>
                     </button>
@@ -624,10 +662,10 @@ export function App() {
                   {activeNote.next && (
                     <button
                       onClick={() => navigateNote(activeNote.courseId, activeNote.next!.id)}
-                      className="text-right rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 hover:border-teal-500/50 cursor-pointer transition-colors"
+                      className="text-right rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 hover:border-[var(--accent-border)] cursor-pointer transition-colors"
                     >
-                      <div className="text-[11px] text-[var(--text-muted)] flex items-center justify-end gap-1 mb-1">
-                        Bài tiếp theo <ArrowRight className="w-3 h-3" />
+                      <div className="font-mono text-[11px] text-[var(--text-muted)] flex items-center justify-end gap-1 mb-1">
+                        next <ArrowRight className="w-3 h-3" />
                       </div>
                       <div className="text-sm font-semibold line-clamp-1">{activeNote.next.title}</div>
                     </button>
@@ -639,9 +677,9 @@ export function App() {
 
           {/* Right TOC Rail */}
           {activeNote && activeNote.headings.length > 0 && (
-            <aside className="hidden xl:block w-64 shrink-0 p-5 sticky top-15 max-h-[calc(100vh-3.75rem)] overflow-y-auto">
-              <div className="text-xs font-bold uppercase tracking-wider text-[var(--text-muted)] mb-3">
-                Trong bài này
+            <aside className="hidden xl:block w-64 shrink-0 p-5 sticky top-[62px] max-h-[calc(100vh-62px)] overflow-y-auto">
+              <div className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[var(--text-muted)] mb-3">
+                On this page
               </div>
               <nav className="space-y-1.5 text-xs">
                 {activeNote.headings
@@ -655,7 +693,7 @@ export function App() {
                         e.preventDefault();
                         document.getElementById(h.id)?.scrollIntoView({ behavior: 'smooth' });
                       }}
-                      className={`block text-[var(--text-muted)] hover:text-[var(--accent-brand)] leading-snug ${
+                      className={`block text-[var(--text-muted)] hover:text-[var(--accent)] leading-snug ${
                         h.level === 3 ? 'pl-3 text-[11px]' : 'font-medium'
                       }`}
                     >
@@ -684,6 +722,32 @@ export function App() {
           />
         </main>
       )}
+
+      {/* Footer matching melowmolly2.github.io */}
+      <footer className="border-t border-[var(--border-subtle)] bg-[var(--bg-surface)]/70 py-5 mt-8">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-wrap items-center justify-between gap-3 text-xs text-[var(--text-muted)] font-mono">
+          <span>minh@cachyos:~/obsidian · VNU-UET Study Hub</span>
+          <div className="flex items-center gap-4">
+            <a href="https://melowmolly2.github.io/" className="hover:text-[var(--accent)]">
+              ~/home
+            </a>
+            <a href="https://melowmolly2.github.io/garden/" className="hover:text-[var(--accent)]">
+              /garden
+            </a>
+            <a href="https://melowmolly2.github.io/uses/" className="hover:text-[var(--accent)]">
+              /uses
+            </a>
+            <a
+              href="https://github.com/melowmolly2/obsidian"
+              target="_blank"
+              rel="noreferrer"
+              className="hover:text-[var(--accent)]"
+            >
+              github
+            </a>
+          </div>
+        </div>
+      </footer>
 
       <SearchModal
         open={searchOpen}
