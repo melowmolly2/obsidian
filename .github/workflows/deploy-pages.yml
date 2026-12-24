@@ -48,6 +48,7 @@ jobs:
 
       - name: Sync vault notes & build static site
         run: |
+          pip install pillow
           npm run sync
           npm run build
 
