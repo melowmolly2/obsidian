@@ -573,6 +573,25 @@ def main():
                 return f"[{label}]({href})"
             return f"**{label}**"
 
+        def repl_md_image(m):
+            alt = m.group(1)
+            raw_target = m.group(2).strip()
+            if raw_target.startswith(("http://", "https://", "data:", "./vault-data/assets/")):
+                return m.group(0)
+            # Strip optional angle brackets or title ("...")
+            target = raw_target
+            if target.startswith("<") and ">" in target:
+                target = target[1:target.index(">")]
+            else:
+                target = re.split(r'\s+["\']', target, maxsplit=1)[0].strip()
+            if not unquote(target).lower().endswith(IMAGE_EXTS):
+                return m.group(0)
+            img_hit = find_image_asset(target, current_src_root)
+            if img_hit:
+                clean_alt = alt.strip() or Path(unquote(target)).stem
+                return f"![{clean_alt}]({stage_image(img_hit)})"
+            return m.group(0)
+
         def repl_mermaid(m):
             inner = m.group(1) or m.group(2)
             _, label = resolve_wikilink(inner, current_cid, current_src_root)
@@ -598,7 +617,9 @@ def main():
             elif in_fence:
                 out_lines.append(line)
             else:
-                out_lines.append(re.sub(r"!\[\[([^\]]+)\]\]|\[\[([^\]]+)\]\]", repl_normal, line))
+                line = re.sub(r"!\[\[([^\]]+)\]\]|\[\[([^\]]+)\]\]", repl_normal, line)
+                line = re.sub(r"!\[([^\]]*)\]\(([^)]+)\)", repl_md_image, line)
+                out_lines.append(line)
         return "\n".join(out_lines)
 
     # Sort notes within each course cleanly
