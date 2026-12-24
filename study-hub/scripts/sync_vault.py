@@ -8,6 +8,12 @@ from datetime import datetime
 from pathlib import Path
 from urllib.parse import quote, unquote
 
+try:
+    from PIL import Image
+    HAS_PIL = True
+except ImportError:
+    HAS_PIL = False
+
 sys.stdout.reconfigure(encoding="utf-8")
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
@@ -430,13 +436,39 @@ def main():
         key = str(src_path.resolve()).lower()
         if key in copied_images:
             return copied_images[key]
-        dest_name = src_path.name
+        src_ext = src_path.suffix.lower()
+        use_webp = HAS_PIL and src_ext in (".png", ".jpg", ".jpeg")
+        base_stem = src_path.stem
+        out_ext = ".webp" if use_webp else src_path.suffix
+        dest_name = f"{base_stem}{out_ext}"
         dest_path = ASSETS_OUT_DIR / dest_name
-        if dest_path.exists() and dest_path.stat().st_size != src_path.stat().st_size:
-            stem = slugify(src_path.parent.name) + "-" + src_path.stem
-            dest_name = f"{stem}{src_path.suffix}"
+        if dest_path.exists():
+            dest_name = f"{slugify(src_path.parent.name)}-{base_stem}{out_ext}"
             dest_path = ASSETS_OUT_DIR / dest_name
-        shutil.copy2(src_path, dest_path)
+
+        if use_webp:
+            try:
+                with Image.open(src_path) as im:
+                    if im.width > 1600:
+                        new_h = round(im.height * (1600 / im.width))
+                        im = im.resize((1600, new_h), Image.Resampling.LANCZOS)
+                    if im.mode not in ("RGB", "RGBA"):
+                        im = im.convert("RGBA" if "transparency" in im.info else "RGB")
+                    im.save(dest_path, "WEBP", quality=85, method=4)
+                # Keep original if WebP somehow ended up larger
+                if dest_path.stat().st_size >= src_path.stat().st_size:
+                    dest_path.unlink(missing_ok=True)
+                    dest_name = f"{dest_path.stem}{src_path.suffix}"
+                    dest_path = ASSETS_OUT_DIR / dest_name
+                    shutil.copy2(src_path, dest_path)
+            except Exception:
+                dest_path.unlink(missing_ok=True)
+                dest_name = src_path.name
+                dest_path = ASSETS_OUT_DIR / dest_name
+                shutil.copy2(src_path, dest_path)
+        else:
+            shutil.copy2(src_path, dest_path)
+
         rel_url = "./vault-data/assets/" + quote(dest_name)
         copied_images[key] = rel_url
         return rel_url

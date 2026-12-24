@@ -8,12 +8,16 @@ import {
   BookOpen,
   CheckCircle2,
   ChevronDown,
+  Contrast,
   Database,
+  ExternalLink,
   HelpCircle,
   Info,
   Lightbulb,
   Sparkles,
   X,
+  ZoomIn,
+  ZoomOut,
 } from 'lucide-react';
 
 const MermaidDiagram = lazy(() =>
@@ -313,14 +317,29 @@ function MarkdownChunk({
               </span>
             );
           }
+          const trimmedAlt = (alt || '').trim();
+          const showCaption =
+            trimmedAlt.length > 0 &&
+            !/^pasted image\b/i.test(trimmedAlt) &&
+            !/^viz_[a-z0-9_]+$/i.test(trimmedAlt) &&
+            !/^image[_-]?\d+$/i.test(trimmedAlt);
+
           return (
-            <img
-              src={src}
-              alt={alt || ''}
-              className="my-3 max-w-full rounded-lg border border-[var(--border-subtle)] cursor-zoom-in hover:opacity-95 transition-opacity"
-              loading="lazy"
-              onClick={() => src && onPreviewImage?.({ src, alt: alt || '' })}
-            />
+            <span className="my-4 block text-center">
+              <img
+                src={src}
+                alt={trimmedAlt}
+                className="mx-auto block max-h-[75vh] max-w-full rounded-xl border border-[var(--border-subtle)] bg-white/95 object-contain shadow-xs cursor-zoom-in transition-all hover:shadow-md dark:brightness-90 dark:contrast-105"
+                loading="lazy"
+                decoding="async"
+                onClick={() => src && onPreviewImage?.({ src, alt: trimmedAlt })}
+              />
+              {showCaption && (
+                <span className="mt-1.5 block text-xs text-[var(--text-muted)] italic">
+                  {trimmedAlt}
+                </span>
+              )}
+            </span>
           );
         },
         a: ({ href, children }) => {
@@ -411,6 +430,14 @@ function InlineMarkdown({ text }: { text: string }) {
 export function ObsidianMarkdown({ content, dark, onNavigateHref }: ObsidianMarkdownProps) {
   const segments = splitCallouts(content);
   const [lightbox, setLightbox] = useState<{ src: string; alt: string } | null>(null);
+  const [zoomFull, setZoomFull] = useState(false);
+  const [invertColors, setInvertColors] = useState(false);
+
+  const openLightbox = (img: { src: string; alt: string }) => {
+    setZoomFull(false);
+    setInvertColors(false);
+    setLightbox(img);
+  };
 
   useEffect(() => {
     if (!lightbox) return;
@@ -432,7 +459,7 @@ export function ObsidianMarkdown({ content, dark, onNavigateHref }: ObsidianMark
                 text={seg.text}
                 dark={dark}
                 onNavigateHref={onNavigateHref}
-                onPreviewImage={setLightbox}
+                onPreviewImage={openLightbox}
               />
             );
           }
@@ -461,7 +488,7 @@ export function ObsidianMarkdown({ content, dark, onNavigateHref }: ObsidianMark
                     text={seg.body}
                     dark={dark}
                     onNavigateHref={onNavigateHref}
-                    onPreviewImage={setLightbox}
+                    onPreviewImage={openLightbox}
                   />
                 </div>
               </details>
@@ -482,7 +509,7 @@ export function ObsidianMarkdown({ content, dark, onNavigateHref }: ObsidianMark
                   text={seg.body}
                   dark={dark}
                   onNavigateHref={onNavigateHref}
-                  onPreviewImage={setLightbox}
+                  onPreviewImage={openLightbox}
                 />
               </div>
             </div>
@@ -492,22 +519,81 @@ export function ObsidianMarkdown({ content, dark, onNavigateHref }: ObsidianMark
 
       {lightbox && (
         <div
-          className="fixed inset-0 z-50 bg-black/80 backdrop-blur-xs flex items-center justify-center p-4 cursor-zoom-out"
+          className="fixed inset-0 z-50 bg-black/85 backdrop-blur-xs flex flex-col"
           onClick={() => setLightbox(null)}
         >
-          <button
-            onClick={() => setLightbox(null)}
-            className="fixed top-4 right-4 p-2 rounded-full bg-black/60 text-white hover:bg-black/80 cursor-pointer"
-            aria-label="Đóng ảnh phóng to"
-          >
-            <X className="w-5 h-5" />
-          </button>
-          <img
-            src={lightbox.src}
-            alt={lightbox.alt}
-            className="max-h-[90vh] max-w-[92vw] rounded-xl shadow-2xl object-contain"
+          {/* Lightbox toolbar */}
+          <div
+            className="flex items-center justify-between gap-3 px-4 py-3 text-white/90 text-xs shrink-0"
             onClick={(e) => e.stopPropagation()}
-          />
+          >
+            <div className="truncate font-medium max-w-[55vw]">
+              {lightbox.alt || 'Xem ảnh phóng to'}
+            </div>
+            <div className="flex items-center gap-1.5">
+              <button
+                onClick={() => setInvertColors((v) => !v)}
+                className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg cursor-pointer transition-colors ${
+                  invertColors
+                    ? 'bg-teal-600 text-white'
+                    : 'bg-white/10 hover:bg-white/20 text-white'
+                }`}
+                title="Đảo màu nền tối cho sơ đồ nền trắng"
+              >
+                <Contrast className="w-3.5 h-3.5" />
+                <span className="hidden sm:inline">Đảo màu</span>
+              </button>
+              <button
+                onClick={() => setZoomFull((v) => !v)}
+                className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg cursor-pointer transition-colors ${
+                  zoomFull
+                    ? 'bg-teal-600 text-white'
+                    : 'bg-white/10 hover:bg-white/20 text-white'
+                }`}
+                title={zoomFull ? 'Thu vừa màn hình' : 'Phóng to kích thước thật (100%)'}
+              >
+                {zoomFull ? <ZoomOut className="w-3.5 h-3.5" /> : <ZoomIn className="w-3.5 h-3.5" />}
+                <span className="hidden sm:inline">{zoomFull ? 'Vừa màn hình' : 'Zoom 100%'}</span>
+              </button>
+              <a
+                href={lightbox.src}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white transition-colors"
+                title="Mở ảnh gốc ở tab mới"
+              >
+                <ExternalLink className="w-3.5 h-3.5" />
+              </a>
+              <button
+                onClick={() => setLightbox(null)}
+                className="p-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white cursor-pointer"
+                aria-label="Đóng ảnh phóng to"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+          </div>
+
+          {/* Lightbox image viewport */}
+          <div
+            className={`flex-1 overflow-auto p-4 flex ${
+              zoomFull ? 'items-start justify-start' : 'items-center justify-center'
+            }`}
+          >
+            <img
+              src={lightbox.src}
+              alt={lightbox.alt}
+              onClick={(e) => {
+                e.stopPropagation();
+                setZoomFull((v) => !v);
+              }}
+              className={`rounded-xl shadow-2xl transition-all ${
+                zoomFull
+                  ? 'max-w-none cursor-zoom-out m-auto'
+                  : 'max-h-[84vh] max-w-[92vw] object-contain cursor-zoom-in'
+              } ${invertColors ? 'invert hue-rotate-180' : ''}`}
+            />
+          </div>
         </div>
       )}
     </>
