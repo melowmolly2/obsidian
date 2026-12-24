@@ -5,7 +5,7 @@ import shutil
 import sys
 import unicodedata
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, unquote
 
 sys.stdout.reconfigure(encoding="utf-8")
 
@@ -505,6 +505,16 @@ def main():
                     by_stem.setdefault((cid, stem.lower()), (cid, nid, title))
                     by_stem.setdefault(("GLOBAL", stem.lower()), (cid, nid, title))
 
+    def find_image_asset(raw_path: str, current_src_root: str):
+        norm_img = unquote(raw_path).replace("\\", "/").strip()
+        while norm_img.startswith("./") or norm_img.startswith("../"):
+            norm_img = norm_img[2:] if norm_img.startswith("./") else norm_img[3:]
+        return (
+            img_by_rel.get(norm_img.lower())
+            or img_by_rel.get((current_src_root + "/" + norm_img).lower())
+            or img_by_name.get(Path(norm_img).name.lower())
+        )
+
     def resolve_wikilink(target_raw: str, current_cid: str, current_src_root: str):
         # Split alias & heading (handles both | and escaped \| inside Markdown tables)
         if "|" in target_raw:
@@ -519,18 +529,11 @@ def main():
         # Handle image embeds (.png, .jpg, .jpeg, .gif, .webp, .svg)
         lower_p = path_part.lower()
         if lower_p.endswith(IMAGE_EXTS):
-            norm_img = path_part.replace("\\", "/").lstrip("./")
-            while norm_img.startswith("../"):
-                norm_img = norm_img[3:]
-            img_hit = (
-                img_by_rel.get(norm_img.lower())
-                or img_by_rel.get((current_src_root + "/" + norm_img).lower())
-                or img_by_name.get(Path(norm_img).name.lower())
-            )
+            img_hit = find_image_asset(path_part, current_src_root)
             clean_alias = alias.strip() if alias else None
             if clean_alias and re.fullmatch(r"\d+(?:x\d+)?", clean_alias):
                 clean_alias = None
-            alt_text = clean_alias or Path(norm_img).stem
+            alt_text = clean_alias or Path(unquote(path_part)).stem
             if img_hit:
                 return f"img:{stage_image(img_hit)}", alt_text
             return f"pdf:{Path(path_part).name}", f"🖼️ {Path(path_part).name}"
