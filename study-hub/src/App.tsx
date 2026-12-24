@@ -9,6 +9,10 @@ import {
   FileText,
   Layers,
   Menu,
+  PanelLeftClose,
+  PanelLeftOpen,
+  PanelRightClose,
+  PanelRightOpen,
   Search,
   Target,
   X,
@@ -70,6 +74,44 @@ export function App() {
   const [categoryFilter, setCategoryFilter] = useState<string>('all');
   const [searchOpen, setSearchOpen] = useState(false);
   const [sidebarOpen, setSidebarOpen] = useState(false);
+  const [desktopSidebarHidden, setDesktopSidebarHidden] = useState<boolean>(() => {
+    try {
+      return localStorage.getItem('melowmolly_obsidian_sidebar_hidden') === '1';
+    } catch {
+      return false;
+    }
+  });
+  const [desktopTocHidden, setDesktopTocHidden] = useState<boolean>(() => {
+    try {
+      return localStorage.getItem('melowmolly_obsidian_toc_hidden') === '1';
+    } catch {
+      return false;
+    }
+  });
+
+  const toggleDesktopSidebar = useCallback(() => {
+    setDesktopSidebarHidden((prev) => {
+      const next = !prev;
+      try {
+        localStorage.setItem('melowmolly_obsidian_sidebar_hidden', next ? '1' : '0');
+      } catch {
+        // Ignore storage errors
+      }
+      return next;
+    });
+  }, []);
+
+  const toggleDesktopToc = useCallback(() => {
+    setDesktopTocHidden((prev) => {
+      const next = !prev;
+      try {
+        localStorage.setItem('melowmolly_obsidian_toc_hidden', next ? '1' : '0');
+      } catch {
+        // Ignore storage errors
+      }
+      return next;
+    });
+  }, []);
 
   const {
     dark,
