@@ -1,3 +1,10 @@
+# Optional GitHub Actions workflow template for auto-deploying Study Hub
+# when you push changes to `main`.
+#
+# Note: Pushing files into `.github/workflows/` requires a token with `workflow` scope.
+# To enable this later, create `.github/workflows/deploy-pages.yml` directly via
+# the GitHub Web UI and paste the content below.
+
 name: Deploy Study Hub to GitHub Pages
 
 on:
@@ -44,6 +51,7 @@ jobs:
           npm run sync
           npm run build
 
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
@@ -52,7 +60,7 @@ jobs:
   deploy:
     environment:
       name: github-pages
-      url: ${{ [invalid URL]_url }}
+      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     needs: build
     steps:
