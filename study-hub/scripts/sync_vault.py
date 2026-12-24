@@ -527,11 +527,43 @@ def main():
 
     copied_images = {}
 
+    def is_white_bg_image(img_path: Path) -> bool:
+        ext = img_path.suffix.lower()
+        if ext == ".svg":
+            return True
+        if HAS_PIL:
+            try:
+                with Image.open(img_path) as im:
+                    # Composite transparent images over white to evaluate perceived background
+                    if im.mode in ("RGBA", "LA") or ("transparency" in im.info):
+                        bg = Image.new("RGB", im.size, (255, 255, 255))
+                        rgba = im.convert("RGBA")
+                        bg.paste(rgba, mask=rgba.split()[-1])
+                        rgb = bg
+                    else:
+                        rgb = im.convert("RGB")
+                    w, h = rgb.size
+                    pts = [
+                        (2, 2), (w - 3, 2), (2, h - 3), (w - 3, h - 3),
+                        (w // 2, 2), (w // 2, h - 3), (2, h // 2), (w - 3, h // 2),
+                    ]
+                    vals = [
+                        sum(rgb.getpixel((max(0, min(w - 1, x)), max(0, min(h - 1, y))))) / 3.0
+                        for x, y in pts
+                    ]
+                    return (sum(vals) / len(vals)) >= 228.0
+            except Exception:
+                pass
+        # Fallback when Pillow is absent (e.g. CI without Pillow): PNG/diagram naming heuristics
+        low_name = img_path.name.lower()
+        return ext == ".png" or low_name.startswith("viz_") or low_name.startswith("pasted image")
+
     def stage_image(src_path: Path) -> str:
         key = str(src_path.resolve()).lower()
         if key in copied_images:
             return copied_images[key]
         src_ext = src_path.suffix.lower()
+        white_bg = is_white_bg_image(src_path)
         use_webp = HAS_PIL and src_ext in (".png", ".jpg", ".jpeg")
         base_stem = src_path.stem
         out_ext = ".webp" if use_webp else src_path.suffix
@@ -564,7 +596,8 @@ def main():
         else:
             shutil.copy2(src_path, dest_path)
 
-        rel_url = "./vault-data/assets/" + quote(dest_name)
+        theme_hash = "#dark-invert" if white_bg else "#dark-keep"
+        rel_url = "./vault-data/assets/" + quote(dest_name) + theme_hash
         copied_images[key] = rel_url
         return rel_url
 

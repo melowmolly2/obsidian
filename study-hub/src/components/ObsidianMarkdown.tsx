@@ -272,6 +272,69 @@ const CALLOUT_STYLES: Record<
 const REMARK_PLUGINS = [remarkGfm, remarkMath, remarkObsidianHighlight];
 const REHYPE_PLUGINS = [rehypeKatex];
 
+function VaultImage({
+  src,
+  alt,
+  dark,
+  onPreviewImage,
+}: {
+  src: string;
+  alt: string;
+  dark: boolean;
+  onPreviewImage?: (img: { src: string; alt: string; invert?: boolean }) => void;
+}) {
+  const autoInvert = src.includes('#dark-invert');
+  const [overrideInvert, setOverrideInvert] = useState<boolean | null>(null);
+  const isInverted = dark ? (overrideInvert ?? autoInvert) : false;
+
+  const trimmedAlt = alt.trim();
+  const showCaption =
+    trimmedAlt.length > 0 &&
+    !/^pasted image\b/i.test(trimmedAlt) &&
+    !/^viz_[a-z0-9_]+$/i.test(trimmedAlt) &&
+    !/^image[_-]?\d+$/i.test(trimmedAlt);
+
+  return (
+    <span className="my-4 block text-center">
+      <span className="relative inline-block max-w-full group">
+        <img
+          src={src}
+          alt={trimmedAlt}
+          className={`mx-auto block max-h-[75vh] max-w-full rounded-xl border border-[var(--border-subtle)] object-contain shadow-xs cursor-zoom-in transition-all hover:shadow-md ${
+            isInverted
+              ? 'bg-[#12161d] invert-[0.93] hue-rotate-180 saturate-110'
+              : dark
+              ? 'bg-white/95 brightness-90 contrast-105'
+              : 'bg-white/95'
+          }`}
+          loading="lazy"
+          decoding="async"
+          onClick={() => onPreviewImage?.({ src, alt: trimmedAlt, invert: isInverted })}
+        />
+        {dark && (
+          <button
+            type="button"
+            onClick={(e) => {
+              e.stopPropagation();
+              setOverrideInvert(!isInverted);
+            }}
+            className="absolute top-2 right-2 opacity-0 group-hover:opacity-100 focus:opacity-100 transition-opacity inline-flex items-center gap-1 px-2 py-1 rounded-md text-[11px] font-medium bg-black/70 hover:bg-black/85 text-white border border-white/15 backdrop-blur-xs cursor-pointer"
+            title={isInverted ? 'Chuyển về màu gốc của ảnh' : 'Đảo nền tối chống chói'}
+          >
+            <Contrast className="w-3 h-3" />
+            <span>{isInverted ? 'Màu gốc' : 'Nền tối'}</span>
+          </button>
+        )}
+      </span>
+      {showCaption && (
+        <span className="mt-1.5 block text-xs text-[var(--text-muted)] italic">
+          {trimmedAlt}
+        </span>
+      )}
+    </span>
+  );
+}
+
 function MarkdownChunk({
   text,
   dark,
@@ -281,7 +344,7 @@ function MarkdownChunk({
   text: string;
   dark: boolean;
   onNavigateHref?: (href: string) => void;
-  onPreviewImage?: (img: { src: string; alt: string }) => void;
+  onPreviewImage?: (img: { src: string; alt: string; invert?: boolean }) => void;
 }) {
   return (
     <ReactMarkdown
@@ -317,29 +380,14 @@ function MarkdownChunk({
               </span>
             );
           }
-          const trimmedAlt = (alt || '').trim();
-          const showCaption =
-            trimmedAlt.length > 0 &&
-            !/^pasted image\b/i.test(trimmedAlt) &&
-            !/^viz_[a-z0-9_]+$/i.test(trimmedAlt) &&
-            !/^image[_-]?\d+$/i.test(trimmedAlt);
-
+          if (!src) return null;
           return (
-            <span className="my-4 block text-center">
-              <img
-                src={src}
-                alt={trimmedAlt}
-                className="mx-auto block max-h-[75vh] max-w-full rounded-xl border border-[var(--border-subtle)] bg-white/95 object-contain shadow-xs cursor-zoom-in transition-all hover:shadow-md dark:brightness-90 dark:contrast-105"
-                loading="lazy"
-                decoding="async"
-                onClick={() => src && onPreviewImage?.({ src, alt: trimmedAlt })}
-              />
-              {showCaption && (
-                <span className="mt-1.5 block text-xs text-[var(--text-muted)] italic">
-                  {trimmedAlt}
-                </span>
-              )}
-            </span>
+            <VaultImage
+              src={src}
+              alt={alt || ''}
+              dark={dark}
+              onPreviewImage={onPreviewImage}
+            />
           );
         },
         a: ({ href, children }) => {
@@ -433,10 +481,10 @@ export function ObsidianMarkdown({ content, dark, onNavigateHref }: ObsidianMark
   const [zoomFull, setZoomFull] = useState(false);
   const [invertColors, setInvertColors] = useState(false);
 
-  const openLightbox = (img: { src: string; alt: string }) => {
+  const openLightbox = (img: { src: string; alt: string; invert?: boolean }) => {
     setZoomFull(false);
-    setInvertColors(false);
-    setLightbox(img);
+    setInvertColors(Boolean(img.invert));
+    setLightbox({ src: img.src, alt: img.alt });
   };
 
   useEffect(() => {
@@ -591,7 +639,7 @@ export function ObsidianMarkdown({ content, dark, onNavigateHref }: ObsidianMark
                 zoomFull
                   ? 'max-w-none cursor-zoom-out m-auto'
                   : 'max-h-[84vh] max-w-[92vw] object-contain cursor-zoom-in'
-              } ${invertColors ? 'invert hue-rotate-180' : ''}`}
+              } ${invertColors ? 'invert-[0.93] hue-rotate-180 saturate-110' : ''}`}
             />
           </div>
         </div>
