@@ -129,10 +129,11 @@ Client → Cookie: sessionid=abc123
 ## 2.5 Email (Electronic Mail)
 
 ### Kiến trúc
-```
-User Agent (MUA) ←→ Mail Server (MTA) ←→ Mail Server (MTA) ←→ User Agent (MUA)
-    ↑                                                               ↑
- SMTP (send)                                                    POP3/IMAP (receive)
+```mermaid
+flowchart LR
+    MUA1["User Agent (MUA)<br/>Người gửi"] <-->|"SMTP (send)"| MTA1["Mail Server (MTA)"]
+    MTA1 <-->|"SMTP"| MTA2["Mail Server (MTA)"]
+    MTA2 <-->|"POP3 / IMAP (receive)"| MUA2["User Agent (MUA)<br/>Người nhận"]
 ```
 
 ### Giao thức
@@ -159,8 +160,9 @@ User Agent (MUA) ←→ Mail Server (MTA) ←→ Mail Server (MTA) ←→ User A
 - **Service discovery** (SRV record)
 
 ### Kiến trúc phân cấp, phân tán
-```
-Root (.) → TLD (.com, .vn, .org) → Authoritative (example.com)
+```mermaid
+flowchart LR
+    R["Root (.)"] --> T["TLD (.com, .vn, .org)"] --> A["Authoritative (example.com)"]
 ```
 - **13 Root Server Clusters** (A-M, anycast)
 - **TLD Servers**: Verisign (.com), VNNIC (.vn)...

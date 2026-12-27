@@ -85,16 +85,16 @@ tags:
 > - Không thể cá nhân hóa trải nghiệm (login, giỏ hàng, preference...)
 > 
 > **Giải pháp: Cookie**
-> ```
-> Request 1 (lần đầu):
->   Client → GET /index.html
->   Server → 200 OK
->            Set-Cookie: userID=1234
-> 
-> Request 2 (lần sau):
->   Client → GET /cart
->            Cookie: userID=1234
->   Server → (đọc cookie) "À, đây là user 1234!" → trả về giỏ hàng của user đó
+> ```mermaid
+> sequenceDiagram
+>     participant C as Client
+>     participant S as Server
+>     Note over C,S: Request 1 (lần đầu)
+>     C->>S: GET /index.html
+>     S-->>C: 200 OK (Set-Cookie: userID=1234)
+>     Note over C,S: Request 2 (lần sau)
+>     C->>S: GET /cart (Cookie: userID=1234)
+>     S-->>C: Đọc cookie userID=1234 → trả về giỏ hàng của user
 > ```
 > 
 > Cookie cho phép server **ủy thác việc lưu state cho client** — client gửi kèm cookie mỗi request, server dùng cookie như "vé số" để tra cứu thông tin trong database.
@@ -192,28 +192,40 @@ tags:
 > | **Authoritative servers** | Lưu DNS record chính thức của tổ chức (ví dụ: MIT có authoritative server cho mit.edu) | Hàng triệu server |
 > 
 > **Iterative query** – Local DNS tự đi hỏi từng cấp:
-> ```
-> Client → Local DNS: "gaia.cs.umass.edu là gì?"
-> Local DNS → Root: "umass.edu ở đâu?"
->    Root → Local DNS: "Hỏi .edu TLD server (IP: X)"
-> Local DNS → TLD: "umass.edu ở đâu?"
->    TLD → Local DNS: "Hỏi umass.edu server (IP: Y)"
-> Local DNS → Authoritative: "gaia.cs.umass.edu?"
->    Auth → Local DNS: "128.119.245.12"
-> Local DNS → Client: "128.119.245.12"
+> ```mermaid
+> sequenceDiagram
+>     participant C as Client
+>     participant L as Local DNS
+>     participant R as Root
+>     participant T as TLD
+>     participant A as Authoritative
+>     C->>L: gaia.cs.umass.edu là gì?
+>     L->>R: umass.edu ở đâu?
+>     R-->>L: Hỏi .edu TLD server (IP: X)
+>     L->>T: umass.edu ở đâu?
+>     T-->>L: Hỏi umass.edu server (IP: Y)
+>     L->>A: gaia.cs.umass.edu?
+>     A-->>L: 128.119.245.12
+>     L-->>C: 128.119.245.12
 > ```
 > → **Gánh nặng trên Local DNS** (phải query nhiều lần)
 > 
 > **Recursive query** – đẩy gánh nặng lên server trên:
-> ```
-> Client → Local DNS: "gaia.cs.umass.edu?"
-> Local DNS → Root: "gaia.cs.umass.edu?"
->    Root → TLD: "gaia.cs.umass.edu?"
->       TLD → Auth: "gaia.cs.umass.edu?"
->       Auth → TLD: "128.119.245.12"
->    TLD → Root: "128.119.245.12"
-> Root → Local DNS: "128.119.245.12"
-> Local DNS → Client: "128.119.245.12"
+> ```mermaid
+> sequenceDiagram
+>     participant C as Client
+>     participant L as Local DNS
+>     participant R as Root
+>     participant T as TLD
+>     participant A as Authoritative
+>     C->>L: gaia.cs.umass.edu?
+>     L->>R: gaia.cs.umass.edu?
+>     R->>T: gaia.cs.umass.edu?
+>     T->>A: gaia.cs.umass.edu?
+>     A-->>T: 128.119.245.12
+>     T-->>R: 128.119.245.12
+>     R-->>L: 128.119.245.12
+>     L-->>C: 128.119.245.12
 > ```
 > → **Gánh nặng trên Root/TLD** (không được khuyến khích, dễ quá tải)
 
@@ -412,8 +424,11 @@ tags:
 > - **IMAP** (Internet Mail Access Protocol): **lấy** mail từ server về client, **giữ mail trên server** (sync nhiều thiết bị)
 > - **POP3** (Post Office Protocol v3): **lấy** mail và **xóa khỏi server** (dùng 1 thiết bị)
 > 
-> ```
-> Alice → [SMTP] → Mail Server Alice → [SMTP] → Mail Server Bob → [IMAP] → Bob
+> ```mermaid
+> flowchart LR
+>     A["Alice"] -->|SMTP| SA["Mail Server Alice"]
+>     SA -->|SMTP| SB["Mail Server Bob"]
+>     SB -->|IMAP| B["Bob"]
 > ```
 
 ---

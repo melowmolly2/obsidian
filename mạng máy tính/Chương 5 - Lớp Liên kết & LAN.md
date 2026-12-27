@@ -86,12 +86,14 @@
 ### CSMA/CA (Collision Avoidance) - WiFi (802.11)
 - **Không detect collision được** (half-duplex radio, hidden terminal)
 - **DCF (Distributed Coordination Function)**:
-  ```
-  DIFS → Backoff (random slots) → Transmit → SIFS → ACK
+  ```mermaid
+  flowchart LR
+      A["DIFS"] --> B["Backoff (random slots)"] --> C["Transmit"] --> D["SIFS"] --> E["ACK"]
   ```
 - **RTS/CTS** (tùy chọn): Giải quyết Hidden Terminal
-  ```
-  RTS → CTS → DATA → ACK
+  ```mermaid
+  flowchart LR
+      A["RTS"] --> B["CTS"] --> C["DATA"] --> D["ACK"]
   ```
 - **NAV (Network Allocation Vector)**: Virtual carrier sense (duration field)
 
@@ -144,9 +146,9 @@
 ### VLAN (Virtual LAN) - IEEE 802.1Q
 - **Phân tách Broadcast Domain** logic trên cùng infrastructure vật lý
 - **Tag 4-byte** chèn sau Src MAC:
-  ```
-  [TPID=0x8100] [PCP 3b] [DEI 1b] [VID 12b]  → 4096 VLAN (0, 4095 reserved)
-  ```
+  | TPID (16 bit) | PCP (3 bit) | DEI (1 bit) | VID (12 bit) |
+  | :---: | :---: | :---: | :---: |
+  | `0x8100` | Priority Code Point | Drop Eligible | 4096 VLAN (`0`, `4095` reserved) |
 - **Access Port**: Untagged, gán 1 VLAN (end device)
 - **Trunk Port**: Tagged, truyền nhiều VLAN (switch-switch, switch-router)
 - **Native VLAN**: Untagged trên trunk (mặc định VLAN 1)

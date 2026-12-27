@@ -67,10 +67,13 @@ flowchart LR
 ### Quy luật QHSX phù hợp với trình độ phát triển của LLSX
 > Vị trí: **Quy luật cơ bản nhất** chi phối sự vận động và phát triển của xã hội.
 
-```
-LLSX phát triển → QHSX lỗi thời → Mâu thuẫn → Cách mạng XH → QHSX mới phù hợp
-       ↑                                                              ↓
-       └────────────────── LLSX tiếp tục phát triển ─────────────────┘
+```mermaid
+flowchart LR
+    A["LLSX phát triển"] --> B["QHSX lỗi thời"]
+    B --> C["Mâu thuẫn"]
+    C --> D["Cách mạng XH"]
+    D --> E["QHSX mới phù hợp"]
+    E -->|"LLSX tiếp tục phát triển"| A
 ```
 
 | Chiều tác động | Nội dung |

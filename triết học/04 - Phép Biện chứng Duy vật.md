@@ -193,8 +193,10 @@ $$ \text{Tích lũy lượng (trong Độ)} \xrightarrow{\text{vượt Điểm n
   - Sau chu kỳ, sự vật **dường như quay trở lại điểm xuất phát ban đầu nhưng trên cơ sở cao hơn, hoàn thiện hơn**.
   - Hình thức phát triển là **đường xoáy ốc** (thể hiện tính kế thừa, tính lặp lại và tính tiến lên, quanh co, phức tạp chứ không theo đường thẳng hay vòng tròn khép kín).
 
-```
-Hạt thóc (Khẳng định) → Cây lúa (Phủ định 1) → Nhiều hạt thóc mới (Phủ định của phủ định)
+```mermaid
+flowchart LR
+    A["Hạt thóc<br/>(Khẳng định)"] --> B["Cây lúa<br/>(Phủ định lần 1)"]
+    B --> C["Nhiều hạt thóc mới<br/>(Phủ định của phủ định)"]
 ```
 
 - **Ý nghĩa phương pháp luận:** Tin tưởng vào xu hướng tiến lên tất yếu của cái mới nhưng nhận thức rõ con đường phát triển quanh co, phức tạp; chủ động phát hiện, ủng hộ cái mới; **kế thừa có chọn lọc** truyền thống (tránh phủ định sạch trơn cũng như bảo thủ giữ nguyên cái lạc hậu).

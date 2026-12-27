@@ -155,13 +155,14 @@ sequenceDiagram
 ```
 
 ### TLS 1.3 Key Derivation
-```
-PSK (optional) + (ECDHE shared secret)
-       ↓
-Early Secret → Handshake Secret → Master Secret
-       ↓              ↓                  ↓
-  Early Traffic   Handshake Traffic   Application Traffic
-  Secrets         Secrets             Secrets (client/server)
+```mermaid
+flowchart TD
+    IN["PSK (optional) + ECDHE shared secret"] --> ES["Early Secret"]
+    ES --> HS["Handshake Secret"]
+    HS --> MS["Master Secret"]
+    ES --> ETS["Early Traffic Secrets"]
+    HS --> HTS["Handshake Traffic Secrets"]
+    MS --> ATS["Application Traffic Secrets<br/>(client / server)"]
 ```
 - **HKDF-Extract/Expand** với SHA-256/384
 - **Traffic Keys**: `client_handshake_traffic_secret`, `server_handshake_traffic_secret`, `client_application_traffic_secret`, `server_application_traffic_secret`
@@ -306,8 +307,12 @@ ALLOW    UDP        192.168.1.0/24 192.168.1.1:53   LAN         Always          
 - **Implicit deny all** at end
 
 #### DMZ (Demilitarized Zone)
-```
-Internet → Firewall → DMZ (Web, DNS, Mail, VPN Gateway) → Firewall → Internal Network
+```mermaid
+flowchart LR
+    I["Internet"] --> FW1["Firewall"]
+    FW1 --> DMZ["DMZ<br/>(Web, DNS, Mail, VPN Gateway)"]
+    DMZ --> FW2["Firewall"]
+    FW2 --> INT["Internal Network"]
 ```
 - **Public-facing servers** trong DMZ
 - **Chỉ allow necessary ports** từ Internet → DMZ và DMZ → Internal

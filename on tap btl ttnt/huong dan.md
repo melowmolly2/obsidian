@@ -107,13 +107,11 @@ Cây quyết định hiện tại trong bộ nhớ của máy tính lưu thông 
 
 Từ bàn cờ sau khi đi Lựa chọn 4:
 
-```text
- O | X | .
------------
- . | O | X  <-- Nước vừa chọn thử
------------
- X | . | .
-```
+| Cột 0 | Cột 1 | Cột 2 | Ghi chú |
+| :---: | :---: | :---: | :--- |
+| `O` | `X` | `.` | |
+| `.` | `O` | **`X`** | ← Nước vừa chọn thử |
+| `X` | `.` | `.` | |
 
 Máy tính bắt đầu tự đóng giả cả 2 người chơi và **đánh hoàn toàn ngẫu nhiên** (không tính toán) cho đến khi hết bài:
 

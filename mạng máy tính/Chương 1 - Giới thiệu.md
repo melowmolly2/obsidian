@@ -62,15 +62,16 @@ Kết nối end system đến **router đầu tiên** (edge router).
 - **Guaranteed performance**, nhưng kém hiệu quả cho bursty data traffic
 
 ### Cấu trúc Internet: "Network of Networks"
-```
-Tier 1 ISP (Global backbone) ←→ Tier 1 ISP (peering)
-      ↓                                    ↓
-Tier 2 ISP (Regional) ←→ Tier 2 ISP (peering)
-      ↓
-Tier 3 ISP / Access ISP (Last mile) → End users
-      ↓
-IXP (Internet Exchange Point) - Peering vật lý
-CDN (Content Delivery Network) - Cache content gần user
+```mermaid
+flowchart TD
+    T1A["Tier 1 ISP (Global backbone)"] <-->|peering| T1B["Tier 1 ISP"]
+    T1A --> T2A["Tier 2 ISP (Regional)"]
+    T1B --> T2B["Tier 2 ISP"]
+    T2A <-->|peering| T2B
+    T2A --> T3["Tier 3 ISP / Access ISP (Last mile)"]
+    T3 --> EU["End users"]
+    T3 -.-> IXP["IXP (Internet Exchange Point)<br/>Peering vật lý"]
+    T3 -.-> CDN["CDN (Content Delivery Network)<br/>Cache content gần user"]
 ```
 
 ---
@@ -105,16 +106,12 @@ CDN (Content Delivery Network) - Cache content gần user
 | 1 | **Physical** | Physical | Bit transmission trên medium |
 
 ### Encapsulation (Đóng gói)
-```
-Application Data
-    ↓ + Transport Header (TCP/UDP)
-Segment
-    ↓ + Network Header (IP)
-Datagram
-    ↓ + Link Header/Trailer (Ethernet)
-Frame
-    ↓ Physical Layer
-Bits on wire
+```mermaid
+flowchart TD
+    A["Application Data"] -->|"+ Transport Header (TCP/UDP)"| B["Segment"]
+    B -->|"+ Network Header (IP)"| C["Datagram"]
+    C -->|"+ Link Header/Trailer (Ethernet)"| D["Frame"]
+    D -->|"Physical Layer"| E["Bits on wire"]
 ```
 Mỗi lớp thêm **header** (và đôi khi **trailer**) → gọi chung là **PDU** (Protocol Data Unit).
 

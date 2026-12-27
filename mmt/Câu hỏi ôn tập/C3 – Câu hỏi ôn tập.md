@@ -137,14 +137,16 @@ tags:
 > ---
 > 
 > **Ví dụ tính checksum:**
-> ```
-> Word 1: 1110 0110 0110 0110
-> Word 2: 1101 0101 0101 0101
-> ──────────────────────────────
-> Sum:  1 1011 1011 1011 1011  (có carry bit)
-> Wraparound: 1011 1011 1011 1100
-> Checksum: 0100 0100 0100 0011  (bù 1)
-> ```
+> $$
+> \begin{aligned}
+> \text{Word 1:} &\quad 1110\ 0110\ 0110\ 0110 \\
+> + \text{ Word 2:} &\quad 1101\ 0101\ 0101\ 0101 \\
+> \hline
+> \text{Sum:} &\quad \mathbf{1}\ 1011\ 1011\ 1011\ 1011 \quad (\text{có carry bit}) \\
+> \text{Wraparound:} &\quad 1011\ 1011\ 1011\ 1100 \\
+> \text{Checksum (bù 1):} &\quad 0100\ 0100\ 0100\ 0011
+> \end{aligned}
+> $$
 > 
 > ---
 > 
@@ -375,13 +377,11 @@ tags:
 > 
 > **Flow Control (rwnd):**
 > 
-> ```
-> Receiver buffer: [========        ] ← 40% đầy
->                   ↑ 60% còn trống = rwnd
-> 
-> Receiver gửi trong header: rwnd = 6000 bytes
-> Sender đảm bảo: LastByteSent - LastByteAcked ≤ rwnd
-> ```
+> | Thành phần Receiver Buffer | Trạng thái | Ghi chú |
+> | :--- | :--- | :--- |
+> | **Đã chứa dữ liệu** | 40% đầy | Dữ liệu đang chờ tầng ứng dụng đọc |
+> | **Còn trống (`rwnd`)** | 60% trống (`rwnd = 6000 bytes`) | Receiver gửi giá trị `rwnd` trong TCP header |
+> | **Ràng buộc phía Sender** | $\text{LastByteSent} - \text{LastByteAcked} \le \text{rwnd}$ | Đảm bảo không làm tràn buffer của Receiver |
 > 
 > **Nếu rwnd = 0:** Sender **dừng gửi** (trừ 1-byte probe để kiểm tra khi nào buffer trống)
 > 
@@ -737,12 +737,14 @@ tags:
 > [!success]- 📌 Đáp án & Giải thích
 > 
 > **Bước 1: Cộng hai word**
-> ```
->   1010 0101 1010 0101
-> + 0110 0111 0000 1101
-> ───────────────────────
-> = 0001 0000 1011 0010  (có carry bit ở đầu)
-> ```
+> $$
+> \begin{aligned}
+> &\quad 1010\ 0101\ 1010\ 0101 \\
+> + &\quad 0110\ 0111\ 0000\ 1101 \\
+> \hline
+> = &\quad \mathbf{1}\ 0001\ 0000\ 1011\ 0010 \quad (\text{có carry bit ở đầu})
+> \end{aligned}
+> $$
 > 
 > **Bước 2: Wraparound carry**
 > $$egin{aligned}
@@ -763,13 +765,15 @@ tags:
 > ---
 > 
 > **Kiểm tra (receiver):**
-> ```
->   1010 0101 1010 0101  (word 1)
-> + 0110 0111 0000 1101  (word 2)
-> + 1110 1111 0100 1100  (checksum)
-> ───────────────────────
-> = 1111 1111 1111 1111  ✅ Tất cả bit = 1 → không phát hiện lỗi
-> ```
+> $$
+> \begin{aligned}
+> &\quad 1010\ 0101\ 1010\ 0101 \quad (\text{word 1}) \\
+> + &\quad 0110\ 0111\ 0000\ 1101 \quad (\text{word 2}) \\
+> + &\quad 1110\ 1111\ 0100\ 1100 \quad (\text{checksum}) \\
+> \hline
+> = &\quad 1111\ 1111\ 1111\ 1111 \quad (\text{Tất cả bit = 1} \Rightarrow \text{không phát hiện lỗi})
+> \end{aligned}
+> $$
 
 ---
 

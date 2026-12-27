@@ -165,13 +165,13 @@ tags:
 > **Encapsulation** là quá trình mỗi tầng **thêm header (và đôi khi trailer) riêng** vào dữ liệu nhận từ tầng trên, trước khi chuyển xuống tầng dưới.
 > 
 > **Hành trình của một HTTP request:**
-> ```
-> Application  →  [HTTP message]
-> Transport    →  [TCP header | HTTP message]           ← segment
-> Network      →  [IP header | TCP header | HTTP msg]   ← datagram
-> Link         →  [ETH hdr | IP hdr | TCP hdr | msg | ETH trailer] ← frame
-> Physical     →  Bit stream
-> ```
+> | Tầng | Cấu trúc đóng gói | Đơn vị dữ liệu (PDU) |
+> | :--- | :--- | :--- |
+> | **Application** | `HTTP message` | Message |
+> | **Transport** | `TCP header` \| `HTTP message` | Segment |
+> | **Network** | `IP header` \| `TCP header` \| `HTTP msg` | Datagram |
+> | **Link** | `ETH hdr` \| `IP hdr` \| `TCP hdr` \| `msg` \| `ETH trailer` | Frame |
+> | **Physical** | `Bit stream` | Bit |
 > 
 > **Tại router trung gian:**
 > - Router chỉ xử lý đến tầng **Network** — đọc IP header, quyết định chuyển tiếp, đóng gói lại thành frame mới

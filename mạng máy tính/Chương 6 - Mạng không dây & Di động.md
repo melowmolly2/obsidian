@@ -60,13 +60,15 @@
 
 #### Frame Exchange Sequences
 **Basic Access (Data + ACK)**:
-```
-DIFS → Backoff → DATA → SIFS → ACK
+```mermaid
+flowchart LR
+    A["DIFS"] --> B["Backoff"] --> C["DATA"] --> D["SIFS"] --> E["ACK"]
 ```
 
 **RTS/CTS (Hidden Terminal Mitigation)**:
-```
-DIFS → Backoff → RTS → SIFS → CTS → SIFS → DATA → SIFS → ACK
+```mermaid
+flowchart LR
+    A["DIFS"] --> B["Backoff"] --> C["RTS"] --> D["SIFS"] --> E["CTS"] --> F["SIFS"] --> G["DATA"] --> H["SIFS"] --> I["ACK"]
 ```
 - **RTS**: Request to Send (duration field → NAV)
 - **CTS**: Clear to Send (duration field → NAV)
@@ -153,9 +155,10 @@ sequenceDiagram
 - **Anti-clogging token**: Chống DoS (commit message có token)
 
 #### Enterprise (802.1X / EAP)
-```
-STA (Supplicant) ←→ AP (Authenticator) ←→ RADIUS Server (Authentication Server)
-       EAPOL (EAP over LAN)                RADIUS (EAP over RADIUS)
+```mermaid
+flowchart LR
+    STA["STA (Supplicant)"] <-->|"EAPOL (EAP over LAN)"| AP["AP (Authenticator)"]
+    AP <-->|"RADIUS (EAP over RADIUS)"| RAD["RADIUS Server<br/>(Authentication Server)"]
 ```
 - **EAP Methods**: EAP-TLS (certs), PEAP (TLS tunnel + MSCHAPv2), EAP-TTLS, EAP-PWD, EAP-AKA' (5G)
 - **RADIUS**: AAA (Authentication, Authorization, Accounting)
@@ -168,14 +171,16 @@ STA (Supplicant) ←→ AP (Authenticator) ←→ RADIUS Server (Authentication 
 ### 6.3.1 4G LTE (Long Term Evolution) - 3GPP Release 8+
 
 #### Kiến trúc EPS (Evolved Packet System)
-```
-UE (User Equipment) ←→ eNodeB (Evolved Node B) ←→ EPC (Evolved Packet Core)
-                                                          ↓
-                              ┌───────────────────────────┼───────────────────────────┐
-                              MME                    SGW                      PGW
-                          (Control)            (User Plane)            (Gateway to Internet)
-                              ↓                    ↓                        ↓
-                          HSS (Subscr)       PCRF (Policy)            PCRF (Charging)
+```mermaid
+flowchart TD
+    UE["UE (User Equipment)"] <--> ENB["eNodeB (Evolved Node B)"]
+    ENB <--> EPC["EPC (Evolved Packet Core)"]
+    EPC --> MME["MME<br/>(Control)"]
+    EPC --> SGW["SGW<br/>(User Plane)"]
+    EPC --> PGW["PGW<br/>(Gateway to Internet)"]
+    MME --> HSS["HSS (Subscriber)"]
+    SGW --> PCRF1["PCRF (Policy)"]
+    PGW --> PCRF2["PCRF (Charging)"]
 ```
 
 | Network Element | Chức năng |
@@ -212,17 +217,17 @@ UE (User Equipment) ←→ eNodeB (Evolved Node B) ←→ EPC (Evolved Packet Co
 ### 6.3.2 5G NR (New Radio) - 3GPP Release 15/16/17/18
 
 #### Kiến trúc 5GC (5G Core) - Service Based Architecture (SBA)
-```
-UE ←→ gNB (Next Gen NodeB) ←→ 5GC (Network Functions)
-                                              ↓
-    ┌─────────────┬─────────────┬─────────────┼─────────────┬─────────────┐
-    AMF         SMF           UPF           AUSF        UDM           PCF
- (Access &    (Session      (User Plane    (Auth       (Unified      (Policy
-  Mobility)    Management)   Function)     Server)      Data Mgmt)     Control)
-                                              ↓
-                                          NEF (Network
-                                           Exposure)
-                                           NRF (NF Repository)
+```mermaid
+flowchart TD
+    UE["UE"] <--> GNB["gNB (Next Gen NodeB)"]
+    GNB <--> CORE["5GC (Network Functions)"]
+    CORE --> AMF["AMF<br/>(Access & Mobility)"]
+    CORE --> SMF["SMF<br/>(Session Management)"]
+    CORE --> UPF["UPF<br/>(User Plane Function)"]
+    CORE --> AUSF["AUSF<br/>(Auth Server)"]
+    CORE --> UDM["UDM<br/>(Unified Data Mgmt)"]
+    CORE --> PCF["PCF<br/>(Policy Control)"]
+    UPF -.-> NEF["NEF (Network Exposure)<br/>NRF (NF Repository)"]
 ```
 | NF | Chức năng |
 |----|-----------|

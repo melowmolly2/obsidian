@@ -62,18 +62,11 @@ study_status: todo
 
 ### 2.2. Kỹ Thuật Chuyển Đổi Giữa Miền Loại I và Miền Loại II
 
-```
-Miền loại I (x-simple):                 Miền loại II (y-simple):
-y ↑                                     y ↑
-d |         / g2(x)                     d |------- h2(y)
-  |       /                             |       /
-  |     /                               |     /
-  |   /                                 |   /
-c | / g1(x)                             c |------- h1(y)
-  +------------------→ x                 +------------------→ x
-    a         b                            a         b
-  D: a ≤ x ≤ b, g1(x) ≤ y ≤ g2(x)        D: c ≤ y ≤ d, h1(y) ≤ x ≤ h2(y)
-```
+| Miền loại I ($x$-simple) | Miền loại II ($y$-simple) |
+| :--- | :--- |
+| $D = \{ (x, y) : a \le x \le b,\; g_1(x) \le y \le g_2(x) \}$ | $D = \{ (x, y) : c \le y \le d,\; h_1(y) \le x \le h_2(y) \}$ |
+| Quét theo **dọc** (trục $y$ từ đường dưới $g_1(x)$ lên đường trên $g_2(x)$), sau đó lấy $x \in [a, b]$ | Quét theo **ngang** (trục $x$ từ đường trái $h_1(y)$ sang đường phải $h_2(y)$), sau đó lấy $y \in [c, d]$ |
+| $\displaystyle \int_a^b \left(\int_{g_1(x)}^{g_2(x)} f(x,y)\,dy\right)dx$ | $\displaystyle \int_c^d \left(\int_{h_1(y)}^{h_2(y)} f(x,y)\,dx\right)dy$ |
 
 Quy trình 3 bước chuẩn đổi thứ tự tích phân:
 1. **Trích xuất bất đẳng thức mô tả miền**: Từ $\int_a^b dx \int_{g_1(x)}^{g_2(x)} dy$, viết hệ:

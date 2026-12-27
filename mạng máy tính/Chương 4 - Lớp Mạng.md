@@ -12,12 +12,10 @@
 | **Control Plane (Routing)** | Tính toán bảng định tuyến, trao đổi thông tin topology | Per-event (ms-s) | OSPF, BGP, RIP, SDN Controller |
 
 ### Router Architecture
-```
-Input Ports → Switching Fabric → Output Ports
-     ↓              ↓                ↓
-  Lookup        Crossbar/       Queueing/
-  Forwarding    Shared Mem/     Scheduling
-  Table                        (AQM)
+```mermaid
+flowchart LR
+    IP["Input Ports<br/>(Lookup, Forwarding Table)"] --> SF["Switching Fabric<br/>(Crossbar / Shared Mem / Bus)"]
+    SF --> OP["Output Ports<br/>(Queueing / Scheduling / AQM)"]
 ```
 
 ---
@@ -230,12 +228,10 @@ Input Ports → Switching Fabric → Output Ports
 ## 4.6 SDN (Software-Defined Networking) & OpenFlow
 
 ### Kiến trúc SDN
-```
-Application Layer (Northbound API)
-         ↓
-Control Layer (SDN Controller: ONOS, ODL, Ryu, OpenDaylight)
-         ↓ OpenFlow / NETCONF / gNMI
-Infrastructure Layer (Switches, Routers - OpenFlow enabled)
+```mermaid
+flowchart TD
+    A["Application Layer<br/>(Northbound API)"] --> B["Control Layer<br/>(SDN Controller: ONOS, ODL, Ryu, OpenDaylight)"]
+    B -->|"OpenFlow / NETCONF / gNMI"| C["Infrastructure Layer<br/>(Switches, Routers - OpenFlow enabled)"]
 ```
 
 ### OpenFlow - Match + Action
