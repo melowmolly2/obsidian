@@ -21,11 +21,12 @@ tags:
 ### 2. Hai giai đoạn lịch sử phát triển tư tưởng kinh tế
 Quá trình phát triển tư tưởng kinh tế nhân loại trải qua 2 giai đoạn lớn:
 
-```
-[Thời cổ - trung đại] ➔ [CN Trọng thương] ➔ [CN Trọng nông] ➔ [KTCT Cổ điển Anh]
-                                                                        │
-                                                                        ▼
-                                                         [KTCT Mác - Lênin]
+```mermaid
+flowchart LR
+    A["Thời cổ - trung đại"] --> B["CN Trọng thương"]
+    B --> C["CN Trọng nông"]
+    C --> D["KTCT Cổ điển Anh"]
+    D --> E["KTCT Mác - Lênin"]
 ```
 
 #### Giai đoạn 1: Từ thời cổ đại đến cuối thế kỷ XVIII

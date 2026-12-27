@@ -76,8 +76,15 @@ t.start();
 
 ## 5. Vòng đời của Thread
 
-```
-NEW → RUNNABLE → (BLOCKED / WAITING / TIMED_WAITING) → TERMINATED
+```mermaid
+stateDiagram-v2
+    direction LR
+    [*] --> NEW
+    NEW --> RUNNABLE
+    RUNNABLE --> BLOCKED_WAITING : "BLOCKED / WAITING / TIMED_WAITING"
+    BLOCKED_WAITING --> RUNNABLE
+    RUNNABLE --> TERMINATED
+    TERMINATED --> [*]
 ```
 
 - `Thread.sleep(ms)` — tạm dừng luồng hiện tại.

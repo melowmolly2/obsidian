@@ -53,14 +53,12 @@ flowchart LR
 
 ### 6. Luồng hoạt động điển hình
 
-```
-Người dùng click button
-       ↓
-  Controller.handleClick()
-       ↓               ↓
-  Model.getData()   View.update()
-       ↓
-  (DB / File / Memory)
+```mermaid
+flowchart TD
+    U["Người dùng click button"] --> C["Controller.handleClick()"]
+    C --> M["Model.getData()"]
+    C --> V["View.update()"]
+    M --> D["DB / File / Memory"]
 ```
 
 ---

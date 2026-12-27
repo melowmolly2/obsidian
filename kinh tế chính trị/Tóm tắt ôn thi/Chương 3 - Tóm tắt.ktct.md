@@ -79,13 +79,13 @@ $$G = c + v + m$$
 ## 6. Tuần hoàn & Chu chuyển tư bản
 
 ### Tuần hoàn tư bản công nghiệp (3 giai đoạn, 3 hình thái)
-```
-T - H (SLĐ, TLSX)  ...  SX  ...  H' - T'
-  │                    │            │
-  ▼                    ▼            ▼
-GĐ 1: Lưu thông mua  GĐ 2: SX     GĐ 3: Lưu thông bán
-Tư bản tiền tệ   →  Tư bản SX    →  Tư bản hàng hóa  →  Tư bản tiền tệ
-Chuẩn bị YT SX        SX GTTD          Thực hiện GTTD
+```mermaid
+flowchart LR
+    G1["GĐ 1: Lưu thông mua<br/>T - H (SLĐ, TLSX)<br/>Tư bản tiền tệ<br/>(Chuẩn bị yếu tố SX)"]
+    G2["GĐ 2: Sản xuất<br/>... SX ...<br/>Tư bản sản xuất<br/>(Sản xuất GTTD)"]
+    G3["GĐ 3: Lưu thông bán<br/>H' - T'<br/>Tư bản hàng hóa<br/>(Thực hiện GTTD)"]
+    T2["Tư bản tiền tệ (T')"]
+    G1 --> G2 --> G3 --> T2
 ```
 
 ### Chu chuyển & Phân loại theo phương thức chu chuyển GT
