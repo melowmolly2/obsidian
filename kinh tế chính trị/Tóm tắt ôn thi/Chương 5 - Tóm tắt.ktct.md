@@ -21,12 +21,14 @@ tags: [ktct, chuong-5, on-thi]
 
 ## 2. 5 Đặc trưng cơ bản (HỌC THUỘC BẢNG)
 
-```
-┌── 1. Về MỤC TIÊU: Dân giàu, nước mạnh, dân chủ, công bằng, văn minh
-├── 2. Về SỞ HỮU & THÀNH PHẦN KT: Đa dạng sở hữu, KT NN giữ VAI TRÒ CHỦ ĐẠO
-5 ĐẶC TRƯNG ──┼── 3. Về QUẢN LÝ: NN pháp quyền QL, Đảng lãnh đạo
-KTTT ĐỊNH    ├── 4. Về PHÂN PHỐI: Theo LD, vốn, hiệu quả + qua an sinh XH
-HƯỚNG XHCN   └── 5. Gắn TĂNG TRƯỞNG KT với TIẾN BỘ & CÔNG BẰNG XH
+```mermaid
+flowchart LR
+    ROOT["5 ĐẶC TRƯNG KTTT ĐỊNH HƯỚNG XHCN"]
+    ROOT --> D1["1. MỤC TIÊU: Dân giàu, nước mạnh, dân chủ, công bằng, văn minh"]
+    ROOT --> D2["2. SỞ HỮU & THÀNH PHẦN KT: Đa dạng, KT NN chủ đạo"]
+    ROOT --> D3["3. QUẢN LÝ: NN pháp quyền QL, Đảng lãnh đạo"]
+    ROOT --> D4["4. PHÂN PHỐI: Theo LĐ, vốn, hiệu quả + an sinh XH"]
+    ROOT --> D5["5. Gắn TĂNG TRƯỞNG KT với TIẾN BỘ & CÔNG BẰNG XH"]
 ```
 
 ### Chi tiết 5 đặc trưng
@@ -97,11 +99,13 @@ HƯỚNG XHCN   └── 5. Gắn TĂNG TRƯỞNG KT với TIẾN BỘ & CÔNG 
 
 ## 5. Vai trò Nhà nước trong việc bảo đảm hài hòa các quan hệ LI
 
-```
-┌── 1. Tạo lập môi trường KD thuận lợi, bảo vệ LI hợp pháp
-├── 2. Phân phối & điều hòa LI giữa các tầng lớp dân cư
-VAI TRÒ NN ──┼── 3. Ngăn ngừa, xử lý LI tiêu cực (tham nhũng, LI nhóm)
-             └── 4. Giải quyết kịp thời tranh chấp, mâu thuẫn LI KTE
+```mermaid
+flowchart LR
+    ROOT["VAI TRÒ NHÀ NƯỚC"]
+    ROOT --> V1["1. Tạo lập môi trường KD thuận lợi, bảo vệ LI hợp pháp"]
+    ROOT --> V2["2. Phân phối & điều hòa LI giữa các tầng lớp dân cư"]
+    ROOT --> V3["3. Ngăn ngừa, xử lý LI tiêu cực (tham nhũng, LI nhóm)"]
+    ROOT --> V4["4. Giải quyết kịp thời tranh chấp, mâu thuẫn LI kinh tế"]
 ```
 
 | Vai trò | Cụ thể hóa |

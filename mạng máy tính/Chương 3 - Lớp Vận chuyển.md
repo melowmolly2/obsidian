@@ -32,13 +32,10 @@
 - **Message-oriented**: Giữ ranh giới message (không phải byte-stream)
 
 ### UDP Header (8 bytes)
-```
- 0      7 8     15 16    23 24    31
-+--------+--------+--------+--------+
-| Source | Destination | Length | Checksum |
-|  Port  |    Port     |        |          |
-+--------+--------+--------+--------+
-```
+| Bit 0–15 (16 bit) | Bit 16–31 (16 bit) |
+| :---: | :---: |
+| **Source Port** | **Destination Port** |
+| **Length** (Header + Data) | **Checksum** |
 - **Length**: UDP header + data (bytes)
 - **Checksum**: Pseudo-header + UDP header + data (IPv4: optional, IPv6: mandatory)
 
@@ -69,55 +66,46 @@
 - **In-order delivery**: Sắp xếp lại tại receiver
 
 ### TCP Header (20 bytes cơ bản, có options)
-```
- 0                   1                   2                   3
- 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1
-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-|          Source Port          |       Destination Port        |
-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-|                        Sequence Number                        |
-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-|                    Acknowledgment Number                      |
-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-|  Data |       |U|A|P|R|S|F|                               |
-| Offset| Res.  |R|C|S|S|Y|I|            Window Size         |
-|       |       |G|K|H|T|N|N|                               |
-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-|           Checksum            |         Urgent Pointer      |
-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-|                    Options (Variable)                         |
-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-```
+| Dải bit | Trường TCP Header (tối thiểu 20 byte) | Kích thước |
+| :---: | :--- | :---: |
+| `0–15` / `16–31` | **Source Port** · **Destination Port** | 16b · 16b |
+| `0–31` | **Sequence Number** | 32 bit |
+| `0–31` | **Acknowledgment Number** | 32 bit |
+| `0–3` / `4–9` / `10–15` / `16–31` | **Data Offset** (4b) · **Reserved** (6b) · **Flags** (`URG ACK PSH RST SYN FIN`, 6b) · **Window Size** (16b) | 32 bit |
+| `0–15` / `16–31` | **Checksum** · **Urgent Pointer** | 16b · 16b |
+| *Biến đổi* | **Options** *(MSS, Window Scale, SACK, Timestamps...)* | 0–40 byte |
 **Flags**: URG, ACK, PSH, RST, SYN, FIN (+ ECE, CWR, NS cho ECN)
 
 ### 3.3.1 Thiết lập kết nối: 3-Way Handshake
-```
-Client                           Server
-  |                               |
-  |----- SYN (seq=x) ------------>|  SYN_RCVD
-  |                               |
-  |<---- SYN-ACK (seq=y, ack=x+1)-|  ESTABLISHED
-  |                               |
-  |----- ACK (ack=y+1) ---------->|  ESTABLISHED
-  |                               |
+```mermaid
+sequenceDiagram
+    participant C as Client
+    participant S as Server
+    C->>S: SYN (seq=x)
+    Note right of S: SYN_RCVD
+    S->>C: SYN-ACK (seq=y, ack=x+1)
+    Note left of C: ESTABLISHED
+    C->>S: ACK (ack=y+1)
+    Note right of S: ESTABLISHED
 ```
 - **ISN (Initial Sequence Number)**: Randomized (tránh old duplicate segments)
 - **SYN cookie**: Chống SYN flood (server không lưu state cho SYN_RCVD)
 
 ### 3.3.2 Ngắt kết nối
-```
-Active Close (Client)          Passive Close (Server)
-      |                            |
-      |----- FIN (seq=u) -------->|  CLOSE_WAIT
-      |                            |  (ACK sent)
-      |<---- ACK (ack=u+1) -------|  FIN_WAIT_2
-      |                            |
-      |                            |  (App closes)
-      |<---- FIN (seq=v) --------|  LAST_ACK
-      |                            |
-      |----- ACK (ack=v+1) ------>|  CLOSED
-      |       TIME_WAIT (2*MSL)   |
-      |                            |
+```mermaid
+sequenceDiagram
+    participant C as Active Close (Client)
+    participant S as Passive Close (Server)
+    C->>S: FIN (seq=u)
+    Note right of S: CLOSE_WAIT
+    S->>C: ACK (ack=u+1)
+    Note left of C: FIN_WAIT_2
+    Note right of S: App closes
+    S->>C: FIN (seq=v)
+    Note right of S: LAST_ACK
+    C->>S: ACK (ack=v+1)
+    Note left of C: TIME_WAIT (2*MSL)
+    Note right of S: CLOSED
 ```
 - **TIME_WAIT**: 2×MSL (Maximum Segment Lifetime, thường 60s) → đảm bảo ACK cuối cùng đến được
 - **RST**: Abort connection (error, port closed)

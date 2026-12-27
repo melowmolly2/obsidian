@@ -281,19 +281,17 @@ lim ∫₀^π (sin nx)/x f(x) dx = π/2 f(0+)  (Dirichlet)
 ---
 
 ## 📂 File Structure
-```
-olympic notes/tong hop bai giang/
-├── Tai Lieu Giai Tich.md            ← THIS FILE
-├── Tai Lieu Giai Tich.pdf           ← Source
-├── bai giang ve ham so.md           ← Analysis (MVT, Taylor, integrals)
-├── A collection limits.md           ← 82 limit problems
-├── giai tich 2006-2012.md           ← Olympic Analysis 2006-2012
-├── BDT tich phan 1.md               ← Integral inequalities
-├── BDT tich phan 2.md               ← More integral inequalities
-├── Ly Thuyet Chuoi.md               ← Series theory
-├── Giai Tich Van Phu Quoc Tap 1.md  ← VPQ Tap 1
-└── Giai Tich Van Phu Quoc Tap 2.md  ← VPQ Tap 2
-```
+- **`olympic notes/tong hop bai giang/`**
+  - `Tai Lieu Giai Tich.md` — *THIS FILE*
+  - `Tai Lieu Giai Tich.pdf` — *Source*
+  - `bai giang ve ham so.md` — *Analysis (MVT, Taylor, integrals)*
+  - `A collection limits.md` — *82 limit problems*
+  - `giai tich 2006-2012.md` — *Olympic Analysis 2006-2012*
+  - `BDT tich phan 1.md` — *Integral inequalities*
+  - `BDT tich phan 2.md` — *More integral inequalities*
+  - `Ly Thuyet Chuoi.md` — *Series theory*
+  - `Giai Tich Van Phu Quoc Tap 1.md` — *VPQ Tap 1*
+  - `Giai Tich Van Phu Quoc Tap 2.md` — *VPQ Tap 2*
 
 ---
 

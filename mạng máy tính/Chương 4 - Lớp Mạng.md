@@ -47,21 +47,14 @@ Input Ports → Switching Fabric → Output Ports
 ### 4.3.1 IPv4 - RFC 791
 
 #### IPv4 Header (20 bytes cơ bản)
-```
- 0                   1                   2                   3
- 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1
-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-|Version|  IHL  |DSCP/ECN|          Total Length                |
-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-|         Identification        |Flags|      Fragment Offset   |
-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-|  TTL  | Protocol | Header Checksum |        Source IP        |
-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-|                    Destination IP                             |
-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-|                    Options (Variable)                         |
-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-```
+| Dải bit | Trường IPv4 Header (tối thiểu 20 byte) | Kích thước |
+| :---: | :--- | :---: |
+| `0–3` / `4–7` / `8–15` / `16–31` | **Version** (4b) · **IHL** (4b) · **DSCP/ECN** (8b) · **Total Length** (16b) | 32 bit |
+| `0–15` / `16–18` / `19–31` | **Identification** (16b) · **Flags** (3b) · **Fragment Offset** (13b) | 32 bit |
+| `0–7` / `8–15` / `16–31` | **TTL** (8b) · **Protocol** (8b) · **Header Checksum** (16b) | 32 bit |
+| `0–31` | **Source IP Address** | 32 bit |
+| `0–31` | **Destination IP Address** | 32 bit |
+| *Biến đổi* | **Options** *(tùy chọn)* | 0–40 byte |
 
 | Field | Kích thước | Mô tả |
 |-------|------------|-------|
@@ -120,23 +113,12 @@ Input Ports → Switching Fabric → Output Ports
 - **Extension Headers**: Hop-by-Hop, Routing, Fragment, ESP, AH, Destination Options
 
 #### IPv6 Header (40 bytes)
-```
- 0                   1                   2                   3
- 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1
-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-|Version| Traffic Class |           Flow Label (20 bits)       |
-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-|         Payload Length        |  Next Header  |   Hop Limit  |
-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-|                                                               |
-|                    Source Address (128 bits)                  |
-|                                                               |
-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-|                                                               |
-|                   Destination Address (128 bits)              |
-|                                                               |
-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-```
+| Dải bit | Trường IPv6 Header (cố định 40 byte) | Kích thước |
+| :---: | :--- | :---: |
+| `0–3` / `4–11` / `12–31` | **Version** (4b) · **Traffic Class** (8b) · **Flow Label** (20b) | 32 bit |
+| `0–15` / `16–23` / `24–31` | **Payload Length** (16b) · **Next Header** (8b) · **Hop Limit** (8b) | 32 bit |
+| `128 bit` | **Source Address** | 16 byte |
+| `128 bit` | **Destination Address** | 16 byte |
 | Field | Kích thước | Mô tả |
 |-------|------------|-------|
 | **Version** | 4 bits | 6 |

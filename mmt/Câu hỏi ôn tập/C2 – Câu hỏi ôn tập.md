@@ -50,20 +50,9 @@ tags:
 > 
 > **Socket** là giao diện lập trình (API) giữa **application layer** và **transport layer** — là "cửa" mà process gửi/nhận message qua mạng.
 > 
-> ```
-> ┌─────────────────────┐
-> │   Application       │
-> │   (Process)         │
-> └──────┬──────────────┘
->        │ send()/recv()
->     ┌──▼────┐  ← Socket (cái cửa)
->     │ 🚪     │
->     └───┬───┘
->         │
-> ┌───────▼─────────────┐
-> │  Transport Layer    │
-> │  (TCP/UDP)          │
-> └─────────────────────┘
+> ```mermaid
+> flowchart TB
+>     APP["Application (Process)"] -->|"send() / recv()"| SOCK["🚪 Socket (Cửa giao tiếp)"] --> TR["Transport Layer (TCP / UDP)"]
 > ```
 > 
 > **Tại sao ví như cái cửa?**
@@ -325,20 +314,18 @@ tags:
 > | **Bring Home** | Đặt **ít cluster lớn** tại các IXP (Internet Exchange Point) | • Chi phí thấp hơn<br>• Dễ quản lý | • Delay cao hơn Enter Deep<br>• Throughput thấp hơn | Limelight |
 > 
 > **Minh họa:**
-> ```
-> Enter Deep:
->   Origin Server (US)
->      ├─ Cluster Hà Nội (Viettel)
->      ├─ Cluster Hà Nội (VNPT)
->      ├─ Cluster Sài Gòn (FPT)
->      └─ ... (hàng nghìn cluster)
-> 
-> Bring Home:
->   Origin Server (US)
->      ├─ Cluster Singapore (IXP)
->      ├─ Cluster Tokyo (IXP)
->      └─ Cluster Sydney (IXP)
->      (vài chục cluster)
+> ```mermaid
+> flowchart LR
+>     subgraph ED["Enter Deep (hàng nghìn cluster sát ISP)"]
+>         O1["Origin Server (US)"] --> C1["Hà Nội (Viettel)"]
+>         O1 --> C2["Hà Nội (VNPT)"]
+>         O1 --> C3["Sài Gòn (FPT)"]
+>     end
+>     subgraph BH["Bring Home (vài chục cluster lớn tại IXP)"]
+>         O2["Origin Server (US)"] --> I1["Singapore (IXP)"]
+>         O2 --> I2["Tokyo (IXP)"]
+>         O2 --> I3["Sydney (IXP)"]
+>     end
 > ```
 > 
 > **Cả hai đều dùng:**

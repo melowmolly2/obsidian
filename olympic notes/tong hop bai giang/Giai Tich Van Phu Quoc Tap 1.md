@@ -318,18 +318,16 @@ Weierstrass M-test: uniform convergence
 ---
 
 ## 📂 File Structure
-```
-olympic notes/tong hop bai giang/
-├── Giai Tich Van Phu Quoc Tap 1.md  ← THIS FILE
-├── Giai Tich - Van Phu Quoc - Tap 1.pdf  ← Source
-├── bai giang ve ham so.md           ← Analysis (MVT, Taylor, integrals)
-├── A collection limits.md           ← 82 limit problems
-├── giai tich 2006-2012.md           ← Olympic Analysis 2006-2012
-├── BDT tich phan 1.md               ← Integral inequalities
-├── BDT tich phan 2.md               ← More integral inequalities
-├── Ly Thuyet Chuoi.md               ← Series theory
-└── Giai Tich Van Phu Quoc Tap 2.md  ← Need to parse
-```
+- **`olympic notes/tong hop bai giang/`**
+  - `Giai Tich Van Phu Quoc Tap 1.md` — *THIS FILE*
+  - `Giai Tich - Van Phu Quoc - Tap 1.pdf` — *Source*
+  - `bai giang ve ham so.md` — *Analysis (MVT, Taylor, integrals)*
+  - `A collection limits.md` — *82 limit problems*
+  - `giai tich 2006-2012.md` — *Olympic Analysis 2006-2012*
+  - `BDT tich phan 1.md` — *Integral inequalities*
+  - `BDT tich phan 2.md` — *More integral inequalities*
+  - `Ly Thuyet Chuoi.md` — *Series theory*
+  - `Giai Tich Van Phu Quoc Tap 2.md` — *Need to parse*
 
 ---
 

@@ -32,12 +32,14 @@ tags:
 
 ### 5.1.3 Đặc trưng cơ bản của kinh tế thị trường định hướng XHCN ở Việt Nam
 
-```
-                                  ┌── 1. Về Mục tiêu: Dân giàu, nước mạnh, dân chủ, công bằng, văn minh
-                                  ├── 2. Về Sở hữu & Thành phần KT: Đa dạng sở hữu, KT nhà nước giữ vai trò chủ đạo
-5 ĐẶC TRƯNG KTTT ĐỊNH HƯỚNG XHCN ─┼── 3. Về Quản lý: Nhà nước pháp quyền quản lý, Đảng lãnh đạo
-                                  ├── 4. Về Phân phối: Theo lao động, vốn, hiệu quả và qua an sinh xã hội
-                                  └── 5. Gắn tăng trưởng kinh tế với tiến bộ & công bằng xã hội
+```mermaid
+flowchart LR
+    ROOT["5 ĐẶC TRƯNG KTTT ĐỊNH HƯỚNG XHCN"]
+    ROOT --> D1["1. Mục tiêu: Dân giàu, nước mạnh, dân chủ, công bằng, văn minh"]
+    ROOT --> D2["2. Sở hữu & Thành phần KT: Đa dạng sở hữu, KT nhà nước chủ đạo"]
+    ROOT --> D3["3. Quản lý: Nhà nước pháp quyền quản lý, Đảng lãnh đạo"]
+    ROOT --> D4["4. Phân phối: Theo lao động, vốn, hiệu quả & an sinh xã hội"]
+    ROOT --> D5["5. Gắn tăng trưởng kinh tế với tiến bộ & công bằng xã hội"]
 ```
 
 #### 1. Về mục tiêu phát triển
@@ -132,11 +134,13 @@ tags:
 
 ### 5.3.2 Vai trò của Nhà nước trong việc bảo đảm hài hòa các quan hệ lợi ích
 
-```
-                     ┌── 1. Tạo lập môi trường kinh doanh thuận lợi, bảo vệ lợi ích hợp pháp
-                     ├── 2. Phân phối và điều hòa lợi ích giữa các tầng lớp dân cư
-VAI TRÒ NHÀ NƯỚC ────┼── 3. Ngăn ngừa, xử lý các biểu hiện lợi ích tiêu cực (tham nhũng, lợi ích nhóm)
-                     └── 4. Giải quyết kịp thời các tranh chấp, mâu thuẫn lợi ích kinh tế
+```mermaid
+flowchart LR
+    ROOT["VAI TRÒ NHÀ NƯỚC"]
+    ROOT --> V1["1. Tạo lập môi trường kinh doanh thuận lợi, bảo vệ lợi ích hợp pháp"]
+    ROOT --> V2["2. Phân phối và điều hòa lợi ích giữa các tầng lớp dân cư"]
+    ROOT --> V3["3. Ngăn ngừa, xử lý lợi ích tiêu cực (tham nhũng, lợi ích nhóm)"]
+    ROOT --> V4["4. Giải quyết kịp thời các tranh chấp, mâu thuẫn lợi ích kinh tế"]
 ```
 
 1. **Bảo vệ quyền lợi hợp pháp và kiến tạo môi trường kinh doanh bình đẳng**: Đảm bảo an ninh, trật tự pháp luật, ổn định kinh tế vĩ mô để mọi chủ thể yên tâm làm giàu chính đáng.

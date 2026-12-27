@@ -35,26 +35,13 @@ Cụ thể hóa trên 4 nội dung cốt lõi:
 
 Là một bộ phận của khoa học lịch sử, khoa học Lịch sử Đảng có 3 chức năng đặc thù:
 
-```
-                      ┌──────────────────────────────────────────────┐
-                      │    3 CHỨC NĂNG CƠ BẢN CỦA LỊCH SỬ ĐẢNG       │
-                      └──────────────────────┬───────────────────────┘
-                                             │
-         ┌───────────────────────────────────┼───────────────────────────────────┐
-         ▼                                   ▼                                   ▼
-┌──────────────────┐               ┌──────────────────┐                ┌──────────────────┐
-│ 1. NHẬN THỨC     │               │ 2. GIÁO DỤC      │                │ 3. DỰ BÁO &      │
-│                  │               │                  │                │    PHÊ PHÁN      │
-├──────────────────┤               ├──────────────────┤                ├──────────────────┤
-│ - Nhận thức chân │               │ - Giáo dục truyền│                │ - Dự báo tương   │
-│   thực lịch sử   │               │   thống yêu nước │                │   lai dựa trên quy│
-│ - Thấy rõ tính   │               │ - Bồi đắp lý tưởng│               │   luật lịch sử   │
-│   tất yếu của    │               │   độc lập dân tộc│                │ - Tự phê bình và │
-│   vai trò lãnh   │               │   gắn liền CNXH  │                │   phê bình; chống│
-│   đạo của Đảng   │               │ - Giáo dục đạo đức│               │   quan điểm sai   │
-│ - Nắm vững quy   │               │   cách mạng, chủ │                │   trái, xuyên tạc│
-│   luật phát triển│               │   nghĩa anh hùng │                │   lịch sử        │
-└──────────────────┘               └──────────────────┘                └──────────────────┘
+```mermaid
+flowchart TB
+    ROOT["3 CHỨC NĂNG CƠ BẢN CỦA LỊCH SỬ ĐẢNG"]
+    C1["1. NHẬN THỨC<br/>• Nhận thức chân thực lịch sử<br/>• Thấy rõ tính tất yếu vai trò lãnh đạo của Đảng<br/>• Nắm vững quy luật phát triển"]
+    C2["2. GIÁO DỤC<br/>• Giáo dục truyền thống yêu nước<br/>• Lý tưởng độc lập dân tộc gắn liền CNXH<br/>• Đạo đức cách mạng, chủ nghĩa anh hùng"]
+    C3["3. DỰ BÁO & PHÊ PHÁN<br/>• Dự báo tương lai dựa trên quy luật lịch sử<br/>• Tự phê bình và phê bình<br/>• Chống quan điểm sai trái, xuyên tạc"]
+    ROOT --> C1 & C2 & C3
 ```
 
 1. **Chức năng nhận thức:**

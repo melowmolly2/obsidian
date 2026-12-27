@@ -133,16 +133,14 @@ DIFS → Backoff → RTS → SIFS → CTS → SIFS → DATA → SIFS → ACK
 | **WPA3** | 2018 | **SAE** (PSK) / 802.1X (EAP-TLS) | AES-GCMP (128/192/256) | **SAE** (Dragonfly) / Suite B |
 
 #### WPA2-Personal (PSK) - 4-Way Handshake
-```
-AP (Authenticator)                    STA (Supplicant)
-    |                                       |
-    |------- ANonce ----------------------->|  (Commit)
-    |                                       |
-    |<------ SNonce, MIC -------------------|  (Confirm)
-    |                                       |
-    |------- GTK (encrypted), MIC --------->|  (Confirm)
-    |                                       |
-    |<------ ACK ---------------------------|  (Complete)
+```mermaid
+sequenceDiagram
+    participant AP as AP (Authenticator)
+    participant STA as STA (Supplicant)
+    AP->>STA: 1. ANonce (Commit)
+    STA->>AP: 2. SNonce, MIC (Confirm)
+    AP->>STA: 3. GTK (encrypted), MIC (Confirm)
+    STA->>AP: 4. ACK (Complete)
 ```
 - **PMK** = PBKDF2(SSID, PSK, 4096 iterations)
 - **PTK** = PRF-512(PMK, "Pairwise key expansion", ANonce || SNonce || AMAC || SMAC)

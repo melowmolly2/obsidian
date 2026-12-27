@@ -178,17 +178,15 @@ M₁ ≤ √(2 M₀ M₂)  với Mₖ = sup|f⁽ᵏ⁾|
 ---
 
 ## 📂 File Structure
-```
-olympic notes/tong hop bai giang/
-├── bai giang ve ham so.md          ← THIS FILE
-├── bai giang ve ham so.pdf         ← Source
-├── bai giang dai DHSP HCM.md       ← Linear Algebra
-├── A collection limits.md          ← 82 limit problems
-├── giai tich 2006-2012.md          ← Olympic Analysis
-├── BDT tich phan 1.md              ← Integral inequalities
-├── BDT tich phan 2.md              ← More integral inequalities
-└── luy thua tran.md                ← Matrix powers
-```
+- **`olympic notes/tong hop bai giang/`**
+  - `bai giang ve ham so.md` — *THIS FILE*
+  - `bai giang ve ham so.pdf` — *Source*
+  - `bai giang dai DHSP HCM.md` — *Linear Algebra*
+  - `A collection limits.md` — *82 limit problems*
+  - `giai tich 2006-2012.md` — *Olympic Analysis*
+  - `BDT tich phan 1.md` — *Integral inequalities*
+  - `BDT tich phan 2.md` — *More integral inequalities*
+  - `luy thua tran.md` — *Matrix powers*
 
 ---
 

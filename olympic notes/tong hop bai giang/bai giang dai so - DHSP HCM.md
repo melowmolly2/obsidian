@@ -342,25 +342,15 @@ Tương đương:
 ---
 
 ### 3. Chéo Hóa & Jordan - Quy Trình
-```
-Cho A:
-    │
-    ├─> Tính χ_A(λ) = det(A-λI)
-    │       │
-    │       ├─> Tìm nghiệm λ_i (trị riêng)
-    │       │
-    │       ├─> Với mỗi λ_i: giải (A-λ_iI)v = 0
-    │       │       ├─> dim ker = bội số hình học
-    │       │       ├─> Nếu ∀λ_i: dim ker = bội số đại số
-    │       │       │       => CHÉO HÓA ĐƯỢC: A = TDT⁻¹
-    │       │       │
-    │       │       └─> Ngược lại: DẠNG JORDAN
-    │       │               Tìm chuỗi vectơ riêng suy rộng
-    │       │               A = PJP⁻¹
-    │       │
-    │       └─> Tính A^n: D^n hoặc J^n (Newton)
-    │
-    └─> Ứng dụng: hệ vi phân, giới hạn, Markov...
+```mermaid
+flowchart TB
+    A["Cho ma trận A"] --> B["Tính đa thức đặc trưng χ_A(λ) = det(A - λI)"]
+    B --> C["Tìm các trị riêng λ_i và giải (A - λ_i·I)v = 0"]
+    C --> Q{"∀λ_i: bội hình học = bội đại số?"}
+    Q -->|Có| D["CHÉO HÓA ĐƯỢC: A = T·D·T⁻¹"]
+    Q -->|Không| J["DẠNG JORDAN: Tìm chuỗi vectơ riêng suy rộng → A = P·J·P⁻¹"]
+    D & J --> P["Tính A^n (qua D^n hoặc J^n bằng nhị thức Newton)"]
+    P --> U["Ứng dụng: Hệ vi phân, giới hạn dãy, xích Markov..."]
 ```
 
 ---

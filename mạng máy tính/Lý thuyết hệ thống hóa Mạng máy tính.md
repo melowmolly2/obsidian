@@ -429,35 +429,19 @@
 
 ## TỔNG KẾT & SƠ ĐỒ TƯ DUY
 
-```
-┌─────────────────────────────────────────────────────────────┐
-│                    MẠNG MÁY TÍNH (TOP-DOWN)                  │
-├─────────────────────────────────────────────────────────────┤
-│  LỚP 5: ỨNG DỤNG (Application)                              │
-│  HTTP, DNS, SMTP, POP3, IMAP, P2P, Video Streaming, Socket  │
-├─────────────────────────────────────────────────────────────┤
-│  LỚP 4: VẬN CHUYỂN (Transport)                              │
-│  UDP (nhanh, không tin cậy)  │  TCP (tin cậy, kiểm soát    │
-│                              │  luồng, tắc nghẽn)            │
-├─────────────────────────────────────────────────────────────┤
-│  LỚP 3: MẠNG (Network)                                      │
-│  IP (v4/v6), Định tuyến (OSPF, BGP), Router, SDN, NAT       │
-├─────────────────────────────────────────────────────────────┤
-│  LỚP 2: LIÊN KẾT (Link)                                     │
-│  Ethernet, Switch, VLAN, WiFi (802.11), MPLS, Data Center   │
-├─────────────────────────────────────────────────────────────┤
-│  LỚP 1: VẬT LÝ (Physical)                                   │
-│  Cáp, Vô tuyến, Băng thông, Độ trễ, Mất gói                 │
-└─────────────────────────────────────────────────────────────┘
-                        ▲
-                        │ CẮT NGANG (CROSS-CUTTING)
-                        ▼
-            ┌───────────────────────┐
-            │     AN NINH MẠNG      │
-            │  Crypto, TLS, IPsec,  │
-            │  Firewall, IDS, WiFi/ │
-            │  5G Security          │
-            └───────────────────────┘
+```mermaid
+flowchart LR
+    subgraph TD["MẠNG MÁY TÍNH (TOP-DOWN)"]
+        direction TB
+        L5["LỚP 5: ỨNG DỤNG (Application)<br/>HTTP, DNS, SMTP, POP3, IMAP, P2P, Streaming, Socket"]
+        L4["LỚP 4: VẬN CHUYỂN (Transport)<br/>UDP (nhanh, không tin cậy) · TCP (tin cậy, luồng, tắc nghẽn)"]
+        L3["LỚP 3: MẠNG (Network)<br/>IP (v4/v6), Định tuyến (OSPF, BGP), Router, SDN, NAT"]
+        L2["LỚP 2: LIÊN KẾT (Link)<br/>Ethernet, Switch, VLAN, WiFi (802.11), MPLS, Data Center"]
+        L1["LỚP 1: VẬT LÝ (Physical)<br/>Cáp, Vô tuyến, Băng thông, Độ trễ, Mất gói"]
+        L5 --- L4 --- L3 --- L2 --- L1
+    end
+    SEC["AN NINH MẠNG (Cross-cutting)<br/>Crypto, TLS, IPsec, Firewall, IDS, WiFi/5G Security"]
+    TD <--> SEC
 ```
 
 ---

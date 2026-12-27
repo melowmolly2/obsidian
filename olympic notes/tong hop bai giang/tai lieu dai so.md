@@ -248,19 +248,17 @@ Rank-1: A = uvᵀ → A² = (vᵀu)A, eigenvalues: vᵀu, 0,...,0
 ---
 
 ## 📂 File Structure
-```
-olympic notes/tong hop bai giang/
-├── tai lieu dai so.md              ← THIS FILE
-├── tai lieu dai so.pdf             ← Source
-├── bai giang ve ham so.md          ← Analysis
-├── bai giang dai DHSP HCM.md       ← Linear Algebra DHSP
-├── bai giang dai so KTQD.md        ← KTQD OLP 2011-2012
-├── bai giang ve ma tran.md         ← Matrix Olympic
-├── BT khong gian vector.md         ← Vector spaces, Jordan, spectral
-├── luy thua tran.md                ← 7 methods Aⁿ
-├── Ung Dung Caley - Hamilton.md    ← Cayley-Hamilton
-└── rank cua tran.md                ← Matrix rank
-```
+- **`olympic notes/tong hop bai giang/`**
+  - `tai lieu dai so.md` — *THIS FILE*
+  - `tai lieu dai so.pdf` — *Source*
+  - `bai giang ve ham so.md` — *Analysis*
+  - `bai giang dai DHSP HCM.md` — *Linear Algebra DHSP*
+  - `bai giang dai so KTQD.md` — *KTQD OLP 2011-2012*
+  - `bai giang ve ma tran.md` — *Matrix Olympic*
+  - `BT khong gian vector.md` — *Vector spaces, Jordan, spectral*
+  - `luy thua tran.md` — *7 methods Aⁿ*
+  - `Ung Dung Caley - Hamilton.md` — *Cayley-Hamilton*
+  - `rank cua tran.md` — *Matrix rank*
 
 ---
 

@@ -82,18 +82,19 @@ Triết học ra đời vào khoảng **thế kỷ VIII – VI TCN** tại các 
 
 ### Giải quyết Mặt 1: Duy vật, Duy tâm, Nhất nguyên & Nhị nguyên
 
-```
-TRIẾT HỌC (Mặt 1 - Bản thể luận)
-├── Nhất nguyên luận (thừa nhận 1 bản nguyên duy nhất)
-│   ├── Chủ nghĩa duy vật (Vật chất có trước, quyết định ý thức)
-│   │   ├── Duy vật chất phác (cổ đại) — trực quan, đồng nhất vật chất với vật thể cụ thể (nước, lửa, nguyên tử...)
-│   │   ├── Duy vật siêu hình (TK XV–XVIII) — chịu ảnh hưởng cơ học cổ điển, xem thế giới như cỗ máy bất biến
-│   │   └── Duy vật biện chứng (Mác–Lênin) — đỉnh cao, khắc phục hạn chế của cả hai hình thức trên ✓
-│   └── Chủ nghĩa duy tâm (Ý thức/tinh thần có trước, quyết định vật chất)
-│       ├── Duy tâm chủ quan — thừa nhận tính thứ nhất của ý thức con người (Berkeley, Hume)
-│       └── Duy tâm khách quan — thừa nhận lực lượng tinh thần tồn tại độc lập ngoài con người: "Ý niệm tuyệt đối", "Trời", "Thượng đế" (Plato, Hegel)
-└── Nhị nguyên luận (Descartes)
-    └── Thừa nhận hai bản nguyên vật chất và tinh thần tồn tại song song, độc lập nhau (thực chất cuối cùng thường trượt sang duy tâm)
+```mermaid
+flowchart LR
+    ROOT["TRIẾT HỌC (Mặt 1 — Bản thể luận)"]
+    NN["Nhất nguyên luận<br/>(1 bản nguyên duy nhất)"]
+    NHI["Nhị nguyên luận (Descartes)<br/>(2 bản nguyên song song, cuối cùng trượt sang duy tâm)"]
+    ROOT --> NN & NHI
+    NN --> DV["Chủ nghĩa Duy vật<br/>(Vật chất quyết định ý thức)"]
+    NN --> DT["Chủ nghĩa Duy tâm<br/>(Ý thức quyết định vật chất)"]
+    DV --> DV1["Duy vật chất phác (cổ đại)"]
+    DV --> DV2["Duy vật siêu hình (TK XV–XVIII)"]
+    DV --> DV3["Duy vật biện chứng (Mác–Lênin) ✓"]
+    DT --> DT1["Duy tâm chủ quan (Berkeley, Hume)"]
+    DT --> DT2["Duy tâm khách quan (Plato, Hegel)"]
 ```
 
 ### Giải quyết Mặt 2: Khả tri, Bất khả tri và Hoài nghi luận

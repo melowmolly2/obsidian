@@ -10,24 +10,12 @@
 
 Trải qua hơn 90 năm lãnh đạo cách mạng, Đảng Cộng sản Việt Nam đã đưa nhân dân ta đi từ thắng lợi này đến thắng lợi khác, lập nên 3 kỳ tích vĩ đại trong thế kỷ XX và XXI:
 
-```
-                  BA THẮNG LỢI VĨ ĐẠI TRONG LỊCH SỬ DÂN TỘC
-┌──────────────────────────────────────┐
-│ THẮNG LỢI THỨ NHẤT:                  │ ───► Cách mạng Tháng Tám năm 1945
-│ GIẢI PHÓNG DÂN TỘC, LẬP NƯỚC VNDCCH  │      - Đập tan xiềng xích thực dân - phong kiến.
-└──────────────────┬───────────────────┘      - Mở ra kỷ nguyên độc lập, tự do cho dân tộc.
-                   │
-                   ▼
-┌──────────────────────────────────────┐
-│ THẮNG LỢI THỨ HAI:                   │ ───► Đánh thắng 2 đế quốc to là Pháp và Mỹ (1945 - 1975)
-│ BẢO VỆ TỔ QUỐC, THỐNG NHẤT NON SÔNG  │      - Chiến thắng Điện Biên Phủ 1954 chấn động địa cầu.
-└──────────────────┬───────────────────┘      - Đại thắng mùa Xuân 1975 thống nhất đất nước.
-                   │
-                   ▼
-┌──────────────────────────────────────┐
-│ THẮNG LỢI THỨ BA:                    │ ───► Thành tựu to lớn, có ý nghĩa lịch sử của công cuộc ĐỔI MỚI
-│ CÔNG CUỘC ĐỔI MỚI & QUÁ ĐỘ LÊN CNXH  │      - Thoát khỏi khủng hoảng kinh tế - xã hội.
-└──────────────────────────────────────┘      - Đất nước có được "cơ đồ, tiềm lực, vị thế và uy tín quốc tế".
+```mermaid
+flowchart TB
+    T1["THẮNG LỢI 1: GIẢI PHÓNG DÂN TỘC, LẬP NƯỚC VNDCCH<br/>• Cách mạng Tháng Tám 1945: Đập tan thực dân – phong kiến<br/>• Mở ra kỷ nguyên độc lập, tự do"]
+    T2["THẮNG LỢI 2: BẢO VỆ TỔ QUỐC, THỐNG NHẤT NON SÔNG<br/>• Đánh thắng Pháp (Điện Biên Phủ 1954) & Mỹ (Xuân 1975)<br/>• Thống nhất đất nước (1945–1975)"]
+    T3["THẮNG LỢI 3: CÔNG CUỘC ĐỔI MỚI & QUÁ ĐỘ LÊN CNXH<br/>• Thoát khỏi khủng hoảng kinh tế – xã hội<br/>• Có cơ đồ, tiềm lực, vị thế và uy tín quốc tế"]
+    T1 --> T2 --> T3
 ```
 
 ---

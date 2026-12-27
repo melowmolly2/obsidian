@@ -131,31 +131,16 @@ $$\frac{f(b)-f(a)}{g(b)-g(a)} = \frac{f'(\xi)}{g'(\xi)}$$
 
 ## 🎯 KỸ THUẬT GIẢI BÀI TOÁN BDT TÍCH PHÂN (QUY TRÌNH)
 
-```
-Cho bất đẳng thức tích phân cần CMR:
-    │
-    ├─> Xác định dạng: Cauchy-Schwarz? Hölder? Jensen? Wirtinger? Khác?
-    │
-    ├─> Nếu có đạo hàm (f', f'') → Xét Wirtinger / Poincaré / Tích phân từng phần
-    │
-    ├─> Nếu có điều kiện $\int f = 0$ hoặc $\int f = 1$ → Chuẩn hóa, dùng Cauchy-Schwarz
-    │
-    ├─> Nếu hàm lồi/ lõm xuất hiện → Jensen
-    │
-    ├─> Nếu có $x, 1/x, \sqrt{x}$ trong tích phân → Đổi biến $x \to 1/x$ hoặc Cauchy-Schwarz có trọng số
-    │
-    ├─> Nếu dạng $\int f^2 \ge C(\int xf)^2$ → Fourier series / Tìm hàm cực trị
-    │
-    ├─> Nếu cần tìm Min/Max của $\int F(f,f')$ → Biến phân (Euler-Lagrange) hoặc Cauchy-Schwarz
-    │
-    └─> Thử các phương pháp theo thứ tự ưu tiên:
-        1. Cauchy-Schwarz (phổ biến nhất)
-        2. Hölder (khi có lũy thừa p,q)
-        3. Tích phân từng phần + FTC
-        4. Đổi biến đối xứng $x \to a+b-x$
-        5. Định giá trị trung bình (Cauchy/Lagrange)
-        6. Phân tích Fourier (khi điều kiện biên)
-        7. Phản chứng
+```mermaid
+flowchart LR
+    S["Bất đẳng thức tích phân"]
+    S --> D1["Có đạo hàm f', f'' → Wirtinger / Poincaré / Tích phân từng phần"]
+    S --> D2["Có điều kiện ∫f = 0 hoặc ∫f = 1 → Chuẩn hóa + Cauchy–Schwarz"]
+    S --> D3["Hàm lồi / lõm → Bất đẳng thức Jensen"]
+    S --> D4["Có x, 1/x, √x → Đổi biến x → 1/x hoặc Cauchy–Schwarz có trọng số"]
+    S --> D5["Dạng ∫f² ≥ C(∫xf)² → Chuỗi Fourier / Tìm hàm cực trị"]
+    S --> D6["Min/Max của ∫F(f, f') → Biến phân (Euler–Lagrange) / Cauchy–Schwarz"]
+    S --> D7["Thứ tự ưu tiên: 1. Cauchy–Schwarz · 2. Hölder · 3. Từng phần + FTC · 4. Đổi biến đối xứng · 5. MVT · 6. Fourier · 7. Phản chứng"]
 ```
 
 ---

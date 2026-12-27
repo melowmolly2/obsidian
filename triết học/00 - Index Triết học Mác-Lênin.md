@@ -18,27 +18,17 @@ aliases:
 
 ## Sơ đồ tổng quan
 
-```
-TRIẾT HỌC MÁC – LÊNIN
-│
-├── CHỦ NGHĨA DUY VẬT BIỆN CHỨNG
-│   ├── Vật chất & Ý thức
-│   ├── Vận động, Không gian, Thời gian
-│   └── Lý luận Nhận thức
-│
-├── PHÉP BIỆN CHỨNG DUY VẬT
-│   ├── 2 Nguyên lý
-│   ├── 3 Quy luật
-│   └── 6 Cặp phạm trù
-│
-└── CHỦ NGHĨA DUY VẬT LỊCH SỬ
-    ├── Tồn tại xã hội & Ý thức xã hội
-    ├── Lực lượng sản xuất & Quan hệ sản xuất
-    ├── Cơ sở hạ tầng & Kiến trúc thượng tầng
-    ├── Hình thái kinh tế – xã hội
-    ├── Giai cấp & Đấu tranh giai cấp
-    ├── Nhà nước & Cách mạng xã hội
-    └── Con người & Vai trò quần chúng nhân dân
+```mermaid
+flowchart LR
+    ROOT["TRIẾT HỌC MÁC – LÊNIN"]
+    DVBC["CHỦ NGHĨA DUY VẬT BIỆN CHỨNG"]
+    PBCDV["PHÉP BIỆN CHỨNG DUY VẬT"]
+    DVLS["CHỦ NGHĨA DUY VẬT LỊCH SỬ"]
+    ROOT --> DVBC & PBCDV & DVLS
+    DVBC --> A1["Vật chất & Ý thức · Vận động, Không gian, Thời gian · Lý luận Nhận thức"]
+    PBCDV --> B1["2 Nguyên lý · 3 Quy luật · 6 Cặp phạm trù"]
+    DVLS --> C1["TTXH & YTXH · LLSX & QHSX · CSHT & KTTT · Hình thái KT–XH"]
+    DVLS --> C2["Giai cấp & Đấu tranh giai cấp · Nhà nước & CMXH · Con người & QCND"]
 ```
 
 ---

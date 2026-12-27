@@ -29,10 +29,10 @@ tags:
 
 #### 2. Hai thuộc tính của hàng hóa
 
-```
-                         ┌── Giá trị sử dụng (Công dụng thỏa mãn nhu cầu, do thuộc tính tự nhiên)
-        HÀNG HÓA ────────┤
-                         └── Giá trị (Lao động xã hội kết tinh, cơ sở của giá trị trao đổi)
+```mermaid
+flowchart LR
+    HH["HÀNG HÓA"] --> GTSD["Giá trị sử dụng<br/>(Công dụng thỏa mãn nhu cầu, do thuộc tính tự nhiên)"]
+    HH --> GT["Giá trị<br/>(Lao động xã hội kết tinh, cơ sở của giá trị trao đổi)"]
 ```
 
 | Thuộc tính | Giá trị sử dụng | Giá trị |
@@ -70,10 +70,10 @@ tags:
 
 C. Mác là người đầu tiên phát hiện ra tính chất hai mặt của lao động sản xuất hàng hóa:
 
-```
-                               ┌── Lao động cụ thể ──➔ Tạo ra Giá trị sử dụng (Phạm trù vĩnh viễn)
-Lao động sản xuất hàng hóa ────┤
-                               └── Lao động trừu tượng ──➔ Tạo ra Giá trị hàng hóa (Phạm trù lịch sử)
+```mermaid
+flowchart LR
+    LD["Lao động sản xuất hàng hóa"] --> CT["Lao động cụ thể"] --> GTSD["Tạo ra Giá trị sử dụng<br/>(Phạm trù vĩnh viễn)"]
+    LD --> TT["Lao động trừu tượng"] --> GT["Tạo ra Giá trị hàng hóa<br/>(Phạm trù lịch sử)"]
 ```
 
 - **Lao động cụ thể**:

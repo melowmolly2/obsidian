@@ -269,19 +269,17 @@ Even function ⇒  odd derivatives = 0 at 0
 ---
 
 ## 📂 File Structure
-```
-olympic notes/tong hop bai giang/
-├── Ly Thuyet Chuoi.md               ← THIS FILE
-├── Ly Thuyet Chuoi.pdf              ← Source
-├── bai giang ve ham so.md           ← Analysis (MVT, Taylor, integrals)
-├── A collection limits.md           ← 82 limit problems
-├── giai tich 2006-2012.md           ← Olympic Analysis 2006-2012
-├── BDT tich phan 1.md               ← Integral inequalities
-├── BDT tich phan 2.md               ← More integral inequalities
-├── Giai Tich Van Phu Quoc Tap 1.md  ← VPQ Tap 1
-├── Giai Tich Van Phu Quoc Tap 2.md  ← VPQ Tap 2
-└── Tai Lieu Giai Tich.md            ← General Analysis
-```
+- **`olympic notes/tong hop bai giang/`**
+  - `Ly Thuyet Chuoi.md` — *THIS FILE*
+  - `Ly Thuyet Chuoi.pdf` — *Source*
+  - `bai giang ve ham so.md` — *Analysis (MVT, Taylor, integrals)*
+  - `A collection limits.md` — *82 limit problems*
+  - `giai tich 2006-2012.md` — *Olympic Analysis 2006-2012*
+  - `BDT tich phan 1.md` — *Integral inequalities*
+  - `BDT tich phan 2.md` — *More integral inequalities*
+  - `Giai Tich Van Phu Quoc Tap 1.md` — *VPQ Tap 1*
+  - `Giai Tich Van Phu Quoc Tap 2.md` — *VPQ Tap 2*
+  - `Tai Lieu Giai Tich.md` — *General Analysis*
 
 ---
 

@@ -258,19 +258,17 @@ Tuần 9-11: Làm đề OLP 2009-2023 (12 năm)
 ---
 
 ## 📂 FILE STRUCTURE
-```
-olympic notes/2026/
-├── olp-2026-lectures.md              ← THIS FILE (index)
-├── pdf_sources/                       ← 75 file PDF gốc (đã xóa 87 bản sao file_N.pdf)
-│   ├── [Pre-batch] Giải tích tuần 1-6, BTVN, Trên lớp
-│   ├── [Batch 1] Đại số bài giảng tuần 1-7, BTVN, Trên lớp
-│   ├── [Batch 1] Giải tích BTVN tuần 1-7, Trên lớp, Đáp án thi thử
-│   ├── [Batch 2] Đại số tuần 1-6, Bài giảng 1-41, Bài tập
-│   ├── [Batch 2] Giải tích Lý thuyết (Vi phân, Tích phân, Chuỗi, Metric, Cesàro)
-│   ├── [Batch 2] Giải tích BTVN, Trên lớp, Bài tập về nhà Tết
-│   └── school_ranking_groupA.pdf, school_ranking_groupB.pdf (ignore)
-└── (có thể tạo file chi tiết cho từng tuần nếu cần)
-```
+- **`olympic notes/2026/`**
+  - `olp-2026-lectures.md` — *THIS FILE (index)*
+  - `pdf_sources/` — *75 file PDF gốc (đã xóa 87 bản sao file_N.pdf)*
+    - **[Pre-batch] Giải tích tuần 1-6, BTVN, Trên lớp**
+    - **[Batch 1] Đại số bài giảng tuần 1-7, BTVN, Trên lớp**
+    - **[Batch 1] Giải tích BTVN tuần 1-7, Trên lớp, Đáp án thi thử**
+    - **[Batch 2] Đại số tuần 1-6, Bài giảng 1-41, Bài tập**
+    - **[Batch 2] Giải tích Lý thuyết (Vi phân, Tích phân, Chuỗi, Metric, Cesàro)**
+    - **[Batch 2] Giải tích BTVN, Trên lớp, Bài tập về nhà Tết**
+    - `school_ranking_groupA.pdf, school_ranking_groupB.pdf (ignore)`
+  - **(có thể tạo file chi tiết cho từng tuần nếu cần)**
 
 ---
 

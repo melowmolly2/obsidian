@@ -37,25 +37,13 @@
 
 ### 2. Nguyễn Ái Quốc chuẩn bị các điều kiện thành lập Đảng
 
-```
-          ┌─────────────────────────────────────────────────────────────┐
-          │     NGUYỄN ÁI QUỐC CHUẨN BỊ THÀNH LẬP ĐẢNG (1911 - 1930)    │
-          └──────────────────────────────┬──────────────────────────────┘
-                                         │
-         ┌───────────────────────────────┼──────────────────────────────┐
-         ▼                               ▼                              ▼
-┌──────────────────┐           ┌──────────────────┐           ┌──────────────────┐
-│ TƯ TƯỞNG         │           │ CHÍNH TRỊ        │           │ TỔ CHỨC          │
-├──────────────────┤           ├──────────────────┤           ├──────────────────┤
-│ - Tìm thấy Lênin │           │ - Vạch trần tội  │           │ - Thành lập Hội  │
-│   (7/1920)       │           │   ác thực dân    │           │   VNCMTN (6/1925)│
-│ - Bỏ phiếu Quốc  │           │ - Tác phẩm *Bản  │           │ - Báo *Thanh     │
-│   tế III (12/1920│           │   án chế độ thực │           │   niên* (1925)   │
-│ - Xác định: Con  │           │   dân Pháp* (1925│           │ - Đào tạo cán bộ │
-│   đường duy nhất │           │ - Xác định đường │           │ - Phong trào "Vô │
-│   là CM vô sản   │           │   lối qua *Đường │           │   sản hóa"       │
-│                  │           │   Kách mệnh*(1927│           │   (1928)         │
-└──────────────────┘           └──────────────────┘           └──────────────────┘
+```mermaid
+flowchart TB
+    ROOT["NGUYỄN ÁI QUỐC CHUẨN BỊ THÀNH LẬP ĐẢNG (1911–1930)"]
+    TT["TƯ TƯỞNG<br/>• Tìm thấy Lênin (7/1920)<br/>• Bỏ phiếu Quốc tế III (12/1920)<br/>• Xác định con đường duy nhất là CM vô sản"]
+    CT["CHÍNH TRỊ<br/>• Vạch trần tội ác thực dân<br/>• Bản án chế độ thực dân Pháp (1925)<br/>• Đường Kách mệnh (1927)"]
+    TC["TỔ CHỨC<br/>• Lập Hội VNCMTN (6/1925) & Báo Thanh niên<br/>• Đào tạo cán bộ tại Quảng Châu<br/>• Phong trào Vô sản hóa (1928)"]
+    ROOT --> TT & CT & TC
 ```
 
 1. **Chuẩn bị về tư tưởng:**
@@ -179,27 +167,12 @@
 
 #### a) Quá trình hoàn chỉnh chuyển hướng chỉ đạo chiến lược của Đảng (1939 - 1941)
 
-```
-        QUÁ TRÌNH HOÀN CHỈNH CHUYỂN HƯỚNG CHỈ ĐẠO CHIẾN LƯỢC (1939 - 1941)
-┌─────────────────────────────────┐
-│ Hội nghị TW 6 (11/1939)         │ ───► Mở đầu chuyển hướng: Đặt GPDT lên trên hết;
-│ (Nguyễn Văn Cừ chủ trì)         │      thành lập Mặt trận Thống nhất Dân tộc Phản đế ĐD.
-└────────────────┬────────────────┘
-                 │
-                 ▼
-┌─────────────────────────────────┐
-│ Hội nghị TW 7 (11/1940)         │ ───► Khẳng định nhiệm vụ chống đế quốc; duy trì Đội
-│ (Trường Chinh chủ trì)          │      du kích Bắc Sơn làm nòng cốt lực lượng vũ trang.
-└────────────────┬────────────────┘
-                 │
-                 ▼
-┌─────────────────────────────────┐
-│ Hội nghị TW 8 (05/1941)         │ ───► HOÀN CHỈNH DỨT KHOÁT:
-│ (Nguyễn Ái Quốc chủ trì, Pác Bó)│      1. Đặt quyền lợi dân tộc lên tối cao ("Nếu không
-└─────────────────────────────────┘         giải phóng dân tộc thì nghìn năm không đòi lại...")
-                                         2. Thành lập Mặt trận Việt Minh (19/5/1941).
-                                         3. Chuẩn bị khởi nghĩa vũ trang là nhiệm vụ trung tâm.
-                                         4. Thành lập nước Việt Nam Dân chủ Cộng hòa.
+```mermaid
+flowchart TB
+    TW6["Hội nghị TW 6 (11/1939 — Nguyễn Văn Cừ)<br/>Mở đầu chuyển hướng: Đặt GPDT lên trên hết; lập Mặt trận Phản đế Đông Dương"]
+    TW7["Hội nghị TW 7 (11/1940 — Trường Chinh)<br/>Khẳng định nhiệm vụ chống đế quốc; duy trì Đội du kích Bắc Sơn"]
+    TW8["Hội nghị TW 8 (05/1941 — Nguyễn Ái Quốc, Pác Bó)<br/>HOÀN CHỈNH DỨT KHOÁT: Đặt quyền lợi dân tộc tối cao · Lập Mặt trận Việt Minh (19/5/1941)<br/>Chuẩn bị khởi nghĩa vũ trang là nhiệm vụ trung tâm · Lập nước VNDCCH"]
+    TW6 --> TW7 --> TW8
 ```
 
 1. **Hội nghị TW 6 (11/1939 tại Bà Điểm, Gia Định do Nguyễn Văn Cừ chủ trì):**

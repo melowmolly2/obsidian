@@ -52,12 +52,14 @@ tags: [ktct, chuong-4, on-thi]
 
 ## 4. 5 Đặc điểm kinh tế cơ bản của Độc quyền (Theo V.I. Lênin) — **HỌC THUỘC**
 
-```
-┌── 1. Tích tụ & tập trung SX cao độ → Tổ chức Độc quyền
-├── 2. Tư bản tài chính & Hệ thống Tài phiệt chi phối
-5 ĐẶC ĐIỂM ──┼── 3. Xuất khẩu tư bản trở thành phổ biến
-KINH TẾ      ├── 4. Phân chia TGTG giữa các tập đoàn ĐQ
-ĐỘC QUYỀN    └── 5. Phân chia lãnh thổ ảnh hưởng giữa các cường quốc đế quốc
+```mermaid
+flowchart LR
+    ROOT["5 ĐẶC ĐIỂM KINH TẾ ĐỘC QUYỀN"]
+    ROOT --> D1["1. Tích tụ & tập trung SX cao độ → Tổ chức Độc quyền"]
+    ROOT --> D2["2. Tư bản tài chính & Hệ thống Tài phiệt chi phối"]
+    ROOT --> D3["3. Xuất khẩu tư bản trở thành phổ biến"]
+    ROOT --> D4["4. Phân chia TGTG giữa các tập đoàn ĐQ"]
+    ROOT --> D5["5. Phân chia lãnh thổ giữa các cường quốc đế quốc"]
 ```
 
 ### 4.1 Tổ chức Độc quyền (Tiến trình từ thấp đến cao)

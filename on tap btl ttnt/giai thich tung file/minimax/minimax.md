@@ -37,14 +37,14 @@ Hàm đệ quy DFS chính.
 - Duyệt tất cả nước hợp lệ, gọi đệ quy với `is_maximizing = True`.
 - Trả về **min** trong các điểm con (đối thủ chọn nước tệ nhất cho ta).
 
-```
-get_move (Max, depth=3)
-├── nước A → _minimax (Min, depth=2)
-│           ├── nước A1 → _minimax (Max, depth=1)
-│           │             ├── nước A1a → evaluate()
-│           │             └── nước A1b → evaluate()
-│           └── nước A2 → _minimax (Max, depth=1) → ...
-└── nước B → _minimax (Min, depth=2) → ...
+```mermaid
+flowchart TB
+    G["get_move (Max, depth=3)"] -->|"nước A"| A["_minimax (Min, depth=2)"]
+    G -->|"nước B"| B["_minimax (Min, depth=2) ..."]
+    A -->|"nước A1"| A1["_minimax (Max, depth=1)"]
+    A -->|"nước A2"| A2["_minimax (Max, depth=1) ..."]
+    A1 -->|"nước A1a"| E1["evaluate()"]
+    A1 -->|"nước A1b"| E2["evaluate()"]
 ```
 
 ---

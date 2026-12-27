@@ -48,27 +48,12 @@
 
 Trước áp lực gay gắt của thực tiễn, Đảng đã lắng nghe sáng kiến từ cơ sở, từng bước tháo gỡ rào cản cơ chế cũ qua 3 bước đột phá lịch sử:
 
-```
-                  3 BƯỚC ĐỘT PHÁ TÌM ĐƯỜNG ĐỔI MỚI (1979 - 1986)
-┌──────────────────────────────────────┐
-│ BƯỚC ĐỘT PHÁ THỨ NHẤT:               │ ───► Hội nghị TW 6 khóa IV (08/1979 tại Đà Lạt):
-│ "LÀM CHO SẢN XUẤT BUNG RA"           │      Khắc phục cấm chợ ngăn sông, khuyến khích sản xuất
-└──────────────────┬───────────────────┘      ngoài kế hoạch, tạo điều kiện phát triển kinh tế phụ.
-                   │
-                   ▼
-┌──────────────────────────────────────┐
-│ BƯỚC ĐỘT PHÁ THỨ HAI:                │ ───► Hội nghị TW 8 khóa V (06/1985):
-│ XÓA BỎ QUAN LIÊU BAO CẤP,            │      Dứt khoát xóa bỏ cơ chế tập trung quan liêu bao cấp;
-│ CHUYỂN SANG HẠCH TOÁN KINH TẾ        │      thừa nhận sản xuất hàng hóa; cải cách Giá - Lương - Tiền.
-└──────────────────┬───────────────────┘
-                   │
-                   ▼
-┌──────────────────────────────────────┐
-│ BƯỚC ĐỘT PHÁ THỨ BA:                 │ ───► Hội nghị Bộ Chính trị khóa V (08/1986):
-│ KẾT LUẬN VỀ 3 QUAN ĐIỂM KINH TẾ LỚN  │      Tổng Bí thư Trường Chinh chủ trì:
-└──────────────────────────────────────┘      1. Cơ cấu kinh tế: Phát triển kinh tế nhiều thành phần.
-                                              2. Cơ chế quản lý: Đổi mới theo quy luật thị trường.
-                                              3. Bố trí cơ cấu đầu tư: Tập trung vào 3 chương trình lớn.
+```mermaid
+flowchart TB
+    B1["BƯỚC ĐỘT PHÁ 1 — Hội nghị TW 6 khóa IV (08/1979)<br/>LÀM CHO SẢN XUẤT BUNG RA: Bỏ cấm chợ ngăn sông, khuyến khích sản xuất ngoài kế hoạch"]
+    B2["BƯỚC ĐỘT PHÁ 2 — Hội nghị TW 8 khóa V (06/1985)<br/>XÓA BỎ QUAN LIÊU BAO CẤP: Chuyển sang hạch toán kinh tế, cải cách Giá – Lương – Tiền"]
+    B3["BƯỚC ĐỘT PHÁ 3 — Hội nghị Bộ Chính trị khóa V (08/1986)<br/>3 QUAN ĐIỂM KINH TẾ LỚN: Kinh tế nhiều thành phần · Cơ chế thị trường · 3 chương trình kinh tế lớn"]
+    B1 --> B2 --> B3
 ```
 
 - **Các chính sách thí điểm đột phá từ thực tiễn:**

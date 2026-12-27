@@ -54,10 +54,10 @@ Trong đó:
 
 ##### Hai thuộc tính của hàng hóa sức lao động:
 
-```
-                            ┌── Giá trị SLĐ (Đo gián tiếp bằng giá trị TLSH nuôi sống người công nhân)
-Hàng hóa Sức lao động ──────┤
-                            └── Giá trị sử dụng (Công dụng tạo ra giá trị mới > giá trị bản thân nó ➔ Nguồn gốc của m)
+```mermaid
+flowchart LR
+    SLD["Hàng hóa Sức lao động"] --> GT["Giá trị SLĐ<br/>(Đo gián tiếp bằng giá trị TLSH nuôi sống người công nhân)"]
+    SLD --> GTSD["Giá trị sử dụng<br/>(Tạo ra giá trị mới > giá trị bản thân nó → Nguồn gốc của m)"]
 ```
 
 | Thuộc tính | Nội dung |

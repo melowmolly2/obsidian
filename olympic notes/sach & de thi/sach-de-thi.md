@@ -166,26 +166,24 @@ folder: "sach & de thi"
 ---
 
 ## 📂 File Structure
-```
-olympic notes/sach & de thi/
-├── sach-de-thi.md                   ← THIS FILE (index)
-├── pdf_sources/                     ← 14 file PDF gốc
-│   ├── 7 nam de OLP SV 2006-2011.pdf
-│   ├── Annual Vojtech Jarník.pdf
-│   ├── Bai Tap Giai Tich Tap 1-Doan Chi.pdf
-│   ├── Bai Tap Giai Tich Tap 2-Doan Chi.pdf
-│   ├── Barkaley Problems (chap 1 & 7).pdf
-│   ├── Dap an Dai so 2006-2011.pdf
-│   ├── DeOLP1993-2005.pdf
-│   ├── Linear Algebra Challenging For Students.pdf
-│   ├── Mathematical Bridges.pdf
-│   ├── Nowak Tap 1.pdf
-│   ├── Nowak Tap 2.pdf
-│   ├── Real Calculus_TiTu.pdf
-│   ├── UIUC 1996-2008.pdf
-│   └── problems in matrix calculs.pdf
-└── (có thể tạo file chi tiết cho từng sách quan trọng)
-```
+- **`olympic notes/sach & de thi/`**
+  - `sach-de-thi.md` — *THIS FILE (index)*
+  - `pdf_sources/` — *14 file PDF gốc*
+    - `7 nam de OLP SV 2006-2011.pdf`
+    - `Annual Vojtech Jarník.pdf`
+    - `Bai Tap Giai Tich Tap 1-Doan Chi.pdf`
+    - `Bai Tap Giai Tich Tap 2-Doan Chi.pdf`
+    - `Barkaley Problems (chap 1 & 7).pdf`
+    - `Dap an Dai so 2006-2011.pdf`
+    - `DeOLP1993-2005.pdf`
+    - `Linear Algebra Challenging For Students.pdf`
+    - `Mathematical Bridges.pdf`
+    - `Nowak Tap 1.pdf`
+    - `Nowak Tap 2.pdf`
+    - `Real Calculus_TiTu.pdf`
+    - `UIUC 1996-2008.pdf`
+    - `problems in matrix calculs.pdf`
+  - **(có thể tạo file chi tiết cho từng sách quan trọng)**
 
 ---
 

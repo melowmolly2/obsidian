@@ -36,15 +36,15 @@ folder: "ky yeu + de chinh thuc"
 
 ## 🔑 Cấu Trúc Mỗi Kỷ Yếu
 
-```
-Mỗi file thường có 3 phần chính:
-├── I. ĐỀ THI CHÍNH THỨC
-│   ├── Đại số (Bảng A & B)
-│   └── Giải tích (Bảng A & B)
-├── II. ĐỀ ĐỀ XUẤT (Từ các trường)
-│   ├── Đại số: Ma trận, Định thức, Hệ PT, Không gian vectơ, GT/VT riêng, Đa thức, Tổ hợp
-│   └── Giải tích: Dãy số, Chuỗi số, Hàm số, Vi phân, Tích phân, Lý thuyết chuỗi/PT hàm
-└── III. ĐÁP ÁN / LỜI GIẢI CHI TIẾT
+```mermaid
+flowchart LR
+    ROOT["Cấu trúc 1 file Kỷ yếu OLP"]
+    ROOT --> P1["I. ĐỀ THI CHÍNH THỨC"]
+    ROOT --> P2["II. ĐỀ ĐỀ XUẤT (Từ các trường)"]
+    ROOT --> P3["III. ĐÁP ÁN / LỜI GIẢI CHI TIẾT"]
+    P1 --> P1A["Đại số (Bảng A & B)"] & P1B["Giải tích (Bảng A & B)"]
+    P2 --> P2A["Đại số: Ma trận, Định thức, Hệ PT, KGV, GT/VT riêng, Đa thức, Tổ hợp"]
+    P2 --> P2B["Giải tích: Dãy số, Chuỗi số, Hàm số, Vi phân, Tích phân, PT hàm"]
 ```
 
 ---
@@ -248,24 +248,13 @@ Dùng cheatsheet trên để phân loại bài đã làm:
 ---
 
 ## 📂 File Structure
-```
-olympic notes/ky yeu + de chinh thuc/
-├── ky-yeu-olp.md                    ← THIS FILE (index)
-├── pdf_sources/                     ← 12 file PDF gốc
-│   ├── OTSV2009_Ky_yeu.PDF
-│   ├── OTSV2010_Ky_yeu.pdf
-│   ├── OTSV2012_Ky_yeu.pdf
-│   ├── OTSV2013_Ky_yeu.pdf
-│   ├── OTSV2014_Ky_yeu.pdf
-│   ├── OTSV2015_Ky_yeu.pdf
-│   ├── OTSV2016_Ky_yeu.pdf
-│   ├── OTSV2017_Ky_Yeu.pdf
-│   ├── OTSV2018_Ky_yeu.pdf
-│   ├── OTSV2019_Ky_yeu.pdf
-│   ├── OTSV2022_Ky_yeu.pdf
-│   └── OTSV2023_Ky_yeu.pdf
-└── (có thể tạo thêm file chi tiết cho từng năm nếu cần)
-```
+- **`olympic notes/ky yeu + de chinh thuc/`**
+  - `ky-yeu-olp.md` — *THIS FILE (index)*
+  - `pdf_sources/` — *12 file PDF gốc*
+    - `OTSV2009_Ky_yeu.PDF` · `OTSV2010_Ky_yeu.pdf` · `OTSV2012_Ky_yeu.pdf` · `OTSV2013_Ky_yeu.pdf`
+    - `OTSV2014_Ky_yeu.pdf` · `OTSV2015_Ky_yeu.pdf` · `OTSV2016_Ky_yeu.pdf` · `OTSV2017_Ky_Yeu.pdf`
+    - `OTSV2018_Ky_yeu.pdf` · `OTSV2019_Ky_yeu.pdf` · `OTSV2022_Ky_yeu.pdf` · `OTSV2023_Ky_yeu.pdf`
+  - *(có thể tạo thêm file chi tiết cho từng năm nếu cần)*
 
 ---
 

@@ -60,12 +60,14 @@ tags:
 
 ### 4.2.1 Năm đặc điểm kinh tế cơ bản của độc quyền (theo V.I. Lênin)
 
-```
-                              ┌── 1. Tích tụ và tập trung sản xuất cao độ ➔ Các tổ chức độc quyền
-                              ├── 2. Tư bản tài chính và hệ thống tài phiệt chi phối
-5 ĐẶC ĐIỂM KINH TẾ ĐỘC QUYỀN ─┼── 3. Xuất khẩu tư bản trở thành phổ biến
-                              ├── 4. Sự phân chia thị trường thế giới giữa các tập đoàn độc quyền
-                              └── 5. Sự phân chia lãnh thổ thế giới giữa các cường quốc đế quốc
+```mermaid
+flowchart LR
+    ROOT["5 ĐẶC ĐIỂM KINH TẾ ĐỘC QUYỀN"]
+    ROOT --> D1["1. Tích tụ & tập trung sản xuất cao độ → Các tổ chức độc quyền"]
+    ROOT --> D2["2. Tư bản tài chính và hệ thống tài phiệt chi phối"]
+    ROOT --> D3["3. Xuất khẩu tư bản trở thành phổ biến"]
+    ROOT --> D4["4. Phân chia thị trường thế giới giữa các tập đoàn độc quyền"]
+    ROOT --> D5["5. Phân chia lãnh thổ thế giới giữa các cường quốc đế quốc"]
 ```
 
 #### 1. Các tổ chức độc quyền có quy mô tích tụ và tập trung tư bản lớn

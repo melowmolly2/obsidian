@@ -56,13 +56,16 @@
 | **SLH-DSA** (SPHINCS+) | - | Sign (PQC, hash-based) | **NIST PQC Standard 2024** |
 
 #### Diffie-Hellman Key Exchange
-```
-Alice                                    Bob
-a ← random                          b ← random
-A = g^a mod p                      B = g^b mod p
-    |------- A -------------------->|
-    |<------- B --------------------|
-K = B^a mod p = g^(ab) mod p     K = A^b mod p = g^(ab) mod p
+```mermaid
+sequenceDiagram
+    participant A as Alice
+    participant B as Bob
+    Note left of A: Chọn a ngẫu nhiên<br/>A = g^a mod p
+    Note right of B: Chọn b ngẫu nhiên<br/>B = g^b mod p
+    A->>B: Gửi A
+    B->>A: Gửi B
+    Note left of A: K = B^a mod p = g^(ab) mod p
+    Note right of B: K = A^b mod p = g^(ab) mod p
 ```
 - **Ephemeral (DHE/ECDHE)**: Key mới mỗi session → **Forward Secrecy (FS)**
 - **Static DH**: Key cố định → **No FS**
@@ -108,14 +111,13 @@ HMAC(K, m) = H((K' ⊕ opad) || H((K' ⊕ ipad) || m))
 | **Extensions** | **Critical/Non-critical**: Key Usage, Extended Key Usage, Subject Alternative Name (SAN), Basic Constraints (CA:TRUE/FALSE), CRL Distribution Points, Authority Info Access (OCSP), Certificate Policies... |
 
 #### Certificate Chain of Trust
-```
-Root CA (Self-signed, offline, long-lived ~10-25 yrs)
-    │
-    ├── Intermediate CA 1 (Online, ~5-10 yrs)
-    │       └── Leaf Certificate (Server/Client, ~90-398 days)
-    │
-    └── Intermediate CA 2 (Cross-sign, backup)
-            └── Leaf Certificate
+```mermaid
+flowchart TB
+    ROOT["Root CA<br/>(Self-signed, offline, ~10–25 yrs)"]
+    ROOT --> CA1["Intermediate CA 1<br/>(Online, ~5–10 yrs)"]
+    ROOT --> CA2["Intermediate CA 2<br/>(Cross-sign, backup)"]
+    CA1 --> L1["Leaf Certificate<br/>(Server/Client, ~90–398 days)"]
+    CA2 --> L2["Leaf Certificate"]
 ```
 - **Validation**: Verify signature chain + Validity + Revocation + Name constraints + Policy OIDs
 
@@ -141,35 +143,15 @@ Root CA (Self-signed, offline, long-lived ~10-25 yrs)
 | **TLS 1.3** | 2018 | **Current Standard** | 1-RTT, 0-RTT, AEAD only, PFS mandatory |
 
 ### TLS 1.3 Handshake (1-RTT) - Full Handshake
-```
-Client                                                        Server
-────────────────────────────────────────────────────────────────────
-ClientHello
-  - cipher_suites (AEAD only)
-  - key_share (ECDHE groups)
-  - supported_groups
-  - signature_algorithms
-  - psk_key_exchange_modes (optional)
-  - server_name (SNI)
-  - ...
-────────────────────────────────────────────────────────────────────
-                                          ServerHello
-                                            - cipher_suite
-                                            - key_share
-                                          EncryptedExtensions
-                                          CertificateRequest (optional)
-                                          Certificate
-                                            - cert chain
-                                          CertificateVerify
-                                            - signature over transcript
-                                          Finished
-                                            - HMAC(handshake transcript)
-────────────────────────────────────────────────────────────────────
-Client (verify cert, verify CertificateVerify, verify Finished)
-  Finished
-  Application Data
-────────────────────────────────────────────────────────────────────
-                                          Application Data
+```mermaid
+sequenceDiagram
+    participant C as Client
+    participant S as Server
+    C->>S: ClientHello (cipher_suites AEAD, key_share ECDHE, SNI, supported_groups, sig_algs)
+    S->>C: ServerHello (cipher_suite, key_share) + EncryptedExtensions + Certificate + CertificateVerify + Finished
+    Note left of C: Xác minh cert, CertificateVerify & Finished
+    C->>S: Finished + Application Data
+    S->>C: Application Data
 ```
 
 ### TLS 1.3 Key Derivation
@@ -236,19 +218,15 @@ Early Secret → Handshake Secret → Master Secret
 - **SPD (Security Policy Database)**: Policy (selector → action: PROTECT/BYPASS/DISCARD)
 
 ### IKEv2 (Internet Key Exchange v2) - RFC 7296
-```
-Initiator                              Responder
-    |                                     |
-    |--- IKE_SA_INIT (SAi, KEi, Ni) ----->|
-    |                                     |
-    |<-- IKE_SA_INIT (SAr, KEr, Nr, [CERTREQ]) --|
-    |                                     |
-    |--- IKE_AUTH (IDi, AUTH, SAi2, TSi, TSr, [CERT]) -->|
-    |                                     |
-    |<-- IKE_AUTH (IDr, AUTH, SAr2, TSi, TSr, [CERT]) ---|
-    |                                     |
-    |    (IKE SA ESTABLISHED + CHILD SA)  |
-    |                                     |
+```mermaid
+sequenceDiagram
+    participant I as Initiator
+    participant R as Responder
+    I->>R: IKE_SA_INIT (SAi, KEi, Ni)
+    R->>I: IKE_SA_INIT (SAr, KEr, Nr, CERTREQ)
+    I->>R: IKE_AUTH (IDi, AUTH, SAi2, TSi, TSr, CERT)
+    R->>I: IKE_AUTH (IDr, AUTH, SAr2, TSi, TSr, CERT)
+    Note over I,R: IKE SA ESTABLISHED + CHILD SA
 ```
 - **Phase 1**: IKE SA (ISAKMP) - Auth (PSK/PKI/EAP), DH key exchange
 - **Phase 2**: Child SA (IPsec SA) - Quick mode, Traffic Selectors (TSi/TSr)
@@ -348,15 +326,10 @@ Internet → Firewall → DMZ (Web, DNS, Mail, VPN Gateway) → Firewall → Int
 | **Hybrid** | Kết hợp cả hai |
 
 #### Deployment Architecture
-```
-Internet
-    │
-    ▼
-[Border Router] → [Firewall] → [DMZ: NIDS] → [Internal Firewall] → [Internal Network: NIDS/HIDS]
-                                                      │
-                                              [SIEM/SOAR]
-                                              (Log aggregation,
-                                               correlation, alerting)
+```mermaid
+flowchart LR
+    NET["Internet"] --> BR["Border Router"] --> FW1["Firewall"] --> DMZ["DMZ: NIDS"] --> FW2["Internal Firewall"] --> INT["Internal Network: NIDS/HIDS"]
+    FW2 --> SIEM["SIEM / SOAR<br/>(Log aggregation, correlation, alerting)"]
 ```
 
 #### Snort/Suricata Rule Example

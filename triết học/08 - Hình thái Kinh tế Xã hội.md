@@ -40,14 +40,16 @@ $$ \text{Phương thức sản xuất (PTSX)} = \text{Lực lượng sản xuấ
 ### Lực lượng sản xuất (LLSX)
 > Biểu hiện **quan hệ giữa con người với tự nhiên** trong quá trình sản xuất.
 
-```
-LỰC LƯỢNG SẢN XUẤT (LLSX)
-├── Người lao động (yếu tố QUYẾT ĐỊNH HÀNG ĐẦU — thể lực, trí lực, kỹ năng, kinh nghiệm)
-└── Tư liệu sản xuất (TLSX)
-    ├── Đối tượng lao động (tự nhiên có sẵn & đã qua chế biến)
-    └── Tư liệu lao động
-        ├── Công cụ lao động (yếu tố ĐỘNG NHẤT, CÁCH MẠNG NHẤT)
-        └── Phương tiện lao động (hạ tầng, kho bãi, đường xá, phương tiện vận tải...)
+```mermaid
+flowchart LR
+    LLSX["LỰC LƯỢNG SẢN XUẤT (LLSX)"]
+    NLD["Người lao động<br/>(QUYẾT ĐỊNH HÀNG ĐẦU — thể lực, trí lực, kỹ năng)"]
+    TLSX["Tư liệu sản xuất (TLSX)"]
+    LLSX --> NLD & TLSX
+    TLSX --> DT["Đối tượng lao động<br/>(tự nhiên có sẵn & đã chế biến)"]
+    TLSX --> TL["Tư liệu lao động"]
+    TL --> CC["Công cụ lao động<br/>(ĐỘNG NHẤT, CÁCH MẠNG NHẤT)"]
+    TL --> PT["Phương tiện lao động<br/>(hạ tầng, kho bãi, vận tải...)"]
 ```
 
 - **Tính chất của LLSX:** Tính chất **cá nhân** hoặc tính chất **xã hội hóa** trong quá trình sử dụng TLSX.

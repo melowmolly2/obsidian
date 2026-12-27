@@ -45,10 +45,12 @@ tags: [ktct, chuong-6, on-thi]
 
 ### 3 Nội dung cơ bản CNH, HĐH ở VN
 
-```
-┌── 1. Đẩy mạnh ứng dụng KHCN mới, phát triển KTE tri thức
-NỘI DUNG CƠ BẢN ──┼── 2. Chuyển dịch cơ cấu KTE theo hướng hiện đại, hợp lý, hiệu quả
-CNH, HĐH          └── 3. Từng bước hoàn thiện QH SX thích ứng trình độ LLSX
+```mermaid
+flowchart LR
+    ROOT["NỘI DUNG CƠ BẢN CNH, HĐH"]
+    ROOT --> N1["1. Đẩy mạnh ứng dụng KHCN mới, phát triển KTE tri thức"]
+    ROOT --> N2["2. Chuyển dịch cơ cấu KTE theo hướng hiện đại, hợp lý, hiệu quả"]
+    ROOT --> N3["3. Hoàn thiện QHSX thích ứng trình độ LLSX"]
 ```
 
 | Nội dung | Chi tiết |
@@ -97,13 +99,15 @@ CNH, HĐH          └── 3. Từng bước hoàn thiện QH SX thích ứng 
 
 ## 4. Phương hướng nâng cao hiệu quả HNKTQT
 
-```
-┌── 1. Nâng cao nhận thức sâu sắc về cơ hội & thách thức
-├── 2. XD chiến lược & lộ trình HNKTQT hợp lý
-PHƯƠNG HƯỚNG NÂNG ──┼── 3. Chủ động thực thi cam kết QTG & liên kết đa tầng nấc
-CAO HIỆU QUẢ      ├── 4. Hoàn thiện thể chế KTE & Hệ thống PL tương thích
-HNKTQT            ├── 5. Nâng cao năng lực cạnh tranh QG, DN & SP
-                  └── 6. XÂY DỰNG NỀN KINH TẾ ĐỘC LẬP, TỰ CHỦ
+```mermaid
+flowchart LR
+    ROOT["PHƯƠNG HƯỚNG NÂNG CAO<br/>HIỆU QUẢ HNKTQT"]
+    ROOT --> P1["1. Nâng cao nhận thức sâu sắc về cơ hội & thách thức"]
+    ROOT --> P2["2. Xây dựng chiến lược & lộ trình HNKTQT hợp lý"]
+    ROOT --> P3["3. Chủ động thực thi cam kết QT & liên kết đa tầng nấc"]
+    ROOT --> P4["4. Hoàn thiện thể chế KT & hệ thống PL tương thích"]
+    ROOT --> P5["5. Nâng cao năng lực cạnh tranh QG, DN & SP"]
+    ROOT --> P6["6. XÂY DỰNG NỀN KINH TẾ ĐỘC LẬP, TỰ CHỦ"]
 ```
 
 | Phương hướng | Cụ thể hóa |

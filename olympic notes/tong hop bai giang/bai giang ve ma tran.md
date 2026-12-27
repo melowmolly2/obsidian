@@ -336,18 +336,16 @@ Circulant           →  λₖ = Σ aⱼ ω^{jk}
 ---
 
 ## 📂 File Structure
-```
-olympic notes/tong hop bai giang/
-├── bai giang ve ma tran.md          ← THIS FILE
-├── bai giang ve ma tran.pdf         ← Source
-├── bai giang dai DHSP HCM.md        ← Linear Algebra DHSP (9 lectures)
-├── bai giang dai so KTQD.md         ← KTQD OLP 2011-2012
-├── luy thua tran.md                 ← 7 methods for Aⁿ + 12 OLP problems
-├── Ung Dung Caley - Hamilton.md     ← Cayley-Hamilton applications
-├── rank cua tran.md                 ← Matrix rank (separate file)
-├── dai 2006-2011.md                 ← Algebra exams 2006-2011
-└── bai giang ve ham so.md           ← Analysis (mean value, Taylor, integrals)
-```
+- **`olympic notes/tong hop bai giang/`**
+  - `bai giang ve ma tran.md` — *THIS FILE*
+  - `bai giang ve ma tran.pdf` — *Source*
+  - `bai giang dai DHSP HCM.md` — *Linear Algebra DHSP (9 lectures)*
+  - `bai giang dai so KTQD.md` — *KTQD OLP 2011-2012*
+  - `luy thua tran.md` — *7 methods for Aⁿ + 12 OLP problems*
+  - `Ung Dung Caley - Hamilton.md` — *Cayley-Hamilton applications*
+  - `rank cua tran.md` — *Matrix rank (separate file)*
+  - `dai 2006-2011.md` — *Algebra exams 2006-2011*
+  - `bai giang ve ham so.md` — *Analysis (mean value, Taylor, integrals)*
 
 ---
 

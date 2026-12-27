@@ -47,10 +47,10 @@ tags: [ktct, chuong-2, on-thi]
 
 ## 3. Tính 2 mặt của lao động SX hàng hóa (Phát minh của Mác)
 
-```
-Lao động SX hàng hóa
-├── Lao động CỤ THỂ → Tạo ra GIÁ TRỊ SỬ DỤNG (phạm trù vĩnh viễn)
-└── Lao động TRỪU TƯỢNG → Tạo ra GIÁ TRỊ hàng hóa (phạm trù lịch sử)
+```mermaid
+flowchart LR
+    LD["Lao động SX hàng hóa"] --> CT["Lao động CỤ THỂ"] --> GTSD["GIÁ TRỊ SỬ DỤNG<br/>(phạm trù vĩnh viễn)"]
+    LD --> TT["Lao động TRỪU TƯỢNG"] --> GT["GIÁ TRỊ hàng hóa<br/>(phạm trù lịch sử)"]
 ```
 
 - **LD cụ thể**: Chuyên môn cụ thể (mục đích, đối tượng, công cụ, phương pháp, kết quả riêng).

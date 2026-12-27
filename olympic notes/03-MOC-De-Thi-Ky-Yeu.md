@@ -49,15 +49,15 @@ Xem chi tiết: [[ky-yeu-olp|Kỷ Yếu OLP Index]]
 
 ## 📁 CẤU TRÚC MỖI KỶ YẾU
 
-```
-Mỗi file thường có 3 phần chính:
-├── I. ĐỀ THI CHÍNH THỨC
-│   ├── Đại số (Bảng A & B)
-│   └── Giải tích (Bảng A & B)
-├── II. ĐỀ ĐỀ XUẤT (Từ các trường)
-│   ├── Đại số: Ma trận, Định thức, Hệ PT, Không gian vectơ, GT/VT riêng, Đa thức, Tổ hợp
-│   └── Giải tích: Dãy số, Chuỗi số, Hàm số, Vi phân, Tích phân, Lý thuyết chuỗi/PT hàm
-└── III. ĐÁP ÁN / LỜI GIẢI CHI TIẾT
+```mermaid
+flowchart LR
+    ROOT["Cấu trúc 1 file Kỷ yếu OLP"]
+    ROOT --> P1["I. ĐỀ THI CHÍNH THỨC"]
+    ROOT --> P2["II. ĐỀ ĐỀ XUẤT (Từ các trường)"]
+    ROOT --> P3["III. ĐÁP ÁN / LỜI GIẢI CHI TIẾT"]
+    P1 --> P1A["Đại số (Bảng A & B)"] & P1B["Giải tích (Bảng A & B)"]
+    P2 --> P2A["Đại số: Ma trận, Định thức, Hệ PT, KGV, GT/VT riêng, Đa thức, Tổ hợp"]
+    P2 --> P2B["Giải tích: Dãy số, Chuỗi số, Hàm số, Vi phân, Tích phân, PT hàm"]
 ```
 
 ---

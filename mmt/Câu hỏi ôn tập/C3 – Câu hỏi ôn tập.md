@@ -208,7 +208,12 @@ tags:
 > **Stop-and-Wait:** Sender gửi 1 gói → chờ ACK → gửi gói tiếp theo.
 > 
 > **Hiệu suất (utilization):**
-> $$U_{\text{sender}} = \frac{d_{\text{trans}}}{d_{\text{trans}} + 2 \times d_{\text{prop}}}$$
+> $$\begin{aligned}
+> \text{Sum} &= \texttt{0001 0000 1011 0010} \\
+> + \text{Carry} &= \texttt{0000 0000 0000 0001} \\
+> \hline
+> \text{Result} &= \texttt{0001 0000 1011 0011}
+> \end{aligned}$$
 > 
 > **Ví dụ:** $d_{\text{trans}} = 0.008$ ms, $d_{\text{prop}} = 25$ ms (liên kết xa)
 > $$U = \frac{0.008}{0.008 + 50} \approx 0.016\% \text{ (!)}$$
@@ -252,23 +257,16 @@ tags:
 > 
 > **Ba bước thiết lập kết nối TCP:**
 > 
-> ```
-> Client                          Server
->   │                               │
->   │  ① SYN (seq=x)               │
->   │─────────────────────────────>│
->   │                               │ Server chấp nhận, cấp phát tài nguyên
->   │                               │
->   │  ② SYN-ACK (seq=y, ack=x+1)  │
->   │<─────────────────────────────│
->   │                               │
->   │ Client cấp phát tài nguyên    │
->   │                               │
->   │  ③ ACK (seq=x+1, ack=y+1)    │
->   │─────────────────────────────>│
->   │                               │
->   │  [Kết nối thiết lập]         │
->   │  Data transfer...            │
+> ```mermaid
+> sequenceDiagram
+>     participant C as Client
+>     participant S as Server
+>     C->>S: ① SYN (seq=x)
+>     Note right of S: Chấp nhận & cấp phát tài nguyên
+>     S->>C: ② SYN-ACK (seq=y, ack=x+1)
+>     Note left of C: Cấp phát tài nguyên
+>     C->>S: ③ ACK (seq=x+1, ack=y+1)
+>     Note over C,S: Kết nối thiết lập — Data transfer...
 > ```
 > 
 > **Giải thích từng bước:**
@@ -424,14 +422,12 @@ tags:
 > ---
 > 
 > **Đồ thị dạng "răng cưa" (sawtooth):**
-> ```
-> cwnd
->   │     ╱╲      ╱╲      ╱╲
->   │    ╱  ╲    ╱  ╲    ╱  ╲
->   │   ╱    ╲  ╱    ╲  ╱    ╲
->   │  ╱      ╲╱      ╲╱      ╲
->   └─────────────────────────────► time
->       loss    loss    loss
+> ```mermaid
+> xychart-beta
+>     title "TCP AIMD — Dạng răng cưa (Sawtooth)"
+>     x-axis "Time (RTT)" [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+>     y-axis "cwnd" 0 --> 12
+>     line [4, 6, 8, 10, 5, 7, 9, 10, 5, 7, 9, 10]
 > ```
 > 
 > ---
@@ -529,18 +525,12 @@ tags:
 > ---
 > 
 > **Đồ thị hình khối (cubic):**
-> ```
-> cwnd
->   │         ╱─────╲
->   │        ╱       ╲
->   │       ╱         ╲
->   │   ___╱           ╲___
->   │  ╱                   ╲
->   └─────────────────────────► time
->       loss    Wmax    loss
->          ↑     ↑
->        tăng   giảm
->        nhanh  chậm
+> ```mermaid
+> xychart-beta
+>     title "TCP CUBIC — Đường cong bậc ba quanh Wmax"
+>     x-axis "Time" [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+>     y-axis "cwnd" 0 --> 14
+>     line [4, 8, 9.5, 10, 10.2, 10.6, 12, 7, 9.5, 10.5]
 > ```
 > 
 > **Hành vi:**
@@ -598,10 +588,11 @@ tags:
 > UDP **connectionless** → mỗi port tương ứng **1 socket** duy nhất phục vụ tất cả client.
 > 
 > **Ví dụ:** DNS server port 53:
-> ```
-> Client A:5000 → Server:53  ┐
-> Client B:6000 → Server:53  ├─→ Cùng 1 socket
-> Client C:7000 → Server:53  ┘
+> ```mermaid
+> flowchart LR
+>     A["Client A:5000"] --> S["Server:53 (Cùng 1 UDP Socket)"]
+>     B["Client B:6000"] --> S
+>     C["Client C:7000"] --> S
 > ```
 > 
 > Server chỉ cần biết **dest port = 53** để chuyển đến đúng socket (không quan tâm source).
@@ -754,13 +745,12 @@ tags:
 > ```
 > 
 > **Bước 2: Wraparound carry**
-> ```
-> Carry:                1
-> Sum:   0001 0000 1011 0010
->      + ───────────────────1
-> ───────────────────────────
->      = 0001 0000 1011 0011
-> ```
+> $$egin{aligned}
+> 	ext{Sum} &= 	exttt{0001 0000 1011 0010} \
+> + 	ext{Carry} &= 	exttt{0000 0000 0000 0001} \
+> \hline
+> 	ext{Result} &= 	exttt{0001 0000 1011 0011}
+> \end{aligned}$$
 > 
 > **Bước 3: One's complement (bù 1)**
 > ```

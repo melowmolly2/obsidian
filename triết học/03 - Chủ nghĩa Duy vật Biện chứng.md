@@ -120,17 +120,19 @@ Gồm hai nhân tố cơ bản:
 
 ### Kết cấu của ý thức
 
-```
-KẾT CẤU Ý THỨC
-├── Theo chiều ngang (Các lớp cấu trúc)
-│   ├── Tri thức  — yếu tố cơ bản, cốt lõi nhất (phương thức tồn tại của ý thức)
-│   ├── Tình cảm  — thái độ rung động, cảm xúc đối với thực tại
-│   ├── Niềm tin  — sự hòa quyện giữa tri thức và tình cảm, tạo động lực hành động
-│   └── Ý chí     — sức mạnh tinh thần vượt khó khăn để đạt mục đích
-└── Theo chiều dọc (Các cấp độ)
-    ├── Tự ý thức — ý thức hướng về nhận thức, đánh giá, điều chỉnh chính bản thân mình
-    ├── Tiềm thức — tri thức đã lặp lại thành bản năng/kỹ năng nằm ở tầng sâu, giảm tải cho tư duy
-    └── Vô thức   — trạng thái tâm lý ở chiều sâu chưa được lý trí kiểm soát trực tiếp (giấc mơ, lỡ lời, bản năng...)
+```mermaid
+flowchart LR
+    ROOT["KẾT CẤU Ý THỨC"]
+    NG["Theo chiều ngang (Các lớp cấu trúc)"]
+    DC["Theo chiều dọc (Các cấp độ)"]
+    ROOT --> NG & DC
+    NG --> N1["Tri thức — cốt lõi nhất (phương thức tồn tại)"]
+    NG --> N2["Tình cảm — thái độ rung động, cảm xúc"]
+    NG --> N3["Niềm tin — hòa quyện tri thức & tình cảm"]
+    NG --> N4["Ý chí — sức mạnh tinh thần vượt khó"]
+    DC --> D1["Tự ý thức — nhận thức, điều chỉnh bản thân"]
+    DC --> D2["Tiềm thức — tri thức lặp lại thành kỹ năng tầng sâu"]
+    DC --> D3["Vô thức — chưa được lý trí kiểm soát trực tiếp"]
 ```
 
 > [!tip] Vấn đề "Trí tuệ nhân tạo" (AI) dưới góc độ Triết học Mác – Lênin

@@ -13,19 +13,11 @@
 
 **MVC = Model – View – Controller** — mẫu kiến trúc tách ứng dụng thành 3 tầng độc lập.
 
-```
-┌─────────┐   cập nhật    ┌──────────┐
-│  Model  │ ←──────────── │Controller│
-│(dữ liệu)│   ──────────→ │  (xử lý) │
-└─────────┘               └──────────┘
-                                │ cập nhật
-                                ▼
-                          ┌──────────┐
-                          │   View   │
-                          │(giao diện)│
-                          └──────────┘
-                                │ tương tác
-                                └──────────→ người dùng
+```mermaid
+flowchart LR
+    M["Model (Dữ liệu)"] <-->|"Cập nhật / Truy vấn"| C["Controller (Xử lý)"]
+    C -->|"Cập nhật"| V["View (Giao diện)"]
+    V <-->|"Tương tác"| U["Người dùng"]
 ```
 
 ---

@@ -427,13 +427,14 @@ $$\oint \kappa\vec{E}\cdot d\vec{A} = \frac{Q_{free}}{\varepsilon_0} \quad \Left
 
 ## 7. Sơ Đồ Tư Duy Nhanh
 
-```
-Bài toán tụ điện
-├── Hình dạng đơn → dùng công thức C(hình dạng)
-├── Ghép tụ → nối tiếp / song song / mạch cầu (KCL)
-├── Điện môi → nhân κ vào C₀
-├── Năng lượng → U = Q²/2C hoặc ½CV²
-└── Mật độ năng lượng → u = ½ε₀E²
+```mermaid
+flowchart LR
+    ROOT["Bài toán tụ điện"]
+    ROOT --> D1["Hình dạng đơn → công thức C (phẳng / trụ / cầu)"]
+    ROOT --> D2["Ghép tụ → nối tiếp / song song / mạch cầu (KCL)"]
+    ROOT --> D3["Điện môi → nhân κ vào C₀"]
+    ROOT --> D4["Năng lượng → U = Q²/(2C) = ½CV²"]
+    ROOT --> D5["Mật độ năng lượng → u = ½ε₀E²"]
 ```
 
 ---
@@ -588,22 +589,14 @@ $$\boxed{u = \frac{1}{2}\kappa\varepsilon_0 E^2}$$
 
 ## 7. Sơ Đồ Tổng Hợp
 
-```
-TỤ ĐIỆN
-│
-├── Hình dạng → C₀ (phẳng / trụ / cầu)
-│
-├── Ghép tụ
-│   ├── Song song: Ceq = ΣCᵢ
-│   ├── Nối tiếp: 1/Ceq = Σ1/Cᵢ
-│   └── Mạch cầu: KCL
-│
-├── Năng lượng: U = Q²/2C = ½CV²
-│   └── Mật độ: u = ½ε₀E²
-│
-└── Điện môi (κ)
-    ├── C → κC₀
-    ├── Ngắt nguồn: U giảm κ lần
-    ├── Giữ nguồn: U tăng κ lần
-    └── Đánh thủng: V > E_max·d
+```mermaid
+flowchart LR
+    ROOT["TỤ ĐIỆN"]
+    ROOT --> HD["Hình dạng → C₀ (phẳng / trụ / cầu)"]
+    ROOT --> GT["Ghép tụ"]
+    ROOT --> NL["Năng lượng: U = Q²/(2C) = ½CV²"]
+    ROOT --> DM["Điện môi (κ)"]
+    GT --> G1["Song song: Ceq = ΣCᵢ"] & G2["Nối tiếp: 1/Ceq = Σ(1/Cᵢ)"] & G3["Mạch cầu: KCL"]
+    NL --> MD["Mật độ năng lượng: u = ½ε₀E²"]
+    DM --> M1["C → κC₀"] & M2["Ngắt nguồn: U giảm κ lần"] & M3["Giữ nguồn: U tăng κ lần"] & M4["Đánh thủng: V > E_max·d"]
 ```

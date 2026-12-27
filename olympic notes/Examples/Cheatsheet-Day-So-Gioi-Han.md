@@ -80,28 +80,22 @@ related:
 
 ## ⚡ QUY TRÌNH NHẬN DẠNG NHANH
 
-```
-Gặp LIMIT DÃY SỐ
-    │
-    ├─> Thử thay n→∞: Có limit xác định? ──Yes──> XONG
-    │           │
-    │           No (Dạng bất định)
-    │           │
-    ├─> Dạng ∑/n^k hoặc ∑a_k/b_n? ──Yes──> CESARO-STOLZ (Check DK!)
-    │           │                    │
-    │           │                    └─> Limit tồn tại? ──Yes──> XONG
-    │           │                                │
-    │           │                                No
-    │           │
-    ├─> Có sin/cos/(-1)^n? ──Yes──> KẸP (Squeezing)
-    │           │
-    ├─> Dạng (1+u_n)^{v_n} (1^∞)? ──Yes──> e^{v_n u_n} (v_n u_n có limit?)
-    │           │
-    ├─> Dạng lũy thừa a_n^{b_n}? ──Yes──> ln → b_n ln a_n
-    │           │
-    ├─> Cần chứng minh hội tụ? ──Yes──> WEIERSTRASS (Đơn điệu + Chặn) hoặc CAUCHY
-    │           │
-    └─> Mặc định: Biến đổi về LIMIT NỔI TIẾNG + KẸP + LOG
+```mermaid
+flowchart TB
+    S["Gặp LIMIT DÃY SỐ"] --> Q1{"Thay n → ∞: Xác định?"}
+    Q1 -->|Có| DONE1["XONG"]
+    Q1 -->|Không — Bất định| Q2{"Dạng ∑/n^k hoặc ∑a_k/b_n?"}
+    Q2 -->|Có| CS["CESÀRO–STOLZ (Kiểm tra ĐK!)"]
+    CS -->|Limit tồn tại| DONE2["XONG"]
+    Q2 -->|Không| Q3{"Có sin/cos/(-1)^n?"}
+    Q3 -->|Có| KEP["Định lý KẸP (Squeezing)"]
+    Q3 -->|Không| Q4{"Dạng (1 + u_n)^v_n (1^∞)?"}
+    Q4 -->|Có| E["Dùng e^(v_n · u_n)"]
+    Q4 -->|Không| Q5{"Dạng lũy thừa a_n^b_n?"}
+    Q5 -->|Có| LN["Lấy ln → b_n · ln(a_n)"]
+    Q5 -->|Không| Q6{"Cần chứng minh hội tụ?"}
+    Q6 -->|Có| WC["WEIERSTRASS (Đơn điệu + Chặn) hoặc CAUCHY"]
+    Q6 -->|Không| DEF["Biến đổi về Limit nổi tiếng + Kẹp + Log"]
 ```
 
 ---
@@ -155,18 +149,11 @@ Gặp LIMIT DÃY SỐ
 
 ## 🖨️ PHIÊN BẢN IN A5 (Copy phần dưới ra file riêng)
 
-```
-╔══════════════════════════════════════════════════════════════╗
-║  CHEATSHEET: DÃY SỐ & GIỚI HẠN - OLP                        ║
-╠══════════════════════════════════════════════════════════════╣
-║  WEIERSTRASS: Đơn điệu + Chặn → Hội tụ                      ║
-║  CESARO-STOLZ: b_n↑, b_n→∞, LIM Δa/Δb TỒN TẠI → LIM a/b    ║
-║    ❌ NẾU LIM Δa/Δb KHÔNG TỒN TẠI → BÓ TAY, ĐỔI PHƯƠNG PHÁP  ║
-║  KẸP: x_n ≤ y_n ≤ z_n, lim x=lim z=L → lim y=L             ║
-║  1^∞: (1+u)^v = e^{v ln(1+u)} ~ e^{v u}  (u→0)           ║
-║  LIMSUP = lim sup_{k≥n} x_k = limit điểm tích lũy lớn nhất  ║
-║  LIMSUP = LIMINF ⟺ HỘI TỤ                                    ║
-║  LIMIT NỔI TIẾNG: e, e^a, ln n/n→0, a^n/n!→0, ⁿ√n→1        ║
-║  ❌: C-S DK, L'Hospital cho dãy, limsup≠sup, Weierstrass 2ĐK ║
-╚══════════════════════════════════════════════════════════════╝
-```
+> [!summary] CHEATSHEET: DÃY SỐ & GIỚI HẠN — OLP
+> - **Weierstrass:** Đơn điệu + Bị chặn $\implies$ Hội tụ.
+> - **Cesàro–Stolz:** $b_n \uparrow, b_n \to \infty$, $\lim \frac{\Delta a_n}{\Delta b_n}$ tồn tại $\implies \lim \frac{a_n}{b_n} = L$ *(nếu $\lim \frac{\Delta a_n}{\Delta b_n}$ không tồn tại → đổi phương pháp!)*.
+> - **Kẹp:** $x_n \le y_n \le z_n,\ \lim x_n = \lim z_n = L \implies \lim y_n = L$.
+> - **Dạng $1^\infty$:** $(1 + u_n)^{v_n} = e^{v_n \ln(1+u_n)} \sim e^{v_n u_n}$ khi $u_n \to 0$.
+> - **$\limsup / \liminf$:** $\limsup x_n = \lim_{n\to\infty} \sup_{k \ge n} x_k$; hội tụ $\iff \limsup x_n = \liminf x_n$.
+> - **Limit nổi tiếng:** $(1+\frac{1}{n})^n \to e$, $\frac{\ln n}{n} \to 0$, $\frac{a^n}{n!} \to 0$, $\sqrt[n]{n} \to 1$.
+> - **Cạm bẫy ❌:** Quên kiểm tra ĐK Cesàro–Stolz · Dùng L'Hospital trực tiếp cho dãy · Nhầm $\limsup \ne \sup$ · Quên kiểm tra đủ 2 ĐK Weierstrass.

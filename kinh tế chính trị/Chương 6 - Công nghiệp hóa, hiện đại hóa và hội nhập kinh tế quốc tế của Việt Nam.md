@@ -69,10 +69,12 @@ tags:
 
 #### 3. Nội dung cơ bản của CNH, HĐH ở Việt Nam
 
-```
-                             ┌── 1. Đẩy mạnh ứng dụng KHKT & công nghệ hiện đại, phát triển kinh tế tri thức
-NỘI DUNG CƠ BẢN CỦA CNH, HĐH ┼── 2. Chuyển dịch cơ cấu kinh tế theo hướng hiện đại, hợp lý và hiệu quả
-                             └── 3. Hoàn thiện quan hệ sản xuất thích ứng với trình độ phát triển của LLSX
+```mermaid
+flowchart LR
+    ROOT["NỘI DUNG CƠ BẢN CỦA CNH, HĐH"]
+    ROOT --> N1["1. Ứng dụng KHKT & công nghệ hiện đại, phát triển kinh tế tri thức"]
+    ROOT --> N2["2. Chuyển dịch cơ cấu kinh tế theo hướng hiện đại, hợp lý, hiệu quả"]
+    ROOT --> N3["3. Hoàn thiện quan hệ sản xuất thích ứng với trình độ LLSX"]
 ```
 
 1. **Đẩy mạnh ứng dụng thành tựu khoa học công nghệ mới, phát triển kinh tế tri thức**:
@@ -126,13 +128,15 @@ NỘI DUNG CƠ BẢN CỦA CNH, HĐH ┼── 2. Chuyển dịch cơ cấu kinh
 
 ### 6.2.3 Phương hướng nâng cao hiệu quả hội nhập kinh tế quốc tế
 
-```
-                            ┌── 1. Nâng cao nhận thức sâu sắc về cơ hội & thách thức hội nhập
-                            ├── 2. Xây dựng chiến lược & lộ trình hội nhập hợp lý
-PHƯƠNG HƯỚNG NÂNG CAO       ├── 3. Chủ động thực thi cam kết quốc tế & liên kết đa tầng nấc
-HIỆU QUẢ HỘI NHẬP QUỐC TẾ ──┼── 4. Hoàn thiện thể chế kinh tế & hệ thống luật pháp tương thích
-                            ├── 5. Nâng cao năng lực cạnh tranh quốc gia, doanh nghiệp và sản phẩm
-                            └── 6. XÂY DỰNG NỀN KINH TẾ ĐỘC LẬP, TỰ CHỦ
+```mermaid
+flowchart LR
+    ROOT["PHƯƠNG HƯỚNG NÂNG CAO<br/>HIỆU QUẢ HỘI NHẬP QUỐC TẾ"]
+    ROOT --> P1["1. Nâng cao nhận thức sâu sắc về cơ hội & thách thức hội nhập"]
+    ROOT --> P2["2. Xây dựng chiến lược & lộ trình hội nhập hợp lý"]
+    ROOT --> P3["3. Chủ động thực thi cam kết quốc tế & liên kết đa tầng nấc"]
+    ROOT --> P4["4. Hoàn thiện thể chế kinh tế & hệ thống luật pháp tương thích"]
+    ROOT --> P5["5. Nâng cao năng lực cạnh tranh quốc gia, doanh nghiệp & sản phẩm"]
+    ROOT --> P6["6. XÂY DỰNG NỀN KINH TẾ ĐỘC LẬP, TỰ CHỦ"]
 ```
 
 1. **Nâng cao nhận thức sâu sắc về thời cơ và thách thức**:

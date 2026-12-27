@@ -37,12 +37,12 @@ Nếu `alpha >= beta` → **cắt tỉa alpha**: Max ở nút cha đã có lựa
 
 ### Ví dụ trực quan
 
-```
-Root (Max, alpha=-∞)
-├── A (Min) → trả về 5   →  alpha = 5
-└── B (Min, beta=+∞)
-    ├── con1 → 8          →  beta  = 8   [chưa cắt, 8 > alpha=5]
-    └── con2 → 3          →  beta  = 3   →  beta(3) ≤ alpha(5)  →  CẮT!
+```mermaid
+flowchart TB
+    R["Root (Max, α = -∞)"] --> A["A (Min) → trả về 5 (α = 5)"]
+    R --> B["B (Min, β = +∞)"]
+    B --> C1["con1 = 8 → β = 8 (chưa cắt: 8 > 5)"]
+    B --> C2["con2 = 3 → β = 3 ≤ α = 5 → CẮT!"]
 ```
 
 Min tại B sẽ chọn ≤ 3, nhưng Max ở Root đã có nhánh A cho 5 → B sẽ không bao giờ được chọn → không cần duyệt thêm con của B.

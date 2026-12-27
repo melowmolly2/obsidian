@@ -14,53 +14,49 @@ folder: "tong hop bai giang"
 
 ## 🗂️ Cấu Trúc Thư Mục
 
-```
-tong hop bai giang/
-├── README.md                      ← FILE NÀY (index chính)
-├── pdf_sources/                   ← 19 file PDF gốc
-│   ├── A collection of limits.pdf
-│   ├── BDT tich phan 1.pdf
-│   ├── BDT tich phan 2.pdf
-│   ├── BT khong gian vector.pdf
-│   ├── BT tong hop ma tran.pdf
-│   ├── Tai Lieu Giai Tich.pdf
-│   ├── Ung Dung Caley - Hamilton.pdf
-│   ├── bai giang ve ham so.pdf
-│   ├── bai giang ve ma tran.pdf
-│   ├── bai giang dai so - DHSP HCM.pdf
-│   ├── bai giang dai so - KTQD.pdf
-│   ├── dai so 2006-2011.pdf
-│   ├── giai tich 2006-2012.pdf
-│   ├── Giai Tich - Van Phu Quoc - Tap 1.pdf
-│   ├── Giai Tich - Van Phu Quoc - Tap 2.pdf
-│   ├── luy thua ma tran.pdf
-│   ├── Ly Thuyet Chuoi.pdf
-│   ├── rank cua ma tran.pdf
-│   └── tai lieu dai so.pdf
-│
-├── 📐 GIẢI TÍCH (Analysis)
-│   ├── bai giang ve ham so.md                    # MVT, Taylor, L'Hospital, Integrals (OLP)
-│   ├── A collection of limits.md                 # 82 bài limit chi tiết
-│   ├── giai tich 2006-2012.md                    # 35 bài Olympic Giải tích 2006-2012
-│   ├── Tai Lieu Giai Tich.md                     # Tài liệu tổng hợp: liên tục, đạo hàm, tích phân
-│   ├── Ly Thuyet Chuoi.md                        # Chuỗi số, hàm, lũy thừa (Taylor), đạo hàm cấp cao
-│   ├── Giai Tich Van Phu Quoc Tap 1.md           # VPQ Tập 1: Lý thuyết + 7 chương
-│   ├── Giai Tich Van Phu Quoc Tap 2.md           # VPQ Tập 2: 78 bài Olympic nâng cao
-│   ├── BDT tich phan 1.md                        # Bất đẳng thức tích phân (phần 1)
-│   └── BDT tich phan 2.md                        # Bất đẳng thức tích phân (phần 2)
-│
-├── 🔢 ĐẠI SỐ & MA TRẬN (Linear Algebra)
-│   ├── bai giang dai so - DHSP HCM.md            # 9 bài giảng Đại số tuyến tính DHSP
-│   ├── bai giang dai so - KTQD.md                # KTQD OLP 2011-2012 (chi tiết)
-│   ├── bai giang ve ma tran.md                   # Ma trận Olympic (lũy thừa, hạng, gt riêng)
-│   ├── BT tong hop ma tran.md                    # 270+ bài tập ma trận tổng hợp
-│   ├── BT khong gian vector.md                   # Không gian vector, Jordan, spectral (70+ bài)
-│   ├── luy thua ma tran.md                       # 7 phương pháp Aⁿ + 12 bài OLP
-│   ├── Ung Dung Caley - Hamilton.md              # Cayley-Hamilton cấp 2 (tính Aⁿ, A⁻¹)
-│   ├── rank cua ma tran.md                       # Hạng ma trận (Sylvester, Frobenius)
-│   ├── tai lieu dai so.md                        # Nilpotent, eigenvalues, bài OLP SV
-│   └── dai 2006-2011.md                          # Đề thi Đại số OLP 2006-2011
-```
+- **`tong hop bai giang/`**
+  - `README.md` — *FILE NÀY (index chính)*
+  - `pdf_sources/` — *19 file PDF gốc*
+    - `A collection of limits.pdf`
+    - `BDT tich phan 1.pdf`
+    - `BDT tich phan 2.pdf`
+    - `BT khong gian vector.pdf`
+    - `BT tong hop ma tran.pdf`
+    - `Tai Lieu Giai Tich.pdf`
+    - `Ung Dung Caley - Hamilton.pdf`
+    - `bai giang ve ham so.pdf`
+    - `bai giang ve ma tran.pdf`
+    - `bai giang dai so - DHSP HCM.pdf`
+    - `bai giang dai so - KTQD.pdf`
+    - `dai so 2006-2011.pdf`
+    - `giai tich 2006-2012.pdf`
+    - `Giai Tich - Van Phu Quoc - Tap 1.pdf`
+    - `Giai Tich - Van Phu Quoc - Tap 2.pdf`
+    - `luy thua ma tran.pdf`
+    - `Ly Thuyet Chuoi.pdf`
+    - `rank cua ma tran.pdf`
+    - `tai lieu dai so.pdf`
+  - **📐 GIẢI TÍCH (Analysis)**
+    - `bai giang ve ham so.md` — MVT, Taylor, L'Hospital, Integrals (OLP)
+    - `A collection of limits.md` — 82 bài limit chi tiết
+    - `giai tich 2006-2012.md` — 35 bài Olympic Giải tích 2006-2012
+    - `Tai Lieu Giai Tich.md` — Tài liệu tổng hợp: liên tục, đạo hàm, tích phân
+    - `Ly Thuyet Chuoi.md` — Chuỗi số, hàm, lũy thừa (Taylor), đạo hàm cấp cao
+    - `Giai Tich Van Phu Quoc Tap 1.md` — VPQ Tập 1: Lý thuyết + 7 chương
+    - `Giai Tich Van Phu Quoc Tap 2.md` — VPQ Tập 2: 78 bài Olympic nâng cao
+    - `BDT tich phan 1.md` — Bất đẳng thức tích phân (phần 1)
+    - `BDT tich phan 2.md` — Bất đẳng thức tích phân (phần 2)
+  - **🔢 ĐẠI SỐ & MA TRẬN (Linear Algebra)**
+    - `bai giang dai so - DHSP HCM.md` — 9 bài giảng Đại số tuyến tính DHSP
+    - `bai giang dai so - KTQD.md` — KTQD OLP 2011-2012 (chi tiết)
+    - `bai giang ve ma tran.md` — Ma trận Olympic (lũy thừa, hạng, gt riêng)
+    - `BT tong hop ma tran.md` — 270+ bài tập ma trận tổng hợp
+    - `BT khong gian vector.md` — Không gian vector, Jordan, spectral (70+ bài)
+    - `luy thua ma tran.md` — 7 phương pháp Aⁿ + 12 bài OLP
+    - `Ung Dung Caley - Hamilton.md` — Cayley-Hamilton cấp 2 (tính Aⁿ, A⁻¹)
+    - `rank cua ma tran.md` — Hạng ma trận (Sylvester, Frobenius)
+    - `tai lieu dai so.md` — Nilpotent, eigenvalues, bài OLP SV
+    - `dai 2006-2011.md` — Đề thi Đại số OLP 2006-2011
 
 ---
 

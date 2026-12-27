@@ -218,31 +218,20 @@ $A^2 = O$ (nilpotent bậc 2).
 
 ## 🎯 QUY TRÌNH QUYẾT ĐỊNH CHỌN PHƯƠNG PHÁP
 
-```
-Cho ma trận A cần tính A^n:
-    │
-    ├─> Cấu trúc đặc biệt? (đường chéo, tam giác, khối, quay, circulant...)
-    │       ├─ Có → PHƯƠNG PHÁP 1 (Trực tiếp)
-    │       └─ Không → Tiếp tục
-    │
-    ├─> Cấp 2?
-    │       ├─ Có → Tính tr(A), det(A) → Δ = tr² - 4det
-    │       │       ├─ Δ > 0: 2 trị riêng thực phân biệt
-    │       │       │       ├─ Có đủ vectơ riêng? → PHƯƠNG PHÁP 4 (Chéo hóa) HOẶC PHƯƠNG PHÁP 6 (Công thức cấp 2)
-    │       │       │       └─ Thiếu vectơ riêng → PHƯƠNG PHÁP 5 (Cayley-Hamilton + Taylor)
-    │       │       ├─ Δ = 0: Trị riêng kép
-    │       │       │       ├─ Chéo hóa được? → PHƯƠNG PHÁP 4
-    │       │       │       └─ Không → PHƯƠNG PHÁP 5 (BẮT BUỘC)
-    │       │       └─ Δ < 0: Trị riêng phức
-    │       │               → PHƯƠNG PHÁP 6 (Công thức cấp 2 với số phức) HOẶC PHƯƠNG PHÁP 7 (Lượng giác)
-    │       │
-    │       └─ Không (cấp n ≥ 3) → Tiếp tục
-    │
-    ├─> Tìm trị riêng, vectơ riêng
-    │       ├─ Có n vectơ riêng DLTT? → PHƯƠNG PHÁP 4 (Chéo hóa)
-    │       └─ Thiếu vectơ riêng? → PHƯƠNG PHÁP 5 (Cayley-Hamilton + Taylor) HOẶC PHƯƠNG PHÁP 7 (Dạng Jordan)
-    │
-    └─> A = λI + N (N nilpotent/idempotent)? → PHƯƠNG PHÁP 3 (Newton)
+```mermaid
+flowchart TB
+    S["Cho ma trận A cần tính A^n"] --> Q1{"Cấu trúc đặc biệt?<br/>(chéo, tam giác, khối, quay...)"}
+    Q1 -->|Có| M1["PP 1: Tính trực tiếp / quy nạp"]
+    Q1 -->|Không| Q2{"Dạng A = λI + N<br/>(N lũy linh / lũy đẳng)?"}
+    Q2 -->|Có| M3["PP 3: Nhị thức Newton"]
+    Q2 -->|Không| Q3{"Ma trận cấp 2?"}
+    Q3 -->|Có| D2["Tính Δ = tr(A)² - 4·det(A)"]
+    D2 -->|"Δ > 0"| M46["PP 4 (Chéo hóa) hoặc PP 6 (Công thức cấp 2)"]
+    D2 -->|"Δ = 0"| M5["PP 4 (nếu chéo hóa được) hoặc PP 5 (Cayley–Hamilton)"]
+    D2 -->|"Δ < 0"| M67["PP 6 (Số phức) hoặc PP 7 (Lượng giác)"]
+    Q3 -->|"Không (cấp n ≥ 3)"| Q4{"Đủ n vectơ riêng ĐLTT?"}
+    Q4 -->|Có| M4["PP 4: Chéo hóa A = P·D·P⁻¹"]
+    Q4 -->|Không| M57["PP 5 (Cayley–Hamilton) hoặc PP 7 (Dạng Jordan)"]
 ```
 
 ---

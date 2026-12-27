@@ -306,12 +306,10 @@ P(k)=1/(k+1)  →  (x+1)P(x)-1 = c x(x-1)...(x-n)
 ```
 
 ### Chebyshev & Inequalities
-```
-Tₙ(x) = cos(n arccos x)
-Tₙ(x) = 2x Tₙ₋₁(x) - Tₙ₋₂(x)
-|P(x)|≤1 on [-1,1], deg n  →  |leading coeff| ≤ 2ⁿ⁻¹ (except n=0)
-|P(x)|≤1 on [-1,1]  →  |P'(x)| ≤ n² on [-1,1]  (Markov)
-```
+> [!info] Đa thức Chebyshev & Bất đẳng thức Markov
+> - $T_n(x) = \cos(n \arccos x)$, hệ thức truy hồi: $T_n(x) = 2x\,T_{n-1}(x) - T_{n-2}(x)$.
+> - $|P(x)| \le 1$ trên $[-1, 1]$ với $\deg P = n \ge 1 \implies |\text{hệ số bậc cao nhất}| \le 2^{n-1}$.
+> - **Bất đẳng thức Markov:** $|P(x)| \le 1$ trên $[-1, 1] \implies |P'(x)| \le n^2$ trên $[-1, 1]$. 
 
 ---
 
@@ -370,21 +368,19 @@ Tₙ(x) = 2x Tₙ₋₁(x) - Tₙ₋₂(x)
 ---
 
 ## 📂 File Structure
-```
-olympic notes/tong hop bai giang/
-├── BT tong hop ma tran.md           ← THIS FILE
-├── BT tong hop ma tran.pdf          ← Source
-├── bai giang ve ham so.md           ← Analysis
-├── bai giang dai DHSP HCM.md        ← Linear Algebra DHSP
-├── bai giang dai so KTQD.md         ← KTQD OLP 2011-2012
-├── bai giang ve ma tran.md          ← Matrix Olympic
-├── BT khong gian vector.md          ← Vector spaces, Jordan, spectral
-├── tai lieu dai so.md               ← Nilpotent, eigenvalues
-├── luy thua tran.md                 ← 7 methods Aⁿ
-├── Ung Dung Caley - Hamilton.md     ← Cayley-Hamilton
-├── rank cua tran.md                 ← Matrix rank
-└── dai 2006-2011.md                 ← Algebra exams
-```
+- **`olympic notes/tong hop bai giang/`**
+  - `BT tong hop ma tran.md` — *THIS FILE*
+  - `BT tong hop ma tran.pdf` — *Source*
+  - `bai giang ve ham so.md` — *Analysis*
+  - `bai giang dai DHSP HCM.md` — *Linear Algebra DHSP*
+  - `bai giang dai so KTQD.md` — *KTQD OLP 2011-2012*
+  - `bai giang ve ma tran.md` — *Matrix Olympic*
+  - `BT khong gian vector.md` — *Vector spaces, Jordan, spectral*
+  - `tai lieu dai so.md` — *Nilpotent, eigenvalues*
+  - `luy thua tran.md` — *7 methods Aⁿ*
+  - `Ung Dung Caley - Hamilton.md` — *Cayley-Hamilton*
+  - `rank cua tran.md` — *Matrix rank*
+  - `dai 2006-2011.md` — *Algebra exams*
 
 ---
 

@@ -66,18 +66,13 @@ related:
 
 ## ⚡ QUY TRÌNH NHẬN DẠNG Nhanh (Decision Tree)
 
-```
-Gặp bài toán [Chuyên đề này]
-    │
-    ├─> Có từ khóa X? ──Yes──> Dùng định lý A (DK: ...) → Kết luận ...
-    │           │
-    │           No
-    │           │
-    ├─> Có từ khóa Y? ──Yes──> Dùng kỹ thuật B (Bước: 1,2,3) → Kết quả ...
-    │           │
-    │           No
-    │           │
-    └─> Mặc định: Dùng định nghĩa/Công thức cơ bản C
+```mermaid
+flowchart TB
+    S["Gặp bài toán (Chuyên đề này)"] --> Q1{"Có từ khóa X?"}
+    Q1 -->|Có| A["Dùng định lý A (ĐK: ...) → Kết luận ..."]
+    Q1 -->|Không| Q2{"Có từ khóa Y?"}
+    Q2 -->|Có| B["Dùng kỹ thuật B (Bước 1, 2, 3) → Kết quả ..."]
+    Q2 -->|Không| C["Mặc định: Dùng định nghĩa / Công thức cơ bản C"]
 ```
 
 ---
@@ -121,15 +116,9 @@ Gặp bài toán [Chuyên đề này]
 
 ## 🖨️ PHIÊN BẢN IN (Copy phần dưới này ra file riêng)
 
-```
-╔══════════════════════════════════════════════════════════════╗
-║  CHEATSHEET: {TÊN CHUYÊN ĐỀ} - OLP                          ║
-╠══════════════════════════════════════════════════════════════╣
-║  ĐK: ... → KT: ...                                          ║
-║  CT1: $...$                                                 ║
-║  CT2: $...$                                                 ║
-║  QTRÌNH: 1) ... 2) ... 3) ...                               ║
-║  ❌: ...  ❌: ...                                           ║
-║  PATTERN: 1)... 2)... 3)...                                 ║
-╚══════════════════════════════════════════════════════════════╝
-```
+> [!summary] CHEATSHEET: {TÊN CHUYÊN ĐỀ} — OLP
+> - **ĐK → KT:** `...`
+> - **CT1 / CT2:** `$...$` · `$...$`
+> - **Quy trình:** 1) ... → 2) ... → 3) ...
+> - **Cạm bẫy ❌:** ...
+> - **Pattern:** 1) ... · 2) ... · 3) ...

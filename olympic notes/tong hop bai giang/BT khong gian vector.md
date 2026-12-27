@@ -455,19 +455,17 @@ Positive matrix (Perron-Frobenius): positive eigenvector
 ---
 
 ## 📂 File Structure
-```
-olympic notes/tong hop bai giang/
-├── BT khong gian vector.md           ← THIS FILE
-├── BT khong gian vector.pdf          ← Source
-├── bai giang ve ham so.md            ← Analysis
-├── bai giang dai DHSP HCM.md         ← Linear Algebra DHSP
-├── bai giang dai so KTQD.md          ← KTQD OLP 2011-2012
-├── bai giang ve ma tran.md           ← Matrix Olympic
-├── luy thua tran.md                  ← 7 methods Aⁿ
-├── Ung Dung Caley - Hamilton.md      ← Cayley-Hamilton
-├── rank cua tran.md                  ← Matrix rank
-└── dai 2006-2011.md                  ← Algebra exams
-```
+- **`olympic notes/tong hop bai giang/`**
+  - `BT khong gian vector.md` — *THIS FILE*
+  - `BT khong gian vector.pdf` — *Source*
+  - `bai giang ve ham so.md` — *Analysis*
+  - `bai giang dai DHSP HCM.md` — *Linear Algebra DHSP*
+  - `bai giang dai so KTQD.md` — *KTQD OLP 2011-2012*
+  - `bai giang ve ma tran.md` — *Matrix Olympic*
+  - `luy thua tran.md` — *7 methods Aⁿ*
+  - `Ung Dung Caley - Hamilton.md` — *Cayley-Hamilton*
+  - `rank cua tran.md` — *Matrix rank*
+  - `dai 2006-2011.md` — *Algebra exams*
 
 ---
 

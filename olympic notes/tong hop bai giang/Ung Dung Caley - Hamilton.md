@@ -175,20 +175,18 @@ A⁻¹ = (1/det(A))(tr(A)E - A)   (if det(A)≠0)
 ---
 
 ## 📂 File Structure
-```
-olympic notes/tong hop bai giang/
-├── Ung Dung Caley - Hamilton.md     ← THIS FILE
-├── Ung Dung Caley - Hamilton.pdf    ← Source
-├── bai giang ve ham so.md           ← Analysis
-├── bai giang dai DHSP HCM.md        ← Linear Algebra DHSP
-├── bai giang dai so KTQD.md         ← KTQD OLP 2011-2012
-├── bai giang ve ma tran.md          ← Matrix Olympic
-├── BT khong gian vector.md          ← Vector spaces, Jordan, spectral
-├── BT tong hop ma tran.md           ← 270+ bài tập ma trận
-├── tai lieu dai so.md               ← Nilpotent, eigenvalues
-├── luy thua tran.md                 ← 7 methods Aⁿ
-└── rank cua tran.md                 ← Matrix rank
-```
+- **`olympic notes/tong hop bai giang/`**
+  - `Ung Dung Caley - Hamilton.md` — *THIS FILE*
+  - `Ung Dung Caley - Hamilton.pdf` — *Source*
+  - `bai giang ve ham so.md` — *Analysis*
+  - `bai giang dai DHSP HCM.md` — *Linear Algebra DHSP*
+  - `bai giang dai so KTQD.md` — *KTQD OLP 2011-2012*
+  - `bai giang ve ma tran.md` — *Matrix Olympic*
+  - `BT khong gian vector.md` — *Vector spaces, Jordan, spectral*
+  - `BT tong hop ma tran.md` — *270+ bài tập ma trận*
+  - `tai lieu dai so.md` — *Nilpotent, eigenvalues*
+  - `luy thua tran.md` — *7 methods Aⁿ*
+  - `rank cua tran.md` — *Matrix rank*
 
 ---
 

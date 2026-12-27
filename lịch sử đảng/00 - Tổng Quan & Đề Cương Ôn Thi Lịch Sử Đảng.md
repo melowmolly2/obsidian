@@ -110,30 +110,16 @@ flowchart LR
 
 ## 🎯 MA TRẬN TRỌNG TÂM ÔN THI & CÁCH HỌC HIỆU QUẢ
 
-```
-                     ┌──────────────────────────────────────────────┐
-                     │  MÔN HỌC: LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM      │
-                     └──────────────────────┬───────────────────────┘
-                                            │
-         ┌───────────────────┬──────────────┴───────┬───────────────────┐
-         ▼                   ▼                      ▼                   ▼
-   CHƯƠNG NHẬP MÔN       CHƯƠNG 1               CHƯƠNG 2            CHƯƠNG 3
-  - Đối tượng NC       - Cương lĩnh 2/1930    - Xây dựng 1945-46  - Đột phá 1979-86
-  - 3 Chức năng        - Luận cương 10/1930   - Đường lối K/C     - Đại hội VI (1986)
-  - Phương pháp luận   - Chuyển hướng 39-45     chống Pháp 46-54  - Cương lĩnh 1991
-                       - K/N Tháng Tám 1945   - 2 Chiến lược CM     & Cương lĩnh 2011
-                                                (ĐH III 1960)     - Kinh tế thị trường
-                                              - 4 Chiến lược Mỹ     định hướng XHCN
-                                              - K/C chống Mỹ      - 4 Nguy cơ & Xây
-                                                (Ý nghĩa, bài học)  dựng Đảng
-                                            │
-                                            ▼
-                           ┌─────────────────────────────────┐
-                           │ KẾT LUẬN & LIÊN HỆ THỰC TIỄN    │
-                           │ - 5 Bài học lớn của Đảng        │
-                           │ - 3 Thắng lợi vĩ đại            │
-                           │ - Biển đảo, Thanh niên, Cán bộ  │
-                           └─────────────────────────────────┘
+```mermaid
+flowchart TB
+    ROOT["MÔN HỌC: LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM"]
+    C0["CHƯƠNG NHẬP MÔN<br/>• Đối tượng NC<br/>• 3 Chức năng<br/>• Phương pháp luận"]
+    C1["CHƯƠNG 1 (1930–1945)<br/>• Cương lĩnh 2/1930 & Luận cương 10/1930<br/>• Chuyển hướng 1939–1945<br/>• Cách mạng Tháng Tám 1945"]
+    C2["CHƯƠNG 2 (1945–1975)<br/>• Xây dựng chính quyền 1945–1946<br/>• Kháng chiến chống Pháp (46–54)<br/>• 2 chiến lược CM (ĐH III 1960) & chống Mỹ"]
+    C3["CHƯƠNG 3 (1975–NAY)<br/>• Đột phá 1979–86 & Đại hội VI (1986)<br/>• Cương lĩnh 1991 & 2011<br/>• KTTT định hướng XHCN & 4 nguy cơ"]
+    KL["KẾT LUẬN & LIÊN HỆ THỰC TIỄN<br/>• 5 Bài học lớn của Đảng · 3 Thắng lợi vĩ đại<br/>• Biển đảo, Thanh niên, Xây dựng đội ngũ cán bộ"]
+    ROOT --> C0 & C1 & C2 & C3
+    C0 & C1 & C2 & C3 --> KL
 ```
 
 ### 3 Cặp so sánh kinh điển bắt buộc phải nắm:

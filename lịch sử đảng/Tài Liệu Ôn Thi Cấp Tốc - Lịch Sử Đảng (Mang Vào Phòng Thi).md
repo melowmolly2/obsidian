@@ -120,23 +120,12 @@
 
 # PHẦN 4: 3 THẮNG LỢI VĨ ĐẠI (KỶ TIẾC THẾ KỶ XX & XXI)
 
-```
-┌──────────────────────────────────────┐
-│ THẮNG LỢI 1: GIẢI PHÓNG DÂN TỘC,     │ ← Cách mạng Tháng Tám 1945
-│ LẬP NƯỚC VNDCCH                      │    Đập tan thực dân - phong kiến
-└──────────────────┬───────────────────┘    Mở ra kỷ nguyên Độc lập, Tự do
-                   │
-                   ▼
-┌──────────────────────────────────────┐
-│ THẮNG LỢI 2: BẢO VỆ TỔ QUỐC,         │ ← Đánh thắng Pháp (1954) & Mỹ (1975)
-│ THỐNG NHẤT NON SÔNG                  │    Điện Biên Phủ chấn động địa cầu
-└──────────────────┬───────────────────┘    Xuân 1975 thống nhất đất nước
-                   │
-                   ▼
-┌──────────────────────────────────────┐
-│ THẮNG LỢI 3: CÔNG CUỘC ĐỔI MỚI &     │ ← Thoát khủng hoảng kinh tế-xã hội
-│ QUÁ ĐỘ LÊN CNXH                      │    Có "cơ đồ, tiềm lực, vị thế, uy tín quốc tế"
-└──────────────────────────────────────┘    (Đại hội XIII nhận định)
+```mermaid
+flowchart TB
+    T1["THẮNG LỢI 1: GIẢI PHÓNG DÂN TỘC, LẬP NƯỚC VNDCCH<br/>Cách mạng Tháng Tám 1945 · Đập tan thực dân – phong kiến · Kỷ nguyên Độc lập, Tự do"]
+    T2["THẮNG LỢI 2: BẢO VỆ TỔ QUỐC, THỐNG NHẤT NON SÔNG<br/>Đánh thắng Pháp (1954) & Mỹ (1975) · Thống nhất đất nước"]
+    T3["THẮNG LỢI 3: CÔNG CUỘC ĐỔI MỚI & QUÁ ĐỘ LÊN CNXH<br/>Thoát khủng hoảng KT-XH · Có cơ đồ, tiềm lực, vị thế, uy tín quốc tế (ĐH XIII)"]
+    T1 --> T2 --> T3
 ```
 
 ---

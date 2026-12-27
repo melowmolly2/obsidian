@@ -42,21 +42,11 @@ Ban Thường vụ Trung ương Đảng ra Chỉ thị vạch rõ đường lố
 
 #### d) Sách lược đối ngoại khôn khéo: Phân hóa kẻ thù, "Dĩ bất biến, ứng vạn biến"
 
-```
-                         SÁCH LƯỢC ĐỐI NGOẠI PHÂN HÓA KẺ THÙ (1945 - 1946)
-┌──────────────────────────────────────────────┐          ┌──────────────────────────────────────────────┐
-│ GIAI ĐOẠN 1: TRƯỚC 06/03/1946                │          │ GIAI ĐOẠN 2: TỪ 06/03/1946 TRỞ ĐI            │
-│ "HÒA TƯỞNG ĐỂ ĐÁNH PHÁP"                     │          │ "HÒA PHÁP ĐỂ ĐUỔI TƯỞNG"                     │
-├──────────────────────────────────────────────┤          ├──────────────────────────────────────────────┤
-│ - Tại miền Nam: Kiên quyết kháng chiến       │          │ - Pháp và Tưởng ký Hiệp ước Hoa - Pháp       │
-│   chống thực dân Pháp xâm lược.              │  ─────►  │   (28/2/1946) để đổi chác quyền lợi.         │
-│ - Tại miền Bắc: Tạm thời hòa hoãn, nhượng bộ │          │ - Ta chủ động đàm phán, ký **Hiệp định Sơ bộ │
-│   kinh tế (cung cấp lương thực), chính trị   │          │   (06/03/1946)** chấp nhận cho 15.000 quân   │
-│   (nhường 70 ghế Quốc hội không qua bầu cử)  │          │   Pháp ra Bắc thay quân Tưởng.               │
-│   cho quân Tưởng và tay sai để rảnh tay.     │          │ - Ký **Tạm ước 14/09/1946**: Tranh thủ hòa   │
-│                                              │          │   hoãn quý báu để chuẩn bị kháng chiến lâu   │
-│                                              │          │   dài. Đuổi sạch 20 vạn quân Tưởng về nước!  │
-└──────────────────────────────────────────────┘          └──────────────────────────────────────────────┘
+```mermaid
+flowchart LR
+    GD1["GIAI ĐOẠN 1 (Trước 06/03/1946)<br/>HÒA TƯỞNG ĐỂ ĐÁNH PHÁP<br/>• Miền Nam: Kiên quyết kháng chiến chống Pháp<br/>• Miền Bắc: Hòa hoãn, cung cấp lương thực & nhường 70 ghế QH cho Tưởng"]
+    GD2["GIAI ĐOẠN 2 (Từ 06/03/1946)<br/>HÒA PHÁP ĐỂ ĐUỔI TƯỞNG<br/>• Sau Hiệp ước Hoa – Pháp (28/2/1946)<br/>• Ký Hiệp định Sơ bộ (06/03/1946) & Tạm ước (14/09/1946)<br/>• Đuổi sạch 20 vạn quân Tưởng, tranh thủ chuẩn bị kháng chiến"]
+    GD1 -->|"Hiệp ước Hoa – Pháp"| GD2
 ```
 
 ---
@@ -124,25 +114,13 @@ Ban Thường vụ Trung ương Đảng ra Chỉ thị vạch rõ đường lố
 
 #### b) Đường lối chiến lược chung của Đại hội đại biểu toàn quốc lần thứ III (09/1960)
 
-```
-                 ĐƯỜNG LỐI TIẾN HÀNH ĐỒNG THỜI HAI CHIẾN LƯỢC CÁCH MẠNG (ĐẠI HỘI III - 1960)
-┌──────────────────────────────────────────────┐          ┌──────────────────────────────────────────────┐
-│ CÁCH MẠNG XHCN Ở MIỀN BẮC                    │          │ CÁCH MẠNG DÂN TỘC DÂN CHỦ NHÂN DÂN Ở MIỀN NAM│
-├──────────────────────────────────────────────┤          ├──────────────────────────────────────────────┤
-│ - Nhiệm vụ: Xây dựng CNXH, phát triển kinh tế│          │ - Nhiệm vụ: Đánh đổ đế quốc Mỹ và tay sai,  │
-│   bảo vệ hậu phương, chi viện cho tiền tuyến.│          │   giải phóng miền Nam, thống nhất Tổ quốc.   │
-│ - Vai trò: **GIỮ VAI TRÒ QUYẾT ĐỊNH NHẤT**  │          │ - Vai trò: **GIỮ VAI TRÒ QUYẾT ĐỊNH TRỰC     │
-│   đối với sự phát triển của toàn bộ cách     │          │   TIẾP** đối với sự nghiệp giải phóng miền   │
-│   mạng Việt Nam và thống nhất nước nhà.      │          │   Nam khỏi ách thống trị của Mỹ - Diệm.      │
-└──────────────────────────────────────────────┘          └──────────────────────────────────────────────┘
-                                  │                                     │
-                                  └──────────────────┬──────────────────┘
-                                                     ▼
-                               ┌───────────────────────────────────────────┐
-                               │ MỤC TIÊU CHUNG TOÀN VẸN CỦA CẢ DÂN TỘC:   │
-                               │ Hoàn thành giải phóng dân tộc, thống nhất │
-                               │ Tổ quốc, đưa cả nước đi lên CNXH.         │
-                               └───────────────────────────────────────────┘
+```mermaid
+flowchart TB
+    MB["CÁCH MẠNG XHCN Ở MIỀN BẮC<br/>• Xây dựng CNXH, hậu phương chi viện tiền tuyến<br/>• Vai trò: QUYẾT ĐỊNH NHẤT đối với toàn bộ CMVN"]
+    MN["CÁCH MẠNG DTDCND Ở MIỀN NAM<br/>• Đánh đổ đế quốc Mỹ & tay sai, giải phóng miền Nam<br/>• Vai trò: QUYẾT ĐỊNH TRỰC TIẾP giải phóng miền Nam"]
+    MT["MỤC TIÊU CHUNG (ĐẠI HỘI III — 1960)<br/>Hoàn thành giải phóng dân tộc, thống nhất Tổ quốc, đưa cả nước đi lên CNXH"]
+    MB --> MT
+    MN --> MT
 ```
 
 ---

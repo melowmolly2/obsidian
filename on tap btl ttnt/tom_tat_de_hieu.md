@@ -52,13 +52,13 @@ Alpha-Beta cho ra **kết quả giống hệt 100% Minimax**, nhưng bỏ qua nh
 
 **Ví dụ trực quan:**
 
-```
-Gốc (MAX)
-├── Nhánh A (MIN) → đã tính xong, trả về 5  ⇒  MAX chắc chắn có ít nhất α = 5
-└── Nhánh B (MIN) → đang xét các con của B:
-    ├── Con B1 → điểm 8  (MIN tạm có β = 8)
-    ├── Con B2 → điểm 3  (MIN cập nhật β = 3)
-    └── Con B3, B4... → CẮT BỎ! Không cần xem nữa.
+```mermaid
+flowchart TB
+    R["Gốc (MAX)"] --> A["Nhánh A (MIN) → trả về 5 (α = 5)"]
+    R --> B["Nhánh B (MIN)"]
+    B --> B1["Con B1 = 8 (β = 8)"]
+    B --> B2["Con B2 = 3 (β = 3 ≤ α = 5)"]
+    B -.->|"CẮT BỎ (Prune)"| B3["Con B3, B4... (không cần xét)"]
 ```
 
 *Tại sao cắt được B3, B4?* Vì tại B là lượt MIN, MIN đã thấy nước B2 cho điểm `3`, nên giá trị cuối cùng của nhánh B **chắc chắn $\le 3$**. Trong khi đó ở Gốc, MAX đã có nhánh A cho `5` rồi → MAX đời nào chọn nhánh B ($\le 3$) thay vì nhánh A (`5`)! Vậy xem tiếp B3, B4 là vô nghĩa.
