@@ -8,7 +8,11 @@ import {
   Compass,
   Database,
   FlaskConical,
+  GitBranch,
   Grid3x3,
+  History,
+  Infinity as InfinityIcon,
+  Layers,
   Network,
   Sigma,
   SlidersHorizontal,
@@ -29,6 +33,10 @@ import { DSASortingLab } from './DSASortingLab';
 import { AIPathfindingLab } from './AIPathfindingLab';
 import { NetworkTCPLab } from './NetworkTCPLab';
 import { DatabaseFDLab } from './DatabaseFDLab';
+import { DiscreteGraphLab } from './DiscreteGraphLab';
+import { OlympicCobwebLab } from './OlympicCobwebLab';
+import { RecursionStackLab } from './RecursionStackLab';
+import { HistoryTimelineLab } from './HistoryTimelineLab';
 
 export type LabId =
   | 'probability-clt'
@@ -42,7 +50,11 @@ export type LabId =
   | 'dsa-sorting'
   | 'ai-pathfinding'
   | 'network-tcp'
-  | 'database-fd';
+  | 'database-fd'
+  | 'discrete-graph'
+  | 'olympic-cobweb'
+  | 'recursion-stack'
+  | 'history-timeline';
 
 export interface LabMeta {
   id: LabId;
@@ -51,7 +63,7 @@ export interface LabMeta {
   courseId: string;
   courseCode: string;
   courseLabel: string;
-  group: 'math' | 'physics' | 'cs';
+  group: 'math' | 'physics' | 'cs' | 'humanities';
   summary: string;
   icon: typeof Activity;
 }
@@ -113,6 +125,28 @@ export const LABS_CATALOG: LabMeta[] = [
     icon: Box,
   },
   {
+    id: 'discrete-graph',
+    title: 'Đồ thị & Cây khung nhỏ nhất (Kruskal / Prim)',
+    shortTitle: 'Đồ thị & MST',
+    courseId: 'toan-roi-rac',
+    courseCode: 'MAT1057',
+    courseLabel: 'Toán rời rạc',
+    group: 'math',
+    summary: 'Kéo thả đỉnh trên đồ thị có trọng số và chạy từng bước Kruskal (DSU) hoặc Prim để quan sát quá trình dựng cây khung nhỏ nhất.',
+    icon: GitBranch,
+  },
+  {
+    id: 'olympic-cobweb',
+    title: 'Đồ thị mạng nhện (Cobweb) cho dãy truy hồi',
+    shortTitle: 'Cobweb Dãy số OLP',
+    courseId: 'toan-olympic',
+    courseCode: 'OLP',
+    courseLabel: 'Toán Olympic',
+    group: 'math',
+    summary: 'Trực quan hóa điểm bất động, hội tụ và hỗn loạn của dãy truy hồi x_{n+1} = f(x_n) (Logistic, Heron, Cosine, Phân thức).',
+    icon: InfinityIcon,
+  },
+  {
     id: 'electric-field',
     title: 'Trường tĩnh điện, Đường sức & Đường đẳng thế',
     shortTitle: 'Trường tĩnh điện',
@@ -144,6 +178,17 @@ export const LABS_CATALOG: LabMeta[] = [
     group: 'physics',
     summary: 'Mô phỏng con lắc lò xo theo phương trình vi phân bậc 2 bằng RK4 kèm đồ thị x(t) và quỹ đạo pha (x, v).',
     icon: Activity,
+  },
+  {
+    id: 'recursion-stack',
+    title: 'Cây đệ quy, Call Stack & Memoization',
+    shortTitle: 'Đệ quy & Call Stack',
+    courseId: 'lap-trinh-nang-cao',
+    courseCode: 'INT2204',
+    courseLabel: 'Lập trình / Java / Python',
+    group: 'cs',
+    summary: 'Theo dõi từng bước PUSH/POP khung ngăn xếp cho Fibonacci (có/không Memoization), Giai thừa và Tháp Hà Nội.',
+    icon: Layers,
   },
   {
     id: 'dsa-sorting',
@@ -189,6 +234,17 @@ export const LABS_CATALOG: LabMeta[] = [
     summary: 'Nhập tập phụ thuộc hàm F để tính bao đóng X⁺ từng bước, tìm toàn bộ khóa ứng viên và kiểm tra 2NF/3NF/BCNF.',
     icon: Database,
   },
+  {
+    id: 'history-timeline',
+    title: 'Dòng thời gian Lịch sử Đảng & Tư tưởng Hồ Chí Minh (1911–nay)',
+    shortTitle: 'Timeline LSĐ & TTHCM',
+    courseId: 'lich-su-dang',
+    courseCode: 'HIS1001',
+    courseLabel: 'LSĐ & TTHCM',
+    group: 'humanities',
+    summary: 'Tra cứu trực quan các mốc lịch sử trọng đại theo 4 giai đoạn: bối cảnh, đường lối, ý nghĩa và tư tưởng Hồ Chí Minh.',
+    icon: History,
+  },
 ];
 
 export function LabsHub({
@@ -208,7 +264,7 @@ export function LabsHub({
   onOpenNote: (courseId: string, noteId: string) => void;
   onBackHome: () => void;
 }) {
-  const [groupFilter, setGroupFilter] = useState<'all' | 'math' | 'physics' | 'cs'>('all');
+  const [groupFilter, setGroupFilter] = useState<'all' | 'math' | 'physics' | 'cs' | 'humanities'>('all');
 
   const resolvedLabId: LabId = useMemo(() => {
     if (initialLabId && LABS_CATALOG.some((l) => l.id === initialLabId)) {
@@ -264,11 +320,12 @@ export function LabsHub({
         <div className="flex flex-wrap items-center gap-1.5">
           {(
             [
-              ['all', 'Tất cả (12)'],
-              ['math', 'Toán & XSTK (5)'],
+              ['all', 'Tất cả (16)'],
+              ['math', 'Toán & OLP (7)'],
               ['physics', 'Vật lý 1 & 2 (3)'],
-              ['cs', 'Khoa học máy tính (4)'],
-            ] as ['all' | 'math' | 'physics' | 'cs', string][]
+              ['cs', 'Khoa học máy tính (5)'],
+              ['humanities', 'LSĐ & TTHCM (1)'],
+            ] as ['all' | 'math' | 'physics' | 'cs' | 'humanities', string][]
           ).map(([g, lbl]) => (
             <button
               key={g}
@@ -348,13 +405,17 @@ export function LabsHub({
         {activeLab.id === 'linear-algebra' && <LinearAlgebraLab dark={dark} />}
         {activeLab.id === 'calculus-1' && <Calculus1Lab dark={dark} />}
         {activeLab.id === 'calculus-3d' && <Calculus3DLab dark={dark} />}
+        {activeLab.id === 'discrete-graph' && <DiscreteGraphLab dark={dark} />}
+        {activeLab.id === 'olympic-cobweb' && <OlympicCobwebLab dark={dark} />}
         {activeLab.id === 'electric-field' && <ElectricFieldLab dark={dark} />}
         {activeLab.id === 'rlc-circuit' && <RLCCircuitLab dark={dark} />}
         {activeLab.id === 'oscillation' && <OscillationLab dark={dark} />}
+        {activeLab.id === 'recursion-stack' && <RecursionStackLab dark={dark} />}
         {activeLab.id === 'dsa-sorting' && <DSASortingLab dark={dark} />}
         {activeLab.id === 'ai-pathfinding' && <AIPathfindingLab dark={dark} />}
         {activeLab.id === 'network-tcp' && <NetworkTCPLab dark={dark} />}
         {activeLab.id === 'database-fd' && <DatabaseFDLab />}
+        {activeLab.id === 'history-timeline' && <HistoryTimelineLab />}
       </section>
     </div>
   );

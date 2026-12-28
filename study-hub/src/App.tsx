@@ -33,10 +33,17 @@ const COURSES_WITH_LABS: Record<string, string> = {
   'giai-tich-2': 'calculus-3d',
   'dai-so-tuyen-tinh': 'linear-algebra',
   'giai-tich-1': 'calculus-1',
+  'toan-roi-rac': 'discrete-graph',
+  'toan-olympic': 'olympic-cobweb',
+  'tu-duy-tinh-toan': 'recursion-stack',
+  'nhap-mon-lap-trinh': 'recursion-stack',
+  'lap-trinh-nang-cao': 'recursion-stack',
   'ctdl-giai-thuat': 'dsa-sorting',
   'tri-tue-nhan-tao': 'ai-pathfinding',
   'mang-may-tinh': 'network-tcp',
   'co-so-du-lieu': 'database-fd',
+  'lich-su-dang': 'history-timeline',
+  'tu-tuong-ho-chi-minh': 'history-timeline',
 };
 
 type RouteView =
@@ -456,7 +463,7 @@ export function App() {
                     className="inline-flex items-center gap-2 px-4 py-2 rounded-md border border-[var(--border-strong)] bg-[var(--bg-elevated)] hover:border-[var(--accent-border)] text-xs sm:text-sm font-medium text-[var(--text-primary)] cursor-pointer transition-colors"
                   >
                     <FlaskConical className="w-4 h-4 text-[var(--cyan)]" />
-                    Mô phỏng tương tác (12)
+                    Mô phỏng tương tác (16)
                   </button>
                 </div>
               </div>
