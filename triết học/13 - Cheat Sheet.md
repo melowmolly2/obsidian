@@ -20,16 +20,17 @@ aliases:
 ## PHẦN I — KHÁI LUẬN, SỰ RA ĐỜI & CHỨC NĂNG TRIẾT HỌC MÁC – LÊNIN
 
 ### 1. Khái luận về Triết học (Bài 01)
+- **Thuật ngữ & Đối tượng theo thời kỳ:** *Triết* (Trung Quốc — trí tuệ) · *Dar'sana* (Ấn Độ — chiêm ngưỡng) · *Philosophia* (Hy Lạp — yêu mến sự thông thái). Đối tượng: Cổ đại (*"khoa học của mọi khoa học"*) → Trung cổ (*"nữ tì của thần học"*) → Cận đại (khoa học cụ thể tách dần) → Mác – Lênin (quy luật chung nhất).
 - **Nguồn gốc ra đời (TK VIII – VI TCN, cả Đông & Tây):**
   - *Nguồn gốc nhận thức:* Tư duy con người đạt trình độ **trừu tượng hóa, khái quát hóa** cao.
   - *Nguồn gốc xã hội:* Phân công lao động trí óc tách khỏi lao động chân tay; xã hội phân chia giai cấp (gắn với chế độ tư hữu).
-- **3 hình thức cơ bản của Thế giới quan:** Huyền thoại → Tôn giáo → **Triết học** (*hạt nhân lý luận* của thế giới quan vì dùng hệ thống khái niệm, phạm trù, quy luật có tính lý luận cao).
+- **Thế giới quan:** Cấu trúc gồm **Tri thức** *(cơ sở)* · **Niềm tin** *(động lực)* · **Lý tưởng** *(đỉnh cao)*. **3 hình thức lịch sử:** Huyền thoại → Tôn giáo → **Triết học** (*hạt nhân lý luận* của thế giới quan vì dùng hệ thống khái niệm, phạm trù, quy luật có tính lý luận cao).
 - **Vấn đề cơ bản của Triết học** (*Ph. Ăngghen*): Mối quan hệ giữa **tư duy và tồn tại** (ý thức và vật chất), gồm **2 mặt**:
 
 | Mặt | Câu hỏi cốt lõi | Các trường phái giải quyết |
 |---|---|---|
-| **Mặt 1 (Bản thể luận)** | Vật chất hay ý thức có trước, cái nào quyết định cái nào? | **Chủ nghĩa Duy vật** (vật chất có trước: chất phác cổ đại · siêu hình TK XVII–XVIII · biện chứng) vs **Chủ nghĩa Duy tâm** (ý thức có trước: chủ quan · khách quan). Ngoài ra có **Nhất nguyên luận** (1 bản nguyên) và **Nhị nguyên luận** (2 bản nguyên độc lập, rốt cuộc ngả về duy tâm). |
-| **Mặt 2 (Nhận thức luận)** | Con người có khả năng nhận thức được thế giới hay không? | **Khả tri luận** (nhận thức được — gồm đa số DV và DT) vs **Bất khả tri luận** (không thể hoặc không thể nhận thức bản chất — Hume, Kant) · **Hoài nghi luận** (nghi ngờ tri thức). |
+| **Mặt 1 (Bản thể luận)** | Vật chất hay ý thức có trước, cái nào quyết định cái nào? | **Chủ nghĩa Duy vật** (vật chất có trước: chất phác cổ đại · siêu hình TK XVII–XVIII · biện chứng) vs **Chủ nghĩa Duy tâm** (ý thức có trước: *chủ quan* — Berkeley, Hume · *khách quan* — Plato, Hegel). Ngoài ra có **Nhất nguyên luận** (1 bản nguyên) và **Nhị nguyên luận** (*Descartes* — 2 bản nguyên độc lập, rốt cuộc ngả về duy tâm). |
+| **Mặt 2 (Nhận thức luận)** | Con người có khả năng nhận thức được thế giới hay không? | **Khả tri luận** (nhận thức được — gồm đa số DV và DT) vs **Bất khả tri luận** (không thể nhận thức bản chất — *T.H. Huxley* đặt tên, *Hume*, *Kant* với *"vật tự nó"*) · **Hoài nghi luận** (nghi ngờ tri thức). |
 
 - **3 hình thức của Phép biện chứng trong lịch sử:**
   1. Phép biện chứng **tự phát thời cổ đại** (trực giác, chưa có cơ sở khoa học).
@@ -41,7 +42,7 @@ aliases:
 - **3 nguồn gốc lý luận trực tiếp:**
   1. **Triết học cổ điển Đức:** Kế thừa *hạt nhân hợp lý* (phép biện chứng) của **Hegel** và chủ nghĩa duy vật nhân bản của **Feuerbach**.
   2. **Kinh tế chính trị cổ điển Anh:** A. Smith, D. Ricardo (lý luận giá trị lao động).
-  3. **Chủ nghĩa xã hội không tưởng Pháp:** Saint-Simon, Fourier, R. Owen.
+  3. **Chủ nghĩa xã hội không tưởng Pháp:** Saint-Simon, Fourier, R. Owen. *(Bẫy trắc nghiệm: Triết học Khai sáng Pháp **KHÔNG** phải 1 trong 3 nguồn gốc lý luận trực tiếp).*
 - **3 phát minh lớn của Khoa học tự nhiên (nửa đầu TK XIX):** Định luật bảo toàn và chuyển hóa năng lượng · Học thuyết tế bào · Học thuyết tiến hóa của Darwin.
 - **Thực chất cuộc cách mạng trong triết học của Mác – Ăngghen:**
   - Thống nhất chủ nghĩa duy vật với phép biện chứng thành **CNDV biện chứng**.
@@ -63,7 +64,8 @@ aliases:
 ## PHẦN II — CHỦ NGHĨA DUY VẬT BIỆN CHỨNG
 
 ### 1. Vật chất & Phương thức tồn tại của Vật chất (Bài 03)
-- **Định nghĩa vật chất của V.I. Lênin** (*Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán*, 1909):
+- **Khủng hoảng vật lý học cuối TK XIX – đầu TK XX:** Tia X (**Rơnghen**, 1895) · Phóng xạ (**Béccơren**, 1896) · Điện tử (**Tômxơn**, 1897) · Khối lượng biến đổi (**Kaufman**, 1901) · Thuyết tương đối (**Einstein**, 1905) → Lênin chỉ ra: *không phải vật chất tiêu tan, mà giới hạn hiểu biết trước đây về vật chất tiêu tan*.
+- **Định nghĩa vật chất của V.I. Lênin** (*Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán*, 1909; phương pháp đặc biệt: **đối lập vật chất với ý thức** trên bình diện nhận thức luận):
   > *"Vật chất là một phạm trù triết học dùng để chỉ thực tại khách quan được đem lại cho con người trong cảm giác, được cảm giác của chúng ta chép lại, chụp lại, phản ánh, và tồn tại không lệ thuộc vào cảm giác."*
 - **3 nội dung cốt lõi:** (1) Thuộc tính cơ bản nhất là **thực tại khách quan** (tồn tại ngoài & độc lập với ý thức); (2) Tác động trực tiếp/gián tiếp vào giác quan gây cảm giác; (3) Ý thức chỉ là sự phản ánh vật chất → khẳng định con người **nhận thức được thế giới**.
 - **Phương thức tồn tại của vật chất:**
@@ -75,7 +77,7 @@ aliases:
 
 ### 2. Ý thức & Quan hệ biện chứng Vật chất – Ý thức (Bài 03)
 - **Nguồn gốc của Ý thức:**
-  - *Nguồn gốc tự nhiên (điều kiện cần):* **Bộ óc người** (vật chất tổ chức cao nhất) + **thế giới khách quan** tác động lên bộ óc gây nên hiện tượng phản ánh.
+  - *Nguồn gốc tự nhiên (điều kiện cần):* **Bộ óc người** (vật chất tổ chức cao nhất) + **thế giới khách quan** tác động lên bộ óc qua thuộc tính **phản ánh** (*các bậc:* vật lý–hóa học [vô sinh] → sinh học [*kích thích* ở thực vật → *cảm ứng/phản xạ* ở ĐV có hệ TK → *tâm lý ĐV* ở ĐV bậc cao] → **phản ánh ý thức** [chỉ có ở người]).
   - *Nguồn gốc xã hội (điều kiện đủ, quyết định trực tiếp):* **Lao động** (cải tạo tự nhiên, hoàn thiện bộ óc & giác quan) + **Ngôn ngữ** (*"vỏ vật chất của tư duy"*, phương tiện giao tiếp & khái quát hóa).
 - **Bản chất của Ý thức:** Là hình ảnh **chủ quan** của thế giới **khách quan**; là sự phản ánh **tích cực, năng động, sáng tạo** gắn với thực tiễn xã hội; mang bản chất xã hội.
 - **Kết cấu của Ý thức:**
@@ -97,7 +99,7 @@ aliases:
 #### Ba Quy luật cơ bản
 | Quy luật | Vai trò | Khái niệm & Cơ chế cốt lõi | Ý nghĩa phương pháp luận |
 |---|---|---|---|
-| **Lượng – Chất** | Chỉ ra **cách thức** vận động, phát triển | **Chất** (tính quy định khách quan làm nó là nó) · **Lượng** (quy mô, tốc độ, trình độ). Trong khoảng **Độ**, lượng đổi chưa làm chất đổi; đến **Điểm nút** diễn ra **Bước nhảy** → chất mới ra đời và tác động ngược lại lượng. | Tích lũy đủ về lượng rồi mới thực hiện bước nhảy. Chống **tả khuynh** (nóng vội, đốt cháy giai đoạn) và **hữu khuynh** (bảo thủ, không dám thực hiện bước nhảy khi đã chín muồi). |
+| **Lượng – Chất** | Chỉ ra **cách thức** vận động, phát triển | **Chất** (tính quy định khách quan làm nó là nó) · **Lượng** (quy mô, tốc độ, trình độ). Trong khoảng **Độ**, lượng đổi chưa làm chất đổi; đến **Điểm nút** diễn ra **Bước nhảy** *(quy mô: Toàn bộ / Cục bộ; nhịp điệu: Tức thời [đột biến] / Dần dần)* → chất mới ra đời và tác động ngược lại lượng. | Tích lũy đủ về lượng rồi mới thực hiện bước nhảy. Chống **tả khuynh** (nóng vội, đốt cháy giai đoạn) và **hữu khuynh** (bảo thủ, không dám thực hiện bước nhảy khi đã chín muồi). |
 | **Thống nhất & Đấu tranh các mặt đối lập (Mâu thuẫn)** | **Hạt nhân** của PBCDV — chỉ ra **nguồn gốc, động lực** | Hai mặt đối lập vừa **thống nhất** (nương tựa, tương đối) vừa **đấu tranh** (bài trừ, tuyệt đối). Mâu thuẫn phát triển đến đỉnh điểm được giải quyết → sự vật mới ra đời. *Phân loại:* Bên trong/bên ngoài · Cơ bản/không cơ bản · Chủ yếu/thứ yếu · Đối kháng/không đối kháng. | Tôn trọng mâu thuẫn khách quan, phân tích cụ thể từng loại mâu thuẫn để giải quyết đúng cách (đấu tranh, không điều hòa mâu thuẫn đối kháng). |
 | **Phủ định của phủ định** | Chỉ ra **khuynh hướng** phát triển (**đường xoáy ốc**) | **Phủ định biện chứng** có 4 tính chất: khách quan, **kế thừa** (giữ hạt nhân hợp lý), phổ biến, đa dạng (khác *phủ định siêu hình* xóa sạch). Sau ít nhất 2 lần phủ định, sự vật dường như quay lại điểm xuất phát nhưng ở **trình độ cao hơn**. | Phát triển không đi theo đường thẳng mà quanh co theo đường xoáy ốc; biết **kế thừa có chọn lọc** (tránh phủ định sạch trơn và bảo thủ nguyên xi). |
 
@@ -105,7 +107,7 @@ aliases:
 | # | Cặp phạm trù | Khái niệm cốt lõi | Quan hệ biện chứng & Ý nghĩa PPL |
 |---|---|---|---|
 | 1 | **Cái riêng – Cái chung** *(và Cái đơn nhất)* | *Cái riêng:* 1 sự vật cụ thể. *Cái chung:* mặt/thuộc tính lặp lại ở nhiều cái riêng. *Cái đơn nhất:* chỉ có ở 1 cái riêng. | Cái chung chỉ tồn tại **trong** cái riêng; cái riêng phong phú hơn cái chung, cái chung sâu sắc hơn; cái đơn nhất và cái chung có thể chuyển hóa. → *Tìm cái chung qua cái riêng; áp dụng cái chung phải cá biệt hóa theo hoàn cảnh cụ thể.* |
-| 2 | **Nguyên nhân – Kết quả** | *Nguyên nhân:* sự tác động lẫn nhau gây biến đổi. *Kết quả:* biến đổi do tác động đó tạo ra. *(Khác "nguyên cớ" và "điều kiện")* | Nguyên nhân có trước kết quả; 1 nguyên nhân có thể sinh nhiều kết quả và ngược lại; kết quả tác động trở lại nguyên nhân. → *Muốn xóa/tạo kết quả phải tác động vào nguyên nhân; phân biệt nguyên nhân chủ yếu – thứ yếu.* |
+| 2 | **Nguyên nhân – Kết quả** | *Nguyên nhân:* sự tác động lẫn nhau gây biến đổi. *Kết quả:* biến đổi do tác động đó tạo ra. *(Phân biệt: **Nguyên cớ** = cớ bề ngoài kích hoạt, không bản chất; **Điều kiện** = môi trường hỗ trợ, không tự sinh kết quả)* | Nguyên nhân có trước kết quả; 1 nguyên nhân có thể sinh nhiều kết quả và ngược lại; kết quả tác động trở lại nguyên nhân. → *Muốn xóa/tạo kết quả phải tác động vào nguyên nhân; phân biệt nguyên nhân chủ yếu – thứ yếu.* |
 | 3 | **Tất nhiên – Ngẫu nhiên** | *Tất nhiên:* do bản chất/nguyên nhân bên trong quyết định, nhất định xảy ra. *Ngẫu nhiên:* do nguyên nhân bên ngoài, có thể xảy ra hoặc không. | Tất nhiên vạch đường đi cho mình **xuyên qua vô số cái ngẫu nhiên**; chúng có thể chuyển hóa trong những mối quan hệ khác nhau. → *Căn cứ vào cái tất nhiên làm phương hướng chính, nhưng luôn có phương án dự phòng cho cái ngẫu nhiên.* |
 | 4 | **Nội dung – Hình thức** | *Nội dung:* tổng thể các yếu tố, quá trình cấu thành sự vật. *Hình thức:* phương thức tồn tại và biểu hiện của nội dung. | Nội dung năng động hơn và **quyết định** hình thức; hình thức tác động trở lại (phù hợp → thúc đẩy, không phù hợp → kìm hãm); 1 nội dung có thể có nhiều hình thức. → *Chú trọng nội dung trước, đồng thời chủ động đổi mới hình thức phù hợp.* |
 | 5 | **Bản chất – Hiện tượng** | *Bản chất:* tổng thể các mối liên hệ tất nhiên, ổn định bên trong. *Hiện tượng:* sự biểu hiện ra bên ngoài của bản chất. | Bản chất luôn bộc lộ qua hiện tượng, hiện tượng bao giờ cũng biểu hiện bản chất (nhưng có thể *xuyên tạc* ở hiện tượng giả); bản chất sâu sắc, ổn định hơn. → *Không dừng ở hiện tượng bề ngoài mà phải phân tích nhiều hiện tượng để tìm ra bản chất.* |
@@ -119,7 +121,7 @@ aliases:
 - **Con đường biện chứng của nhận thức (V.I. Lênin):**
   $$\text{Trực quan sinh động (Cảm tính)} \longrightarrow \text{Tư duy trừu tượng (Lý tính)} \longrightarrow \text{Thực tiễn}$$
   - *Nhận thức cảm tính (trực tiếp, bề ngoài):* **Cảm giác** (từng thuộc tính riêng lẻ) → **Tri giác** (hình ảnh toàn vẹn trực tiếp) → **Biểu tượng** (hình ảnh lưu giữ trong trí nhớ khi vật không còn tác động trực tiếp).
-  - *Nhận thức lý tính (gián tiếp, bản chất):* **Khái niệm** → **Phán đoán** → **Suy luận**.
+  - *Nhận thức lý tính (gián tiếp, bản chất):* **Khái niệm** → **Phán đoán** → **Suy luận**. *(Chống **chủ nghĩa duy cảm** [tuyệt đối hóa cảm tính], **chủ nghĩa duy lý** [tuyệt đối hóa lý tính], **bệnh kinh nghiệm** và **bệnh giáo điều**).*
 - **Chân lý:** Tri thức phù hợp với hiện thực khách quan và đã được thực tiễn kiểm nghiệm. *4 tính chất:* **Khách quan** · **Tương đối** · **Tuyệt đối** · **Cụ thể** (không có chân lý trừu tượng).
 
 ---
@@ -143,8 +145,8 @@ $$\text{CSHT} \xrightleftharpoons[\text{tác động lại}]{\text{quyết đị
 ### 2. Giai cấp, Dân tộc, Nhà nước & Cách mạng Xã hội (Bài 09)
 - **Giai cấp** (*Lênin — Sáng kiến vĩ đại, 1919*): Tập đoàn người to lớn khác nhau về địa vị trong hệ thống sản xuất, **quan hệ sở hữu đối với TLSX** (*đặc trưng cơ bản, quyết định nhất*), vai trò tổ chức lao động và cách thức/quy mô hưởng thụ của cải.
   - *Nguồn gốc:* Sâu xa = sự phát triển của LLSX tạo ra của cải dư thừa; Trực tiếp = **chế độ tư hữu về TLSX**.
-  - *Đấu tranh giai cấp:* Động lực **trực tiếp, quan trọng** của lịch sử xã hội có giai cấp (đỉnh cao là cách mạng xã hội).
-- **Dân tộc:** Cộng đồng người ổn định với **5 đặc trưng cơ bản**: (1) Lãnh thổ chung; (2) Đời sống kinh tế chung; (3) Ngôn ngữ chung; (4) Văn hóa và tâm lý chung; (5) Nhà nước và pháp luật thống nhất.
+  - *Đấu tranh giai cấp:* Động lực **trực tiếp, quan trọng** của lịch sử xã hội có giai cấp (đỉnh cao là cách mạng xã hội). *3 hình thức của GCVS khi chưa có chính quyền:* Kinh tế · Tư tưởng · **Chính trị** *(hình thức cao nhất)*.
+- **Dân tộc:** Chuỗi cộng đồng lịch sử: **Thị tộc → Bộ lạc → Bộ tộc → Dân tộc**. Cộng đồng người ổn định với **5 đặc trưng cơ bản**: (1) Lãnh thổ chung; (2) Đời sống kinh tế chung; (3) Ngôn ngữ chung; (4) Văn hóa và tâm lý chung; (5) Nhà nước và pháp luật thống nhất.
   - *Đặc thù hình thành:* Châu Âu gắn với sự hình thành CNTB; **Việt Nam** hình thành rất sớm từ nhu cầu *trị thủy, chống giặc ngoại xâm* và giao lưu kinh tế–văn hóa (trước khi có CNTB).
   - *Quan hệ Giai cấp – Dân tộc – Nhân loại:* Giai cấp quyết định khuynh hướng phát triển dân tộc; giải phóng dân tộc là tiền đề giải phóng giai cấp; lợi ích giai cấp vô sản thống nhất với lợi ích dân tộc và nhân loại tiến bộ.
 - **Nhà nước:** Ra đời khi mâu thuẫn giai cấp không thể điều hòa; bản chất là **công cụ chuyên chính của giai cấp thống trị về kinh tế**.
@@ -152,6 +154,7 @@ $$\text{CSHT} \xrightleftharpoons[\text{tác động lại}]{\text{quyết đị
   - *Chức năng:* Thống trị chính trị (*cơ bản nhất*) & xã hội; đối nội (*quyết định*) & đối ngoại.
   - *4 kiểu nhà nước lịch sử:* Chủ nô · Phong kiến · Tư sản · **Vô sản (XHCN — nhà nước "nửa nhà nước", của dân, do dân, vì dân)**.
 - **Cách mạng xã hội (CMXH):** Bước chuyển biến căn bản về chất toàn bộ đời sống xã hội từ hình thái KT–XH thấp lên cao.
+  - *Phân biệt dễ nhầm:* **Tiến hóa XH** (biến đổi dần trong khuôn khổ chế độ cũ) · **Cải cách XH** (thay đổi cục bộ từ trên xuống, không đổi chế độ) · **Đảo chính** (nhóm nhỏ dùng vũ lực đổi phe cầm quyền, không đổi chế độ).
   - *Nguồn gốc:* Sâu xa = mâu thuẫn giữa LLSX phát triển với QHSX lỗi thời; Trực tiếp = đấu tranh giai cấp.
   - *Điều kiện thắng lợi:* **Điều kiện khách quan** (tình thế cách mạng: giai cấp thống trị không thể thống trị như cũ, quần chúng không chịu sống như cũ, tính tích cực quần chúng tăng vọt) + **Nhân tố chủ quan** (giác ngộ, tổ chức, có chính đảng tiền phong) + chớp đúng **Thời cơ cách mạng**.
 
