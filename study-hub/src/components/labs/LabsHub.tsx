@@ -5,7 +5,13 @@ import {
   BarChart3,
   BookOpen,
   Box,
+  Compass,
+  Database,
   FlaskConical,
+  Grid3x3,
+  Network,
+  Sigma,
+  SlidersHorizontal,
   TrendingUp,
   Waves,
   Zap,
@@ -17,6 +23,12 @@ import { ElectricFieldLab } from './ElectricFieldLab';
 import { RLCCircuitLab } from './RLCCircuitLab';
 import { OscillationLab } from './OscillationLab';
 import { Calculus3DLab } from './Calculus3DLab';
+import { LinearAlgebraLab } from './LinearAlgebraLab';
+import { Calculus1Lab } from './Calculus1Lab';
+import { DSASortingLab } from './DSASortingLab';
+import { AIPathfindingLab } from './AIPathfindingLab';
+import { NetworkTCPLab } from './NetworkTCPLab';
+import { DatabaseFDLab } from './DatabaseFDLab';
 
 export type LabId =
   | 'probability-clt'
@@ -24,7 +36,13 @@ export type LabId =
   | 'electric-field'
   | 'rlc-circuit'
   | 'oscillation'
-  | 'calculus-3d';
+  | 'calculus-3d'
+  | 'linear-algebra'
+  | 'calculus-1'
+  | 'dsa-sorting'
+  | 'ai-pathfinding'
+  | 'network-tcp'
+  | 'database-fd';
 
 export interface LabMeta {
   id: LabId;
@@ -33,6 +51,7 @@ export interface LabMeta {
   courseId: string;
   courseCode: string;
   courseLabel: string;
+  group: 'math' | 'physics' | 'cs';
   summary: string;
   icon: typeof Activity;
 }
@@ -45,6 +64,7 @@ export const LABS_CATALOG: LabMeta[] = [
     courseId: 'xac-suat-thong-ke',
     courseCode: 'MAT1052',
     courseLabel: 'Xác suất thống kê',
+    group: 'math',
     summary: 'Trực quan hóa phân phối Chuẩn, Nhị thức, Poisson, Student t và mô phỏng lấy mẫu lặp Monte Carlo.',
     icon: BarChart3,
   },
@@ -55,8 +75,42 @@ export const LABS_CATALOG: LabMeta[] = [
     courseId: 'xac-suat-thong-ke',
     courseCode: 'MAT1052',
     courseLabel: 'Xác suất thống kê',
+    group: 'math',
     summary: 'Thêm/kéo điểm dữ liệu trực tiếp để xem đường hồi quy, phần dư, bình phương sai số và độ nhạy với outlier.',
     icon: TrendingUp,
+  },
+  {
+    id: 'linear-algebra',
+    title: 'Biến đổi tuyến tính 2D, Định thức & Vector riêng',
+    shortTitle: 'Biến đổi tuyến tính',
+    courseId: 'dai-so-tuyen-tinh',
+    courseCode: 'MAT1093',
+    courseLabel: 'Đại số tuyến tính',
+    group: 'math',
+    summary: 'Kéo trực tiếp vector cơ sở î′, ĵ′ trên lưới để xem không gian biến dạng, diện tích det(A) và đường phương trị riêng.',
+    icon: Grid3x3,
+  },
+  {
+    id: 'calculus-1',
+    title: 'Khai triển Taylor / Maclaurin & Tổng Riemann',
+    shortTitle: 'Taylor & Riemann',
+    courseId: 'giai-tich-1',
+    courseCode: 'MAT1041',
+    courseLabel: 'Giải tích 1',
+    group: 'math',
+    summary: 'Kéo bậc đa thức Taylor ôm sát hàm gốc và so sánh tổng Riemann Trái/Phải/Giữa/Hình thang với tích phân chính xác.',
+    icon: Sigma,
+  },
+  {
+    id: 'calculus-3d',
+    title: 'Mặt 3D z = f(x, y), Đường đồng mức & Gradient',
+    shortTitle: 'Mặt 3D & Gradient',
+    courseId: 'giai-tich-2',
+    courseCode: 'MAT1042',
+    courseLabel: 'Giải tích 2',
+    group: 'math',
+    summary: 'Xoay mặt bậc hai 3D bằng chuột, kéo điểm (x₀, y₀) trên bản đồ đồng mức để xem vector gradient ∇f và mặt tiếp diện.',
+    icon: Box,
   },
   {
     id: 'electric-field',
@@ -65,6 +119,7 @@ export const LABS_CATALOG: LabMeta[] = [
     courseId: 'vat-ly-dai-cuong',
     courseCode: 'PHY1100',
     courseLabel: 'Vật lý đại cương 2',
+    group: 'physics',
     summary: 'Đặt/kéo điện tích +q/−q tự do, vẽ lưới vector E, đường sức điện, đường đẳng thế và thả hạt thử.',
     icon: Zap,
   },
@@ -75,6 +130,7 @@ export const LABS_CATALOG: LabMeta[] = [
     courseId: 'vat-ly-dai-cuong',
     courseCode: 'PHY1100',
     courseLabel: 'Vật lý đại cương 2',
+    group: 'physics',
     summary: 'Chỉnh R, L, C, f để theo dõi dạng sóng u(t)/i(t), giản đồ vector Fresnel và đường cong cộng hưởng I₀(f).',
     icon: Waves,
   },
@@ -85,18 +141,53 @@ export const LABS_CATALOG: LabMeta[] = [
     courseId: 'vat-ly-dai-cuong',
     courseCode: 'PHY1100',
     courseLabel: 'Vật lý đại cương 1',
+    group: 'physics',
     summary: 'Mô phỏng con lắc lò xo theo phương trình vi phân bậc 2 bằng RK4 kèm đồ thị x(t) và quỹ đạo pha (x, v).',
     icon: Activity,
   },
   {
-    id: 'calculus-3d',
-    title: 'Mặt 3D z = f(x, y), Đường đồng mức & Gradient',
-    shortTitle: 'Mặt 3D & Gradient',
-    courseId: 'giai-tich-2',
-    courseCode: 'MAT1042',
-    courseLabel: 'Giải tích 2',
-    summary: 'Xoay mặt bậc hai 3D bằng chuột, kéo điểm (x₀, y₀) trên bản đồ đồng mức để xem vector gradient ∇f và mặt tiếp diện.',
-    icon: Box,
+    id: 'dsa-sorting',
+    title: 'Trực quan hóa thuật toán Sắp xếp (Quick / Merge / Heap)',
+    shortTitle: 'Sắp xếp DSA',
+    courseId: 'ctdl-giai-thuat',
+    courseCode: 'INT2210',
+    courseLabel: 'CTDL & Giải thuật',
+    group: 'cs',
+    summary: 'Chạy từng bước QuickSort, MergeSort, HeapSort, InsertionSort, BubbleSort và so sánh số phép so sánh/hoán đổi.',
+    icon: SlidersHorizontal,
+  },
+  {
+    id: 'ai-pathfinding',
+    title: 'Tìm đường trên lưới: A*, BFS, DFS & Dijkstra',
+    shortTitle: 'Tìm đường A* / BFS',
+    courseId: 'tri-tue-nhan-tao',
+    courseCode: 'INT3401',
+    courseLabel: 'Trí tuệ nhân tạo',
+    group: 'cs',
+    summary: 'Vẽ tường chắn trên lưới và quan sát số nút mở rộng cùng đường đi ngắn nhất giữa A*, BFS, Dijkstra và DFS.',
+    icon: Compass,
+  },
+  {
+    id: 'network-tcp',
+    title: 'Kiểm soát tắc nghẽn TCP (Tahoe vs Reno)',
+    shortTitle: 'TCP cwnd / AIMD',
+    courseId: 'mang-may-tinh',
+    courseCode: 'INT2213',
+    courseLabel: 'Mạng máy tính',
+    group: 'cs',
+    summary: 'Mô phỏng Slow Start → AIMD theo từng RTT và bơm trực tiếp sự kiện 3 Dup ACKs / Timeout để so sánh Reno và Tahoe.',
+    icon: Network,
+  },
+  {
+    id: 'database-fd',
+    title: 'Bao đóng thuộc tính X⁺, Khóa ứng viên & Chuẩn hóa BCNF',
+    shortTitle: 'Bao đóng & BCNF',
+    courseId: 'co-so-du-lieu',
+    courseCode: 'INT2211',
+    courseLabel: 'Cơ sở dữ liệu',
+    group: 'cs',
+    summary: 'Nhập tập phụ thuộc hàm F để tính bao đóng X⁺ từng bước, tìm toàn bộ khóa ứng viên và kiểm tra 2NF/3NF/BCNF.',
+    icon: Database,
   },
 ];
 
@@ -117,27 +208,27 @@ export function LabsHub({
   onOpenNote: (courseId: string, noteId: string) => void;
   onBackHome: () => void;
 }) {
-  const [courseFilter, setCourseFilter] = useState<string>(initialCourseId || 'all');
+  const [groupFilter, setGroupFilter] = useState<'all' | 'math' | 'physics' | 'cs'>('all');
 
   const resolvedLabId: LabId = useMemo(() => {
     if (initialLabId && LABS_CATALOG.some((l) => l.id === initialLabId)) {
       return initialLabId as LabId;
     }
-    if (courseFilter !== 'all') {
-      const match = LABS_CATALOG.find((l) => l.courseId === courseFilter);
+    if (initialCourseId) {
+      const match = LABS_CATALOG.find((l) => l.courseId === initialCourseId);
       if (match) return match.id;
     }
     return LABS_CATALOG[0].id;
-  }, [initialLabId, courseFilter]);
+  }, [initialLabId, initialCourseId]);
 
   const activeLab = LABS_CATALOG.find((l) => l.id === resolvedLabId) || LABS_CATALOG[0];
 
   const visibleLabs = useMemo(
     () =>
-      courseFilter === 'all'
+      groupFilter === 'all'
         ? LABS_CATALOG
-        : LABS_CATALOG.filter((l) => l.courseId === courseFilter),
-    [courseFilter]
+        : LABS_CATALOG.filter((l) => l.group === groupFilter),
+    [groupFilter]
   );
 
   const activeCourse = useMemo(
@@ -165,31 +256,31 @@ export function LabsHub({
             </span>
           </div>
           <h1 className="font-editorial text-xl sm:text-2xl font-bold text-[var(--text-primary)]">
-            Phòng thí nghiệm mô phỏng
+            Phòng thí nghiệm mô phỏng ({LABS_CATALOG.length})
           </h1>
         </div>
 
-        {/* Course filter chips */}
+        {/* Group filter chips */}
         <div className="flex flex-wrap items-center gap-1.5">
           {(
             [
-              ['all', 'Tất cả (6)'],
-              ['xac-suat-thong-ke', 'Xác suất thống kê (2)'],
-              ['vat-ly-dai-cuong', 'Vật lý đại cương (3)'],
-              ['giai-tich-2', 'Giải tích 2 (1)'],
-            ] as [string, string][]
-          ).map(([cid, lbl]) => (
+              ['all', 'Tất cả (12)'],
+              ['math', 'Toán & XSTK (5)'],
+              ['physics', 'Vật lý 1 & 2 (3)'],
+              ['cs', 'Khoa học máy tính (4)'],
+            ] as ['all' | 'math' | 'physics' | 'cs', string][]
+          ).map(([g, lbl]) => (
             <button
-              key={cid}
+              key={g}
               onClick={() => {
-                setCourseFilter(cid);
-                if (cid !== 'all') {
-                  const first = LABS_CATALOG.find((l) => l.courseId === cid);
+                setGroupFilter(g);
+                if (g !== 'all') {
+                  const first = LABS_CATALOG.find((l) => l.group === g);
                   if (first) onSelectLab(first.id);
                 }
               }}
               className={`px-2.5 py-1.5 rounded-md text-xs font-mono border cursor-pointer transition-colors ${
-                courseFilter === cid
+                groupFilter === g
                   ? 'bg-[var(--accent-soft)] text-[var(--accent)] border-[var(--accent-border)] font-semibold'
                   : 'bg-[var(--bg-surface)] text-[var(--text-secondary)] border-[var(--border-subtle)] hover:border-[var(--border-strong)]'
               }`}
@@ -201,7 +292,7 @@ export function LabsHub({
       </div>
 
       {/* Lab selector grid */}
-      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-2.5 mb-6">
+      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-2.5 mb-6">
         {visibleLabs.map((lab) => {
           const Icon = lab.icon;
           const isActive = lab.id === activeLab.id;
@@ -254,10 +345,16 @@ export function LabsHub({
 
         {activeLab.id === 'probability-clt' && <ProbabilityLab dark={dark} />}
         {activeLab.id === 'linear-regression' && <RegressionLab dark={dark} />}
+        {activeLab.id === 'linear-algebra' && <LinearAlgebraLab dark={dark} />}
+        {activeLab.id === 'calculus-1' && <Calculus1Lab dark={dark} />}
+        {activeLab.id === 'calculus-3d' && <Calculus3DLab dark={dark} />}
         {activeLab.id === 'electric-field' && <ElectricFieldLab dark={dark} />}
         {activeLab.id === 'rlc-circuit' && <RLCCircuitLab dark={dark} />}
         {activeLab.id === 'oscillation' && <OscillationLab dark={dark} />}
-        {activeLab.id === 'calculus-3d' && <Calculus3DLab dark={dark} />}
+        {activeLab.id === 'dsa-sorting' && <DSASortingLab dark={dark} />}
+        {activeLab.id === 'ai-pathfinding' && <AIPathfindingLab dark={dark} />}
+        {activeLab.id === 'network-tcp' && <NetworkTCPLab dark={dark} />}
+        {activeLab.id === 'database-fd' && <DatabaseFDLab />}
       </section>
     </div>
   );
