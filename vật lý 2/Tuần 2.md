@@ -95,6 +95,7 @@ Một số công thức đi kèm:
 - **Nối tiếp:** $\dfrac{1}{C_{td}}=\sum\dfrac{1}{C_i}$. Điện tích **bằng nhau**, hiệu điện thế **chia ra**: $V=\sum V_i$.
 - **Song song:** $C_{td}=\sum C_i$. Hiệu điện thế **bằng nhau**, điện tích **chia ra**: $Q=\sum Q_i$.
 - Với mạch hỗn hợp (Bài 5, 6): rút gọn từng nhánh để tìm $C_{td}$, rồi đi ngược lại để tìm $Q$ và $V$ trên từng tụ.
+- **Chuyển điện tích giữa các tụ *(bổ sung từ tài liệu Tuần 2)*:** Khi một tụ đã nạp điện bị ngắt khỏi nguồn rồi nối song song với tụ khác, tổng điện tích của hệ cô lập được bảo toàn ($Q_1 + Q_2 = Q_1' + Q_2'$). Khi cân bằng, hai tụ có cùng hiệu điện thế $V' = \dfrac{Q_{\text{tổng}}}{C_1 + C_2}$. Năng lượng điện trường sau cân bằng thường **nhỏ hơn** ban đầu; phần chênh lệch chuyển thành nhiệt và bức xạ điện từ.
 
 ### 4. Năng lượng
 
@@ -131,6 +132,10 @@ Phân biệt hai trường hợp (rất hay ra thi):
 |Điện tích|$Q$ giữ nguyên|$Q\to KQ_0$|
 |Hiệu điện thế|$V\to V_0/K$|$V$ giữ nguyên|
 |Năng lượng|$U\to U_0/K$|$U\to KU_0$|
+
+- **Ý nghĩa vật lý của phần năng lượng chênh lệch *(rất hay hỏi thi — xem Đề 2 HK II 2025–2026)*:**
+  - *Ngắt nguồn (tụ cô lập, $Q = \text{const}$):* Năng lượng giảm còn $U_0/K$; phần năng lượng mất đi chuyển hóa thành **công cơ học** (điện trường hút tấm điện môi vào trong tụ) và/hoặc nhiệt.
+  - *Vẫn nối nguồn ($V = \text{const}$):* Năng lượng tăng lên $KU_0$; nguồn điện ngoài cấp thêm công $W_{\text{nguồn}} = \Delta Q\cdot V_0 = 2\Delta U$, một nửa tích thêm vào điện trường trong tụ, một nửa chuyển thành công cơ học hút điện môi/tỏa nhiệt.
 
 Cũng dùng cho cách thay đổi khoảng cách $d$ (Bài 8): vì $C\propto\dfrac1d$, giảm $d$ đi một nửa thì $C$ tăng gấp đôi.
 

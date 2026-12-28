@@ -8,7 +8,7 @@ course: Vật lý đại cương 2
 
 # Tổng hợp ôn thi cuối kỳ Vật lý 2 (Đủ 30 mục trọng tâm)
 
-> ← [[00 - Mục lục Vật lý 2]] | Tài liệu tra cứu nhanh theo đúng bảng giới hạn thi cuối kỳ: **18 mục Lý thuyết + 12 mục Bài tập** (bám sát Slide bài giảng & giáo trình Young & Freedman).
+> ← [[00 - Mục lục Vật lý 2]] | **Bộ đề thi & lời giải:** [[02 - Bộ đề thi & Lời giải mẫu]] | Tài liệu tra cứu nhanh theo đúng bảng giới hạn thi cuối kỳ: **18 mục Lý thuyết + 12 mục Bài tập** (bám sát Slide bài giảng & giáo trình Young & Freedman).
 
 ---
 
@@ -44,7 +44,7 @@ course: Vật lý đại cương 2
 | 26 | **13.4** | Tán sắc | **Lý thuyết** | [[Tuần 11]] |
 | 27 | **13.7** | Nguyên lý Huygens | **Lý thuyết** | [[Tuần 11]] |
 | 28 | **14.2** | Giao thoa hai nguồn ánh sáng | **Bài tập** | [[Tuần 11]] · [[Bài tập tuần 11]] |
-| 29 | **14.3** | Cường độ trong các vân giao thoa | **Bài tập** | [[Tuần 11]] · [[Bài tập tuần 11]] |
+| 29 | **14.3** | Cường độ trong các vân giao thoa | **Bài tập** | [[Tuần 11]] · [[Bài tập tuần 11]] · [[Tuần 12]] · [[Bài tập tuần 12]] |
 | 30 | **14.4** | Giao thoa trong bản mỏng | **Bài tập** | [[Tuần 11]] · [[Bài tập tuần 11]] |
 
 ---
@@ -94,6 +94,7 @@ course: Vật lý đại cương 2
 - **So sánh khi đưa điện môi vào tụ:**
   - *Ngắt nguồn ($Q=\text{const}$):* $C \to KC_0$, $V \to V_0/K$, $E \to E_0/K$, $U \to U_0/K$.
   - *Giữ nguồn ($V=\text{const}$):* $C \to KC_0$, $Q \to KQ_0$, $E = E_0$, $U \to KU_0$.
+- **Ý nghĩa vật lý phần năng lượng chênh lệch *(Đề 2 HK II 2025–2026)*:** Khi **ngắt nguồn**, năng lượng giảm còn $U_0/K$ chuyển thành công cơ học (điện trường hút tấm điện môi vào tụ) và/hoặc nhiệt. Khi **giữ nguồn**, năng lượng tăng lên $KU_0$ do nguồn ngoài cấp công $W_{\text{nguồn}} = \Delta Q\cdot V_0 = 2\Delta U$ (một nửa tích thêm vào điện trường, một nửa trao đổi công hút điện môi/tỏa nhiệt).
 
 ## 7.1. Từ trường
 - **Khái niệm:** Dạng vật chất tồn tại quanh **điện tích chuyển động (dòng điện)** và **nam châm**, tác dụng lực từ lên dòng điện/điện tích chuyển động/nam châm khác đặt trong nó. Đặc trưng bởi $\vec B$ (đơn vị Tesla: $1\ \mathrm{T} = 10^4\ \mathrm{G}$).
@@ -212,7 +213,8 @@ Dòng điện cảm ứng chỉ xuất hiện trong mạch kín khi **từ thôn
 
 ## 6.2. Quy tắc Kirchhoff
 - **Phương trình:** Nút $\sum I_{\text{vào}} = \sum I_{\text{ra}}$; Vòng $\sum\Delta V = 0$ (cùng $I$ qua $R$: $-IR$; ngược $I$: $+IR$; qua nguồn $-\to +$: $+\mathcal E$; $+\to -$: $-\mathcal E$).
-- **Quy trình:** Giả sử chiều dòng từng nhánh $\to$ viết $(n_{\text{nút}}-1)$ PT nút + đủ PT vòng $\to$ giải hệ (nghiệm âm = ngược chiều giả sử). *(Xem lời giải: [[Bài tập tuần 3]])*
+- **Quy trình:** Giả sử chiều dòng từng nhánh $\to$ viết $(n_{\text{nút}}-1)$ PT nút + đủ PT vòng $\to$ giải hệ (nghiệm âm = ngược chiều giả sử).
+- **Công suất *(rất hay hỏi thi — Đề 1 & Đề 2 2025–2026)*:** Tỏa nhiệt trên điện trở $P_R = I^2 R$; công suất nguồn $P_{\mathcal E} = \mathcal E I$ ($I > 0$ đi ra cực dương: nguồn **phát**; $I < 0$: nguồn **nhận/bị sạc**). *(Xem lời giải: [[Bài tập tuần 3]])*
 
 ## 6.3. Mạch R-C
 - **Hằng số thời gian:** $\tau = RC$.
@@ -223,7 +225,7 @@ Dòng điện cảm ứng chỉ xuất hiện trong mạch kín khi **từ thôn
 ## 7.3. Chuyển động của hạt tích điện trong từ trường
 - **Lực Lorentz:** $\vec F = q\vec v\times\vec B$ (nhớ đảo chiều nếu $q<0$ như electron!).
 - **Quỹ đạo tròn ($\vec v\perp\vec B$):** $R = \dfrac{mv}{|q|B}$, $\omega = \dfrac{|q|B}{m}$, $T = \dfrac{2\pi m}{|q|B}$ (không phụ thuộc $v$), $a = \dfrac{v^2}{R}$.
-- **Quỹ đạo xoắn ốc:** bước xoắn $p = v_\parallel T$.
+- **Quỹ đạo xoắn ốc *(Đề CK 2023–2024 & PDF Ôn tập)*:** Khi $\vec v$ hợp góc $\alpha$ với $\vec B$: $R = \dfrac{mv\sin\alpha}{|q|B}$, bước xoắn $\delta = v_\parallel T = \dfrac{2\pi mv\cos\alpha}{|q|B}$; trong solenoid dài $L$ ($B = \mu_0 n I$), thời gian $t = \dfrac{L}{v\cos\alpha}$, số vòng quay $N = \dfrac{L}{\delta}$.
 - **Bộ chọn vận tốc & Khối phổ kế:** $v = \dfrac{E}{B_1}$, $m = \dfrac{|q|B_2 R}{v}$. *(Xem lời giải: [[Bài tập tuần 5]])*
 
 ## 7.5. Lực từ tác dụng lên dây dẫn mang dòng điện
@@ -254,6 +256,7 @@ Dòng điện cảm ứng chỉ xuất hiện trong mạch kín khi **từ thôn
 - **Hai khe giống nhau ($I_1=I_2$, $I_0 = 4I_1$):**
   $$I = I_0\cos^2\!\left(\frac{\phi}{2}\right),\qquad \phi = \frac{2\pi}{\lambda}d\sin\theta \approx \frac{2\pi d}{\lambda R}y = 2\pi\frac{y}{\Delta y}$$
 - **Lưu ý:** Chuyển máy tính sang chế độ **RAD** khi bấm $\cos(\phi/2)$. *(Xem lời giải: [[Bài tập tuần 11]])*
+- **Liên kết sang Giao thoa hai khe có xét nhiễu xạ *(theo Slide & PDF Ôn tập — Bài 36.11, 36.18, 36.20)*:** $I = I_0\cos^2\!\left(\dfrac{\phi}{2}\right)\!\left[\dfrac{\sin(\beta/2)}{\beta/2}\right]^2$ với $\beta = \dfrac{2\pi a}{\lambda}\sin\theta$ — xem chi tiết tại [[Tuần 12]] · [[Bài tập tuần 12]].
 
 ## 14.4. Giao thoa trong bản mỏng
 - **Bước 1 — Đếm số lần đảo pha (Định luật Lloyd):** Đi từ $n_{\text{nhỏ}} \to n_{\text{lớn}}$: **đảo pha $\pi$** ($+\lambda/2$); từ $n_{\text{lớn}} \to n_{\text{nhỏ}}$: **không đảo pha**.
@@ -263,7 +266,12 @@ Dòng điện cảm ứng chỉ xuất hiện trong mạch kín khi **từ thôn
     - **1 lần đảo pha:** Sáng $2nt = \left(m+\tfrac12\right)\lambda$; Tối $2nt = m\lambda$.
   - *Tới xiên góc $i$ (1 lần đảo pha — vân cùng độ nghiêng):* Sáng $2t\sqrt{n^2-\sin^2 i} = \left(m+\tfrac12\right)\lambda$; Tối $2t\sqrt{n^2-\sin^2 i} = m\lambda$.
 - **Nêm không khí (1 lần đảo pha — vân cùng độ dày):** Đỉnh $t=0$ là vân tối; $\Delta x = \dfrac{\lambda}{2\theta} \implies \theta = \dfrac{\lambda}{2\Delta x}$; tổng số vân $\approx \dfrac{2h}{\lambda}$.
-- **Vân tròn Newton (1 lần đảo pha):** Tâm là vân tối; vân tối $r_m = \sqrt{mR\lambda}$; vân sáng $r_m = \sqrt{\left(m+\tfrac12\right)R\lambda}$. *(Xem lời giải: [[Bài tập tuần 11]])*
+- **Vân tròn Newton (1 lần đảo pha):** Tâm là vân tối; vân tối $r_m = \sqrt{mR\lambda}$; vân sáng $r_m = \sqrt{\left(m+\tfrac12\right)R\lambda}$.
+- **Biến thể thi thật bổ sung:**
+  - *Nêm chiết suất $n > 1$ (xà phòng, thủy tinh đặc):* $\Delta x = \dfrac{\lambda}{2n\theta}$.
+  - *Triệt tiêu đồng thời $\lambda_1, \lambda_2$:* Giải $n_1\lambda_1 = n_2\lambda_2 \implies \dfrac{n_1}{n_2} = \dfrac{\lambda_2}{\lambda_1}$ (chọn cặp nguyên dương nhỏ nhất) $\Rightarrow d_{\min} = \dfrac{n_1\lambda_1}{2n}$.
+  - *So sánh độ phản xạ giữa 2 bước sóng:* Tính $\Delta\varphi = \dfrac{4\pi n d}{\lambda}$, so độ gần/xa so với điều kiện cực tiểu.
+  - *Tia truyền qua bản mỏng:* Tia 1 qua 1 lần ($n_d d$), tia 2 qua 3 lần ($3n_d d + \delta_{\text{đảo pha}}$) $\Rightarrow \Delta L = 2n_d d + \delta_{\text{đảo pha}}$. *(Xem lời giải: [[Bài tập tuần 11]])*
 
 ---
 

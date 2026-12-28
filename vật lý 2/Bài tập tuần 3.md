@@ -141,6 +141,17 @@ $$I_1 = 12{,}0 - 3{,}00(2{,}73) \approx 3{,}82\ \mathrm{A},\qquad I_2 = 3{,}00 -
 *(Dấu âm ở $I_2$ cho biết dòng thực tế đi **xuống** qua nguồn $\mathcal E_2$, tức nguồn $\mathcal E_2$ đang bị sạc bởi $\mathcal E_1$.)*
 $$V_{AB} = I_3 R = (2{,}73)(3{,}00) \approx 8{,}18\ \mathrm{V}$$
 
+**Mở rộng — Công suất tỏa nhiệt & Công suất các nguồn *(rất hay hỏi thi — xem Đề 1 & Đề 2 HK II 2025–2026)*:**
+*(Dùng nghiệm chính xác $I_1 = \dfrac{42}{11} \approx 3{,}82\ \mathrm{A}$, $I_2 = -\dfrac{12}{11} \approx -1{,}09\ \mathrm{A}$, $I_3 = \dfrac{30}{11} \approx 2{,}73\ \mathrm{A}$:)*
+- **Công suất tỏa nhiệt trên các điện trở:**
+  $$P_R = I_3^2 R \approx 22{,}3\ \mathrm{W},\qquad P_{r_1} = I_1^2 r_1 \approx 14{,}6\ \mathrm{W},\qquad P_{r_2} = I_2^2 r_2 \approx 2{,}38\ \mathrm{W}$$
+  *(Tổng nhiệt năng tiêu thụ: $P_{\text{nhiệt}} = P_R + P_{r_1} + P_{r_2} \approx 39{,}3\ \mathrm{W}$.)*
+- **Công suất nguồn $\mathcal E_1$ (nguồn phát, vì $I_1 > 0$ đi ra cực dương):**
+  $$P_1 = \mathcal E_1 I_1 \approx 45{,}8\ \mathrm{W}$$
+- **Công suất nguồn $\mathcal E_2$ (bị nạp/sạc, vì $I_2 < 0$ đi vào cực dương):**
+  $$P_2 = \mathcal E_2 |I_2| \approx 6{,}55\ \mathrm{W}$$
+- *Kiểm tra bảo toàn công suất:* $P_1 \approx 45{,}8\ \mathrm{W} = 39{,}3 + 6{,}55 \approx P_{\text{nhiệt}} + P_2$ ✓
+
 ### Dạng 6.3: Mạch RC — Quá trình nạp tụ
 > **Đề mẫu:** Tụ $C = 5{,}00\ \mu\mathrm{F}$ ban đầu chưa tích điện, mắc nối tiếp với điện trở $R = 400\ \mathrm{k}\Omega$ và nguồn lý tưởng $\mathcal E = 12{,}0\ \mathrm{V}$.
 > (a) Tính hằng số thời gian $\tau$, điện tích cực đại $Q_f$ và dòng ban đầu $i_0$.

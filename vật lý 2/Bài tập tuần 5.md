@@ -146,3 +146,18 @@ Hai dòng **ngược chiều** nên hai dây **đẩy nhau**.
   $$B_0 = \frac{\mu_0 N I}{2R} = \frac{(4\pi\times 10^{-7})(50)(3{,}00)}{2(0{,}120)} \approx 7{,}85\times 10^{-4}\ \mathrm{T}$$
 - **(b) Trên trục tại $x=0{,}160\ \mathrm{m}$** ($\sqrt{x^2+R^2} = \sqrt{0{,}160^2 + 0{,}120^2} = 0{,}200\ \mathrm{m}$):
   $$B_x = \frac{\mu_0 N I R^2}{2(x^2+R^2)^{3/2}} = \frac{(4\pi\times 10^{-7})(50)(3{,}00)(0{,}120)^2}{2(0{,}200)^3} \approx 1{,}70\times 10^{-4}\ \mathrm{T}$$
+
+### Dạng 7.3b: Hạt tích điện chuyển động xoắn ốc trong lòng solenoid *(Đề CK 2023–2024 & PDF Ôn tập)*
+> **Đề mẫu:** Cuộn dây hình trụ dài $L = 20\ \mathrm{cm}$, mật độ quấn $n = 100\ \mathrm{vòng/cm} = 10^4\ \mathrm{vòng/m}$ mang dòng điện $I$. Một electron ($m_e = 9{,}109\times 10^{-31}\ \mathrm{kg}$, $|q_e| = 1{,}602\times 10^{-19}\ \mathrm{C}$) bay vào đầu trái với tốc độ $v = 0{,}046c$, hợp góc $\alpha = 60^\circ$ với trục $\vec B$ bên trong ống dây, chuyển động theo quỹ đạo xoắn ốc bán kính $R = 2{,}3\ \mathrm{cm}$.
+> (a) Giải thích quỹ đạo và viết công thức bán kính $R$, bước xoắn $\delta$.
+> (b) Tìm cảm ứng từ $B$ và dòng điện $I$.
+> (c) Tính thời gian chuyển động $t$ và số vòng quay $N$ của electron khi ở trong ống dây.
+
+**Lời giải:**
+- **(a)** Phân tích $\vec v = \vec v_\parallel + \vec v_\perp$ với $v_\parallel = v\cos\alpha$ và $v_\perp = v\sin\alpha$. Thành phần $\vec v_\perp$ chịu lực Lorentz làm lực hướng tâm $\Rightarrow$ quay tròn bán kính $R$; thành phần $\vec v_\parallel$ không chịu lực từ $\Rightarrow$ chuyển động thẳng đều. Tổng hợp là **quỹ đạo xoắn ốc**:
+  $$R = \frac{mv\sin\alpha}{|q_e|B},\qquad T = \frac{2\pi m}{|q_e|B},\qquad \delta = v_\parallel T = \frac{2\pi mv\cos\alpha}{|q_e|B}$$
+- **(b)** Suy ra $B$ và dòng điện $I$ trong solenoid ($B = \mu_0 n I$):
+  $$B = \frac{mv\sin\alpha}{|q_e|R} = \frac{(9{,}109\times 10^{-31})(0{,}046\times 3{,}00\times 10^8)\sin 60^\circ}{(1{,}602\times 10^{-19})(0{,}023)} \approx 2{,}95\times 10^{-3}\ \mathrm{T}$$
+  $$I = \frac{B}{\mu_0 n} = \frac{2{,}95\times 10^{-3}}{(4\pi\times 10^{-7})(10^4)} \approx 0{,}235\ \mathrm{A}$$
+- **(c)** Thời gian và số vòng quay trong chiều dài ống $L = 0{,}20\ \mathrm{m}$:
+  $$t = \frac{L}{v\cos\alpha} \approx 2{,}90\times 10^{-8}\ \mathrm{s},\qquad N = \frac{L}{\delta} = \frac{L|q_e|B}{2\pi mv\cos\alpha} \approx 2{,}40\ \mathrm{vòng}$$

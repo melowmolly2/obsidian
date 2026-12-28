@@ -12,6 +12,10 @@ course: Vật lý đại cương 2
 > Tài liệu điều hướng trung tâm và bảng tra cứu nhanh toàn bộ lý thuyết, bài tập trọng tâm, slide bài giảng và công thức của học phần **Vật lý đại cương 2** (Điện – Từ – Sóng điện từ – Quang học – Quang học lượng tử).
 >
 > **🎯 Đề cương ôn thi cuối kỳ (30 mục — 18 Lý thuyết, 12 Bài tập):** [[01 - Tổng hợp ôn thi cuối kỳ Vật lý 2 (30 mục)]]
+>
+> **📝 Bộ đề thi thật & Lời giải mẫu (6 đề UET):** [[02 - Bộ đề thi & Lời giải mẫu]]
+>
+> **⚡ Công thức nhanh Tĩnh điện & Tụ điện (C21–24):** [[Công thức tổng hợp nhanh (Chương 21-24)]]
 
 ---
 
@@ -60,6 +64,17 @@ flowchart LR
 | Tuần | Nội dung trọng tâm | Ghi chú lý thuyết | Lời giải mẫu | Đề bài tập (PDF) |
 | :--- | :--- | :--- | :--- | :--- |
 | **Tuần 14** | **C16–17 (Y&F: C38–39):** Lượng tử ánh sáng (photon), hiệu ứng quang điện, phát tia X, tán xạ Compton, nguyên lý bất định Heisenberg, sóng de Broglie, mẫu nguyên tử Bohr, bức xạ vật đen | [[Tuần 14]] | [[Bài tập tuần 14]] | [[Tuần 14_Bài tập trọng tâm.pdf]] |
+
+### Bộ đề thi & Tài liệu bổ trợ
+
+* **Đề thi thật (thư mục `Đề thi/` — xem lời giải tổng hợp tại [[02 - Bộ đề thi & Lời giải mẫu]]):**
+  * **Cuối kỳ HK II 2025–2026 (`PHY1096`, kèm đáp án):** [[De 1_VLDC 2 (PHY1096) - HK II 2025-2026.pdf]] · [[De 2_VLDC 2 (PHY1096) - HK II 2025-2026.pdf]]
+  * **Cuối kỳ các năm trước:** [[Đề cuối kỳ.jpg]] *(HK II 2024–2025)* · [[EPN1096_De thi cuoi ky_HK II_2023-2024.pdf]] *(HK II 2023–2024, kèm đáp án)*
+  * **Kiểm tra giữa kỳ (`PHY1096`):** [[De kiem tra_2026_PHY1096 48.pdf]] · [[Đề 2.jpg]]
+* **Tài liệu bổ trợ (thư mục `Tài liệu bổ trợ/`):**
+  * [[ÔN TẬP VẬT LÝ ĐẠI CƯƠNG 2.pdf]] · [[Tong hop BT VLDC 2 - Moi.pptx]]
+  * [[vat-ly-dai-cuong_nguyen-kim-quang_bai-giai-cac-dang-bai-tap-on-thi-giua-ky - [cuuduongthancong.com].pdf]]
+  * [[ôn tập VLĐC2.jpg]] · [[Giao thoa 2 khe.jpg]] · [[Vật lý đại cương 2_Tuần 1.docx]] · [[Vật lý đại cương 2_Tuần 2.docx]]
 
 ---
 

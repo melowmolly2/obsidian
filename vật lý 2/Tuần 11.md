@@ -132,6 +132,13 @@ $$y_m=\frac{m\lambda R}{d}$$
   - **0 hoặc 2 lần đảo pha:** tăng cường (sáng) khi $2nt=m\lambda$; triệt tiêu (tối) khi $2nt=\left(m+\tfrac12\right)\lambda$.
   - **1 lần đảo pha:** tăng cường (sáng) khi $2nt=\left(m+\tfrac12\right)\lambda$; triệt tiêu (tối) khi $2nt=m\lambda$.
 - Độ dày **nhỏ nhất** ($t_{\min} > 0$) ứng với giá trị $m$ nhỏ nhất thỏa mãn điều kiện ($m=0$ cho $m+\tfrac12$, hoặc $m=1$ cho $m$). Bài 6 cần xác định số lần đảo pha dựa vào thứ tự chiết suất không khí – màng – nước.
+- **Giao thoa tia truyền qua bản mỏng *(bổ sung từ Đề CK 2023–2024)*:** Khi quan sát từ **phía sau** màng (ví dụ lặn dưới nước nhìn lên màng dầu $n_d$ trên mặt nước $n_n$):
+  - Tia 1 đi thẳng qua màng 1 lần: $L_1 = n_d d$.
+  - Tia 2 phản xạ lần 1 ở mặt dưới ($n_d \to n_n$), phản xạ lần 2 ở mặt trên ($n_d \to n_{kk}$) rồi đi xuống (tổng cộng qua màng 3 lần): $L_2 = 3n_d d + \delta_{\text{đảo pha}}$ *(cộng $\lambda/2$ nếu tổng số lần đảo pha của 2 lần phản xạ bên trong màng là **lẻ**)*.
+  - Hiệu quang lộ $\Delta L = L_2 - L_1 = 2n_d d + \delta_{\text{đảo pha}}$; giao thoa cực đại truyền qua khi $\Delta L = m\lambda$.
+- **Mẹo nhanh cho 2 câu hỏi phân loại thi thật *(HK II 2025–2026)*:**
+  - *So sánh bước sóng nào phản xạ mạnh hơn:* Tính độ lệch pha do quãng đường trong lớp phủ $\Delta\varphi = \dfrac{4\pi n d}{\lambda}$ rồi so xem bước sóng nào gần điều kiện cực đại hơn (hoặc xa điều kiện cực tiểu hơn).
+  - *Triệt tiêu đồng thời hai bước sóng $\lambda_1, \lambda_2$:* Giải hệ $2nd = n_1\lambda_1 = n_2\lambda_2 \implies \dfrac{n_1}{n_2} = \dfrac{\lambda_2}{\lambda_1}$, rút gọn phân số để chọn cặp nguyên dương $(n_1, n_2)$ nhỏ nhất cho $d_{\min}$.
 
 **5. Bản mỏng bề dày thay đổi: Nêm không khí & Vân tròn Newton [Thi CK: 14.4 — Bài tập]**
 

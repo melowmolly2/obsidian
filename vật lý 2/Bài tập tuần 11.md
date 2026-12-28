@@ -193,3 +193,45 @@ $$t_{\min} = \frac{\lambda}{4\sqrt{n^2 - \sin^2 i}} = \frac{589}{4(1{,}232)} \ap
 **Lời giải:**
 - **Vân tối thứ 5 ($m=5$):** $r_5 = \sqrt{mR\lambda} = \sqrt{5(4{,}00)(500\times 10^{-9})} = \sqrt{10^{-5}} \approx 3{,}16\times 10^{-3}\ \mathrm{m} = 3{,}16\ \mathrm{mm}$.
 - **Vân sáng thứ 5 ($m=4$, vì sáng thứ nhất ứng với $m=0$):** $r = \sqrt{(4{,}5)(4{,}00)(500\times 10^{-9})} = \sqrt{9{,}00\times 10^{-6}} = 3{,}00\ \mathrm{mm}$.
+
+### Dạng 14.4c: Lớp phủ chống phản xạ (2 lần đảo pha) & So sánh độ phản xạ theo độ lệch pha *(Đề 1 HK II 2025–2026)*
+> **Đề mẫu:** Phủ lớp trong suốt chiết suất $n_f = 1{,}38$ lên thủy tinh $n_g = 1{,}52$ trong không khí ($n_{kk} = 1$). Ánh sáng tới vuông góc, cần triệt tiêu phản xạ mạnh nhất tại $\lambda_0 = 550\ \mathrm{nm}$.
+> (a) Xét sự đảo pha ở hai mặt và viết điều kiện cực tiểu phản xạ.
+> (b) Tìm bề dày nhỏ nhất $d_{\min}$.
+> (c) Với $d = d_{\min}$, ánh sáng $450\ \mathrm{nm}$ hay $650\ \mathrm{nm}$ bị phản xạ mạnh hơn?
+
+**Lời giải:**
+- **(a)** Do $n_{kk} = 1 < n_f = 1{,}38 < n_g = 1{,}52$, **cả hai** tia phản xạ đều đi từ môi trường chiết suất nhỏ sang lớn nên đều đảo pha $\pi$ (2 lần đảo pha). Điều kiện cực tiểu phản xạ:
+  $$2n_f d = \left(m + \frac{1}{2}\right)\lambda_0 \quad (m = 0, 1, 2, \dots)$$
+- **(b)** Với $m = 0$: $d_{\min} = \dfrac{\lambda_0}{4n_f} = \dfrac{550}{4 \times 1{,}38} \approx 99{,}6\ \mathrm{nm}$.
+- **(c)** Độ lệch pha do quãng đường trong lớp phủ: $\Delta\varphi = \dfrac{4\pi n_f d_{\min}}{\lambda} = \pi\dfrac{\lambda_0}{\lambda}$.
+  - $\lambda = 450\ \mathrm{nm}$: $\Delta\varphi \approx 1{,}22\pi$ (cách $\pi$ là $0{,}22\pi$).
+  - $\lambda = 650\ \mathrm{nm}$: $\Delta\varphi \approx 0{,}846\pi$ (cách $\pi$ là $0{,}154\pi$).
+  - Vì $0{,}846\pi$ gần cực tiểu $\pi$ hơn nên ánh sáng $650\ \mathrm{nm}$ phản xạ yếu hơn $\Rightarrow$ **$450\ \mathrm{nm}$ bị phản xạ mạnh hơn**.
+
+### Dạng 14.4d: Tìm bề dày tối thiểu triệt tiêu đồng thời hai bước sóng *(Đề 2 HK II 2025–2026)*
+> **Đề mẫu:** Chiếu vuông góc hai ánh sáng đơn sắc $\lambda_1 = 400\ \mathrm{nm}$ và $\lambda_2 = 500\ \mathrm{nm}$ vào màng xà phòng chiết suất $n = 4/3$ trong không khí. Tìm bề dày tối thiểu $d_{\min} > 0$ để màng triệt tiêu tia phản xạ của **cả hai** bước sóng.
+
+**Lời giải:**
+Hệ có **1 lần đảo pha** ($1 < 4/3$ đảo pha $\pi$; $4/3 > 1$ không đảo pha) $\Rightarrow$ điều kiện triệt tiêu phản xạ là $2nd = k\lambda\ (k = 1, 2, 3, \dots)$.
+Để triệt tiêu đồng thời cả $\lambda_1$ và $\lambda_2$:
+$$2nd = n_1\lambda_1 = n_2\lambda_2 \implies \frac{n_1}{n_2} = \frac{\lambda_2}{\lambda_1} = \frac{500}{400} = \frac{5}{4}$$
+Để $d$ nhỏ nhất, chọn cặp nguyên dương nhỏ nhất $n_1 = 5,\ n_2 = 4$:
+$$d_{\min} = \frac{n_1\lambda_1}{2n} = \frac{5 \times 400}{2 \times \frac{4}{3}} = 750\ \mathrm{nm}$$
+
+### Dạng 14.4e: Giao thoa tia truyền qua bản mỏng & Nêm chiết suất $n > 1$ *(Đề CK 2023–2024 & Tài liệu Nguyễn Kim Quang)*
+> **Đề mẫu 1 (Tia truyền qua):** Vết dầu hỏa ($n_d = 1{,}2$) dày $d = 460\ \mathrm{nm}$ nổi trên nước biển ($n_n = 1{,}3$). Quan sát từ **dưới nước** nhìn thẳng lên, bước sóng khả kiến nào ($380\text{–}750\ \mathrm{nm}$) truyền qua mạnh nhất?
+
+**Lời giải:**
+- Tia 1 đi qua màng 1 lần: $L_1 = n_d d$.
+- Tia 2 phản xạ ở mặt dầu/nước ($1{,}2 < 1{,}3$: **đảo pha $\pi$**) và mặt dầu/không khí ($1{,}2 > 1$: không đảo pha), đi qua màng 3 lần: $L_2 = 3n_d d + \dfrac{\lambda}{2}$.
+- Hiệu quang lộ: $\Delta L = L_2 - L_1 = 2n_d d + \dfrac{\lambda}{2}$. Cực đại truyền qua khi $\Delta L = m\lambda \implies m = \dfrac{2n_d d}{\lambda} + \dfrac{1}{2}$.
+- Với $380 < \lambda < 750\ \mathrm{nm} \Rightarrow 1{,}97 < m < 3{,}41 \Rightarrow m \in \{2, 3\}$:
+  - $m = 2 \Rightarrow \lambda_1 = \dfrac{2(1{,}2)(460)}{1{,}5} = 736\ \mathrm{nm}$.
+  - $m = 3 \Rightarrow \lambda_2 = \dfrac{2(1{,}2)(460)}{2{,}5} = 441{,}6\ \mathrm{nm}$.
+
+> **Đề mẫu 2 (Nêm chiết suất $n > 1$):** Một nêm thủy tinh đặc chiết suất $n = 1{,}5$, góc nghiêng $\theta = 1{,}0\times 10^{-4}\ \mathrm{rad}$ trong không khí, chiếu vuông góc ánh sáng $\lambda = 600\ \mathrm{nm}$. Tìm khoảng cách giữa hai vân tối liên tiếp $\Delta x$.
+
+**Lời giải:**
+Khi bản mỏng có chiết suất $n > 1$, hiệu quang lộ là $2nt$ nên khoảng vân giảm $n$ lần so với nêm không khí:
+$$\Delta x = \frac{\lambda}{2n\theta} = \frac{600\times 10^{-9}}{2(1{,}5)(1{,}0\times 10^{-4})} = 2{,}0\times 10^{-3}\ \mathrm{m} = 2{,}0\ \mathrm{mm}$$

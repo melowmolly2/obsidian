@@ -197,3 +197,27 @@ $$\omega=\frac{1}{\sqrt{LC}}\approx 2{,}15\times10^{3}\ \text{rad/s},\qquad T=2\
 $$q(t)=Q\cos\omega t,\qquad i(t)=-\omega Q\sin\omega t$$
 
 Cả hai là hàm điều hòa chu kỳ $T$, lệch pha nhau $90^\circ$. $q$ bắt đầu từ cực đại $Q$, giảm về $0$ tại $T/4$. Lúc đó $|i|$ đạt cực đại $0{,}871\ \text{A}$.
+
+---
+
+## Bổ sung bài tập mẫu trọng tâm *(Thi CK: 9.2, 9.3, 9.4)*
+
+### Dạng 9.4: Thanh kim loại trượt trên khung ray chữ U trong từ trường đều *(4 ý thi kinh điển — xem Đề 1 HK II 2025–2026 & Đề GK `Đề 2.jpg`)*
+> **Đề mẫu:** Hai thanh ray kim loại song song đặt nằm ngang cách nhau $L = 25\ \mathrm{cm}$, đầu trái nối điện trở $R = 18\ \Omega$. Một thanh kim loại dựng đứng trượt đều sang phải với vận tốc $v = 3\ \mathrm{cm/s}$ trong từ trường đều $B = 0{,}35\ \mathrm{T}$ vuông góc mặt phẳng ray, hướng **ra** khỏi mặt phẳng ($\odot$). Bỏ qua điện trở thanh và ray.
+> (a) Tính suất điện động cảm ứng $\mathcal E$.
+> (b) Xác định chiều và độ lớn dòng điện cảm ứng $I$.
+> (c) Tính công suất tỏa nhiệt $P_R$ trên điện trở $R$.
+> (d) Tìm ngoại lực $\vec F_{\text{ngoại}}$ cần tác dụng để thanh chuyển động đều.
+
+**Lời giải:**
+- **(a) Suất điện động cảm ứng:**
+  $$\mathcal E = vBL = (0{,}03)(0{,}35)(0{,}25) = 2{,}625\times 10^{-3}\ \mathrm{V} = 2{,}625\ \mathrm{mV}$$
+- **(b) Độ lớn và chiều dòng điện cảm ứng:**
+  $$I = \frac{\mathcal E}{R} = \frac{2{,}625\times 10^{-3}}{18} \approx 1{,}46\times 10^{-4}\ \mathrm{A} \approx 0{,}146\ \mathrm{mA}$$
+  *Chiều (định luật Lenz):* Thanh trượt sang phải $\Rightarrow$ diện tích $S$ tăng $\Rightarrow$ từ thông $\Phi_B$ (hướng ra $\odot$) tăng $\Rightarrow \vec B_{\text{cảm ứng}}$ hướng **vào** ($\otimes$). Áp dụng quy tắc nắm bàn tay phải $\Rightarrow$ dòng điện chạy **cùng chiều kim đồng hồ** (đi xuống trên thanh trượt, đi lên qua $R$).
+- **(c) Công suất tỏa nhiệt trên $R$:**
+  $$P_R = I^2 R = \frac{\mathcal E^2}{R} \approx 3{,}83\times 10^{-7}\ \mathrm{W}$$
+- **(d) Ngoại lực kéo thanh chuyển động đều:**
+  Lực từ cản trở chuyển động của thanh hướng sang **trái** với độ lớn $F_B = ILB$. Để thanh chuyển động đều ($\vec F_{\text{ngoại}} + \vec F_B = \vec 0$):
+  $$F_{\text{ngoại}} = ILB = \frac{B^2 L^2 v}{R} = \frac{(0{,}35)^2(0{,}25)^2(0{,}03)}{18} \approx 1{,}28\times 10^{-5}\ \mathrm{N}\quad(\text{hướng sang phải})$$
+  *Kiểm tra bảo toàn năng lượng:* $P_{\text{ngoại}} = F_{\text{ngoại}}\,v \approx 3{,}83\times 10^{-7}\ \mathrm{W} = P_R$ ✓
