@@ -16,18 +16,23 @@ import {
   Grid3x3,
   History,
   Infinity as InfinityIcon,
+  KeyRound,
   Layers,
   Network,
+  Orbit,
+  Radar,
   Route,
   Scale,
   Sigma,
   SlidersHorizontal,
   Sparkles,
   Table2,
+  Thermometer,
   TreePine,
   TrendingUp,
   Waves,
   Wind,
+  Workflow,
   Zap,
 } from 'lucide-react';
 import type { CourseInfo } from '../../types';
@@ -44,17 +49,23 @@ import { ODEVectorFieldLab } from './ODEVectorFieldLab';
 import { LinearAlgebraLab } from './LinearAlgebraLab';
 import { GaussJordanLab } from './GaussJordanLab';
 import { Calculus1Lab } from './Calculus1Lab';
+import { PolarParametricLab } from './PolarParametricLab';
 import { DSASortingLab } from './DSASortingLab';
 import { AVLTreeLab } from './AVLTreeLab';
+import { DynamicProgLab } from './DynamicProgLab';
 import { AIPathfindingLab } from './AIPathfindingLab';
 import { AIMinimaxGDLab } from './AIMinimaxGDLab';
+import { FuzzyLogicLab } from './FuzzyLogicLab';
 import { NetworkTCPLab } from './NetworkTCPLab';
 import { NetworkSubnetRoutingLab } from './NetworkSubnetRoutingLab';
+import { NetworkCryptoLab } from './NetworkCryptoLab';
 import { DatabaseFDLab } from './DatabaseFDLab';
 import { DatabaseBPlusTxLab } from './DatabaseBPlusTxLab';
 import { DiscreteGraphLab } from './DiscreteGraphLab';
 import { KarnaughMapLab } from './KarnaughMapLab';
+import { AutomataDFALab } from './AutomataDFALab';
 import { OlympicCobwebLab } from './OlympicCobwebLab';
+import { MechanicsOrbitLab } from './MechanicsOrbitLab';
 import { RecursionStackLab } from './RecursionStackLab';
 import { HistoryTimelineLab } from './HistoryTimelineLab';
 
@@ -65,23 +76,29 @@ export type LabId =
   | 'linear-algebra'
   | 'gauss-jordan'
   | 'calculus-1'
+  | 'polar-parametric'
   | 'calculus-3d'
   | 'ode-vector-field'
   | 'discrete-graph'
   | 'karnaugh-map'
+  | 'automata-dfa'
   | 'olympic-cobweb'
   | 'electric-field'
   | 'rlc-circuit'
   | 'optics-quantum'
   | 'oscillation'
   | 'thermo-cycle'
+  | 'mechanics-orbit'
   | 'recursion-stack'
   | 'dsa-sorting'
   | 'avl-hash'
+  | 'dynamic-prog'
   | 'ai-pathfinding'
   | 'ai-minimax-gd'
+  | 'fuzzy-logic'
   | 'network-tcp'
   | 'network-subnet-sw'
+  | 'network-crypto'
   | 'database-fd'
   | 'database-bplus-tx'
   | 'history-timeline';
@@ -167,6 +184,17 @@ export const LABS_CATALOG: LabMeta[] = [
     icon: Sigma,
   },
   {
+    id: 'polar-parametric',
+    title: 'Đồ thị Tọa độ cực r(θ) & Đường cong tham số',
+    shortTitle: 'Tọa độ cực & Tham số',
+    courseId: 'giai-tich-1',
+    courseCode: 'MAT1041',
+    courseLabel: 'Giải tích 1',
+    group: 'math',
+    summary: 'Quét trực quan hoa hồng cực, Cardioid, xoắn ốc Archimedes tính diện tích S và vẽ Lissajous, Cycloid kèm vector tiếp tuyến.',
+    icon: Radar,
+  },
+  {
     id: 'calculus-3d',
     title: 'Mặt 3D z = f(x, y), Đường đồng mức & Gradient',
     shortTitle: 'Mặt 3D & Gradient',
@@ -209,6 +237,17 @@ export const LABS_CATALOG: LabMeta[] = [
     group: 'math',
     summary: 'Click ô 0/1/X trên bìa K-Map 3–4 biến chuẩn mã Gray để tự động khoanh nhóm tối ưu và xuất công thức rút gọn SOP.',
     icon: Binary,
+  },
+  {
+    id: 'automata-dfa',
+    title: 'Trình chạy Automat hữu hạn (DFA)',
+    shortTitle: 'Automat hữu hạn DFA',
+    courseId: 'toan-roi-rac',
+    courseCode: 'MAT1057',
+    courseLabel: 'Toán rời rạc',
+    group: 'math',
+    summary: 'Nhập chuỗi nhị phân 0/1 và chạy từng ký tự trên đồ thị trạng thái DFA để kiểm tra chấp nhận (ACCEPT / REJECT).',
+    icon: Workflow,
   },
   {
     id: 'olympic-cobweb',
@@ -278,6 +317,17 @@ export const LABS_CATALOG: LabMeta[] = [
     summary: 'Trực quan hóa đồ thị P–V, diện tích công sinh ra ∮ P dV, nhiệt nhận Q₁, nhiệt nhả Q₂ và hiệu suất động cơ nhiệt.',
     icon: Flame,
   },
+  {
+    id: 'mechanics-orbit',
+    title: 'Cơ học: Ném xiên có lực cản & Quỹ đạo hấp dẫn Kepler',
+    shortTitle: 'Ném xiên & Kepler',
+    courseId: 'vat-ly-dai-cuong',
+    courseCode: 'PHY1100',
+    courseLabel: 'Vật lý đại cương 1',
+    group: 'physics',
+    summary: 'So sánh quỹ đạo ném xiên chân không vs lực cản không khí và chỉnh vận tốc vũ trụ v₁, v₂ xem quỹ đạo tròn/elip/parabol/hyperbol.',
+    icon: Orbit,
+  },
 
   // Computer Science (9)
   {
@@ -314,6 +364,17 @@ export const LABS_CATALOG: LabMeta[] = [
     icon: TreePine,
   },
   {
+    id: 'dynamic-prog',
+    title: 'Bảng Quy hoạch động 2D (0/1 Knapsack & LCS)',
+    shortTitle: 'Quy hoạch động DP',
+    courseId: 'ctdl-giai-thuat',
+    courseCode: 'INT2210',
+    courseLabel: 'CTDL & Giải thuật',
+    group: 'cs',
+    summary: 'Trực quan hóa bảng dp[i][j] và đường truy vết ngược cho bài toán Cái túi 0/1 Knapsack và Chuỗi con chung dài nhất LCS.',
+    icon: Grid3x3,
+  },
+  {
     id: 'ai-pathfinding',
     title: 'Tìm đường trên lưới: A*, BFS, DFS & Dijkstra',
     shortTitle: 'Tìm đường A* / BFS',
@@ -336,6 +397,17 @@ export const LABS_CATALOG: LabMeta[] = [
     icon: Brain,
   },
   {
+    id: 'fuzzy-logic',
+    title: 'Bộ suy diễn Logic mờ (Mamdani & Giải mờ Trọng tâm)',
+    shortTitle: 'Logic mờ (Fuzzy)',
+    courseId: 'tri-tue-nhan-tao',
+    courseCode: 'INT3401',
+    courseLabel: 'Trí tuệ nhân tạo',
+    group: 'cs',
+    summary: 'Kéo thanh Nhiệt độ & Độ ẩm để xem hàm thuộc μ(x), kích hoạt luật mờ và giải mờ trọng tâm (Centroid) điều khiển quạt.',
+    icon: Thermometer,
+  },
+  {
     id: 'network-tcp',
     title: 'Kiểm soát tắc nghẽn TCP (Tahoe vs Reno)',
     shortTitle: 'TCP cwnd / AIMD',
@@ -356,6 +428,17 @@ export const LABS_CATALOG: LabMeta[] = [
     group: 'cs',
     summary: 'Phân tách 32 bit IPv4, khớp tiền tố dài nhất trên bảng định tuyến và thả rớt gói để so sánh Go-Back-N vs Selective Repeat.',
     icon: Route,
+  },
+  {
+    id: 'network-crypto',
+    title: 'Mã hóa công khai RSA & Trao đổi khóa Diffie–Hellman',
+    shortTitle: 'RSA & Diffie–Hellman',
+    courseId: 'mang-may-tinh',
+    courseCode: 'INT2213',
+    courseLabel: 'Mạng máy tính',
+    group: 'cs',
+    summary: 'Sinh khóa (e, d, n) từng bước từ cặp số nguyên tố (p, q), mã hóa/giải mã m^e mod n và kiểm chứng trao đổi khóa Diffie–Hellman.',
+    icon: KeyRound,
   },
   {
     id: 'database-fd',
@@ -468,9 +551,9 @@ export function LabsHub({
           {(
             [
               ['all', `Tất cả (${LABS_CATALOG.length})`],
-              ['math', 'Toán & OLP (11)'],
-              ['physics', 'Vật lý 1 & 2 (5)'],
-              ['cs', 'Khoa học máy tính (9)'],
+              ['math', 'Toán & OLP (13)'],
+              ['physics', 'Vật lý 1 & 2 (6)'],
+              ['cs', 'Khoa học máy tính (12)'],
               ['humanities', 'LSĐ & TTHCM (1)'],
             ] as ['all' | 'math' | 'physics' | 'cs' | 'humanities', string][]
           ).map(([g, lbl]) => (
@@ -553,23 +636,29 @@ export function LabsHub({
         {activeLab.id === 'linear-algebra' && <LinearAlgebraLab dark={dark} />}
         {activeLab.id === 'gauss-jordan' && <GaussJordanLab />}
         {activeLab.id === 'calculus-1' && <Calculus1Lab dark={dark} />}
+        {activeLab.id === 'polar-parametric' && <PolarParametricLab dark={dark} />}
         {activeLab.id === 'calculus-3d' && <Calculus3DLab dark={dark} />}
         {activeLab.id === 'ode-vector-field' && <ODEVectorFieldLab dark={dark} />}
         {activeLab.id === 'discrete-graph' && <DiscreteGraphLab dark={dark} />}
         {activeLab.id === 'karnaugh-map' && <KarnaughMapLab />}
+        {activeLab.id === 'automata-dfa' && <AutomataDFALab />}
         {activeLab.id === 'olympic-cobweb' && <OlympicCobwebLab dark={dark} />}
         {activeLab.id === 'electric-field' && <ElectricFieldLab dark={dark} />}
         {activeLab.id === 'rlc-circuit' && <RLCCircuitLab dark={dark} />}
         {activeLab.id === 'optics-quantum' && <OpticsQuantumLab dark={dark} />}
         {activeLab.id === 'oscillation' && <OscillationLab dark={dark} />}
         {activeLab.id === 'thermo-cycle' && <ThermoMechanicsLab dark={dark} />}
+        {activeLab.id === 'mechanics-orbit' && <MechanicsOrbitLab dark={dark} />}
         {activeLab.id === 'recursion-stack' && <RecursionStackLab dark={dark} />}
         {activeLab.id === 'dsa-sorting' && <DSASortingLab dark={dark} />}
         {activeLab.id === 'avl-hash' && <AVLTreeLab />}
+        {activeLab.id === 'dynamic-prog' && <DynamicProgLab />}
         {activeLab.id === 'ai-pathfinding' && <AIPathfindingLab dark={dark} />}
         {activeLab.id === 'ai-minimax-gd' && <AIMinimaxGDLab dark={dark} />}
+        {activeLab.id === 'fuzzy-logic' && <FuzzyLogicLab dark={dark} />}
         {activeLab.id === 'network-tcp' && <NetworkTCPLab dark={dark} />}
         {activeLab.id === 'network-subnet-sw' && <NetworkSubnetRoutingLab />}
+        {activeLab.id === 'network-crypto' && <NetworkCryptoLab />}
         {activeLab.id === 'database-fd' && <DatabaseFDLab />}
         {activeLab.id === 'database-bplus-tx' && <DatabaseBPlusTxLab />}
         {activeLab.id === 'history-timeline' && <HistoryTimelineLab />}
