@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { Suspense, lazy, useCallback, useEffect, useMemo, useState } from 'react';
 import {
   ArrowLeft,
   ArrowRight,
@@ -7,6 +7,7 @@ import {
   Circle,
   Compass,
   FileText,
+  FlaskConical,
   Layers,
   Menu,
   PanelLeftClose,
@@ -24,10 +25,19 @@ import { ObsidianMarkdown } from './components/ObsidianMarkdown';
 import { PracticeArena } from './components/PracticeArena';
 import { SearchModal } from './components/SearchModal';
 
+const LabsHub = lazy(() => import('./components/labs/LabsHub'));
+
+const COURSES_WITH_LABS: Record<string, string> = {
+  'xac-suat-thong-ke': 'probability-clt',
+  'vat-ly-dai-cuong': 'electric-field',
+  'giai-tich-2': 'calculus-3d',
+};
+
 type RouteView =
   | { view: 'home' }
   | { view: 'note'; courseId: string; noteId: string }
-  | { view: 'practice'; courseId: string };
+  | { view: 'practice'; courseId: string }
+  | { view: 'labs'; labId?: string; courseId?: string };
 
 function parseHash(): RouteView {
   const h = window.location.hash || '#/';
@@ -40,6 +50,14 @@ function parseHash(): RouteView {
   if (h.startsWith('#/practice')) {
     const courseId = h.slice('#/practice'.length).replace(/^\//, '') || 'all';
     return { view: 'practice', courseId };
+  }
+  if (h.startsWith('#/labs')) {
+    const rest = h.slice('#/labs'.length).replace(/^\//, '');
+    if (!rest) return { view: 'labs' };
+    if (rest.startsWith('course/')) {
+      return { view: 'labs', courseId: rest.slice('course/'.length) };
+    }
+    return { view: 'labs', labId: rest };
   }
   return { view: 'home' };
 }
@@ -183,6 +201,11 @@ export function App() {
 
   const navigatePractice = useCallback((courseId = 'all') => {
     window.location.hash = courseId === 'all' ? '#/practice' : `#/practice/${courseId}`;
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }, []);
+
+  const navigateLabs = useCallback((labId?: string) => {
+    window.location.hash = labId ? `#/labs/${labId}` : '#/labs';
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, []);
 
@@ -340,6 +363,22 @@ export function App() {
 
             <button
               onClick={() =>
+                navigateLabs(
+                  route.view === 'note' ? COURSES_WITH_LABS[route.courseId] : undefined
+                )
+              }
+              className={`inline-flex items-center gap-1.5 h-[34px] px-2.5 rounded-md text-xs font-mono font-medium border cursor-pointer transition-colors ${
+                route.view === 'labs'
+                  ? 'bg-[var(--accent)] text-[var(--accent-contrast)] border-[var(--accent)]'
+                  : 'bg-[var(--bg-surface)] text-[var(--cyan)] border-[var(--border-subtle)] hover:border-[var(--accent-border)] hover:bg-[var(--bg-elevated)]'
+              }`}
+            >
+              <FlaskConical className="w-3.5 h-3.5" />
+              <span>labs</span>
+            </button>
+
+            <button
+              onClick={() =>
                 navigatePractice(route.view === 'note' ? route.courseId : 'all')
               }
               className={`inline-flex items-center gap-1.5 h-[34px] px-2.5 rounded-md text-xs font-mono font-medium border cursor-pointer transition-colors ${
@@ -405,6 +444,13 @@ export function App() {
                   >
                     <Compass className="w-4 h-4 text-[var(--accent)]" />
                     Kho {CURATED_QUIZZES.length + catalog.totalPracticeCards} bài luyện tập
+                  </button>
+                  <button
+                    onClick={() => navigateLabs()}
+                    className="inline-flex items-center gap-2 px-4 py-2 rounded-md border border-[var(--border-strong)] bg-[var(--bg-elevated)] hover:border-[var(--accent-border)] text-xs sm:text-sm font-medium text-[var(--text-primary)] cursor-pointer transition-colors"
+                  >
+                    <FlaskConical className="w-4 h-4 text-[var(--cyan)]" />
+                    Mô phỏng tương tác (6)
                   </button>
                 </div>
               </div>
@@ -540,6 +586,16 @@ export function App() {
                               ? `Quiz ${best.score}/${best.total}`
                               : `Luyện tập (${quizCount + cardCount})`}
                           </span>
+                        </button>
+                      )}
+
+                      {COURSES_WITH_LABS[course.id] && (
+                        <button
+                          onClick={() => navigateLabs(COURSES_WITH_LABS[course.id])}
+                          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md border border-[var(--border-subtle)] hover:border-[var(--accent-border)] text-xs font-mono font-medium text-[var(--cyan)] hover:brightness-110 cursor-pointer transition-colors"
+                        >
+                          <FlaskConical className="w-3.5 h-3.5" />
+                          <span>Mô phỏng</span>
                         </button>
                       )}
                     </div>
@@ -806,6 +862,29 @@ export function App() {
             onOpenNote={navigateNote}
             onBackHome={navigateHome}
           />
+        </main>
+      )}
+
+      {/* VIEW 4: INTERACTIVE SIMULATION LABS */}
+      {route.view === 'labs' && (
+        <main className="flex-1">
+          <Suspense
+            fallback={
+              <div className="py-16 text-center font-mono text-xs text-[var(--text-muted)]">
+                loading interactive labs...
+              </div>
+            }
+          >
+            <LabsHub
+              courses={catalog.courses}
+              initialLabId={route.labId}
+              initialCourseId={route.courseId}
+              dark={dark}
+              onSelectLab={(id) => navigateLabs(id)}
+              onOpenNote={navigateNote}
+              onBackHome={navigateHome}
+            />
+          </Suspense>
         </main>
       )}
 
