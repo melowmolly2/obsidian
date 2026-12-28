@@ -29,7 +29,8 @@ const LabsHub = lazy(() => import('./components/labs/LabsHub'));
 
 const COURSES_WITH_LABS: Record<string, string> = {
   'xac-suat-thong-ke': 'probability-clt',
-  'vat-ly-dai-cuong': 'electric-field',
+  'vat-ly-dai-cuong-1': 'oscillation',
+  'vat-ly-dai-cuong-2': 'electric-field',
   'giai-tich-2': 'calculus-3d',
   'dai-so-tuyen-tinh': 'linear-algebra',
   'giai-tich-1': 'calculus-1',

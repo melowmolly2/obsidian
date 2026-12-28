@@ -596,10 +596,10 @@ export const CURATED_QUIZZES: QuizQuestion[] = [
       'Với số nguyên dương $n$, hàm Gamma thỏa $\\Gamma(n) = (n-1)!$. Do đó $\\int_0^\\infty u^3 e^{-u}\\,du = \\Gamma(4) = 3! = 6$.',
   },
 
-  // ================= VẬT LÝ ĐẠI CƯƠNG =================
+  // ================= VẬT LÝ ĐẠI CƯƠNG 1 =================
   {
     id: 'vl-1',
-    courseId: 'vat-ly-dai-cuong',
+    courseId: 'vat-ly-dai-cuong-1',
     topic: 'Động học chuyển động tròn',
     difficulty: 'Cơ bản',
     question:
@@ -615,8 +615,44 @@ export const CURATED_QUIZZES: QuizQuestion[] = [
       'Trong chuyển động cong bất kỳ: $\\vec{a} = \\vec{a}_t + \\vec{a}_n$, trong đó $a_t = \\frac{dv}{dt}$ đặc trưng cho sự biến đổi **độ lớn** vận tốc, còn $a_n = \\frac{v^2}{R}$ đặc trưng cho sự biến đổi **hướng**.',
   },
   {
+    id: 'vl1-2',
+    courseId: 'vat-ly-dai-cuong-1',
+    topic: 'Động lực học vật rắn quay',
+    difficulty: 'Trung bình',
+    question:
+      'Một đĩa tròn đặc đồng chất và một vành tròn mảnh cùng khối lượng $M$, cùng bán kính $R$ được thả lăn không trượt từ cùng độ cao $h$ trên mặt phẳng nghiêng. Vật nào xuống tới chân dốc trước?',
+    options: [
+      'Vành tròn mảnh ($I = MR^2$)',
+      '**Đĩa tròn đặc** ($I = \\frac{1}{2}MR^2$)',
+      'Hai vật xuống tới chân dốc cùng lúc vì cùng khối lượng $M$',
+      'Phụ thuộc vào góc nghiêng của mặt phẳng nghiêng',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Từ bảo toàn cơ năng $Mgh = \\frac{1}{2}Mv^2 + \\frac{1}{2}I\\omega^2 = \\frac{1}{2}Mv^2\\left(1 + \\frac{I}{MR^2}\\right)$, hệ số mômen quán tính $\\frac{I}{MR^2}$ càng nhỏ thì tốc độ tịnh tiến $v$ càng lớn. Đĩa đặc có $\\frac{1}{2} < 1$ nên xuống trước.',
+  },
+  {
+    id: 'vl1-3',
+    courseId: 'vat-ly-dai-cuong-1',
+    topic: 'Định luật I Nhiệt động lực học',
+    difficulty: 'Trung bình',
+    question:
+      'Trong quá trình **đẳng tích** ($V = \\text{const}$) của một khối khí lý tưởng, toàn bộ nhiệt lượng $Q$ mà khí nhận vào được dùng để:',
+    options: [
+      'Sinh công giãn nở $A = Q$ và nội năng không đổi',
+      '**Làm tăng nội năng** $\\Delta U = Q$ (vì công $A = \\int P\\,dV = 0$)',
+      'Chia đều một nửa cho công $A$ và một nửa cho $\\Delta U$',
+      'Giảm áp suất khí theo tỉ lệ nghịch với nhiệt độ',
+    ],
+    correctIndex: 1,
+    explanation:
+      'Theo Định luật I Nhiệt động lực học $\\Delta U = Q - A$. Khi thể tích không đổi ($dV = 0$), khí không sinh công ($A = 0$), nên $\\Delta U = Q = n C_V \\Delta T$.',
+  },
+
+  // ================= VẬT LÝ ĐẠI CƯƠNG 2 =================
+  {
     id: 'vl-2',
-    courseId: 'vat-ly-dai-cuong',
+    courseId: 'vat-ly-dai-cuong-2',
     topic: 'Định luật Gauss & Điện trường',
     difficulty: 'Trung bình',
     question:
@@ -633,7 +669,7 @@ export const CURATED_QUIZZES: QuizQuestion[] = [
   },
   {
     id: 'vl-3',
-    courseId: 'vat-ly-dai-cuong',
+    courseId: 'vat-ly-dai-cuong-2',
     topic: 'Cảm ứng điện từ (Faraday–Lenz)',
     difficulty: 'Trung bình',
     question:
@@ -650,7 +686,7 @@ export const CURATED_QUIZZES: QuizQuestion[] = [
   },
   {
     id: 'vl-4',
-    courseId: 'vat-ly-dai-cuong',
+    courseId: 'vat-ly-dai-cuong-2',
     topic: 'Tụ điện & Năng lượng điện trường',
     difficulty: 'Vận dụng',
     question:
