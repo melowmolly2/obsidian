@@ -3,10 +3,14 @@ import {
   Activity,
   ArrowLeft,
   BarChart3,
+  Binary,
   BookOpen,
   Box,
+  Brain,
+  Calculator,
   Compass,
   Database,
+  Flame,
   FlaskConical,
   GitBranch,
   Grid3x3,
@@ -14,26 +18,42 @@ import {
   Infinity as InfinityIcon,
   Layers,
   Network,
+  Route,
+  Scale,
   Sigma,
   SlidersHorizontal,
+  Sparkles,
+  Table2,
+  TreePine,
   TrendingUp,
   Waves,
+  Wind,
   Zap,
 } from 'lucide-react';
 import type { CourseInfo } from '../../types';
 import { ProbabilityLab } from './ProbabilityLab';
 import { RegressionLab } from './RegressionLab';
+import { HypothesisTestLab } from './HypothesisTestLab';
 import { ElectricFieldLab } from './ElectricFieldLab';
 import { RLCCircuitLab } from './RLCCircuitLab';
 import { OscillationLab } from './OscillationLab';
+import { OpticsQuantumLab } from './OpticsQuantumLab';
+import { ThermoMechanicsLab } from './ThermoMechanicsLab';
 import { Calculus3DLab } from './Calculus3DLab';
+import { ODEVectorFieldLab } from './ODEVectorFieldLab';
 import { LinearAlgebraLab } from './LinearAlgebraLab';
+import { GaussJordanLab } from './GaussJordanLab';
 import { Calculus1Lab } from './Calculus1Lab';
 import { DSASortingLab } from './DSASortingLab';
+import { AVLTreeLab } from './AVLTreeLab';
 import { AIPathfindingLab } from './AIPathfindingLab';
+import { AIMinimaxGDLab } from './AIMinimaxGDLab';
 import { NetworkTCPLab } from './NetworkTCPLab';
+import { NetworkSubnetRoutingLab } from './NetworkSubnetRoutingLab';
 import { DatabaseFDLab } from './DatabaseFDLab';
+import { DatabaseBPlusTxLab } from './DatabaseBPlusTxLab';
 import { DiscreteGraphLab } from './DiscreteGraphLab';
+import { KarnaughMapLab } from './KarnaughMapLab';
 import { OlympicCobwebLab } from './OlympicCobwebLab';
 import { RecursionStackLab } from './RecursionStackLab';
 import { HistoryTimelineLab } from './HistoryTimelineLab';
@@ -41,19 +61,29 @@ import { HistoryTimelineLab } from './HistoryTimelineLab';
 export type LabId =
   | 'probability-clt'
   | 'linear-regression'
+  | 'hypothesis-bayes'
+  | 'linear-algebra'
+  | 'gauss-jordan'
+  | 'calculus-1'
+  | 'calculus-3d'
+  | 'ode-vector-field'
+  | 'discrete-graph'
+  | 'karnaugh-map'
+  | 'olympic-cobweb'
   | 'electric-field'
   | 'rlc-circuit'
+  | 'optics-quantum'
   | 'oscillation'
-  | 'calculus-3d'
-  | 'linear-algebra'
-  | 'calculus-1'
-  | 'dsa-sorting'
-  | 'ai-pathfinding'
-  | 'network-tcp'
-  | 'database-fd'
-  | 'discrete-graph'
-  | 'olympic-cobweb'
+  | 'thermo-cycle'
   | 'recursion-stack'
+  | 'dsa-sorting'
+  | 'avl-hash'
+  | 'ai-pathfinding'
+  | 'ai-minimax-gd'
+  | 'network-tcp'
+  | 'network-subnet-sw'
+  | 'database-fd'
+  | 'database-bplus-tx'
   | 'history-timeline';
 
 export interface LabMeta {
@@ -69,6 +99,7 @@ export interface LabMeta {
 }
 
 export const LABS_CATALOG: LabMeta[] = [
+  // Math & OLP (11)
   {
     id: 'probability-clt',
     title: 'Phân phối xác suất & Định lý Giới hạn Trung tâm (CLT)',
@@ -92,6 +123,17 @@ export const LABS_CATALOG: LabMeta[] = [
     icon: TrendingUp,
   },
   {
+    id: 'hypothesis-bayes',
+    title: 'Kiểm định giả thuyết (α, β, Power), Khoảng tin cậy & Bayes',
+    shortTitle: 'Kiểm định & Bayes',
+    courseId: 'xac-suat-thong-ke',
+    courseCode: 'MAT1052',
+    courseLabel: 'Xác suất thống kê',
+    group: 'math',
+    summary: 'Tô vùng bác bỏ α, sai lầm loại II β, mô phỏng 40 khoảng tin cậy lặp và lưới 1.000 người cho Định lý Bayes.',
+    icon: Scale,
+  },
+  {
     id: 'linear-algebra',
     title: 'Biến đổi tuyến tính 2D, Định thức & Vector riêng',
     shortTitle: 'Biến đổi tuyến tính',
@@ -101,6 +143,17 @@ export const LABS_CATALOG: LabMeta[] = [
     group: 'math',
     summary: 'Kéo trực tiếp vector cơ sở î′, ĵ′ trên lưới để xem không gian biến dạng, diện tích det(A) và đường phương trị riêng.',
     icon: Grid3x3,
+  },
+  {
+    id: 'gauss-jordan',
+    title: 'Khử Gauss – Jordan từng bước (RREF & Hạng ma trận)',
+    shortTitle: 'Khử Gauss–Jordan',
+    courseId: 'dai-so-tuyen-tinh',
+    courseCode: 'MAT1093',
+    courseLabel: 'Đại số tuyến tính',
+    group: 'math',
+    summary: 'Chạy từng phép biến đổi sơ cấp hàng để đưa [A|b] về dạng bậc thang rút gọn, tính rank(A) và biện luận nghiệm.',
+    icon: Calculator,
   },
   {
     id: 'calculus-1',
@@ -125,6 +178,17 @@ export const LABS_CATALOG: LabMeta[] = [
     icon: Box,
   },
   {
+    id: 'ode-vector-field',
+    title: 'Trường hướng PTVP cấp 1 (Euler vs RK4) & Trường vector 2D',
+    shortTitle: 'PTVP & Vector Field',
+    courseId: 'giai-tich-2',
+    courseCode: 'MAT1042',
+    courseLabel: 'Giải tích 2',
+    group: 'math',
+    summary: 'Click thả điều kiện đầu (x₀, y₀) trên trường hướng để so sánh nghiệm Euler vs RK4 và quan sát div/curl trường vector 2D.',
+    icon: Wind,
+  },
+  {
     id: 'discrete-graph',
     title: 'Đồ thị & Cây khung nhỏ nhất (Kruskal / Prim)',
     shortTitle: 'Đồ thị & MST',
@@ -134,6 +198,17 @@ export const LABS_CATALOG: LabMeta[] = [
     group: 'math',
     summary: 'Kéo thả đỉnh trên đồ thị có trọng số và chạy từng bước Kruskal (DSU) hoặc Prim để quan sát quá trình dựng cây khung nhỏ nhất.',
     icon: GitBranch,
+  },
+  {
+    id: 'karnaugh-map',
+    title: 'Bìa Karnaugh (K-Map) & Rút gọn hàm Boole',
+    shortTitle: 'Bìa Karnaugh K-Map',
+    courseId: 'toan-roi-rac',
+    courseCode: 'MAT1057',
+    courseLabel: 'Toán rời rạc',
+    group: 'math',
+    summary: 'Click ô 0/1/X trên bìa K-Map 3–4 biến chuẩn mã Gray để tự động khoanh nhóm tối ưu và xuất công thức rút gọn SOP.',
+    icon: Binary,
   },
   {
     id: 'olympic-cobweb',
@@ -146,6 +221,8 @@ export const LABS_CATALOG: LabMeta[] = [
     summary: 'Trực quan hóa điểm bất động, hội tụ và hỗn loạn của dãy truy hồi x_{n+1} = f(x_n) (Logistic, Heron, Cosine, Phân thức).',
     icon: InfinityIcon,
   },
+
+  // Physics 1 & 2 (5)
   {
     id: 'electric-field',
     title: 'Trường tĩnh điện, Đường sức & Đường đẳng thế',
@@ -169,6 +246,17 @@ export const LABS_CATALOG: LabMeta[] = [
     icon: Waves,
   },
   {
+    id: 'optics-quantum',
+    title: 'Giao thoa khe Young, Cách tử nhiễu xạ & Hiệu ứng Quang điện',
+    shortTitle: 'Quang học & Quang điện',
+    courseId: 'vat-ly-dai-cuong',
+    courseCode: 'PHY1100',
+    courseLabel: 'Vật lý đại cương 2',
+    group: 'physics',
+    summary: 'Chỉnh bước sóng λ màu thật, số khe N để xem vân giao thoa–nhiễu xạ và mô phỏng tế bào quang điện ngoài Einstein.',
+    icon: Sparkles,
+  },
+  {
     id: 'oscillation',
     title: 'Dao động tắt dần, Cưỡng bức & Không gian pha',
     shortTitle: 'Dao động & Pha',
@@ -179,6 +267,19 @@ export const LABS_CATALOG: LabMeta[] = [
     summary: 'Mô phỏng con lắc lò xo theo phương trình vi phân bậc 2 bằng RK4 kèm đồ thị x(t) và quỹ đạo pha (x, v).',
     icon: Activity,
   },
+  {
+    id: 'thermo-cycle',
+    title: 'Chu trình Nhiệt động lực học (Carnot / Otto / P–V)',
+    shortTitle: 'Chu trình Nhiệt P–V',
+    courseId: 'vat-ly-dai-cuong',
+    courseCode: 'PHY1100',
+    courseLabel: 'Vật lý đại cương 1',
+    group: 'physics',
+    summary: 'Trực quan hóa đồ thị P–V, diện tích công sinh ra ∮ P dV, nhiệt nhận Q₁, nhiệt nhả Q₂ và hiệu suất động cơ nhiệt.',
+    icon: Flame,
+  },
+
+  // Computer Science (9)
   {
     id: 'recursion-stack',
     title: 'Cây đệ quy, Call Stack & Memoization',
@@ -202,6 +303,17 @@ export const LABS_CATALOG: LabMeta[] = [
     icon: SlidersHorizontal,
   },
   {
+    id: 'avl-hash',
+    title: 'Cây AVL tự cân bằng (LL/RR/LR/RL) & Bảng băm (Hash Table)',
+    shortTitle: 'Cây AVL & Hash Table',
+    courseId: 'ctdl-giai-thuat',
+    courseCode: 'INT2210',
+    courseLabel: 'CTDL & Giải thuật',
+    group: 'cs',
+    summary: 'Chèn khóa quan sát hệ số cân bằng BF và 4 phép xoay AVL, hoặc so sánh Separate Chaining vs Linear Probing.',
+    icon: TreePine,
+  },
+  {
     id: 'ai-pathfinding',
     title: 'Tìm đường trên lưới: A*, BFS, DFS & Dijkstra',
     shortTitle: 'Tìm đường A* / BFS',
@@ -211,6 +323,17 @@ export const LABS_CATALOG: LabMeta[] = [
     group: 'cs',
     summary: 'Vẽ tường chắn trên lưới và quan sát số nút mở rộng cùng đường đi ngắn nhất giữa A*, BFS, Dijkstra và DFS.',
     icon: Compass,
+  },
+  {
+    id: 'ai-minimax-gd',
+    title: 'Cắt tỉa Alpha–Beta (Minimax) & Gradient Descent 2D',
+    shortTitle: 'Alpha–Beta & ML GD',
+    courseId: 'tri-tue-nhan-tao',
+    courseCode: 'INT3401',
+    courseLabel: 'Trí tuệ nhân tạo',
+    group: 'cs',
+    summary: 'Sửa giá trị lá để xem các nhánh bị cắt tỉa trên cây trò chơi, và chạy Gradient Descent học biên phân loại Logistic 2D.',
+    icon: Brain,
   },
   {
     id: 'network-tcp',
@@ -224,6 +347,17 @@ export const LABS_CATALOG: LabMeta[] = [
     icon: Network,
   },
   {
+    id: 'network-subnet-sw',
+    title: 'Chia Subnet / CIDR, Longest Prefix Match & Sliding Window',
+    shortTitle: 'Subnet & Sliding Win',
+    courseId: 'mang-may-tinh',
+    courseCode: 'INT2213',
+    courseLabel: 'Mạng máy tính',
+    group: 'cs',
+    summary: 'Phân tách 32 bit IPv4, khớp tiền tố dài nhất trên bảng định tuyến và thả rớt gói để so sánh Go-Back-N vs Selective Repeat.',
+    icon: Route,
+  },
+  {
     id: 'database-fd',
     title: 'Bao đóng thuộc tính X⁺, Khóa ứng viên & Chuẩn hóa BCNF',
     shortTitle: 'Bao đóng & BCNF',
@@ -234,6 +368,19 @@ export const LABS_CATALOG: LabMeta[] = [
     summary: 'Nhập tập phụ thuộc hàm F để tính bao đóng X⁺ từng bước, tìm toàn bộ khóa ứng viên và kiểm tra 2NF/3NF/BCNF.',
     icon: Database,
   },
+  {
+    id: 'database-bplus-tx',
+    title: 'Cây chỉ mục B+ Tree & Đồ thị xung đột Transaction',
+    shortTitle: 'B+ Tree & Transaction',
+    courseId: 'co-so-du-lieu',
+    courseCode: 'INT2211',
+    courseLabel: 'Cơ sở dữ liệu',
+    group: 'cs',
+    summary: 'Chèn khóa quan sát tách nút lá B+ Tree có liên kết ngang, và vẽ Precedence Graph kiểm tra khả tuần tự xung đột.',
+    icon: Table2,
+  },
+
+  // Humanities (1)
   {
     id: 'history-timeline',
     title: 'Dòng thời gian Lịch sử Đảng & Tư tưởng Hồ Chí Minh (1911–nay)',
@@ -320,10 +467,10 @@ export function LabsHub({
         <div className="flex flex-wrap items-center gap-1.5">
           {(
             [
-              ['all', 'Tất cả (16)'],
-              ['math', 'Toán & OLP (7)'],
-              ['physics', 'Vật lý 1 & 2 (3)'],
-              ['cs', 'Khoa học máy tính (5)'],
+              ['all', `Tất cả (${LABS_CATALOG.length})`],
+              ['math', 'Toán & OLP (11)'],
+              ['physics', 'Vật lý 1 & 2 (5)'],
+              ['cs', 'Khoa học máy tính (9)'],
               ['humanities', 'LSĐ & TTHCM (1)'],
             ] as ['all' | 'math' | 'physics' | 'cs' | 'humanities', string][]
           ).map(([g, lbl]) => (
@@ -402,19 +549,29 @@ export function LabsHub({
 
         {activeLab.id === 'probability-clt' && <ProbabilityLab dark={dark} />}
         {activeLab.id === 'linear-regression' && <RegressionLab dark={dark} />}
+        {activeLab.id === 'hypothesis-bayes' && <HypothesisTestLab dark={dark} />}
         {activeLab.id === 'linear-algebra' && <LinearAlgebraLab dark={dark} />}
+        {activeLab.id === 'gauss-jordan' && <GaussJordanLab />}
         {activeLab.id === 'calculus-1' && <Calculus1Lab dark={dark} />}
         {activeLab.id === 'calculus-3d' && <Calculus3DLab dark={dark} />}
+        {activeLab.id === 'ode-vector-field' && <ODEVectorFieldLab dark={dark} />}
         {activeLab.id === 'discrete-graph' && <DiscreteGraphLab dark={dark} />}
+        {activeLab.id === 'karnaugh-map' && <KarnaughMapLab />}
         {activeLab.id === 'olympic-cobweb' && <OlympicCobwebLab dark={dark} />}
         {activeLab.id === 'electric-field' && <ElectricFieldLab dark={dark} />}
         {activeLab.id === 'rlc-circuit' && <RLCCircuitLab dark={dark} />}
+        {activeLab.id === 'optics-quantum' && <OpticsQuantumLab dark={dark} />}
         {activeLab.id === 'oscillation' && <OscillationLab dark={dark} />}
+        {activeLab.id === 'thermo-cycle' && <ThermoMechanicsLab dark={dark} />}
         {activeLab.id === 'recursion-stack' && <RecursionStackLab dark={dark} />}
         {activeLab.id === 'dsa-sorting' && <DSASortingLab dark={dark} />}
+        {activeLab.id === 'avl-hash' && <AVLTreeLab />}
         {activeLab.id === 'ai-pathfinding' && <AIPathfindingLab dark={dark} />}
+        {activeLab.id === 'ai-minimax-gd' && <AIMinimaxGDLab dark={dark} />}
         {activeLab.id === 'network-tcp' && <NetworkTCPLab dark={dark} />}
+        {activeLab.id === 'network-subnet-sw' && <NetworkSubnetRoutingLab />}
         {activeLab.id === 'database-fd' && <DatabaseFDLab />}
+        {activeLab.id === 'database-bplus-tx' && <DatabaseBPlusTxLab />}
         {activeLab.id === 'history-timeline' && <HistoryTimelineLab />}
       </section>
     </div>

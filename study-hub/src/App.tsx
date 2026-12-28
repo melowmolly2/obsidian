@@ -463,7 +463,7 @@ export function App() {
                     className="inline-flex items-center gap-2 px-4 py-2 rounded-md border border-[var(--border-strong)] bg-[var(--bg-elevated)] hover:border-[var(--accent-border)] text-xs sm:text-sm font-medium text-[var(--text-primary)] cursor-pointer transition-colors"
                   >
                     <FlaskConical className="w-4 h-4 text-[var(--cyan)]" />
-                    Mô phỏng tương tác (16)
+                    Mô phỏng tương tác (26)
                   </button>
                 </div>
               </div>
