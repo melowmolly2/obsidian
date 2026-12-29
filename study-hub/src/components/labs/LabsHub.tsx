@@ -378,13 +378,13 @@ export const LABS_CATALOG: LabMeta[] = [
   },
   {
     id: 'graph-algorithms',
-    title: 'Thuật toán Đồ thị thật: BFS, DFS, Dijkstra, Bellman–Ford & Topo Sort',
-    shortTitle: 'Đồ thị thật (BFS/Dijkstra)',
+    title: 'Đồ thị thật (13 thuật toán): BFS, DFS, UCS, IDS, Bi-BFS, Greedy, A*, Beam, Dijkstra, Bellman–Ford, Floyd–Warshall, Topo & Tarjan SCC',
+    shortTitle: 'Đồ thị thật (13 thuật toán)',
     courseId: 'ctdl-giai-thuat',
     courseCode: 'INT2210',
-    courseLabel: 'CTDL & Giải thuật',
+    courseLabel: 'CTDL & AI',
     group: 'cs',
-    summary: 'Kéo thả đỉnh, tự vẽ cạnh có/không hướng (kể cả trọng số âm) và chạy từng bước BFS, DFS, Dijkstra, Bellman–Ford, Kahn Topo Sort.',
+    summary: 'Kéo thả đỉnh (đổi h(n) trực tiếp), tự vẽ cạnh có/vô hướng (kể cả cạnh âm) và chạy từng bước toàn bộ 13 thuật toán đồ thị & tìm đường trong vault.',
     icon: Network,
   },
   {
