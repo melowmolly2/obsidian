@@ -44,7 +44,9 @@ import { DCCircuitRCLab } from './DCCircuitRCLab';
 import { MagnetismFaradayLab } from './MagnetismFaradayLab';
 import { RLCCircuitLab } from './RLCCircuitLab';
 import { GeometricOpticsLab } from './GeometricOpticsLab';
+import { EMWaveQuantumLab } from './EMWaveQuantumLab';
 import { OscillationLab } from './OscillationLab';
+import { NewtonFBDLab } from './NewtonFBDLab';
 import { CollisionRotationLab } from './CollisionRotationLab';
 import { OpticsQuantumLab } from './OpticsQuantumLab';
 import { ThermoMechanicsLab } from './ThermoMechanicsLab';
@@ -97,8 +99,10 @@ export type LabId =
   | 'magnetism-faraday'
   | 'rlc-circuit'
   | 'geometric-optics'
+  | 'emwave-quantum'
   | 'optics-quantum'
   | 'oscillation'
+  | 'newton-fbd'
   | 'collision-rotation'
   | 'thermo-cycle'
   | 'mechanics-orbit'
@@ -279,7 +283,7 @@ export const LABS_CATALOG: LabMeta[] = [
     icon: InfinityIcon,
   },
 
-  // Physics 1 & 2 (10)
+  // Physics 1 & 2 (12)
   {
     id: 'electric-field',
     title: 'Trường tĩnh điện, Đường sức & Đường đẳng thế',
@@ -336,6 +340,17 @@ export const LABS_CATALOG: LabMeta[] = [
     icon: Compass,
   },
   {
+    id: 'emwave-quantum',
+    title: 'Sóng điện từ (Phân cực Malus) & Hạt trong Giếng thế 1D',
+    shortTitle: 'Sóng EM & Giếng thế 1D',
+    courseId: 'vat-ly-dai-cuong-2',
+    courseCode: 'PHY1096',
+    courseLabel: 'Vật lý đại cương 2',
+    group: 'physics',
+    summary: 'Trực quan hóa sóng ngang E ⊥ B, nghịch lý 3 kính phân cực Malus và hàm sóng ψ_n(x), mật độ xác suất |ψ_n(x)|² trong giếng thế vô hạn.',
+    icon: Radar,
+  },
+  {
     id: 'optics-quantum',
     title: 'Giao thoa khe Young, Cách tử nhiễu xạ & Hiệu ứng Quang điện',
     shortTitle: 'Quang học & Quang điện',
@@ -356,6 +371,17 @@ export const LABS_CATALOG: LabMeta[] = [
     group: 'physics',
     summary: 'Mô phỏng con lắc lò xo theo RK4 kèm quỹ đạo pha (x, v), và so sánh trực tiếp con lắc đơn góc lớn sin(θ) với xấp xỉ góc nhỏ.',
     icon: Activity,
+  },
+  {
+    id: 'newton-fbd',
+    title: 'Định luật Newton: Biểu đồ lực FBD (Ma sát) & Hệ ròng rọc Atwood',
+    shortTitle: 'FBD Ma sát & Ròng rọc',
+    courseId: 'vat-ly-dai-cuong-1',
+    courseCode: 'PHY1095',
+    courseLabel: 'Vật lý đại cương 1',
+    group: 'physics',
+    summary: 'Vẽ trực tiếp vector P, N, F_ms, F_kéo trên mặt phẳng nghiêng (ngưỡng ma sát nghỉ/trượt) và mô phỏng ròng rọc Atwood có/không khối lượng.',
+    icon: Wind,
   },
   {
     id: 'collision-rotation',
@@ -669,7 +695,7 @@ export function LabsHub({
             [
               ['all', `Tất cả (${LABS_CATALOG.length})`],
               ['math', 'Toán & OLP (13)'],
-              ['physics', 'Vật lý 1 & 2 (10)'],
+              ['physics', 'Vật lý 1 & 2 (12)'],
               ['cs', 'Khoa học máy tính (17)'],
               ['humanities', 'LSĐ & TTHCM (1)'],
             ] as ['all' | 'math' | 'physics' | 'cs' | 'humanities', string][]
@@ -765,8 +791,10 @@ export function LabsHub({
         {activeLab.id === 'magnetism-faraday' && <MagnetismFaradayLab dark={dark} />}
         {activeLab.id === 'rlc-circuit' && <RLCCircuitLab dark={dark} />}
         {activeLab.id === 'geometric-optics' && <GeometricOpticsLab />}
+        {activeLab.id === 'emwave-quantum' && <EMWaveQuantumLab dark={dark} />}
         {activeLab.id === 'optics-quantum' && <OpticsQuantumLab dark={dark} />}
         {activeLab.id === 'oscillation' && <OscillationLab dark={dark} />}
+        {activeLab.id === 'newton-fbd' && <NewtonFBDLab dark={dark} />}
         {activeLab.id === 'collision-rotation' && <CollisionRotationLab dark={dark} />}
         {activeLab.id === 'thermo-cycle' && <ThermoMechanicsLab dark={dark} />}
         {activeLab.id === 'mechanics-orbit' && <MechanicsOrbitLab dark={dark} />}
