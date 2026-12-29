@@ -1382,7 +1382,7 @@ function buildSteps(
         guard.add(curIdx);
         pathNodes.push(nodes[curIdx].id);
         if (curIdx === ti) break;
-        const nxt = nextMat[curIdx][ti];
+        const nxt: number | null = nextMat[curIdx][ti];
         if (nxt !== null) pathEdges.push([nodes[curIdx].id, nodes[nxt].id]);
         curIdx = nxt;
       }
