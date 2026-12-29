@@ -137,6 +137,40 @@ export function SliderControl({
   );
 }
 
+export function SpeedControl({
+  value,
+  onChange,
+  options = [0.25, 0.5, 1, 2],
+  label = 'Tốc độ',
+}: {
+  value: number;
+  onChange: (v: number) => void;
+  options?: number[];
+  label?: string;
+}) {
+  return (
+    <div className="inline-flex items-center gap-1.5 flex-wrap">
+      {label && <span className="text-[11px] font-mono text-[var(--text-muted)]">{label}:</span>}
+      <div className="inline-flex rounded-md border border-[var(--border-subtle)] bg-[var(--bg-base)] p-0.5">
+        {options.map((opt) => (
+          <button
+            key={opt}
+            type="button"
+            onClick={() => onChange(opt)}
+            className={`px-2 py-0.5 rounded text-[11px] font-mono cursor-pointer transition-colors ${
+              value === opt
+                ? 'bg-[var(--accent-soft)] text-[var(--accent)] font-semibold'
+                : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
+            }`}
+          >
+            {opt}×
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 export function MetricTile({
   label,
   value,

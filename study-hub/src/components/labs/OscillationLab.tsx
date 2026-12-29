@@ -1,9 +1,10 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Play, Pause, RotateCcw, Sparkles } from 'lucide-react';
-import { MathTex, MetricTile, SliderControl, getCanvasPalette, setupHiDPICanvas } from './labUtils';
+import { MathTex, MetricTile, SliderControl, SpeedControl, getCanvasPalette, setupHiDPICanvas } from './labUtils';
 
 export function OscillationLab({ dark }: { dark: boolean }) {
   const [labTab, setLabTab] = useState<'spring' | 'pendulum'>('spring');
+  const [speed, setSpeed] = useState(1);
 
   // === TAB 1: SPRING-MASS ===
   const [m, setM] = useState(1.0);
@@ -105,7 +106,7 @@ export function OscillationLab({ dark }: { dark: boolean }) {
     };
 
     const draw = (now: number) => {
-      const dt = Math.min(0.03, (now - last) / 1000);
+      const dt = Math.min(0.03, (now - last) / 1000) * speed;
       last = now;
       if (playing) {
         // 2 substeps for high RK4 accuracy
@@ -278,7 +279,7 @@ export function OscillationLab({ dark }: { dark: boolean }) {
 
     rafId = requestAnimationFrame(draw);
     return () => cancelAnimationFrame(rafId);
-  }, [m, k, b, F0, omegaF, playing, dark, labTab]);
+  }, [m, k, b, F0, omegaF, playing, speed, dark, labTab]);
 
   // Pendulum RK4 loop (exact nonlinear sin(θ) vs linear small-angle θ)
   useEffect(() => {
@@ -320,7 +321,7 @@ export function OscillationLab({ dark }: { dark: boolean }) {
     };
 
     const drawPend = (now: number) => {
-      const dt = Math.min(0.03, (now - last) / 1000);
+      const dt = Math.min(0.03, (now - last) / 1000) * speed;
       last = now;
       if (pendPlaying) {
         stepPend(dt * 0.5);
@@ -440,7 +441,7 @@ export function OscillationLab({ dark }: { dark: boolean }) {
 
     raf = requestAnimationFrame(drawPend);
     return () => cancelAnimationFrame(raf);
-  }, [labTab, pendL, pendDamp, pendTheta0Deg, pendPlaying, dark]);
+  }, [labTab, pendL, pendDamp, pendTheta0Deg, pendPlaying, speed, dark]);
 
   const pendT0 = 2 * Math.PI * Math.sqrt(pendL / 9.81);
   const th0Rad = (pendTheta0Deg * Math.PI) / 180;
@@ -448,27 +449,30 @@ export function OscillationLab({ dark }: { dark: boolean }) {
 
   return (
     <div className="space-y-4">
-      <div className="flex flex-wrap items-center gap-2">
-        <button
-          onClick={() => setLabTab('spring')}
-          className={`px-3 py-1.5 rounded-md text-xs font-mono border cursor-pointer transition-colors ${
-            labTab === 'spring'
-              ? 'bg-[var(--accent-soft)] text-[var(--accent)] border-[var(--accent-border)] font-semibold'
-              : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
-          }`}
-        >
-          1. Con lắc lò xo (Tắt dần & Cưỡng bức)
-        </button>
-        <button
-          onClick={() => setLabTab('pendulum')}
-          className={`px-3 py-1.5 rounded-md text-xs font-mono border cursor-pointer transition-colors ${
-            labTab === 'pendulum'
-              ? 'bg-[var(--accent-soft)] text-[var(--accent)] border-[var(--accent-border)] font-semibold'
-              : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
-          }`}
-        >
-          2. Con lắc đơn (Góc lớn phi tuyến vs Góc nhỏ)
-        </button>
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="flex flex-wrap items-center gap-2">
+          <button
+            onClick={() => setLabTab('spring')}
+            className={`px-3 py-1.5 rounded-md text-xs font-mono border cursor-pointer transition-colors ${
+              labTab === 'spring'
+                ? 'bg-[var(--accent-soft)] text-[var(--accent)] border-[var(--accent-border)] font-semibold'
+                : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
+            }`}
+          >
+            1. Con lắc lò xo (Tắt dần & Cưỡng bức)
+          </button>
+          <button
+            onClick={() => setLabTab('pendulum')}
+            className={`px-3 py-1.5 rounded-md text-xs font-mono border cursor-pointer transition-colors ${
+              labTab === 'pendulum'
+                ? 'bg-[var(--accent-soft)] text-[var(--accent)] border-[var(--accent-border)] font-semibold'
+                : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
+            }`}
+          >
+            2. Con lắc đơn (Góc lớn phi tuyến vs Góc nhỏ)
+          </button>
+        </div>
+        <SpeedControl value={speed} onChange={setSpeed} />
       </div>
 
       {labTab === 'pendulum' ? (

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Play, Pause, RotateCcw, SkipForward } from 'lucide-react';
-import { MetricTile, SliderControl, getCanvasPalette, setupHiDPICanvas } from './labUtils';
+import { MetricTile, SliderControl, SpeedControl, getCanvasPalette, setupHiDPICanvas } from './labUtils';
 
 type RecKind = 'fib' | 'fact' | 'hanoi';
 
@@ -124,6 +124,7 @@ export function RecursionStackLab({ dark }: { dark: boolean }) {
   const [useMemoize, setUseMemoize] = useState(false);
   const [stepIdx, setStepIdx] = useState(0);
   const [playing, setPlaying] = useState(false);
+  const [speed, setSpeed] = useState(1);
 
   const canvasRef = useRef<HTMLCanvasElement>(null);
 
@@ -146,9 +147,9 @@ export function RecursionStackLab({ dark }: { dark: boolean }) {
         }
         return s + 1;
       });
-    }, 450);
+    }, Math.round(450 / speed));
     return () => window.clearInterval(id);
-  }, [playing, steps.length]);
+  }, [playing, steps.length, speed]);
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -328,7 +329,9 @@ export function RecursionStackLab({ dark }: { dark: boolean }) {
             </div>
           </div>
 
-          <div className="flex gap-1.5 pt-2 border-t border-[var(--border-subtle)]">
+          <div className="pt-2 border-t border-[var(--border-subtle)] space-y-2.5">
+            <SpeedControl value={speed} onChange={setSpeed} />
+            <div className="flex gap-1.5">
             <button
               onClick={() => {
                 if (!playing && stepIdx >= steps.length - 1) setStepIdx(0);
@@ -357,6 +360,7 @@ export function RecursionStackLab({ dark }: { dark: boolean }) {
             >
               <RotateCcw className="w-3.5 h-3.5" />
             </button>
+            </div>
           </div>
         </div>
       </div>

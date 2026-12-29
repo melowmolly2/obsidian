@@ -1,12 +1,13 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Play, Pause, RotateCcw, Zap, ToggleLeft, ToggleRight } from 'lucide-react';
-import { MathTex, MetricTile, SliderControl, getCanvasPalette, setupHiDPICanvas } from './labUtils';
+import { MathTex, MetricTile, SliderControl, SpeedControl, getCanvasPalette, setupHiDPICanvas } from './labUtils';
 
 type TabMode = 'dc' | 'rc';
 type DCTopology = 'series-parallel' | 'two-loop' | 'wheatstone';
 
 export function DCCircuitRCLab({ dark }: { dark: boolean }) {
   const [tab, setTab] = useState<TabMode>('dc');
+  const [speed, setSpeed] = useState(1);
 
   // === TAB 1: DC KIRCHHOFF ===
   const [topology, setTopology] = useState<DCTopology>('series-parallel');
@@ -37,12 +38,12 @@ export function DCCircuitRCLab({ dark }: { dark: boolean }) {
     const tick = (now: number) => {
       const dt = Math.min(0.05, (now - last) / 1000);
       last = now;
-      setAnimPhase((p) => (p + dt * 45) % 1000);
+      setAnimPhase((p) => (p + dt * 45 * speed) % 1000);
       raf = requestAnimationFrame(tick);
     };
     raf = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(raf);
-  }, [tab]);
+  }, [tab, speed]);
 
   // Solve DC circuit exactly
   const dcResult = useMemo(() => {
@@ -156,14 +157,14 @@ export function DCCircuitRCLab({ dark }: { dark: boolean }) {
       const dt = Math.min(0.05, (now - last) / 1000);
       last = now;
       setRcT((prev) => {
-        const next = prev + dt * (tMax / 8);
+        const next = prev + dt * (tMax / 8) * speed;
         return next >= tMax ? tMax : next;
       });
       raf = requestAnimationFrame(tick);
     };
     raf = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(raf);
-  }, [tab, rcPlaying, tMax]);
+  }, [tab, rcPlaying, tMax, speed]);
 
   // Instantaneous RC values
   const rcNow = useMemo(() => {
@@ -330,31 +331,34 @@ export function DCCircuitRCLab({ dark }: { dark: boolean }) {
   return (
     <div className="space-y-4">
       {/* Mode switcher */}
-      <div className="flex flex-wrap items-center gap-2">
-        <button
-          onClick={() => setTab('dc')}
-          className={`px-3 py-1.5 rounded-md text-xs font-mono border cursor-pointer transition-colors ${
-            tab === 'dc'
-              ? 'bg-[var(--accent-soft)] text-[var(--accent)] border-[var(--accent-border)] font-semibold'
-              : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
-          }`}
-        >
-          1. Mạch DC & Định luật Kirchhoff
-        </button>
-        <button
-          onClick={() => {
-            setTab('rc');
-            setRcT(0);
-            setRcPlaying(true);
-          }}
-          className={`px-3 py-1.5 rounded-md text-xs font-mono border cursor-pointer transition-colors ${
-            tab === 'rc'
-              ? 'bg-[var(--accent-soft)] text-[var(--accent)] border-[var(--accent-border)] font-semibold'
-              : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
-          }`}
-        >
-          2. Mạch Nạp – Xả tụ RC (τ = RC)
-        </button>
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="flex flex-wrap items-center gap-2">
+          <button
+            onClick={() => setTab('dc')}
+            className={`px-3 py-1.5 rounded-md text-xs font-mono border cursor-pointer transition-colors ${
+              tab === 'dc'
+                ? 'bg-[var(--accent-soft)] text-[var(--accent)] border-[var(--accent-border)] font-semibold'
+                : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
+            }`}
+          >
+            1. Mạch DC & Định luật Kirchhoff
+          </button>
+          <button
+            onClick={() => {
+              setTab('rc');
+              setRcT(0);
+              setRcPlaying(true);
+            }}
+            className={`px-3 py-1.5 rounded-md text-xs font-mono border cursor-pointer transition-colors ${
+              tab === 'rc'
+                ? 'bg-[var(--accent-soft)] text-[var(--accent)] border-[var(--accent-border)] font-semibold'
+                : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
+            }`}
+          >
+            2. Mạch Nạp – Xả tụ RC (τ = RC)
+          </button>
+        </div>
+        <SpeedControl value={speed} onChange={setSpeed} />
       </div>
 
       {tab === 'dc' ? (

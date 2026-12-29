@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Play, Pause, RotateCcw, Plus, Minus, Sparkles } from 'lucide-react';
-import { MathTex, MetricTile, getCanvasPalette, setupHiDPICanvas } from './labUtils';
+import { MathTex, MetricTile, SpeedControl, getCanvasPalette, setupHiDPICanvas } from './labUtils';
 
 interface Charge {
   x: number; // normalized [0, 1]
@@ -68,6 +68,7 @@ export function ElectricFieldLab({ dark }: { dark: boolean }) {
   const [showLines, setShowLines] = useState(true);
   const [showEquipotential, setShowEquipotential] = useState(true);
   const [simParticle, setSimParticle] = useState(false);
+  const [speed, setSpeed] = useState(1);
   const [hoverInfo, setHoverInfo] = useState<{ ex: number; ey: number; mag: number; v: number } | null>(null);
 
   const canvasRef = useRef<HTMLCanvasElement>(null);
@@ -213,7 +214,7 @@ export function ElectricFieldLab({ dark }: { dark: boolean }) {
       // 4. Test particle animation
       if (simParticle && particleRef.current) {
         const p = particleRef.current;
-        const dt = 0.008;
+        const dt = 0.008 * speed;
         const { ex, ey } = computeField(p.x, p.y, charges);
         const ax = Math.max(-18, Math.min(18, ex * 0.025));
         const ay = Math.max(-18, Math.min(18, ey * 0.025));
@@ -280,7 +281,7 @@ export function ElectricFieldLab({ dark }: { dark: boolean }) {
 
     render();
     return () => cancelAnimationFrame(rafId);
-  }, [charges, showVectors, showLines, showEquipotential, simParticle, dark]);
+  }, [charges, showVectors, showLines, showEquipotential, simParticle, speed, dark]);
 
   const toNorm = (e: React.MouseEvent<HTMLCanvasElement>) => {
     const canvas = canvasRef.current!;
@@ -430,7 +431,9 @@ export function ElectricFieldLab({ dark }: { dark: boolean }) {
           </label>
         </div>
 
-        <div className="flex gap-2 pt-2 border-t border-[var(--border-subtle)]">
+        <div className="pt-2 border-t border-[var(--border-subtle)] space-y-2.5">
+          <SpeedControl value={speed} onChange={setSpeed} />
+          <div className="flex gap-2">
           <button
             onClick={() => {
               if (simParticle) setSimParticle(false);
@@ -451,6 +454,7 @@ export function ElectricFieldLab({ dark }: { dark: boolean }) {
           >
             <RotateCcw className="w-3.5 h-3.5" />
           </button>
+          </div>
         </div>
       </div>
     </div>

@@ -1,11 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Play, Pause, RotateCcw, Sparkles, ArrowLeftRight } from 'lucide-react';
-import { MathTex, MetricTile, SliderControl, getCanvasPalette, setupHiDPICanvas } from './labUtils';
+import { MathTex, MetricTile, SliderControl, SpeedControl, getCanvasPalette, setupHiDPICanvas } from './labUtils';
 
 type TabMode = 'lorentz' | 'faraday';
 
 export function MagnetismFaradayLab({ dark }: { dark: boolean }) {
   const [tab, setTab] = useState<TabMode>('lorentz');
+  const [speed, setSpeed] = useState(1);
 
   // === TAB 1: LORENTZ FORCE ===
   const [qCharge, setQCharge] = useState(1); // units of e (-2..+2)
@@ -80,7 +81,7 @@ export function MagnetismFaradayLab({ dark }: { dark: boolean }) {
     };
 
     const draw = (now: number) => {
-      const dt = Math.min(0.03, (now - last) / 1000);
+      const dt = Math.min(0.03, (now - last) / 1000) * speed;
       last = now;
       if (lorentzPlaying) {
         stepRK4(dt * 0.5);
@@ -210,7 +211,7 @@ export function MagnetismFaradayLab({ dark }: { dark: boolean }) {
 
     raf = requestAnimationFrame(draw);
     return () => cancelAnimationFrame(raf);
-  }, [tab, qCharge, mass, v0, Bfield, Efield, lorentzPlaying, dark]);
+  }, [tab, qCharge, mass, v0, Bfield, Efield, lorentzPlaying, speed, dark]);
 
   // === TAB 2: FARADAY & LENZ ===
   const [magnetX, setMagnetX] = useState(-1.6); // -2.5 .. +2.5 (coil at 0)
@@ -237,7 +238,7 @@ export function MagnetismFaradayLab({ dark }: { dark: boolean }) {
     let last = performance.now();
 
     const tick = (now: number) => {
-      const dt = Math.min(0.04, (now - last) / 1000);
+      const dt = Math.min(0.04, (now - last) / 1000) * speed;
       last = now;
       const st = faradayRef.current;
       st.t += dt;
@@ -317,34 +318,37 @@ export function MagnetismFaradayLab({ dark }: { dark: boolean }) {
 
     raf = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(raf);
-  }, [tab, magnetX, coilTurns, polarity, autoOsc, dark]);
+  }, [tab, magnetX, coilTurns, polarity, autoOsc, speed, dark]);
 
   const emfLive = faradayRef.current.emf;
   const bulbGlow = Math.min(1, Math.abs(emfLive) / 10);
 
   return (
     <div className="space-y-4">
-      <div className="flex flex-wrap items-center gap-2">
-        <button
-          onClick={() => setTab('lorentz')}
-          className={`px-3 py-1.5 rounded-md text-xs font-mono border cursor-pointer transition-colors ${
-            tab === 'lorentz'
-              ? 'bg-[var(--accent-soft)] text-[var(--accent)] border-[var(--accent-border)] font-semibold'
-              : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
-          }`}
-        >
-          1. Lực Lorentz & Bộ lọc vận tốc
-        </button>
-        <button
-          onClick={() => setTab('faraday')}
-          className={`px-3 py-1.5 rounded-md text-xs font-mono border cursor-pointer transition-colors ${
-            tab === 'faraday'
-              ? 'bg-[var(--accent-soft)] text-[var(--accent)] border-[var(--accent-border)] font-semibold'
-              : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
-          }`}
-        >
-          2. Cảm ứng Faraday & Định luật Lenz
-        </button>
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="flex flex-wrap items-center gap-2">
+          <button
+            onClick={() => setTab('lorentz')}
+            className={`px-3 py-1.5 rounded-md text-xs font-mono border cursor-pointer transition-colors ${
+              tab === 'lorentz'
+                ? 'bg-[var(--accent-soft)] text-[var(--accent)] border-[var(--accent-border)] font-semibold'
+                : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
+            }`}
+          >
+            1. Lực Lorentz & Bộ lọc vận tốc
+          </button>
+          <button
+            onClick={() => setTab('faraday')}
+            className={`px-3 py-1.5 rounded-md text-xs font-mono border cursor-pointer transition-colors ${
+              tab === 'faraday'
+                ? 'bg-[var(--accent-soft)] text-[var(--accent)] border-[var(--accent-border)] font-semibold'
+                : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
+            }`}
+          >
+            2. Cảm ứng Faraday & Định luật Lenz
+          </button>
+        </div>
+        <SpeedControl value={speed} onChange={setSpeed} />
       </div>
 
       {tab === 'lorentz' ? (

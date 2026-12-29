@@ -1,11 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Play, Pause, RotateCcw, Sparkles } from 'lucide-react';
-import { MathTex, MetricTile, SliderControl, getCanvasPalette, setupHiDPICanvas } from './labUtils';
+import { MathTex, MetricTile, SliderControl, SpeedControl, getCanvasPalette, setupHiDPICanvas } from './labUtils';
 
 type TabMode = 'incline' | 'atwood';
 
 export function NewtonFBDLab({ dark }: { dark: boolean }) {
   const [tab, setTab] = useState<TabMode>('incline');
+  const [speed, setSpeed] = useState(1);
   const g = 9.81;
 
   // === TAB 1: INCLINED PLANE + FRICTION + FBD ===
@@ -62,7 +63,7 @@ export function NewtonFBDLab({ dark }: { dark: boolean }) {
     let last = performance.now();
 
     const draw = (now: number) => {
-      const dt = Math.min(0.035, (now - last) / 1000);
+      const dt = Math.min(0.035, (now - last) / 1000) * speed;
       last = now;
       const st = incStateRef.current;
 
@@ -197,7 +198,7 @@ export function NewtonFBDLab({ dark }: { dark: boolean }) {
 
     raf = requestAnimationFrame(draw);
     return () => cancelAnimationFrame(raf);
-  }, [tab, mass, thetaDeg, muS, muK, fPull, incPlaying, incPhysics, dark]);
+  }, [tab, mass, thetaDeg, muS, muK, fPull, incPlaying, incPhysics, speed, dark]);
 
   // === TAB 2: ATWOOD MACHINE ===
   const [mA, setMA] = useState(3.0);
@@ -219,7 +220,7 @@ export function NewtonFBDLab({ dark }: { dark: boolean }) {
     let raf = 0;
     let last = performance.now();
     const tick = (now: number) => {
-      const dt = Math.min(0.035, (now - last) / 1000);
+      const dt = Math.min(0.035, (now - last) / 1000) * speed;
       last = now;
       atVelRef.current += atwood.accel * dt * 16;
       setAtY((prev) => {
@@ -234,36 +235,39 @@ export function NewtonFBDLab({ dark }: { dark: boolean }) {
     };
     raf = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(raf);
-  }, [tab, atPlaying, atwood.accel]);
+  }, [tab, atPlaying, atwood.accel, speed]);
 
   return (
     <div className="space-y-4">
-      <div className="flex flex-wrap items-center gap-2">
-        <button
-          onClick={() => setTab('incline')}
-          className={`px-3 py-1.5 rounded-md text-xs font-mono border cursor-pointer transition-colors ${
-            tab === 'incline'
-              ? 'bg-[var(--accent-soft)] text-[var(--accent)] border-[var(--accent-border)] font-semibold'
-              : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
-          }`}
-        >
-          1. Mặt phẳng nghiêng & Biểu đồ lực FBD
-        </button>
-        <button
-          onClick={() => {
-            setTab('atwood');
-            atVelRef.current = 0;
-            setAtY(0);
-            setAtPlaying(true);
-          }}
-          className={`px-3 py-1.5 rounded-md text-xs font-mono border cursor-pointer transition-colors ${
-            tab === 'atwood'
-              ? 'bg-[var(--accent-soft)] text-[var(--accent)] border-[var(--accent-border)] font-semibold'
-              : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
-          }`}
-        >
-          2. Hệ ròng rọc Atwood (Có/Không khối lượng ròng rọc)
-        </button>
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="flex flex-wrap items-center gap-2">
+          <button
+            onClick={() => setTab('incline')}
+            className={`px-3 py-1.5 rounded-md text-xs font-mono border cursor-pointer transition-colors ${
+              tab === 'incline'
+                ? 'bg-[var(--accent-soft)] text-[var(--accent)] border-[var(--accent-border)] font-semibold'
+                : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
+            }`}
+          >
+            1. Mặt phẳng nghiêng & Biểu đồ lực FBD
+          </button>
+          <button
+            onClick={() => {
+              setTab('atwood');
+              atVelRef.current = 0;
+              setAtY(0);
+              setAtPlaying(true);
+            }}
+            className={`px-3 py-1.5 rounded-md text-xs font-mono border cursor-pointer transition-colors ${
+              tab === 'atwood'
+                ? 'bg-[var(--accent-soft)] text-[var(--accent)] border-[var(--accent-border)] font-semibold'
+                : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
+            }`}
+          >
+            2. Hệ ròng rọc Atwood (Có/Không khối lượng ròng rọc)
+          </button>
+        </div>
+        <SpeedControl value={speed} onChange={setSpeed} />
       </div>
 
       {tab === 'incline' ? (

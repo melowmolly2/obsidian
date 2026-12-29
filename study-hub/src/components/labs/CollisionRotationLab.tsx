@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Play, Pause, RotateCcw, Sparkles } from 'lucide-react';
-import { MathTex, MetricTile, SliderControl, getCanvasPalette, setupHiDPICanvas } from './labUtils';
+import { MathTex, MetricTile, SliderControl, SpeedControl, getCanvasPalette, setupHiDPICanvas } from './labUtils';
 
 type TabMode = 'collision' | 'rolling';
 
@@ -13,6 +13,7 @@ const ROLLING_BODIES = [
 
 export function CollisionRotationLab({ dark }: { dark: boolean }) {
   const [tab, setTab] = useState<TabMode>('collision');
+  const [speed, setSpeed] = useState(1);
 
   // === TAB 1: 1D COLLISION ===
   const [m1, setM1] = useState(2.0);
@@ -55,7 +56,7 @@ export function CollisionRotationLab({ dark }: { dark: boolean }) {
     let last = performance.now();
 
     const draw = (now: number) => {
-      const dt = Math.min(0.035, (now - last) / 1000);
+      const dt = Math.min(0.035, (now - last) / 1000) * speed;
       last = now;
       const st = colRef.current;
       const r1 = 22 + m1 * 3.2;
@@ -186,7 +187,7 @@ export function CollisionRotationLab({ dark }: { dark: boolean }) {
 
     raf = requestAnimationFrame(draw);
     return () => cancelAnimationFrame(raf);
-  }, [tab, m1, m2, restitution, colPlaying, colPhysics, dark]);
+  }, [tab, m1, m2, restitution, colPlaying, colPhysics, speed, dark]);
 
   // === TAB 2: ROLLING WITHOUT SLIPPING RACE ===
   const [angleDeg, setAngleDeg] = useState(25);
@@ -215,7 +216,7 @@ export function CollisionRotationLab({ dark }: { dark: boolean }) {
     let raf = 0;
     let last = performance.now();
     const tick = (now: number) => {
-      const dt = Math.min(0.04, (now - last) / 1000);
+      const dt = Math.min(0.04, (now - last) / 1000) * speed;
       last = now;
       setRollT((prev) => {
         const next = prev + dt;
@@ -229,7 +230,7 @@ export function CollisionRotationLab({ dark }: { dark: boolean }) {
     };
     raf = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(raf);
-  }, [tab, rollPlaying, maxFinishTime]);
+  }, [tab, rollPlaying, maxFinishTime, speed]);
 
   useEffect(() => {
     if (tab !== 'rolling') return;
@@ -327,31 +328,34 @@ export function CollisionRotationLab({ dark }: { dark: boolean }) {
 
   return (
     <div className="space-y-4">
-      <div className="flex flex-wrap items-center gap-2">
-        <button
-          onClick={() => setTab('collision')}
-          className={`px-3 py-1.5 rounded-md text-xs font-mono border cursor-pointer transition-colors ${
-            tab === 'collision'
-              ? 'bg-[var(--accent-soft)] text-[var(--accent)] border-[var(--accent-border)] font-semibold'
-              : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
-          }`}
-        >
-          1. Va chạm 1D & Bảo toàn Động lượng
-        </button>
-        <button
-          onClick={() => {
-            setTab('rolling');
-            setRollT(0);
-            setRollPlaying(true);
-          }}
-          className={`px-3 py-1.5 rounded-md text-xs font-mono border cursor-pointer transition-colors ${
-            tab === 'rolling'
-              ? 'bg-[var(--accent-soft)] text-[var(--accent)] border-[var(--accent-border)] font-semibold'
-              : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
-          }`}
-        >
-          2. Đua 4 Vật rắn Lăn không trượt (Momen quán tính)
-        </button>
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="flex flex-wrap items-center gap-2">
+          <button
+            onClick={() => setTab('collision')}
+            className={`px-3 py-1.5 rounded-md text-xs font-mono border cursor-pointer transition-colors ${
+              tab === 'collision'
+                ? 'bg-[var(--accent-soft)] text-[var(--accent)] border-[var(--accent-border)] font-semibold'
+                : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
+            }`}
+          >
+            1. Va chạm 1D & Bảo toàn Động lượng
+          </button>
+          <button
+            onClick={() => {
+              setTab('rolling');
+              setRollT(0);
+              setRollPlaying(true);
+            }}
+            className={`px-3 py-1.5 rounded-md text-xs font-mono border cursor-pointer transition-colors ${
+              tab === 'rolling'
+                ? 'bg-[var(--accent-soft)] text-[var(--accent)] border-[var(--accent-border)] font-semibold'
+                : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
+            }`}
+          >
+            2. Đua 4 Vật rắn Lăn không trượt (Momen quán tính)
+          </button>
+        </div>
+        <SpeedControl value={speed} onChange={setSpeed} />
       </div>
 
       {tab === 'collision' ? (

@@ -1,11 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Play, Pause, Sparkles } from 'lucide-react';
-import { MathTex, MetricTile, SliderControl, getCanvasPalette, setupHiDPICanvas } from './labUtils';
+import { MathTex, MetricTile, SliderControl, SpeedControl, getCanvasPalette, setupHiDPICanvas } from './labUtils';
 
 type TabMode = 'em-malus' | 'quantum-well';
 
 export function EMWaveQuantumLab({ dark }: { dark: boolean }) {
   const [tab, setTab] = useState<TabMode>('em-malus');
+  const [speed, setSpeed] = useState(1);
 
   // === TAB 1: EM WAVE & MALUS POLARIZATION ===
   const [theta2Deg, setTheta2Deg] = useState(45);
@@ -38,7 +39,7 @@ export function EMWaveQuantumLab({ dark }: { dark: boolean }) {
     const draw = (now: number) => {
       const dt = Math.min(0.04, (now - last) / 1000);
       last = now;
-      if (wavePlaying) phaseRef.current += dt * 4.2;
+      if (wavePlaying) phaseRef.current += dt * 4.2 * speed;
 
       const canvas = emCanvasRef.current;
       if (canvas) {
@@ -135,7 +136,7 @@ export function EMWaveQuantumLab({ dark }: { dark: boolean }) {
 
     raf = requestAnimationFrame(draw);
     return () => cancelAnimationFrame(raf);
-  }, [tab, wavePlaying, dark]);
+  }, [tab, wavePlaying, speed, dark]);
 
   // === TAB 2: 1D INFINITE QUANTUM WELL ===
   const [nQuantum, setNQuantum] = useState(2);
@@ -168,7 +169,7 @@ export function EMWaveQuantumLab({ dark }: { dark: boolean }) {
     const draw = (now: number) => {
       const dt = Math.min(0.04, (now - last) / 1000);
       last = now;
-      if (qPlaying) qPhaseRef.current += dt * (1.6 + nQuantum * 0.7);
+      if (qPlaying) qPhaseRef.current += dt * (1.6 + nQuantum * 0.7) * speed;
 
       const canvas = qCanvasRef.current;
       if (canvas) {
@@ -286,31 +287,34 @@ export function EMWaveQuantumLab({ dark }: { dark: boolean }) {
 
     raf = requestAnimationFrame(draw);
     return () => cancelAnimationFrame(raf);
-  }, [tab, nQuantum, wellWidthNm, rangeA, rangeB, qPlaying, qPhysics.prob, dark]);
+  }, [tab, nQuantum, wellWidthNm, rangeA, rangeB, qPlaying, qPhysics.prob, speed, dark]);
 
   return (
     <div className="space-y-4">
-      <div className="flex flex-wrap items-center gap-2">
-        <button
-          onClick={() => setTab('em-malus')}
-          className={`px-3 py-1.5 rounded-md text-xs font-mono border cursor-pointer transition-colors ${
-            tab === 'em-malus'
-              ? 'bg-[var(--accent-soft)] text-[var(--accent)] border-[var(--accent-border)] font-semibold'
-              : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
-          }`}
-        >
-          1. Sóng điện từ (E ⊥ B) & Phân cực Malus
-        </button>
-        <button
-          onClick={() => setTab('quantum-well')}
-          className={`px-3 py-1.5 rounded-md text-xs font-mono border cursor-pointer transition-colors ${
-            tab === 'quantum-well'
-              ? 'bg-[var(--accent-soft)] text-[var(--accent)] border-[var(--accent-border)] font-semibold'
-              : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
-          }`}
-        >
-          2. Hạt trong Giếng thế 1D (Hàm sóng ψ_n & |ψ_n|²)
-        </button>
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="flex flex-wrap items-center gap-2">
+          <button
+            onClick={() => setTab('em-malus')}
+            className={`px-3 py-1.5 rounded-md text-xs font-mono border cursor-pointer transition-colors ${
+              tab === 'em-malus'
+                ? 'bg-[var(--accent-soft)] text-[var(--accent)] border-[var(--accent-border)] font-semibold'
+                : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
+            }`}
+          >
+            1. Sóng điện từ (E ⊥ B) & Phân cực Malus
+          </button>
+          <button
+            onClick={() => setTab('quantum-well')}
+            className={`px-3 py-1.5 rounded-md text-xs font-mono border cursor-pointer transition-colors ${
+              tab === 'quantum-well'
+                ? 'bg-[var(--accent-soft)] text-[var(--accent)] border-[var(--accent-border)] font-semibold'
+                : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
+            }`}
+          >
+            2. Hạt trong Giếng thế 1D (Hàm sóng ψ_n & |ψ_n|²)
+          </button>
+        </div>
+        <SpeedControl value={speed} onChange={setSpeed} />
       </div>
 
       {tab === 'em-malus' ? (

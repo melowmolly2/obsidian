@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Play, Pause, RotateCcw, Sparkles } from 'lucide-react';
-import { MathTex, MetricTile, SliderControl, getCanvasPalette, setupHiDPICanvas } from './labUtils';
+import { MathTex, MetricTile, SliderControl, SpeedControl, getCanvasPalette, setupHiDPICanvas } from './labUtils';
 
 export function LinearAlgebraLab({ dark }: { dark: boolean }) {
   const [a, setA] = useState(1.4);
@@ -9,6 +9,7 @@ export function LinearAlgebraLab({ dark }: { dark: boolean }) {
   const [d, setD] = useState(1.1);
   const [tAnim, setTAnim] = useState(1);
   const [playing, setPlaying] = useState(false);
+  const [speed, setSpeed] = useState(1);
   const [showEigen, setShowEigen] = useState(true);
 
   const canvasRef = useRef<HTMLCanvasElement>(null);
@@ -66,7 +67,7 @@ export function LinearAlgebraLab({ dark }: { dark: boolean }) {
       const dt = Math.min(0.05, (now - last) / 1000);
       last = now;
       setTAnim((prev) => {
-        const next = prev + dt * 0.7;
+        const next = prev + dt * 0.7 * speed;
         if (next >= 1) {
           setPlaying(false);
           return 1;
@@ -77,7 +78,7 @@ export function LinearAlgebraLab({ dark }: { dark: boolean }) {
     };
     rafId = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(rafId);
-  }, [playing]);
+  }, [playing, speed]);
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -342,6 +343,7 @@ export function LinearAlgebraLab({ dark }: { dark: boolean }) {
             <input type="checkbox" checked={showEigen} onChange={(e) => setShowEigen(e.target.checked)} className="accent-[var(--accent)]" />
             Hiện đường phương vector riêng thực (nét đứt vàng)
           </label>
+          <SpeedControl value={speed} onChange={setSpeed} />
           <div className="flex gap-2">
             <button
               onClick={() => {

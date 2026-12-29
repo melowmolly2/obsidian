@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Play, Pause, Zap } from 'lucide-react';
-import { MathTex, MetricTile, SliderControl, getCanvasPalette, setupHiDPICanvas } from './labUtils';
+import { MathTex, MetricTile, SliderControl, SpeedControl, getCanvasPalette, setupHiDPICanvas } from './labUtils';
 
 export function RLCCircuitLab({ dark }: { dark: boolean }) {
   const [R, setR] = useState(40); // Ohm
@@ -9,6 +9,7 @@ export function RLCCircuitLab({ dark }: { dark: boolean }) {
   const [freq, setFreq] = useState(60); // Hz
   const [U0, setU0] = useState(100); // V
   const [playing, setPlaying] = useState(true);
+  const [speed, setSpeed] = useState(1);
 
   const waveCanvasRef = useRef<HTMLCanvasElement>(null);
   const phasorCanvasRef = useRef<HTMLCanvasElement>(null);
@@ -41,7 +42,7 @@ export function RLCCircuitLab({ dark }: { dark: boolean }) {
       const dt = Math.min(0.05, (now - last) / 1000);
       last = now;
       if (playing) {
-        phaseRef.current = (phaseRef.current + dt * 2.4) % (Math.PI * 2);
+        phaseRef.current = (phaseRef.current + dt * 2.4 * speed) % (Math.PI * 2);
       }
 
       const pal = getCanvasPalette(dark);
@@ -182,7 +183,7 @@ export function RLCCircuitLab({ dark }: { dark: boolean }) {
 
     rafId = requestAnimationFrame(drawFrame);
     return () => cancelAnimationFrame(rafId);
-  }, [metrics, U0, R, playing, dark]);
+  }, [metrics, U0, R, playing, speed, dark]);
 
   // 3. Resonance frequency response curve I0(f)
   useEffect(() => {
@@ -307,7 +308,9 @@ export function RLCCircuitLab({ dark }: { dark: boolean }) {
         <SliderControl label="Tần số nguồn f" value={freq} min={10} max={220} step={1} unit="Hz" onChange={setFreq} />
         <SliderControl label="Điện áp cực đại U₀" value={U0} min={20} max={220} step={10} unit="V" onChange={setU0} />
 
-        <div className="flex gap-2 pt-2 border-t border-[var(--border-subtle)]">
+        <div className="pt-2 border-t border-[var(--border-subtle)] space-y-2.5">
+          <SpeedControl value={speed} onChange={setSpeed} />
+          <div className="flex gap-2">
           <button
             onClick={() => setFreq(Math.max(10, Math.min(220, Math.round(metrics.f0))))}
             className="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-md bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-semibold cursor-pointer hover:opacity-90"
@@ -321,6 +324,7 @@ export function RLCCircuitLab({ dark }: { dark: boolean }) {
           >
             {playing ? <Pause className="w-3.5 h-3.5" /> : <Play className="w-3.5 h-3.5" />}
           </button>
+          </div>
         </div>
 
         <p className="text-[11px] text-[var(--text-muted)] leading-relaxed">

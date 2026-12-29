@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Play, Pause, RotateCcw, AlertTriangle, Zap, StepForward } from 'lucide-react';
-import { MetricTile, SliderControl, getCanvasPalette, setupHiDPICanvas } from './labUtils';
+import { MetricTile, SliderControl, SpeedControl, getCanvasPalette, setupHiDPICanvas } from './labUtils';
 
 type TcpVariant = 'reno' | 'tahoe';
 type TcpPhase = 'Slow Start' | 'Congestion Avoidance' | 'Fast Recovery';
@@ -20,6 +20,7 @@ export function NetworkTCPLab({ dark }: { dark: boolean }) {
     { rtt: 0, cwnd: 1, ssthresh: 16, phase: 'Slow Start' },
   ]);
   const [playing, setPlaying] = useState(false);
+  const [speed, setSpeed] = useState(1);
 
   const canvasRef = useRef<HTMLCanvasElement>(null);
 
@@ -82,9 +83,9 @@ export function NetworkTCPLab({ dark }: { dark: boolean }) {
 
   useEffect(() => {
     if (!playing) return;
-    const id = window.setInterval(stepNormal, 520);
+    const id = window.setInterval(stepNormal, Math.round(520 / speed));
     return () => window.clearInterval(id);
-  }, [playing, variant]);
+  }, [playing, variant, speed]);
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -265,7 +266,9 @@ export function NetworkTCPLab({ dark }: { dark: boolean }) {
           </button>
         </div>
 
-        <div className="flex gap-1.5 pt-2 border-t border-[var(--border-subtle)]">
+        <div className="pt-2 border-t border-[var(--border-subtle)] space-y-2.5">
+          <SpeedControl value={speed} onChange={setSpeed} />
+          <div className="flex gap-1.5">
           <button
             onClick={() => setPlaying((p) => !p)}
             className="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-md bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-semibold cursor-pointer"
@@ -286,6 +289,7 @@ export function NetworkTCPLab({ dark }: { dark: boolean }) {
           >
             <RotateCcw className="w-3.5 h-3.5" />
           </button>
+          </div>
         </div>
 
         <p className="text-[11px] text-[var(--text-muted)] leading-relaxed">

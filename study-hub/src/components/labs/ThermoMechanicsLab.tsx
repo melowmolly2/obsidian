@@ -4,6 +4,7 @@ import {
   MathTex,
   MetricTile,
   SliderControl,
+  SpeedControl,
   getCanvasPalette,
   setupHiDPICanvas,
 } from './labUtils';
@@ -22,6 +23,7 @@ export function ThermoMechanicsLab({ dark }: { dark: boolean }) {
   const [compRatio, setCompRatio] = useState(4); // V_max / V_min
   const [gamma, setGamma] = useState(1.4); // diatomic gas
   const [playing, setPlaying] = useState(true);
+  const [speed, setSpeed] = useState(1);
   const [phase, setPhase] = useState(0);
 
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
@@ -33,12 +35,12 @@ export function ThermoMechanicsLab({ dark }: { dark: boolean }) {
     const loop = (now: number) => {
       const dt = (now - last) / 1000;
       last = now;
-      setPhase((p) => (p + dt * 0.22) % 1);
+      setPhase((p) => (p + dt * 0.22 * speed) % 1);
       raf = requestAnimationFrame(loop);
     };
     raf = requestAnimationFrame(loop);
     return () => cancelAnimationFrame(raf);
-  }, [playing]);
+  }, [playing, speed]);
 
   const sim = useMemo(() => {
     const R = 8.314; // J/(mol·K)
@@ -286,13 +288,16 @@ export function ThermoMechanicsLab({ dark }: { dark: boolean }) {
           ))}
         </div>
 
-        <button
-          onClick={() => setPlaying((p) => !p)}
-          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-base)] text-xs font-mono text-[var(--text-primary)] cursor-pointer"
-        >
-          {playing ? <Pause className="w-3.5 h-3.5" /> : <Play className="w-3.5 h-3.5" />}
-          {playing ? 'Tạm dừng' : 'Chạy chu trình'}
-        </button>
+        <div className="flex flex-wrap items-center gap-2">
+          <SpeedControl value={speed} onChange={setSpeed} />
+          <button
+            onClick={() => setPlaying((p) => !p)}
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-base)] text-xs font-mono text-[var(--text-primary)] cursor-pointer"
+          >
+            {playing ? <Pause className="w-3.5 h-3.5" /> : <Play className="w-3.5 h-3.5" />}
+            {playing ? 'Tạm dừng' : 'Chạy chu trình'}
+          </button>
+        </div>
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-4">

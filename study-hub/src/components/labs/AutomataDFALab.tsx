@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { ChevronRight, FastForward, Pause, Play, RotateCcw } from 'lucide-react';
-import { MetricTile } from './labUtils';
+import { MetricTile, SpeedControl } from './labUtils';
 
 interface DFADef {
   id: string;
@@ -88,6 +88,7 @@ export function AutomataDFALab() {
   const [inputStr, setInputStr] = useState(DFAS[0].sample);
   const [step, setStep] = useState(0);
   const [playing, setPlaying] = useState(false);
+  const [speed, setSpeed] = useState(1);
 
   const dfa = DFAS[dfaIdx];
   const cleanInput = useMemo(() => inputStr.replace(/[^01]/g, '').slice(0, 18), [inputStr]);
@@ -121,9 +122,9 @@ export function AutomataDFALab() {
         }
         return s + 1;
       });
-    }, 520);
+    }, Math.round(520 / speed));
     return () => window.clearInterval(id);
-  }, [playing, cleanInput.length]);
+  }, [playing, cleanInput.length, speed]);
 
   // Group transitions between same (from, to) pairs for clean labels
   const edges = useMemo(() => {
@@ -221,6 +222,7 @@ export function AutomataDFALab() {
         >
           <RotateCcw className="w-3.5 h-3.5" /> Reset
         </button>
+        <SpeedControl value={speed} onChange={setSpeed} />
         <span className="text-xs text-[var(--text-muted)] ml-auto">{dfa.desc}</span>
       </div>
 

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Pause, Play, Plus, RotateCcw, SkipForward } from 'lucide-react';
-import { MetricTile, SliderControl } from './labUtils';
+import { MetricTile, SliderControl, SpeedControl } from './labUtils';
 
 type Mode = 'avl' | 'hash';
 type HashMethod = 'chaining' | 'linear';
@@ -157,6 +157,7 @@ export function AVLTreeLab() {
   const [avlKeys, setAvlKeys] = useState<number[]>([30, 20, 40, 10, 25]);
   const [frameIdx, setFrameIdx] = useState<number>(999);
   const [avlPlaying, setAvlPlaying] = useState(false);
+  const [speed, setSpeed] = useState(1);
 
   // Hash Table state + probe animation
   const [hashMethod, setHashMethod] = useState<HashMethod>('linear');
@@ -181,17 +182,17 @@ export function AVLTreeLab() {
         }
         return idx + 1;
       });
-    }, 950);
+    }, Math.round(950 / speed));
     return () => window.clearInterval(id);
-  }, [avlPlaying, frames.length]);
+  }, [avlPlaying, frames.length, speed]);
 
   useEffect(() => {
     if (probeTrail.length === 0 || probeStep >= probeTrail.length) return;
     const id = window.setTimeout(() => {
       setProbeStep((s) => s + 1);
-    }, 340);
+    }, Math.round(340 / speed));
     return () => window.clearTimeout(id);
-  }, [probeTrail, probeStep]);
+  }, [probeTrail, probeStep, speed]);
 
   const handleAvlInsert = (valToAdd?: number) => {
     const v = valToAdd ?? parseInt(avlInput, 10);
@@ -349,6 +350,9 @@ export function AVLTreeLab() {
             >
               <RotateCcw className="w-3.5 h-3.5" /> Xóa
             </button>
+            <div className="ml-auto">
+              <SpeedControl value={speed} onChange={setSpeed} />
+            </div>
           </div>
 
           <div
