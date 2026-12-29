@@ -3,6 +3,9 @@ import { Play, Pause, RotateCcw, Sparkles } from 'lucide-react';
 import { MathTex, MetricTile, SliderControl, getCanvasPalette, setupHiDPICanvas } from './labUtils';
 
 export function OscillationLab({ dark }: { dark: boolean }) {
+  const [labTab, setLabTab] = useState<'spring' | 'pendulum'>('spring');
+
+  // === TAB 1: SPRING-MASS ===
   const [m, setM] = useState(1.0);
   const [k, setK] = useState(16.0);
   const [b, setB] = useState(0.6);
@@ -10,6 +13,34 @@ export function OscillationLab({ dark }: { dark: boolean }) {
   const [omegaF, setOmegaF] = useState(4.0);
   const [x0, setX0] = useState(1.4);
   const [playing, setPlaying] = useState(true);
+
+  // === TAB 2: SIMPLE PENDULUM (NONLINEAR VS SMALL-ANGLE) ===
+  const [pendL, setPendL] = useState(1.6);
+  const [pendTheta0Deg, setPendTheta0Deg] = useState(95);
+  const [pendDamp, setPendDamp] = useState(0.0);
+  const [pendPlaying, setPendPlaying] = useState(true);
+  const pendCanvasRef = useRef<HTMLCanvasElement>(null);
+  const pendPlotRef = useRef<HTMLCanvasElement>(null);
+  const pendStateRef = useRef({
+    t: 0,
+    th: (95 * Math.PI) / 180,
+    w: 0,
+    thLin: (95 * Math.PI) / 180,
+    wLin: 0,
+    history: [] as { t: number; th: number; thLin: number }[],
+  });
+
+  const resetPendulum = (deg = pendTheta0Deg) => {
+    const rad = (deg * Math.PI) / 180;
+    pendStateRef.current = {
+      t: 0,
+      th: rad,
+      w: 0,
+      thLin: rad,
+      wLin: 0,
+      history: [{ t: 0, th: rad, thLin: rad }],
+    };
+  };
 
   const springCanvasRef = useRef<HTMLCanvasElement>(null);
   const plotCanvasRef = useRef<HTMLCanvasElement>(null);
@@ -247,10 +278,267 @@ export function OscillationLab({ dark }: { dark: boolean }) {
 
     rafId = requestAnimationFrame(draw);
     return () => cancelAnimationFrame(rafId);
-  }, [m, k, b, F0, omegaF, playing, dark]);
+  }, [m, k, b, F0, omegaF, playing, dark, labTab]);
+
+  // Pendulum RK4 loop (exact nonlinear sin(θ) vs linear small-angle θ)
+  useEffect(() => {
+    if (labTab !== 'pendulum') return;
+    let raf = 0;
+    let last = performance.now();
+    const g = 9.81;
+
+    const stepPend = (dt: number) => {
+      const s = pendStateRef.current;
+      const aExact = (th: number, w: number) => -(g / pendL) * Math.sin(th) - pendDamp * w;
+      const aLin = (th: number, w: number) => -(g / pendL) * th - pendDamp * w;
+
+      const k1t = s.w;
+      const k1w = aExact(s.th, s.w);
+      const k2t = s.w + 0.5 * dt * k1w;
+      const k2w = aExact(s.th + 0.5 * dt * k1t, s.w + 0.5 * dt * k1w);
+      const k3t = s.w + 0.5 * dt * k2w;
+      const k3w = aExact(s.th + 0.5 * dt * k2t, s.w + 0.5 * dt * k2w);
+      const k4t = s.w + dt * k3w;
+      const k4w = aExact(s.th + dt * k3t, s.w + dt * k3w);
+      s.th += (dt / 6) * (k1t + 2 * k2t + 2 * k3t + k4t);
+      s.w += (dt / 6) * (k1w + 2 * k2w + 2 * k3w + k4w);
+
+      const l1t = s.wLin;
+      const l1w = aLin(s.thLin, s.wLin);
+      const l2t = s.wLin + 0.5 * dt * l1w;
+      const l2w = aLin(s.thLin + 0.5 * dt * l1t, s.wLin + 0.5 * dt * l1w);
+      const l3t = s.wLin + 0.5 * dt * l2w;
+      const l3w = aLin(s.thLin + 0.5 * dt * l2t, s.wLin + 0.5 * dt * l2w);
+      const l4t = s.wLin + dt * l3w;
+      const l4w = aLin(s.thLin + dt * l3t, s.wLin + dt * l3w);
+      s.thLin += (dt / 6) * (l1t + 2 * l2t + 2 * l3t + l4t);
+      s.wLin += (dt / 6) * (l1w + 2 * l2w + 2 * l3w + l4w);
+
+      s.t += dt;
+      s.history.push({ t: s.t, th: s.th, thLin: s.thLin });
+      if (s.history.length > 360) s.history.shift();
+    };
+
+    const drawPend = (now: number) => {
+      const dt = Math.min(0.03, (now - last) / 1000);
+      last = now;
+      if (pendPlaying) {
+        stepPend(dt * 0.5);
+        stepPend(dt * 0.5);
+      }
+
+      const pal = getCanvasPalette(dark);
+      const s = pendStateRef.current;
+
+      const pc = pendCanvasRef.current;
+      if (pc) {
+        const w = pc.parentElement?.clientWidth || 320;
+        const h = 230;
+        const ctx = setupHiDPICanvas(pc, w, h);
+        if (ctx) {
+          ctx.fillStyle = pal.bg;
+          ctx.fillRect(0, 0, w, h);
+          const ox = w / 2;
+          const oy = 32;
+          const rodPx = Math.min(165, 58 + pendL * 42);
+
+          // Pivot
+          ctx.fillStyle = pal.axis;
+          ctx.fillRect(ox - 28, oy - 6, 56, 6);
+
+          // Ghost small-angle pendulum
+          const gx = ox + rodPx * Math.sin(s.thLin);
+          const gy = oy + rodPx * Math.cos(s.thLin);
+          ctx.save();
+          ctx.setLineDash([4, 4]);
+          ctx.strokeStyle = pal.amber;
+          ctx.lineWidth = 1.8;
+          ctx.beginPath();
+          ctx.moveTo(ox, oy);
+          ctx.lineTo(gx, gy);
+          ctx.stroke();
+          ctx.beginPath();
+          ctx.arc(gx, gy, 10, 0, Math.PI * 2);
+          ctx.stroke();
+          ctx.restore();
+
+          // Exact nonlinear pendulum
+          const ex = ox + rodPx * Math.sin(s.th);
+          const ey = oy + rodPx * Math.cos(s.th);
+          ctx.strokeStyle = pal.cyan;
+          ctx.lineWidth = 2.4;
+          ctx.beginPath();
+          ctx.moveTo(ox, oy);
+          ctx.lineTo(ex, ey);
+          ctx.stroke();
+          ctx.beginPath();
+          ctx.arc(ex, ey, 12, 0, Math.PI * 2);
+          ctx.fillStyle = pal.accent;
+          ctx.fill();
+
+          ctx.fillStyle = pal.textMuted;
+          ctx.font = '10px JetBrains Mono, monospace';
+          ctx.fillText('● Phi tuyến sin(θ)   ◌ Góc nhỏ θ', 10, h - 10);
+        }
+      }
+
+      const pl = pendPlotRef.current;
+      if (pl) {
+        const w = pl.parentElement?.clientWidth || 360;
+        const h = 230;
+        const ctx = setupHiDPICanvas(pl, w, h);
+        if (ctx) {
+          ctx.fillStyle = pal.bg;
+          ctx.fillRect(0, 0, w, h);
+          const midY = h / 2;
+          ctx.strokeStyle = pal.axis;
+          ctx.beginPath();
+          ctx.moveTo(0, midY);
+          ctx.lineTo(w, midY);
+          ctx.stroke();
+
+          const hist = s.history;
+          if (hist.length > 1) {
+            const t0 = hist[0].t;
+            const span = Math.max(4, hist[hist.length - 1].t - t0);
+            const maxTh = Math.max(0.5, (pendTheta0Deg * Math.PI) / 180) * 1.12;
+
+            // Linear curve
+            ctx.strokeStyle = pal.amber;
+            ctx.lineWidth = 1.7;
+            ctx.setLineDash([4, 3]);
+            ctx.beginPath();
+            hist.forEach((pt, i) => {
+              const x = ((pt.t - t0) / span) * (w - 16) + 8;
+              const y = midY - (pt.thLin / maxTh) * (h * 0.42);
+              if (i === 0) ctx.moveTo(x, y);
+              else ctx.lineTo(x, y);
+            });
+            ctx.stroke();
+            ctx.setLineDash([]);
+
+            // Exact nonlinear curve
+            ctx.strokeStyle = pal.accent;
+            ctx.lineWidth = 2.2;
+            ctx.beginPath();
+            hist.forEach((pt, i) => {
+              const x = ((pt.t - t0) / span) * (w - 16) + 8;
+              const y = midY - (pt.th / maxTh) * (h * 0.42);
+              if (i === 0) ctx.moveTo(x, y);
+              else ctx.lineTo(x, y);
+            });
+            ctx.stroke();
+          }
+          ctx.fillStyle = pal.textMuted;
+          ctx.font = '11px JetBrains Mono, monospace';
+          ctx.fillText('Góc lệch θ(t): Phi tuyến vs Góc nhỏ', 10, 18);
+        }
+      }
+
+      if (pendPlaying) raf = requestAnimationFrame(drawPend);
+    };
+
+    raf = requestAnimationFrame(drawPend);
+    return () => cancelAnimationFrame(raf);
+  }, [labTab, pendL, pendDamp, pendTheta0Deg, pendPlaying, dark]);
+
+  const pendT0 = 2 * Math.PI * Math.sqrt(pendL / 9.81);
+  const th0Rad = (pendTheta0Deg * Math.PI) / 180;
+  const pendTExact = pendT0 * (1 + (th0Rad * th0Rad) / 16 + (11 * Math.pow(th0Rad, 4)) / 3072);
 
   return (
-    <div className="grid lg:grid-cols-12 gap-4">
+    <div className="space-y-4">
+      <div className="flex flex-wrap items-center gap-2">
+        <button
+          onClick={() => setLabTab('spring')}
+          className={`px-3 py-1.5 rounded-md text-xs font-mono border cursor-pointer transition-colors ${
+            labTab === 'spring'
+              ? 'bg-[var(--accent-soft)] text-[var(--accent)] border-[var(--accent-border)] font-semibold'
+              : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
+          }`}
+        >
+          1. Con lắc lò xo (Tắt dần & Cưỡng bức)
+        </button>
+        <button
+          onClick={() => setLabTab('pendulum')}
+          className={`px-3 py-1.5 rounded-md text-xs font-mono border cursor-pointer transition-colors ${
+            labTab === 'pendulum'
+              ? 'bg-[var(--accent-soft)] text-[var(--accent)] border-[var(--accent-border)] font-semibold'
+              : 'bg-[var(--bg-base)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
+          }`}
+        >
+          2. Con lắc đơn (Góc lớn phi tuyến vs Góc nhỏ)
+        </button>
+      </div>
+
+      {labTab === 'pendulum' ? (
+        <div className="grid lg:grid-cols-12 gap-4">
+          <div className="lg:col-span-8 space-y-3">
+            <div className="grid sm:grid-cols-12 gap-3">
+              <div className="sm:col-span-5 rounded-lg border border-[var(--border-subtle)] overflow-hidden bg-[var(--bg-code)]">
+                <canvas ref={pendCanvasRef} className="w-full block" style={{ height: 230 }} />
+              </div>
+              <div className="sm:col-span-7 rounded-lg border border-[var(--border-subtle)] overflow-hidden bg-[var(--bg-code)]">
+                <canvas ref={pendPlotRef} className="w-full block" style={{ height: 230 }} />
+              </div>
+            </div>
+            <div className="grid grid-cols-3 gap-2.5">
+              <MetricTile label="Chu kỳ góc nhỏ T₀" value={`${pendT0.toFixed(2)} s`} sub="2π√(L/g)" tone="amber" />
+              <MetricTile label="Chu kỳ thực T(θ₀)" value={`${pendTExact.toFixed(2)} s`} sub={`Lệch +${(((pendTExact / pendT0) - 1) * 100).toFixed(1)}%`} tone="accent" />
+              <MetricTile label="Góc thả ban đầu θ₀" value={`${pendTheta0Deg}°`} sub={pendTheta0Deg <= 15 ? 'Xấp xỉ tốt' : 'Trễ pha rõ rệt!'} tone="cyan" />
+            </div>
+          </div>
+
+          <div className="lg:col-span-4 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 space-y-3.5">
+            <div className="text-xs text-[var(--text-secondary)]">
+              <MathTex tex="\ddot{\theta} + \frac{g}{L}\sin\theta = 0 \;\;\text{vs}\;\; \ddot{\theta} + \frac{g}{L}\theta = 0" />
+            </div>
+
+            <SliderControl
+              label="Chiều dài dây L"
+              value={pendL}
+              min={0.4}
+              max={3.0}
+              step={0.1}
+              unit="m"
+              onChange={(v) => {
+                setPendL(v);
+                resetPendulum(pendTheta0Deg);
+              }}
+            />
+            <SliderControl
+              label="Góc thả ban đầu θ₀"
+              value={pendTheta0Deg}
+              min={10}
+              max={155}
+              step={5}
+              unit="°"
+              onChange={(v) => {
+                setPendTheta0Deg(v);
+                resetPendulum(v);
+              }}
+            />
+            <SliderControl label="Hệ số cản không khí" value={pendDamp} min={0} max={0.8} step={0.05} onChange={setPendDamp} />
+
+            <div className="flex gap-2 pt-2 border-t border-[var(--border-subtle)]">
+              <button
+                onClick={() => setPendPlaying((p) => !p)}
+                className="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-md bg-[var(--accent)] text-[var(--accent-contrast)] text-xs font-semibold cursor-pointer"
+              >
+                {pendPlaying ? <Pause className="w-3.5 h-3.5" /> : <Play className="w-3.5 h-3.5" />}
+                {pendPlaying ? 'Tạm dừng' : 'Tiếp tục'}
+              </button>
+              <button
+                onClick={() => resetPendulum()}
+                className="inline-flex items-center gap-1 px-3 py-2 rounded-md border border-[var(--border-strong)] bg-[var(--bg-elevated)] text-xs font-mono cursor-pointer"
+              >
+                <RotateCcw className="w-3.5 h-3.5" /> Reset
+              </button>
+            </div>
+          </div>
+        </div>
+      ) : (
+        <div className="grid lg:grid-cols-12 gap-4">
       <div className="lg:col-span-8 space-y-3">
         <div className="rounded-lg border border-[var(--border-subtle)] overflow-hidden bg-[var(--bg-code)]">
           <canvas ref={springCanvasRef} className="w-full block" style={{ height: 110 }} />
@@ -328,6 +616,8 @@ export function OscillationLab({ dark }: { dark: boolean }) {
           </button>
         </div>
       </div>
+    </div>
+      )}
     </div>
   );
 }

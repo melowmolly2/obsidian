@@ -40,8 +40,12 @@ import { ProbabilityLab } from './ProbabilityLab';
 import { RegressionLab } from './RegressionLab';
 import { HypothesisTestLab } from './HypothesisTestLab';
 import { ElectricFieldLab } from './ElectricFieldLab';
+import { DCCircuitRCLab } from './DCCircuitRCLab';
+import { MagnetismFaradayLab } from './MagnetismFaradayLab';
 import { RLCCircuitLab } from './RLCCircuitLab';
+import { GeometricOpticsLab } from './GeometricOpticsLab';
 import { OscillationLab } from './OscillationLab';
+import { CollisionRotationLab } from './CollisionRotationLab';
 import { OpticsQuantumLab } from './OpticsQuantumLab';
 import { ThermoMechanicsLab } from './ThermoMechanicsLab';
 import { Calculus3DLab } from './Calculus3DLab';
@@ -89,9 +93,13 @@ export type LabId =
   | 'automata-dfa'
   | 'olympic-cobweb'
   | 'electric-field'
+  | 'dc-circuit-rc'
+  | 'magnetism-faraday'
   | 'rlc-circuit'
+  | 'geometric-optics'
   | 'optics-quantum'
   | 'oscillation'
+  | 'collision-rotation'
   | 'thermo-cycle'
   | 'mechanics-orbit'
   | 'recursion-stack'
@@ -271,7 +279,7 @@ export const LABS_CATALOG: LabMeta[] = [
     icon: InfinityIcon,
   },
 
-  // Physics 1 & 2 (6)
+  // Physics 1 & 2 (10)
   {
     id: 'electric-field',
     title: 'Trường tĩnh điện, Đường sức & Đường đẳng thế',
@@ -284,6 +292,28 @@ export const LABS_CATALOG: LabMeta[] = [
     icon: Zap,
   },
   {
+    id: 'dc-circuit-rc',
+    title: 'Mạch điện DC (Kirchhoff / Cầu Wheatstone) & Nạp–Xả tụ RC',
+    shortTitle: 'Mạch DC & Tụ RC',
+    courseId: 'vat-ly-dai-cuong-2',
+    courseCode: 'PHY1096',
+    courseLabel: 'Vật lý đại cương 2',
+    group: 'physics',
+    summary: 'Bật/tắt công tắc, giải hệ Kirchhoff 2 vòng & mạch cầu Wheatstone kèm hạt dòng điện động, và mô phỏng nạp–xả tụ theo τ = RC.',
+    icon: SlidersHorizontal,
+  },
+  {
+    id: 'magnetism-faraday',
+    title: 'Lực Lorentz (Bộ lọc vận tốc) & Cảm ứng Faraday–Lenz',
+    shortTitle: 'Từ trường & Faraday',
+    courseId: 'vat-ly-dai-cuong-2',
+    courseCode: 'PHY1096',
+    courseLabel: 'Vật lý đại cương 2',
+    group: 'physics',
+    summary: 'Bắn hạt mang điện vào từ trường B / điện trường vuông góc E và kéo nam châm qua cuộn dây quan sát từ thông Φ(t) và ε = −N dΦ/dt.',
+    icon: Orbit,
+  },
+  {
     id: 'rlc-circuit',
     title: 'Mạch RLC xoay chiều & Cộng hưởng',
     shortTitle: 'Mạch RLC xoay chiều',
@@ -293,6 +323,17 @@ export const LABS_CATALOG: LabMeta[] = [
     group: 'physics',
     summary: 'Chỉnh R, L, C, f để theo dõi dạng sóng u(t)/i(t), giản đồ vector Fresnel và đường cong cộng hưởng I₀(f).',
     icon: Waves,
+  },
+  {
+    id: 'geometric-optics',
+    title: 'Quang hình học: Thấu kính, Gương cầu & Khúc xạ Snell (TIR)',
+    shortTitle: 'Thấu kính & Snell',
+    courseId: 'vat-ly-dai-cuong-2',
+    courseCode: 'PHY1096',
+    courseLabel: 'Vật lý đại cương 2',
+    group: 'physics',
+    summary: 'Dựng ảnh qua thấu kính hội tụ/phân kỳ & gương cầu bằng 3 tia đặc biệt và kiểm chứng góc tới hạn phản xạ toàn phần.',
+    icon: Compass,
   },
   {
     id: 'optics-quantum',
@@ -307,14 +348,25 @@ export const LABS_CATALOG: LabMeta[] = [
   },
   {
     id: 'oscillation',
-    title: 'Dao động tắt dần, Cưỡng bức & Không gian pha',
-    shortTitle: 'Dao động & Pha',
+    title: 'Dao động: Con lắc lò xo (Tắt dần/Cưỡng bức) & Con lắc đơn phi tuyến',
+    shortTitle: 'Con lắc & Pha',
     courseId: 'vat-ly-dai-cuong-1',
     courseCode: 'PHY1095',
     courseLabel: 'Vật lý đại cương 1',
     group: 'physics',
-    summary: 'Mô phỏng con lắc lò xo theo phương trình vi phân bậc 2 bằng RK4 kèm đồ thị x(t) và quỹ đạo pha (x, v).',
+    summary: 'Mô phỏng con lắc lò xo theo RK4 kèm quỹ đạo pha (x, v), và so sánh trực tiếp con lắc đơn góc lớn sin(θ) với xấp xỉ góc nhỏ.',
     icon: Activity,
+  },
+  {
+    id: 'collision-rotation',
+    title: 'Va chạm 1D (Động lượng) & Đua 4 Vật rắn Lăn không trượt',
+    shortTitle: 'Va chạm & Vật rắn quay',
+    courseId: 'vat-ly-dai-cuong-1',
+    courseCode: 'PHY1095',
+    courseLabel: 'Vật lý đại cương 1',
+    group: 'physics',
+    summary: 'Chỉnh hệ số phục hồi e quan sát bảo toàn động lượng & nhiệt hao phí ΔK, và đua 4 vật rắn khác momen quán tính I trên dốc nghiêng.',
+    icon: Scale,
   },
   {
     id: 'thermo-cycle',
@@ -617,7 +669,7 @@ export function LabsHub({
             [
               ['all', `Tất cả (${LABS_CATALOG.length})`],
               ['math', 'Toán & OLP (13)'],
-              ['physics', 'Vật lý 1 & 2 (6)'],
+              ['physics', 'Vật lý 1 & 2 (10)'],
               ['cs', 'Khoa học máy tính (17)'],
               ['humanities', 'LSĐ & TTHCM (1)'],
             ] as ['all' | 'math' | 'physics' | 'cs' | 'humanities', string][]
@@ -709,9 +761,13 @@ export function LabsHub({
         {activeLab.id === 'automata-dfa' && <AutomataDFALab />}
         {activeLab.id === 'olympic-cobweb' && <OlympicCobwebLab dark={dark} />}
         {activeLab.id === 'electric-field' && <ElectricFieldLab dark={dark} />}
+        {activeLab.id === 'dc-circuit-rc' && <DCCircuitRCLab dark={dark} />}
+        {activeLab.id === 'magnetism-faraday' && <MagnetismFaradayLab dark={dark} />}
         {activeLab.id === 'rlc-circuit' && <RLCCircuitLab dark={dark} />}
+        {activeLab.id === 'geometric-optics' && <GeometricOpticsLab />}
         {activeLab.id === 'optics-quantum' && <OpticsQuantumLab dark={dark} />}
         {activeLab.id === 'oscillation' && <OscillationLab dark={dark} />}
+        {activeLab.id === 'collision-rotation' && <CollisionRotationLab dark={dark} />}
         {activeLab.id === 'thermo-cycle' && <ThermoMechanicsLab dark={dark} />}
         {activeLab.id === 'mechanics-orbit' && <MechanicsOrbitLab dark={dark} />}
         {activeLab.id === 'recursion-stack' && <RecursionStackLab dark={dark} />}
