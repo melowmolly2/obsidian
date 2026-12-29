@@ -56,6 +56,10 @@ import { DynamicProgLab } from './DynamicProgLab';
 import { GraphAlgorithmsLab } from './GraphAlgorithmsLab';
 import { AIPathfindingLab } from './AIPathfindingLab';
 import { AIMinimaxGDLab } from './AIMinimaxGDLab';
+import { AICSPLab } from './AICSPLab';
+import { AIBayesLab } from './AIBayesLab';
+import { AIMDPRLLab } from './AIMDPRLLab';
+import { AISupervisedMLLab } from './AISupervisedMLLab';
 import { FuzzyLogicLab } from './FuzzyLogicLab';
 import { NetworkTCPLab } from './NetworkTCPLab';
 import { NetworkSubnetRoutingLab } from './NetworkSubnetRoutingLab';
@@ -97,6 +101,10 @@ export type LabId =
   | 'graph-algorithms'
   | 'ai-pathfinding'
   | 'ai-minimax-gd'
+  | 'ai-csp'
+  | 'ai-bayes'
+  | 'ai-mdp-rl'
+  | 'ai-supervised-ml'
   | 'fuzzy-logic'
   | 'network-tcp'
   | 'network-subnet-sw'
@@ -410,6 +418,50 @@ export const LABS_CATALOG: LabMeta[] = [
     icon: Brain,
   },
   {
+    id: 'ai-csp',
+    title: 'Bài toán Thỏa mãn Ràng buộc CSP (Tô màu Úc & N-Queens)',
+    shortTitle: 'CSP: Map & N-Queens',
+    courseId: 'tri-tue-nhan-tao',
+    courseCode: 'INT3401',
+    courseLabel: 'Trí tuệ nhân tạo',
+    group: 'cs',
+    summary: 'Chạy từng bước Backtracking vs Forward Checking + MRV trên đồ thị 7 bang Úc và bàn cờ N-Queens (N = 4–8).',
+    icon: GitBranch,
+  },
+  {
+    id: 'ai-bayes',
+    title: 'Phân loại Naive Bayes (Laplace) & Mạng Bayes (Burglary–Alarm)',
+    shortTitle: 'Naive Bayes & Bayes Net',
+    courseId: 'tri-tue-nhan-tao',
+    courseCode: 'INT3401',
+    courseLabel: 'Trí tuệ nhân tạo',
+    group: 'cs',
+    summary: 'Tính xác suất hậu nghiệm với làm trơn Laplace α trên tập Play Tennis và suy diễn chính xác (Explaining Away) trên DAG 5 biến.',
+    icon: Scale,
+  },
+  {
+    id: 'ai-mdp-rl',
+    title: 'Quy hoạch động MDP (Value Iteration) & Học tăng cường Q-Learning',
+    shortTitle: 'MDP & Q-Learning',
+    courseId: 'tri-tue-nhan-tao',
+    courseCode: 'INT3401',
+    courseLabel: 'Trí tuệ nhân tạo',
+    group: 'cs',
+    summary: 'Chạy từng bước Bellman trên Gridworld 4×3 (đổi living reward R(s), γ, nhiễu hành động) và quan sát agent Q-Learning hội tụ.',
+    icon: Sparkles,
+  },
+  {
+    id: 'ai-supervised-ml',
+    title: 'Học có giám sát 2D: k-NN & Cây quyết định ID3 (Entropy / Gain)',
+    shortTitle: 'k-NN & Decision Tree',
+    courseId: 'tri-tue-nhan-tao',
+    courseCode: 'INT3401',
+    courseLabel: 'Trí tuệ nhân tạo',
+    group: 'cs',
+    summary: 'Click thêm điểm 2 lớp trên mặt phẳng 2D để so sánh ranh giới k-NN (L2/L1, Overfit/Underfit) và đường chia trục của cây ID3.',
+    icon: TreePine,
+  },
+  {
     id: 'fuzzy-logic',
     title: 'Bộ suy diễn Logic mờ (Mamdani & Giải mờ Trọng tâm)',
     shortTitle: 'Logic mờ (Fuzzy)',
@@ -566,7 +618,7 @@ export function LabsHub({
               ['all', `Tất cả (${LABS_CATALOG.length})`],
               ['math', 'Toán & OLP (13)'],
               ['physics', 'Vật lý 1 & 2 (6)'],
-              ['cs', 'Khoa học máy tính (13)'],
+              ['cs', 'Khoa học máy tính (17)'],
               ['humanities', 'LSĐ & TTHCM (1)'],
             ] as ['all' | 'math' | 'physics' | 'cs' | 'humanities', string][]
           ).map(([g, lbl]) => (
@@ -669,6 +721,10 @@ export function LabsHub({
         {activeLab.id === 'graph-algorithms' && <GraphAlgorithmsLab />}
         {activeLab.id === 'ai-pathfinding' && <AIPathfindingLab dark={dark} />}
         {activeLab.id === 'ai-minimax-gd' && <AIMinimaxGDLab dark={dark} />}
+        {activeLab.id === 'ai-csp' && <AICSPLab />}
+        {activeLab.id === 'ai-bayes' && <AIBayesLab />}
+        {activeLab.id === 'ai-mdp-rl' && <AIMDPRLLab />}
+        {activeLab.id === 'ai-supervised-ml' && <AISupervisedMLLab dark={dark} />}
         {activeLab.id === 'fuzzy-logic' && <FuzzyLogicLab dark={dark} />}
         {activeLab.id === 'network-tcp' && <NetworkTCPLab dark={dark} />}
         {activeLab.id === 'network-subnet-sw' && <NetworkSubnetRoutingLab />}
