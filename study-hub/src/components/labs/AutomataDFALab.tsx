@@ -1,5 +1,5 @@
-import { useMemo, useState } from 'react';
-import { ChevronRight, Play, RotateCcw } from 'lucide-react';
+import { useEffect, useMemo, useState } from 'react';
+import { ChevronRight, FastForward, Pause, Play, RotateCcw } from 'lucide-react';
 import { MetricTile } from './labUtils';
 
 interface DFADef {
@@ -87,6 +87,7 @@ export function AutomataDFALab() {
   const [dfaIdx, setDfaIdx] = useState(0);
   const [inputStr, setInputStr] = useState(DFAS[0].sample);
   const [step, setStep] = useState(0);
+  const [playing, setPlaying] = useState(false);
 
   const dfa = DFAS[dfaIdx];
   const cleanInput = useMemo(() => inputStr.replace(/[^01]/g, '').slice(0, 18), [inputStr]);
@@ -109,6 +110,20 @@ export function AutomataDFALab() {
   const lastChar = safeStep > 0 ? (cleanInput[safeStep - 1] as '0' | '1') : null;
   const isFinished = safeStep === cleanInput.length;
   const accepted = Boolean(dfa.states.find((s) => s.id === currentState)?.accept);
+
+  useEffect(() => {
+    if (!playing) return;
+    const id = window.setInterval(() => {
+      setStep((s) => {
+        if (s >= cleanInput.length) {
+          setPlaying(false);
+          return cleanInput.length;
+        }
+        return s + 1;
+      });
+    }, 520);
+    return () => window.clearInterval(id);
+  }, [playing, cleanInput.length]);
 
   // Group transitions between same (from, to) pairs for clean labels
   const edges = useMemo(() => {
@@ -139,6 +154,7 @@ export function AutomataDFALab() {
           <button
             key={d.id}
             onClick={() => {
+              setPlaying(false);
               setDfaIdx(idx);
               setInputStr(d.sample);
               setStep(0);
@@ -160,6 +176,7 @@ export function AutomataDFALab() {
           type="text"
           value={inputStr}
           onChange={(e) => {
+            setPlaying(false);
             setInputStr(e.target.value.replace(/[^01]/g, ''));
             setStep(0);
           }}
@@ -167,20 +184,39 @@ export function AutomataDFALab() {
           className="w-48 px-3 py-1.5 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-base)] font-mono text-sm text-[var(--text-primary)] tracking-widest"
         />
         <button
-          onClick={() => setStep((s) => Math.min(cleanInput.length, s + 1))}
+          onClick={() => {
+            if (!playing && isFinished) setStep(0);
+            setPlaying((p) => !p);
+          }}
+          className="inline-flex items-center gap-1 px-3 py-1.5 rounded-md border border-[var(--accent-border)] bg-[var(--accent-soft)] text-[var(--accent)] text-xs font-mono font-semibold cursor-pointer"
+        >
+          {playing ? <Pause className="w-3.5 h-3.5" /> : <Play className="w-3.5 h-3.5" />}
+          {playing ? 'Tạm dừng' : 'Tự chạy'}
+        </button>
+        <button
+          onClick={() => {
+            setPlaying(false);
+            setStep((s) => Math.min(cleanInput.length, s + 1));
+          }}
           disabled={isFinished}
-          className="inline-flex items-center gap-1 px-3 py-1.5 rounded-md border border-[var(--accent-border)] bg-[var(--accent-soft)] text-[var(--accent)] text-xs font-mono font-semibold disabled:opacity-40 cursor-pointer"
+          className="inline-flex items-center gap-1 px-3 py-1.5 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-elevated)] text-xs font-mono text-[var(--text-primary)] disabled:opacity-40 cursor-pointer"
         >
-          Đọc 1 ký tự <ChevronRight className="w-3.5 h-3.5" />
+          1 ký tự <ChevronRight className="w-3.5 h-3.5" />
         </button>
         <button
-          onClick={() => setStep(cleanInput.length)}
-          className="inline-flex items-center gap-1 px-3 py-1.5 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-elevated)] text-xs font-mono text-[var(--text-primary)] cursor-pointer"
+          onClick={() => {
+            setPlaying(false);
+            setStep(cleanInput.length);
+          }}
+          className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-base)] text-xs font-mono text-[var(--text-secondary)] cursor-pointer"
         >
-          <Play className="w-3.5 h-3.5" /> Chạy hết
+          <FastForward className="w-3.5 h-3.5" /> Cuối
         </button>
         <button
-          onClick={() => setStep(0)}
+          onClick={() => {
+            setPlaying(false);
+            setStep(0);
+          }}
           className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-base)] text-xs font-mono text-[var(--text-secondary)] cursor-pointer"
         >
           <RotateCcw className="w-3.5 h-3.5" /> Reset

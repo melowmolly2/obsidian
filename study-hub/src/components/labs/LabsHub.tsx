@@ -53,6 +53,7 @@ import { PolarParametricLab } from './PolarParametricLab';
 import { DSASortingLab } from './DSASortingLab';
 import { AVLTreeLab } from './AVLTreeLab';
 import { DynamicProgLab } from './DynamicProgLab';
+import { GraphAlgorithmsLab } from './GraphAlgorithmsLab';
 import { AIPathfindingLab } from './AIPathfindingLab';
 import { AIMinimaxGDLab } from './AIMinimaxGDLab';
 import { FuzzyLogicLab } from './FuzzyLogicLab';
@@ -93,6 +94,7 @@ export type LabId =
   | 'dsa-sorting'
   | 'avl-hash'
   | 'dynamic-prog'
+  | 'graph-algorithms'
   | 'ai-pathfinding'
   | 'ai-minimax-gd'
   | 'fuzzy-logic'
@@ -371,8 +373,19 @@ export const LABS_CATALOG: LabMeta[] = [
     courseCode: 'INT2210',
     courseLabel: 'CTDL & Giải thuật',
     group: 'cs',
-    summary: 'Trực quan hóa bảng dp[i][j] và đường truy vết ngược cho bài toán Cái túi 0/1 Knapsack và Chuỗi con chung dài nhất LCS.',
+    summary: 'Trực quan hóa bảng dp[i][j] từng ô và đường truy vết ngược cho bài toán Cái túi 0/1 Knapsack và Chuỗi con chung dài nhất LCS.',
     icon: Grid3x3,
+  },
+  {
+    id: 'graph-algorithms',
+    title: 'Thuật toán Đồ thị thật: BFS, DFS, Dijkstra, Bellman–Ford & Topo Sort',
+    shortTitle: 'Đồ thị thật (BFS/Dijkstra)',
+    courseId: 'ctdl-giai-thuat',
+    courseCode: 'INT2210',
+    courseLabel: 'CTDL & Giải thuật',
+    group: 'cs',
+    summary: 'Kéo thả đỉnh, tự vẽ cạnh có/không hướng (kể cả trọng số âm) và chạy từng bước BFS, DFS, Dijkstra, Bellman–Ford, Kahn Topo Sort.',
+    icon: Network,
   },
   {
     id: 'ai-pathfinding',
@@ -553,7 +566,7 @@ export function LabsHub({
               ['all', `Tất cả (${LABS_CATALOG.length})`],
               ['math', 'Toán & OLP (13)'],
               ['physics', 'Vật lý 1 & 2 (6)'],
-              ['cs', 'Khoa học máy tính (12)'],
+              ['cs', 'Khoa học máy tính (13)'],
               ['humanities', 'LSĐ & TTHCM (1)'],
             ] as ['all' | 'math' | 'physics' | 'cs' | 'humanities', string][]
           ).map(([g, lbl]) => (
@@ -653,6 +666,7 @@ export function LabsHub({
         {activeLab.id === 'dsa-sorting' && <DSASortingLab dark={dark} />}
         {activeLab.id === 'avl-hash' && <AVLTreeLab />}
         {activeLab.id === 'dynamic-prog' && <DynamicProgLab />}
+        {activeLab.id === 'graph-algorithms' && <GraphAlgorithmsLab />}
         {activeLab.id === 'ai-pathfinding' && <AIPathfindingLab dark={dark} />}
         {activeLab.id === 'ai-minimax-gd' && <AIMinimaxGDLab dark={dark} />}
         {activeLab.id === 'fuzzy-logic' && <FuzzyLogicLab dark={dark} />}

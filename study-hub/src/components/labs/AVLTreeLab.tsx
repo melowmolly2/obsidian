@@ -1,5 +1,5 @@
-import { useMemo, useState } from 'react';
-import { Plus, RotateCcw } from 'lucide-react';
+import { useEffect, useMemo, useState } from 'react';
+import { Pause, Play, Plus, RotateCcw, SkipForward } from 'lucide-react';
 import { MetricTile, SliderControl } from './labUtils';
 
 type Mode = 'avl' | 'hash';
@@ -12,6 +12,13 @@ interface AVLNode {
   right: AVLNode | null;
 }
 
+interface AVLFrame {
+  root: AVLNode | null;
+  highlightVal?: number;
+  unbalancedVal?: number;
+  msg: string;
+}
+
 function height(n: AVLNode | null): number {
   return n ? n.h : 0;
 }
@@ -22,6 +29,23 @@ function bf(n: AVLNode | null): number {
 
 function updateH(n: AVLNode): AVLNode {
   return { ...n, h: 1 + Math.max(height(n.left), height(n.right)) };
+}
+
+function insertRawBST(node: AVLNode | null, val: number): AVLNode {
+  if (!node) return { val, h: 1, left: null, right: null };
+  if (val === node.val) return node;
+  if (val < node.val) return updateH({ ...node, left: insertRawBST(node.left, val) });
+  return updateH({ ...node, right: insertRawBST(node.right, val) });
+}
+
+function findLowestUnbalanced(node: AVLNode | null): number | undefined {
+  if (!node) return undefined;
+  const leftU = findLowestUnbalanced(node.left);
+  if (leftU !== undefined) return leftU;
+  const rightU = findLowestUnbalanced(node.right);
+  if (rightU !== undefined) return rightU;
+  if (Math.abs(bf(node)) >= 2) return node.val;
+  return undefined;
 }
 
 function rotateRight(y: AVLNode): AVLNode {
@@ -51,27 +75,55 @@ function insertAVL(node: AVLNode | null, val: number, logs: string[]): AVLNode {
     cur = updateH({ ...node, right: insertAVL(node.right, val, logs) });
   }
   const balance = bf(cur);
-  // LL
   if (balance > 1 && val < cur.left!.val) {
-    logs.push(`Mất cân bằng LL tại nút ${cur.val} (BF=${balance}) → Xoay Phải (Right Rotate)`);
+    logs.push(`Mất cân bằng LL tại nút ${cur.val} (BF=+${balance}) → Xoay Phải (Right Rotate)`);
     return rotateRight(cur);
   }
-  // RR
   if (balance < -1 && val > cur.right!.val) {
     logs.push(`Mất cân bằng RR tại nút ${cur.val} (BF=${balance}) → Xoay Trái (Left Rotate)`);
     return rotateLeft(cur);
   }
-  // LR
   if (balance > 1 && val > cur.left!.val) {
-    logs.push(`Mất cân bằng LR tại nút ${cur.val} (BF=${balance}) → Xoay Trái(${cur.left!.val}) + Xoay Phải(${cur.val})`);
+    logs.push(`Mất cân bằng LR tại nút ${cur.val} (BF=+${balance}) → Xoay Trái(${cur.left!.val}) + Xoay Phải(${cur.val})`);
     return rotateRight(updateH({ ...cur, left: rotateLeft(cur.left!) }));
   }
-  // RL
   if (balance < -1 && val < cur.right!.val) {
     logs.push(`Mất cân bằng RL tại nút ${cur.val} (BF=${balance}) → Xoay Phải(${cur.right!.val}) + Xoay Trái(${cur.val})`);
     return rotateLeft(updateH({ ...cur, right: rotateRight(cur.right!) }));
   }
   return cur;
+}
+
+function buildAvlFrames(keys: number[]): AVLFrame[] {
+  const frames: AVLFrame[] = [{ root: null, msg: 'Cây rỗng — sẵn sàng chèn từng khóa.' }];
+  let cur: AVLNode | null = null;
+  for (const k of keys) {
+    const raw = insertRawBST(cur, k);
+    const unbal = findLowestUnbalanced(raw);
+    const logs: string[] = [];
+    const balanced = insertAVL(cur, k, logs);
+    if (unbal !== undefined) {
+      frames.push({
+        root: raw,
+        highlightVal: k,
+        unbalancedVal: unbal,
+        msg: `Pha 1 — Chèn ${k}: phát hiện mất cân bằng tại nút ${unbal} (|BF| = 2)!`,
+      });
+      frames.push({
+        root: balanced,
+        highlightVal: k,
+        msg: `Pha 2 — ${logs.join(' | ')}`,
+      });
+    } else {
+      frames.push({
+        root: balanced,
+        highlightVal: k,
+        msg: logs.length > 0 ? logs.join(' | ') : `Chèn ${k} — cây vẫn cân bằng (mọi |BF| ≤ 1).`,
+      });
+    }
+    cur = balanced;
+  }
+  return frames;
 }
 
 interface PositionedNode {
@@ -100,36 +152,62 @@ function layoutTree(root: AVLNode | null): PositionedNode[] {
 export function AVLTreeLab() {
   const [mode, setMode] = useState<Mode>('avl');
 
-  // AVL state
-  const [avlInput, setAvlInput] = useState('25');
+  // AVL state + animation
+  const [avlInput, setAvlInput] = useState('15');
   const [avlKeys, setAvlKeys] = useState<number[]>([30, 20, 40, 10, 25]);
-  const [lastLog, setLastLog] = useState<string>('Cây AVL đang cân bằng (mọi nút có |BF| ≤ 1).');
+  const [frameIdx, setFrameIdx] = useState<number>(999);
+  const [avlPlaying, setAvlPlaying] = useState(false);
 
-  // Hash Table state
+  // Hash Table state + probe animation
   const [hashMethod, setHashMethod] = useState<HashMethod>('linear');
   const [tableSize, setTableSize] = useState(11);
-  const [hashInput, setHashInput] = useState('22');
+  const [hashInput, setHashInput] = useState('23');
   const [hashKeys, setHashKeys] = useState<number[]>([12, 23, 34, 15, 4, 26]);
+  const [probeTrail, setProbeTrail] = useState<number[]>([]);
+  const [probeStep, setProbeStep] = useState<number>(0);
 
-  const { root, nodes } = useMemo(() => {
-    let r: AVLNode | null = null;
-    const dummy: string[] = [];
-    for (const k of avlKeys) r = insertAVL(r, k, dummy);
-    return { root: r, nodes: layoutTree(r) };
-  }, [avlKeys]);
+  const frames = useMemo(() => buildAvlFrames(avlKeys), [avlKeys]);
+  const safeFrameIdx = Math.min(frameIdx, frames.length - 1);
+  const activeFrame = frames[safeFrameIdx] ?? frames[0];
+  const nodes = useMemo(() => layoutTree(activeFrame.root), [activeFrame.root]);
+
+  useEffect(() => {
+    if (!avlPlaying) return;
+    const id = window.setInterval(() => {
+      setFrameIdx((idx) => {
+        if (idx >= frames.length - 1) {
+          setAvlPlaying(false);
+          return frames.length - 1;
+        }
+        return idx + 1;
+      });
+    }, 950);
+    return () => window.clearInterval(id);
+  }, [avlPlaying, frames.length]);
+
+  useEffect(() => {
+    if (probeTrail.length === 0 || probeStep >= probeTrail.length) return;
+    const id = window.setTimeout(() => {
+      setProbeStep((s) => s + 1);
+    }, 340);
+    return () => window.clearTimeout(id);
+  }, [probeTrail, probeStep]);
 
   const handleAvlInsert = (valToAdd?: number) => {
     const v = valToAdd ?? parseInt(avlInput, 10);
-    if (Number.isNaN(v)) return;
-    const logs: string[] = [];
-    let r: AVLNode | null = null;
-    for (const k of avlKeys) r = insertAVL(r, k, []);
-    insertAVL(r, v, logs);
-    if (!avlKeys.includes(v)) {
-      setAvlKeys((prev) => [...prev, v]);
-    }
-    setLastLog(logs.length > 0 ? logs.join(' | ') : `Chèn ${v} — không cần xoay.`);
+    if (Number.isNaN(v) || avlKeys.includes(v)) return;
+    const prevLen = frames.length;
+    setAvlKeys((prev) => [...prev, v]);
+    // Start playback right at the new insertion's Pha 1 so user sees unbalanced -> rotated!
+    setFrameIdx(prevLen);
+    setAvlPlaying(true);
     setAvlInput(String(Math.floor(Math.random() * 89) + 10));
+  };
+
+  const playPreset = (seq: number[]) => {
+    setAvlKeys(seq);
+    setFrameIdx(0);
+    setAvlPlaying(true);
   };
 
   const hashState = useMemo(() => {
@@ -165,6 +243,25 @@ export function AVLTreeLab() {
     }
   }, [hashMethod, tableSize, hashKeys]);
 
+  const handleHashInsert = () => {
+    const v = parseInt(hashInput, 10);
+    if (Number.isNaN(v)) return;
+    if (hashMethod === 'linear') {
+      // Compute probe trail on current table before inserting
+      const h0 = ((v % tableSize) + tableSize) % tableSize;
+      const trail: number[] = [];
+      for (let s = 0; s < tableSize; s++) {
+        const idx = (h0 + s) % tableSize;
+        trail.push(idx);
+        if (hashState.linearSlots[idx] === null) break;
+      }
+      setProbeTrail(trail);
+      setProbeStep(1);
+    }
+    setHashKeys((p) => [...p, v]);
+    setHashInput(String(v + tableSize));
+  };
+
   return (
     <div className="space-y-4">
       <div className="flex flex-wrap items-center gap-2">
@@ -196,7 +293,7 @@ export function AVLTreeLab() {
               value={avlInput}
               onChange={(e) => setAvlInput(e.target.value)}
               onKeyDown={(e) => e.key === 'Enter' && handleAvlInsert()}
-              className="w-24 px-2.5 py-1.5 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-base)] font-mono text-xs text-[var(--text-primary)]"
+              className="w-20 px-2.5 py-1.5 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-base)] font-mono text-xs text-[var(--text-primary)]"
               placeholder="Số..."
             />
             <button
@@ -207,44 +304,64 @@ export function AVLTreeLab() {
             </button>
             <button
               onClick={() => {
-                setAvlKeys([30, 20, 10]);
-                setLastLog('Preset LL (30 → 20 → 10): Xoay phải tại 30 → gốc 20.');
+                if (!avlPlaying && safeFrameIdx >= frames.length - 1) setFrameIdx(0);
+                setAvlPlaying((p) => !p);
               }}
+              className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-elevated)] text-xs font-mono text-[var(--text-primary)] cursor-pointer"
+            >
+              {avlPlaying ? <Pause className="w-3.5 h-3.5" /> : <Play className="w-3.5 h-3.5" />}
+              {avlPlaying ? 'Dừng' : 'Phát lại'}
+            </button>
+            <button
+              onClick={() => {
+                setAvlPlaying(false);
+                setFrameIdx((i) => (i >= frames.length - 1 ? 0 : i + 1));
+              }}
+              className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-base)] text-xs font-mono text-[var(--text-secondary)] cursor-pointer"
+            >
+              <SkipForward className="w-3.5 h-3.5" /> +1 pha
+            </button>
+            <button
+              onClick={() => playPreset([30, 20, 10])}
               className="px-2.5 py-1.5 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-base)] text-xs font-mono text-[var(--text-secondary)] cursor-pointer"
             >
               Mẫu xoay LL
             </button>
             <button
-              onClick={() => {
-                setAvlKeys([30, 10, 20]);
-                setLastLog('Preset LR (30 → 10 → 20): Xoay trái(10) + Xoay phải(30) → gốc 20.');
-              }}
+              onClick={() => playPreset([30, 10, 20])}
               className="px-2.5 py-1.5 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-base)] text-xs font-mono text-[var(--text-secondary)] cursor-pointer"
             >
               Mẫu xoay LR
             </button>
             <button
-              onClick={() => {
-                setAvlKeys([10, 30, 20]);
-                setLastLog('Preset RL (10 → 30 → 20): Xoay phải(30) + Xoay trái(10) → gốc 20.');
-              }}
+              onClick={() => playPreset([10, 30, 20])}
               className="px-2.5 py-1.5 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-base)] text-xs font-mono text-[var(--text-secondary)] cursor-pointer"
             >
               Mẫu xoay RL
             </button>
             <button
               onClick={() => {
+                setAvlPlaying(false);
                 setAvlKeys([]);
-                setLastLog('Đã xóa cây.');
+                setFrameIdx(0);
               }}
               className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-base)] text-xs font-mono text-[var(--text-secondary)] cursor-pointer"
             >
-              <RotateCcw className="w-3.5 h-3.5" /> Xóa cây
+              <RotateCcw className="w-3.5 h-3.5" /> Xóa
             </button>
           </div>
 
-          <div className="px-3 py-2 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-elevated)] text-xs font-mono text-[var(--cyan)]">
-            {lastLog}
+          <div
+            className={`px-3 py-2 rounded-md border font-mono text-xs flex items-center justify-between gap-2 ${
+              activeFrame.unbalancedVal !== undefined
+                ? 'border-[#f85149] bg-[rgba(248,81,73,0.12)] text-[#f85149]'
+                : 'border-[var(--border-subtle)] bg-[var(--bg-elevated)] text-[var(--cyan)]'
+            }`}
+          >
+            <span>{activeFrame.msg}</span>
+            <span className="shrink-0 text-[var(--text-muted)]">
+              Pha {safeFrameIdx}/{Math.max(0, frames.length - 1)}
+            </span>
           </div>
 
           <div className="rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-base)] overflow-x-auto">
@@ -264,45 +381,55 @@ export function AVLTreeLab() {
                     />
                   )
               )}
-              {nodes.map((n) => (
-                <g key={`n-${n.val}`}>
-                  <circle
-                    cx={n.x}
-                    cy={n.y}
-                    r={18}
-                    fill="var(--bg-elevated)"
-                    stroke="var(--accent)"
-                    strokeWidth={2}
-                  />
-                  <text
-                    x={n.x}
-                    y={n.y + 4}
-                    textAnchor="middle"
-                    fill="var(--text-primary)"
-                    fontSize={12}
-                    fontWeight={700}
-                    fontFamily="ui-monospace, monospace"
-                  >
-                    {n.val}
-                  </text>
-                  <text
-                    x={n.x + 22}
-                    y={n.y - 10}
-                    fill={Math.abs(n.bf) === 0 ? 'var(--green)' : 'var(--amber)'}
-                    fontSize={10}
-                    fontWeight={600}
-                    fontFamily="ui-monospace, monospace"
-                  >
-                    BF:{n.bf > 0 ? `+${n.bf}` : n.bf}
-                  </text>
-                </g>
-              ))}
+              {nodes.map((n) => {
+                const isUnbal = activeFrame.unbalancedVal === n.val || Math.abs(n.bf) >= 2;
+                const isNew = activeFrame.highlightVal === n.val;
+                return (
+                  <g key={`n-${n.val}`}>
+                    <circle
+                      cx={n.x}
+                      cy={n.y}
+                      r={18}
+                      fill={
+                        isUnbal
+                          ? 'rgba(248,81,73,0.22)'
+                          : isNew
+                            ? 'var(--accent-soft)'
+                            : 'var(--bg-elevated)'
+                      }
+                      stroke={isUnbal ? '#f85149' : isNew ? 'var(--amber)' : 'var(--accent)'}
+                      strokeWidth={isUnbal || isNew ? 3 : 2}
+                    />
+                    <text
+                      x={n.x}
+                      y={n.y + 4}
+                      textAnchor="middle"
+                      fill="var(--text-primary)"
+                      fontSize={12}
+                      fontWeight={700}
+                      fontFamily="ui-monospace, monospace"
+                    >
+                      {n.val}
+                    </text>
+                    <text
+                      x={n.x + 22}
+                      y={n.y - 10}
+                      fill={isUnbal ? '#f85149' : Math.abs(n.bf) === 0 ? 'var(--green)' : 'var(--amber)'}
+                      fontSize={10}
+                      fontWeight={700}
+                      fontFamily="ui-monospace, monospace"
+                    >
+                      BF:{n.bf > 0 ? `+${n.bf}` : n.bf}
+                    </text>
+                  </g>
+                );
+              })}
             </svg>
           </div>
 
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
-            <MetricTile label="Số nút" value={String(avlKeys.length)} />
-            <MetricTile label="Chiều cao cây h" value={String(height(root))} tone="cyan" />
+            <MetricTile label="Số nút hiện tại" value={String(nodes.length)} />
+            <MetricTile label="Chiều cao cây h" value={String(height(activeFrame.root))} tone="cyan" />
             <MetricTile label="Độ phức tạp tìm/chèn" value="O(log n)" tone="green" />
           </div>
         </div>
@@ -319,7 +446,10 @@ export function AVLTreeLab() {
                 ).map(([hm, lbl]) => (
                   <button
                     key={hm}
-                    onClick={() => setHashMethod(hm)}
+                    onClick={() => {
+                      setHashMethod(hm);
+                      setProbeTrail([]);
+                    }}
                     className={`flex-1 py-1.5 rounded text-xs font-mono border cursor-pointer ${
                       hashMethod === hm
                         ? 'bg-[var(--accent-soft)] text-[var(--accent)] border-[var(--accent-border)] font-semibold'
@@ -330,59 +460,84 @@ export function AVLTreeLab() {
                   </button>
                 ))}
               </div>
-              <SliderControl label="Kích thước bảng M" value={tableSize} min={5} max={13} step={1} onChange={setTableSize} />
+              <SliderControl
+                label="Kích thước bảng M"
+                value={tableSize}
+                min={5}
+                max={13}
+                step={1}
+                onChange={(v) => {
+                  setTableSize(v);
+                  setProbeTrail([]);
+                }}
+              />
               <div className="flex gap-2">
                 <input
                   type="number"
                   value={hashInput}
                   onChange={(e) => setHashInput(e.target.value)}
+                  onKeyDown={(e) => e.key === 'Enter' && handleHashInsert()}
                   className="flex-1 px-2.5 py-1.5 rounded border border-[var(--border-subtle)] bg-[var(--bg-base)] font-mono text-xs text-[var(--text-primary)]"
                 />
                 <button
-                  onClick={() => {
-                    const v = parseInt(hashInput, 10);
-                    if (!Number.isNaN(v)) {
-                      setHashKeys((p) => [...p, v]);
-                      setHashInput(String(v + tableSize));
-                    }
-                  }}
+                  onClick={handleHashInsert}
                   className="px-3 py-1.5 rounded border border-[var(--accent-border)] bg-[var(--accent-soft)] text-[var(--accent)] text-xs font-mono font-semibold cursor-pointer"
                 >
                   + Chèn
                 </button>
               </div>
               <button
-                onClick={() => setHashKeys([])}
+                onClick={() => {
+                  setHashKeys([]);
+                  setProbeTrail([]);
+                }}
                 className="w-full py-1.5 rounded border border-[var(--border-subtle)] bg-[var(--bg-base)] text-xs font-mono text-[var(--text-secondary)] cursor-pointer"
               >
                 Xóa bảng băm
               </button>
               <div className="text-[11px] font-mono text-[var(--text-muted)]">
                 Hàm băm: h(k) = k mod {tableSize}
+                {probeTrail.length > 0 && hashMethod === 'linear' && (
+                  <div className="mt-1.5 text-[var(--amber)]">
+                    Đường dò gần nhất: {probeTrail.slice(0, probeStep).map((i) => `[${i}]`).join(' → ')}
+                  </div>
+                )}
               </div>
             </div>
 
             <div className="lg:col-span-8 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-base)] p-4">
               {hashMethod === 'linear' ? (
                 <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-2">
-                  {hashState.linearSlots.map((slot, idx) => (
-                    <div
-                      key={idx}
-                      className={`rounded-md border p-2 text-center font-mono ${
-                        slot !== null
-                          ? 'border-[var(--accent-border)] bg-[var(--accent-soft)]'
-                          : 'border-[var(--border-subtle)] bg-[var(--bg-elevated)]'
-                      }`}
-                    >
-                      <div className="text-[10px] text-[var(--text-muted)]">[{idx}]</div>
-                      <div className="text-sm font-bold text-[var(--text-primary)] mt-0.5">
-                        {slot !== null ? slot : '—'}
+                  {hashState.linearSlots.map((slot, idx) => {
+                    const activeSlice = probeTrail.slice(0, probeStep);
+                    const isLanded =
+                      activeSlice.length > 0 &&
+                      activeSlice.length === probeTrail.length &&
+                      activeSlice[activeSlice.length - 1] === idx;
+                    const isCollisionProbe = activeSlice.includes(idx) && !isLanded;
+                    return (
+                      <div
+                        key={idx}
+                        className={`rounded-md border p-2 text-center font-mono transition-colors ${
+                          isLanded
+                            ? 'border-[#3fb950] bg-[rgba(63,185,80,0.22)] ring-1 ring-[#3fb950]'
+                            : isCollisionProbe
+                              ? 'border-[#d29922] bg-[rgba(210,153,34,0.22)] ring-1 ring-[#d29922]'
+                              : slot !== null
+                                ? 'border-[var(--accent-border)] bg-[var(--accent-soft)]'
+                                : 'border-[var(--border-subtle)] bg-[var(--bg-elevated)]'
+                        }`}
+                      >
+                        <div className="text-[10px] text-[var(--text-muted)]">[{idx}]</div>
+                        <div className="text-sm font-bold text-[var(--text-primary)] mt-0.5">
+                          {slot !== null ? slot : '—'}
+                        </div>
+                        {slot !== null && (
+                          <div className="text-[9px] text-[var(--cyan)]">h={((slot % tableSize) + tableSize) % tableSize}</div>
+                        )}
                       </div>
-                      {slot !== null && (
-                        <div className="text-[9px] text-[var(--cyan)]">h={slot % tableSize}</div>
-                      )}
-                    </div>
-                  ))}
+                    );
+                  })}
                 </div>
               ) : (
                 <div className="space-y-1.5">
@@ -399,7 +554,7 @@ export function AVLTreeLab() {
                           {bucket.map((v, i) => (
                             <span
                               key={i}
-                              className="px-2 py-0.5 rounded border border-[var(--accent-border)] bg-[var(--accent-soft)] text-[var(--accent)] font-semibold"
+                              className="px-2 py-0.5 rounded border border-[var(--accent-border)] bg-[var(--accent-soft)] text-[var(--accent)] font-bold"
                             >
                               {v}
                             </span>
@@ -413,10 +568,10 @@ export function AVLTreeLab() {
             </div>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
-            <MetricTile label="Hệ số tải α = n/M" value={(hashKeys.length / tableSize).toFixed(2)} />
-            <MetricTile label="Số lần đụng độ" value={String(hashState.collisions)} tone="amber" />
-            <MetricTile label="Tổng lượt dò (Probes)" value={String(hashState.probes)} tone="cyan" />
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+            <MetricTile label="Hệ số tải α = n / M" value={(hashKeys.length / tableSize).toFixed(2)} tone="cyan" />
+            <MetricTile label="Số lần đụng độ (Collisions)" value={String(hashState.collisions)} tone="amber" />
+            <MetricTile label="Tổng số phép dò (Probes)" value={String(hashState.probes)} tone="accent" />
           </div>
         </div>
       )}
