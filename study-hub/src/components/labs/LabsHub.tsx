@@ -497,13 +497,13 @@ export const LABS_CATALOG: LabMeta[] = [
   },
   {
     id: 'ai-csp',
-    title: 'Bài toán Thỏa mãn Ràng buộc CSP (Tô màu Úc & N-Queens)',
-    shortTitle: 'CSP: Map & N-Queens',
+    title: 'Bài toán Thỏa mãn Ràng buộc CSP (Tô màu Úc) & N-Queens (6 thuật toán)',
+    shortTitle: 'CSP & N-Queens (6)',
     courseId: 'tri-tue-nhan-tao',
     courseCode: 'INT3401',
     courseLabel: 'Trí tuệ nhân tạo',
     group: 'cs',
-    summary: 'Chạy từng bước Backtracking vs Forward Checking + MRV trên đồ thị 7 bang Úc và bàn cờ N-Queens (N = 4–8).',
+    summary: 'Chạy từng bước Backtracking, Forward Checking + MRV trên bản đồ Úc & N-Queens, cùng 4 thuật toán Local Search (Min-Conflicts, Hill Climbing, Simulated Annealing, Genetic Algorithm).',
     icon: GitBranch,
   },
   {

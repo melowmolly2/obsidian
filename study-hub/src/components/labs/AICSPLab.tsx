@@ -1,9 +1,31 @@
 import { useEffect, useMemo, useState } from 'react';
-import { FastForward, Pause, Play, RotateCcw, SkipForward } from 'lucide-react';
+import { FastForward, Pause, Play, RotateCcw, Shuffle, SkipForward } from 'lucide-react';
 import { MetricTile, SliderControl } from './labUtils';
 
 type Mode = 'map' | 'nqueens';
-type Strategy = 'bt' | 'fc';
+type MapStrategy = 'bt' | 'fc';
+type QueenAlgo = 'bt' | 'fc' | 'min-conflicts' | 'hill-climbing' | 'sa' | 'ga';
+
+const QUEEN_ALGOS: { id: QueenAlgo; label: string; group: 'CSP' | 'Local Search' }[] = [
+  { id: 'bt', label: 'Backtracking', group: 'CSP' },
+  { id: 'fc', label: 'Forward Checking + MRV', group: 'CSP' },
+  { id: 'min-conflicts', label: 'Min-Conflicts', group: 'Local Search' },
+  { id: 'hill-climbing', label: 'Hill Climbing', group: 'Local Search' },
+  { id: 'sa', label: 'Simulated Annealing', group: 'Local Search' },
+  { id: 'ga', label: 'Genetic Algorithm', group: 'Local Search' },
+];
+
+// Seeded PRNG (mulberry32) so traces are deterministic per seed and re-rollable
+function mulberry32(seed: number) {
+  let a = seed >>> 0;
+  return () => {
+    a |= 0;
+    a = (a + 0x6d2b79f5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
 
 // ================= AUSTRALIA MAP COLORING =================
 const REGIONS = [
@@ -43,7 +65,7 @@ interface MapStep {
   solved?: boolean;
 }
 
-function solveMapSteps(strategy: Strategy): MapStep[] {
+function solveMapSteps(strategy: MapStrategy): MapStep[] {
   const adj: Record<string, string[]> = {};
   REGIONS.forEach((r) => (adj[r.id] = []));
   MAP_EDGES.forEach(([a, b]) => {
@@ -51,7 +73,7 @@ function solveMapSteps(strategy: Strategy): MapStep[] {
     adj[b].push(a);
   });
 
-  const order = ['WA', 'NT', 'Q', 'NSW', 'V', 'SA', 'T']; // deliberately puts SA late to trigger backtracking in pure BT!
+  const order = ['WA', 'NT', 'Q', 'NSW', 'V', 'SA', 'T'];
   const steps: MapStep[] = [];
   const assign: Record<string, string> = {};
   const initDom = (): Record<string, string[]> => {
@@ -89,7 +111,6 @@ function solveMapSteps(strategy: Strategy): MapStep[] {
       return true;
     }
 
-    // Variable selection: fixed order for BT, MRV for FC
     let v = unassigned[0];
     if (strategy === 'fc') {
       v = [...unassigned].sort((a, b) => domains[a].length - domains[b].length)[0];
@@ -153,120 +174,461 @@ function solveMapSteps(strategy: Strategy): MapStep[] {
   return steps;
 }
 
-// ================= N-QUEENS =================
+// ================= N-QUEENS (6 ALGORITHMS) =================
 interface QueenStep {
-  queens: (number | null)[]; // queens[row] = col
+  queens: (number | null)[];
   tryPos: [number, number] | null;
   conflict: boolean;
   backtracks: number;
+  hVal: number;
+  extraLabel: string;
+  extraVal: string;
   msg: string;
   solved?: boolean;
 }
 
-function solveQueensSteps(n: number, strategy: Strategy): QueenStep[] {
+function countAttackingPairs(queens: (number | null)[]): number {
+  let pairs = 0;
+  for (let r1 = 0; r1 < queens.length; r1++) {
+    const c1 = queens[r1];
+    if (c1 === null) continue;
+    for (let r2 = r1 + 1; r2 < queens.length; r2++) {
+      const c2 = queens[r2];
+      if (c2 === null) continue;
+      if (c1 === c2 || Math.abs(c1 - c2) === Math.abs(r1 - r2)) pairs++;
+    }
+  }
+  return pairs;
+}
+
+function isQueenAttacked(queens: (number | null)[], row: number): boolean {
+  const c1 = queens[row];
+  if (c1 === null) return false;
+  for (let r = 0; r < queens.length; r++) {
+    if (r === row) continue;
+    const c2 = queens[r];
+    if (c2 === null) continue;
+    if (c1 === c2 || Math.abs(c1 - c2) === Math.abs(row - r)) return true;
+  }
+  return false;
+}
+
+function rowConflicts(queens: number[], row: number, col: number): number {
+  let c = 0;
+  for (let r = 0; r < queens.length; r++) {
+    if (r === row) continue;
+    if (queens[r] === col || Math.abs(queens[r] - col) === Math.abs(r - row)) c++;
+  }
+  return c;
+}
+
+function solveQueensSteps(n: number, algo: QueenAlgo, seed: number): QueenStep[] {
+  const rng = mulberry32(seed * 7919 + n * 101);
   const steps: QueenStep[] = [];
-  const queens: (number | null)[] = Array(n).fill(null);
-  let backtracks = 0;
 
-  const isSafe = (row: number, col: number) => {
-    for (let r = 0; r < row; r++) {
-      const c = queens[r];
-      if (c === null) continue;
-      if (c === col || Math.abs(c - col) === Math.abs(r - row)) return false;
-    }
-    return true;
-  };
+  // 1 & 2: Systematic CSP (Backtracking / Forward Checking + MRV)
+  if (algo === 'bt' || algo === 'fc') {
+    const queens: (number | null)[] = Array(n).fill(null);
+    let backtracks = 0;
 
-  const hasFutureColumn = (row: number) => {
-    for (let r = row + 1; r < n; r++) {
-      let ok = false;
-      for (let c = 0; c < n; c++) {
-        if (isSafe(r, c)) {
-          ok = true;
-          break;
-        }
+    const isSafe = (row: number, col: number) => {
+      for (let r = 0; r < n; r++) {
+        const c = queens[r];
+        if (c === null || r === row) continue;
+        if (c === col || Math.abs(c - col) === Math.abs(r - row)) return false;
       }
-      if (!ok) return false;
-    }
-    return true;
-  };
-
-  steps.push({
-    queens: [...queens],
-    tryPos: null,
-    conflict: false,
-    backtracks: 0,
-    msg: `Khởi tạo bài toán ${n}-Queens (${strategy === 'bt' ? 'Backtracking' : 'Forward Checking'}).`,
-  });
-
-  const dfs = (row: number): boolean => {
-    if (steps.length > 350) return false;
-    if (row === n) {
-      steps.push({
-        queens: [...queens],
-        tryPos: null,
-        conflict: false,
-        backtracks,
-        msg: `TÌM THẤY NGHIỆM ${n}-Queens sau ${steps.length} bước (${backtracks} lần quay lui)!`,
-        solved: true,
-      });
       return true;
-    }
+    };
 
-    for (let col = 0; col < n; col++) {
-      if (!isSafe(row, col)) continue;
-      queens[row] = col;
+    const getDomain = (row: number) => {
+      const dom: number[] = [];
+      for (let c = 0; c < n; c++) if (isSafe(row, c)) dom.push(c);
+      return dom;
+    };
 
-      if (strategy === 'fc' && !hasFutureColumn(row)) {
+    steps.push({
+      queens: [...queens],
+      tryPos: null,
+      conflict: false,
+      backtracks: 0,
+      hVal: 0,
+      extraLabel: 'Số lần quay lui',
+      extraVal: '0',
+      msg: `Khởi tạo ${n}-Queens (${algo === 'bt' ? 'Backtracking thuần' : 'Forward Checking + MRV'}).`,
+    });
+
+    const dfs = (): boolean => {
+      if (steps.length > 360) return false;
+      const unassigned: number[] = [];
+      for (let r = 0; r < n; r++) if (queens[r] === null) unassigned.push(r);
+
+      if (unassigned.length === 0) {
+        steps.push({
+          queens: [...queens],
+          tryPos: null,
+          conflict: false,
+          backtracks,
+          hVal: 0,
+          extraLabel: 'Số lần quay lui',
+          extraVal: String(backtracks),
+          msg: `TÌM THẤY NGHIỆM ${n}-Queens sau ${steps.length} bước (${backtracks} lần quay lui)!`,
+          solved: true,
+        });
+        return true;
+      }
+
+      // Row choice: sequential for BT, MRV (fewest safe columns) for FC+MRV
+      let row = unassigned[0];
+      if (algo === 'fc') {
+        row = [...unassigned].sort((a, b) => getDomain(a).length - getDomain(b).length)[0];
+      }
+
+      const dom = getDomain(row);
+      for (const col of dom) {
+        queens[row] = col;
+
+        // Forward checking: ensure every remaining unassigned row has >= 1 safe column
+        let wipeoutRow = -1;
+        if (algo === 'fc') {
+          for (const ur of unassigned) {
+            if (ur === row) continue;
+            if (getDomain(ur).length === 0) {
+              wipeoutRow = ur;
+              break;
+            }
+          }
+        }
+
+        if (wipeoutRow !== -1) {
+          backtracks++;
+          steps.push({
+            queens: [...queens],
+            tryPos: [row, col],
+            conflict: true,
+            backtracks,
+            hVal: 0,
+            extraLabel: 'Số lần quay lui',
+            extraVal: String(backtracks),
+            msg: `Đặt hậu (${row + 1},${col + 1}) → FC phát hiện hàng ${wipeoutRow + 1} hết cột an toàn! Quay lui sớm.`,
+          });
+          queens[row] = null;
+          continue;
+        }
+
+        steps.push({
+          queens: [...queens],
+          tryPos: [row, col],
+          conflict: false,
+          backtracks,
+          hVal: 0,
+          extraLabel: 'Số lần quay lui',
+          extraVal: String(backtracks),
+          msg: `Đặt hậu tại (${row + 1},${col + 1})${algo === 'fc' ? ` (MRV chọn hàng ${row + 1}, |D|=${dom.length})` : ''}.`,
+        });
+
+        if (dfs()) return true;
+
+        queens[row] = null;
+        backtracks++;
         steps.push({
           queens: [...queens],
           tryPos: [row, col],
           conflict: true,
           backtracks,
-          msg: `Đặt hậu (${row + 1},${col + 1}) → Forward Checking: hàng dưới hết cột an toàn! Quay lui sớm.`,
+          hVal: 0,
+          extraLabel: 'Số lần quay lui',
+          extraVal: String(backtracks),
+          msg: `Quay lui (#${backtracks}): gỡ hậu khỏi (${row + 1},${col + 1}).`,
         });
-        queens[row] = null;
-        backtracks++;
+      }
+      return false;
+    };
+
+    dfs();
+    return steps;
+  }
+
+  // 3: Min-Conflicts (CSP Local Search)
+  if (algo === 'min-conflicts') {
+    const queens = Array.from({ length: n }, () => Math.floor(rng() * n));
+    let h = countAttackingPairs(queens);
+    steps.push({
+      queens: [...queens],
+      tryPos: null,
+      conflict: h > 0,
+      backtracks: 0,
+      hVal: h,
+      extraLabel: 'Xung đột h',
+      extraVal: String(h),
+      msg: `Khởi tạo ngẫu nhiên ${n} quân hậu (h = ${h} cặp hậu ăn nhau).`,
+      solved: h === 0,
+    });
+
+    for (let iter = 1; iter <= 140 && h > 0; iter++) {
+      const conflictedRows: number[] = [];
+      for (let r = 0; r < n; r++) {
+        if (rowConflicts(queens, r, queens[r]) > 0) conflictedRows.push(r);
+      }
+      if (conflictedRows.length === 0) break;
+      const row = conflictedRows[Math.floor(rng() * conflictedRows.length)];
+
+      let bestC = Infinity;
+      let bestCols: number[] = [];
+      for (let c = 0; c < n; c++) {
+        const conf = rowConflicts(queens, row, c);
+        if (conf < bestC) {
+          bestC = conf;
+          bestCols = [c];
+        } else if (conf === bestC) {
+          bestCols.push(c);
+        }
+      }
+      const chosenCol = bestCols[Math.floor(rng() * bestCols.length)];
+      queens[row] = chosenCol;
+      h = countAttackingPairs(queens);
+
+      steps.push({
+        queens: [...queens],
+        tryPos: [row, chosenCol],
+        conflict: false,
+        backtracks: iter,
+        hVal: h,
+        extraLabel: 'Xung đột h',
+        extraVal: String(h),
+        msg:
+          h === 0
+            ? `MIN-CONFLICTS HỘI TỤ! h = 0 sau ${iter} bước dịch chuyển.`
+            : `Bước ${iter}: Chọn hàng ${row + 1} đang xung đột → chuyển sang cột ${chosenCol + 1} (min xung đột = ${bestC}), tổng h = ${h}.`,
+        solved: h === 0,
+      });
+    }
+    return steps;
+  }
+
+  // 4: Steepest-Ascent Hill Climbing (with Random Restarts)
+  if (algo === 'hill-climbing') {
+    let queens = Array.from({ length: n }, () => Math.floor(rng() * n));
+    let h = countAttackingPairs(queens);
+    let restarts = 0;
+
+    steps.push({
+      queens: [...queens],
+      tryPos: null,
+      conflict: h > 0,
+      backtracks: 0,
+      hVal: h,
+      extraLabel: 'Random Restarts',
+      extraVal: '0',
+      msg: `Khởi tạo Hill Climbing (h = ${h} cặp xung đột).`,
+      solved: h === 0,
+    });
+
+    for (let iter = 1; iter <= 140 && h > 0; iter++) {
+      let bestH = h;
+      let bestMoves: [number, number][] = [];
+
+      for (let r = 0; r < n; r++) {
+        const orig = queens[r];
+        for (let c = 0; c < n; c++) {
+          if (c === orig) continue;
+          queens[r] = c;
+          const nh = countAttackingPairs(queens);
+          if (nh < bestH) {
+            bestH = nh;
+            bestMoves = [[r, c]];
+          } else if (nh === bestH && nh < h) {
+            bestMoves.push([r, c]);
+          }
+        }
+        queens[r] = orig;
+      }
+
+      if (bestMoves.length === 0) {
+        restarts++;
+        queens = Array.from({ length: n }, () => Math.floor(rng() * n));
+        h = countAttackingPairs(queens);
+        steps.push({
+          queens: [...queens],
+          tryPos: null,
+          conflict: true,
+          backtracks: restarts,
+          hVal: h,
+          extraLabel: 'Random Restarts',
+          extraVal: String(restarts),
+          msg: `Kẹt cực tiểu địa phương (Local Minimum)! Random Restart #${restarts} → trạng thái mới h = ${h}.`,
+          solved: h === 0,
+        });
         continue;
       }
 
+      const [br, bc] = bestMoves[Math.floor(rng() * bestMoves.length)];
+      queens[br] = bc;
+      h = bestH;
       steps.push({
         queens: [...queens],
-        tryPos: [row, col],
+        tryPos: [br, bc],
         conflict: false,
-        backtracks,
-        msg: `Đặt quân hậu tại hàng ${row + 1}, cột ${col + 1}.`,
-      });
-
-      if (dfs(row + 1)) return true;
-
-      queens[row] = null;
-      backtracks++;
-      steps.push({
-        queens: [...queens],
-        tryPos: [row, col],
-        conflict: true,
-        backtracks,
-        msg: `Quay lui (#${backtracks}): gỡ hậu khỏi (${row + 1},${col + 1}).`,
+        backtracks: restarts,
+        hVal: h,
+        extraLabel: 'Random Restarts',
+        extraVal: String(restarts),
+        msg:
+          h === 0
+            ? `HILL CLIMBING ĐẠT ĐÍCH h = 0 (${restarts} lần restart)!`
+            : `Leo đồi: chuyển hậu hàng ${br + 1} → cột ${bc + 1}, giảm h xuống ${h}.`,
+        solved: h === 0,
       });
     }
-    return false;
+    return steps;
+  }
+
+  // 5: Simulated Annealing
+  if (algo === 'sa') {
+    const queens = Array.from({ length: n }, () => Math.floor(rng() * n));
+    let h = countAttackingPairs(queens);
+    let T = 3.5;
+    const cooling = 0.965;
+    let worseAccepted = 0;
+
+    steps.push({
+      queens: [...queens],
+      tryPos: null,
+      conflict: h > 0,
+      backtracks: 0,
+      hVal: h,
+      extraLabel: 'Nhiệt độ T',
+      extraVal: T.toFixed(2),
+      msg: `Khởi tạo Simulated Annealing (T₀ = ${T.toFixed(2)}, h = ${h}).`,
+      solved: h === 0,
+    });
+
+    for (let iter = 1; iter <= 220 && h > 0; iter++) {
+      const r = Math.floor(rng() * n);
+      const oldC = queens[r];
+      let newC = Math.floor(rng() * (n - 1));
+      if (newC >= oldC) newC++;
+
+      queens[r] = newC;
+      const nh = countAttackingPairs(queens);
+      const delta = nh - h;
+      const prob = delta <= 0 ? 1 : Math.exp(-delta / Math.max(0.01, T));
+      const accept = delta <= 0 || rng() < prob;
+
+      if (accept) {
+        if (delta > 0) worseAccepted++;
+        h = nh;
+        steps.push({
+          queens: [...queens],
+          tryPos: [r, newC],
+          conflict: delta > 0,
+          backtracks: worseAccepted,
+          hVal: h,
+          extraLabel: 'Nhiệt độ T',
+          extraVal: T.toFixed(2),
+          msg:
+            h === 0
+              ? `SIMULATED ANNEALING TÌM RA NGHIỆM h = 0 tại T = ${T.toFixed(2)}!`
+              : delta <= 0
+              ? `T=${T.toFixed(2)}: Chấp nhận bước tốt (${r + 1}→cột ${newC + 1}), Δh=${delta}, h=${h}.`
+              : `T=${T.toFixed(2)}: Chấp nhận bước XẤU HƠN (p=${(prob * 100).toFixed(0)}%) để thoát bẫy cục bộ → h=${h}.`,
+          solved: h === 0,
+        });
+      } else {
+        queens[r] = oldC;
+      }
+
+      T = Math.max(0.02, T * cooling);
+    }
+    return steps;
+  }
+
+  // 6: Genetic Algorithm
+  const maxPairs = (n * (n - 1)) / 2;
+  const popSize = 36;
+  let pop: number[][] = Array.from({ length: popSize }, () =>
+    Array.from({ length: n }, () => Math.floor(rng() * n))
+  );
+
+  const scoreOf = (ind: number[]) => maxPairs - countAttackingPairs(ind);
+  const getBest = () => {
+    let best = pop[0];
+    let bestFit = scoreOf(best);
+    for (let i = 1; i < pop.length; i++) {
+      const f = scoreOf(pop[i]);
+      if (f > bestFit) {
+        bestFit = f;
+        best = pop[i];
+      }
+    }
+    return { best, bestFit, h: maxPairs - bestFit };
   };
 
-  dfs(0);
+  let cur = getBest();
+  steps.push({
+    queens: [...cur.best],
+    tryPos: null,
+    conflict: cur.h > 0,
+    backtracks: 0,
+    hVal: cur.h,
+    extraLabel: 'Thế hệ (Gen)',
+    extraVal: '0',
+    msg: `Khởi tạo quần thể GA (${popSize} cá thể), tốt nhất: Fitness = ${cur.bestFit}/${maxPairs} (h = ${cur.h}).`,
+    solved: cur.h === 0,
+  });
+
+  const tournament = () => {
+    const a = pop[Math.floor(rng() * popSize)];
+    const b = pop[Math.floor(rng() * popSize)];
+    return scoreOf(a) >= scoreOf(b) ? a : b;
+  };
+
+  for (let gen = 1; gen <= 140 && cur.h > 0; gen++) {
+    const nextPop: number[][] = [[...cur.best]]; // Elitism: keep best
+    while (nextPop.length < popSize) {
+      const p1 = tournament();
+      const p2 = tournament();
+      const cut = 1 + Math.floor(rng() * (n - 1));
+      const child = [...p1.slice(0, cut), ...p2.slice(cut)];
+      if (rng() < 0.35) {
+        child[Math.floor(rng() * n)] = Math.floor(rng() * n);
+      }
+      nextPop.push(child);
+    }
+    pop = nextPop;
+    cur = getBest();
+
+    if (gen <= 30 || gen % 3 === 0 || cur.h === 0) {
+      steps.push({
+        queens: [...cur.best],
+        tryPos: null,
+        conflict: false,
+        backtracks: gen,
+        hVal: cur.h,
+        extraLabel: 'Thế hệ (Gen)',
+        extraVal: String(gen),
+        msg:
+          cur.h === 0
+            ? `GENETIC ALGORITHM HỘI TỤ ở thế hệ #${gen}! Fitness = ${maxPairs}/${maxPairs} (h = 0).`
+            : `Thế hệ #${gen}: Cá thể tốt nhất đạt Fitness = ${cur.bestFit}/${maxPairs} (còn h = ${cur.h} xung đột).`,
+        solved: cur.h === 0,
+      });
+    }
+  }
   return steps;
 }
 
 export function AICSPLab() {
-  const [mode, setMode] = useState<Mode>('map');
-  const [strategy, setStrategy] = useState<Strategy>('fc');
-  const [nQueens, setNQueens] = useState(5);
+  const [mode, setMode] = useState<Mode>('nqueens');
+  const [mapStrategy, setMapStrategy] = useState<MapStrategy>('fc');
+  const [queenAlgo, setQueenAlgo] = useState<QueenAlgo>('fc');
+  const [nQueens, setNQueens] = useState(6);
+  const [seed, setSeed] = useState(1);
   const [stepIdx, setStepIdx] = useState(0);
   const [playing, setPlaying] = useState(false);
   const [speed, setSpeed] = useState(65);
 
-  const mapSteps = useMemo(() => solveMapSteps(strategy), [strategy]);
-  const queenSteps = useMemo(() => solveQueensSteps(nQueens, strategy), [nQueens, strategy]);
+  const mapSteps = useMemo(() => solveMapSteps(mapStrategy), [mapStrategy]);
+  const queenSteps = useMemo(() => solveQueensSteps(nQueens, queenAlgo, seed), [nQueens, queenAlgo, seed]);
 
   const totalSteps = mode === 'map' ? mapSteps.length : queenSteps.length;
   const safeIdx = Math.min(stepIdx, Math.max(0, totalSteps - 1));
@@ -274,11 +636,11 @@ export function AICSPLab() {
   useEffect(() => {
     setPlaying(false);
     setStepIdx(0);
-  }, [mode, strategy, nQueens]);
+  }, [mode, mapStrategy, queenAlgo, nQueens, seed]);
 
   useEffect(() => {
     if (!playing) return;
-    const delay = Math.max(80, 720 - speed * 6);
+    const delay = Math.max(70, 700 - speed * 6);
     const id = window.setInterval(() => {
       setStepIdx((s) => {
         if (s >= totalSteps - 1) {
@@ -293,6 +655,8 @@ export function AICSPLab() {
 
   const curMap = mapSteps[safeIdx] ?? mapSteps[0];
   const curQ = queenSteps[safeIdx] ?? queenSteps[0];
+  const isLocalSearch = mode === 'nqueens' && queenAlgo !== 'bt' && queenAlgo !== 'fc';
+  const activeAlgoMeta = QUEEN_ALGOS.find((a) => a.id === queenAlgo)!;
 
   return (
     <div className="space-y-4">
@@ -300,7 +664,7 @@ export function AICSPLab() {
         {(
           [
             ['map', '1. Tô màu bản đồ Úc (AIMA Ch.6)'],
-            ['nqueens', '2. Bài toán N-Queens'],
+            ['nqueens', '2. Bài toán N-Queens (6 thuật toán)'],
           ] as [Mode, string][]
         ).map(([m, lbl]) => (
           <button
@@ -316,27 +680,49 @@ export function AICSPLab() {
           </button>
         ))}
 
-        <div className="flex gap-1.5 ml-auto">
-          {(
-            [
-              ['bt', 'Backtracking thuần'],
-              ['fc', 'Forward Checking + MRV'],
-            ] as [Strategy, string][]
-          ).map(([st, lbl]) => (
+        {mode === 'map' && (
+          <div className="flex gap-1.5 ml-auto">
+            {(
+              [
+                ['bt', 'Backtracking thuần'],
+                ['fc', 'Forward Checking + MRV'],
+              ] as [MapStrategy, string][]
+            ).map(([st, lbl]) => (
+              <button
+                key={st}
+                onClick={() => setMapStrategy(st)}
+                className={`px-2.5 py-1.5 rounded-md text-xs font-mono border cursor-pointer ${
+                  mapStrategy === st
+                    ? 'bg-[var(--accent-soft)] text-[var(--cyan)] border-[var(--accent-border)] font-semibold'
+                    : 'bg-[var(--bg-elevated)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
+                }`}
+              >
+                {lbl}
+              </button>
+            ))}
+          </div>
+        )}
+      </div>
+
+      {/* 6-Algorithm selector bar for N-Queens */}
+      {mode === 'nqueens' && (
+        <div className="flex flex-wrap items-center gap-1.5">
+          {QUEEN_ALGOS.map((algo) => (
             <button
-              key={st}
-              onClick={() => setStrategy(st)}
-              className={`px-2.5 py-1.5 rounded-md text-xs font-mono border cursor-pointer ${
-                strategy === st
+              key={algo.id}
+              onClick={() => setQueenAlgo(algo.id)}
+              className={`px-2.5 py-1.5 rounded-md text-xs font-mono border cursor-pointer transition-colors ${
+                queenAlgo === algo.id
                   ? 'bg-[var(--accent-soft)] text-[var(--cyan)] border-[var(--accent-border)] font-semibold'
-                  : 'bg-[var(--bg-elevated)] text-[var(--text-secondary)] border-[var(--border-subtle)]'
+                  : 'bg-[var(--bg-elevated)] text-[var(--text-secondary)] border-[var(--border-subtle)] hover:border-[var(--border-strong)]'
               }`}
             >
-              {lbl}
+              <span className="opacity-65 mr-1 text-[10px]">[{algo.group === 'CSP' ? 'CSP' : 'LS'}]</span>
+              {algo.label}
             </button>
           ))}
         </div>
-      </div>
+      )}
 
       {/* Playback controls */}
       <div className="flex flex-wrap items-center gap-2 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-elevated)] p-2.5">
@@ -348,7 +734,7 @@ export function AICSPLab() {
           className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md border border-[var(--accent-border)] bg-[var(--accent-soft)] text-[var(--accent)] text-xs font-mono font-semibold cursor-pointer"
         >
           {playing ? <Pause className="w-3.5 h-3.5" /> : <Play className="w-3.5 h-3.5" />}
-          {playing ? 'Tạm dừng' : 'Chạy CSP'}
+          {playing ? 'Tạm dừng' : 'Chạy mô phỏng'}
         </button>
         <button
           onClick={() => {
@@ -377,12 +763,20 @@ export function AICSPLab() {
         >
           <RotateCcw className="w-3.5 h-3.5" /> Reset
         </button>
+        {isLocalSearch && (
+          <button
+            onClick={() => setSeed((s) => s + 1)}
+            className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-md border border-[var(--accent-border)] bg-[var(--bg-base)] text-xs font-mono text-[var(--amber)] cursor-pointer"
+          >
+            <Shuffle className="w-3.5 h-3.5" /> Seed mới (#{seed})
+          </button>
+        )}
         {mode === 'nqueens' && (
-          <div className="w-36">
+          <div className="w-32">
             <SliderControl label="Kích thước N" value={nQueens} min={4} max={8} step={1} onChange={setNQueens} />
           </div>
         )}
-        <div className="w-36 ml-auto">
+        <div className="w-32 ml-auto">
           <SliderControl label="Tốc độ" value={speed} min={10} max={100} step={5} onChange={setSpeed} />
         </div>
       </div>
@@ -420,7 +814,6 @@ export function AICSPLab() {
                   <text y={4} textAnchor="middle" fontSize={13} fontWeight={700} fontFamily="ui-monospace" fill="var(--text-primary)">
                     {r.name}
                   </text>
-                  {/* Live domain dots under node */}
                   {!colId && (
                     <g transform="translate(0, 36)">
                       {COLORS.map((c, idx) => {
@@ -455,13 +848,14 @@ export function AICSPLab() {
               Array.from({ length: nQueens }, (_, c) => {
                 const hasQ = curQ.queens[r] === c;
                 const isTry = curQ.tryPos?.[0] === r && curQ.tryPos?.[1] === c;
+                const attacked = hasQ && isLocalSearch && isQueenAttacked(curQ.queens, r);
                 const darkSq = (r + c) % 2 === 1;
                 return (
                   <div
                     key={`${r}-${c}`}
                     className={`aspect-square flex items-center justify-center text-xl font-bold select-none transition-colors ${
-                      isTry && curQ.conflict
-                        ? 'bg-[rgba(248,81,73,0.35)] text-[#f85149]'
+                      (isTry && curQ.conflict) || attacked
+                        ? 'bg-[rgba(248,81,73,0.34)] text-[#f85149]'
                         : hasQ
                           ? 'bg-[rgba(63,185,80,0.28)] text-[#3fb950]'
                           : darkSq
@@ -479,15 +873,22 @@ export function AICSPLab() {
       )}
 
       <div className="grid grid-cols-3 gap-2.5">
-        <MetricTile label="Chiến lược" value={strategy === 'bt' ? 'Backtracking thuần' : 'Forward Checking'} tone="cyan" />
         <MetricTile
-          label="Số lần quay lui (Backtracks)"
-          value={String(mode === 'map' ? curMap.backtracks : curQ.backtracks)}
-          tone="amber"
+          label="Thuật toán"
+          value={mode === 'map' ? (mapStrategy === 'bt' ? 'Backtracking thuần' : 'Forward Checking + MRV') : activeAlgoMeta.label}
+          sub={mode === 'nqueens' ? activeAlgoMeta.group : 'CSP'}
+          tone="cyan"
         />
         <MetricTile
-          label="Tổng bước giải"
-          value={`${totalSteps - 1} bước`}
+          label={mode === 'map' ? 'Số lần quay lui' : isLocalSearch ? 'Cặp hậu xung đột (h)' : 'Số lần quay lui'}
+          value={String(mode === 'map' ? curMap.backtracks : isLocalSearch ? curQ.hVal : curQ.backtracks)}
+          sub={mode === 'nqueens' && isLocalSearch ? (curQ.hVal === 0 ? 'Đã hội tụ nghiệm!' : 'Đỏ = hậu đang bị ăn') : undefined}
+          tone={mode === 'nqueens' && isLocalSearch && curQ.hVal === 0 ? 'green' : 'amber'}
+        />
+        <MetricTile
+          label={mode === 'map' ? 'Tổng bước giải' : curQ.extraLabel}
+          value={mode === 'map' ? `${totalSteps - 1} bước` : isLocalSearch ? curQ.extraVal : `${totalSteps - 1} bước`}
+          sub={mode === 'nqueens' && isLocalSearch ? `Tổng ${totalSteps - 1} bước` : undefined}
           tone="green"
         />
       </div>
