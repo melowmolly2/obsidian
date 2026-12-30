@@ -179,18 +179,18 @@ $$\text{CSHT} \xrightleftharpoons[\text{tác động lại}]{\text{quyết đị
 
 ## PHẦN IV — BẢNG PHÂN BIỆT DỄ NHẦM & BẪY TRẮC NGHIỆM
 
-| Cặp dễ nhầm | Điểm cốt lõi bên A | Điểm cốt lõi bên B |
-|---|---|---|
-| **Duy vật vs Duy tâm** | Vật chất có trước, quyết định ý thức | Ý thức / tinh thần có trước, quyết định vật chất |
-| **Biện chứng vs Siêu hình** | Liên hệ, vận động, phát triển, mâu thuẫn | Cô lập, tĩnh tại, phủ nhận mâu thuẫn bên trong |
-| **Khả tri vs Bất khả tri** | Con người nhận thức được thế giới | Không thể / không nhận thức được bản chất sự vật |
-| **Chất vs Lượng** | Tính quy định làm nó là nó (ổn định hơn) | Quy mô, số lượng, tốc độ (biến đổi thường xuyên) |
-| **Độ vs Điểm nút vs Bước nhảy** | *Độ:* khoảng chưa đổi chất · *Điểm nút:* mốc giới hạn | *Bước nhảy:* quá trình chuyển hóa căn bản về chất |
-| **Cảm tính vs Lý tính** | Trực tiếp, bề ngoài (Cảm giác–Tri giác–Biểu tượng) | Gián tiếp, bản chất (Khái niệm–Phán đoán–Suy luận) |
-| **LLSX vs QHSX** | Nội dung vật chất – kỹ thuật (động, quyết định) | Hình thức kinh tế – xã hội (ổn định hơn, tác động lại) |
-| **CSHT vs KTTT** | Cơ cấu kinh tế (tổng thể các QHSX — quyết định) | Hệ tư tưởng + thiết chế chính trị–pháp lý (tác động lại) |
-| **Tồn tại XH vs Ý thức XH** | Đời sống vật chất (PTSX quyết định nhất) | Đời sống tinh thần (có 5 tính độc lập tương đối) |
-| **Tâm lý XH vs Hệ tư tưởng** | Tự phát, tình cảm, thói quen, phản ánh trực tiếp | Tự giác, khái quát lý luận, do nhà tư tưởng xây dựng |
+| Cặp dễ nhầm                     | Điểm cốt lõi bên A                                    | Điểm cốt lõi bên B                                       |
+| ------------------------------- | ----------------------------------------------------- | -------------------------------------------------------- |
+| **Duy vật vs Duy tâm**          | Vật chất có trước, quyết định ý thức                  | Ý thức / tinh thần có trước, quyết định vật chất         |
+| **Biện chứng vs Siêu hình**     | Liên hệ, vận động, phát triển, mâu thuẫn              | Cô lập, tĩnh tại, phủ nhận mâu thuẫn bên trong           |
+| **Khả tri vs Bất khả tri**      | Con người nhận thức được thế giới                     | Không thể / không nhận thức được bản chất sự vật         |
+| **Chất vs Lượng**               | Tính quy định làm nó là nó (ổn định hơn)              | Quy mô, số lượng, tốc độ (biến đổi thường xuyên)         |
+| **Độ vs Điểm nút vs Bước nhảy** | *Độ:* khoảng chưa đổi chất · *Điểm nút:* mốc giới hạn | *Bước nhảy:* quá trình chuyển hóa căn bản về chất        |
+| **Cảm tính vs Lý tính**         | Trực tiếp, bề ngoài (Cảm giác–Tri giác–Biểu tượng)    | Gián tiếp, bản chất (Khái niệm–Phán đoán–Suy luận)       |
+| **LLSX vs QHSX**                | Nội dung vật chất – kỹ thuật (động, quyết định)       | Hình thức kinh tế – xã hội (ổn định hơn, tác động lại)   |
+| **CSHT vs KTTT**                | Cơ cấu kinh tế (tổng thể các QHSX — quyết định)       | Hệ tư tưởng + thiết chế chính trị–pháp lý (tác động lại) |
+| **Tồn tại XH vs Ý thức XH**     | Đời sống vật chất (PTSX quyết định nhất)              | Đời sống tinh thần (có 5 tính độc lập tương đối)         |
+| **Tâm lý XH vs Hệ tư tưởng**    | Tự phát, tình cảm, thói quen, phản ánh trực tiếp      | Tự giác, khái quát lý luận, do nhà tư tưởng xây dựng     |
 
 > [!warning] 5 bẫy trắc nghiệm kinh điển
 > 1. **Quy luật hạt nhân** của PBCDV là **Quy luật Mâu thuẫn** (không phải Lượng–Chất).
