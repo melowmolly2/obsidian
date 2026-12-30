@@ -1,0 +1,204 @@
+\contentsline {part}{I\hspace {1em}Sổ tay tra cứu nhanh trước giờ thi}{1}{part.1}%
+\contentsline {chapter}{\numberline {1}Sổ tay ôn thi --- Công thức, Độ phức tạp \& Quy trình giải}{2}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Bảng tra cứu độ phức tạp \& tính chất các thuật toán Tìm kiếm}{2}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Công thức cốt lõi bắt buộc thuộc}{2}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Quy trình giải nhanh 11 dạng bài tự luận kinh điển}{3}{section.1.3}%
+\contentsline {subsection}{\numberline {1.3.1}Dạng 1: Trace thuật toán Tìm kiếm (BFS / DFS / UCS / Greedy / $A^*$ / Branch \& Bound)}{3}{subsection.1.3.1}%
+\contentsline {subsection}{\numberline {1.3.2}Dạng 2: Giải CSP bằng AC-3 + Backtracking (MRV, Degree, LCV)}{3}{subsection.1.3.2}%
+\contentsline {subsection}{\numberline {1.3.3}Dạng 3: Cắt tỉa Alpha--Beta ($\alpha $-$\beta $) \& Sắp xếp nhánh (Move Ordering)}{3}{subsection.1.3.3}%
+\contentsline {subsection}{\numberline {1.3.4}Dạng 4: Chuẩn hóa FOL sang CNF \& Chứng minh Phân giải bác bỏ}{4}{subsection.1.3.4}%
+\contentsline {subsection}{\numberline {1.3.5}Dạng 5: Suy diễn trên Mạng Bayes (D-separation \& Truyền tin / Variable Elimination)}{4}{subsection.1.3.5}%
+\contentsline {subsection}{\numberline {1.3.6}Dạng 6: Lý thuyết quyết định \& MDP}{4}{subsection.1.3.6}%
+\contentsline {subsection}{\numberline {1.3.7}Dạng 7: Bài tập Logic mờ \& Hệ mờ}{4}{subsection.1.3.7}%
+\contentsline {subsection}{\numberline {1.3.8}Dạng 8: Chứng minh phương trình Bellman cho $V^\pi (s)$ \& $Q^\pi (s, a)$}{4}{subsection.1.3.8}%
+\contentsline {subsection}{\numberline {1.3.9}Dạng 9: Thiết kế MLP, Mạng tuyến tính \& Reverse-mode Automatic Differentiation}{4}{subsection.1.3.9}%
+\contentsline {subsection}{\numberline {1.3.10}Dạng 10: Phân tích tình huống Đạo đức AI (Chatbot LLM / ChatGPT / AI Agent)}{5}{subsection.1.3.10}%
+\contentsline {subsection}{\numberline {1.3.11}Dạng 11: Phân lớp Naive Bayes (Multinomial Add-$\alpha $ \& Categorical) \& SVM đa lớp}{5}{subsection.1.3.11}%
+\contentsline {section}{\numberline {1.4}Checklist bẫy sai kinh điển trước giờ nộp bài}{5}{section.1.4}%
+\contentsline {part}{II\hspace {1em}Hệ thống 21 Bài tập tiêu biểu có lời giải chi tiết}{7}{part.2}%
+\contentsline {chapter}{\numberline {2}21 Bài tập tự luận tiêu biểu (Có lời giải chi tiết)}{8}{chapter.2}%
+\contentsline {subsection}{\numberline {2.0.1}Bài 1 (Bài 1 --- Thiết kế PEAS \& Phân loại 7 thuộc tính môi trường)}{8}{subsection.2.0.1}%
+\contentsline {subsection}{\numberline {2.0.2}Bài 2 (Bài 2 --- Trace thuật toán Tìm kiếm mù: BFS \& UCS)}{8}{subsection.2.0.2}%
+\contentsline {subsection}{\numberline {2.0.3}Bài 3 (Bài 3 --- Thuật toán $A^*$, Tính chấp nhận được \& Tính nhất quán)}{9}{subsection.2.0.3}%
+\contentsline {subsection}{\numberline {2.0.4}Bài 4 (Bài 3 --- Tôi luyện mô phỏng Simulated Annealing \& Giải thuật di truyền GA)}{10}{subsection.2.0.4}%
+\contentsline {subsection}{\numberline {2.0.5}Bài 5 (Bài 4 --- Bài toán thỏa mãn ràng buộc CSP: Thuật toán AC-3 \& MRV)}{10}{subsection.2.0.5}%
+\contentsline {subsection}{\numberline {2.0.6}Bài 6 (Bài 4 --- Tìm kiếm đối kháng: Minimax \& Cắt tỉa Alpha--Beta)}{11}{subsection.2.0.6}%
+\contentsline {subsection}{\numberline {2.0.7}Bài 7 (Bài 5 --- Logic mệnh đề \& Chứng minh Phân giải bác bỏ)}{12}{subsection.2.0.7}%
+\contentsline {subsection}{\numberline {2.0.8}Bài 8 (Bài 5 --- Logic vị từ cấp một FOL: Skolem hóa \& Hợp nhất MGU)}{12}{subsection.2.0.8}%
+\contentsline {subsection}{\numberline {2.0.9}Bài 9 (Bài 6 --- Hệ luật suy diễn tiến \texttt {For\_\allowbreak {}chain} \& Độ tin cậy MYCIN CF)}{13}{subsection.2.0.9}%
+\contentsline {subsection}{\numberline {2.0.10}Bài 10 (Bài 7 --- Mạng Bayes: D-separation \& Tính xác suất hậu nghiệm)}{14}{subsection.2.0.10}%
+\contentsline {subsection}{\numberline {2.0.11}Bài 11 (Bài 7 --- Lý thuyết quyết định VPI \& Quy hoạch động MDP Value Iteration)}{15}{subsection.2.0.11}%
+\contentsline {subsection}{\numberline {2.0.12}Bài 12 (Bài 8 --- Logic mờ: Quan hệ kéo theo, Modus Ponens tổng quát \& Khử mờ Trọng tâm)}{15}{subsection.2.0.12}%
+\contentsline {subsection}{\numberline {2.0.13}Bài 13 (Bài 9 --- Cây quyết định: Entropy \& Information Gain)}{16}{subsection.2.0.13}%
+\contentsline {subsection}{\numberline {2.0.14}Bài 14 (Bài 9 --- Liên hệ giữa MAP Estimation \& Regularization $L_2$)}{17}{subsection.2.0.14}%
+\contentsline {subsection}{\numberline {2.0.15}Bài 15 (Bài 9 --- Học tăng cường: Cập nhật tay Q-Learning vs SARSA)}{17}{subsection.2.0.15}%
+\contentsline {subsection}{\numberline {2.0.16}Bài 16 (Bài 9 --- Reverse-mode AD \& Nút thắt hạng ma trận tuyến tính)}{18}{subsection.2.0.16}%
+\contentsline {subsection}{\numberline {2.0.17}Bài 17 (Bài 10 --- Đạo đức AI UET 2026: AAI, ART, King Midas \& Pháp lý Việt Nam)}{18}{subsection.2.0.17}%
+\contentsline {subsection}{\numberline {2.0.18}Bài 18 (Bài 4 --- Move Ordering tối ưu cho Cắt tỉa Alpha--Beta)}{19}{subsection.2.0.18}%
+\contentsline {subsection}{\numberline {2.0.19}Bài 19 (Bài 9 --- Phân lớp Naive Bayes: Multinomial Add-1 \& Categorical)}{20}{subsection.2.0.19}%
+\contentsline {subsection}{\numberline {2.0.20}Bài 20 (Bài 9 --- Thiết kế MLP + Backpropagation \& SVM đa lớp)}{21}{subsection.2.0.20}%
+\contentsline {subsection}{\numberline {2.0.21}Bài 21 (Bài 5 --- Phân giải mệnh đề với kết luận dạng hội \& Bẫy phủ định)}{22}{subsection.2.0.21}%
+\contentsline {part}{III\hspace {1em}Lý thuyết chi tiết 10 Chuyên đề Trí tuệ nhân tạo}{23}{part.3}%
+\contentsline {chapter}{\numberline {3}Bài 1: Nhập môn TTNT và Tác nhân thông minh}{24}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Bốn hướng tiếp cận định nghĩa Trí tuệ nhân tạo}{24}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}Thử nghiệm Turing (Turing Test, 1950)}{24}{subsection.3.1.1}%
+\contentsline {section}{\numberline {3.2}Tác nhân thông minh (Intelligent Agents) \& Khung PEAS}{25}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Khái niệm cơ bản}{25}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Tính hợp lý (Rationality)}{25}{subsection.3.2.2}%
+\contentsline {subsection}{\numberline {3.2.3}Đặc tả môi trường tác vụ --- PEAS}{25}{subsection.3.2.3}%
+\contentsline {section}{\numberline {3.3}Bảy thuộc tính của môi trường tác vụ (Task Environment)}{25}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Các kiến trúc chương trình tác nhân (4 + 1 loại)}{26}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Ba mức biểu diễn trạng thái (State Representation)}{27}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Liên kết \& Tự kiểm tra}{27}{section.3.6}%
+\contentsline {subsection}{\numberline {3.6.1}Câu hỏi tự kiểm tra nhanh}{27}{subsection.3.6.1}%
+\contentsline {chapter}{\numberline {4}Bài 2: Tìm kiếm mù và Đồ thị VÀ-HOẶC}{28}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Mô hình hóa bài toán tìm kiếm}{28}{section.4.1}%
+\contentsline {subsection}{\numberline {4.1.1}Hai cách phát biểu tương đương}{28}{subsection.4.1.1}%
+\contentsline {subsection}{\numberline {4.1.2}Phân biệt Search Node và State, Tree Search và Graph Search}{28}{subsection.4.1.2}%
+\contentsline {section}{\numberline {4.2}Sáu chiến lược tìm kiếm mù (Uninformed / Blind Search)}{28}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}Tìm kiếm theo chiều rộng (BFS --- Breadth-First Search)}{29}{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {4.2.2}Tìm kiếm giá thành đồng nhất (UCS --- Uniform-Cost Search)}{29}{subsection.4.2.2}%
+\contentsline {subsection}{\numberline {4.2.3}Tìm kiếm theo chiều sâu (DFS --- Depth-First Search)}{29}{subsection.4.2.3}%
+\contentsline {subsection}{\numberline {4.2.4}Tìm kiếm giới hạn độ sâu (DLS) \& Sâu dần (IDS --- Iterative Deepening Search)}{29}{subsection.4.2.4}%
+\contentsline {subsection}{\numberline {4.2.5}Tìm kiếm hai chiều (Bidirectional Search)}{30}{subsection.4.2.5}%
+\contentsline {subsection}{\numberline {4.2.6}Bảng tổng hợp so sánh 6 thuật toán tìm kiếm mù}{30}{subsection.4.2.6}%
+\contentsline {section}{\numberline {4.3}Quy vấn đề về vấn đề con \& Đồ thị VÀ/HOẶC (AND/OR Graph)}{30}{section.4.3}%
+\contentsline {subsection}{\numberline {4.3.1}Tư tưởng quy vấn đề (Problem Reduction)}{30}{subsection.4.3.1}%
+\contentsline {subsection}{\numberline {4.3.2}Nghiệm trên đồ thị VÀ/HOẶC (Solution Subgraph / Contingency Plan)}{30}{subsection.4.3.2}%
+\contentsline {subsection}{\numberline {4.3.3}Thuật toán đánh giá tính giải được \texttt {Solvable(u)} (khi đồ thị không chu trình)}{31}{subsection.4.3.3}%
+\contentsline {section}{\numberline {4.4}Liên kết \& Tự kiểm tra}{31}{section.4.4}%
+\contentsline {subsection}{\numberline {4.4.1}Câu hỏi tự kiểm tra nhanh}{31}{subsection.4.4.1}%
+\contentsline {chapter}{\numberline {5}Bài 3: Tìm kiếm Heuristic, Tối ưu và Cực trị cục bộ}{32}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Hàm đánh giá Heuristic \& Tìm kiếm tốt nhất-đầu tiên}{32}{section.5.1}%
+\contentsline {subsection}{\numberline {5.1.1}Greedy Best-First Search}{32}{subsection.5.1.1}%
+\contentsline {section}{\numberline {5.2}Thuật toán $A^*$ và Chứng minh tính tối ưu}{32}{section.5.2}%
+\contentsline {subsection}{\numberline {5.2.1}Hàm đánh giá của $A^*$}{32}{subsection.5.2.1}%
+\contentsline {subsection}{\numberline {5.2.2}Hai tính chất nền tảng của $h(n)$}{32}{subsection.5.2.2}%
+\contentsline {subsection}{\numberline {5.2.3}Tính đầy đủ \& tối ưu của $A^*$}{33}{subsection.5.2.3}%
+\contentsline {subsection}{\numberline {5.2.4}Cách thiết kế \& so sánh Heuristic}{33}{subsection.5.2.4}%
+\contentsline {section}{\numberline {5.3}Các biến thể tiết kiệm bộ nhớ \& Nhánh và Cận}{33}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}Thuật toán Nhánh và Cận (Branch \& Bound --- Đinh Mạnh Tường Ch 3)}{34}{subsection.5.3.1}%
+\contentsline {section}{\numberline {5.4}Tìm kiếm cục bộ (Local Search) \& Tối ưu hóa}{34}{section.5.4}%
+\contentsline {subsection}{\numberline {5.4.1}Leo đồi (Hill Climbing) \& Các điểm kẹt}{35}{subsection.5.4.1}%
+\contentsline {subsection}{\numberline {5.4.2}Luyện kim mô phỏng (Simulated Annealing --- SA)}{35}{subsection.5.4.2}%
+\contentsline {subsection}{\numberline {5.4.3}Local Beam Search}{35}{subsection.5.4.3}%
+\contentsline {subsection}{\numberline {5.4.4}Thuật toán Di truyền (Genetic Algorithm --- GA)}{35}{subsection.5.4.4}%
+\contentsline {subsection}{\numberline {5.4.5}Tìm kiếm trong không gian liên tục (AIMA Ch 4)}{35}{subsection.5.4.5}%
+\contentsline {section}{\numberline {5.5}Liên kết \& Tự kiểm tra}{35}{section.5.5}%
+\contentsline {subsection}{\numberline {5.5.1}Câu hỏi tự kiểm tra nhanh}{36}{subsection.5.5.1}%
+\contentsline {chapter}{\numberline {6}Bài 4: Bài toán thỏa mãn ràng buộc (CSP) và Tìm kiếm đối kháng}{37}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Phần A --- Bài toán thỏa mãn ràng buộc (CSP --- AIMA Ch 5)}{37}{section.6.1}%
+\contentsline {subsection}{\numberline {6.1.1}1. Định nghĩa bài toán CSP}{37}{subsection.6.1.1}%
+\contentsline {subsection}{\numberline {6.1.2}2. Lan truyền ràng buộc (Constraint Propagation) \& AC-3}{37}{subsection.6.1.2}%
+\contentsline {subsection}{\numberline {6.1.3}3. Tìm kiếm quay lui (Backtracking Search) cho CSP}{38}{subsection.6.1.3}%
+\contentsline {subsection}{\numberline {6.1.4}4. Local Search \& Cấu trúc đồ thị cho CSP}{38}{subsection.6.1.4}%
+\contentsline {section}{\numberline {6.2}Phần B --- Tìm kiếm đối kháng (Adversarial Search \& Games --- ĐMT Ch 4 + AIMA Ch 6)}{38}{section.6.2}%
+\contentsline {subsection}{\numberline {6.2.1}1. Mô hình cây trò chơi}{39}{subsection.6.2.1}%
+\contentsline {subsection}{\numberline {6.2.2}2. Thuật toán Minimax}{39}{subsection.6.2.2}%
+\contentsline {subsection}{\numberline {6.2.3}3. Cắt tỉa Alpha--Beta ($\alpha $-$\beta $ Pruning)}{39}{subsection.6.2.3}%
+\contentsline {subsection}{\numberline {6.2.4}4. Trò chơi ngẫu nhiên (Expectimax / Expectiminimax) \& Trò chơi tổng quát (General Games)}{40}{subsection.6.2.4}%
+\contentsline {subsection}{\numberline {6.2.5}5. Monte Carlo Tree Search (MCTS) \& UCT}{40}{subsection.6.2.5}%
+\contentsline {section}{\numberline {6.3}Liên kết \& Tự kiểm tra}{41}{section.6.3}%
+\contentsline {subsection}{\numberline {6.3.1}Câu hỏi tự kiểm tra nhanh}{41}{subsection.6.3.1}%
+\contentsline {chapter}{\numberline {7}Bài 5: Logic mệnh đề và Logic vị từ cấp một (FOL)}{42}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Khung tác nhân tri thức \& Khái niệm nền tảng}{42}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Logic mệnh đề (Propositional Logic --- ĐMT Ch 5 + AIMA Ch 7)}{42}{section.7.2}%
+\contentsline {subsection}{\numberline {7.2.1}Ngữ nghĩa \& Các khái niệm cơ bản}{42}{subsection.7.2.1}%
+\contentsline {subsection}{\numberline {7.2.2}Dạng chuẩn hội CNF (Conjunctive Normal Form)}{43}{subsection.7.2.2}%
+\contentsline {subsection}{\numberline {7.2.3}Luật phân giải (Resolution) \& Chứng minh bác bỏ}{43}{subsection.7.2.3}%
+\contentsline {subsection}{\numberline {7.2.4}Thuật toán kiểm tra thỏa mãn (SAT) --- AIMA Ch 7}{43}{subsection.7.2.4}%
+\contentsline {section}{\numberline {7.3}Logic vị từ cấp một (First-Order Logic --- FOL)}{44}{section.7.3}%
+\contentsline {subsection}{\numberline {7.3.1}Cú pháp cơ bản}{44}{subsection.7.3.1}%
+\contentsline {section}{\numberline {7.4}Chuẩn hóa FOL về CNF \& Skolem hóa (ĐMT Ch 6 + AIMA Ch 9)}{44}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Thuật toán Hợp nhất \texttt {Unify} (MGU) \& Phân giải FOL}{45}{section.7.5}%
+\contentsline {subsection}{\numberline {7.5.1}Phép thế \& Hợp nhất tử tổng quát nhất (MGU)}{45}{subsection.7.5.1}%
+\contentsline {subsection}{\numberline {7.5.2}Luật phân giải nhị phân trong FOL \& Thừa số hóa (Factoring)}{45}{subsection.7.5.2}%
+\contentsline {subsection}{\numberline {7.5.3}Các chiến lược hướng dẫn phân giải (ĐMT Ch 6 + AIMA Ch 9)}{45}{subsection.7.5.3}%
+\contentsline {section}{\numberline {7.6}Liên kết \& Tự kiểm tra}{45}{section.7.6}%
+\contentsline {subsection}{\numberline {7.6.1}Câu hỏi tự kiểm tra nhanh}{46}{subsection.7.6.1}%
+\contentsline {chapter}{\numberline {8}Bài 6: Hệ luật suy diễn, Prolog và Tri thức cấu trúc}{47}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Câu Horn \& Hệ luật Nếu--Thì (ĐMT Ch 5 \& Ch 7 + AIMA Ch 9)}{47}{section.8.1}%
+\contentsline {subsection}{\numberline {8.1.1}Câu Horn và câu Kowalski}{47}{subsection.8.1.1}%
+\contentsline {subsection}{\numberline {8.1.2}Lập luận tiến (\texttt {For\_\allowbreak {}chain} --- Data-driven) vs Lập luận lùi (\texttt {Backward\_\allowbreak {}Chaining} --- Goal-driven)}{47}{subsection.8.1.2}%
+\contentsline {section}{\numberline {8.2}Prolog \& Hệ chuyên gia (ĐMT Ch 7)}{48}{section.8.2}%
+\contentsline {subsection}{\numberline {8.2.1}Ngôn ngữ Prolog}{48}{subsection.8.2.1}%
+\contentsline {subsection}{\numberline {8.2.2}Hệ số chắc chắn (Certainty Factors --- CF, mô hình MYCIN)}{48}{subsection.8.2.2}%
+\contentsline {section}{\numberline {8.3}Logic không đơn điệu (Non-monotonic Logic --- ĐMT Ch 8)}{49}{section.8.3}%
+\contentsline {subsection}{\numberline {8.3.1}Hạn chế của Logic cổ điển}{49}{subsection.8.3.1}%
+\contentsline {subsection}{\numberline {8.3.2}Bốn cơ chế Logic không đơn điệu trong giáo trình}{49}{subsection.8.3.2}%
+\contentsline {section}{\numberline {8.4}Lưới ngữ nghĩa \& Hệ khung (Semantic Networks \& Frames --- ĐMT Ch 9)}{49}{section.8.4}%
+\contentsline {subsection}{\numberline {8.4.1}Lưới ngữ nghĩa (Semantic Networks)}{49}{subsection.8.4.1}%
+\contentsline {subsection}{\numberline {8.4.2}Hệ khung (Frames --- Marvin Minsky)}{49}{subsection.8.4.2}%
+\contentsline {section}{\numberline {8.5}Ontologies \& Lập kế hoạch tự động (AIMA Ch 10--11)}{50}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Liên kết \& Tự kiểm tra}{50}{section.8.6}%
+\contentsline {subsection}{\numberline {8.6.1}Câu hỏi tự kiểm tra nhanh}{50}{subsection.8.6.1}%
+\contentsline {chapter}{\numberline {9}Bài 7: Tri thức không chắc chắn, Mạng Bayes và Lý thuyết quyết định}{51}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Xác suất \& Định lý Bayes (ĐMT Ch 10 + AIMA Ch 12)}{51}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Mạng Bayes (Bayesian Networks) \& D-Separation}{51}{section.9.2}%
+\contentsline {subsection}{\numberline {9.2.1}Định nghĩa \& Phân phối xác suất kết hợp (Joint Distribution)}{52}{subsection.9.2.1}%
+\contentsline {subsection}{\numberline {9.2.2}Quy tắc Tách hướng --- D-Separation (Kiểm tra $X \perp Y \mid E$)}{52}{subsection.9.2.2}%
+\contentsline {section}{\numberline {9.3}Suy diễn trong Mạng Bayes (Exact \& Approximate Inference)}{52}{section.9.3}%
+\contentsline {subsection}{\numberline {9.3.1}Suy diễn chính xác (Exact Inference)}{52}{subsection.9.3.1}%
+\contentsline {subsection}{\numberline {9.3.2}Suy diễn xấp xỉ trên mạng đa kết nối (Approximate Inference --- MCMC \& Sampling)}{53}{subsection.9.3.2}%
+\contentsline {section}{\numberline {9.4}Mô hình xác suất theo thời gian (AIMA Ch 14)}{53}{section.9.4}%
+\contentsline {subsection}{\numberline {9.4.1}Mô hình Markov ẩn (HMM --- Hidden Markov Model)}{53}{subsection.9.4.1}%
+\contentsline {section}{\numberline {9.5}Lý thuyết quyết định (ĐMT Ch 10 + AIMA Ch 15)}{54}{section.9.5}%
+\contentsline {subsection}{\numberline {9.5.1}Nguyên lý Lợi ích kỳ vọng tối đa (MEU --- Maximum Expected Utility)}{54}{subsection.9.5.1}%
+\contentsline {subsection}{\numberline {9.5.2}Cây quyết định (Decision Tree / Decision Network)}{54}{subsection.9.5.2}%
+\contentsline {subsection}{\numberline {9.5.3}Giá trị của thông tin hoàn hảo (VPI --- Value of Perfect Information)}{54}{subsection.9.5.3}%
+\contentsline {section}{\numberline {9.6}Quyết định tuần tự --- MDP, POMDP \& Lý thuyết trò chơi (AIMA Ch 16--17)}{54}{section.9.6}%
+\contentsline {subsection}{\numberline {9.6.1}Quá trình quyết định Markov (MDP --- UET \texttt {2026\_\allowbreak {}MDPs 1 \& 2.pdf})}{54}{subsection.9.6.1}%
+\contentsline {subsection}{\numberline {9.6.2}POMDP \& Multi-Armed Bandits \& Game Theory}{57}{subsection.9.6.2}%
+\contentsline {section}{\numberline {9.7}Liên kết \& Tự kiểm tra}{57}{section.9.7}%
+\contentsline {subsection}{\numberline {9.7.1}Câu hỏi tự kiểm tra nhanh}{57}{subsection.9.7.1}%
+\contentsline {chapter}{\numberline {10}Bài 8: Logic mờ và Lập luận xấp xỉ}{58}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Tập mờ (Fuzzy Sets) \& Các khái niệm cơ bản}{58}{section.10.1}%
+\contentsline {subsection}{\numberline {10.1.1}Định nghĩa}{58}{subsection.10.1.1}%
+\contentsline {subsection}{\numberline {10.1.2}Các khái niệm đặc trưng của tập mờ $A$}{59}{subsection.10.1.2}%
+\contentsline {section}{\numberline {10.2}Các phép toán trên Tập mờ (C, T-norm, S-norm)}{59}{section.10.2}%
+\contentsline {subsection}{\numberline {10.2.1}Phép toán chuẩn Zadeh}{59}{subsection.10.2.1}%
+\contentsline {subsection}{\numberline {10.2.2}Tổng quát hóa: Toán tử T-norm (Giao mờ) \& S-norm / T-conorm (Hợp mờ)}{59}{subsection.10.2.2}%
+\contentsline {section}{\numberline {10.3}Quan hệ mờ \& Nguyên lý mở rộng (Extension Principle)}{59}{section.10.3}%
+\contentsline {subsection}{\numberline {10.3.1}Quan hệ mờ (Fuzzy Relation) \& Phép hợp thành}{59}{subsection.10.3.1}%
+\contentsline {subsection}{\numberline {10.3.2}Nguyên lý mở rộng (Extension Principle)}{60}{subsection.10.3.2}%
+\contentsline {section}{\numberline {10.4}Biến ngôn ngữ, Kéo theo mờ \& Modus Ponens tổng quát}{60}{section.10.4}%
+\contentsline {subsection}{\numberline {10.4.1}Biến ngôn ngữ (Linguistic Variable) \& Bộ biến đổi (Hedges)}{60}{subsection.10.4.1}%
+\contentsline {subsection}{\numberline {10.4.2}Bốn phép kéo theo mờ (Fuzzy Implication) trong ĐMT Ch 11}{60}{subsection.10.4.2}%
+\contentsline {subsection}{\numberline {10.4.3}Luật suy diễn Modus Ponens tổng quát (GMP)}{60}{subsection.10.4.3}%
+\contentsline {section}{\numberline {10.5}Kiến trúc Hệ điều khiển mờ \& Bộ xấp xỉ vạn năng}{61}{section.10.5}%
+\contentsline {subsection}{\numberline {10.5.1}Quy trình 4 khối của hệ mờ nhiều đầu vào -- một đầu ra ($n$-MISO)}{61}{subsection.10.5.1}%
+\contentsline {section}{\numberline {10.6}Liên kết \& Tự kiểm tra}{61}{section.10.6}%
+\contentsline {subsection}{\numberline {10.6.1}Câu hỏi tự kiểm tra nhanh}{62}{subsection.10.6.1}%
+\contentsline {chapter}{\numberline {11}Bài 9: Học máy, Học sâu và Học tăng cường}{63}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Phân loại Học máy \& Khung lý thuyết đánh giá (AIMA Ch 19)}{63}{section.11.1}%
+\contentsline {subsection}{\numberline {11.1.1}Định nghĩa chuẩn, Kiến trúc ML \& Khung rủi ro thống kê (UET \texttt {2026\_\allowbreak {}Slides7\_\allowbreak {}ML\_\allowbreak {}basic.pdf})}{63}{subsection.11.1.1}%
+\contentsline {subsection}{\numberline {11.1.2}Đánh giá hiệu năng học máy (UET \texttt {2023\_\allowbreak {}Slide3-Danh\_\allowbreak {}gia\_\allowbreak {}hieu\_\allowbreak {}nang.pdf})}{64}{subsection.11.1.2}%
+\contentsline {subsection}{\numberline {11.1.3}Đánh đổi Bias--Variance, Overfitting \& Model Selection}{65}{subsection.11.1.3}%
+\contentsline {section}{\numberline {11.2}Các mô hình Học có giám sát kinh điển (AIMA Ch 19)}{66}{section.11.2}%
+\contentsline {subsection}{\numberline {11.2.1}Cây quyết định (Decision Trees --- ID3 / CART)}{66}{subsection.11.2.1}%
+\contentsline {subsection}{\numberline {11.2.2}Mô hình tuyến tính, k-NN, SVM \& Ensemble}{66}{subsection.11.2.2}%
+\contentsline {subsection}{\numberline {11.2.3}Học Bayes, Phân lớp Naive Bayes \& So sánh với SVM (UET \texttt {2026\_\allowbreak {}Slide2\_\allowbreak {}BayesML.pdf})}{67}{subsection.11.2.3}%
+\contentsline {section}{\numberline {11.3}Học thống kê \& Mô hình xác suất (AIMA Ch 21)}{69}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Học sâu --- Deep Learning (AIMA Ch 22)}{69}{section.11.4}%
+\contentsline {subsection}{\numberline {11.4.1}Mạng đa tầng (MLP) \& Backpropagation}{69}{subsection.11.4.1}%
+\contentsline {subsection}{\numberline {11.4.2}Các kiến trúc chủ chốt}{72}{subsection.11.4.2}%
+\contentsline {section}{\numberline {11.5}Học tăng cường --- Reinforcement Learning (AIMA Ch 23)}{72}{section.11.5}%
+\contentsline {subsection}{\numberline {11.5.1}Passive RL (Đánh giá một chính sách $\pi $ cố định)}{72}{subsection.11.5.1}%
+\contentsline {subsection}{\numberline {11.5.2}Active RL (Học chính sách tối ưu $\pi ^*$) --- SARSA vs Q-Learning}{72}{subsection.11.5.2}%
+\contentsline {section}{\numberline {11.6}Liên kết \& Tự kiểm tra}{73}{section.11.6}%
+\contentsline {subsection}{\numberline {11.6.1}Câu hỏi tự kiểm tra nhanh}{73}{subsection.11.6.1}%
+\contentsline {chapter}{\numberline {12}Bài 10: Đạo đức, An toàn AI và Ứng dụng (NLP -- Vision -- Robotics)}{74}{chapter.12}%
+\contentsline {section}{\numberline {12.1}Các miền ứng dụng AI chủ lực (AIMA Ch 24--27)}{74}{section.12.1}%
+\contentsline {subsection}{\numberline {12.1.1}Xử lý ngôn ngữ tự nhiên (NLP --- Ch 24--25)}{74}{subsection.12.1.1}%
+\contentsline {subsection}{\numberline {12.1.2}Thị giác máy tính (Computer Vision --- Ch 27)}{74}{subsection.12.1.2}%
+\contentsline {subsection}{\numberline {12.1.3}Người máy học (Robotics --- Ch 26)}{74}{subsection.12.1.3}%
+\contentsline {section}{\numberline {12.2}Triết học AI (AIMA Ch 28)}{74}{section.12.2}%
+\contentsline {subsection}{\numberline {12.2.1}Weak AI vs Strong AI}{74}{subsection.12.2.1}%
+\contentsline {subsection}{\numberline {12.2.2}Phản biện Phòng Trung Hoa (Chinese Room --- John Searle)}{74}{subsection.12.2.2}%
+\contentsline {section}{\numberline {12.3}Đạo đức \& An toàn AI (AIMA Ch 29 \& Slide UET 2026)}{75}{section.12.3}%
+\contentsline {subsection}{\numberline {12.3.1}Vấn đề Căn chỉnh giá trị (Value Alignment) --- Nguy cơ lớn nhất}{75}{subsection.12.3.1}%
+\contentsline {subsection}{\numberline {12.3.2}Các nguyên tắc Đạo đức AI thực tiễn}{75}{subsection.12.3.2}%
+\contentsline {subsection}{\numberline {12.3.3}Cập nhật theo bài giảng Đạo đức AI UET 2026 (TS. Nguyễn Văn Vinh --- \texttt {Enthics AI 2026\_\allowbreak {}ver3.pdf})}{75}{subsection.12.3.3}%
+\contentsline {subsection}{\numberline {12.3.4}Đạo đức AI cho Chatbot LLM \& Tư vấn (Ví dụ: Chatbot tuyển sinh đại học)}{77}{subsection.12.3.4}%
+\contentsline {section}{\numberline {12.4}Liên kết \& Tự kiểm tra}{77}{section.12.4}%
+\contentsline {subsection}{\numberline {12.4.1}Câu hỏi tự kiểm tra nhanh}{78}{subsection.12.4.1}%

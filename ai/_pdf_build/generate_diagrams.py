@@ -187,10 +187,10 @@ def make_mermaid_7():
 
 def make_mermaid_8():
     fig, ax = new_ax(7.8, 2.35, (0, 11.6), (0, 3.3))
-    draw_box(ax, 1.15, 2.2, 1.85, 0.9, "Đầu vào rõ\nx* ∈ U", fc=SLATE_BG, ec=SLATE, bold=True, fs=8.0)
-    draw_box(ax, 3.7, 2.2, 2.25, 0.95, "1. Mờ hóa (Fuzzifier)\nBiến thành tập mờ A'", fc=TEAL_BG, ec=TEAL, fs=7.9)
+    draw_box(ax, 1.15, 2.2, 1.85, 0.9, "Đầu vào rõ\n$x^* \\in U$", fc=SLATE_BG, ec=SLATE, bold=True, fs=8.0)
+    draw_box(ax, 3.7, 2.2, 2.25, 0.95, "1. Mờ hóa (Fuzzifier)\nBiến thành tập mờ $A'$", fc=TEAL_BG, ec=TEAL, fs=7.9)
     draw_box(ax, 6.75, 2.2, 2.75, 0.95, "2. Bộ suy diễn mờ\n(Inference Engine)", fc=NAVY_BG, ec=NAVY, bold=True, fs=8.0)
-    draw_box(ax, 9.95, 2.2, 2.6, 0.95, "3. Khử mờ (Defuzzifier)\nTập mờ B' → y* ∈ V", fc=EMERALD_BG, ec=EMERALD, fs=7.9)
+    draw_box(ax, 9.95, 2.2, 2.6, 0.95, "3. Khử mờ (Defuzzifier)\nTập mờ $B'$ → $y^* \\in V$", fc=EMERALD_BG, ec=EMERALD, fs=7.9)
     draw_box(ax, 6.75, 0.65, 3.2, 0.78, "Cơ sở luật mờ (Rule Base)\nIF x is A THEN y is B", fc=AMBER_BG, ec=AMBER, fs=7.9)
 
     draw_arrow(ax, 2.1, 2.2, 2.55, 2.2, color=SLATE)
