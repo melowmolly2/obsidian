@@ -89,7 +89,7 @@ Môn: COMPSCI 453
 | 6.3 | [[C6. The Link Layer and LANs/6.3 Multiple Access Links and Protocols]] | TDMA/FDMA, Slotted ALOHA ($1/e$), Pure ALOHA ($1/2e$), CSMA/CD & Binary Exponential Backoff, Taking Turns, DOCSIS |
 | 6.4 | [[C6. The Link Layer and LANs/6.4 Switched Local Area Networks (ARP, Ethernet, Switches, VLANs)]] | MAC 48-bit, ARP broadcast/unicast & qua Router, Ethernet frame, Switch Self-learning, Switch vs Router, VLAN 802.1Q |
 | 6.5 | [[C6. The Link Layer and LANs/6.5 Link Virtualization (MPLS) (skip)]] | Layer 2.5 MPLS header (Label 20-bit), LSR, Traffic Engineering & Fast Reroute |
-| 6.6 | [[C6. The Link Layer and LANs/6.6 Data Center Networking]] | Top-of-Rack (TOR), Tier-2/Tier-1, Load Balancer, Multipath (Fat-tree), RoCE & ECN/DCTCP |
+| 6.6 | [[C6. The Link Layer and LANs/6.6 Data Center Networking (skip)]] | Top-of-Rack (TOR), Tier-2/Tier-1, Load Balancer, Multipath (Fat-tree), RoCE & ECN/DCTCP |
 | 6.7 | [[C6. The Link Layer and LANs/6.7 Retrospective - A Day in the Life of a Web Page Request]] | Tổng hợp từ đầu tới cuối: DHCP $\to$ ARP $\to$ DNS $\to$ TCP 3-way handshake $\to$ HTTP GET/Reply |
 
 ---
