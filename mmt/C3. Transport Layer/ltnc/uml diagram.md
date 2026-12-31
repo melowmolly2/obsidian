@@ -2,7 +2,7 @@
 - Phần đầu: Gồm tên class (bắt buộc)
 - Phần giữa: Gồm thuộc tính class
 - Phần cuối: Gồm method
-![](../Assets/Pasted%20image%2020260530101737.png)
+![](../../../Assets/Pasted%20image%2020260530101737.png)
 
 ## Member access modifiers
 All classes have differenet access levels depending on the access modifier (visibility):
@@ -12,13 +12,13 @@ All classes have differenet access levels depending on the access modifier (visi
 - Package (~)
 - Derived (/)
 - Static (underlined)
-![](../Assets/Pasted%20image%2020260530101808.png)
+![](../../../Assets/Pasted%20image%2020260530101808.png)
 ## Parameter Directionality
 1. In (Input)
 2. Out (Output)
 3. InOut (Input and Output): A parameter that is sent to the method and also returns back to the caller
 ## Relationships between classes
-![](../Assets/Pasted%20image%2020260530101916.png)
+![](../../../Assets/Pasted%20image%2020260530101916.png)
 ### 1. Association
 
 An association represents a bi-directional relationship between two classes. It indicates that instances of one class are connected to instances of another class. Associations are typically depicted as a solid line connecting the classes, with optional arrows indicating the direction of the relationship.
