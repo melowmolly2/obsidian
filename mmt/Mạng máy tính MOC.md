@@ -74,9 +74,9 @@ Môn: COMPSCI 453
 | 5.2 | [[C5. Network Layer - Control Plane/5.2 Routing Algorithms (Link-State & Distance-Vector)]] | Graph $G=(N,E)$, Dijkstra ($O(n^2)$ & route oscillation), Bellman-Ford, DV, Count-to-Infinity & Poisoned Reverse |
 | 5.3 | [[C5. Network Layer - Control Plane/5.3 Intra-AS Routing in the Internet (OSPF)]] | Autonomous Systems (AS), OSPF LSA flooding/Dijkstra trên IP 89, Hierarchical OSPF (Area 0, ABR, ASBR) |
 | 5.4 | [[C5. Network Layer - Control Plane/5.4 Routing Among the ISPs (BGP)]] | eBGP vs iBGP (TCP 179), `AS-PATH` & `NEXT-HOP`, Hot-Potato Routing, BGP route selection & Policy |
-| 5.5 | [[C5. Network Layer - Control Plane/5.5 The SDN Control Plane]] | 3 tầng SDN, Communication / State DB / App Interface, OpenFlow (`modify-state`, `packet-in/out`), ODL, ONOS |
-| 5.6 | [[C5. Network Layer - Control Plane/5.6 ICMP (Internet Control Message Protocol)]] | ICMP `Type/Code` (`0/0`, `8/0`, `11/0`, `3/3`), `ping` & `traceroute` (`TTL=1,2,3...`) |
-| 5.7 | [[C5. Network Layer - Control Plane/5.7 Network Management (SNMP, NETCONF, YANG)]] | Managing server, Managed device, SNMP/MIB (UDP 161/162, Trap), NETCONF/YANG (XML/TLS, Atomic commit) |
+| 5.5 | [[C5. Network Layer - Control Plane/5.5 The SDN Control Plane (skip)]] | 3 tầng SDN, Communication / State DB / App Interface, OpenFlow (`modify-state`, `packet-in/out`), ODL, ONOS |
+| 5.6 | [[C5. Network Layer - Control Plane/5.6 ICMP (Internet Control Message Protocol) (skip)]] | ICMP `Type/Code` (`0/0`, `8/0`, `11/0`, `3/3`), `ping` & `traceroute` (`TTL=1,2,3...`) |
+| 5.7 | [[C5. Network Layer - Control Plane/5.7 Network Management (SNMP, NETCONF, YANG) (skip)]] | Managing server, Managed device, SNMP/MIB (UDP 161/162, Trap), NETCONF/YANG (XML/TLS, Atomic commit) |
 
 ---
 
