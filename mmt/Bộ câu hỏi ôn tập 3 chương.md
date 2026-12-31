@@ -59,7 +59,7 @@ $$d_{\text{nodal}} = \; ?$$
 
 **C1-9.** Mô tả 3 kiểu tấn công mạng phổ biến: **packet sniffing**, **IP spoofing**, và **DoS/DDoS**. Phân biệt DoS và DDoS.
 
-> 💡 Xem [[C1. Computer networks and the internet/1.6 Network Security]]
+> 💡 Xem [[C1. Computer networks and the internet/1.6 Network Security (skip)]]
 
 ---
 
@@ -238,7 +238,7 @@ $$= 1 - 0.9^{10} - 10 \cdot 0.1 \cdot 0.9^9 - 45 \cdot 0.01 \cdot 0.9^8 \approx 
 
 **C2-9.** **DASH** (Dynamic Adaptive Streaming over HTTP) hoạt động như thế nào? Manifest file dùng để làm gì?
 
-> 💡 Xem [[C2. Application layer/2.5 Video Streaming + CDNS]]
+> 💡 Xem [[C2. Application layer/2.5 Video Streaming + CDNS (skip)]]
 
 ---
 

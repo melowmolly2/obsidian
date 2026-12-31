@@ -19,9 +19,9 @@ Môn: COMPSCI 453
 | 1.3 | [[C1. Computer networks and the internet/1.3 The Network Core]] | Packet switching, circuit switching, routing vs forwarding |
 | 1.4 | [[C1. Computer networks and the internet/1.4 Performance]] | Delay ($d_\text{proc}, d_\text{queue}, d_\text{trans}, d_\text{prop}$), loss, throughput |
 | 1.5 | [[C1. Computer networks and the internet/1.5 Protocol layers and Their Service Models]] | Internet stack 5 tầng, encapsulation |
-| 1.6 | [[C1. Computer networks and the internet/1.6 Network Security]] | Sniffing, IP spoofing, DoS/DDoS |
-| 1.7 | [[C1. Computer networks and the internet/1.7 Lịch sử Internet]] | ARPAnet → TCP/IP → Web → hiện đại |
-| 1.8 | [[C1. Computer networks and the internet/1.8 Bổ sung]] | Digital divide, quản trị Internet |
+| 1.6 | [[C1. Computer networks and the internet/1.6 Network Security (skip)]] | Sniffing, IP spoofing, DoS/DDoS |
+| 1.7 | [[C1. Computer networks and the internet/1.7 Lịch sử Internet (skip)]] | ARPAnet → TCP/IP → Web → hiện đại |
+| 1.8 | [[C1. Computer networks and the internet/1.8 Bổ sung (skip)]] | Digital divide, quản trị Internet |
 
 ---
 
@@ -33,9 +33,9 @@ Môn: COMPSCI 453
 | 2.2 | [[C2. Application layer/2.2 The Web and HTTP]] | HTTP, persistent/non-persistent, cookies, HTTP/2, Web cache |
 | 2.3 | [[C2. Application layer/2.3 Email]] | SMTP, IMAP, user agent, mail server |
 | 2.4 | [[C2. Application layer/2.4 DNS]] | Phân cấp DNS, iterative/recursive query, caching, RR |
-| 2.5 | [[C2. Application layer/2.5 Video Streaming + CDNS]] | DASH, CDN (enter deep / bring home) |
-| 2.6 | [[C2. Application layer/2.6 Socket Programming]] | UDP socket, TCP socket, Python code |
-| 2.7 | [[C2. Application layer/2.7 Bổ sung]] | Third-party cookie, web tracking, GDPR |
+| 2.5 | [[C2. Application layer/2.5 Video Streaming + CDNS (skip)]] | DASH, CDN (enter deep / bring home) |
+| 2.6 | [[C2. Application layer/2.6 Socket Programming (skip)]] | UDP socket, TCP socket, Python code |
+| 2.7 | [[C2. Application layer/2.7 Bổ sung (skip)]] | Third-party cookie, web tracking, GDPR |
 
 ---
 
@@ -50,7 +50,7 @@ Môn: COMPSCI 453
 | 3.5 | [[C3. Transport Layer/3.5 TCP]] | TCP segment, Seq/ACK number, RTT/Timeout, Flow control (rwnd) |
 | 3.6 | [[C3. Transport Layer/3.6 Congestion Control]] | Nguyên nhân và chi phí tắc nghẽn, kiểm soát tắc nghẽn đầu cuối vs mạng hỗ trợ |
 | 3.7 | [[C3. Transport Layer/3.7 TCP Congestion Control]] | AIMD, Slow Start, ssthresh, TCP Tahoe/Reno, CUBIC, BBR |
-| 3.8 | [[C3. Transport Layer/3.8 Sự tiến hóa của tầng giao vận]] | Thách thức của TCP hiện đại, giao thức QUIC (HTTP/3) over UDP |
+| 3.8 | [[C3. Transport Layer/3.8 Sự tiến hóa của tầng giao vận (skip)]] | Thách thức của TCP hiện đại, giao thức QUIC (HTTP/3) over UDP |
 
 ---
 
@@ -61,8 +61,8 @@ Môn: COMPSCI 453
 | 4.1 | [[C4. Network Layer - Data Plane/4.1 Overview of Network Layer]] | Data plane vs Control plane, Forwarding vs Routing, Best-effort service model |
 | 4.2 | [[C4. Network Layer - Data Plane/4.2 What's Inside a Router]] | Cổng vào, Longest prefix match, TCAM, Switching fabric, HOL blocking, Buffering, Lập lịch (FIFO, Priority, RR, WFQ), Net neutrality |
 | 4.3 | [[C4. Network Layer - Data Plane/4.3 The Internet Protocol (IPv4, DHCP, NAT, IPv6)]] | IPv4 datagram, Phân mảnh (MTU), Địa chỉ IP, Subnets, CIDR, DHCP 4 bước, NAT, IPv6, Tunneling |
-| 4.4 | [[C4. Network Layer - Data Plane/4.4 Generalized Forwarding and SDN]] | Match-plus-action, Bảng luồng (Flow table), OpenFlow 1.0, Thống nhất Router/Switch/Firewall/NAT, P4 |
-| 4.5 | [[C4. Network Layer - Data Plane/4.5 Middleboxes]] | Định nghĩa Middlebox (RFC 3234), NFV & Whitebox, IP Hourglass, Nguyên lý End-to-End, Trí thông minh mạng |
+| 4.4 | [[C4. Network Layer - Data Plane/4.4 Generalized Forwarding and SDN (skip)]] | Match-plus-action, Bảng luồng (Flow table), OpenFlow 1.0, Thống nhất Router/Switch/Firewall/NAT, P4 |
+| 4.5 | [[C4. Network Layer - Data Plane/4.5 Middleboxes (skip)]] | Định nghĩa Middlebox (RFC 3234), NFV & Whitebox, IP Hourglass, Nguyên lý End-to-End, Trí thông minh mạng |
 
 ---
 
@@ -88,7 +88,7 @@ Môn: COMPSCI 453
 | 6.2 | [[C6. The Link Layer and LANs/6.2 Error-Detection and Error-Correction Techniques]] | EDC, Parity 1D/2D (sửa lỗi 1 bit), Internet Checksum, **CRC** (chia XOR modulo-2 với generator $G$) |
 | 6.3 | [[C6. The Link Layer and LANs/6.3 Multiple Access Links and Protocols]] | TDMA/FDMA, Slotted ALOHA ($1/e$), Pure ALOHA ($1/2e$), CSMA/CD & Binary Exponential Backoff, Taking Turns, DOCSIS |
 | 6.4 | [[C6. The Link Layer and LANs/6.4 Switched Local Area Networks (ARP, Ethernet, Switches, VLANs)]] | MAC 48-bit, ARP broadcast/unicast & qua Router, Ethernet frame, Switch Self-learning, Switch vs Router, VLAN 802.1Q |
-| 6.5 | [[C6. The Link Layer and LANs/6.5 Link Virtualization (MPLS)]] | Layer 2.5 MPLS header (Label 20-bit), LSR, Traffic Engineering & Fast Reroute |
+| 6.5 | [[C6. The Link Layer and LANs/6.5 Link Virtualization (MPLS) (skip)]] | Layer 2.5 MPLS header (Label 20-bit), LSR, Traffic Engineering & Fast Reroute |
 | 6.6 | [[C6. The Link Layer and LANs/6.6 Data Center Networking]] | Top-of-Rack (TOR), Tier-2/Tier-1, Load Balancer, Multipath (Fat-tree), RoCE & ECN/DCTCP |
 | 6.7 | [[C6. The Link Layer and LANs/6.7 Retrospective - A Day in the Life of a Web Page Request]] | Tổng hợp từ đầu tới cuối: DHCP $\to$ ARP $\to$ DNS $\to$ TCP 3-way handshake $\to$ HTTP GET/Reply |
 
