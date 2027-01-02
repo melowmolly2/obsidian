@@ -42,11 +42,11 @@ Khi so sánh 2 nhóm (như ví dụ y tá *Kristen Gilbert*: ca trực có Gilbe
   - *Monte Carlo Permutation Test:* Trộn ngẫu nhiên nhãn nhóm giữ nguyên kích thước $(n_1, n_2)$ lặp lại $B$ lần ($B \ge 1000$) $\implies \text{p-value} = \frac{1 + \#\{|\hat{\Delta}^*| \ge |\hat{\Delta}_{\text{obs}}|\}}{1 + B}$.
 **So sánh Permutation Test vs Bootstrap:**
 
-| Tiêu chí | Permutation Test | Bootstrap |
-|---|---|---|
-| **Cơ chế lấy mẫu** | Trộn nhãn **không hoàn lại** | Rút mẫu **có hoàn lại** từ mẫu gốc |
+| Tiêu chí           | Permutation Test                                         | Bootstrap                                                                              |
+| ------------------ | -------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| **Cơ chế lấy mẫu** | Trộn nhãn **không hoàn lại**                             | Rút mẫu **có hoàn lại** từ mẫu gốc                                                     |
 | **Mục đích chính** | **Kiểm định giả thuyết** (mô phỏng phân phối dưới $H_0$) | **Ước lượng $SE$ & dựng Khoảng tin cậy** (mô phỏng phân phối mẫu quanh $\hat{\theta}$) |
-| **Giả định** | Exchangeability dưới $H_0$ | Mẫu gốc đại diện, các quan sát độc lập |
+| **Giả định**       | Exchangeability dưới $H_0$                               | Mẫu gốc đại diện, các quan sát độc lập                                                 |
 
 ---
 
