@@ -10,7 +10,7 @@ tags:
 # Chương 1 - Dữ liệu, Trực quan hóa và Tóm tắt thống kê
 
 Quay lại: [[MOC - Xác suất thống kê]] | Tiếp theo: [[Chương 2 - Tương quan và Hồi quy tuyến tính mô tả]] | Nguồn: `week00–03.pdf`, `week03_plotnine.pdf`
-
+>
 > [!abstract] Mục tiêu chương 1 (Tuần 01–03)
 > Thiết lập tư duy dữ liệu từ **câu hỏi nghiên cứu $\rightarrow$ biến & khung dữ liệu $\rightarrow$ bảng/biểu đồ/đặc trưng số phù hợp**; làm chủ ngữ pháp đồ họa (`plotnine`) và tránh các sai lầm kinh điển về mẫu số, phép đo lặp và thang đo.
 
