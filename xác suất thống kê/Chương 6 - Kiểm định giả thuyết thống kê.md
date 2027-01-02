@@ -104,10 +104,10 @@ Trên 1 mẫu cỡ $n$, xét bảng liên hợp $r$ hàng $\times$ $c$ cột c�
 ![[viz_xstk_hypothesis_test.png]]
 *Mối quan hệ giữa Sai lầm loại I ($\alpha$), Sai lầm loại II ($\beta$), Lực kiểm định ($1-\beta$) và vùng bác bỏ $H_0$.*
 
-| Thực tế \ Quyết định | Không bác bỏ $H_0$ | Bác bỏ $H_0$ |
-|---|---|---|
-| **$H_0$ ĐÚNG** | Quyết định đúng ($1 - \alpha$) | **Sai lầm loại I** (Dương tính giả, XS $= \alpha$) |
-| **$H_A$ ĐÚNG** | **Sai lầm loại II** (Âm tính giả, XS $= \beta$) | Quyết định đúng — **Lực kiểm định** ($1 - \beta$) |
+| Thực tế \ Quyết định | Không bác bỏ $H_0$                              | Bác bỏ $H_0$                                       |
+| -------------------- | ----------------------------------------------- | -------------------------------------------------- |
+| **$H_0$ ĐÚNG**       | Quyết định đúng ($1 - \alpha$)                  | **Sai lầm loại I** (Dương tính giả, XS $= \alpha$) |
+| **$H_A$ ĐÚNG**       | **Sai lầm loại II** (Âm tính giả, XS $= \beta$) | Quyết định đúng — **Lực kiểm định** ($1 - \beta$)  |
 
 - **Đánh đổi**: Với $n$ cố định, giảm $\alpha$ (khó bác bỏ $H_0$ hơn) sẽ làm **tăng $\beta$** (giảm Lực kiểm định).
 - **Cách tăng Lực kiểm định ($1 - \beta$)**:
