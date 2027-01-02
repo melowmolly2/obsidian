@@ -41,6 +41,7 @@ Khi so sánh 2 nhóm (như ví dụ y tá *Kristen Gilbert*: ca trực có Gilbe
   - *Exact Permutation Test:* Liệt kê toàn bộ $\binom{n_1+n_2}{n_1}$ cách chia nhóm khi cỡ mẫu nhỏ $\implies$ ra p-value chính xác tuyệt đối.
   - *Monte Carlo Permutation Test:* Trộn ngẫu nhiên nhãn nhóm giữ nguyên kích thước $(n_1, n_2)$ lặp lại $B$ lần ($B \ge 1000$) $\implies \text{p-value} = \frac{1 + \#\{|\hat{\Delta}^*| \ge |\hat{\Delta}_{\text{obs}}|\}}{1 + B}$.
 - **So sánh Permutation Test vs Bootstrap:**
+
   | Tiêu chí | Permutation Test | Bootstrap |
   |---|---|---|
   | **Cơ chế lấy mẫu** | Trộn nhãn **không hoàn lại** | Rút mẫu **có hoàn lại** từ mẫu gốc |
