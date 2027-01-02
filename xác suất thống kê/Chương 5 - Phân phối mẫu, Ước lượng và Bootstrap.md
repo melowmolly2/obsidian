@@ -49,11 +49,11 @@ Cấu trúc chung của khoảng tin cậy đối xứng mức tin cậy $100(1-
 $$\text{Ước lượng điểm} \;\pm\; (\text{Hệ số tới hạn}) \times (\text{Sai số chuẩn}) = \text{Ước lượng} \pm ME$$
 
 ### 2.1. Khoảng tin cậy cho Trung bình tổng thể $\mu$
-| Tình huống | Điều kiện | Công thức CI $100(1-\alpha)\%$ | Bậc tự do / Ghi chú |
-|---|---|---|---|
-| **Biết $\sigma$** | Tổng thể chuẩn hoặc $n$ lớn (CLT) | $\bar{x} \pm z_{\alpha/2}\frac{\sigma}{\sqrt{n}}$ | $P(Z \le z_{\alpha/2}) = 1 - \frac{\alpha}{2}$ |
-| **Chưa biết $\sigma$, mẫu nhỏ** | Tổng thể xấp xỉ chuẩn, dùng $s$ | $\bar{x} \pm t_{\alpha/2,\,n-1}\frac{s}{\sqrt{n}}$ | Phân phối Student $t$ với $df = n - 1$ |
-| **Chưa biết $\sigma$, mẫu lớn ($n \ge 30$)** | CLT (nhiều tài liệu vẫn ưu tiên $t_{n-1}$) | $\bar{x} \pm t_{\alpha/2,\,n-1}\frac{s}{\sqrt{n}}$ hoặc $\bar{x} \pm z_{\alpha/2}\frac{s}{\sqrt{n}}$ | Khi $n$ lớn, $t_{n-1} \approx Z$ |
+| Tình huống                                   | Điều kiện                                  | Công thức CI $100(1-\alpha)\%$                                                                       | Bậc tự do / Ghi chú                            |
+| -------------------------------------------- | ------------------------------------------ | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------- |
+| **Biết $\sigma$**                            | Tổng thể chuẩn hoặc $n$ lớn (CLT)          | $\bar{x} \pm z_{\alpha/2}\frac{\sigma}{\sqrt{n}}$                                                    | $P(Z \le z_{\alpha/2}) = 1 - \frac{\alpha}{2}$ |
+| **Chưa biết $\sigma$, mẫu nhỏ**              | Tổng thể xấp xỉ chuẩn, dùng $s$            | $\bar{x} \pm t_{\alpha/2,\,n-1}\frac{s}{\sqrt{n}}$                                                   | Phân phối Student $t$ với $df = n - 1$         |
+| **Chưa biết $\sigma$, mẫu lớn ($n \ge 30$)** | CLT (nhiều tài liệu vẫn ưu tiên $t_{n-1}$) | $\bar{x} \pm t_{\alpha/2,\,n-1}\frac{s}{\sqrt{n}}$ hoặc $\bar{x} \pm z_{\alpha/2}\frac{s}{\sqrt{n}}$ | Khi $n$ lớn, $t_{n-1} \approx Z$               |
 
 **Các giá trị $z_{\alpha/2}$ hay dùng**:
 - $90\% \implies z_{0.05} \approx 1.645$
