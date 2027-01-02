@@ -77,10 +77,10 @@ Với mỗi cá thể $i$, xét can thiệp nhị phân $Z_i \in \{0, 1\}$ ($1$:
 
 Khi không thể can thiệp ngẫu nhiên (vì đạo đức hoặc chi phí, ví dụ hút thuốc & ung thư), ta dùng các thiết kế quan sát kèm bảng $2 \times 2$:
 
-| | Có bệnh / Kết quả ($+$) | Không bệnh ($-$) | Tổng |
-|---|---|---|---|
-| **Có phơi nhiễm ($Z=1$)** | $a$ | $b$ | $a+b$ |
-| **Không phơi nhiễm ($Z=0$)** | $c$ | $d$ | $c+d$ |
+|                              | Có bệnh / Kết quả ($+$) | Không bệnh ($-$) | Tổng  |
+| ---------------------------- | ----------------------- | ---------------- | ----- |
+| **Có phơi nhiễm ($Z=1$)**    | $a$                     | $b$              | $a+b$ |
+| **Không phơi nhiễm ($Z=0$)** | $c$                     | $d$              | $c+d$ |
 
 ### 3.1. Nghiên cứu Thuần tập (Cohort Study)
 - Chọn nhóm theo **tình trạng phơi nhiễm** ($Z=1$ vs $Z=0$) rồi theo dõi theo thời gian để ghi nhận kết quả.
