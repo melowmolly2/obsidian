@@ -78,8 +78,11 @@ $$\hat{p} \pm z_{\alpha/2}\sqrt{\frac{\hat{p}(1-\hat{p})}{n}}$$
 ### 2.4. Chọn cỡ mẫu $n$ để biên sai số không vượt quá $ME$
 - Cho trung bình $\mu$ (biết trước ước lượng $\sigma$):
   $$n \ge \left(\frac{z_{\alpha/2}\,\sigma}{ME}\right)^2$$
-- Cho tỷ lệ $p$ (nếu chưa có ước lượng sơ bộ $\hat{p}$, lấy trường hợp bảo thủ nhất $\hat{p} = 0.5$):
-  $$n \ge \left(\frac{z_{\alpha/2}}{ME}\right)^2 \hat{p}(1-\hat{p}) \;\le\; \frac{1}{4}\left(\frac{z_{\alpha/2}}{ME}\right)^2$$
+- Cho tỷ lệ $p$:
+  - Khi có ước lượng sơ bộ $\hat{p}$:
+    $$n \ge \left(\frac{z_{\alpha/2}}{ME}\right)^2 \hat{p}(1-\hat{p})$$
+  - Khi **chưa có** ước lượng sơ bộ $\hat{p}$ (trường hợp bảo thủ nhất $\hat{p} = 0.5$, vì $\hat{p}(1-\hat{p}) \le \frac{1}{4}$):
+    $$n \ge \frac{1}{4}\left(\frac{z_{\alpha/2}}{ME}\right)^2 \;\ge\; \left(\frac{z_{\alpha/2}}{ME}\right)^2 \hat{p}(1-\hat{p})$$
 *(Luôn **làm tròn LÊN** số nguyên gần nhất!)*
 
 > [!warning] Diễn giải ĐÚNG vs SAI về Khoảng tin cậy 95%

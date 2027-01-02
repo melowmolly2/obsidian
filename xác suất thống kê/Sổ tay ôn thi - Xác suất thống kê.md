@@ -66,7 +66,7 @@ flowchart TD
 ### 3.1. Khoảng tin cậy & Kiểm định
 - **Cỡ mẫu cho CI** (biên sai số $ME$):
   - Trung bình: $n \ge \left(\frac{z_{\alpha/2}\sigma}{ME}\right)^2$
-  - Tỷ lệ: $n \ge \left(\frac{z_{\alpha/2}}{ME}\right)^2 \hat{p}(1-\hat{p}) \le \frac{1}{4}\left(\frac{z_{\alpha/2}}{ME}\right)^2$
+  - Tỷ lệ: $n \ge \left(\frac{z_{\alpha/2}}{ME}\right)^2 \hat{p}(1-\hat{p})$ *(chưa biết $\hat{p}$, chọn bảo thủ $\hat{p} = 0.5$: $n \ge \frac{1}{4}\left(\frac{z_{\alpha/2}}{ME}\right)^2$)*
 - **Kiểm định $\chi^2$**: $Q = \sum \frac{(O - E)^2}{E}$ (điều kiện $E \ge 5$).
   - Độ phù hợp: $E_i = n p_{i0}$, $df = k - 1$.
   - Độc lập: $E_{ij} = \frac{(\text{Tổng hàng } i)(\text{Tổng cột } j)}{n}$, $df = (r-1)(c-1)$.
